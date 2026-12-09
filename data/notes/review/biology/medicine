@@ -1,0 +1,243 @@
+#Diagnosis: identification of cause from history + examination + tests
+Anamnesis / Medical history: interview, previous diseases, medication, family, lifestyle
+Symptoms + signs: see symptoms
+Differential diagnosis: list of possible causes, tests narrow down
+Prognosis: expected course of disease
+Screening: testing before symptoms, early detection (mammography = breast cancer, Pap smear = cervical cancer, colonoscopy = colorectal cancer)
+Survival time: remaining life after diagnosis
+- Lead time bias: survival looks longer only because diagnosis came earlier
+- Length time bias: screening catches slow-growing cases more often, survival looks better (cancer)
+
+#Examination
+=Vital signs: adult at rest
+Pulse: 60-100 /min, below = bradycardia, above = tachycardia
+Blood pressure: systolic/diastolic mmHg, cuff on upper arm, categories, see organs
+Respiratory rate: 12-20 /min
+Body temperature: ~37 °C (36.1-37.2), fever >38 °C
+Oxygen saturation (SpO2): 95-100%, pulse oximeter on finger
+=Physical exam: inspection -> palpation -> percussion -> auscultation
+Auscultation: listening to heart, lungs, bowel (stethoscope)
+Valsalva maneuver: forced exhalation against closed airway, equalizes ear pressure, heart murmur test, can stop supraventricular tachycardia
+Apgar score: newborn at 1 + 5 min, appearance + pulse + grimace + activity + respiration, 0-10
+=Laboratory
+Blood test: venous blood, reference values, see organs
+- blood count: red + white cells, platelets, hemoglobin
+- kidney + electrolytes: Na, K, Cl, HCO3, urea, creatinine, glucose
+- liver: albumin, bilirubin, enzymes (ALT, AST)
+- inflammation: CRP, leukocytes
+- procalcitonin: bacterial infection marker, guides antibiotic use
+- troponin: heart muscle damage (infarction)
+- D-dimer: clot breakdown (thrombosis, embolism)
+- crossmatching: donor-recipient blood compatibility
+- arterial blood gas (ABG): O2, CO2, pH
+Urine test: dipstick (glucose, protein, blood, leukocytes), pregnancy (hCG), drugs, hormones
+Lumbar puncture (LP): needle into spinal canal below cord (L3-L5), cerebrospinal fluid, CNS diseases (meningitis)
+Biopsy: tissue sample -> histology, cancer diagnosis
+Culture: pathogen growth + antibiotic sensitivity (antibiogram)
+- Petri dish: shallow transparent plate with lid
+- Agar: growth medium, polysaccharide jelly from red algae cell walls
+PCR test: pathogen DNA/RNA, see genetics
+Rapid antigen test: lateral flow strip, pathogen proteins, minutes
+=Electrophysiology
+Electrocardiography (ECG / EKG): heart electrical activity, skin electrodes
+- P wave: atrial depolarization, small round upward
+- QRS complex: ventricular depolarization (Q small down, R large up, S small down)
+- T wave: ventricular repolarization, round upward
+- U wave: absent or small
+- calcium: high -> short ST, low -> long ST
+- potassium: high -> tall peaked T, low -> flat/inverted T + prominent U
+Electroencephalography (EEG): brain waves, epilepsy, sleep, see nervous
+Electromyography (EMG): muscle + nerve activity
+=Imaging
+X-ray / Radiography: bones, lungs, ionizing
+Computed tomography (CT): rotating X-ray tube, cross-sections, fast (trauma, bleeding), ionizing
+Magnetic resonance imaging (MRI): strong magnetic field + radio waves, best soft tissue contrast (brain, joints), slow, long tube, no ferromagnetic metal, some implants excluded
+- Functional MRI (fMRI): brain activity from blood flow changes
+Ultrasound / Sonography: sound waves, soft tissues, real time, no radiation (pregnancy, heart = echocardiography)
+Positron emission tomography (PET): radiotracer, metabolism, tumors (FDG = fluorodeoxyglucose), often PET-CT
+Endoscopy: camera tube inside body, biopsy + small surgery
+- Gastroscopy: esophagus + stomach
+- Enteroscopy: small intestine
+- Colonoscopy: large intestine
+Contrast agent: iodine (X-ray, CT), gadolinium (MRI), barium (gut)
+
+#Specialties
+=Diagnostic
+Pathology: disease analysis of tissues + cells, autopsy
+- Histology: microscopic tissue anatomy
+- Cytology: cell structure + function
+Radiology: medical imaging
+Laboratory medicine: blood, urine, microbiology
+=By patient: age axis
+Obstetrics: pregnancy, birth
+Neonatology: newborns
+Pediatrics: children
+Internal medicine: adults, non-surgical
+Geriatrics: elderly
+=By organ system: head -> pelvis
+Neurology: nervous system
+Psychiatry: mental disorders
+Ophthalmology: eye
+Otorhinolaryngology (ENT): ear + nose + throat
+Cardiology: heart + vessels
+Pulmonology: lungs + airways
+Gastroenterology: digestive tract
+- Hepatology: liver
+Nephrology: kidney
+Urology: urinary tract + male reproductive organs
+Gynecology: female reproductive organs
+=Cross-system
+Dermatology: skin, hair, nails
+Endocrinology: hormone glands
+Orthopedics: bones, joints, muscles
+Hematology: blood
+Immunology: immune system
+- Rheumatology: joints, autoimmune diseases
+Oncology: cancer
+Infectious diseases: infections
+Anesthesiology: anesthesia, pain, intensive care
+Surgery: operative treatment
+Emergency medicine: acute cases
+- Triage: sorting patients by urgency (emergency room, disaster)
+Bariatrics: obesity
+
+#Therapy
+Causal <> Symptomatic: treats cause <> relieves symptoms
+Palliative care: quality of life in serious illness, pain relief
+Pharmacotherapy: see drugs
+Psychotherapy: see psychology
+Physiotherapy: movement, exercise, manual therapy
+=Access + delivery
+Intravenous therapy (IV): fluids into vein (water, electrolytes, nutrients, drugs)
+- Cannula: short tube in vein, repeated use
+- Infusion pump / Syringe pump: automated / gradual delivery
+Catheter: tube into body cavity or vessel, drainage (urinary) or access (heart)
+Stoma: artificial opening on skin (colostomy = large intestine, feces)
+Insulin pump: type 1 diabetes, continuous subcutaneous, battery
+=Heart + lungs
+Cardiopulmonary resuscitation (CPR): compressions to breaths 30:2, 100-120 /min, 5-6 cm deep
+Defibrillation: electric shock resets heart rhythm (ventricular fibrillation), AED = automated for laypeople
+Artificial pacemaker: implanted, electric pulses keep heart rate
+Mechanical ventilation: machine moves air into lungs, oxygenation + CO2 removal
+- Tracheal intubation: invasive, tube in trachea keeps airway open
+- Positive airway pressure (PAP): non-invasive, mask + flow generator, sleep apnea, respiratory failure
+-- CPAP: single continuous pressure, oxygenation
+-- BPAP: separate inspiratory/expiratory pressure, oxygenation + ventilation
+Extracorporeal membrane oxygenation (ECMO): external artificial lung (+ heart), life support for days-weeks
+Cardiopulmonary bypass (CPB) / Heart-lung machine: replaces heart + lungs during surgery, hours
+Heimlich maneuver: abdominal thrusts after back slaps, choking, compresses lungs
+=Replacement
+Dialysis: blood filtering in kidney failure (hemodialysis, peritoneal dialysis)
+Blood transfusion: matching blood groups ABO + Rh, see organs
+Transplantation: donor organ, MHC matching, lifelong immunosuppression, see immune, drugs
+=Other
+Intensive care unit (ICU): life-threatening cases, monitoring + organ support
+Radiation therapy: ionizing radiation from linear accelerator, cancer
+- IMRT: shaped doses spare neighbors (parotid -> no dry mouth)
+Electroconvulsive therapy (ECT): seizure induced under anesthesia, severe depression
+Gene therapy + antisense therapy: see genetics
+
+#Surgery
+=Word parts
+-ectomy: removal (nephrectomy = kidney, appendectomy)
+-otomy: incision (laparotomy = abdomen)
+-ostomy: artificial opening (colostomy)
+-plasty: repair, reshaping (angioplasty, rhinoplasty)
+-scopy: looking inside (endoscopy)
+=Techniques
+Open <> Minimally invasive / Keyhole surgery: large incision <> small incisions + thin instruments + camera
+- Laparoscopy: abdomen
+- Thoracoscopy: chest
+- Arthroscopy: joint
+Robotic surgery: telemanipulator or computer-controlled
+Amputation: removal of limb
+Angioplasty / Percutaneous coronary intervention (PCI): catheter -> balloon inflated in narrowed artery -> stent expanded -> balloon removed, atherosclerosis
+- Coronary stent: expandable mesh tube keeps coronary artery open, prevents angina + infarction
+Bypass: graft around blocked vessel (coronary artery bypass graft, CABG)
+Anesthesia: general, regional, local, see drugs
+=Reproduction
+In vitro fertilization (IVF): egg + sperm joined in lab, embryo transferred to uterus, first birth [1978]
+Sterilization: permanent birth control
+- Vasectomy: male, vas deferens cut
+- Tubal ligation: female, fallopian tubes blocked
+
+#Epidemiology: distribution of disease in population
+=Measures
+Incidence: new cases per population per time
+Prevalence: all existing cases at point in time (≈ incidence × duration)
+Mortality: deaths per population per time
+Case fatality rate (CFR): deaths / diagnosed cases
+Morbidity: rate of illness
+=Spread
+Communicable disease: caused by infection, pathogens, see virus, bacteria, protista, fungi, parasites
+Zoonosis: animal -> human (rabies, plague, influenza)
+Disease vector: organism carrying pathogen (mosquito, tick, flea)
+Transmission: passing of pathogen
+- airborne: small particles, long range, long-lasting (measles, tuberculosis)
+- droplet: larger particles, short range (influenza)
+- contact: skin or sexual
+- fecal-oral: contaminated food or water (cholera)
+- vector-borne: bite (malaria)
+- vertical: mother -> child
+Transmissibility: probability of transmission
+Infectivity: probability of infection after transmission
+Virulence: degree of damage caused by pathogen
+Basic reproduction number (R0): new cases per case in fully susceptible population (measles 12-18, seasonal influenza ~1.3)
+Herd immunity: see immune
+Endemic: constant presence in region (malaria in tropical Africa)
+Epidemic: rise above expected level in region
+Pandemic: epidemic spreading worldwide (1918 influenza, COVID-19)
+Isolation <> Quarantine: sick separated <> exposed separated
+
+#Clinical research
+=Study types: evidence weak -> strong
+Case report: single patient
+Case-control study: retrospective, patients vs healthy, compares past exposure, odds ratio
+Cohort study: follows exposed vs unexposed over time, relative risk
+Randomized controlled trial (RCT): random assignment to treatment vs control, gold standard
+Meta-analysis / Systematic review: pooled results of many studies
+=Trial design
+Treatment group <> Control group: receives treatment <> placebo or standard treatment
+Placebo: inactive replacement for control group
+- Active placebo: produces noticeable effects, harder to unblind
+- Placebo effect: improvement from expectation
+- Nocebo effect: harm from expectation
+Blinding: prevents bias
+- Single-blind: patient blind
+- Double-blind: patient + researcher blind
+- Unblinding: participant deduces own group
+Attrition: dropout of participants
+Intention-to-treat (ITT) analysis: analysis by initial assignment, dropouts included
+=Drug development: research -> registration ~10-15 years, patents, see drugs
+Preclinical: cells + animals, toxicity
+Phase I: 20-100 healthy subjects, safety, dose
+Phase II: 100-300 patients, efficacy + side effects
+Phase III: 300-3000 patients, effectiveness vs standard, basis for approval
+Registration: FDA (USA), EMA (EU)
+Phase IV: post-marketing surveillance, rare side effects
+Fialuridine [1993]: hepatitis B trial, liver failure, deaths
+TGN1412 / Theralizumab [2006]: immunomodulator phase I, cytokine storm, organ failure
+=Test statistics: 2×2 table of test result vs true disease
+True positive rate (TPR) / Sensitivity: TP / (TP + FN), share of sick detected, high = good to rule out
+True negative rate (TNR) / Specificity: TN / (TN + FP), share of healthy cleared, high = good to rule in
+False positive rate (FPR): 1 - specificity, type I error, false alarm
+False negative rate (FNR): 1 - sensitivity, type II error, miss rate
+--
+Positive predictive value (PPV): TP / (TP + FP), probability of disease when positive, falls with low prevalence
+Negative predictive value (NPV): TN / (TN + FN), probability of health when negative
+False discovery rate (FDR): 1 - PPV
+False omission rate (FOR): 1 - NPV
+--
+Positive likelihood ratio (LR+): TPR / FPR, >10 strong rule-in; ratio, not probability
+Negative likelihood ratio (LR-): FNR / TNR, <0.1 strong rule-out
+Diagnostic odds ratio (DOR): LR+ / LR-, single number of test performance
+Posttest odds: pretest odds × LR (Bayes)
+--
+Relative risk (RR): risk exposed / risk unexposed (cohort)
+Odds ratio (OR): odds exposed / odds unexposed (case-control), ≈ RR for rare diseases
+Absolute risk reduction (ARR): risk control - risk treatment
+Relative risk reduction (RRR): ARR / risk control, looks larger than ARR
+Number needed to treat (NNT): 1 / ARR, patients treated to prevent one event
+p-value: probability of result at least this extreme if no real effect, significant <0.05
+Confidence interval (CI): range likely containing true value (95%)
+Confounder: third factor linked to exposure + outcome, correlation ≠ causation

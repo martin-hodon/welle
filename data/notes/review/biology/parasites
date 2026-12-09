@@ -1,0 +1,77 @@
+#Parasite: lives on or in host, takes nutrients, harms usually without killing, parasitoids + brood parasites, see ecology
+Endoparasite <> Ectoparasite: inside body (worms, protozoa) <> on surface (lice, fleas, ticks, mites)
+Definitive host: adult stage + sexual reproduction (human for Taenia, cat for Toxoplasma)
+Intermediate host: larval or asexual stage (pig + cattle for Taenia, snail for flukes)
+Dead-end host: parasite cannot complete cycle (human for Echinococcus)
+Vector: carries pathogen between hosts, mostly blood-sucking arthropod (mosquito, tick, flea, sandfly, tsetse fly)
+Micropredator: see ecology
+Host manipulation: changes host behavior to reach next host (Toxoplasma in rats, Leucochloridium snail eye stalks, hairworm drowns cricket, zombie-ant fungus)
+Defense: eosinophils + IgE against worms, see immune
+Antiparasitic drugs: see drugs
+Protozoan parasites (Plasmodium, Trypanosoma, Giardia): see protista
+Parasitic plants (mistletoe, dodder): see plants
+Neglected tropical diseases: WHO list, mostly worms + protozoa (schistosomiasis, river blindness, Chagas, leishmaniasis)
+
+#Helminths: parasitic worms, eggs or larvae leave in feces, ~1.5B people with soil-transmitted worms, mostly tropics + poverty
+=Tapeworms (Cestoda): flatworms (Platyhelminthes), segments (proglottids), no gut, absorb through skin, head (scolex) with hooks + suckers, hermaphrodite, intestinal
+Taenia solium [Pork tapeworm]: undercooked pork
+- causes: intestinal tapeworm (mild); swallowed eggs -> cysticercosis (cysts in muscle, skin, brain -> epilepsy)
+Taenia saginata [Beef tapeworm]: undercooked beef, several m long
+Dibothriocephalus (Diphyllobothrium) latus [Fish tapeworm]: raw freshwater fish, longest human tapeworm, vitamin B12 deficiency
+Echinococcus [Dog / fox tapeworm]: tiny, eggs from dog/fox feces -> cysts in liver + lungs (hydatid disease)
+Hymenolepis nana [Dwarf tapeworm]: common in children, direct infection without intermediate host
+=Flukes (Trematoda): flatworms (Platyhelminthes), leaf-shaped, oral + ventral sucker, snail intermediate host, mostly hermaphrodite
+Fasciola hepatica [Liver fluke]: sheep + cattle, eaten on watercress + wet plants, bile ducts
+Schistosoma [Blood fluke]: larvae from freshwater snails penetrate skin, live in blood vessels, sexes separate (male carries female), >200M infected
+- causes: schistosomiasis / bilharzia (blood in urine or feces, poor growth, liver + kidney + bladder damage)
+=Roundworms (Nematoda): unsegmented, round, complete gut, sexes separate
+Ascaris lumbricoides [Giant roundworm]: most common, up to ~30 cm, very resistant eggs
+- causes: diarrhea, intestinal blockage, poor growth
+- cycle: eggs swallowed -> larvae through gut wall -> blood -> lungs -> coughed up + swallowed -> adult in intestine
+Enterobius vermicularis [Pinworm]: most common in children of temperate zones, anal itch at night, eggs on fingers -> reinfection
+Trichuris trichiura [Whipworm]: whip-like shape, large intestine, bloody diarrhea
+Necator + Ancylostoma [Hookworms]: larvae penetrate bare feet, suck blood in intestine -> anemia
+Trichinella spiralis: larvae encyst in muscle, undercooked pork + wild boar (meat inspection)
+- causes: trichinosis (diarrhea, vomiting, abdominal + muscle pain, fever)
+Toxocara: dog + cat roundworm, larvae wander in children (liver, eye)
+Anisakis [Herring worm]: raw or undercooked sea fish (sushi), stomach pain; freezing kills larvae
+Wuchereria bancrofti [Filarial worm]: mosquito-borne, blocks lymph vessels -> elephantiasis (lymphatic filariasis)
+Dirofilaria immitis [Heartworm]: dogs + cats, mosquito-borne, worms in heart + lung arteries
+Onchocerca volvulus: blackfly-borne, river blindness, ivermectin (Nobel [2015])
+Dracunculus medinensis [Guinea worm]: water fleas (copepods) in drinking water, emerges through leg blister, nearly eradicated (filters, no vaccine or drug)
+=Leeches (Hirudinea): annelids, sucker at both ends, many blood feeders, others predators, hirudin anticoagulant
+Hirudo medicinalis [Medicinal leech]: bloodletting in history, today reconstructive surgery (venous congestion)
+
+#Ectoparasites: on skin, mostly blood feeders, often vectors, ordered insects -> arachnids -> crustaceans
+=Lice (Phthiraptera, Psocodea): wingless, flattened, host-specific, eggs (nits) glued to hair or clothes
+Pediculus humanus capitis [Head louse]: head, direct head contact, children
+Pediculus humanus humanus [Body louse]: lives in clothes, poverty + war, vector of epidemic typhus (Rickettsia) + trench fever
+Pthirus pubis [Crab louse]: pubic hair, sexual contact
+=Fleas (Siphonaptera): wingless, flattened sideways, jump (resilin), larvae eat debris + adult flea feces
+Xenopsylla cheopis [Oriental rat flea]: on rats, plague vector (Yersinia pestis), see bacteria
+Pulex irritans [Human flea]: blood, itchy bites
+Ctenocephalides felis [Cat flea]: most common household flea, cats + dogs
+=Bugs (Hemiptera)
+Cimex lectularius [Bedbug]: nocturnal, hides in mattresses + cracks, itchy bites in rows, resurgence by insecticide resistance
+Triatominae [Kissing bugs]: bite face at night, vector of Chagas disease (Trypanosoma cruzi), see protista
+=Flies (Diptera): micropredators + vectors, in mosquitoes + sandflies + blackflies only females suck blood (protein for eggs), tsetse both sexes
+Anopheles [Malaria mosquito]: malaria (Plasmodium), night-biting
+Aedes: mosquito, dengue, Zika, yellow fever, chikungunya, day-biting (A. aegypti, A. albopictus [Tiger mosquito])
+Culex [House mosquito]: West Nile virus, filarial worms, night-biting
+Glossina [Tsetse fly]: sleeping sickness (Trypanosoma brucei), Africa
+Phlebotomus [Sandfly]: leishmaniasis
+Simulium [Blackfly]: river blindness (Onchocerca)
+Oestridae [Botflies]: larvae develop in skin or nose of mammals (myiasis)
+Cochliomyia [Screwworm]: larvae eat living flesh, eradicated from US + Mexico by sterile insect technique (irradiated males), back in Central America + Mexico [2023-2024]
+=Mites (Acari, Arachnida): tiny, 8 legs as adults
+Sarcoptes scabiei [Itch mite]: female burrows in skin, eggs in tunnels
+- spread: prolonged skin contact (families, care homes)
+- causes: scabies (severe itch at night, rash between fingers + wrists)
+Demodex folliculorum + D. brevis: hair follicles + sebaceous glands of most adults, harmless, linked to rosacea
+Varroa destructor: mite of honeybees, sucks fat body of larvae + adults, spreads viruses, main cause of colony losses
+=Ticks (Ixodida, Arachnida): blood meal at each stage (larva -> nymph -> adult), days-long attachment
+Hard ticks (Ixodidae) <> Soft ticks (Argasidae): shield on back, feed days <> leathery, feed minutes
+Ixodes ricinus [Castor bean tick]: Europe, vector of Lyme disease (Borrelia) + tick-borne encephalitis virus
+Amblyomma americanum [Lone star tick]: North America, bite -> alpha-gal syndrome (red meat allergy), see diseases
+=Crustaceans
+Cymothoa exigua [Tongue-eating louse]: isopod, destroys + replaces tongue of fish

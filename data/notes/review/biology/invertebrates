@@ -1,0 +1,299 @@
+#Invertebrates: order basal -> derived
+Invertebrates: informal group (not clade), all animals except vertebrates, ~95% of animal species
+Symmetry: none (sponges) -> radial (cnidaria, adult echinoderms 5-fold) -> bilateral (Bilateria, head + tail, left + right)
+Germ layers: diploblastic (ectoderm + endoderm, cnidaria) <> triploblastic (+ mesoderm, Bilateria)
+Body cavity: acoelomate (flatworms), pseudocoelom (nematodes), coelom lined by mesoderm (annelids, molluscs, arthropods, chordates)
+Protostomia <> Deuterostomia: see life
+Cambrian explosion: most phyla appear ~539-515 Ma (Burgess Shale, Chengjiang), see life
+Parasitic worms, ticks, lice, fleas, mosquitoes: see parasites
+Venoms (cone snail, box jellyfish, scorpion, spider): see toxins
+
+#Basal animals
+Porifera [Sponges]: aquatic, sessile adults, no tissues or organs, water pumped through pores by collar cells (choanocytes), filter feeders, ~9k species
+- Demospongiae: ~80% of sponges, spongin fibers (bath sponge Spongia)
+- Hexactinellida [Glass sponges]: silica spicules, deep sea (Euplectella [Venus' flower basket])
+- Calcarea: calcium carbonate spicules
+Ctenophora [Comb jellies]: marine, 8 rows of ciliary combs, sticky cells (colloblasts) not stinging cells, iridescent, Mnemiopsis invasive (Black Sea)
+Placozoa: tiny flat disc, simplest animal body, few cell types (Trichoplax)
+=Cnidaria: mostly marine, radial, 2 tissue layers + jelly (mesoglea), one opening (mouth = anus), stinging cells (cnidocyte -> nematocyst), ~11k species
+Life cycle: polyp (sessile, asexual budding) <> medusa (free swimming, sexual) -> planula larva -> polyp
+Anthozoa: polyp only, no medusa, marine, sessile, often colonial, predatory
+- Hexacorallia: 6-fold symmetry; stony corals (Scleractinia, calcium carbonate reefs, zooxanthellae symbionts, bleaching when expelled), sea anemones (Actiniaria)
+- Octocorallia: 8-fold symmetry, 8 feathery tentacles, soft corals, sea fans, sea pens
+- Ceriantharia [Tube anemones]: live in tube in sediment
+Medusozoa: medusa stage (umbrella-shaped body with stinging tentacles)
+- Hydrozoa: mostly colonial polyps; Hydra (freshwater, regeneration), Physalia [Portuguese man o' war] (siphonophore colony, gas float), Turritopsis (medusa -> polyp)
+- Scyphozoa [True jellyfish]: medusa dominant; Aurelia [Moon jelly], Cyanea [Lion's mane] (largest, tentacles ~30 m)
+- Cubozoa [Box jellyfish]: cube-shaped bell, 24 eyes, venomous (Chironex), see toxins
+- Staurozoa [Stalked jellyfish]: attached to substrate
+Endocnidozoa: reduced parasitic cnidarians
+- Myxozoa: microscopic parasites of fish + annelids, few cells, polar capsules ≈ nematocysts
+- Polypodiozoa: parasite of sturgeon eggs (Polypodium)
+
+#Lophotrochozoa: ciliated feeding tentacles (lophophore) or trochophore larva
+Platyhelminthes [Flatworms]: acoelomate, no anus, no blood or lungs (flat -> diffusion), mostly hermaphrodite
+- Turbellaria: free-living, planarians (regeneration from fragments)
+- Trematoda [Flukes]: parasitic, see parasites
+- Cestoda [Tapeworms]: parasitic, no gut, see parasites
+Rotifera [Rotifers]: microscopic, wheel organ of cilia, freshwater; bdelloids asexual for ~tens of millions of years
+Bryozoa [Moss animals]: colonial, lophophore, encrusting, marine + freshwater
+Brachiopoda [Lamp shells]: two shells (dorsal + ventral, not left + right), lophophore, not molluscs, abundant in Paleozoic, Lingula living fossil
+=Annelida [Segmented worms]: coelom, closed circulation, bristles (chaetae), ~22k species
+Polychaeta [Bristle worms]: mostly marine, paired lateral outgrowths (parapodia) with chaetae (ragworm Nereis, fan + tube worms)
+- Riftia [Giant tube worm]: hydrothermal vents, no gut, trophosome with chemosynthetic bacteria, see animal-body
+Clitellata: clitellum (saddle -> cocoon), hermaphrodite
+- Oligochaeta [Earthworms]: few chaetae, soil aeration + humus (Lumbricus; Darwin [1881])
+- Hirudinea [Leeches]: sucker at both ends, many blood feeders, others predators, see parasites
+=Mollusca: soft body, mantle (secretes shell), muscular foot, radula (rasping tongue), open circulation (except cephalopods), ~85k living species
+Polyplacophora [Chitons]: 8 shell plates, graze rocks
+Gastropoda: snails (shell) + slugs (no shell), torsion (body twisted 180° in larva), asymmetric, ~80% of molluscs
+- land snails: lung (Helix [Roman snail], escargot)
+- Nudibranchia [Sea slugs]: colorful, some store stolen nematocysts from prey
+- Conus [Cone snails]: harpoon tooth, venomous, see toxins
+- marine snails: limpets, abalone (Haliotis), whelks, cowries (shell money)
+Bivalvia: two lateral shells (left + right), hinge + adductor muscles, no head, no radula, filter feeding with gills
+- Mytilus [Mussels]: byssus threads (adhesion)
+- Ostreidae [Oysters]: food; gem pearls mostly from pearl oysters (Pinctada) + freshwater mussels, nacre around irritant
+- Pectinidae [Scallops]: swim by clapping shells, row of eyes
+- Tridacna [Giant clam]: algae symbionts, ~200 kg
+- Teredo [Shipworm]: bores wood, ships + piers
+- freshwater mussels: larvae (glochidia) parasitic on fish gills
+- Arctica [Ocean quahog]: ~500 years, longest-lived animal individual ?
+Scaphopoda [Tusk shells]: tubular open-ended shell
+Cephalopoda: marine, arms + siphon (jet), beak, closed circulation, 3 hearts, blue blood (hemocyanin), largest invertebrate brain, color change, ink, coleoids die after breeding
+- Nautiloidea: external chambered shell, buoyancy by gas; Nautilus living fossil
+- Ammonoidea [Ammonites]: extinct (Devonian-Cretaceous), coiled chambered shell, index fossils
+- Coleoidea: shell internal or lost; belemnites extinct (Jurassic-Cretaceous)
+-- Octopoda [Octopuses]: 8 arms, no shell, problem solving, camouflage; Hapalochlaena [Blue-ringed octopus] venomous, see toxins
+-- Teuthida [Squids]: 8 arms + 2 tentacles, internal pen (gladius); Architeuthis [Giant squid] ~12 m, colossal squid largest eyes
+-- Sepiida [Cuttlefish]: cuttlebone (buoyancy), W-shaped pupil, fast skin patterns
+
+#Ecdysozoa: molting cuticle (ecdysis)
+Nematoda [Roundworms]: unsegmented, pseudocoelom, everywhere (soil, sea, hosts), Caenorhabditis elegans model organism (959 somatic cells), see parasites
+Nematomorpha [Horsehair worms]: larvae parasitoids of insects, drive host into water
+Priapulida [Penis worms]: marine burrowers, common in Cambrian
+Onychophora [Velvet worms]: segmented, stubby legs, 1 pair antennae, slime jets to catch prey, tropics + southern hemisphere, close to arthropods
+Tardigrada [Water bears]: <1 mm, 8 stubby clawed legs, cryptobiosis (tun) survives desiccation, freezing, radiation, vacuum
+=Arthropoda: segmented, jointed legs, chitin exoskeleton, molting, open circulation (hemolymph), compound eyes, ~1.3M described species (~80% of animals)
+Trilobita: extinct (Cambrian-Permian), marine, body in 3 lobes, calcite eyes, index fossils
+Eurypterida [Sea scorpions]: extinct (Ordovician-Permian), predators, up to ~2.5 m (Jaekelopterus)
+Chelicerata: chelicerae + pedipalps, no antennae, body = cephalothorax (prosoma) + abdomen (opisthosoma)
+Myriapoda: many legs, 1 pair antennae, tracheae, land
+Crustacea: 2 pairs antennae, forked (biramous) legs, gills, nauplius larva, mostly aquatic
+Hexapoda: 6 legs, 1 pair antennae; Insecta + springtails (Collembola) + 2 tiny soil orders, see #Insects
+- Pancrustacea: insects = land-adapted crustaceans
+
+#Chelicerata
+Xiphosura [Horseshoe crabs]: 10 legs, semicircular cephalothorax, long tail spine (telson), blue blood for endotoxin test (LAL), living fossil (Limulus)
+Pycnogonida [Sea spiders]: 8 long legs, tiny body, gut extends into legs
+=Arachnida: 8 legs, mostly predators, external digestion, book lungs or tracheae, ~110k species
+Scorpiones: grasping pincers (pedipalps), venomous tail stinger, glow under UV, live birth, young carried on back
+Pseudoscorpiones: tiny, pincer-like pedipalps, no tail
+Opiliones [Harvestmen]: long legs, body in one piece, no venom or silk glands
+Solifugae [Camel spiders]: huge chelicerae, fast, deserts, no venom
+Acariformes [Mites]: tiny, soil + plants + skin (dust mites -> allergy, Demodex)
+Parasitiformes [Ticks + some mites]: ticks blood feeders + disease vectors, Varroa bee mite, see parasites
+=Araneae [Spiders]: silk from spinnerets, venom fangs (chelicerae), most 8 eyes, ~50k species, see toxins
+Mygalomorphae: fangs parallel (strike down), large, long-lived (females 20+ years); tarantulas, trapdoor spiders, funnel-webs (Atrax, Australia)
+Araneomorphae: fangs crossing (pinch), ~90% of spiders; families web builders -> hunters
+- Araneidae [Orb-weavers]: flat wheel webs (Araneus, Argiope)
+- Linyphiidae [Sheet weavers]: small, sheet webs, balloon on silk
+- Theridiidae [Tangle-web spiders]: irregular webs; Latrodectus [Black widow] (venomous, red hourglass)
+- Pholcidae [Cellar spiders]: long thin legs, nonsticky web, in houses
+- Agelenidae [Funnel weavers]: fast runners, sheet + funnel web; Eratigena (Europe, large, in houses), Agelena (Europe), Agelenopsis (North America)
+--
+- Lycosidae [Wolf spiders]: hunt on ground, no webs, females carry egg sac + young
+- Salticidae [Jumping spiders]: short legs, 2 large frontal eyes, sharp vision, jump on prey
+- Oxyopidae [Lynx spiders]: spines on legs, ambush hunters
+- Thomisidae [Crab spiders]: two front leg pairs robust + larger, ambush on flowers, no webs, some change color
+- Sparassidae [Huntsman spiders]: big, flat, hairy, no webs
+- Gnaphosidae [Ground spiders]: hunt at night, no webs
+- Zodariidae [Ant spiders]: mimic and hunt ants
+- Sicariidae: Loxosceles [Recluse spiders], venomous, see toxins
+
+#Myriapoda + Crustacea
+Chilopoda [Centipedes]: 1 pair legs per segment, first pair -> venom claws, nocturnal predators, venomous (Scolopendra)
+Diplopoda [Millipedes]: 2 pairs legs per segment (fused double segments), slow, detritivores, curl up, defensive chemicals (cyanide, quinones)
+=Crustacea: ~70k species
+Branchiopoda: small, mostly freshwater, leaf-like gill legs
+- Cladocera [Water fleas]: Daphnia, plankton, parthenogenesis
+- Notostraca [Tadpole shrimps]: Triops, shield carapace, eggs survive drought, living fossil
+- Anostraca [Fairy shrimps]: Artemia [Brine shrimp], salt lakes, fish food
+Copepoda: tiny, one eye, among most numerous animals, base of marine food web
+Cirripedia [Barnacles]: sessile adults cemented head-down, hard plates, filter feeding with legs (cirri); Sacculina parasite of crabs
+Malacostraca: ~20 segments (head 5 + thorax 8 + abdomen 6-7), ~40k species
+- Stomatopoda [Mantis shrimps]: raptorial club strike (fastest punch, cavitation), many photoreceptor types, see animal-body
+- Euphausiacea [Krill]: small marine, swarms, daily vertical migration, whale food (Euphausia superba, Antarctic)
+- Amphipoda: sideways flattened (beach hoppers)
+- Isopoda: flat, 7 pairs of legs, marine + land
+-- Oniscidea [Woodlice / Pillbugs]: terrestrial, need moisture, some roll into ball (Armadillidium)
+-- Bathynomus [Giant isopod]: up to ~50 cm, deep sea scavenger, ≈ pillbug
+=Decapoda: carapace over cephalothorax, 3 pairs maxillipeds + 5 pairs walking legs (pereiopods); abdomen with 5 pairs swimmerets (pleopods) + tail fan
+Dendrobranchiata [Prawns]: branching gills, straight body, long antennae, 3 pairs of legs with pincers, release eggs freely
+Pleocyemata: females carry eggs on swimmerets
+- Caridea [Shrimps]: curved body, long antennae, 2 pairs of legs with pincers; pistol shrimp (snapping claw)
+- Astacidea [Lobsters + crayfish]: long antennae, 3 pairs of legs with pincers (1st pair large); Homarus, Astacus
+- Achelata [Spiny lobsters]: no claws, long spiny antennae
+- Anomura: hermit crabs (soft abdomen in snail shell), king crabs, Birgus [Coconut crab] (largest land arthropod)
+- Brachyura [Crabs]: short antennae, abdomen folded under, large 1st pincers, walk sideways; fiddler crab (one giant claw), Japanese spider crab (span ~3.7 m)
+- carcinization: crab-like body evolved several times (Brachyura + Anomura)
+
+#Insects
+Insecta: head + thorax + abdomen, 6 legs, 1 pair antennae, 2 compound eyes + 3 ocelli, mostly 2 pairs wings, tracheae, ~1M described (~5.5M estimated)
+Metamorphosis: none (silverfish) -> incomplete (hemimetabolous, egg -> nymph -> adult) -> complete (holometabolous, egg -> larva -> pupa -> adult), see development
+Social insects (ants, bees, wasps, termites), mimicry: see ethology
+Collembola [Springtails]: non-insect hexapods, jump with tail fork (furcula), soil, among most abundant land animals
+=Apterygota: primitively wingless, no metamorphosis
+Archaeognatha [Jumping bristletails]: 3 caudal filaments (middle longest), large eyes, jump
+Zygentoma [Silverfish]: 3 caudal filaments (2 cerci + epiproct), no ocelli, scales, in houses (Lepisma)
+=Palaeoptera: wings cannot fold over back, aquatic nymphs
+Ephemeroptera [Mayflies]: nymphs live 1-3 years, adults hours-days without functional mouthparts, 2-3 tails, only insects molting after wings (subimago)
+Odonata: predators, 2 pairs of independent wings, large eyes, nymph with extendable lower lip (mask)
+- Anisoptera [Dragonflies]: hold wings apart, eyes touch, strong fliers
+- Zygoptera [Damselflies]: fold wings over body, slender, eyes apart; Calopterygidae (metallic blue/green)
+- Meganeura [Griffinfly]: extinct (Carboniferous), stem relative of Odonata, ~70 cm wingspan (high oxygen)
+=Polyneoptera: hemimetabolous, chewing mouthparts, cerci
+Plecoptera [Stoneflies]: long antennae + cerci, aquatic nymphs sensitive to pollution (water quality indicator)
+Dermaptera [Earwigs]: pincer-like cerci, maternal care of eggs
+Zoraptera [Angel insects]: small, short cerci, beaded antennae
+Orthoptera: elongated hind legs for jumping, sound by stridulation
+- Ensifera: long antennae, nocturnal, chirp with wings, ears on front legs; Tettigoniidae [Katydids] (green, long wings), Gryllidae [Crickets] (brown)
+- Caelifera: short antennae, diurnal, chirp leg on wing, ears on abdomen; Acrididae [Grasshoppers] (locusts = swarming phase), Tetrigidae [Groundhoppers] (long pronotum)
+Phasmatodea [Stick + leaf insects]: camouflage, herbivores, parthenogenesis common
+Mantodea [Mantises]: grasping forelegs, ambush predators, mobile triangular head, sexual cannibalism
+Blattodea: cockroaches + termites
+- cockroaches: flat, fast, omnivores (Periplaneta, Blattella pests)
+- termites: eusocial cockroaches, king + queen, workers of both sexes, digest wood with gut microbes, ventilated mounds (Macrotermes)
+=Paraneoptera: no cerci, mostly sucking mouthparts
+Psocodea: booklice + lice (Phthiraptera, wingless, parasitic), see parasites
+Thysanoptera [Thrips]: tiny, fringed wings, plant pests
+Hemiptera [True bugs]: piercing-sucking beak (rostrum), ~80k species
+- Sternorrhyncha: aphids, whiteflies, scale insects (cochineal -> red dye carmine)
+-- Aphididae [Aphids]: suck sap, honeydew (sugary excrement, farmed by ants), pair of cornicles (defensive secretion), parthenogenesis + live birth
+- Auchenorrhyncha: cicadas (loudest insects, Magicicada 13/17-year cycles), leafhoppers, spittlebugs
+- Coleorrhyncha [Moss bugs]: small, southern hemisphere
+- Heteroptera: forewings half leathery (hemelytra)
+-- Cimicidae [Bedbugs]: blood feeders, see parasites
+-- Reduviidae [Assassin bugs]: ambush predators, curved proboscis; Triatominae [Kissing bugs] (Chagas vectors), see parasites
+-- Pentatomidae [Shield / stink bugs]: mostly herbivore, triangular scutellum, pungent defensive spray
+-- Scutelleridae [Jewel bugs]: metallic, scutellum covers abdomen, pungent spray
+-- Gerridae [Water striders]: walk on water by hydrophobic hairs, mostly freshwater
+=Holometabola / Endopterygota: complete metamorphosis, ~85% of insect species
+Neuropterida: net-winged, predatory larvae
+- Raphidioptera [Snakeflies]: long neck-like prothorax, mobile head
+- Megaloptera [Alderflies + dobsonflies]: aquatic larvae, huge mandibles in male dobsonflies
+- Neuroptera [Lacewings]: net-veined wings, larvae eat aphids; antlions (pit traps in sand)
+Coleopterida: beetles + relatives
+- Coleoptera [Beetles]: see #Coleoptera
+- Strepsiptera [Twisted-wing parasites]: endoparasites of insects, females never leave host
+Hymenoptera: see #Hymenoptera
+Panorpida / Mecopterida: flies, fleas, moths + relatives
+- Mecoptera [Scorpionflies]: male genitals curled like scorpion tail
+- Siphonaptera [Fleas]: wingless, flat sideways, jump (resilin), parasitic, see parasites
+- Diptera [Flies]: one pair of wings, hind wings -> halteres (balance), ~150k species
+-- Culicidae [Mosquitoes]: females suck blood, disease vectors (Anopheles, Aedes), see parasites
+-- Drosophila [Fruit fly]: genetics model organism
+-- other flies: Musca [House fly], Glossina [Tsetse fly] (vector), Syrphidae [Hoverflies] (wasp mimics)
+- Trichoptera [Caddisflies]: aquatic larvae build cases from silk + stones or plant bits, hairy moth-like wings
+- Lepidoptera [Butterflies + moths]: scaled wings, coiled proboscis, caterpillar larvae with silk glands, ~160k species
+-- butterflies <> moths: diurnal, club-tipped antennae <> mostly nocturnal, feathery or thin antennae
+-- Bombyx [Silkworm]: domesticated, silk cocoon, China
+-- Danaus [Monarch]: migration North America -> Mexico, toxic from milkweed
+-- Papilionidae [Swallowtails]: tailed hindwings, larvae with osmeterium, see animal-body
+-- Sphingidae [Hawk moths]: hover, long proboscis (Darwin's predicted orchid moth)
+-- Saturniidae: giant silk moths (Attacus [Atlas moth])
+
+#Coleoptera
+Coleoptera [Beetles]: forewings hardened into elytra, chewing mouthparts, complete metamorphosis, ~400k species (~25% of animals)
+=Archostemata: few, primitive, wood-boring larvae
+=Myxophaga: tiny, aquatic, algae feeders
+=Adephaga: mostly predators
+Carabidae [Ground beetles]: mostly carnivorous, most have ridged elytra, nocturnal runners
+- Brachinus [Bombardier beetle]: explosive hot (~100 °C) quinone spray from abdomen
+Dytiscidae [Diving beetles]: aquatic predators, air store under elytra
+=Polyphaga: ~90% of beetles, series basal -> derived
+Bostrichiformia: Dermestidae (skin beetles, museum + pantry pests, clean skeletons), Anobiidae (woodworm, deathwatch beetle)
+Staphyliniformia: decomposers
+- Staphylinidae [Rove beetles]: short elytra, exposed abdomen, one of largest families
+- Silphidae [Carrion beetles]: feed on carrion + fly larvae (Necrophila)
+-- Nicrophorus [Burying beetle]: bury small carcasses, biparental care of larvae
+Elateriformia: soft or elongated, many luminous or wood-boring
+- Buprestidae [Jewel beetles]: metallic, wood-boring larvae (emerald ash borer pest)
+- Elateridae [Click beetles]: jump by clicking thorax hinge, larvae = wireworms
+- Lampyridae [Fireflies]: bioluminescence (luciferin + luciferase), species-specific flash codes for mating
+- Cantharidae [Soldier beetles]: soft elytra, red + black, on flowers
+Scarabaeiformia: lamellate (fan) antennae
+- Scarabaeidae [Scarab beetles]: ~30k species, dung beetles + chafers
+-- Scarabaeus [Sacred scarab]: rolls dung balls, orients by Milky Way, Egyptian symbol (Khepri)
+-- Chrysina [Jewel scarab]: metallic gold/silver, Latin America
+-- Dynastes [Hercules beetle]: Latin America, males with huge horns
+-- Trypoxylus [Japanese rhinoceros beetle]: Asia, horned males, beetle fights (formerly Allomyrina)
+-- Melolontha [Cockchafer]: Europe, larvae (white grubs) eat roots
+-- Cetonia [Rose chafer], Protaetia, Neorrhina [Punctate flower chafer]: metallic chafers, flower visitors, fly with elytra closed
+-- Trichius [Bee beetle]: hairy, yellow-black bands, bee mimic
+-- Popillia [Japanese beetle]: invasive pest (North America, Europe)
+- Geotrupidae [Earth-boring beetles]: Geotrupes (dor beetle), blue-black, bury dung in tunnels
+- Lucanidae [Stag beetles]: males with antler-like mandibles for fights (Lucanus cervus, Europe's largest beetle)
+- Glaphyridae [Bumble bee scarabs]: hairy bee mimics
+- Passalidae [Bess beetles]: subsocial in rotting logs, adults feed larvae, squeak (stridulation)
+Cucujiformia: largest series, mostly plant feeders
+- Cleridae [Checkered beetles]: hairy, hunt bark beetles; Trichodes (red-blue banded, larvae in bee nests)
+- Coccinellidae [Ladybugs]: dome-shaped, warning colors, reflex bleeding, eat aphids (Coccinella; Harmonia [Asian lady beetle] invasive)
+- Endomychidae [Handsome fungus beetles]: fungus feeders; Eumorphus (SE Asia, black with yellow spots), Endomychus (red-black, Europe)
+- Tenebrionidae [Darkling beetles]: Tenebrio [Mealworm]; Namib beetles collect fog water on back
+- Meloidae [Blister beetles]: cantharidin (blistering toxin, Spanish fly), larvae parasitize bee nests
+-- Meloe [Oil beetle]: short elytra, flightless, oily toxic drops
+-- Horia: larvae in carpenter bee nests
+-- Tegrodera [Iron cross blister beetle]: black cross on yellow, SW North America
+- Cerambycidae [Longhorn beetles]: very long antennae, wood-boring larvae
+-- Rosalia [Rosalia longicorn]: blue-gray with black spots, old beech forests, Europe
+-- Titanus [Titan beetle]: ~17 cm, Amazon
+- Chrysomelidae [Leaf beetles]: often colorful
+-- Leptinotarsa [Colorado potato beetle]: yellow with black stripes, potato pest
+-- Calligrapha: patterned elytra, on trees, North America
+- Curculionoidea [Weevils]: elongated snout (rostrum), elbowed antennae, ~60k species
+-- Scolytinae [Bark beetles]: galleries under bark, spruce die-off (Ips typographus)
+
+#Hymenoptera
+Hymenoptera: 2 pairs of membranous wings hooked together, haplodiploidy (males from unfertilized eggs), ~150k species
+=Symphyta [Sawflies]: no narrow waist, saw-like ovipositor, caterpillar-like herbivore larvae
+=Apocrita: narrow waist, most species parasitoid
+Parasitica: parasitoid wasps (ichneumons, braconids), lay eggs into host larvae
+Aculeata: ovipositor modified into stinger (only females sting)
+- Chrysididae [Cuckoo wasps]: metallic colors, lay eggs in host nests
+- Scoliidae: black with yellow marks, lay eggs in scarab beetle larvae
+- Pompilidae [Spider wasps]: long spiny legs, solitary, lay eggs in paralyzed spiders (Pepsis [Tarantula hawk])
+- Vespidae: wings folded lengthwise, paper nests (chewed wood)
+-- Vespa [Hornet]: northern hemisphere, large, tree nests; Vespa velutina [Asian hornet] invasive in Europe
+-- Vespula [Yellowjacket]: wasps, northern hemisphere, black and yellow, ground + attic nests
+-- Polistes [Paper wasps]: open comb without envelope
+- Sphecidae [Thread-waisted wasps]: black, solitary predators, stock nest with paralyzed prey
+- Apidae: largest bee family, pollinators, branched hairs; corbiculate bees with pollen basket (Apis, Bombus, Melipona, Euglossa), see animal-body
+-- Apis [Honeybee]: eusocial (queen + workers + drones), hexagonal wax cells, honey (dark forest honey from honeydew), waggle dance, see ethology
+-- Bombus [Bumblebee]: America + Eurasia, plump + furry, ground nests, cold-tolerant (shiver warm-up)
+-- Melipona: stingless bees, Latin America, eusocial
+-- Austroplebeia: stingless bees, Australia, eusocial
+-- Euglossa [Orchid bees]: blue-green metallic, solitary, males collect orchid scents
+-- Xylocopa [Carpenter bees]: large black, solitary, nest in wood, nectar robbers
+- Formicidae [Ants]: eusocial, elbowed antennae, wingless sterile female workers, winged queens + males (nuptial flight), ~14k species
+-- Mycocepurus: Latin America, fungus growing, clonal reproduction (M. smithii, no males)
+-- Ooceraea [Clonal raider ant]: Asia, invasive, clonal (no queens), raids brood of other ants (myrmecophagous)
+-- Messor [Harvester ants]: store seeds; M. ibericus (Iberia) queens produce males of another species (M. structor), xenoparity [2025]
+-- Atta + Acromyrmex [Leafcutter ants]: cut leaves to farm fungus, Latin America
+-- Eciton [Army ants]: nomadic raids, living nests (bivouac) of worker bodies, Latin America
+-- Oecophylla [Weaver ants]: nests of leaves sewn with larval silk, Africa + Asia + Australia
+-- Formica [Wood ants]: mound nests, spray formic acid, Europe
+-- Solenopsis [Fire ants]: painful sting, invasive (S. invicta)
+-- Paraponera [Bullet ant]: most painful insect sting, Latin America
+
+#Deuterostome invertebrates
+=Echinodermata: marine only, pentaradial adults (bilateral larvae), water vascular system + tube feet, calcite plates, no brain, regeneration, ~7k species
+Crinoidea [Sea lilies + feather stars]: stalked or free, filter feeding arms, abundant in Paleozoic
+Asteroidea [Starfish]: 5+ arms, evert stomach onto prey; crown-of-thorns (coral reef pest)
+Ophiuroidea [Brittle stars]: thin flexible arms, central disc
+Echinoidea [Sea urchins + sand dollars]: spines, jaw apparatus (Aristotle's lantern), roe eaten
+Holothuroidea [Sea cucumbers]: elongated, soft, eject guts in defense (regrow), dried as food (trepang)
+=Hemichordata: gill slits, sister group of echinoderms, chordate relatives
+Enteropneusta [Acorn worms]: burrowing, proboscis + collar + trunk
+Pterobranchia: tiny colonial; graptolites extinct (Cambrian-Carboniferous), index fossils of Ordovician-Silurian
+Chordata: tunicates, lancelets, vertebrates, see vertebrates

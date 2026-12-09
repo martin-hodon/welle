@@ -1,0 +1,58 @@
+# welle/languages/polski words still not in apps/deutsch/pl after the 2026-10-19 sync (languages-app-sync.md)
+# by kind; line: source:line  slovak, foreign  [app note]
+
+=idioms + phrases (no app type yet) (2)
+polski/__polish-words:172  kde bolo tam bolo, ongiś
+polski/__polish-words:294  nanuk, lody na patyku
+
+=proper names (10)
+polski/__polish-words:38  Popoluška, Kopciuszek
+polski/culture/cities:1  Mníchov, Monachium
+polski/culture/cities:2  Viedeň, Wiedeń
+polski/culture/cities:4  Paríž, Paryż
+polski/culture/cities:6  Madrid, Madryt
+polski/culture/cities:7  Rím, Rzym
+polski/culture/cities:8  Miláno, Mediolan
+polski/culture/cities:10  Istanbul, Stambuł
+polski/culture/cities:11  Káhira, Kair
+polski/culture/cities:13  New York, Nowy Jork
+
+=spelling variant of an app word (no action; a few welle typos) (2)
+polski/__polish-words:598  tréner, treser  [trener = tréner]
+polski/__polish-words:706  oblečenie, ubrania  [ubranie = oblečenie]
+
+=app has only a more specific word (1)
+polski/__polish-words:194  scvrknúť sa, kurczyć  [kurczyć się = zmenšiť sa]
+
+=concept exists, word left out (rejected as wrong/rare, or notation differs) (23)
+polski/__polish-words:281  napokon, zresztą
+polski/abstract/shape:8  tyč, стержень
+polski/abstract/shape:13  plachta, лист
+polski/abstract/shape:14  doska, доска
+polski/abstract/shape:15  sieť, сеть
+polski/abstract/shape:18  štvorec, квадрат
+polski/abstract/shape:19  obdĺžnik, прямоугольник
+polski/abstract/shape:25  roh, e Ecke/n
+polski/abstract/shape:26  strana, e Seite/n
+polski/abstract/shape:28  hrana, e Kante/n
+polski/abstract/shape:29  okraj, r Saum/ä-e
+polski/abstract/shape:31  diera, s Loch/ö-er
+polski/abstract/shape:33  šikmý, schräg + schief
+polski/abstract/shape:34  strmý, steil + schroff
+polski/abstract/shape:37  lichobežník, s Trapez/e
+polski/abstract/shape:38  kosoštvorec, r Rhombus/Rhomben
+polski/abstract/shape:41  kocka, r Würfel
+polski/abstract/shape:42  kužeľ, r Kegel
+polski/abstract/shape:43  kváder, r Quader
+polski/abstract/shape:44  ihlan, e Pyramide/n
+polski/abstract/shape:45  valec, r Zylinder
+polski/abstract/shape:47  okrúhly, rund
+polski/abstract/shape:48  hranatý, eckig
+
+=left out (rejected, idiom-like, or notation differs) (6)
+polski/__polish-words:312  modrá, błękit
+polski/__polish-words:364  rozohnať, rozpędzić
+polski/__polish-words:380  v problémoch, w opałach
+polski/__polish-words:546  pátrať, myszkować
+polski/__polish-words:551  zakrádať sa, grasować
+polski/abstract/shape:27  špička, e Spitze/n

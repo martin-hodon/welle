@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Road signs of Europe</title>
+<style>
+/* (welle's colours: css/base.css) */
+:root { --bg: #f6f5f1; --card: #ffffff; --ink: #1f2328; --mute: #6b6f76; --line: #e3e0d8; --soft: #f0eee8; --accent: #c2410c; --tile: #e9e7e1; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #16171a; --card: #1e2024; --ink: #e7e5e0; --mute: #9a9ca3; --line: #2f3238; --soft: #25272c; --tile: #2a2c31; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+a { color: var(--accent); }
+button, select, textarea { font: inherit; color: inherit; }
+.top { position: sticky; top: 0; z-index: 20; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; padding: 10px 18px;
+  background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.brand { font: 700 20px/1 Georgia, "Iowan Old Style", serif; letter-spacing: .5px; color: var(--accent); text-decoration: none; }
+h1 { font: 600 17px/1.2 system-ui, sans-serif; margin: 0; }
+.top label { display: flex; align-items: center; gap: 6px; font-size: 14px; color: var(--mute); }
+select { padding: 5px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
+.top .right { margin-left: auto; display: flex; gap: 12px; align-items: center; }
+main { max-width: 1240px; margin: 0 auto; padding: 8px 18px 60px; }
+.note { color: var(--mute); font-size: 14px; max-width: 80ch; }
+.cnote { margin: 10px 0 0; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--card); border-radius: 0 8px 8px 0; font-size: 14px; }
+.cnote:empty { display: none; }
+h2 { font: 600 18px/1.3 system-ui, sans-serif; margin: 28px 0 10px; display: flex; gap: 10px; align-items: baseline; }
+h2 .dim { font-weight: 400; font-size: 14px; color: var(--mute); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(108px, 1fr)); gap: 8px; }
+.tile { position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 10px 6px 8px; border: 1px solid var(--line);
+  border-radius: 10px; background: var(--card); cursor: pointer; text-align: center; min-width: 0; }
+.tile:hover { border-color: var(--accent); }
+.tile.on { outline: 2px solid var(--accent); }
+.tile .pic { height: 74px; display: flex; align-items: center; justify-content: center; }
+.tile .pic svg { max-width: 96px; max-height: 74px; width: auto; }
+.tile .code { font: 600 11px/1 ui-monospace, monospace; color: var(--mute); }
+.tile .name { font-size: 12px; line-height: 1.25; overflow-wrap: anywhere; }
+.tile .badge { position: absolute; top: 5px; right: 6px; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); }
+.tile .badge.own { background: none; border: 2px solid var(--accent); }
+.tile.err { border-color: #d33; }
+.legend { display: flex; gap: 14px; align-items: center; font-size: 13px; color: var(--mute); flex-wrap: wrap; }
+.legend i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); vertical-align: middle; margin-right: 4px; }
+.legend i.own { background: none; border: 2px solid var(--accent); }
+/* ---- one sign: big, its definition, the countries side by side ---- */
+#one { margin-top: 14px; padding: 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); display: none; }
+#one.on { display: block; }
+.one-head { display: flex; gap: 18px; flex-wrap: wrap; align-items: flex-start; }
+.one-big svg { width: 180px; height: auto; max-height: 220px; }
+.one-head h3 { margin: 0 0 4px; font-size: 18px; }
+.sizes { display: flex; gap: 14px; align-items: flex-end; margin-top: 8px; }
+pre.def { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--soft); padding: 8px 10px; border-radius: 8px; font-size: 12.5px; margin: 8px 0; max-width: 80ch; }
+.compare { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; margin-top: 12px; }
+.compare .tile { padding: 8px 4px 6px; }
+.compare .tile .pic { height: 64px; }
+.compare .tile .pic svg { max-height: 64px; max-width: 84px; }
+.compare .same { opacity: .55; }
+.btns { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 6px; }
+.btns button { padding: 4px 10px; border: 1px solid var(--line); border-radius: 7px; background: var(--soft); cursor: pointer; }
+/* ---- the editor ---- */
+#editor { margin-top: 30px; padding: 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+#ed { width: 100%; min-height: 90px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); font: 13px/1.45 ui-monospace, monospace; }
+.ed-out { display: flex; gap: 18px; align-items: flex-end; flex-wrap: wrap; margin-top: 10px; min-height: 60px; }
+#ed-err { color: #d33; font-size: 13px; min-height: 1.2em; }
+#errors { color: #d33; font-size: 13px; }
+.doc { margin-top: 30px; }
+.doc table { border-collapse: collapse; font-size: 13.5px; width: 100%; }
+.doc td { border-top: 1px solid var(--line); padding: 5px 8px; vertical-align: top; }
+.doc td:first-child { white-space: nowrap; font-family: ui-monospace, monospace; font-size: 12.5px; }
+.doc .wrap { overflow-x: auto; }
+code { font-size: 12.5px; background: var(--soft); padding: 1px 4px; border-radius: 4px; }
+@media (max-width: 640px) {
+  .top { padding: 8px 12px; } main { padding: 6px 12px 40px; }
+  .grid { grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 6px; }
+  .tile .pic { height: 58px; } .tile .pic svg { max-height: 58px; max-width: 74px; }
+  .tile .name { font-size: 11px; }
+  .one-big svg { width: 130px; }
+  .doc td:first-child { white-space: normal; }
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html" title="Back to the notes">welle</a>
+  <h1>Road signs of Europe</h1>
+  <label>As in <select id="cc"><option value="">Europe (Vienna Convention)</option></select></label>
+  <div class="right legend"><span><i></i>differs</span><span><i class="own"></i>its own sign</span></div>
+</header>
+<main>
+  <p class="note">The signs a driver meets in Europe, in the groups of the 1968 Vienna Convention on Road Signs and Signals, each
+  written as one line of text in a small language (below) and drawn from it. Choose a country to see its versions: the
+  signs it draws otherwise are marked. Click a sign to see it large, its definition and every country's version side by side.</p>
+  <div id="cnote" class="cnote"></div>
+  <div id="errors"></div>
+  <section id="one" aria-live="polite"></section>
+  <div id="gallery"></div>
+  <section id="editor">
+    <h2 style="margin-top:0">Write a sign</h2>
+    <textarea id="ed" spellcheck="false" aria-label="A sign's definition">[prohibit] + text "80" size 0.5 bold</textarea>
+    <div id="ed-err"></div>
+    <div class="ed-out" id="ed-out"></div>
+  </section>
+  <section class="doc">
+    <h2>The language</h2>
+    <p class="note">A sign is a <b>blank</b> in square brackets and what is drawn on it, each after a <code>+</code>. Places are fractions of the
+    blank's <b>content box</b>: across and down a square one (the triangle's lower middle, a disc's middle), across up to its
+    width : height on a wide one. A <b>part</b> (a pictogram: <code>@car</code>) is written the same way without a blank, in its own
+    1 × 1 box, and is placed with <code>at</code>, <code>size</code>, <code>rot</code> and <code>flip</code>. Colours name a shade
+    (<code>red</code>, <code>blue</code>, <code>#c00</code>), the blank's own (<code>field</code>) or a <b>role</b> (<code>$warn</code>,
+    <code>$motorway</code>) which each country sets.</p>
+    <div class="wrap"><table>
+      <tr><td>[triangle white red]</td><td>a blank: its shape, field, border (and rim) colours; <code>bw 9</code> its border's width, <code>r 6</code> its corners. Shapes: triangle, yield, circle, disc, octagon, square, rect 2:3 (height : width), diamond, pointer (a direction plate's arrow end; <code>flip</code> to the left), shield (a route number's), none.</td></tr>
+      <tr><td>[warning]</td><td>a blank by what it is for — warning, yield, stop, prohibit, mandatory, priority, info, plate, noentry, nostop — which a country may draw otherwise (Ireland: a yellow diamond).</td></tr>
+      <tr><td>poly x,y x,y …</td><td>a shape filled (<code>/</code> starts a hole or another piece); <code>smooth</code> a curve through the points, <code>x,y!</code> a corner in it; <code>mirror</code> its mirror image too (give one half).</td></tr>
+      <tr><td>line x,y x,y … w s</td><td>a line <code>s</code> wide with round ends (<code>light</code>: square ends).</td></tr>
+      <tr><td>arrow x,y x,y … w s</td><td>a line ending in an arrowhead (<code>head 2.6</code> its width in line widths; <code>heads</code> one at each end).</td></tr>
+      <tr><td>disc · ring · rect</td><td><code>at x,y size s</code>; a ring <code>w</code> wide; a rect <code>size w,h</code>, <code>r</code> its corners, <code>rot</code>.</td></tr>
+      <tr><td>text "50" size s</td><td>text <code>s</code> high (its capitals), at its middle; <code>bold</code>, <code>light</code>, <code>left</code>/<code>right</code> (anchored there), <code>fit w</code> squeezed to fit, <code>font transport</code>.</td></tr>
+      <tr><td>bar · hatch</td><td>a prohibition's red bar (<code>flip</code> the other way); the end of a restriction's lines (<code>n 5 gap 4.2 w 1.6</code>).</td></tr>
+      <tr><td>@car · sign(…)</td><td>a part, or another sign (<code>sign(@C31)</code>: a zone's sign on its plate).</td></tr>
+      <tr><td>@A1 / @H1</td><td>signs stacked: a sign over its plate.</td></tr>
+      <tr><td>country SE Sweden: warn yellow, …</td><td>a country: its roles, its blanks (<code>warning diamond $warn black</code>), its font; <code>A1.SE</code> its own version of a sign, <code>car.GB</code> of a part.</td></tr>
+    </table></div>
+  </section>
+</main>
+<script src="js/signs/signs.js"></script>
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+let lib = null, cc = "", chosen = null;
+
+function tile(code, country, h, cls) {
+  const t = document.createElement("button"); t.type = "button"; t.className = "tile" + (cls ? " " + cls : "");
+  let svg = "";
+  try { svg = lib.svg(code, { height: h, country, throw: true }); } catch (e) { t.classList.add("err"); t.title = e.message; }
+  t.innerHTML = `<span class="pic">${svg}</span><span class="code">${esc(code)}</span><span class="name">${esc(lib.name(code, country))}</span>`;
+  return t;
+}
+function gallery() {
+  const box = $("gallery"); box.innerHTML = "";
+  const note = cc && lib.country(cc)?.note; $("cnote").textContent = note || "";
+  for (const g of lib.groups) {
+    if (!g.codes.length) continue;
+    let n = 0;
+    const grid = document.createElement("div"); grid.className = "grid";
+    for (const code of g.codes) {
+      const t = tile(code, cc || null, 70);
+      if (cc && lib.differs(code, cc)) { const b = document.createElement("span"); b.className = "badge" + (lib.own(code, cc) ? " own" : ""); t.append(b); n++; }
+      if (chosen === code) t.classList.add("on");
+      t.onclick = () => choose(code);
+      grid.append(t);
+    }
+    const h = document.createElement("h2");
+    h.innerHTML = `${esc(g.name)} <span class="dim">· ${g.codes.length}${cc ? ` · ${n} differ in ${esc(lib.country(cc).name)}` : ""}</span>`;
+    box.append(h, grid);
+  }
+}
+function choose(code) {
+  chosen = code;
+  document.querySelectorAll(".tile.on").forEach((t) => t.classList.remove("on"));
+  const one = $("one"); one.classList.add("on");
+  const country = cc || null, own = cc && lib.own(code, cc);
+  one.innerHTML = `<div class="one-head"><div class="one-big">${lib.svg(code, { height: 200, country })}</div>
+    <div style="flex:1;min-width:240px"><h3>${esc(code)} · ${esc(lib.name(code, country))}</h3>
+    <div class="note">${cc ? (own ? `${esc(lib.country(cc).name)}'s own version` : lib.differs(code, cc) ? `as ${esc(lib.country(cc).name)} draws it (its colours or pictograms)` : `the same in ${esc(lib.country(cc).name)}`) : "the Vienna Convention's model"}</div>
+    <pre class="def">${esc(lib.text(code, country))}</pre>
+    <div class="sizes">${[96, 48, 24].map((h) => lib.svg(code, { height: h, country })).join("")}</div>
+    <div class="btns"><button type="button" id="to-ed">Edit a copy</button><button type="button" id="close">Close</button></div></div></div>
+    <h2 style="margin-top:18px">In each country <span class="dim">· faded: as the model</span></h2><div class="compare" id="cmp"></div>`;
+  const cmp = $("cmp");
+  const base = tile(code, null, 60); base.querySelector(".name").textContent = "Vienna model"; base.onclick = () => setCc("");
+  cmp.append(base);
+  for (const c of lib.countries) {
+    const d = lib.differs(code, c.code), t = tile(code, c.code, 60, d ? "" : "same");
+    t.querySelector(".code").textContent = c.code; t.querySelector(".name").textContent = c.name;
+    if (d) { const b = document.createElement("span"); b.className = "badge" + (lib.own(code, c.code) ? " own" : ""); t.append(b); }
+    t.onclick = () => setCc(c.code);
+    cmp.append(t);
+  }
+  $("to-ed").onclick = () => { $("ed").value = lib.text(code, country); preview(); $("editor").scrollIntoView({ behavior: "smooth" }); };
+  $("close").onclick = () => { one.classList.remove("on"); chosen = null; history.replaceState(null, "", location.pathname + location.search); };
+  history.replaceState(null, "", location.pathname + location.search + "#" + code);
+  gallery();
+  one.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+function setCc(c) {
+  cc = c; $("cc").value = c;
+  const u = new URL(location.href); c ? u.searchParams.set("cc", c) : u.searchParams.delete("cc"); history.replaceState(null, "", u);
+  gallery(); if (chosen) choose(chosen); preview();
+}
+function preview() {
+  const out = $("ed-out"), err = $("ed-err");
+  try { const s = (h) => lib.svgOf($("ed").value, { height: h, country: cc || null }); out.innerHTML = [160, 64, 24].map(s).join(""); err.textContent = ""; }
+  catch (e) { err.textContent = e.message; }
+}
+$("ed").addEventListener("input", preview);
+$("cc").addEventListener("change", () => setCc($("cc").value));
+fetch("data/signs/signs.txt").then((r) => r.text()).then((t) => {
+  lib = Signs.library(t);
+  $("cc").insertAdjacentHTML("beforeend", lib.countries.map((c) => `<option value="${c.code}">${esc(c.name)}</option>`).join(""));
+  $("errors").textContent = lib.errors.map((e) => `line ${e.line}${e.code ? " (" + e.code + ")" : ""}: ${e.msg}`).join(" · ");
+  const u = new URL(location.href); cc = u.searchParams.get("cc") || ""; $("cc").value = cc;
+  gallery(); preview();
+  const want = decodeURIComponent(location.hash.slice(1)); if (want && lib.has(want)) choose(want);
+}).catch((e) => { $("errors").textContent = "data/signs/signs.txt could not be read (open this page over http): " + e.message; });
+</script>
+<script src="js/nav.js" data-brand=".brand"></script>
+</body>
+</html>

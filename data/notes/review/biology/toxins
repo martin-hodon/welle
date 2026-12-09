@@ -1,0 +1,116 @@
+#Toxin: biological poison, small molecule or protein, harmful at low dose
+Dose: dose makes poison (Paracelsus), even water, food, medicine toxic at high enough dose
+LD50: dose killing 50% of test animals, mg/kg body weight; lower = more toxic (botulinum toxin ~1 ng/kg)
+Poison: delivered passively (eaten, touched, inhaled)
+Venom: delivered actively (bite, sting, spine)
+Mycotoxin / Phytotoxin / Zootoxin: from fungi / plants / animals
+Bioaccumulation -> Biomagnification: stored in body -> concentrates up food chain (ciguatoxin in big reef fish, mercury in tuna)
+Synthetic poisons: chloroform (old anesthetic, liver + heart damage), DDT (persistent insecticide, biomagnification -> thin raptor eggshells, US ban [1972])
+Heavy metals: see nutrition
+=By target organ
+Neurotoxin: nervous system, ion channels or synapses -> paralysis, convulsions
+Hemotoxin: destroys red blood cells, disrupts clotting -> bleeding (viper venom)
+Cytotoxin: kills cells -> local necrosis (cobra, recluse spider)
+Cardiotoxin: heart (cardiac glycosides, elapid cardiotoxins)
+Myotoxin: muscle breakdown (rhabdomyolysis, sea snakes)
+Hepatotoxin: liver (amatoxin, aflatoxin, alcohol, paracetamol overdose)
+Nephrotoxin: kidney (orellanine, aristolochic acid)
+Phototoxin: activated by sunlight -> burns + blisters (furanocoumarins in giant hogweed)
+=By mechanism: synapse + ion channel targets first
+Na+ channel blocker: no action potential -> paralysis, victim conscious (tetrodotoxin, saxitoxin)
+Na+ channel opener: nerves fire nonstop -> cramps, arrhythmia (batrachotoxin, aconitine, δ-atracotoxin)
+K+ channel blocker: overexcitation (dendrotoxin of mambas)
+ACh release blocker: flaccid paralysis (botulinum toxin)
+ACh release trigger: massive release -> pain, cramps (α-latrotoxin of black widow)
+Nicotinic receptor blocker: muscle paralysis, breathing stops (α-bungarotoxin + three-finger toxins of elapids, curare)
+Acetylcholinesterase inhibitor: ACh accumulates -> sweating, salivation, small pupils, cramps (organophosphates, sarin)
+Inhibitory synapse blocker: spastic convulsions (strychnine on glycine receptor, tetanus toxin on glycine release)
+Protein synthesis blocker: ricin, abrin, Shiga toxin (cut rRNA of ribosome), diphtheria toxin (elongation factor EF-2)
+RNA polymerase II blocker: no mRNA -> liver failure (α-amanitin)
+Respiration blocker: cytochrome c oxidase -> cells cannot use O2 (cyanide; from amygdalin in bitter almonds, linamarin in cassava)
+Na+/K+-ATPase blocker: heart arrhythmia (cardiac glycosides = digoxin, oleandrin, bufotoxin)
+
+#Antidotes: specific antidotes (atropine, naloxone, fomepizole, chelators), see drugs
+Activated charcoal: porous, huge surface, adsorbs ingested poisons, best within ~1 h
+Antivenom: venom injected into horses or sheep -> antibodies purified from their blood, species-specific or polyvalent
+
+#Bacterial toxins: organisms see bacteria
+Exotoxin <> Endotoxin: secreted protein, specific, mostly heat-labile (botulinum, tetanus, cholera) <> gram-negative LPS, released on cell death -> fever, septic shock
+Botulinum toxin: Clostridium botulinum, most toxic substance known, blocks ACh release -> paralysis, recovery takes weeks-months (new nerve endings); medical + cosmetic use (Botox)
+Tetanus toxin: Clostridium tetani, blocks inhibitory neurons -> spasms, lockjaw
+Cholera toxin: Vibrio cholerae, keeps cAMP high in gut cells -> Cl- + water outflow -> watery diarrhea
+Diphtheria toxin: Corynebacterium diphtheriae, blocks protein synthesis
+Shiga toxin: Shigella + EHEC (E. coli), damages kidneys -> hemolytic uremic syndrome
+Staphylococcal enterotoxin: food poisoning within hours, heat-stable (reheating does not help); toxic shock syndrome toxin = superantigen
+Microcystin: cyanobacteria blooms in lakes, liver toxin, dog deaths
+
+#Protists: algal toxins, accumulate in seafood, see protista
+Saxitoxin: dinoflagellates (red tide) -> mussels, paralytic shellfish poisoning, Na+ channel blocker
+Ciguatoxin: dinoflagellates -> reef fish (barracuda, grouper) -> ciguatera (hot-cold reversal, tingling, weeks-months)
+Domoic acid: diatoms -> shellfish, amnesic shellfish poisoning (memory loss)
+
+#Fungi: mushroom poisons + mycotoxins (molds on food), see fungi
+Amatoxin (α-amanitin): RNA polymerase II, symptom-free delay 6-24 h -> diarrhea -> liver failure (Amanita phalloides [Death cap], Galerina, Lepiota)
+Orellanine: kidney failure, delay of days (Cortinarius [Webcaps])
+Muscarine: sweating, salivation, tears (Inocybe, Clitocybe)
+Muscimol + ibotenic acid: delirium, psychoactive (Amanita muscaria [Fly agaric])
+Gastrointestinal toxins: vomiting, bloody diarrhea (Rubroboletus satanas [Satan's bolete])
+Aflatoxins: Aspergillus mold, liver cancer, heat-stable, contaminate nuts + grains
+Ergot alkaloids: Claviceps on rye, vasoconstriction -> gangrene, hallucinations (ergotism)
+Fusarium toxins: deoxynivalenol / vomitoxin (vomiting, grains), fumonisins (maize), zearalenone (estrogen-like -> infertility), heat-stable
+
+#Plants: defense chemicals, see plants
+Toxalbumin: ribosome-inactivating protein, cytotoxic, few seeds lethal when chewed
+- Ricinus communis [Castor bean]: ricin
+- Abrus precatorius [Rosary pea]: abrin
+Alkaloids: nitrogen-containing, bitter
+- Strychnine: Strychnos nux-vomica, convulsions, rat poison
+- Curare: Strychnos + Chondrodendron, arrow + blowgun dart poison, nicotinic blocker, harmless when eaten
+- Atropine + scopolamine: Atropa belladonna, Datura, mandrake, anticholinergic (dilated pupils, delirium, hot dry skin)
+- Aconitine: Aconitum [Monkshood], most toxic European plant, Na+ channels, heart
+- Coniine: Conium maculatum [Poison hemlock], ascending paralysis, Socrates [399 BC]
+- Colchicine: Colchicum [Autumn crocus], blocks microtubules (mitosis), gout drug
+- Taxine: Taxus [Yew], all parts except red aril, heart
+- Nicotine: tobacco, insecticide
+- Solanine: green potatoes + sprouts, nightshades
+Cardiac glycosides: Digitalis [Foxglove] (digoxin), Nerium oleander, Convallaria [Lily of the valley]
+Cyanogenic glycosides: release cyanide when chewed (amygdalin in bitter almonds + apricot kernels, linamarin in cassava -> soaking, fermenting)
+Furanocoumarins: phototoxic, Heracleum mantegazzianum [Giant hogweed] -> severe skin inflammation in sunlight
+Oxalate raphides: needle crystals -> mouth swelling (Dieffenbachia, Araceae), see plant-body
+Urushiol: Toxicodendron [Poison ivy], allergic contact dermatitis
+Aristolochic acid: Aristolochia [Birthwort], kidney failure + cancer
+
+#Animals: toxins often from diet or symbiotic bacteria, taxa see invertebrates, vertebrates, reptilia, mammalia
+=Invertebrates
+Cubozoa [Box jellyfish]: Chironex, cytotoxic + neurotoxic, cardiac arrest within minutes, Australia; vinegar stops unfired stinging cells
+Conus [Cone snails]: harpoon tooth, conotoxins (neurotoxic peptides), painkiller ziconotide
+Hapalochlaena [Blue-ringed octopus]: tetrodotoxin from bacteria, painless bite
+Scorpiones: neurotoxins on ion channels, most stings mild, dangerous genera Androctonus, Leiurus [Deathstalker], Centruroides (Mexico)
+Hymenoptera [Bees + wasps]: melittin, phospholipase, painful; danger mostly allergy -> anaphylaxis
+=Spiders: venom from fangs (chelicerae); most harmless to humans
+Atrax + Hadronyche [Funnel-web]: δ-atracotoxin (Na+ channel opener), Australia, primates very sensitive
+Latrodectus [Black widow]: α-latrotoxin, neurotoxic, painful cramps (latrodectism)
+Phoneutria [Brazilian wandering / Banana spider]: neurotoxic, Na+ channels, severe pain, priapism
+Loxosceles [Recluse spiders]: sphingomyelinase D, necrotic skin wounds
+=Fish + amphibians
+Tetraodontidae [Pufferfish]: tetrodotoxin (neurotoxin) in liver + ovaries, from bacteria, fugu chefs licensed in Japan
+Synanceia [Stonefish]: most venomous fish, dorsal spines, verrucotoxin (Ca2+ + K+ channels), stonustoxin, extreme pain; hot water inactivates
+Pterois [Lionfish]: venomous spines, painful, invasive in Caribbean
+Dendrobatidae [Poison dart frogs]: alkaloids from diet (ants, mites) -> captive frogs harmless; batrachotoxin (Phyllobates terribilis)
+Bufonidae [True toads]: bufotoxin from skin glands, cardiac glycoside-like, dangerous to dogs
+=Snakes: ~100k deaths/year, mostly South Asia + Africa
+Elapidae: short fixed front fangs, three-finger toxins, mainly neurotoxic, also cardiotoxic + cytotoxic
+- Bungarus [Krait]: α-bungarotoxin, bites sleeping people at night
+- Oxyuranus [Taipans]: taipoxin; inland taipan = most toxic land snake venom
+- Dendroaspis [Mambas]: dendrotoxin (K+ channels), black mamba fast
+- Naja [Cobras]: hood, cytotoxic, spitting cobras aim at eyes
+- Ophiophagus [King cobra]: neurotoxic, large venom yield
+Viperidae: long hinged fangs, mainly hemotoxic (bleeding, clotting failure, tissue necrosis), also neurotoxic
+- Crotalus [Rattlesnakes]: pit viper, crotoxin (neurotoxic), crotamine
+- Bothrops [Lancehead]: South America, venom peptide -> ACE inhibitor captopril
+- Daboia [Russell's viper]: India, one of big four (with cobra, krait, saw-scaled viper)
+- Echis [Saw-scaled viper]: hemotoxic, many deaths in Africa + Asia
+- Vipera berus [Adder]: Europe, rarely fatal
+=Reptiles + mammals
+Heloderma [Gila monster + beaded lizard]: venomous lizard, exendin-4 -> GLP-1 drug exenatide (diabetes)
+Ornithorhynchus [Platypus]: males, venom spur on hind legs, severe pain

@@ -1,0 +1,121 @@
+Tensegrity
+- compressed and tensioned parts (bars and cables)
+- compressed parts do not touch
+- tensioned parts are pre-stressed
+- no bending moment, no shear stress
+
+Poka-yoke: making mistake physically impossible (microwave door)
+
+#Mechanical stress: deformation force
+Normal: perpendicular to surface
+Shear: parallel to surface
+Tension: pulling
+Compression: pushing
+Torsion: twisting
+Bending: curving
+
+#practical joke device
+Pythagorean cup: siphoning effect (greed)
+
+Spring: rigid elastic material, usually bent into coil, stores energy when compressed/extended (bow)
+
+Load: external force applied to object
+Stress: force distributed over area, σ = F / A
+Strain: material deformation as relative change of length, ε = ΔL​ / L0
+
+Elasticity: material returns to initial shape when force removed
+- Anelasticity: material returns to initial shape with delay
+Elastic deformation: stress and strain are proportional, non-permanent
+- Hooke's law: force is proportional to extension/compression (stress is proportional to strain), σ = ε * E
+- Young's modulus (E): relationship between stress and strain, material specific, decreases with temperature
+Plasticity: permanent deformation when force removed
+Plastic deformation: reforms atomic bonds, higher strain than elastic deformation
+Yield point: between elastic and plastic behaviour
+- Yield strength: stress corresponding to yield point
+Poisson's ratio: ratio of transverse strain to axial strain (material contracts laterally when stretched)
+
+Ultimate tensile strength (UTS): intensive, maximum stress without material breaking
+- in brittle materials close to yield point
+
+Roving bridge: over canal, allows crossing to horse towing boat
+- split in middle or spiral ramp
+
+Gimbal: pivotal support allowing rotation, provides stability
+Orrery: mechanical model of Solar system
+- Antikythera mechanism: ancient Greece, geocentric
+
+Chain drive: transmits mechanical power (bicycle wheel)
+- Roller chain: rollers held together by chain links
+- Sprocket: rotating toothed wheel, teeth engage chain
+Gearwheel: rotating toothed wheel, engage together, change rotation speed and direction (car transmission)
+Geneva drive: translates continuous rotation to intermittent, pin on driving wheel engages slots [4/6] in driven wheel (movie projector)
+
+Multimeter: measures electrical properties
+Photoelectric sensor: infrared transmitter + receiver, detects presence or measures distance (automation)
+Hall effect sensor: detects magnetic field (rotating magnets) to measure speed (motor control)
+#Temperature
+Thermocouple: two conductors, voltage on join depends on temperature, self-powered
+- Type K: chromel/alumel, most common
+- Type J: iron/constantan, cheap but oxidizes
+- Type T: copper/constantan, low temperatures (fridge)
+- Type E: chromel/constantan, sensitive
+- Type N: nicrosil/nisil, high temperatures
+Thermistor: semiconductor resistor, made from metal oxides, resistance depends on temperature, cheap and sensitive (electronics)
+Resistance temperature detector (RTD): fine wire around insulating core, resistance depends on temperature, accurate and stable
+Infrared thermometer: measure radiation, non-contact, fast response
+Liquid-in-glass: liquid volume depends on temperature, mercury or alcohol
+
+#Freezer: food storage, -18°C, thermal insulation + heat pump from inside to outside
+Heat pump
+- warm vapor is pressurized in compressor
+- flows through condenser and cools down to liquid
+- warm liquid is depressurized in expansion valve
+- becomes cold liquid + vapour, liquid absorbs heat
+- flows through evaporator and warms up
+Refrigerant: used in heat pump, repeated liquid/gas transition
+- R-290: propane
+- R-600a: isobutane
+- R-717: NH3 (industrial use)
+- R-744: CO2
+- hydrofluorocarbons (HFC)
+- historically chlorofluorocarbons (CFC), banned
+Thermal expansion valve (TXV): controls amount of refrigerant released to evaporator
+- pressure increase in sensing bulb opens valve (flexible diaphragm actuates valve)
+
+#Floodgates
+Delta Works: Netherlands, Maeslant barrier near Rotterdam + Oosterschelde barrier + Haringvliet dam
+MOSE: Venice, floodgates sealing off lagoon during high tide
+Thames Barrier: London
+
+#machine tools
+Lathe: rotates workpiece
+- Potter's wheel: clay into round ceramic
+
+#clocks
+
+Sundial: gnomon casting shade on flat plate, required sunlight
+Water clock / Clepsydra: liquid flowing to/from measured container
+Candle clock: burning candle with spaced markings
+Hourglass: sand flowing through narrow neck between two glass bulbs
+
+=mechanical clock
+Mainspring: spiral torsion spring, power source (~40 hours)
+Suspended weight: drops over time, power source (~8 days)
+Wheel train: transmits force from source to escapement, gears turn at various speed (hands)
+Escapement: transforms rotating motion into impulses driving balance wheel or pendulum, locks and releases wheel train (constant speed)
+Balance wheel/Pendulum: swings back and forth (time)
+Balance spring: attached to balance wheel, causes oscillation with resonant frequency (accuracy)
+
+=Quartz clock: SiO2 piezoelectric oscillator, more accurate than mechanical, used in electronics
+subject to electricity crystal vibrates at stable resonant frequency
+circuit counts pulses by detecting voltage polarity changes
+
+=Atomic clock: more accurate than quartz, used in GPS
+Cs133/Rb87 have stable electron transition frequency with narrow peak as perfect resonance
+quartz oscillator produces signal near target frequency, Cs/Rb atoms absorb it and help to adjust frequency
+Cs/Rb atoms are radiated by microwave frequency, number of transitioned atoms detects error in signal (difference from perfect resonance)
+Optical clock: uses transition in optical frequency range (Sr/Yb/Al), more accurate due to higher frequency
+
+=Nuclear clock: in development, nuclear isomeric transition as reference frequency (Th229), less electromagnetic interference
+
+Quantum radar: theoretical, signal beam is quantum-entangled with idler beam to allow detection of returning signal with greater sensitivity

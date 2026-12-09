@@ -1,0 +1,1278 @@
+# verified [2026-10-19]: 467 listed, 191 covered under other names, 276 truly missing
+# NOUN concepts in welle/languages (Slovak headword = English via apps/deutsch/en) that no note outside languages/ mentions
+# 8471 Slovak headwords, 2579 with an English equivalent, 467 not found in biology/culture/economy/geography/history/it/life/nature/science/stories/...
+
+=deutsch/economy/household (15)
+hrable = rake
+kreslo = armchair
+krhla = watering can
+motyka = hoe
+operadlo = backrest
+paplón = duvet
+plienka = nappy
+pohovka = sofa
+polica = shelf
+poštová známka = stamp
+rýľ = spade
+skriňa = cupboard
+tuha = pencil lead
+vidly = pitchfork
+zápisník = notebook
+
+=deutsch/economy/transport (15)
+brzda = brake
+chodec = pedestrian
+cval = gallop
+dopravný prostriedok = means of transport
+klus = trot
+kolobežka = scooter
+lodenica = shipyard
+lokomotíva = locomotive
+motocykel = motorbike
+nárazník = bumper
+pedál = pedal
+plachetnica = sailing boat
+semafor = traffic light
+volant = steering wheel
+zásielka = consignment/shipment
+
+=deutsch/economy/agriculture (14)
+búda = kennel
+cap = billy goat
+hnoj = manure
+kohút = cockerel
+kombajn = combine harvester
+pastier = herdsman
+pluh = plough
+prasiatko = piglet
+sedlo = saddle
+suka = bitch
+teľa = calf
+včelár = beekeeper
+žrebec = stallion
+žriebä = foal
+
+=polski/__polish-words (12)
+dôchodca = pensioner
+futbalista = footballer
+krompáč = pickaxe
+kúpeľňa = bathroom
+poník = pony
+vada = flaw
+vianočný stromček = christmas tree
+zákaz vychádzania = curfew
+základná škola = primary school
+zárubňa = door frame
+šero = half-light
+šrot = scrap metal
+
+=deutsch/culture/family (10)
+dedko = grandad
+neter = niece
+rozvod = divorce
+stará mama = grandmother
+starý otec = grandfather
+svokor = father-in-law
+svokra = mother-in-law
+vnučka = granddaughter
+vnúča = grandchild
+švagor = brother-in-law
+
+=chinese/human/communication (8)
+diskusia = discussion
+interview = interview
+klamstvo = lie
+návrh = suggestion
+ohováranie = defamation/slander
+podvodník = cheat/fraudster
+rada = advice
+sťažnosť = complaint
+
+=deutsch/deutsch/akcia (8)
+okolnosť = circumstance
+posudok = expert opinion
+predseda = chair/chairman
+prijatie = admission
+rozruch = commotion
+výchova = upbringing
+zväzok = bunch
+zákal = cloudiness
+
+=deutsch/economy/food (8)
+cedidlo = colander
+hrnček = mug
+mäsiarstvo = butcher's
+naberačka = ladle
+pekáreň = bakery
+recept = recipe
+strúhadlo = grater
+vývrtka = corkscrew
+
+=deutsch/economy/medicine (8)
+barla = crutch
+chirurg = surgeon
+cigareta = cigarette
+lekárnik = pharmacist
+nádcha = runny nose
+nákaza = contagion
+pôrodná asistentka = midwife
+pôvodca = originator
+
+=deutsch/human/behavior (8)
+milosť = mercy
+nedôvera = distrust
+nezištnosť = selflessness
+obozretnosť = prudence
+opatrnosť = caution
+pokarhanie = reprimand
+výčitka = reproach
+útecha = comfort/consolation
+
+=deutsch/culture/cloths (7)
+bielizeň = laundry
+kabelka = handbag
+okuliare = glasses
+pančucha = stocking
+peňaženka = wallet
+traky = braces
+vešiak = coat hanger
+
+=deutsch/economy/finance (7)
+inzerát = advert/advertisement
+mýto = toll
+platidlo = means of payment
+splátka = instalment
+sponzor = sponsor
+šek = cheque
+žobrák = beggar
+
+=deutsch/economy/school (7)
+fakulta = faculty
+maturita = a-levels
+riaditeľ = director
+spolužiak = classmate
+tabuľa = blackboard
+vysvedčenie = school report
+škôlka = nursery
+
+=deutsch/human/courage (7)
+beznádej = despair/hopelessness
+obava = concern
+plachosť = shyness
+potupa = disgrace
+smelosť = boldness
+zbabelec = coward
+zúfalstvo = despair
+
+=deutsch/human/mood (7)
+blaženosť = bliss
+mrzutosť = annoyance/hassle
+nadšenie = enthusiasm
+náklonnosť = affection
+posmech = mockery/scorn
+spokojnosť = contentment/satisfaction
+žiaľ = sorrow
+
+=chinese/culture/activity (6)
+basketbal = basketball
+hokej = hockey
+tenis = tennis
+volejbal = volleyball
+voľný čas = free time/leisure
+záľuba = hobby
+
+=chinese/culture/food/vegetable (6)
+baklažán = aubergine
+cukrová repa = sugar beet
+karfiol = cauliflower
+kukurica = sweetcorn
+ovos = oats
+ružičkový kel = brussels sprout
+
+=chinese/economy/health (6)
+chorý = sick person
+nádor = tumour
+obväz = bandage
+pohotovosť = casualty
+trápenie = agony/anguish
+zubár = dentist
+
+=chinese/economy/manufacture (6)
+baterka = torch
+radiátor = radiator
+toaleta = toilet
+uterák = towel
+vysávač = vacuum cleaner
+zošit = exercise book
+
+=deutsch/culture/food/meal (6)
+hranolky = chips
+kečup = ketchup
+obed = lunch
+praženica = scrambled eggs
+torta = gateau
+žuvačka = chewing gum
+
+=deutsch/economy/construction (6)
+kľučka = door handle
+lešenie = scaffolding
+obývačka = living room
+spálňa = bedroom
+stavenisko = building site
+špajza = pantry
+
+=deutsch/economy/services (6)
+batožina = luggage
+kufor = suitcase
+parochňa = wig
+potápač = diver
+výklad = shop window
+čašník = waiter
+
+=espanol/economy/transportation (6)
+chodník = pavement
+obrubník = kerb
+padák = parachute
+plť = raft
+posádka = crew
+vozovka = carriageway
+
+=chinese/economy/education (5)
+domáca úloha = homework
+majster = champion
+skúška = exam
+učebnica = textbook
+učiteľ = teacher
+
+=chinese/life/feeling (5)
+melanchólia = melancholy
+nepríjemnosť = mishap
+návnada = bait
+odvaha = courage
+súcit = compassion/pity
+
+=deutsch/culture/religion (5)
+farár = parish priest/vicar
+krst = baptism/christening
+modla = idol
+pokušenie = temptation
+požehnanie = blessing
+
+=deutsch/culture/food/drink (5)
+likér = liqueur
+limonáda = lemonade
+minerálka = mineral water
+pálenka = schnapps
+šampanské = champagne
+
+=deutsch/deutsch/šport (5)
+plaváreň = swimming pool
+rozhodca = referee
+telocvičňa = sports hall
+trofej = trophy
+športovec = athlete/sportsman
+
+=deutsch/human/trust (5)
+odhalenie = disclosure
+povera = superstition
+zrada = betrayal
+zradca = traitor
+úprimnosť = sincerity
+
+=deutsch/life/body (5)
+fúzy = moustache
+jabĺčko = kneecap
+kľúčna kosť = collarbone
+nákovka = anvil
+ďasno = gum
+
+=francais/human-industry (5)
+dielňa = workshop
+lom = quarry
+nezamestnaný = unemployed person
+odbory = trade union
+remeselník = craftsman
+
+=chinese/economy/construction (4)
+balkón = balcony
+parkovisko = car park
+ubytovanie = accommodation
+veľkomesto = big city
+
+=chinese/human/society (4)
+blahoželanie = congratulations
+hosť = guest
+slávnosť = festivity
+sviatok = public holiday
+
+=chinese/nature/weather (4)
+cencúľ = icicle
+dusno = mugginess
+krúpy = hail
+vánok = breeze
+
+=deutsch/culture/politics (4)
+hymna = anthem
+poslanec = member of parliament
+starosta = mayor
+volič = voter
+
+=deutsch/deutsch/ľudská povaha/odhodlanie (4)
+ctižiadostivosť = ambition
+lenivosť = laziness
+výdrž = stamina
+zanedbanie = neglect
+
+=deutsch/economy/technology (4)
+aplikácia = app
+prihlásenie = login
+reproduktor = loudspeaker/speaker
+sporák = cooker
+
+=deutsch/nature/weather (4)
+lejak = downpour
+mrholenie = drizzle
+oblačnosť = cloud cover
+opar = mist
+
+=espanol/economy/agriculture (4)
+kosačka = lawnmower
+udica = fishing rod
+vôl = ox
+šteňa = puppy
+
+=espanol/economy/tovar (4)
+batoh = backpack/rucksack
+leták = flyer/leaflet
+priečka = partition wall
+šperk = jewellery
+
+=francais/human-travel (4)
+lanovka = cable car
+medzipristátie = stopover
+nákladná loď = cargo ship
+túra = hike
+
+=chinese/culture/art (3)
+báseň = poem
+noviny = newspaper
+režisér = director
+
+=chinese/economy/agriculture (3)
+hnojivo = fertiliser
+kvetináč = flowerpot
+traktor = tractor
+
+=chinese/human/family (3)
+babka = granny
+mama = mum
+pán = gentleman
+
+=deutsch/abbreviations (3)
+podkrovie = loft
+prízemie = ground floor
+psč = postcode
+
+=deutsch/culture/calendar (3)
+poludnie = midday/noon
+sobota = saturday
+utorok = tuesday
+
+=deutsch/culture/language (3)
+nárečie = dialect
+samohláska = vowel
+slabika = syllable
+
+=deutsch/deutsch/communication (3)
+pozdrav = greeting
+priznanie = confession
+rozlúčka = farewell
+
+=deutsch/deutsch/pohyb (3)
+objatie = cuddle/embrace/hug
+úsmev = smile
+štikútavka = hiccup/hiccups
+
+=deutsch/deutsch/jazyk/oslovenie (3)
+krstné meno = first name
+prezývka = nickname
+priezvisko = last name/surname
+
+=deutsch/deutsch/ľudské správanie/spravanie-socialita (3)
+osamelosť = loneliness
+známosť = acquaintance
+známy = acquaintance
+
+=deutsch/economy/cloths (3)
+zips = zip
+čipka = lace
+šev = seam
+
+=deutsch/economy/media (3)
+kníhkupectvo = bookshop
+rozprávač = narrator
+spisovateľ = writer
+
+=deutsch/economy/work (3)
+kariéra = career
+odpad = rubbish
+prepustenie = dismissal
+
+=deutsch/human/love (3)
+frustrácia = frustration
+rozhorčenie = indignation/outrage
+urážka = insult
+
+=deutsch/human/wisdom (3)
+hlúposť = stupidity
+poznatok = realisation
+tušenie = hunch
+
+=deutsch/life/human (3)
+pupok = belly button/navel
+ukazovák = forefinger/index finger
+šija = nape
+
+=deutsch/life/life (3)
+kŕdeľ = flock
+mŕtvy = dead person
+stádo = herd
+
+=deutsch/life/_animalia/ichthyes (3)
+kapor = carp
+pstruh = trout
+sleď = herring
+
+=english/difficult-words (3)
+hojdacia sieť = hammock
+kilometer = kilometre
+monológ = monologue
+
+=espanol/culture/náboženstvo (3)
+kázeň = sermon
+smútočný obrad = funeral
+vdovec = widower
+
+=francais/human-cloth (3)
+kefa = brush
+prívesok = pendant
+šatka = shawl
+
+=chinese/abstract/beauty (2)
+sláva = fame
+česť = honour
+
+=chinese/culture/law (2)
+advokát = attorney/counsel/lawyer/solicitor
+vrah = murderer
+
+=chinese/culture/politics (2)
+rasizmus = racism
+tyrania = tyranny
+
+=chinese/economy/transportation (2)
+jachta = yacht
+kotva = anchor
+
+=chinese/nature/vesmir (2)
+východ slnka = sunrise
+západ slnka = sunset
+
+=chinese/nature/_animals/hmyz (2)
+lienka = ladybird
+vážka = dragonfly
+
+=deutsch/pronoun (2)
+laik = layman
+šibal = rascal
+
+=deutsch/abstract/algorithm (2)
+pokračovanie = sequel
+prerušenie = interruption
+
+=deutsch/culture/art (2)
+obecenstvo = audience
+rým = rhyme
+
+=deutsch/culture/communication (2)
+námietka = objection
+oznámenie = announcement
+
+=deutsch/culture/history (2)
+koč = carriage
+turnaj = tournament
+
+=deutsch/culture/magic (2)
+talizman = talisman
+zariekadlo = incantation
+
+=deutsch/culture/script (2)
+otáznik = question mark
+čiarka = comma
+
+=deutsch/deutsch/survival (2)
+dobrodruh = adventurer
+horolezec = climber/mountaineer
+
+=deutsch/deutsch/ludske akcie/stretnutie (2)
+návšteva = visit
+pozvanie = invitation
+
+=deutsch/deutsch/ludske akcie/úrad (2)
+pečiatka = stamp
+úradník = civil servant
+
+=deutsch/deutsch/človek/štedrosť (2)
+lakomstvo = meanness
+štedrosť = generosity
+
+=deutsch/deutsch/ľudské správanie/oslava (2)
+slávnostný sprievod = parade/procession
+štedrý večer = christmas eve
+
+=deutsch/deutsch/ľudské správanie/spravanie-vlastnosti (2)
+spoľahlivosť = reliability
+zlomyseľnosť = spite
+
+=deutsch/economy/crime (2)
+únosca = kidnapper
+úplatok = bribe
+
+=deutsch/economy/science (2)
+laboratórium = lab/laboratory
+objaviteľ = discoverer
+
+=deutsch/human/honor (2)
+slušnosť = decency
+vďačnosť = gratitude
+
+=deutsch/life/_animalia/aves (2)
+dravec = bird of prey
+čajka = seagull
+
+=deutsch/life/_plantae/herbs (2)
+pleseň = mildew/mould
+zvonček = doorbell
+
+=deutsch/nature/material (2)
+sadra = plaster cast
+štrk = gravel
+
+=deutsch/nature/sound (2)
+tón = tone
+vzdych = sigh
+
+=deutsch/nature/terrain (2)
+nížina = lowland
+prales = primeval forest/virgin forest
+
+=espanol/other (2)
+sprievod = escort
+výkop = kick-off
+
+=espanol/culture/právo (2)
+páchateľ = offender
+trestný čin = criminal offence
+
+=espanol/economy/buildings (2)
+kanalizácia = sewer
+strešné okno = skylight
+
+=francais/human-art (2)
+plagát = poster
+štetec = paintbrush
+
+=francais/human-social (2)
+krstný otec = godfather
+snúbenec = fiancé
+
+=francais/life-feel (2)
+blaho = well-being
+pohŕdanie = contempt
+
+=francais/world-atmo (2)
+chládok = coolness
+poľadovica = black ice
+
+=francais/world-hydro (2)
+breh rieky = riverbank
+prítok = tributary
+
+=russkiy/economy/cloth (2)
+kožušina = pelt
+župan = dressing gown
+
+=chinese/measures (1)
+opakovanie = revision
+
+=chinese/abstract/space (1)
+blízky = close relative/loved one
+
+=chinese/abstract/time (1)
+odpoludnie = afternoon
+
+=chinese/culture/calendar (1)
+víkend = weekend
+
+=chinese/culture/food/animal (1)
+klobása = sausage
+
+=chinese/culture/food/fruit (1)
+brusnica = cowberry/lingonberry
+
+=chinese/economy/cloth (1)
+spona = buckle
+
+=chinese/economy/finance (1)
+bohatý = rich person
+
+=chinese/economy/gastro (1)
+varecha = wooden spoon
+
+=chinese/economy/industry (1)
+kliešte = pliers
+
+=chinese/economy/religion (1)
+pohreb = funeral
+
+=chinese/economy/work (1)
+zamestnávateľ = employer
+
+=chinese/life/body (1)
+lýtko = calf
+
+=chinese/life/pohyby (1)
+masáž = massage
+
+=chinese/life/senses (1)
+potlesk = applause
+
+=chinese/life/thinking (1)
+predpoveď = forecast
+
+=chinese/nature/rastliny (1)
+pivonka = peony
+
+=chinese/nature/_animals/cicavce-kopytníky (1)
+diviak = wild boar
+
+=chinese/science/medicína (1)
+baktéria = bacterium
+
+=deutsch/abstract/count (1)
+štvrtina = quarter
+
+=deutsch/abstract/shape (1)
+zárez = notch
+
+=deutsch/abstract/value (1)
+priazeň = favour
+
+=deutsch/change/change (1)
+vznik = emergence
+
+=deutsch/culture/law (1)
+policajt = police officer/policeman
+
+=deutsch/culture/food/food (1)
+mleté mäso = mince
+
+=deutsch/deutsch/emotions (1)
+hanba = shame
+
+=deutsch/deutsch/logika (1)
+domnienka = supposition
+
+=deutsch/deutsch/ludske-sidla (1)
+bezdomovec = homeless person
+
+=deutsch/deutsch/moznosti (1)
+pátranie = manhunt
+
+=deutsch/deutsch/jazyk/prislovky (1)
+nič = nothingness
+
+=deutsch/deutsch/kultúra/estetika (1)
+dokonalosť = excellence/perfection
+
+=deutsch/deutsch/človek/sloboda (1)
+nariadenie = ordinance
+
+=deutsch/deutsch/život/biologia (1)
+úľ = beehive
+
+=deutsch/economy/fun (1)
+hracia karta = playing card
+
+=deutsch/economy/health (1)
+umývadlo = washbasin
+
+=deutsch/economy/industry (1)
+stolár = joiner
+
+=deutsch/economy/war (1)
+hliadka = patrol
+
+=deutsch/human/duty (1)
+výsada = privilege
+
+=deutsch/life/animal (1)
+vemeno = udder
+
+=deutsch/life/senses (1)
+zápach = bad smell/stench
+
+=deutsch/life/_animalia/ferae (1)
+fretka = ferret
+
+=deutsch/life/_animalia/passeri (1)
+oriešok = wren
+
+=deutsch/life/_animalia/ungulata (1)
+gazela = gazelle
+
+=deutsch/nature/mass (1)
+mäkkosť = softness
+
+=deutsch/science/maths (1)
+percento = per cent
+
+=espanol/abstract/material (1)
+plech = sheet metal
+
+=espanol/biology/physiology (1)
+smrad = stench
+
+=espanol/culture/jazyk (1)
+interpunkcia = punctuation
+
+=espanol/culture/jedlo (1)
+červená kapusta = red cabbage
+
+=espanol/culture/oblecenie (1)
+náramok = bracelet
+
+=espanol/culture/politika (1)
+zahraničie = foreign countries
+
+=espanol/economy/cloths (1)
+vreckovka = handkerchief
+
+=espanol/economy/gastro (1)
+občerstvenie = refreshments
+
+=espanol/economy/health (1)
+steh = stitch
+
+=espanol/economy/industry (1)
+ďalekohľad = binoculars
+
+=espanol/life/bývanie (1)
+mestečko = small town
+
+=espanol/life/správanie (1)
+naivita = naivety
+
+=espanol/nature/terrain (1)
+krovie = bushes/undergrowth
+
+=espanol/psychology/behaviour (1)
+hnus = loathing
+
+=francais/human-faith (1)
+veriaci = believer
+
+=francais/life-eco (1)
+skrýša = hiding place
+
+=francais/life-plant (1)
+jabloň = apple tree
+
+=russkiy/economy/contruction (1)
+zábradlie = railing
+
+
+# ---- same concepts grouped by the /store/welle folder that would hold them ----
+
+#economy (161 listed, 40 covered elsewhere, 121 truly missing)
+aplikácia = app   [deutsch/economy/technology]
+balkón = balcony   [chinese/economy/construction]
+baterka = torch   [chinese/economy/manufacture]
+batoh = backpack/rucksack   [espanol/economy/tovar]
+batožina = luggage   [deutsch/economy/services]
+bielizeň = laundry   [deutsch/culture/cloths] -- covered: life/house:1
+bohatý = rich person   [chinese/economy/finance] -- covered: history/history_4_antiquity:388
+brzda = brake   [deutsch/economy/transport] -- covered: science/technology:281
+búda = kennel   [deutsch/economy/agriculture]
+cap = billy goat   [deutsch/economy/agriculture] -- covered: biology/mammalia:434
+cedidlo = colander   [deutsch/economy/food]
+chodec = pedestrian   [deutsch/economy/transport]
+chodník = pavement   [espanol/economy/transportation]
+cval = gallop   [deutsch/economy/transport]
+dielňa = workshop   [francais/human-industry]
+domáca úloha = homework   [chinese/economy/education]
+dopravný prostriedok = means of transport   [deutsch/economy/transport] -- covered: economy/transport:10
+fakulta = faculty   [deutsch/economy/school] -- covered: history/history_6_middle_ages:335
+hliadka = patrol   [deutsch/economy/war] -- covered: economy/war:317
+hnoj = manure   [deutsch/economy/agriculture]
+hnojivo = fertiliser   [chinese/economy/agriculture] -- covered: history/science:28
+hrable = rake   [deutsch/economy/household]
+hracia karta = playing card   [deutsch/economy/fun] -- covered: life/games:46
+hrnček = mug   [deutsch/economy/food]
+inzerát = advert/advertisement   [deutsch/economy/finance] -- covered: economy/marketing:1
+jachta = yacht   [chinese/economy/transportation]
+kabelka = handbag   [deutsch/culture/cloths]
+kanalizácia = sewer   [espanol/economy/buildings]
+kariéra = career   [deutsch/economy/work]
+kefa = brush   [francais/human-cloth]
+kliešte = pliers   [chinese/economy/industry]
+klus = trot   [deutsch/economy/transport]
+kníhkupectvo = bookshop   [deutsch/economy/media]
+kohút = cockerel   [deutsch/economy/agriculture] -- covered: stories/fairy-tales:74
+kolobežka = scooter   [deutsch/economy/transport]
+kombajn = combine harvester   [deutsch/economy/agriculture]
+kosačka = lawnmower   [espanol/economy/agriculture]
+kotva = anchor   [chinese/economy/transportation] -- covered: history/history_7_renaissance:165
+kožušina = pelt   [russkiy/economy/cloth] -- covered: biology/ethology:304
+kreslo = armchair   [deutsch/economy/household]
+krhla = watering can   [deutsch/economy/household]
+kufor = suitcase   [deutsch/economy/services]
+kvetináč = flowerpot   [chinese/economy/agriculture]
+kľučka = door handle   [deutsch/economy/construction]
+laboratórium = lab/laboratory   [deutsch/economy/science]
+leták = flyer/leaflet   [espanol/economy/tovar]
+lešenie = scaffolding   [deutsch/economy/construction]
+lodenica = shipyard   [deutsch/economy/transport]
+lokomotíva = locomotive   [deutsch/economy/transport]
+lom = quarry   [francais/human-industry]
+majster = champion   [chinese/economy/education]
+maturita = a-levels   [deutsch/economy/school]
+motocykel = motorbike   [deutsch/economy/transport]
+motyka = hoe   [deutsch/economy/household]
+mäsiarstvo = butcher's   [deutsch/economy/food] -- covered: history/economy:43
+mýto = toll   [deutsch/economy/finance]
+naberačka = ladle   [deutsch/economy/food]
+nezamestnaný = unemployed person   [francais/human-industry] -- covered: history/history_8_modern:803
+nárazník = bumper   [deutsch/economy/transport]
+objaviteľ = discoverer   [deutsch/economy/science] -- covered: history/science:173
+obrubník = kerb   [espanol/economy/transportation]
+obývačka = living room   [deutsch/economy/construction]
+občerstvenie = refreshments   [espanol/economy/gastro] -- covered: culture/recipes:458
+odbory = trade union   [francais/human-industry]
+odpad = rubbish   [deutsch/economy/work]
+okuliare = glasses   [deutsch/culture/cloths]
+operadlo = backrest   [deutsch/economy/household]
+padák = parachute   [espanol/economy/transportation]
+pančucha = stocking   [deutsch/culture/cloths]
+paplón = duvet   [deutsch/economy/household]
+parkovisko = car park   [chinese/economy/construction] -- covered: it/osm:60
+parochňa = wig   [deutsch/economy/services]
+pastier = herdsman   [deutsch/economy/agriculture] -- covered: culture/tribes:13
+pedál = pedal   [deutsch/economy/transport]
+pekáreň = bakery   [deutsch/economy/food] -- covered: history/economy:42
+peňaženka = wallet   [deutsch/culture/cloths]
+plachetnica = sailing boat   [deutsch/economy/transport] -- covered: science/technology:9
+platidlo = means of payment   [deutsch/economy/finance] -- covered: economy/finance:58
+plienka = nappy   [deutsch/economy/household]
+pluh = plough   [deutsch/economy/agriculture]
+plť = raft   [espanol/economy/transportation]
+pohovka = sofa   [deutsch/economy/household]
+pohreb = funeral   [chinese/economy/religion]
+polica = shelf   [deutsch/economy/household]
+posádka = crew   [espanol/economy/transportation]
+potápač = diver   [deutsch/economy/services]
+poštová známka = stamp   [deutsch/economy/household]
+prasiatko = piglet   [deutsch/economy/agriculture] -- covered: biology/mammalia:378
+prepustenie = dismissal   [deutsch/economy/work] -- covered: history/history_9_contemporary:382
+priečka = partition wall   [espanol/economy/tovar]
+prihlásenie = login   [deutsch/economy/technology]
+prívesok = pendant   [francais/human-cloth]
+radiátor = radiator   [chinese/economy/manufacture]
+recept = recipe   [deutsch/economy/food] -- covered: culture/recipes:1
+remeselník = craftsman   [francais/human-industry] -- covered: history/history_6_middle_ages:308
+reproduktor = loudspeaker/speaker   [deutsch/economy/technology]
+riaditeľ = director   [deutsch/economy/school]
+rozprávač = narrator   [deutsch/economy/media]
+rýľ = spade   [deutsch/economy/household]
+sedlo = saddle   [deutsch/economy/agriculture]
+semafor = traffic light   [deutsch/economy/transport]
+skriňa = cupboard   [deutsch/economy/household]
+skúška = exam   [chinese/economy/education]
+spisovateľ = writer   [deutsch/economy/media]
+splátka = instalment   [deutsch/economy/finance] -- covered: economy/finance:22
+spolužiak = classmate   [deutsch/economy/school]
+spona = buckle   [chinese/economy/cloth]
+sponzor = sponsor   [deutsch/economy/finance]
+sporák = cooker   [deutsch/economy/technology] -- covered: life/house:5
+spálňa = bedroom   [deutsch/economy/construction]
+stavenisko = building site   [deutsch/economy/construction]
+stolár = joiner   [deutsch/economy/industry]
+strešné okno = skylight   [espanol/economy/buildings]
+strúhadlo = grater   [deutsch/economy/food]
+suka = bitch   [deutsch/economy/agriculture] -- covered: history/science:9
+tabuľa = blackboard   [deutsch/economy/school]
+teľa = calf   [deutsch/economy/agriculture] -- covered: biology/anatomy:96
+toaleta = toilet   [chinese/economy/manufacture]
+traktor = tractor   [chinese/economy/agriculture]
+traky = braces   [deutsch/culture/cloths]
+tuha = pencil lead   [deutsch/economy/household] -- covered: science/material:144
+ubytovanie = accommodation   [chinese/economy/construction] -- covered: economy/companies:173
+udica = fishing rod   [espanol/economy/agriculture]
+uterák = towel   [chinese/economy/manufacture]
+učebnica = textbook   [chinese/economy/education]
+učiteľ = teacher   [chinese/economy/education]
+varecha = wooden spoon   [chinese/economy/gastro]
+veľkomesto = big city   [chinese/economy/construction]
+vešiak = coat hanger   [deutsch/culture/cloths]
+vidly = pitchfork   [deutsch/economy/household]
+volant = steering wheel   [deutsch/economy/transport]
+vozovka = carriageway   [espanol/economy/transportation]
+vreckovka = handkerchief   [espanol/economy/cloths]
+vysvedčenie = school report   [deutsch/economy/school]
+vysávač = vacuum cleaner   [chinese/economy/manufacture]
+vôl = ox   [espanol/economy/agriculture] -- covered: biology/anatomy:96
+výklad = shop window   [deutsch/economy/services]
+vývrtka = corkscrew   [deutsch/economy/food]
+včelár = beekeeper   [deutsch/economy/agriculture]
+zamestnávateľ = employer   [chinese/economy/work]
+zips = zip   [deutsch/economy/cloths]
+zošit = exercise book   [chinese/economy/manufacture]
+zábradlie = railing   [russkiy/economy/contruction]
+zápisník = notebook   [deutsch/economy/household]
+zásielka = consignment/shipment   [deutsch/economy/transport] -- covered: economy/transport:11
+únosca = kidnapper   [deutsch/economy/crime] -- covered: economy/crime:17
+úplatok = bribe   [deutsch/economy/crime] -- covered: economy/crime:30
+čašník = waiter   [deutsch/economy/services]
+čipka = lace   [deutsch/economy/cloths]
+ďalekohľad = binoculars   [espanol/economy/industry]
+šatka = shawl   [francais/human-cloth]
+šek = cheque   [deutsch/economy/finance]
+šev = seam   [deutsch/economy/cloths]
+škôlka = nursery   [deutsch/economy/school]
+špajza = pantry   [deutsch/economy/construction]
+šperk = jewellery   [espanol/economy/tovar] -- covered: history/economy:52
+šteňa = puppy   [espanol/economy/agriculture] -- covered: history/science:9
+žobrák = beggar   [deutsch/economy/finance]
+žrebec = stallion   [deutsch/economy/agriculture] -- covered: biology/mammalia:339
+žriebä = foal   [deutsch/economy/agriculture] -- covered: biology/mammalia:339
+župan = dressing gown   [russkiy/economy/cloth]
+
+#biology/psychology (92 listed, 54 covered elsewhere, 38 truly missing)
+babka = granny   [chinese/human/family]
+beznádej = despair/hopelessness   [deutsch/human/courage]
+blaho = well-being   [francais/life-feel]
+blahoželanie = congratulations   [chinese/human/society]
+blaženosť = bliss   [deutsch/human/mood] -- covered: biology/psychology:45
+ctižiadostivosť = ambition   [deutsch/deutsch/ľudská povaha/odhodlanie] -- covered: culture/psychology:209
+diskusia = discussion   [chinese/human/communication] -- covered: economy/legal:4
+frustrácia = frustration   [deutsch/human/love]
+hanba = shame   [deutsch/deutsch/emotions] -- covered: culture/psychology:181
+hlúposť = stupidity   [deutsch/human/wisdom] -- covered: stories/fairy-tales:85
+hnus = loathing   [espanol/psychology/behaviour] -- covered: stories/animated:67
+hosť = guest   [chinese/human/society]
+interview = interview   [chinese/human/communication]
+klamstvo = lie   [chinese/human/communication] -- covered: science/logic:89
+krstné meno = first name   [deutsch/deutsch/jazyk/oslovenie] -- covered: economy/person:15
+kŕdeľ = flock   [deutsch/life/life]
+lakomstvo = meanness   [deutsch/deutsch/človek/štedrosť] -- covered: stories/fairy-tales:87
+lenivosť = laziness   [deutsch/deutsch/ľudská povaha/odhodlanie] -- covered: stories/story:74
+mama = mum   [chinese/human/family] -- covered: stories/fairy-tales:47
+masáž = massage   [chinese/life/pohyby]
+melanchólia = melancholy   [chinese/life/feeling] -- covered: biology/psychology:106
+mestečko = small town   [espanol/life/bývanie] -- covered: history/history_4_antiquity:273
+milosť = mercy   [deutsch/human/behavior]
+mrzutosť = annoyance/hassle   [deutsch/human/mood]
+mŕtvy = dead person   [deutsch/life/life] -- covered: stories/mythology:419
+nadšenie = enthusiasm   [deutsch/human/mood]
+naivita = naivety   [espanol/life/správanie] -- covered: culture/psychology:60
+nariadenie = ordinance   [deutsch/deutsch/človek/sloboda] -- covered: history/history_6_middle_ages:371
+nedôvera = distrust   [deutsch/human/behavior] -- covered: culture/psychology:192
+nepríjemnosť = mishap   [chinese/life/feeling] -- covered: biology/psychology:24
+nezištnosť = selflessness   [deutsch/human/behavior] -- covered: culture/psychology:194
+náklonnosť = affection   [deutsch/human/mood] -- covered: culture/psychology:199
+návnada = bait   [chinese/life/feeling] -- covered: biology/life:451
+návrh = suggestion   [chinese/human/communication] -- covered: economy/legal:68
+obava = concern   [deutsch/human/courage] -- covered: culture/psychology:220
+obozretnosť = prudence   [deutsch/human/behavior] -- covered: culture/psychology:211
+odhalenie = disclosure   [deutsch/human/trust]
+odvaha = courage   [chinese/life/feeling] -- covered: culture/psychology:183
+ohováranie = defamation/slander   [chinese/human/communication]
+opatrnosť = caution   [deutsch/human/behavior] -- covered: culture/psychology:211
+osamelosť = loneliness   [deutsch/deutsch/ľudské správanie/spravanie-socialita] -- covered: culture/psychology:65
+plachosť = shyness   [deutsch/human/courage] -- covered: stories/story:70
+podvodník = cheat/fraudster   [chinese/human/communication] -- covered: economy/crime:40
+pohŕdanie = contempt   [francais/life-feel]
+pokarhanie = reprimand   [deutsch/human/behavior]
+posmech = mockery/scorn   [deutsch/human/mood]
+potlesk = applause   [chinese/life/senses]
+potupa = disgrace   [deutsch/human/courage]
+povera = superstition   [deutsch/human/trust]
+pozdrav = greeting   [deutsch/deutsch/communication]
+poznatok = realisation   [deutsch/human/wisdom]
+predpoveď = forecast   [chinese/life/thinking] -- covered: science/science:81
+prezývka = nickname   [deutsch/deutsch/jazyk/oslovenie] -- covered: culture/language:123
+priezvisko = last name/surname   [deutsch/deutsch/jazyk/oslovenie] -- covered: economy/person:15
+priznanie = confession   [deutsch/deutsch/communication] -- covered: stories/fairy-tales:76
+pupok = belly button/navel   [deutsch/life/human]
+pán = gentleman   [chinese/human/family]
+rada = advice   [chinese/human/communication]
+rozhorčenie = indignation/outrage   [deutsch/human/love] -- covered: culture/psychology:179
+rozlúčka = farewell   [deutsch/deutsch/communication]
+slušnosť = decency   [deutsch/human/honor] -- covered: life/attributes:13
+slávnostný sprievod = parade/procession   [deutsch/deutsch/ľudské správanie/oslava]
+slávnosť = festivity   [chinese/human/society] -- covered: culture/holidays:78
+smelosť = boldness   [deutsch/human/courage] -- covered: culture/psychology:183
+spokojnosť = contentment/satisfaction   [deutsch/human/mood] -- covered: biology/psychology:46
+spoľahlivosť = reliability   [deutsch/deutsch/ľudské správanie/spravanie-vlastnosti] -- covered: culture/psychology:208
+stádo = herd   [deutsch/life/life] -- covered: culture/tribes:13
+sviatok = public holiday   [chinese/human/society] -- covered: culture/holidays:1
+súcit = compassion/pity   [chinese/life/feeling] -- covered: biology/psychology:31
+sťažnosť = complaint   [chinese/human/communication]
+tušenie = hunch   [deutsch/human/wisdom] -- covered: culture/psychology:135
+ukazovák = forefinger/index finger   [deutsch/life/human]
+urážka = insult   [deutsch/human/love]
+výdrž = stamina   [deutsch/deutsch/ľudská povaha/odhodlanie] -- covered: biology/ethology:107
+výsada = privilege   [deutsch/human/duty]
+výčitka = reproach   [deutsch/human/behavior] -- covered: culture/psychology:83
+vďačnosť = gratitude   [deutsch/human/honor] -- covered: life/attributes:27
+zanedbanie = neglect   [deutsch/deutsch/ľudská povaha/odhodlanie] -- covered: culture/psychology:210
+zbabelec = coward   [deutsch/human/courage] -- covered: stories/story:61
+zlomyseľnosť = spite   [deutsch/deutsch/ľudské správanie/spravanie-vlastnosti]
+známosť = acquaintance   [deutsch/deutsch/ľudské správanie/spravanie-socialita]
+známy = acquaintance   [deutsch/deutsch/ľudské správanie/spravanie-socialita]
+zrada = betrayal   [deutsch/human/trust] -- covered: history/history_8_modern:148
+zradca = traitor   [deutsch/human/trust] -- covered: history/history_8_modern:148
+zápach = bad smell/stench   [deutsch/life/senses] -- covered: science/chemics:402
+zúfalstvo = despair   [deutsch/human/courage]
+úprimnosť = sincerity   [deutsch/human/trust] -- covered: culture/psychology:89
+útecha = comfort/consolation   [deutsch/human/behavior]
+šija = nape   [deutsch/life/human] -- covered: biology/anatomy:50
+štedrosť = generosity   [deutsch/deutsch/človek/štedrosť]
+štedrý večer = christmas eve   [deutsch/deutsch/ľudské správanie/oslava]
+žiaľ = sorrow   [deutsch/human/mood] -- covered: biology/psychology:48
+
+#culture (68 listed, 22 covered elsewhere, 46 truly missing)
+advokát = attorney/counsel/lawyer/solicitor   [chinese/culture/law]
+basketbal = basketball   [chinese/culture/activity]
+báseň = poem   [chinese/culture/art] -- covered: stories/mythology:102
+dedko = grandad   [deutsch/culture/family] -- covered: stories/fairy-tales:78
+farár = parish priest/vicar   [deutsch/culture/religion] -- covered: history/history_6_middle_ages:307
+hokej = hockey   [chinese/culture/activity]
+hymna = anthem   [deutsch/culture/politics]
+interpunkcia = punctuation   [espanol/culture/jazyk]
+koč = carriage   [deutsch/culture/history] -- covered: culture/arts:277
+krst = baptism/christening   [deutsch/culture/religion]
+krstný otec = godfather   [francais/human-social]
+kázeň = sermon   [espanol/culture/náboženstvo]
+lanovka = cable car   [francais/human-travel]
+medzipristátie = stopover   [francais/human-travel]
+modla = idol   [deutsch/culture/religion]
+neter = niece   [deutsch/culture/family]
+noviny = newspaper   [chinese/culture/art] -- covered: economy/communication:24
+nákladná loď = cargo ship   [francais/human-travel] -- covered: economy/transport:119
+námietka = objection   [deutsch/culture/communication] -- covered: economy/legal:68
+náramok = bracelet   [espanol/culture/oblecenie]
+nárečie = dialect   [deutsch/culture/language]
+obecenstvo = audience   [deutsch/culture/art]
+otáznik = question mark   [deutsch/culture/script]
+oznámenie = announcement   [deutsch/culture/communication]
+plagát = poster   [francais/human-art]
+pokušenie = temptation   [deutsch/culture/religion]
+policajt = police officer/policeman   [deutsch/culture/law] -- covered: economy/legal:66
+poludnie = midday/noon   [deutsch/culture/calendar]
+poslanec = member of parliament   [deutsch/culture/politics] -- covered: history/politics:381
+požehnanie = blessing   [deutsch/culture/religion] -- covered: life/dnd:193
+páchateľ = offender   [espanol/culture/právo] -- covered: stories/books:307
+rasizmus = racism   [chinese/culture/politics] -- covered: history/history_8_modern:822
+režisér = director   [chinese/culture/art]
+rozvod = divorce   [deutsch/culture/family]
+rým = rhyme   [deutsch/culture/art]
+samohláska = vowel   [deutsch/culture/language]
+slabika = syllable   [deutsch/culture/language]
+smútočný obrad = funeral   [espanol/culture/náboženstvo]
+snúbenec = fiancé   [francais/human-social] -- covered: stories/mythology:202
+sobota = saturday   [deutsch/culture/calendar]
+starosta = mayor   [deutsch/culture/politics]
+stará mama = grandmother   [deutsch/culture/family]
+starý otec = grandfather   [deutsch/culture/family] -- covered: stories/fairy-tales:78
+svokor = father-in-law   [deutsch/culture/family]
+svokra = mother-in-law   [deutsch/culture/family]
+talizman = talisman   [deutsch/culture/magic] -- covered: history/history_2_bronze_age:49
+tenis = tennis   [chinese/culture/activity]
+trestný čin = criminal offence   [espanol/culture/právo] -- covered: economy/crime:9
+turnaj = tournament   [deutsch/culture/history]
+tyrania = tyranny   [chinese/culture/politics] -- covered: stories/books:358
+túra = hike   [francais/human-travel]
+utorok = tuesday   [deutsch/culture/calendar]
+vdovec = widower   [espanol/culture/náboženstvo]
+veriaci = believer   [francais/human-faith]
+vnučka = granddaughter   [deutsch/culture/family]
+vnúča = grandchild   [deutsch/culture/family] -- covered: history/history_6_middle_ages:235
+volejbal = volleyball   [chinese/culture/activity]
+volič = voter   [deutsch/culture/politics] -- covered: history/politics:166
+voľný čas = free time/leisure   [chinese/culture/activity]
+vrah = murderer   [chinese/culture/law] -- covered: stories/fairy-tales:18
+víkend = weekend   [chinese/culture/calendar]
+zahraničie = foreign countries   [espanol/culture/politika]
+zariekadlo = incantation   [deutsch/culture/magic] -- covered: life/mtg:16
+záľuba = hobby   [chinese/culture/activity]
+červená kapusta = red cabbage   [espanol/culture/jedlo] -- covered: life/rastliny-malvids:4
+čiarka = comma   [deutsch/culture/script]
+štetec = paintbrush   [francais/human-art]
+švagor = brother-in-law   [deutsch/culture/family]
+
+#abstract / languages-only (40 listed, 18 covered elsewhere, 22 truly missing)
+bezdomovec = homeless person   [deutsch/deutsch/ludske-sidla]
+blízky = close relative/loved one   [chinese/abstract/space] -- covered: history/politics:132
+dobrodruh = adventurer   [deutsch/deutsch/survival] -- covered: stories/shows:28
+dokonalosť = excellence/perfection   [deutsch/deutsch/kultúra/estetika] -- covered: culture/psychology:109
+domnienka = supposition   [deutsch/deutsch/logika] -- covered: science/logic:165
+horolezec = climber/mountaineer   [deutsch/deutsch/survival]
+laik = layman   [deutsch/pronoun]
+nič = nothingness   [deutsch/deutsch/jazyk/prislovky]
+návšteva = visit   [deutsch/deutsch/ludske akcie/stretnutie] -- covered: history/science:162
+objatie = cuddle/embrace/hug   [deutsch/deutsch/pohyb]
+odpoludnie = afternoon   [chinese/abstract/time]
+okolnosť = circumstance   [deutsch/deutsch/akcia]
+pečiatka = stamp   [deutsch/deutsch/ludske akcie/úrad]
+plaváreň = swimming pool   [deutsch/deutsch/šport]
+pokračovanie = sequel   [deutsch/abstract/algorithm]
+posudok = expert opinion   [deutsch/deutsch/akcia]
+pozvanie = invitation   [deutsch/deutsch/ludske akcie/stretnutie]
+predseda = chair/chairman   [deutsch/deutsch/akcia]
+prerušenie = interruption   [deutsch/abstract/algorithm] -- covered: it/algorithm:86
+priazeň = favour   [deutsch/abstract/value] -- covered: science/logic:103
+prijatie = admission   [deutsch/deutsch/akcia]
+pátranie = manhunt   [deutsch/deutsch/moznosti]
+rozhodca = referee   [deutsch/deutsch/šport]
+rozruch = commotion   [deutsch/deutsch/akcia]
+sláva = fame   [chinese/abstract/beauty] -- covered: science/logic:109
+telocvičňa = sports hall   [deutsch/deutsch/šport]
+trofej = trophy   [deutsch/deutsch/šport]
+vznik = emergence   [deutsch/change/change] -- covered: history/history_6_middle_ages:109
+výchova = upbringing   [deutsch/deutsch/akcia] -- covered: life/attributes:21
+zväzok = bunch   [deutsch/deutsch/akcia] -- covered: stories/books:24
+zákal = cloudiness   [deutsch/deutsch/akcia]
+zárez = notch   [deutsch/abstract/shape] -- covered: biology/body-plant:200
+úradník = civil servant   [deutsch/deutsch/ludske akcie/úrad] -- covered: history/history_8_modern:442
+úsmev = smile   [deutsch/deutsch/pohyb]
+úľ = beehive   [deutsch/deutsch/život/biologia] -- covered: biology/life:279
+česť = honour   [chinese/abstract/beauty] -- covered: stories/story:63
+šibal = rascal   [deutsch/pronoun] -- covered: stories/mythology:118
+športovec = athlete/sportsman   [deutsch/deutsch/šport] -- covered: life/dnd:11
+štikútavka = hiccup/hiccups   [deutsch/deutsch/pohyb]
+štvrtina = quarter   [deutsch/abstract/count] -- covered: economy/finance:76
+
+#biology (40 listed, 28 covered elsewhere, 12 truly missing)
+barla = crutch   [deutsch/economy/medicine]
+chirurg = surgeon   [deutsch/economy/medicine] -- covered: biology/medicine:219
+chorý = sick person   [chinese/economy/health] -- covered: biology/medicine:110
+cigareta = cigarette   [deutsch/economy/medicine] -- covered: biology/medicine:60
+diviak = wild boar   [chinese/nature/_animals/cicavce-kopytníky] -- covered: biology/mammalia:378
+dravec = bird of prey   [deutsch/life/_animalia/aves] -- covered: biology/body-animal:36
+fretka = ferret   [deutsch/life/_animalia/ferae] -- covered: biology/mammalia:276
+fúzy = moustache   [deutsch/life/body]
+gazela = gazelle   [deutsch/life/_animalia/ungulata] -- covered: biology/mammalia:418
+jabloň = apple tree   [francais/life-plant] -- covered: life/rastliny-fabids:55
+jabĺčko = kneecap   [deutsch/life/body] -- covered: biology/organs:95
+kapor = carp   [deutsch/life/_animalia/ichthyes]
+klobása = sausage   [chinese/culture/food/animal]
+kľúčna kosť = collarbone   [deutsch/life/body] -- covered: biology/organs:111
+lekárnik = pharmacist   [deutsch/economy/medicine] -- covered: history/science:62
+lienka = ladybird   [chinese/nature/_animals/hmyz] -- covered: biology/life:292
+lýtko = calf   [chinese/life/body] -- covered: biology/anatomy:75
+nádcha = runny nose   [deutsch/economy/medicine] -- covered: biology/medicine:57
+nádor = tumour   [chinese/economy/health] -- covered: biology/medicine:462
+nákaza = contagion   [deutsch/economy/medicine] -- covered: biology/virus:56
+nákovka = anvil   [deutsch/life/body] -- covered: biology/organs:360
+obväz = bandage   [chinese/economy/health]
+oriešok = wren   [deutsch/life/_animalia/passeri]
+pivonka = peony   [chinese/nature/rastliny]
+pleseň = mildew/mould   [deutsch/life/_plantae/herbs] -- covered: biology/life:30
+pohotovosť = casualty   [chinese/economy/health] -- covered: biology/medicine:353
+pstruh = trout   [deutsch/life/_animalia/ichthyes] -- covered: biology/life:422
+pôrodná asistentka = midwife   [deutsch/economy/medicine] -- covered: biology/medicine:169
+pôvodca = originator   [deutsch/economy/medicine] -- covered: biology/genetics:135
+sleď = herring   [deutsch/life/_animalia/ichthyes]
+smrad = stench   [espanol/biology/physiology] -- covered: science/chemics:402
+steh = stitch   [espanol/economy/health]
+trápenie = agony/anguish   [chinese/economy/health] -- covered: stories/story:78
+umývadlo = washbasin   [deutsch/economy/health]
+vemeno = udder   [deutsch/life/animal]
+vážka = dragonfly   [chinese/nature/_animals/hmyz] -- covered: biology/life:197
+zubár = dentist   [chinese/economy/health] -- covered: science/material:29
+zvonček = doorbell   [deutsch/life/_plantae/herbs] -- covered: life/rastliny-asterids:40
+čajka = seagull   [deutsch/life/_animalia/aves] -- covered: biology/aves:40
+ďasno = gum   [deutsch/life/body]
+
+#science + geography (25 listed, 11 covered elsewhere, 14 truly missing)
+baktéria = bacterium   [chinese/science/medicína] -- covered: history/earth:9
+breh rieky = riverbank   [francais/world-hydro]
+cencúľ = icicle   [chinese/nature/weather]
+chládok = coolness   [francais/world-atmo]
+dusno = mugginess   [chinese/nature/weather] -- covered: history/earth:68
+krovie = bushes/undergrowth   [espanol/nature/terrain] -- covered: life/rastliny-asterids:84
+krúpy = hail   [chinese/nature/weather]
+lejak = downpour   [deutsch/nature/weather] -- covered: geography/geography:81
+mrholenie = drizzle   [deutsch/nature/weather]
+mäkkosť = softness   [deutsch/nature/mass] -- covered: nature/minerals:36
+nížina = lowland   [deutsch/nature/terrain] -- covered: history/history_4_antiquity:239
+oblačnosť = cloud cover   [deutsch/nature/weather]
+opar = mist   [deutsch/nature/weather] -- covered: biology/botanics:25
+percento = per cent   [deutsch/science/maths] -- covered: science/physics:362
+plech = sheet metal   [espanol/abstract/material]
+poľadovica = black ice   [francais/world-atmo]
+prales = primeval forest/virgin forest   [deutsch/nature/terrain]
+prítok = tributary   [francais/world-hydro]
+sadra = plaster cast   [deutsch/nature/material] -- covered: science/material:137
+tón = tone   [deutsch/nature/sound]
+vzdych = sigh   [deutsch/nature/sound]
+vánok = breeze   [chinese/nature/weather]
+východ slnka = sunrise   [chinese/nature/vesmir] -- covered: stories/mythology:84
+západ slnka = sunset   [chinese/nature/vesmir] -- covered: stories/mythology:86
+štrk = gravel   [deutsch/nature/material]
+
+#other (22 listed, 9 covered elsewhere, 13 truly missing)
+dôchodca = pensioner   [polski/__polish-words] -- covered: history/state:6
+futbalista = footballer   [polski/__polish-words]
+hojdacia sieť = hammock   [english/difficult-words]
+kilometer = kilometre   [english/difficult-words] -- covered: science/sun:13
+krompáč = pickaxe   [polski/__polish-words]
+kúpeľňa = bathroom   [polski/__polish-words]
+monológ = monologue   [english/difficult-words]
+opakovanie = revision   [chinese/measures] -- covered: economy/education:2
+podkrovie = loft   [deutsch/abbreviations] -- covered: culture/arch_styles:36
+poník = pony   [polski/__polish-words] -- covered: biology/mammalia:339
+prízemie = ground floor   [deutsch/abbreviations]
+psč = postcode   [deutsch/abbreviations] -- covered: economy/person:139
+skrýša = hiding place   [francais/life-eco]
+sprievod = escort   [espanol/other]
+vada = flaw   [polski/__polish-words] -- covered: science/physics:330
+vianočný stromček = christmas tree   [polski/__polish-words]
+výkop = kick-off   [espanol/other]
+zákaz vychádzania = curfew   [polski/__polish-words]
+základná škola = primary school   [polski/__polish-words]
+zárubňa = door frame   [polski/__polish-words]
+šero = half-light   [polski/__polish-words] -- covered: geography/geography:108
+šrot = scrap metal   [polski/__polish-words] -- covered: economy/industry:10
+
+#culture/cooking (19 listed, 9 covered elsewhere, 10 truly missing)
+baklažán = aubergine   [chinese/culture/food/vegetable] -- covered: culture/recipes:413
+brusnica = cowberry/lingonberry   [chinese/culture/food/fruit] -- covered: life/rastliny-asterids:137
+cukrová repa = sugar beet   [chinese/culture/food/vegetable]
+hranolky = chips   [deutsch/culture/food/meal] -- covered: culture/recipes:345
+karfiol = cauliflower   [chinese/culture/food/vegetable] -- covered: life/rastliny-malvids:4
+kečup = ketchup   [deutsch/culture/food/meal]
+kukurica = sweetcorn   [chinese/culture/food/vegetable] -- covered: biology/food:81
+likér = liqueur   [deutsch/culture/food/drink]
+limonáda = lemonade   [deutsch/culture/food/drink]
+minerálka = mineral water   [deutsch/culture/food/drink]
+mleté mäso = mince   [deutsch/culture/food/food] -- covered: culture/recipes:309
+obed = lunch   [deutsch/culture/food/meal]
+ovos = oats   [chinese/culture/food/vegetable] -- covered: life/rastliny-monocots:75
+praženica = scrambled eggs   [deutsch/culture/food/meal] -- covered: culture/recipes:341
+pálenka = schnapps   [deutsch/culture/food/drink]
+ružičkový kel = brussels sprout   [chinese/culture/food/vegetable] -- covered: life/rastliny-malvids:4
+torta = gateau   [deutsch/culture/food/meal]
+šampanské = champagne   [deutsch/culture/food/drink]
+žuvačka = chewing gum   [deutsch/culture/food/meal]

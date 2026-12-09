@@ -1,0 +1,371 @@
+#sectors
+Energy: oil, gas, coal
+Materials: paper, metals, steel, glass, fertilizers, chemicals
+Industrials: construction, defense, machinery, transportation
+Consumer Discretionary: automobiles, electronics, footwear, textiles, hotels, restaurants, retail
+Consumer Staples: food, beverages
+Health Care: pharmaceuticals, biotechnology
+Financials: banks, insurance
+Information Technology: software, hardware, semiconductors
+Communication Services: telecoms, media, entertainment
+Utilities: electricity, gas, water
+Real Estate: industrial, office, residential, retail
+
+#market size
+fertilizers: 200 B$
+soft drinks: 500 B$
+coal: 500 B$
+gambling: 500 B$
+illegal drugs: 500 B$
+pharmaceuticals: 500B$
+- antibodies: 250 B$
+- oncology: 100 B$
+- antibiotics: 40 B$
+- antithrombotics: 40 B$
+advertising: 500 B$
+semiconductors: 500 B$
+plastics: 500 B$
+chemicals: 700 B$
+- sulfuric acid: 15 B$
+furniture: 500 B$
+defense: 700 B$
+- missiles: 50 B$
+tobacco: 1 T$
+electronics: 1 T$
+- batteries: 100 B$
+- smartphones: 500 B$
+- computers: 200 B$
+transportation: 1 T$
+IT: 1 T$
+alcohol: 1.5 T$
+textile: 1.5 T$
+steel: 1.5 T$
+electricity: 2T$
+telecommunication: 2 T$
+media: 2 T$
+automotive: 3 T$
+banking: 7 T$
+oil and gas: 7 T$
+insurance: 10 T$
+agriculture: 10 T$
+healthcare: 10 T$
+construction: 10 T$
+
+#supermarket
+austria: Billa
+france: Carrefour, Auchan
+germany: Aldi, Edeka (Netto), Metro, Penny, Rewe (Penny), Schwarz (Kaufland, Lidl), Norma
+spain: Mercadona
+netherlands: Ahold (Albert), SPAR
+swiss: Migros (Tegut)
+uk: Tesco
+usa: 7-Eleven, Costco, Kroger, Target, Walmart
+japan: Aeon
+
+#retail
+germany: Hornbach, Tengelmann (KiK, Obi)
+usa: Home Depot, Lowe's
+
+#department store
+spain: El Corte Inglés
+uk: Marks and Spencer
+usa: Macy's, Kohl's, Nordstrom
+
+#automobile
+china: BYD, Geely, Chery, central-state (Dongfeng, FAW, Changan), local-state (SAIC, BAIC), GWM
+france: Renault
+germany: Volkswagen (Audi, Porsche, Cupra, Seat, Škoda), BMW, Daimler (Mercedes-Benz)
+japan: Toyota, Honda, Mazda, Mitsubishi, Nissan, Subaru, Suzuki
+korea: Hyundai / Kia
+netherlands: Stellantis (Chrysler, Citroën, Fiat, Opel, Peugeot)
+usa: General Motors (Chevrolet), Ford
+
+#automotive
+france: Michelin
+germany: Continental
+italy: Pirelli
+japan: Bridgestone
+
+#food
+france: Danone
+germany: Haribo, Müller, Storck (Merci, nimm2, Toffifee)
+italy: Ferrero (Kinder, Nutella)
+swiss: Nestlé (Maggi, Nesquik, Orion), Lindt
+uk: Unilever (Magnum)
+usa: Hershey's, Kraft Heinz, Mars (M&M's), Mondelez (Cadbury, Figaro, Milka, Toblerone, Oreo)
+
+#fast food
+usa: Burger King, Chipotle, Domino's Pizza, McDonald's, Subway, Wendy's, Yum! (KFC, Pizza Hut, Taco Bell)
+
+#beverage
+belgium: AB InBev (Budweiser)
+netherlands: Heineken
+denmark: Carlsberg
+uk: Diageo (Guinness, Baileys, Smirnoff, Captain Morgan)
+usa: Coca-Cola, PepsiCo, Starbucks
+france: Pernod Ricard (Absolut, Becherovka, Jameson, Malibu)
+japan: Asahi (Pilsner Urquell, Kozel)
+
+#footwear
+germany: Adidas, Puma
+usa: Crocs, Nike
+
+#clothing
+france: Decathlon
+germany: Zalando
+italy: Calzedonia, Geox
+spain: Inditex (Zara)
+sweden: H&M
+us: Ralph Lauren, Levi Strauss, Guess
+
+#luxury
+france: LVMH (Louis Vuitton), Kering (Gucci), Chanel, Dior
+italy: Armani, Prada
+
+#chemical
+germany: BASF, Henkel (Persil, Perwoll, Silan)
+uk: Ineos, Linde, Unilever (Dove)
+usa: Colgate-Palmolive, Dow, DuPont, Procter & Gamble (Ariel, Tide)
+
+#petrochemical
+Saudi Arabia
+- SABIC:
+Iran
+- BIPC:
+
+#cosmetics
+france: L'Oreal
+germany: Nivea
+us: Estée Lauder
+
+#steel
+germany: ThyssenKrupp
+luxembourg: ArcelorMittal
+usa: Cleveland-Cliffs, Nucor
+
+#telecom
+china: China Mobile
+france: Orange
+germany: Deutsche Telekom (T-Mobile), 1&1
+spain: Telefónica (O2)
+uk: Vodafone
+usa: AT&T, Comcast (NBC/Peacock, Sky), Verizon
+
+#bank
+china: Industrial & Commercial Bank, Construction Bank, Agricultural Bank, Bank of China, Merchants Bank, Postal Savings Bank, Bank of Communications
+usa: Bank of America, JPMorgan Chase, Wells Fargo, Citigroup
+france: BNP Paribas (Cetelem), Crédit Agricole, Société Générale, BPCE, Crédit Mutuel
+uk: Barclays, HSBC, Lloyds
+spain: Santander, BBVA, Caixa, Sabadell
+canada: Royal Bank of Canada, Toronto-Dominion Bank, Bank of Nova Scotia, Bank of Montreal
+swiss: UBS (Credit Suisse)
+germany: Deutsche Bank, Commerzbank, DZ Bank
+netherlands: ING, Rabobank
+italy: Intesa Sanpaolo, UniCredit
+russia: Sberbank
+austria: Erste
+finland: Nordea
+denmark: Danske Bank
+sweden: SEB, Handelsbanken, Swedbank
+
+#insurance
+france: Axa
+germany: Allianz, Hannover Re, Munich Re
+italy: Generali
+netherlands: Aegon
+swiss: Chubb, Swiss Re
+uk: Aviva
+usa: AIG, Cigna, MetLife, UnitedHealth, Prudential
+
+#hotel
+canada: Four Seasons
+france: Accor (Ibis)
+swiss: Kempinski
+uk: IHG (Crowne Plaza, Holiday Inn)
+usa: Hilton, Hyatt, Marriott (Sheraton)
+
+#electric appliance
+china: Huawei
+germany: Bosch, Braun, Miele
+japan: Fujitsu, Hitachi, NEC, Omron, Panasonic, Toshiba
+korea: LG, Samsung
+netherlands: Philips
+slovenia: Gorenje
+sweden: Electrolux (AEG)
+usa: Whirlpool
+
+#telecommunication equipment
+finland: Nokia
+sweden: Ericsson
+usa: Cisco, Juniper Networks, Motorola
+
+#optics/photography
+japan: Canon, Fujifilm, Nikon, Olympus
+usa: Kodak
+germany: Zeiss, Leica
+netherlands: ASML
+
+#photonics
+germany: Osram
+
+#computer technology
+china: Lenovo
+japan: Brother, Epson, Sony (PlayStation)
+usa: Apple (iPhone), Dell, HP, Xerox, F5
+
+#conglomerate
+germany: Siemens
+spain: Mondragon (Eroski)
+india: Tata Group
+usa: General Electric, Honeywell
+vietnam: Vingroup
+
+#semiconductors
+taiwan: TSMC
+usa: AMD, Broadcom, Intel, Micron, Nvidia, Qualcomm, Texas Instruments 
+
+#software
+canada: CGI
+germany: SAP
+ireland: Accenture
+usa: Adobe (Photoshop), IBM, Microsoft (Azure, Windows, Office, Xbox, LinkedIn), Oracle (Java), Salesforce
+japan: Nintendo
+poland: Asseco
+
+#internet
+china: Alibaba (Taobao, Alipay, AliExpress, Youku, Lazada), Baidu (iQIYI), ByteDance (TikTok), JD, Pinduoduo, Meituan, Tencent, Bilibili
+usa: Alphabet (Google, YouTube, Android, Chrome, Gmail, Waymo), Amazon (AWS, Audible), Meta (Facebook, Instagram, WhatsApp, Threads, Oculus)
+sweden: Spotify
+=online retail
+germany: Otto (Hermes)
+poland: Allegro
+
+#ai
+usa: Anthropic (Claude), OpenAI (ChatGPT)
+
+#pharmaceutics
+france: Sanofi
+germany: Bayer, Merck
+swiss: Novartis, Roche
+uk: AstraZeneca, GlaxoSmithKline
+usa: Abbvie, Bristol Myers Squibb, Johnson & Johnson, Merck, Pfizer
+israel: Teva
+
+#pharmacy
+usa: CVS, Walgreens
+
+#healthcare
+ireland: Medtronic
+us: Abbott, Thermo Fisher
+
+#healthcare
+germany: Fresenius
+us: DaVita
+
+#media
+canada: Thomson Reuters
+usa: Disney (Pixar, Marvel, Lucasfilm, 20th Century, ABC), Netflix, Paramount (Nickelodeon, CBS), Warner Bros (HBO, DC, Hanna-Barbera)
+japan: Nippon Television
+
+#defense
+brazil: Embraer
+china: Comac
+eu: Airbus
+france: Thales, Dassault (Rafale), Safran (engines)
+germany: Rheinmetall, MTU Aero Engines
+italy: Leonardo (helicopters)
+sweden: SAAB (Gripen)
+uk: BAE Systems, Rolls-Royce (engines)
+usa: Boeing, Lockheed Martin (Sikorsky), Northrop Grumman, RTX Raytheon (Pratt & Whitney), L3Harris, GE Aerospace (engines)
+israel: Rafael
+
+#oil
+brasil: Petrobras
+china: PetroChina, Sinopec
+france: TotalEnergies
+italy: Eni
+norway: Equinor
+russia: Gazprom, Lukoil, Rosneft
+poland: Orlen
+saudi arabia: Saudi Aramco
+uk: BP, Shell
+usa: ExxonMobil, Chevron, Valero
+
+#materials
+australia: BHP Group, Rio Tinto
+brazil: Vale
+swiss: Glencore
+
+#publishers
+denmark: Egmont
+france: Hachette (Orbit)
+germany: Bertelsmann (Penguin Random), Holtzbrinck (Droemer Knaur, Macmillan, Tor)
+uk: Pearson
+usa: HarperCollins
+
+#shipping
+china: COSCO
+denmark: Maersk
+france: CMA CGM
+germany: Hapag-Lloyd
+swiss: MSC (Mediterranean Shipping Company)
+taiwan: Evergreen, Yang Ming
+
+#transport
+france: La Poste (DPD)
+germany: Deutsche Post (DHL)
+uk: Royal Mail (GLS)
+usa: FedEx, UPS
+
+#train/bus
+germany: Deutsche Bahn (Arriva), Flix
+
+#airline
+australia: Qantas
+france: Air France - KLM
+germany: Lufthansa (Austrian Airlines), Condor, TUI
+hungary: Wizz Air
+ireland: Ryanair
+poland: LOT
+turkey: Turkish Airlines, Pegasus
+uk: EasyJet, International Airlines Group (British Airways, Iberia, Vueling)
+usa: American Airlines, Delta Air Lines, Southwest Airlines, United Airlines
+
+#furniture
+denmark: Jysk
+sweden: IKEA
+
+#toys
+denmark: Lego
+usa: Hasbro (D&D, MtG), Mattel (Barbie)
+
+#accounting
+netherlands: KPMG
+uk: Deloitte, Ernst & Young, PricewaterhouseCoopers
+
+#payment
+usa: American Express, PayPal (Venmo), Mastercard, Visa, Square, Fiserv (First Data)
+uk: Wise (TransferWise)
+netherlands: PayU, Adyen
+sweden: Klarna, Trustly
+ireland: Stripe
+
+#finance
+usa: Berkshire Hathaway, BlackRock, Morgan Stanley, Goldman Sachs
+japan: Nomura Group
+
+#industrial
+japan: Komatsu
+sweden: Sandvik
+us: 3M, Caterpillar, Danaher, Deere, Emerson, Rockwell
+
+#construction
+austria: Strabag
+france: Vinci
+germany: Hochtief
+spain: ACS Group
+sweden: Skanska
+
+#real estate
+us: CBRE, Prologis, Equinix, Digital Realty, Realty Income, Welltower, Crown Castle, American Tower, Simon Property Group
+germany: Vonovia

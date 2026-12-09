@@ -1,0 +1,231 @@
+# life-death
+V žiť
+N život
+AN živý : adverb živo
+N živý tvor
+V zažiť
+N zážitok
+V prežiť
+V oživiť
+AN bezvládny : adverb bezvládne
+V ožiť
+V vyžiť sa
+AN mŕtvy
+N smrť
+N narodenie
+V zabiť
+AN smrteľný (smrtiaci)
+N mŕtvy
+V zomrieť
+AN smrteľný (podliehajúci smrti)
+V vymrieť
+AN vymretý
+V odumrieť
+V zahynúť
+AN zosnulý
+N zosnulý
+N pôrod
+V porodiť
+AN narodený
+V rásť
+N rast
+V vyrastať
+AN starý
+N vek
+V starnúť
+V mladnúť
+V zastarať
+AN staromódny : adverb staromódne
+AN prastarý
+AN mladý : adverb mlado
+AN zrelý
+N zrelosť
+V dozrievať
+AN nezrelý
+V dozrieť
+V pochovať
+N mŕtvola
+V existovať
+V rozmnožovať sa
+N rozmnožovanie
+V páriť sa
+N párenie : of rozmnožovanie @ zvieratá
+V vyliahnuť sa
+N potomok
+N dorast
+AN tehotná
+N tehotenstvo
+V prijať (hosťa)
+N recepcia
+N príjemca
+N počatie
+V chátrať
+N rozpad
+V hniť
+V udusiť
+N hnitie
+N zdochlina
+V ošedivieť
+AN zhnitý
+
+# sleep-and-rest
+V spať
+V bdieť
+N spánok (stav)
+N bdenie
+AN ospalý : adverb ospalo
+V zaspať
+V prespať
+V vyspať sa
+PHR prezimovať
+AN bdelý
+V zobudiť sa
+V prebudiť sa
+V budiť
+V odpočívať
+V oddýchnuť si
+AN unavený
+N únava
+V unaviť
+AN neúnavný : adverb neúnavne
+AN vyčerpaný
+V vysiliť
+N vyčerpanie
+V zívať
+V chrápať
+V začervenať sa
+N červeň
+V driemať
+N zdriemnutie -- krátky spánok
+N ospalosť -- stav ospalého
+N zívnutie -- jedno zívnutie
+
+# breathing-and-digestion
+V dýchať
+N dych
+V vdychovať
+V vydychovať
+N dýchanie
+AN bez dychu
+V tráviť
+N trávenie
+V prehĺtať
+N dúšok
+N štikútavka
+V zadúšať sa
+V žuť
+N žuvačka
+V hrýzť
+N uhryznutie
+V odhryznúť
+AN hryzavý
+V pľuť
+V vypľuť
+V slintať
+V dychčať
+V ťažko dýchať
+V škrtiť
+V uškrtiť
+N hovno
+V nadúvať
+N vdych
+N výdych
+V nahryznúť
+V rozhryznúť
+V zahryznúť
+V mľaskať
+V grgať
+V vyplakať sa
+V zabehnúť -- zabehlo mi (pri jedle, pití), zaskočiť; nie bežať
+V odkašľať si
+V pokašliavať
+V smrkať
+V prdnúť
+
+# body-reactions
+V uspať
+V chvieť sa
+V mrkať
+N tlkot srdca
+N búšenie srdca
+N látková výmena
+V zmĺknuť
+AN silný ako medveď
+N chvenie -- chvenie tela, trasenie
+V pulzovať
+V opiť sa -- piť, až kým človek nie je opitý
+V súložiť
+V vystriekať sa -- mať ejakuláciu
+V honiť si
+V vzlykať
+V prskať
+V vypotiť
+V prepotiť
+V ceriť
+N enzým
+
+# nourishment
+V jesť
+V žrať : of jesť @ zvieratá
+V piť
+V utopiť sa
+V vypiť
+N hlad
+N sýtosť
+AN hladný
+V hladovať
+V zomrieť od hladu
+N hladomor
+N smäd
+AN smädný
+V zomrieť od smädu
+N chuť do jedla
+PHR dobrú chuť
+V kŕmiť
+N kŕmenie
+V sať
+V dojčiť
+N potrava
+V živiť
+N výživa
+V konzumovať : of jesť @ formálne
+V srkať
+V lízať
+V olízať
+V hlodať
+V chrúmať
+V prejesť sa
+V hodovať
+V napchávať sa
+V maškrtiť
+V občerstviť
+N labužník
+V odpiť -- napiť sa trochu
+V vykrmovať
+V vylízať
+V cmúľať
+
+# senses-instinct
+N inštinkt
+AN inštinktívny : adverb inštinktívne
+N reflex
+V omámiť -- zbaviť jasného vedomia, opojiť
+
+# growth-adaptation
+N puberta
+V vyvíjať sa
+V zvliekať kožu
+N zvliekanie kože
+V prosperovať
+V zakoreniť sa
+V uhynúť : of zomrieť @ zvieratá
+V vyprchať
+V zrásť
+V dorásť
+V rozrastať sa
+V oplodniť
+V chradnúť
+N mutácia
+
+# more
+N ekosystém

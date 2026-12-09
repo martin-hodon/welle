@@ -1,0 +1,82 @@
+#Protista: eukaryotes not plant, animal or fungus (paraphyletic), mostly single-celled
+- order: flagellates -> SAR -> haptophytes -> amoebae -> animal relatives -> plant line
+Protozoa: animal-like, heterotrophic, motile (old term)
+Algae: photosynthetic, no true roots, stems, leaves
+Red + green algae: see plants
+Movement: flagella (flagellates), cilia (ciliates), pseudopodia (amoebae), gliding (apicomplexans)
+Cyst: dormant resistant stage, survives outside host -> transmission (Giardia, Entamoeba)
+Contractile vacuole: pumps out excess water, freshwater protists
+Secondary endosymbiosis: eukaryotic alga engulfed -> chloroplast with 3-4 membranes (diatoms, brown algae, Euglena, dinoflagellates), primary see cell
+Plankton: drifting, phytoplankton ~half of global photosynthesis + oxygen (diatoms, dinoflagellates, coccolithophores + cyanobacteria)
+
+#Discoba: flagellates, part of former Excavata
+=Euglenozoa: flagellates, many parasites
+Euglena: green, secondary chloroplasts, red eyespot, flexible pellicle, freshwater, mixotroph
+Trypanosoma cruzi: infects blood + heart cells, tropical America
+- spread: feces of kissing bugs (Triatominae) rubbed into bite
+- causes: Chagas disease (fever, headache; decades later heart failure, enlarged gut)
+Trypanosoma brucei: infects blood, later brain, tropical Africa, changes surface coat (antigenic variation)
+- spread: tsetse fly
+- causes: sleeping sickness (fever, headache, joint pain -> confusion, sleep disorder, death)
+Leishmania: invades macrophages, skin, liver + spleen, tropics + Mediterranean
+- spread: sandflies
+- causes: leishmaniasis, skin ulcers or visceral form (fever, enlarged liver + spleen)
+=Percolozoa / Heterolobosea: amoeboflagellates, bacterivores in soil + freshwater
+Naegleria fowleri [Brain-eating amoeba]: warm freshwater, enters through nose
+- causes: fatal brain infection (meningoencephalitis, >95% death)
+
+#Metamonada: anaerobic flagellates, reduced mitochondria
+Giardia: attaches to small intestine (sucking disc), cysts
+- spread: contaminated water (hikers, travelers)
+- causes: giardiasis (widespread, fatty diarrhea, abdominal pain, bloating)
+Trichomonas vaginalis: common sexually transmitted infection
+- causes: trichomoniasis (vaginal discharge, itch; men often no symptoms)
+Termite gut flagellates: digest wood cellulose for host (Trichonympha)
+
+#SAR: Stramenopiles + Alveolata + Rhizaria, largest protist supergroup
+=Stramenopiles / Heterokonts: two unequal flagella (one hairy)
+Diatoms: glass shell (silica frustule) of two halves, major phytoplankton, fossil deposits = diatomaceous earth
+Brown algae (Phaeophyceae): multicellular, kelp forests (giant kelp up to ~45 m), alginate thickener, Sargassum (floating, Sargasso Sea)
+Oomycetes / Water molds: fungus-like hyphae, cellulose wall (not chitin)
+- Phytophthora infestans: potato blight -> Irish famine [1845-1849]
+=Alveolata: flattened sacs (alveoli) under cell membrane
+Ciliates: cilia, two nuclei (macronucleus for genes in use + micronucleus for sex), conjugation (Paramecium slipper-shaped, Stentor trumpet, Vorticella stalked)
+- Ichthyophthirius [Ich]: white spot disease of aquarium + farmed fish
+Dinoflagellates: two flagella in grooves, cellulose plates
+- red tides: toxic blooms, saxitoxin -> shellfish poisoning, see toxins
+- bioluminescence: glowing waves (Noctiluca)
+- zooxanthellae (Symbiodinium): in corals, give sugar; expelled under heat -> coral bleaching
+Apicomplexa: parasites, apical complex for cell invasion, relict plastid (apicoplast), gliding (Plasmodium, Toxoplasma, Cryptosporidium)
+Plasmodium: life cycle mosquito (sexual) -> liver -> red blood cells (cyclic fever every 2-3 days); P. falciparum deadliest
+- spread: Anopheles mosquitoes, tropics
+- causes: malaria (fever, chills, anemia, jaundice, headache, vomiting), ~600k deaths/year mostly African children
+- treatment: artemisinin combinations, see drugs
+- vaccine: RTS,S [2021], R21 [2023]
+- protection: sickle cell trait
+Toxoplasma gondii: sexual reproduction only in cats, intermediate host any warm-blooded animal, ~1/3 of humans latent, infected rodents lose fear of cats
+- spread: cat feces, undercooked meat
+- causes: toxoplasmosis (mostly mild flu-like; cysts in muscle, brain, eyes; dangerous to fetus + immunosuppressed)
+Cryptosporidium: infects small intestine, chlorine-resistant
+- spread: contaminated water (pools)
+- causes: cryptosporidiosis (watery diarrhea)
+=Rhizaria: thin thread-like pseudopodia
+Foraminifera: chambered calcium carbonate shells, marine, fossils -> limestone (nummulites in Giza pyramid stone)
+Radiolaria: ornate silica skeletons, marine plankton (Haeckel drawings)
+
+#Haptophyta
+Coccolithophores: calcite plates (coccoliths), blooms visible from space (Emiliania huxleyi), Cretaceous chalk (white cliffs of Dover)
+
+#Amoebozoa: lobe-shaped pseudopodia
+Amoeba proteus: classic freshwater amoeba, phagocytosis
+Acanthamoeba: soil + tap water, eye infection in contact lens wearers (keratitis)
+Entamoeba histolytica: infects large intestine + liver, cysts
+- spread: contaminated water + food
+- causes: amoebiasis (abdominal pain, bloody diarrhea, liver abscess)
+Slime molds: amoebae with fruiting bodies, decompose
+- plasmodial (Myxogastria): one giant multinucleate cell, Physarum finds shortest path through maze
+- cellular (Dictyostelium): single amoebae aggregate on starvation (cAMP signal) -> slug -> stalked fruiting body
+
+#Opisthokonta: protist relatives of animals + fungi
+Choanoflagellates: collar of microvilli around flagellum ≈ sponge choanocytes, closest living relatives of animals, some colonial
+
+#Archaeplastida: red algae + green algae + land plants, see plants

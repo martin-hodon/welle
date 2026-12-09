@@ -1,0 +1,138 @@
+#Reproduction
+Asexual: one parent, clones, fast, no mixing
+Sexual: two gametes fuse, recombination, variation (against parasites + changing environment), cost of males + mating
+=Asexual modes
+Binary fission: split in two (bacteria, amoebae)
+Budding: outgrowth detaches (yeast, Hydra)
+Fragmentation: pieces regrow (starfish, planarian, sponges)
+Vegetative propagation: runners, tubers, bulbs, cuttings (strawberry, potato), see plant-body
+Sporulation: spores (fungi, ferns, mosses)
+Strobilation: polyp splits horizontally into stack of juvenile medusae (Scyphozoa jellyfish)
+Parthenogenesis: embryo from unfertilized egg (aphids, Daphnia, some lizards, sharks, Komodo dragon)
+- Thelytoky: unfertilized eggs -> females (whiptail lizards, aphids)
+- Arrhenotoky: unfertilized eggs -> males (haplodiploidy in bees, ants, wasps)
+- Automixis: fusion of products of same meiosis, with recombination (reptiles, sharks)
+Apomixis: plants, seeds without fertilization, clonal (dandelion, many brambles)
+=Sexual systems
+Gonochorism: separate sexes (most animals)
+Hermaphroditism: one individual with both sexes
+- simultaneous: both at once (earthworm, snail, many plants)
+- sequential: protandry male -> female (clownfish), protogyny female -> male (wrasse, parrotfish)
+Autogamy: self-fertilization (many flowering plants, some hermaphrodites)
+Alternation of generations: haploid gametophyte <> diploid sporophyte (plants, many algae), see plants
+Polyp + medusa cycle: sessile asexual polyp <> free sexual medusa (Cnidaria), see invertebrates
+Mating systems (monogamy, polygyny, ...): see ethology
+=Fertilization + birth
+External: in water, many gametes (most fish, frogs, corals)
+Internal: in female tract, fewer gametes, land animals
+Oviparity: egg laid, develops outside (birds, most reptiles, monotremes, insects)
+Ovoviviparity / aplacental viviparity (newer term): egg retained, hatches inside, no placenta (some sharks, vipers, guppies ?)
+Viviparity: live birth, nourished by mother (placental mammals, marsupials, some sharks + lizards)
+- Adenotrophic viviparity: single larva in uterus fed by milk glands, born ready to pupate (tsetse fly)
+=Life history strategies: r/K = dated model, replaced by life-history theory ?
+r-selection: many small offspring, little care, short life (rodents, insects, fish)
+K-selection: few large offspring, much care, long life (elephant, whale, great apes, eagle)
+Semelparity: one breeding then death (Pacific salmon, mayflies, octopus, agave, bamboo)
+Iteroparity: repeated breeding (most vertebrates, trees)
+Fecundity: reproductive output per time
+Sexual bimaturism: sexes mature at different ages, females usually earlier
+
+#Gametes
+Anisogamy: unequal gametes, basis of sexes
+- male: sperm (in pollen for seed plants), many, small, motile, cheap
+- female: egg (in ovule for seed plants), few, large, non-motile, yolk-rich
+Isogamy: equal gametes (many algae, fungi), mating types instead of sexes
+Gametogenesis: by meiosis, see cell
+- spermatogenesis: continuous from puberty, 4 sperm per meiosis, ~70 days, ~100M per day
+- oogenesis: starts before birth, arrested in prophase I until ovulation, 1 egg + 2-3 polar bodies, ~400 ovulations per life
+Sperm: ~50 μm, head (nucleus + acrosome enzymes) + midpiece (mitochondria) + flagellum
+Egg / Ovum: ~0.1 mm, largest human cell, zona pellucida coat
+Fertilization: sperm capacitation -> acrosome reaction -> one sperm fuses -> block to polyspermy -> karyogamy (nuclei fuse) -> zygote
+
+#Sex determination
+Genetic: by chromosomes
+- XY: male heterogametic (mammals, many insects), SRY gene on Y -> testis in mammals
+- ZW: female heterogametic (birds, butterflies, some reptiles)
+- X0: males with single X (grasshoppers, many insects)
+- Haplodiploidy: haploid males from unfertilized eggs, diploid females (bees, ants, wasps)
+-- sisters related 3/4, mother-daughter 1/2 -> eusociality via kin selection, see evolution
+-- queen + workers (female), drones (male)
+Environmental: by conditions
+- Temperature-dependent: incubation temperature (crocodiles, most turtles, tuatara)
+- Social: sex change by group status (clownfish, wrasse)
+Disorders of sex development: SRY loss -> XY female (Swyer), 47,XXY (Klinefelter), 45,X (Turner), see diseases
+X-inactivation: see genetics
+
+#Embryo: human timeline from fertilization
+Zygote: day 0, diploid, totipotent
+Cleavage: divisions without growth, cells smaller (blastomeres)
+Morula: ~16 cells, day 3-4, solid ball
+Blastula: hollow ball with cavity (blastocoel), general animal stage
+Blastocyst: mammal blastula, ~100-200 cells, day 5, blastocoel formed by cavitation
+- Trophoblast: outer layer -> placenta
+- Inner cell mass: -> embryo, source of embryonic stem cells
+-- Epiblast: -> embryo proper + amnion
+-- Hypoblast: -> yolk sac
+Implantation / Nidation: day 6-10, blastocyst invades endometrium
+- Syncytiotrophoblast: multinucleate layer without cell boundaries, invades uterine wall, makes hCG (pregnancy test)
+- Cytotrophoblast: inner cellular layer, divides + fuses into syncytiotrophoblast
+Gastrulation: week 3, three germ layers + body axes
+- Ectoderm: epidermis, nervous system, neural crest
+- Mesoderm: muscle, bone, heart, blood + vessels, kidney, gonads
+- Endoderm: gut lining, lungs, liver, pancreas
+Neurulation: week 3-4, neural plate folds into neural tube (failure -> spina bifida, folic acid prevents)
+Organogenesis: weeks 3-8, organ formation, most sensitive to teratogens (thalidomide, alcohol)
+Fetus: from week 9 to birth, growth + maturation
+Gestation: ~40 weeks from last period (~38 from conception), three trimesters
+Blastopore fate: see life
+=Extraembryonic membranes: amniotes
+Amnion: inner, fluid-filled sac cushioning embryo
+Chorion: outer, gas exchange, part of placenta
+Yolk sac: early nutrition (birds, reptiles), early blood cells (mammals)
+Allantois: waste + gas exchange (egg), umbilical vessels (mammals)
+Placenta: maternal-fetal exchange organ, hormones (hCG, progesterone)
+Hydatidiform mole / Molar pregnancy: egg without nucleus or two sperm, trophoblast overgrowth, no normal embryo
+=Patterning: positional information
+Morphogen: diffusing signal, cell fate by concentration gradient (BMP, Sonic hedgehog, WNT, retinoic acid), see metabolism #Signaling pathways
+Hox genes: homeobox TFs, order on chromosome = order along body (colinearity), conserved fly -> human
+- Homeosis: one body part replaced by another (Antennapedia fly, legs instead of antennae)
+Induction: one tissue signals neighbor to change fate (Spemann organizer [1924])
+Apoptosis in development: separates fingers, removes tadpole tail
+=Stem cells: by potency
+Totipotent: all cells incl. placenta (zygote, early blastomeres)
+Pluripotent: all body cells (embryonic stem cells ESC from inner cell mass)
+- iPSC (induced pluripotent): somatic cells reprogrammed by OCT4 + SOX2 + KLF4 + MYC (Yamanaka [2006])
+Multipotent: one lineage (hematopoietic -> all blood cells, mesenchymal -> bone, cartilage, fat)
+Unipotent: one cell type (skin basal cells, muscle satellite cells)
+
+#Growth + life cycle
+=Metamorphosis
+Complete (holometabolous): egg -> larva -> pupa -> adult (beetles, flies, butterflies, bees)
+Incomplete (hemimetabolous): egg -> nymph -> adult, nymph like small adult (grasshoppers, bugs, dragonflies)
+Amphibian: tadpole -> frog, triggered by thyroid hormone
+Neoteny: adult keeps juvenile traits (axolotl stays aquatic larva-like, human flat face + big brain ?)
+Molting: periodic shedding of outer layer
+- Ecdysis: arthropods shed exoskeleton to grow, ecdysone hormone
+-- apolysis (old cuticle separates) -> ecdysis (shedding) -> sclerotization (new cuticle hardens)
+- Skin shedding: reptiles (whole in snakes)
+- Coat change: winter <> summer fur or feathers (arctic fox, stoat, ptarmigan)
+=Human growth
+Infancy: fastest growth after birth
+Slow growth period (SGP): mid-childhood, pre-pubertal slowdown
+Puberty: growth spurt (girls ~2 years earlier), sex hormones close growth plates
+Ossification: see anatomy
+Fetal origins hypothesis (Barker): conditions in womb program later disease risk (famine -> diabetes, heart disease)
+=Regeneration
+Whole-body: planarians, Hydra
+Limbs + organs: axolotl, newts, starfish, lizard tail (autotomy)
+Heart muscle: regrows in fish (zebrafish), newts, lizards, not in adult mammals + birds (endothermy, high-pressure heart ?)
+Human: liver (up to ~70% removed), skin, blood, bone, fingertip in children
+Teeth: USAG1 blocks BMP, antibodies against it regrow teeth in mice ?
+=Aging / Senescence
+Hayflick limit: ~50 divisions of human somatic cells (telomere shortening)
+DNA damage theory: accumulated unrepaired damage, especially in slow-dividing cells (brain, heart)
+Other drivers: mitochondrial dysfunction, protein aggregation, stem cell exhaustion, epigenetic drift, chronic inflammation
+Lifespan factors: caloric restriction, mTOR + insulin signaling down, sirtuins (lab animals)
+Negligible senescence: naked mole-rat, some tortoises, rockfish, bristlecone pine
+Biological immortality: Turritopsis jellyfish reverts medusa -> polyp
+Progeria (children) + Werner syndrome (adults): accelerated aging, see diseases

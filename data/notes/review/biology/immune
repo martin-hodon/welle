@@ -1,0 +1,133 @@
+#Basics
+Immune system: innate (inborn, fast, nonspecific) + adaptive (learned, slow at first, specific, memory)
+=Lines of defense: outside -> inside
+Barriers: skin (keratin, acidic pH ~5, sebum), mucus + cilia, stomach acid, lysozyme (tears, saliva), defensins, microbiome
+Innate response: phagocytes, NK cells, complement, inflammation, fever, interferons; minutes-hours
+Adaptive response: T + B cells, antibodies, memory; ~1-2 weeks on first contact, days on repeat
+Humoral <> Cell-mediated immunity: antibodies (B cells) <> T cells
+=Recognition
+Antigen: molecule recognized by antibody or T-cell receptor
+Epitope <> Paratope: bound part of antigen <> binding site of antibody
+Pathogen-associated molecular pattern (PAMP): conserved microbe molecules (LPS, flagellin, viral RNA), bound by pattern recognition receptors (Toll-like receptors)
+Damage-associated molecular pattern (DAMP): molecules from damaged own cells -> sterile inflammation
+Tolerance: no attack on self; failure -> autoimmunity
+Major histocompatibility complex (MHC) / HLA in humans: highly polymorphic cell-surface proteins presenting peptides; decides transplant match; mate choice prefers MHC diversity ?
+- Class I: all nucleated cells (not RBC), shows inner peptides -> CD8+ killer T cells (viruses, tumors)
+- Class II: antigen-presenting cells, shows engulfed peptides -> CD4+ helper T cells (extracellular bacteria)
+Antigen-presenting cell (APC): dendritic cells (strongest), macrophages, B cells
+
+#Cells: leukocytes / white blood cells, 4-10 G/l, from bone marrow stem cells
+Differential: neutrophils 50-70%, lymphocytes 20-40%, monocytes 2-8%, eosinophils 1-4%, basophils <1%
+Phagocyte: engulfs + digests particles (neutrophils, macrophages, dendritic cells)
+Granulocyte: innate, cytoplasm with granules (neutrophils, eosinophils, basophils; mast cells similar)
+=Myeloid line: innate
+Neutrophil: most abundant, granulocyte + phagocyte, short-lived (~1 day), highly mobile, first at site, pus
+- ingests opsonin-coated microbes, 3 granule types, amplifies inflammation
+- NETs: webs of own DNA with proteases, trap microbes
+Eosinophil: granulocyte, parasitic worms, allergy + asthma
+Basophil: granulocyte, rarest, lobed nucleus, histamine + heparin granules, IgE on surface -> release on antigen contact (allergy)
+Mast cell: in tissues (skin, mucosa), round nucleus, ≈ basophil (histamine + heparin, IgE), main trigger of allergy
+Monocyte: largest WBC, blood -> tissue -> macrophage or dendritic cell
+Macrophage: large phagocyte, digests pathogens + dead cells, presents antigen, cytokines
+- tissue forms: Kupffer cell (liver), microglia (brain), alveolar macrophage (lung), osteoclast (bone), Hofbauer cell (placenta)
+Dendritic cell (DC): sentinel in tissues (Langerhans cell in skin), takes up antigen -> migrates to lymph node -> activates matching T cell; links innate -> adaptive
+Plasmacytoid dendritic cell: large amounts of interferon in viral infection
+=Lymphoid line: adaptive (+ NK)
+Natural killer cell (NK): innate lymphocyte, kills virus-infected + tumor cells lacking MHC I ("missing self") or stressed, perforin + granzymes -> apoptosis or lysis
+T cell: matures in thymus, T-cell receptor (TCR) recognizes peptide on MHC, divides rapidly after activation by dendritic cell
+- Helper T (CD4+): MHC II, cytokines, activates B cells + killer T cells + macrophages; target of HIV
+- Cytotoxic / Killer T (CD8+): MHC I, kills infected + cancer cells (perforin, granzymes); two-step activation (dendritic cell + helper T)
+- Regulatory T (Treg, CD4+): suppresses response, prevents autoimmunity
+- Memory T: long-lived, fast response on repeat contact
+- after clearance: most effector cells die by apoptosis, some stay as memory
+B cell: matures in bone marrow, B-cell receptor = membrane antibody, binds intact antigens directly (wider range than T cells), easier when complement-coated
+- activation: antigen + helper T signal -> clonal expansion -> plasma cells + memory B cells
+- presents processed antigen pieces to T cells
+- Plasma cell: antibody factory; short-lived early in infection, long-lived in bone marrow
+- Memory B cell: years-decades
+Clonal selection: matching lymphocyte multiplies into army of clones
+V(D)J recombination: shuffling of gene segments -> billions of different receptors
+Somatic hypermutation (SHM): mutations in antibody variable regions -> affinity maturation (better antibodies)
+Class switching: IgM -> IgG / IgA / IgE, same specificity
+
+#Antibodies / Immunoglobulins (Ig)
+Structure: large, Y-shaped, 2 heavy + 2 light chains; 2 antigen binding arms (Fab) + stem (Fc, effector)
+Functions: neutralization (block surface), agglutination (clumping, two binding sites), opsonization (tag for phagocytes), complement activation
+=Classes: by serum amount
+IgG: ~75%, 7-16 g/l, monomer, main secondary response, crosses placenta (protects newborn)
+IgA: 1-3 g/l, dimer in secretions (mucosa, saliva, tears, breast milk), most produced overall, no classical complement activation
+IgM: 0.5-2 g/l, pentamer, first response, strongest complement activator
+IgD: trace, on naive B-cell surface, B-cell activation
+IgE: trace, bound to mast cells + basophils, parasitic worms, allergy
+Monoclonal antibodies: one clone, one epitope, therapy (-mab), see drugs
+
+#Complement system: ~30 liver proteins, inactive in blood, protease cascade
+Pathways: classical (antibody -> C1 complex), lectin (mannose-binding lectin on microbe sugars), alternative (spontaneous C3) -> all make C3 convertase
+Common path: C3 -> C3a + C3b -> C5 convertase -> C5a + C5b -> membrane attack complex (MAC, C5b-C9 pore)
+Effects: opsonization (C3b), inflammation + phagocyte attraction (C3a, C5a), lysis (MAC)
+Own cells protected: factors H + I, CD59
+
+#Cytokines + mediators
+Cytokine: small signaling protein, acts on surface receptors, many via JAK-STAT, see metabolism
+Interleukin (IL): between leukocytes (IL-2 T-cell growth, IL-1 + IL-6 fever)
+Interferon (IFN): released by virus-infected cells, blocks protein synthesis in neighbors, raises MHC I
+Chemokine: attracts cells along concentration gradient
+Tumor necrosis factor (TNF-α): inflammation, fever, wasting; target of anti-TNF drugs
+Pyrogen: IL-1, IL-6, TNF -> hypothalamus -> prostaglandin E2 -> raised temperature set point
+Histamine: mast cells + basophils, vasodilation, leaky vessels, itch, bronchoconstriction
+- receptors: H1 smooth muscle + nerves (allergy), H2 stomach acid, H3 brain transmitter release, H4 immune cells
+Bradykinin: kinin cut from kininogen by kallikrein, vasodilation, pain, swelling
+Eicosanoids: from arachidonic acid (COX enzymes, blocked by NSAIDs)
+- Prostaglandins: vasodilation, pain, fever; prostacyclin blocks platelets
+- Thromboxane: platelet aggregation, vasoconstriction
+- Leukotrienes: bronchoconstriction, asthma
+Platelet-activating factor (PAF): phospholipid, inflammation + platelet aggregation
+Cytokine storm: runaway cytokine release, often viral (influenza, COVID-19)
+
+#Inflammation: response to harm (pathogen, burn, insect bite, allergy)
+Cardinal signs: redness, heat, swelling, pain, loss of function
+Sequence: damage or PAMP -> mast cells + macrophages release mediators -> vasodilation + leaky vessels -> plasma + leukocytes into tissue -> phagocytosis -> repair
+Acute: hours-days, neutrophils dominate; pus = dead neutrophils + debris
+Chronic: weeks-years, macrophages + lymphocytes, tissue damage + scarring
+Granuloma: walled-off macrophage cluster in chronic inflammation (tuberculosis, sarcoidosis)
+Fever: set point raised by pyrogens, slows microbes, speeds immune cells
+Acute phase proteins: CRP from liver, infection marker; procalcitonin, see medicine
+
+#Lymphatic system: open one-way system parallel to blood, returns tissue fluid (~2-4 l/day)
+Lymph: tissue fluid ≈ plasma with less protein + lymphocytes; milky from gut (chyle, fat)
+Lymph vessels: valves, flow by muscle movement -> thoracic duct -> left subclavian vein
+Lymph nodes: ~600, bean-shaped filters, B + T cells meet antigen, swell in infection (neck, armpit, groin)
+=Primary lymphoid organs: production + maturation
+Bone marrow: all blood cells, B-cell maturation
+Thymus: behind sternum, two lobes, T-cell maturation, largest in childhood, shrinks after puberty (fat)
+- positive selection (recognizes MHC) + negative selection (no attack on self proteins, shown by AIRE) -> failures die by apoptosis (>95%)
+=Secondary lymphoid organs: immune response
+Spleen: left upper abdomen, largest lymphoid organ, filters blood, removes old RBC + recycles iron, blood cell reserve, defense against encapsulated bacteria
+Tonsils: ring at throat entrance, inhaled + swallowed pathogens, B + T cells, top -> bottom
+- Pharyngeal / Adenoid: back of nasopharynx, large in children
+- Tubal: pair, at Eustachian tube openings
+- Palatine: pair, sides at back of throat, can obstruct breathing
+- Lingual: root of tongue
+MALT (mucosa-associated lymphoid tissue): Peyer's patches in ileum (M cells pass antigens to macrophages + lymphocytes), appendix
+
+#Immunity + vaccination
+Active immunity: own response (infection, vaccine), long-lasting
+Passive immunity: received antibodies (placenta IgG, breast milk IgA, antiserum), weeks-months
+Primary response: first contact, IgM first, peak after ~1-2 weeks
+Secondary response: repeat contact, faster + stronger, IgG, from memory cells
+Vaccination: harmless antigen -> memory without disease; Jenner [1796] cowpox against smallpox
+- live attenuated (measles, mumps, rubella), inactivated (polio IPV, influenza), subunit/toxoid (tetanus, hepatitis B, HPV), mRNA + viral vector (COVID-19)
+Herd immunity: enough immune people block spread, threshold ≈ 1 - 1/R0 (measles R0 12-18 -> ~95%)
+Microbiome: trains immune system, competes with pathogens, see bacteria
+
+#Immune disorders
+=Hypersensitivity: Gell-Coombs types I-IV
+Type I / Immediate: IgE + mast cells, minutes (hay fever, asthma, food allergy, anaphylaxis)
+Type II / Cytotoxic: IgG/IgM against cell surface (transfusion reaction, Rh disease of newborn, Graves' disease)
+Type III / Immune complex: antigen-antibody complexes deposit in vessels + kidneys (lupus, serum sickness); rheumatoid arthritis III/IV ?
+Type IV / Delayed: T cells, 48-72 h (contact dermatitis from nickel or poison ivy, tuberculin skin test, transplant rejection)
+=Other
+Autoimmunity: attack on own tissue (type 1 diabetes, multiple sclerosis, rheumatoid arthritis, celiac disease, Hashimoto's thyroiditis), see diseases
+Immunodeficiency: primary = genetic (SCID, ADA deficiency) <> secondary (HIV/AIDS, chemotherapy, malnutrition), see diseases
+Transplant rejection: HLA mismatch, T cells; graft-versus-host = donor cells attack recipient
+Immunosuppression: glucocorticoids, calcineurin inhibitors (ciclosporin, tacrolimus -> no T-cell activation), see drugs

@@ -1,0 +1,11 @@
+# welle -- what is not committed (README.md: the layout)
+# scratch, backups, screenshots, old copies: anything temporary
+/temp/
+# full or large data no page loads: downloads (local/*/raw), intermediate builds (local/map/work), full-detail
+# layers (local/map/full), corpora and recordings (local/language), the notes' old downloads, the Python venv
+/local/
+# the Rust build's output (rust/mapgeo/build.sh writes js/map/mapgeo.wasm, which is committed)
+/rust/mapgeo/target/
+__pycache__/
+*.pyc
+.tmp*

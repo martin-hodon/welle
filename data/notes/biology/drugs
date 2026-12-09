@@ -1,0 +1,1106 @@
+Drug patent: 20 years (including trials)
+Generic drug: non-proprietary, after patent expiration
+Drug development: research and registration, ~10 years
+Research phases
+- preclinical: non-human subjects
+- phase I: 20-100 subjects, test safety
+- phase II: 100-300 subjects, test efficacy and side effects
+- phase III: 300-3000 subjects, test effectiveness
+Registration: FDA in USA, EMA in EU
+Blinded trial: prevent biases
+- Single-blind: only patient blind to treatment
+- Double-blind: researcher and patient blind
+- Unblinding: person deducing whether treatment group
+- Treatment group: receive treatment
+- Control group: receive placebo
+- Placebo: treatment replacement for control group
+- Active placebo: produces noticeable effects
+Attrition: dropout of trial participants
+Intention-to-treat (ITT) analysis: results analysis based on initial assignment (include dropouts)
+Eroom's law: drug discovery is slower and more expensive despite new technology (opposite of Moore's law)
+Orphan drug: rare medical conditions, government assistance
+Phytotherapy: herbal medicine
+
+True positive rate (TPR) / Sensitivity: true positive versus false negative
+True negative rate (TNR) / Specificity: true negative versus false positive
+False positive rate (FPR): 1 - TNR, type I error, false alarm
+False negative rate (FNR): 1 - TPR, type II error, miss rate
+--
+Positive predictive value (PPV): true positive versus false positive
+Negative predictive value (NPV): true negative versus false negative
+False discovery rate (FDR): 1-PPV
+False omission rate (FOR): 1-NPV
+--
+Positive likelihood ratio (LR+): TPR to FPR, should be above prevalence, probability of disease after test when positive
+Negative likelihood ratio (LR-): FNR to TNR, should be below prevalence, probability of disease after test when negative
+Diagnostic odds ratio (DOR): LR+ to LR-, test performance indicator
+
+#Activity
+Agonist: activates receptor
+Antagonist: blocks receptor
+Inverse agonist: action opposite to agonist
+Efficacy: functional response of drug compared to endogenous agonist
+- Superagonist: >100%
+- Full: 100
+- Partial: 0-100
+- Silent: 0
+- Inverse: <0
+
+Monoclonal antibody: isolating spleen cells and cloning individually selected B cell
+
+ADME: absorption, distribution, metabolism, excretion
+- drug levels and kinetics
+
+#Absorption: administration site to action site
+Dosage
+- capsule: powder/pellets in shell
+- tablet: solid pill
+Administration method
+- Intravenous (IV): into vein
+- Inhalation: breathing
+- Peroral: ingestion
+- Sublingual: under tongue
+- Dermatological: skin
+- Intramuscular
+- Rectal: anus
+- Subcutaneous: under skin
+- Intrathecal: spinal canal
+- Transdermal: skin patch
+- Intravesical: bladder by urinary catheter
+
+#Metabolism
+First pass effect: reduction in drug concentration
+- oral dose needs to be higher if reduction is high
+- metabolism by enzymes in intestines and liver
+- uptake and gradual release in lungs for lipophilic
+- high for e.g. insulin, diazepam, ethanol, lidocaine, morphine
+
+#Pharmacokinetics: plasma concentration in time
+- longer elimination decreases fluctuations
+- shorter dosing interval decreases fluctuations
+- cumulative balance requires ~3x elimination half-time
+Dose: amount administered
+Dosing interval: time between administrations
+Bioavailability: available percentage of drug, depends on administration
+Fluctuation: change within one dosing interval
+Absorption half-life
+Elimination half-life
+Effective dose (ED50): concentration causing response in 50%
+Toxic dose (TD50): concentration causing toxicity in 50%
+Lethal dose (LD50): concentration causing death in 50%
+
+#Side effect
+adverse reaction: genetic factors, allergies
+selectivity: binding of drug to specific cells
+specificity: drug action directly on receptor
+drug interaction: caused by other drugs or food (grapefruit)
+- additive: sum of two
+- synergistic: more than sum of two
+- antagonistic: less than sum of two
+frequency
+- very common: >1/10
+- common: >1/100
+- uncommon: >1/1000
+- rare: >1/10000
+- very rare: >1/100000
+
+#Adverse reactions
+Severe cutaneous adverse reactions (SCAR): type IV
+- affect skin and mucous membranes, blisters, peeling skin
+- Toxic epidermal necrolysis (TEN): more severe
+- Stevens–Johnson syndrome (SJS): less severe
+Maculopapular rash (MPR): small red bumps on skin, type IV
+
+#Food interactions
+Avocado: inductor
+Broccoli: inductor
+Grapefruit: inhibitor
+Soya: inhibitor
+Garlic: antiplatelet
+Ginger: anticoagulant
+
+#Asparaginase
+enzyme breaking down asparagine
+used to treat lymphoblastic leukemia, many side effects
+
+#stimulants: increase alertness
+=Amphetamine
+CNS stimulant, improves cognitive control
+ADHD and narcolepsy treatment
+obesity treatment historically
+recreational drug, addictive
+
+#Anxiolytics: reduce anxiety
+Barbiturates: depressant, general anesthesia
+- Primidone: anticonvulsant, oral
+- Phenobarbital: anticonvulsant, in young children, increases GABA activity
+Benzodiazepines: depressant, GABAA agonist, hypnotic, treat anxiety + insomnia + alcohol withdrawal + epileptic seizures, misused as date rape drug
+- Diazepam (Valium): long-acting, oral + intravenous
+- Oxazepam: slow onset, diazepam metabolite, oral
+- Lorazepam: 
+- Alprazolam (Xanax): fast-acting, oral
+- Brotizolam: short half-life
+- Nitrazepam: oral
+
+=Hypnotics: treat insomnia
+Z-drugs, first line
+- Zolpidem: oral
+- Zopiclone: oral
+- Zaleplon: fast short acting, oral
+benzodiazepines, second line
+- Triazolam: benzodiazepine, fast onset, short half-life, oral
+- Lormetazepam: benzodiazepine, oral
+- Temazepam: benzodiazepine, oral
+- Flunitrazepam / Rohypnol: oral
+
+Flumazenil: GABAA antagonist, antidote to benzodiazepines, intravenous
+
+#Muscle relaxant
+Baclofen: GABAB agonist, oral
+Dantrolene: ryanodine antagonist
+=non-depolarizing: require controlled respiration
+Pancuronium: euthanasia
+Vecuronium: general anesthesia
+Atracurium: general anesthesia
+Cisatracurium: general anesthesia
+Rocuronium: intubation
+=depolarizing
+Suxamethonium/Succinylcholine: blocks acetylcholine, short term for intubation, intravenous
+
+#Xanthines
+Caffeine: CNS stimulant
+Theobromine
+
+#Psychoactive
+Alcohol: ethanol, common recreational drug, liver and brain damage, moderately addictive
+Nicotine: tobacco, recreational drug, addictive, cardiovascular risks, indirectly lung cancer (smoking)
+Cocaine: coca leaves, CNS stimulant, recreational drug, addictive
+Methamphetamine: CNS stimulant, recreational drug, addictive
+Hashish: marihuana flowers, recreational drug
+=Hallucinogens, Psychedelics: altered state of consciousness
+Lysergic acid diethylamide (LSD): recreational drug
+Psilocin: mushrooms
+Psilocybin: mushrooms
+Bufotenin: toads
+Mescaline: cacti
+
+#Antiparasitics
+=Helminths
+Albendazole: inhibits microtubule synthesis, systemic circulation, oral
+Mebendazole: nematodes, inhibits microtubule synthesis, oral
+Praziquantel: tapeworms, trematodes, contracts muscles, systemic circulation, oral
+=
+Lindane: lice + scabies, neurotoxin, topical
+Pyrethroids: products of Chrysanthemum
+- Allethrins: scabies
+Ivermectin: helminths + scabies + lice, binds chloride channel, oral + topical
+Permethrin: scabies + lice, disrupts sodium channel, topical
+=
+Metronidazole: protozoa, damages DNA
+Tinidazole: protozoa, damages DNA
+Nitazoxanide: protozoa
+Suramin: sleeping sickness, injection
+Pentamidine: sleeping sickness, injection + inhalation
+=Antimalarial
+Mefloquine: prevention, oral
+Primaquine: liver stage, prevents relapse, oral
+Artemisinin: contains peroxide ring, oral + injection
+- treatment of malaria and helminths
+- Artemether: with Lumefantrine
+- Artesunate
+Proguanil: prevention, inhibits dihydrofolate reductase, oral
+Atovaquone: toxoplasmosis, malaria with Proguanil, oral
+Quinine: oral + injection
+- treatment of malaria + lupus + rheumatoid arthritis
+- less used for malaria due to serious side effects
+Chloroquine: oral
+- treatment of malaria + lupus + rheumatoid arthritis
+- less used for malaria due to drug resistance
+Hydroxychloroquine: malaria, rheuma, lupus, oral
+Pyrimethamine: toxoplasmosis, oral
+- less used for malaria due to drug resistance
+
+#Antibiotics
+=Inhibit cell wall synthesis, inactivate transpeptidase enzyme
+Penicillins: fungi product, gram positive + syphilis, can cause allergic reaction
+- Benzylpenicillin/Penicillin G: injection
+- Penicillin V: oral
+- Methicillin: staphylococcus, injection
+- Oxacillin: staphylococcus, oral or injection
+- Nafcillin: staphylococcus, injection
+- Dicloxacillin: staphylococcus, oral
+- Flucloxacillin: staphylococcus, oral or injection
+- Ampicillin: also gram negative, injection
+- Amoxicillin: common, also gram negative, oral
+- Piperacillin: also gram negative including resistant Pseudomonas, injection
+Cephalosporin: fungi product, gram positive, can cause kidney damage
+- Cefazolin: injection
+- Cephalexin: oral
+- Cefuroxime: also staphylococcus and some gram negative, oral or injection
+- Ceftriaxone: 3rd gen, also gram negative, injection
+- Cefotaxime: 3rd gen, also gram negative, injection
+- Ceftazidime: 3rd gen, also gram negative including resistant Pseudomonas, injection
+- Cefepime: 4th gen, also gram negative including resistant Pseudomonas, injection
+- Ceftaroline: 5th gen, also gram negative including MRSA, injection
+- Cefiderocol: including resistant Pseudomonas, reserve, injection
+Carbapenems: bacteria product, against resistant bacteria
+- Imipenem: injection
+- Meropenem: injection
+Vancomycin: bacteria product, gram positive including MRSA, oral or injection, can cause kidney damage or hearing loss
+Bacitracin: inhibits transport of murein precursors, bacteria product, gram positive, topical ointment, can cause kidney damage
+Monobactams: aerobic gram negative
+- Aztreonam: injection
+Isoniazid: tuberculosis, oral
+=Create holes in cell wall
+Daptomycin: bacteria product, gram positive, can damage muscles, injection
+=Inhibits THF synthesis to inhibit DNA/RNA synthesis
+Trimethoprim: urinary infections, oral
+Sulfamethoxazole: urinary infections, used with Trimethoprim, can cause skin rash, oral
+=
+Nitrofurantoin: inhibits DNA and protein synthesis, urinary infections, oral
+=Inhibits DNA gyrase, fluoroquinolones, can damage nerves
+Norfloxacin: oral + eye drops
+Ciprofloxacin: oral + drops + injection
+Ofloxacin/Levofloxacin: oral + drops + injection
+=Inhibits protein synthesis
+Aminoglycosides: bacteria product, can cause hearing loss
+- Amikacin: injection
+- Gentamicin: injection
+- Kanamycin: oral + injection
+- Streptomycin: injection
+- Tobramycin: eye drops + injection
+- Plazomicin: urinary infections, reserve, injection
+Tetracyclines: bacteria product, cheap
+- Tigecycline: including MRSA, reserve, injection
+- Doxycycline: common, oral
+- Minocycline: oral
+Macrolides: gram positive
+- Erythromycin: can cause arrhythmia, oral + injection
+Chloramphenicol: can cause bone marrow suppression, eye drops + oral + injection
+Oxazolidinone
+- Linezolid: gram positive including MRSA, reserve, oral + injection
+=Inhibits DNA/RNA synthesis
+Rifampicin: tuberculosis, oral + injection
+Rifabutin: tuberculosis, oral
+Rifaximin: travelers' diarrhea, oral
+=
+Colistin: reserve, can damage kidneys and nerves
+=Antimycobacterials
+Delamanid: tuberculosis, oral
+Bedaquiline: tuberculosis, oral
+Ethambutol: tuberculosis, can damage vision, oral
+Pyrazinamide: tuberculosis, can damage liver, oral
+Dapsone: leprosy, oral
+Clofazimine: leprosy, oral
+
+#Antiviral
+=Nucleoside analogue: antimetabolites
+Deoxyuridine
+- Trifluridine: herpes, topical
+- Idoxuridine: herpes, topical
+Deoxyguanosine
+- Abacavir: HIV, oral
+- Entecavir: hepatitis B, oral
+- Ribavirin: hepatitis C, oral + inhaled
+- Aciclovir: topical + oral + injection
+- Ganciclovir: strong, cytomegalovirus, can cause blood diseases, oral + injection
+Deoxycytidine
+- Lamivudine: hepatitis B and HIV, oral
+- Zalcitabine: HIV, oral
+Deoxythymidine
+- Telbivudine: hepatitis B, oral
+- Stavudine: HIV, oral
+- Zidovudine: HIV, oral + injection
+Deoxyadenosine
+- Didanosine: HIV, oral
+- Remdesivir: ebola and covid, injection
+Phosphonic acid
+- Foscarnet: reserve, herpes, can damage kidneys, injection
+=Protease inhibitor
+Boceprevir: hepatitis C
+Telaprevir: hepatitis C
+Ritonavir: HIV, oral
+Darunavir: HIV, with Ritonavir, oral
+Saquinavir: HIV, with Ritonavir, oral
+Tipranavir: HIV, with Ritonavir, oral
+Indinavir: HIV, oral
+Nelfinavir: HIV, oral
+=Prevents uncoating
+Amantadine: influenza A prevention, oral
+=Neuraminidase inhibitor
+Zanamivir: influenza, inhaled
+Oseltamivir: influenza, oral
+=CCR5 antagonist
+Maraviroc: HIV, oral
+=Fusion inhibitor: prevent entering cell
+Enfuvirtide: reserve, HIV, subcutaneous
+
+#Antiviral
+Aciclovir: herpes
+HIV, reverse transcriptase inhibitors:
+- Biktarvy
+- Efavirenz: oral
+- Nevirapine: oral
+- Rilpivirine: oral
+HIV, integrase inhibitors:
+- Dolutegravir
+- Raltegravir
+
+#Vaccines: activate acquired immunity
+Attenuated: contain weakened live pathogen
+Inactivated: contain destroyed pathogen
+Subunit: contain fragments of pathogen
+Conjugate: combine weak and strong antigen
+Heterotypic: similar pathogen of another animal (cowpox/smallpox)
+Genetic
+- viral: use safe virus to insert pathogen gene
+- mRNA: RNA packaged in nanoparticles
+- DNA
+Experimental
+- dendritic cell
+- recombinant
+Mandatory/recommended
+- rotavirus
+- diphtheria
+- tetanus
+- pertussis
+- hepatitis B
+- haemophilus influenzae B
+- pneumococcal (Prevnar)
+- meningococcal
+- polio
+- measles
+- mumps
+- rubella
+- varicella (Varivax)
+Optional
+- influenza
+- corona (Comirnaty)
+- HPV (Gardasil)
+- tuberculosis
+- encephalitis
+- yellow fever
+
+#History
+Fialuridine: failed hepatitis B treatment, caused liver failure [1993]
+Theralizumab (TGN1412): failed immunomodulator, caused organ failure [2006]
+
+#Drugs
+Humira: monoclonal antibody (autoimmune diseases)
+Keytruda: humanized antibody (cancer)
+Paxlovid: covid-19
+Eylea: macular edema
+Revlimid: myeloma
+Stelara: monoclonal antibody
+Dupixent: allergies
+Imbruvica: leukemia
+Opdivo: cancer
+Darzalex: myeloma
+Trikafta: cystic fibrosis, oral
+
+Ranibizumab: monoclonal antibody, angiogenesis factor inhibitor, macular edema or degeneration
+
+=genetic disorders
+Lonafarnib (Zokinvy): progeria
+
+#Antineoplastic / Chemotherapy: inhibit cell division, side effects of fast dividing cells (hair follicles, digestive tract, bone marrow)
+=inhibit microtubule polymerization
+Vincristine (Oncovin): intravenous
+Vinblastine: intravenous
+=prevent microtubule disassembly
+Paclitaxel: from yew bark, intravenous
+=alkylating agents, crosslink DNA strands
+Chlormethine: chemical weapon (HN2)
+Chlorambucil: oral
+Melphalan: oral + intravenous
+Cyclophosphamide: oral + intravenous
+Ifosfamide: intravenous
+Lomustine: brain tumor, oral
+Temozolomide: brain tumor, oral + intravenous
+Busulfan: oral + intravenous
+Bendamustine: intravenous
+Mitomycin C: from bacteria, intravenous
+Procarbazine: Hodgkin lymphoma, brain tumor
+Dacarbazine: Hodgkin lymphoma, melanoma, intravenous
+Carboplatin: platinum, intravenous
+Cisplatin: platinum, intravenous
+=break DNA strands
+Bleomycin: can cause pulmonary fibrosis, injection
+=Anthracyclines: from bacteria, intercalation, topoisomerase II inhibitor
+Daunorubicin: can damage heart, intravenous
+Doxorubicin (Adriamycin): can damage heart, intravenous
+Epirubicin: isomer of Doxorubicin, intravenous
+=Camptothecins: topoisomerase I inhibitor
+Topotecan: oral + intravenous
+Irinotecan: intravenous
+=topoisomerase II inhibitor
+Mitoxantrone: intercalation, intravenous, multiple sclerosis
+Pixantrone: intercalation, intravenous
+Teniposide: intravenous
+Etoposide: oral + intravenous
+=nucleoside analogues
+Cytarabine: pyrimidine, injection
+Gemcitabine: pyrimidine, intravenous
+Capecitabine: pyrimidine, oral
+Cladribine: purine, injection
+Fludarabine: purine, oral + intravenous
+-- cytidine: DNA methylation inhibition by trapping DNMT (reactivates methylated tumor suppressor genes), C replaced by N in ring
+Decitabine: cytidine, intravenous
+Azacitidine: cytidine, oral + injection
+=monoclonal antibody
+Bevacizumab: angiogenesis factor inhibitor (VEGF), can cause perforation or bleeding
+Cetuximab: HER1 receptor inhibitor
+Trastuzumab / Herceptin: HER2 receptor inhibitor, breast cancer
+Pertuzumab: with Trastuzumab, HER2 dimerization inhibitor, breast cancer
+=tyrosine kinase inhibitor
+Erlotinib: HER1 receptor, oral
+Sunitinib: multiple receptors, oral
+Imatinib / Gleevec: Philadelphia chromosome leukemias, oral
+Dasatinib: Philadelphia chromosome leukemias, oral
+Nilotinib: Philadelphia chromosome leukemias, oral
+=kinase inhibitor
+Sorafenib: oral
+=protease inhibitor
+Bortezomib: boron, injection
+=Hedgehog pathway inhibitor
+Vismodegib: oral
+=Chemotherapy regimens
+PCV: brain tumor, Procarbazine + Lomustine + Vincristine
+ABVD: Hodgkin lymphoma, Doxorubicin + Bleomycin + Vinblastine + Dacarbazine
+MOPP: Hodgkin lymphoma, Chlormethine + Vincristine + Procarbazine + Prednisone
+CHOP: non-Hodgkin lymphoma, Cyclophosphamide + Doxorubicin + Vincristine + Prednisone
+CEPP: non-Hodgkin lymphoma, Cyclophosphamide + Etoposide + Procarbazine + Prednisone
+RICE: recurrent lymphoma, Rituximab + Ifosfamide + Carboplatin + Etoposide
+=supportive
+Palifermin: recombinant protein, epithelial growth
+
+Methotrexate: immunosuppressive, chemotherapy / autoimmune diseases, oral + IV
+Leflunomide: DHODH inhibitor, immunosuppressive, rheuma, oral
+Sulfasalazine: rheuma, oral
+
+Histone deacetylase inhibitor (HDI): epigenetic (affects gene expression), cancer treatment
+- Romidepsin: from Chromobacterium, intravenous, T-cell lymphomas
+- Trichostatin A (TSA): from Streptomyces, antifungal
+- Vorinostat (SAHA): oral, T-cell lymphomas
+- Belinostat: intravenous, T-cell lymphomas
+- Givinostat: oral, Duchenne dystrophy
+- Valproic acid (VPA): oral/intravenous, epilepsy treatment + mood stabilizer
+
+#Antithrombotic
+=Anticoagulant: reduce blood clotting
+- Heparin: intravenous, activates antithrombin
+- Aspirin (acetylsalicylic acid, ASA, {C6}(-COOH)-O-C(=O)-C): inactivates cyclooxygenase
+- Hirudin: thrombin inhibitor, in leeches
+- Apixaban (Eliquis): common, factor Xa inhibitor
+- Rivaroxaban (Xarelto): factor Xa inhibitor
+Low-molecular-weight heparin (LMWH): subcutaneous, activates antithrombin
+- Enoxaparin (Lovenox)
+- Dalteparin (Fragmin)
+- Nadroparin (Fraxiparin)
+Coumarins: vitamin K antagonist, teratogenic
+- Warfarin: oral + intravenous
+Thrombolytic: target fibrin
+- Streptokinase: produced by Streptococci, risk of antibodies
+- Urokinase
+- Alteplase: intravenous, recombinant DNA
+=Antiplatelet: P2Y ADP antagonist, reduce platelet aggregation
+- Clopidogrel
+- Prasugrel
+- Ticagrelor
+
+#Antidiabetic
+Insulin: common
+#For type 2:
+Metformin (Glucophage): common, oral
+=Sulfonylureas: inhibit ATP-sensitive K channels in beta cells, long duration
+Glibenclamide: oral
+Glimepiride: oral
+=Meglitinides: inhibit ATP-sensitive K channels in beta cells, short duration
+Repaglinide
+Nateglinide
+=GLP1 agonists
+Exenatide: subcutaneous
+Liraglutide: subcutaneous
+Dulaglutide (Trulicity): subcutaneous
+Lixisenatide: subcutaneous
+Semaglutide (Ozempic): common, subcutaneous + oral
+Tirzepatide / Mounjaro: subcutaneous
+=Glitazones / Thiazolidinediones (TZD): PPARG agonists
+Pioglitazone: oral
+Rosiglitazone: oral
+=Gliflozins: SGLT2 inhibitors
+Empagliflozin (Jardiance): oral
+Dapagliflozin: oral
+Canagliflozin: oral
+=
+Gliclazide (Diamicron): oral
+
+#Generics
+Levothyroxine: common, synthetic thyroid hormone
+
+#Antipsychotics / Neuroleptics: treat schizophrenia
+Thioxanthenes: dopamine antagonists
+Phenothiazines: dopamine antagonists
+- Fluphenazine
+- Chlorpromazine
+Butyrophenones
+- Haloperidol: D2 antagonist, causes tremors and spasms
+Atypical: dopamine and serotonin antagonists
+- Olanzapine: D1 and histamine and muscarinic antagonist
+- Clozapine: D1 and histamine and muscarinic antagonist, can cause agranulocytosis
+- Loxapine: D4 antagonist, inhalation
+- Risperidone: D2 and D3 antagonist
+Pipamperone: dopamine and serotonin antagonist, oral
+
+#Antipruritics: inhibit itching
+=Antihistamines: H1 antagonist
+Dimetindene (Fenistil): oral/topical, antipruritic
+Diphenhydramine (Benadryl): oral/topical/injection
+Hydroxyzine: oral, itchiness and anxiety
+Cetirizine: oral, hay fever
+Loratadine (Claritin): oral, hay fever
+
+#Antimigraine
+Triptan: serotonin agonist
+- Sumatriptan:
+Ergotamine:
+
+#motion sickness
+Scopolamine: transdermal patch
+
+#Antidepressant / Thymoleptics
+Bupropion: common
+Selective serotonin reuptake inhibitor (SSRI): depression and anxiety, side effects (sexual problems)
+- Sertraline: common
+- Fluoxetine (Prozac): common
+- Escitalopram: common
+- Citalopram
+- Fluvoxamine
+- Paroxetine
+Serotonin–norepinephrine reuptake inhibitor (SNRI): depression and anxiety, side effects (feeling tired, headache, sexual problems)
+- Duloxetine: common
+- Venlafaxine: withdrawal effects
+Selective norepinephrine reuptake inhibitor (NRI): boosting energy and motivation
+- Atomoxetine: ADHD treatment
+- Reboxetine: depression
+Serotonin antagonist and reuptake inhibitor (SARI)
+- Trazodone: common
+Tricyclic: side effects (dry mouth, constipation, dizziness, weight gain)
+- Amitriptyline: migraines
+- Clomipramine: OCD treatment
+- Desipramine: less sedative
+- Imipramine
+- Opipramol: SIGMA1 agonist, anxiolytic
+
+#Mood stabilizers
+Lithium: treats mania (bipolar disorder), side effects (kidneys, increased urination, hand tremors, hypothyroidism)
+
+ACE inhibitor: inhibit angiotensin-converting enzyme, antihypertensive (decrease blood pressure), protect kidney, common side effect coughing, oral
+- Lisinopril: common
+- Ramipril: common, prodrug (activated in liver)
+- Captopril: short half-life
+- Benazepril: prodrug (activated in liver)
+- Enalapril: prodrug (activated in liver)
+- Perindopril: prodrug (activated in liver)
+Angiotensin receptor blocker (ARB) / Sartan: angiotensin antagonist, antihypertensive (decrease blood pressure), protect kidney, oral
+- Losartan: common
+- Valsartan: common
+- Telmisartan: long half-life
+- Candesartan: 
+- Fimasartan: 
+- Irbesartan: 
+- Olmesartan: 
+
+#Beta blocker: after heart attack (prevention), antiarrhythmic, antihypertensive (decrease blood pressure), block receptors for adrenaline and noradrenaline
+Nonselective
+- Labetalol:
+- Pindolol:
+- Propranolol:
+- Timolol: decrease intraocular pressure (eye drop)
+Selective
+- Acebutolol:
+- Atenolol:
+- Bisoprolol:
+- Esmolol:
+- Metoprolol: common
+- Nebivolol:
+
+#Corticosteroid
+Glucocorticoid: bind to glucocorticoid receptor
+- Prednisone: common, decrease inflammation, oral
+- Fluticasone: common, treat nasal congestion
+- Budesonide:
+- Dexamethasone: anti-inflammatory, chemotherapy
+Mineralocorticoid: bind to mineralocorticoid receptor
+Both
+- Hydrocortisone: cortisol, oral/topical/injection
+
+#Immunostimulants
+Filgrastim: recombinant protein, increase neutrophils, injection
+
+#Antiulcer: against reflux
+proton pump inhibitor
+- Omeprazole: common
+- Pantoprazole: common
+H2 blocker: block histamine receptors in stomach
+- Ranitidine: decrease stomach acid production
+
+#Antihistamine
+Cetirizine
+Cyproheptadine: H1 and serotonin antagonist, hay fever, migraine prevention, increase appetite, oral
+
+#Cardiac stimulant
+Dobutamine: heart failure, β1 agonist, intravenous
+
+#Antiasthmatic
+Epinephrine/adrenaline: anaphylaxis, cardiac arrest
+Budesonide (Pulmicort)
+Montelukast (Singulair): leukotriene receptor antagonist, oral
+Tiotropium (Spiriva): bronchodilator, muscarinic antagonist, long-term
+β2-adrenergic agonist: bronchodilator
+- Salbutamol (Albuterol/Levalbuterol, Ventolin): short-term, inhalation
+- Terbutaline: short-term, inhalation
+- Salmeterol: long-term, inhalation
+- Formoterol: long-term, inhalation
+- Clenbuterol: banned due to side effects
+- Fenoterol: discontinued, short-term, inhalation
+Theophylline: PDE inhibitor, blocks adenosine receptors, oral + IV
+
+#allergy prevention
+Mast cell stabilizer: block degranulation (prevent histamine release)
+- Cromoglicic acid: treat asthma, nasal spray + inhaler
+
+#R03 - COPD
+Roflumilast: PDE4 inhibitor, long-acting, anti-inflammatory, oral
+
+#Sympathomimetic
+α-adrenergic agonists: vasoconstriction
+- Naphazoline: nasal decongestant, eye drops
+- Oxymetazoline: nasal decongestant, eye drops
+- Tetryzoline: nasal decongestant, eye drops
+
+#NSAID (Nonsteroidal anti-inflammatory drug): COX inhibitors, also analgesic, migraine relief
+Aspirin: common, anti-inflammatory (overdose ~10g: brain/lungs edema)
+Ibuprofen (Nurofen): common, oral
+- side effects: gastrointestinal issues (ulcers)
+Naproxen (Aleve): 
+Diclofenac (Voltaren): oral + rectal + IV + topical
+Indometacin: oral + rectal + IV + topical
+
+Dimethyl sulfoxide (DMSO): anti-inflammatory, interstitial cystitis (via catheter)
+Pentosan polysulfate (Elmiron): interstitial cystitis, oral
+
+#Analgesic: pain relievers
+Non-opioid
+- Paracetamol (Panadol): common, antipyretic, migraine relief (overdose ~5g: liver failure)
+- Metamizole/Dipyrone (Novalgin): antipyretic, antispasmodic (colic), rarely causes agranulocytosis
+Opioid: μ-opioid agonist, strong, hypoventilation + constipation
+- Morphine: recreational drug, found in opium, addictive
+- Codeine: prodrug of morphine, found in opium
+- Heroin/Diamorphine: recreational drug, very addictive, not used medically
+- Fentanyl: very strong, addictive, transdermal or intravenous
+- Carfentanil: very strong, large animals tranquilizer
+- Etorphine: very strong, large animals tranquilizer
+- Methadone: relieves opioid withdrawal
+- Laudanum: 10% opium tincture, bitter, addictive, antipropulsive antidiarrheal
+Tramadol (Tramal): opioid + SNRI, moderate pain, oral
+Ziconotide: from cone snail, calcium channel blocker, chronic pain, intrathecal
+
+#Opioid antagonists
+Naloxone: overdose treatment, usually intranasal
+Naltrexone: addiction treatment, oral
+
+#Anesthetic: block nerve receptors, unconsciousness when general
+General via inhalation
+- Nitrous oxide: least potent
+- Chloroform: historical
+- Halothane: metabolized in liver
+- Isoflurane: airway irritation
+- Desflurane: airway irritation
+- Sevoflurane: most common
+General inductory, short-acting (due to redistribution in body), intravenous
+- Thiopental: intravenous, barbiturate
+- Methohexital: intravenous, barbiturate
+- Etomidate: intravenous
+- Propofol: intravenous, short-acting
+- Ketamine: NMDA antagonist, analgesic, preserves breathing, hallucinogenic, increases blood pressure
+General sedation
+- Midazolam: benzodiazepine, conscious sedation, oral + intravenous
+Local: blocks sodium channels on neuron membrane
+- Benzocaine: superficial only, short duration
+- Lidocaine: fast-acting, medium duration
+- Articaine: fast acting, medium duration, dental (penetrates bones)
+- Bupivacaine: long-acting, epidural
+- Ropivacaine: long-acting, epidural
+
+#Laxative
+Senna: peristaltic stimulant
+Bisacodyl: peristaltic stimulant
+Sorbitol: osmotic
+Lactulose: osmotic
+Castor oil
+
+#Contraceptive
+
+#Antifungal
+=Inhibits ergosterol synthesis (cell membrane)
+Imidazoles: topical
+- Clotrimazole
+- Bifonazole
+- Econazole
+- Ketoconazole: can damage liver, topical or oral
+- Miconazole
+- Sertaconazole
+Triazoles: oral or injection
+- Fluconazole
+- Itraconazole
+- Voriconazole
+Terbinafine: oral or topical
+=Damage ergosterol in membrane
+Polyenes: bacteria product
+- Amphotericin B: can cause fever or damage kidneys, injection
+- Nystatin: Candida, topical
+=Inhibits DNA/RNA synthesis
+Flucytosine: Candida, can cause bone marrow suppression, oral or injection
+=Inhibits mitosis
+Griseofulvin: dermatophytosis, oral
+=Inhibits cell wall synthesis
+Echinocandins
+- Caspofungin: injection
+- Micafungin: injection
+=
+Selenium disulfide (SeS2): shampoo
+
+#Antithyroid: inhibit thyroid peroxidase to reduce thyroid hormones
+Carbimazole
+Thiamazole
+Propylthiouracil
+#Gonadotropins
+Buserelin: GnRH superagonist (desensitization), prostate/breast cancer
+Leuprorelin: GnRH superagonist (desensitization), prostate/breast cancer
+Cetrorelix: GnRH antagonist, assisted reproduction
+Ganirelix: GnRH antagonist, assisted reproduction
+#
+Pegvisomant: growth hormone antagonist, treats acromegaly
+Octreotide: somatostatin analogue, treats acromegaly
+Lanreotide: somatostatin analogue, treats acromegaly
+#
+Glucocorticoids: anti-inflammatory, immunosuppression, side effects (osteoporosis, immunodeficiency, Cushing's syndrome)
+#Anabolic steroids: testosterone analogues
+Nandrolone: treats anemia and osteoporosis
+Oxandrolone: treats weight loss
+Stanozolol: treats hereditary angioedema
+Methenolone: treats anemia
+#Antiandrogens, steroidal
+Cyproterone: androgen antagonist, feminization, reduces libido, treats hirsutism
+Finasteride: 5α-reductase inhibitor (steroid metabolism), treats prostate enlargement and hair loss
+Dutasteride: 5α-reductase inhibitor (steroid metabolism), treats prostate enlargement and hair loss
+#Antiandrogens, non-steroidal
+Flutamide: androgen antagonist, prostate cancer, oral
+Bicalutamide: androgen antagonist, prostate cancer, oral
+Enzalutamide: androgen antagonist, prostate cancer, oral
+#Contraceptive
+Progestin: synthetic progesterone, with estrogen (estradiol), oral
+#
+Insulin: diabetes mellitus, subcutaneous
+Menotropin: treats infertility, from postmenopausal urine, contains FSH + LH
+#Abortion
+Mifepristone: used with Misoprostol, progesterone antagonist, oral, 1st trimester
+Misoprostol: prostaglandin analogue, causes contractions, oral or vaginal, 1st trimester
+#Selective estrogen receptor modulator (SERM)
+Raloxifene: prevent osteoporosis and breast cancer after menopause, oral
+Tamoxifen: prevent breast cancer, oral
+Clomifene: induces ovulation, oral
+=Aromatase inhibitors: block estrogen synthesis, treat breast cancer after menopause
+Exemestane: steroidal, oral
+Anastrozole: oral
+Letrozole: oral, visually pleasing symmetrical structure
+=Calcium homeostasis
+Teriparatide: PTH analogue, treats osteoporosis, low dose stimulates osteoblasts to  build bones, subcutaneous
+Cinacalcet: treats hyperparathyroidism, allosteric activation of Ca receptors
+
+#Anticonvulsant: treat epilepsy
+Lamotrigine: common, oral
+Levetiracetam: common, oral or intravenous
+Gabapentin: common, oral
+Vigabatrin: GABA breakdown inhibitor, vision loss risk, oral
+Carbamazepine: antidiuretic, oral or intravenous
+Tiagabine: GABA reuptake inhibitor (GABA transporter blocker), oral
+Phenytoin: oral or intravenous
+
+#N
+
+#
+
+#Immunosuppressant
+Sirolimus: from bacteria Streptomyces, organ transplants, coronary stent coat
+Calcineurin inhibitor (CNI): organ transplants
+- Cyclosporine: from fungus Tolypocladium
+- Tacrolimus: from bacteria Streptomyces
+monoclonal antibody
+- Muromonab-CD3: organ transplants
+- Basiliximab: kidney transplants, interleukin 2 receptor
+- Daclizumab: withdrawn, multiple sclerosis
+- Infliximab:
+- Adalimumab:
+- Natalizumab: multiple sclerosis, Crohn's disease
+recombinant protein
+- Anakinra: interleukin 1 receptor antagonist, rheumatoid arthritis
+fusion protein
+- Abatacept: blocks T cell activation, rheumatoid arthritis
+Glatiramer acetate: random-sized peptides (Glu, Lys, Ala, Tyr), resembles myelin antigen, multiple sclerosis
+Cereblon modulators
+- Thalidomide: oral, teratogenic
+Azathioprine: purine analogue, carcinogen, oral + IV
+Fingolimod: multiple sclerosis
+
+#A07
+Mesalazine: inflammatory bowel disease, oral+rectal
+
+#M01 - antirheumatic
+Auranofin: gold salt, oral
+
+Omalizumab: monoclonal antibody, anti-IgE, subcutaneous
+
+#Antiemetic
+Setrons: serotonin antagonist, with chemotherapy
+- Ondansetron: oral + injection
+- Granisetron:
+- Tropisetron:
+- Palonosetron: intravenous + oral
+Metoclopramide: dopamine antagonist, treat migraine, oral + intravenous
+Domperidone: dopamine antagonist, treat migraine, oral + rectal
+Aprepitant: with chemotherapy, oral
+Promethazine: H1 antagonist, sedative, treat allergy, oral
+
+#Antidiarrheal
+Loperamide: opioid agonist, oral
+
+#Blood
+=hypovolemia
+Hydroxyethyl starch (HES): intravenous volume expander
+
+#Cardiovascular system
+=Calcium channel blocker (CCB): antihypertensive (decrease blood pressure), antianginal
+- Amlodipine: common, long half-life, oral
+- Clevidipine: fast onset, short half-life, during cardiac surgery, intravenous
+- Lercanidipine: oral
+- Nifedipine: oral
+- Nitrendipine: oral
+- Felodipine: oral
+- Nicardipine: fast onset, oral or intravenous
+- Verapamil: oral or intravenous, antiarrhythmic (decrease heart rate)
+- Diltiazem: oral or intravenous, antiarrhythmic (decrease heart rate)
+=Antianginal
+Ivabradine: pacemaker current inhibitor, oral
+Nitroglycerin / Glyceryl trinitrate: vasodilator, sublingual, causes headache
+Isosorbide dinitrate: vasodilator, oral
+=Antiarrhythmic
+Amiodarone: potassium channel blocker, contains iodine, oral, accumulates in body, serious side effects (e.g. hypothyroidism)
+Lidocaine: sodium channel blocker, intravenous
+Adenosine: supraventricular tachycardia, few second asystole, intravenous
+=Cardiac glycoside: sodium-potassium pump inhibitor, steroid core, increase output, decrease heart rate
+Digoxin / Digitalis: foxglove plant, long half-life, excretion by kidney
+Digitoxin: foxglove plant, very long half-life
+=Hypolipidemic: prevent cardiovascular diseases
+Statins: HMGCR inhibitor, increase LDL receptors in liver
+- Simvastatin: common
+- Atorvastatin: common
+- Rosuvastatin: common
+- Fluvastatin
+- Lovastatin
+- Pravastatin
+=Diuretic: increase urine production
+Thiazides: inhibit Na-Cl cotransporter, hypokalemia, decrease blood pressure
+- Hydrochlorothiazide: common
+- Indapamide
+- Chlortalidone
+Loop diuretic: inhibit Na-K-Cl cotransporter, decrease blood pressure
+- Furosemide: common
+- Torasemide
+Potassium sparing: with thiazides
+- Amiloride: sodium channel blocker, oral
+- Triamterene: sodium channel blocker, oral
+- Spironolactone: aldosterone antagonist (affects testosterone)
+- Eplerenone: aldosterone antagonist
+Acetazolamide: carbonic anhydrase inhibitor, oral, mild acidosis, treat glaucoma and epilepsy
+Mannitol: osmotic (inhibits reabsorption), intravenous, heart failure risk
+
+Prostaglandins (PG): local vasodilators
+- Latanoprost: decrease intraocular pressure (increase fluid outflow)
+- Tafluprost: decrease intraocular pressure (increase fluid outflow)
+- Bimatoprost: decrease intraocular pressure (increase fluid outflow)
+- Alprostadil: treat erectile dysfunction
+- Dinoprostone: labor induction
+
+Pilocarpine: decrease intraocular pressure, eye drop
+Brimonidine: α2 agonist, decrease intraocular pressure, eye drop
+Clonidine: α2 agonist, antihypertensive, treat ADHD (non-stimulant)
+Brinzolamide: carbonic anhydrase inhibitor, decrease intraocular pressure, eye drop
+Dorzolamide: carbonic anhydrase inhibitor, decrease intraocular pressure, eye drop
+
+=vasopressin agonist, antidiuretic, increase blood pressure
+Desmopressin
+Terlipressin
+
+=Tocolytic: suppress contractions
+=Uterotonic: induce contractions
+Oxytocin
+
+=Erythropoietin: treat anemia due to kidney disease
+Darbepoetin: longer life-time
+Epoetin
+
+=Mineral supplements
+Calcium gluconate: protect heart from hyperkalemia
+
+Hydroxycarbamide
+
+=Vitamins
+Tretinoin / All-trans retinoic acid (ATRA): APL cancer (oral), acne (topical)
+
+=Nootropics: dietary supplements, supposedly improve cognitive functions
+Vinpocetine
+
+=Antidotes: treat poisoning
+Chelation: bonding metal ions with multiple bonds
+- Sodium calcium edetate: lead poisoning, can damage kidneys, injection
+- Dimercaprol: arsenic/mercury/lead poisoning, pungent odor (sulfur), injection
+- Deferoxamine: from bacteria Streptomyces, iron/aluminium toxicity, injection
+- Deferasirox: iron overdose, oral
+- Penicillamine: copper (Wilson's disease), liver metabolism, oral
+Fomepizole: methanol poisoning (antifreeze, alcohol), intravenous
+Organophosphate poisoning: by acetylcholinesterase inhibitors (nerve gases)
+- Obidoxime
+- Pralidoxime
+- with Atropine (acetylcholine antagonist)
+Methemoglobin
+- Methylene blue: reduce Fe3+ to Fe2+
+Cyanide poisoning: smoke from fire
+- Sodium thiosulfate: intravenous
+Thallium poisoning: historically by rat poison
+- Prussian blue
+
+=antioxidants
+Resveratrol: polyphenol, in skin of grapes/peanuts/berries
+Curcumin: polyphenol, in turmeric
+Sulforaphane: contains sulfur, in cruciferous vegetables
+Quercetin: flavonol (polyphenol), in fruits/vegetables
+
+=Parkinson's disease
+Levodopa: amino acid (to cross blood-brain barrier), dopamine precursor (converted by AADC enzyme), used with AADC and COMT inhibitors
+AADC inhibitors: inhibit dopamine synthesis outside brain, oral
+- Carbidopa:
+- Benserazide:
+Catechol-O-methyltransferase inhibitors: prevents breaking down of Levodopa by COMT, oral
+- Entacapone:
+- Opicapone:
+- Tolcapone: liver toxicity
+Ergoline dopamine agonists: heart valve deformation risk
+- Bromocriptine: 
+- Cabergoline: 
+- Lisuride: oral
+- Pergolide: oral
+Non-ergoline dopamine agonists
+- Pramipexole: oral
+- Ropinirole: oral
+- Rotigotine: transdermal patch
+Amantadine: treats dyskinesia, oral
+
+Monoamine oxidase inhibitors (MAOI): antidepressants, Parkinson's disease
+- Selegiline: Parkinson's disease
+- Rasagiline: Parkinson's disease
+- Safinamide: Parkinson's disease
+
+#anorectics: appetite suppressant
+Sibutramine: SNDRI, cardiovascular risks, discontinued
+Rimonabant: cannabinoid receptor inverse agonist, serious psychiatric side effects, discontinued
+Orlistat: lipase inhibitor, oral
+
+#M04 - gout
+Colchicine: oral, overdose very toxic, alkaloid
+Xanthine oxidase inhibitor (purine analog): reduce uric acid levels
+- Allopurinol: oral + IV
+- Febuxostat: allopurinol alternative, more side effects, oral
+Uricolytics: recombinant urate oxidase, metabolize uric acid to allantoin
+- Rasburicase: IV
+Uricosurics: increase uric acid excretion in urine
+- Probenecid: oral
+- Benzbromarone: oral
+
+#M05 - bone diseases
+Bisphosphonates: prevent loss of bone density, oral
+- Alendronic acid:
+- Risedronic acid:
+Denosumab: monoclonal antibody, RANKL inhibitor (mimics OPG), decreases bone resorption
+
+=ATC (Anatomical Therapeutic Chemical)
+drug classification system
+
+#G
+=PDE5 inhibitors: erectile dysfunction
+Sildenafil / Viagra: oral
+- side effects: headache, nasal congestion, impaired vision
+Vardenafil: oral
+Tadalafil: oral
+Avanafil: oral, fast-acting
+
+#A / Alimentary tract and metabolism
+A02 / Antacids
+A03 / Anticholinergic
+A03 / Antispasmodic: suppress muscle spasms
+A04 / Antiemetic: against vomiting
+A06 / Laxative
+A07 / Antidiarrhoeal
+A11 / Vitamins
+A12 / Mineral supplements
+A13 / Tonics
+A14 / Anabolic steroids: mimic effects of testosterone
+
+#B / Blood and blood forming organs
+B01 / Antithrombotic: reduce blood clots formation
+B02 / Antihemorrhagic: stop bleeding
+B03 / Antianemic
+
+#C / Cardiovascular system
+C01 / Cardiac therapy
+C02 / Antihypertensive: treat high blood pressure
+C03 / Diuretic: increase urine production, decrease blood pressure
+
+#D / Dermatologicals
+D01 / Antifungals
+D02 / Emollients: moisture
+D04 / Antipruritic: inhibit itching
+D05 / Antipsoriatics
+D08 / Antiseptics
+
+#G / Genito-urinary system
+
+#H / Systemic hormonal preparations
+
+#J / Antiinfectives
+J07 / Vaccines
+
+#L / Antineoplastic and immunomodulating agents 
+
+#M / Musculo-skeletal system
+
+#N / Nervous system
+N01 / Anesthetics
+N02 / Analgesics
+N03 / Antiepileptics (Anticonvulsants)
+N05 / Psycholeptics: calming effect
+N06 / Psychoanaleptics: CNS stimulants
+
+#P / Antiparasitic products, insecticides and repellents
+
+#R / Respiratory system
+R06 / Antihistamines
+
+#S / Sensory organs
+
+#V / Various
+V01 / Allergen: produce strong immune response
+V08 / Contrast media
+
+WHO Essential Medicines List (EML)

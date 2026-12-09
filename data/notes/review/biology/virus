@@ -1,0 +1,159 @@
+#Virus: noncellular particle, replicates only inside host cell, no own metabolism or ribosomes, 20-300 nm (giant viruses up to ~1.5 μm)
+Virion: complete particle outside cell, genome + capsid (+ envelope)
+Capsid: protein coat of capsomers, icosahedral or helical
+Enveloped <> Naked: lipid membrane from host cell, fragile (soap, alcohol, drying) <> robust, survives on surfaces (norovirus, polio)
+Spike protein: rod-shaped surface glycoprotein, binds receptor on host cell membrane (SARS-CoV-2 spike -> ACE2, HIV gp120 -> CD4)
+Genome: DNA or RNA, single or double stranded, linear or circular, 2 kb - 2.5 Mb
+Baltimore classes: 7 groups by genome type + route to mRNA (dsDNA, ssDNA, dsRNA, +ssRNA, -ssRNA, RNA-RT, DNA-RT)
+Realm: highest virus rank, ending -viria, grouped by capsid + replication proteins, no single common ancestor of all viruses
+Tropism: host + tissue range, set by receptor match (rabies -> nerves, hepatitis -> liver, HIV -> CD4 cells)
+Zoonosis: animal -> human jump, bats (SARS, Ebola, Nipah, rabies), birds (flu), rodents (hantavirus)
+Oncovirus: causes cancer, ~10% of human cancers (HPV, hepatitis B + C, EBV, HTLV-1)
+Endogenous retrovirus: old infections fixed in germline, ~8% of human genome, syncytin -> placenta
+Antivirals: see drugs
+Vaccination + herd immunity: see immune
+=Life cycle + variation: attachment -> entry -> uncoating -> replication -> assembly -> release
+Attachment: spike binds host receptor
+Entry: membrane fusion or endocytosis; phages inject genome only
+Replication: takes control of host cell, uses host ribosomes, nucleotides, energy
+Release / Shedding: budding (enveloped, cell may survive) or lysis (cell bursts)
+Latency: genome dormant in host cell, hidden from immune system, reactivation later (herpes, HIV)
+Lytic <> Lysogenic: phage kills host at once <> genome integrated as prophage, copied with host
+Reverse transcription: RNA -> DNA by reverse transcriptase, error-prone (retroviruses, hepatitis B)
+Mutation rate: RNA viruses high (no proofreading) -> fast resistance + vaccine escape
+Antigenic drift <> shift: point mutations, yearly flu vaccine <> reassortment of genome segments between strains -> pandemics (flu)
+=Other agents
+Bacteriophage / Phage: infects bacteria, head + tail + tail fibers (T4, lambda), most abundant biological entity (~10^31), phage therapy against resistant bacteria
+Giant virus: genome >300 kb, larger than some bacteria, amoeba hosts (Mimivirus, Pandoravirus, Pithovirus revived from ~30 ka permafrost)
+Virophage: parasite of giant viruses (Sputnik in Mimivirus)
+Viroid: naked circular RNA, no capsid, codes no protein, plants (potato spindle tuber)
+Prion: misfolded protein, converts normal copies, no nucleic acid, resists heat + disinfection
+- causes: BSE / mad cow (cattle), scrapie (sheep), Creutzfeldt-Jakob (humans, variant CJD from BSE beef), kuru (cannibalism, Papua New Guinea)
+Polydnavirus / Bracovirus: symbiotic in parasitoid wasps, injected with eggs into caterpillar host, suppresses host immunity
+
+#Duplodnaviria: dsDNA, tailed phages + herpesviruses
+=Caudoviricetes: tailed phages, most known phages (T4, lambda)
+=Orthoherpesviridae: enveloped, lifelong latency
+Herpes simplex virus (HSV-1, HSV-2): very contagious, latent in sensory ganglia, reactivated by stress, fever, sun
+- spread: saliva, skin contact, sex
+- causes: cold sores (mostly HSV-1), genital herpes (mostly HSV-2), rarely encephalitis (with aphasia)
+Varicella zoster virus (VZV): latent in ganglia, vaccine
+- spread: air, very contagious
+- causes: chickenpox (itchy blister rash, children) -> decades later shingles (painful belt-like rash along one dermatome)
+Epstein-Barr virus (EBV / HHV-4): ~90% of adults infected, oncogenic (Hodgkin + Burkitt lymphoma, nasopharyngeal cancer), linked to multiple sclerosis, no vaccine
+- spread: saliva (kissing disease)
+- causes: mononucleosis (fever, sore throat, swollen lymph nodes, spleen + liver)
+Cytomegalovirus (CMV / HHV-5): high prevalence, usually no symptoms, dangerous to fetus (deafness) + immunosuppressed
+
+#Varidnaviria: dsDNA, genome 20 kb - 2.5 Mb (giant viruses)
+=Poxviridae: large, brick-shaped, replicate in cytoplasm, with giant viruses in phylum Nucleocytoviricota
+Variola virus: smallpox (~30% death rate, scars), eradicated by vaccination [1980], first vaccine from cowpox (Jenner [1796])
+Monkeypox virus (MPXV): rodent reservoir, global outbreak [2022]
+- causes: mpox (milder pox-like rash)
+Vaccinia virus: smallpox vaccine strain
+=Adenoviridae: naked, icosahedral, robust
+Adenovirus: vaccine + gene therapy vector
+- spread: droplets, contact, swimming pools
+- causes: fever, colds, conjunctivitis, gastroenteritis
+=Megaviricetes: giant viruses, see #Virus
+
+#Monodnaviria: mostly ssDNA, small genome 2-10 kb; papilloma + polyomaviruses dsDNA
+=Papillomaviridae
+Human papillomavirus (HPV): >200 types, most common sexually transmitted infection, vaccine (girls + boys, before first sex)
+- spread: sexual + skin contact
+- causes: warts, cervical cancer (HPV16 + HPV18 ~70%), anal + throat cancer
+=Parvoviridae: among smallest DNA viruses
+Parvovirus B19: children, risk in pregnancy (fetal anemia)
+- spread: droplets
+- causes: fifth disease / erythema infectiosum (slapped-cheek red rash)
+Canine parvovirus: dogs, bloody diarrhea, often fatal in puppies, vaccine
+
+#Riboviria: RNA viruses + reverse-transcribing viruses, genome 3-30 kb, high mutation rate, families ordered +ssRNA -> -ssRNA -> dsRNA -> reverse transcribing
+=Picornaviridae: +ssRNA, small, naked, robust
+Poliovirus (Enterovirus): very contagious, nearly eradicated by vaccine (Salk injected [1955], Sabin oral)
+- spread: fecal-oral
+- causes: polio (fever, paralysis in <1%)
+Coxsackievirus (Enterovirus): hand-foot-and-mouth disease, children
+Rhinovirus (Enterovirus): >100 serotypes -> no vaccine
+- spread: droplets, hands
+- causes: common cold
+Hepatitis A virus (Hepatovirus): no chronic form, vaccine
+- spread: contaminated food + water (shellfish)
+- causes: hepatitis A (vomiting, diarrhea, jaundice)
+=Caliciviridae: +ssRNA, naked
+Norovirus: very contagious (~10-100 particles enough), outbreaks on cruise ships + hospitals, resists alcohol
+- spread: fecal-oral, vomit aerosol, surfaces
+- causes: gastroenteritis (sudden vomiting, diarrhea, 1-3 days)
+=Coronaviridae: +ssRNA, enveloped, among largest RNA genomes (~30 kb, proofreading), crown of spikes, bat reservoir
+Seasonal coronaviruses: common colds
+SARS-CoV-2: COVID-19 pandemic [2019-2023], first mRNA vaccines; relatives SARS [2002] + MERS [2012] (camels)
+- spread: droplets, aerosols
+- causes: COVID-19 (fever, cough, loss of smell, pneumonia, long COVID)
+=Flaviviridae: +ssRNA, enveloped, mostly arthropod-borne
+Dengue virus: 4 serotypes, second infection with other serotype worse (severe dengue, bleeding)
+- spread: Aedes mosquitoes, tropics
+- causes: dengue fever (high fever, bone + joint pain, rash)
+Yellow fever virus: vaccine (one dose lifelong)
+- spread: Aedes mosquitoes, Africa + South America
+- causes: yellow fever (liver damage -> jaundice, bleeding)
+Zika virus: Brazil epidemic [2015-2016]
+- spread: Aedes mosquitoes, sex
+- causes: mild fever; microcephaly in unborn babies
+West Nile virus: primary host birds, no vaccine
+- spread: Culex mosquitoes
+- causes: West Nile fever, mostly no symptoms, rarely encephalitis
+Tick-borne encephalitis virus (TBEV): vaccine, central + eastern Europe
+- spread: ticks (Ixodes)
+- causes: encephalitis or meningitis
+Hepatitis C virus (HCV): chronic in ~70%, cured by direct-acting antivirals (>95%), no vaccine
+- spread: blood (shared needles, old transfusions)
+- causes: hepatitis C -> cirrhosis, liver cancer
+=Matonaviridae: +ssRNA
+Rubella virus: MMR vaccine
+- spread: droplets
+- causes: rubella / German measles (mild rash); in pregnancy birth defects (deafness, cataract, heart)
+=Orthomyxoviridae: -ssRNA, enveloped, 8 genome segments
+Influenza A virus: subtypes by surface proteins hemagglutinin (H) + neuraminidase (N), reservoir wild water birds, yearly vaccine
+- spread: droplets, aerosols
+- causes: influenza (sudden fever, cough, muscle pain)
+- pandemics: H1N1 Spanish flu [1918] (~20-50M deaths), H5N1 bird flu threat
+Influenza B virus: almost only humans (rare in seals), no pandemics
+=Paramyxoviridae: -ssRNA, enveloped
+Measles virus / Morbillivirus hominis: most contagious virus (R0 12-18), kills memory cells of immune system (immune amnesia), MMR vaccine
+- spread: air
+- causes: measles (fever, cough, conjunctivitis, red blotchy rash)
+Mumps virus: MMR vaccine
+- spread: droplets
+- causes: mumps (fever, swollen parotid glands, testis inflammation)
+Hendra virus (Henipavirus): bats -> horses -> humans, Australia
+Nipah virus (Henipavirus): bats -> pigs + humans, high mortality, South + Southeast Asia
+=Pneumoviridae: -ssRNA, enveloped
+Respiratory syncytial virus (RSV): bronchiolitis in infants, pneumonia in elderly, vaccines for elderly + pregnancy [2023]
+=Rhabdoviridae: -ssRNA, bullet-shaped
+Rabies virus: travels along nerves to brain, ~100% fatal once symptoms start, post-exposure vaccination works (Pasteur [1885])
+- spread: saliva by animal bite (dogs, bats, foxes)
+- causes: rabies (encephalitis, hydrophobia); rabid animals aggressive or unusually tame
+=Filoviridae: -ssRNA, enveloped, thread-like
+Ebola virus: death rate ~50%, fruit bat reservoir, West Africa outbreak [2014-2016]; Marburg virus similar
+- spread: body fluids, burials
+- causes: Ebola = hemorrhagic fever (fever, diarrhea, bleeding)
+=Hantaviridae: -ssRNA
+Hantavirus / Orthohantavirus: rodent reservoir (bank vole in Europe)
+- spread: inhaled dust of rodent droppings
+- causes: kidney damage (hemorrhagic fever with renal syndrome), lung failure (Americas)
+=Sedoreoviridae: dsRNA, segmented, naked, multilayered capsid (rotavirus 3 layers)
+Rotavirus: very contagious, oral vaccine
+- spread: fecal-oral
+- causes: gastroenteritis in infants (watery diarrhea, dehydration)
+=Retroviridae: RNA -> DNA by reverse transcriptase -> integrated into host DNA
+HIV (Lentivirus): from chimpanzee SIV, high mutation rate, no vaccine
+- spread: sex, blood, birth + breastfeeding
+- causes: AIDS (acquired immunodeficiency syndrome), immune system fails against infections + cancers
+- infects: helper T cells (CD4), macrophages, dendritic cells
+- stages: acute (flu-like, high transmission) -> chronic (years, no symptoms, low transmission) -> AIDS
+- treatment: antiretroviral therapy (ART), undetectable = untransmittable, see drugs
+Feline leukemia virus (FeLV, Gammaretrovirus): leukemias + immune deficiency in cats, vaccine
+=Hepadnaviridae: partly dsDNA genome, replicates via RNA + reverse transcription
+Hepatitis B virus (Orthohepadnavirus): chronic in ~90% of infected newborns, <5% of adults; vaccine = first anti-cancer vaccine
+- spread: blood, sex, birth
+- causes: hepatitis B (jaundice) -> cirrhosis, liver cancer

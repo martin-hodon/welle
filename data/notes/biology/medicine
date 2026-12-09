@@ -1,0 +1,687 @@
+#Symptom: observable indication of disease
+Angor animi: conviction of dying
+Inflammation (-itis): response to pathogens and irritants
+Dactylitis: inflammation of entire digit
+Ptosis/Blepharoptosis: falling upper eyelid
+Clubfoot: feet rotated inward and downward
+Hypertelorism: increased distance between eyes
+Hepatomegaly: liver enlargement
+Halitosis / Foetor ex ore: bad breath
+Hyperalgesia: increased pain sensitivity
+Arthralgia: joint pain
+Atopy: tendency to allergic diseases
+Allodynia: pain from non-painful stimuli (eg after sunburn)
+Hypovolemia: loss of extracellular fluid
+Hemorrhage: bleeding
+Hirsutism: excessive body hair in female
+Apoplexy: rupture of internal organ
+Cataplexy: muscle weakness
+Aneurysm: bulge in blood vessel
+Hematoma: blood within tissue
+- Bruise/Contusion/Ecchymosis: near epidermis, discoloration, reabsorbed
+- Subungual: under nail
+Xerostomia: dry mouth, hyposalivation
+Catatonia: immobility and withdrawal
+Anemia: low number of red blood cells
+- symptoms: fatigue, dyspnea
+Jaundice: yellowish skin pigmentation, caused by high bilirubin level
+Diarrhea: loose watery stool, usually caused by infection
+- Dysentery: bloody diarrhea
+Fever: body temperature above normal (defense mechanism)
+Vomiting: stomach content expulsion through mouth or nose
+Bloating: excess buildup of gas in stomach
+Dysphagia: difficulty to swallow
+Dyspnea: difficulty to breathe
+Aphasia: inability to comprehend or to formulate language
+Tinnitus: ringing in ears
+Amnesia: memory deficit
+- retrograde: inability to access long-term memory of certain time period
+- anterograde: inability to transfer short-term memory to long-term
+Pruritus: itching, desire to scratch
+Fatigue: tiredness
+Syncope/Fainting: short loss of consciousness
+Vertigo: sensation of movement
+Constipation: hard dry stool
+Alopecia: loss of hair
+Edema: swelling, caused by buildup of fluid
+Nystagmus: involuntary eye movement
+Malaise: feeling of general discomfort
+Tympany / Meteorism: excess gas in digestive tract
+Arrhythmia: irregularity in heartbeat
+- Bradycardia: decreased heart rate (under 60 beats), normal during sleep
+- Tachycardia: increased heart rate (over 100 beats), normal during exercise
+- Flutter: rapid heart beat, only involves part of heart (atrial or ventricular)
+- Fibrillation: irregular rapid heart beat, only involves part of heart (atrial or ventricular)
+- Torsades de pointes: characteristic ECG, caused by medications, treatment by magnesium
+Anaphylaxis: rapid allergic reaction (to food, insect bite, medicine), caused by histamine release
+Rhinorrhea: discharge of mucus fluid from nose, can be side effect of crying
+Rhinitis: irritation inside nose
+Hypertension: high blood pressure (>140/90), can cause stroke and heart failure
+- prevention: salt reduction, weight reduction, no alcohol, no smoking
+Varix: abnormally dilated vessel, usually vein
+- Caput medusae: portal hypertension leads to increased blood volume in anterior abdomen veins
+- Hemorrhoid: swollen inflamed vein around anus, cause itching, very common
+- Varicose vein: enlarged and twisted superficial vein
+Ascites: buildup of fluid in abdomen, often caused by cirrhosis
+Erythema: redness of skin, caused by increased blood flow
+Colic: pain that starts and stops abruptly
+Hypoxia: insufficient oxygen in tissue
+Hypoxemia: low oxygen level in blood
+Ischemia: restriction of blood supply to tissue
+- Angina: chest pain caused by ischemia to heart muscle
+Hypergraphia: intense desire to draw or write
+Lumbago: low back pain
+- Sciatica/Ischias: pain in legs, caused by spinal disc hernia pressing nerve
+Fistula: abnormal connection of epithelia (e.g. urinary and intestinal tracts)
+Mydriasis: dilation of pupil
+#Neurological
+Paresthesia: abnormal sensation of skin
+#Psychological
+Alexithymia: problem describing one's emotions
+#Urinary
+Polyuria: excessive urine production
+Polydipsia: excessive thirst
+=neurological
+Seizure: abnormal brain activity
+Ataxia: lack of muscle movement coordination
+Catalepsy: loss of muscle control
+pregnancy
+Morning sickness: nausea and vomiting, first trimester
+
+Syndrome: set of correlated symptoms, specific for certain disease
+
+#disease mechanism
+Excitotoxicity: excessive glutamate receptor activation -> excessive Ca2+ -> enzyme activation -> neuron damage
+
+#Senses
+Hyposmia: reduced sense of smell
+Anosmia: no sense of smell
+Parosmia: change in smell perception
+
+#Diagnosis: identification of cause, based on symptoms + tests + medical history
+Differential diagnosis: list of possible causes based on symptoms, tests to narrow down
+Prognosis: expected disease development
+Screening: testing for disease before symptoms, early detection
+- Mammography: breast cancer
+- Pap smear: cervical cancer
+Survival time: remaining life duration after diagnosis
+Lead time bias: survival time appears longer due to earlier diagnosis
+Length time bias: survival time appears longer due to detection of slowly progressing cases (cancer)
+Anamnese: investigation of patient's medical history
+Magnetic resonance imaging (MRI): uses strong magnetic fields
+- better contrast in soft tissues (brain)
+- in long tube, without implants and metal objects
+Functional magnetic resonance imaging (fMRI): measures brain activity based on blood flow changes
+Computed tomography scan (CT): uses rotating X-ray tube
+Positron emission tomography (PET): uses radioactive substances
+- imaging of tumors, radiotracer FDG (fluorodeoxyglucose) or oxygen (blood flow)
+Ultrasound scan (sonography): uses sound waves, soft tissues
+Blood test: blood from vein
+- arterial blood gas (BGA): O2 and CO2
+- kidney function: electrolytes (Na, K, Cl, HCO3), urea, glucose and creatinine
+- liver function: albumin, bilirubin
+- blood count: count of cells
+- crossmatching: blood compatibility
+- D-dimer: thrombosis
+Urine test: hormones, drugs, pregnancy
+Blood pressure measurement: systolic/diastolic
+Body temperature
+Respiratory rate
+Pulse rate
+Electrocardiography (ECG)
+- P wave: atrial depolarization, small round upwards
+- Q wave: small downwards
+- R wave: ventricular depolarization, large upwards
+- S wave: small downwards
+- T wave: ventricular repolarization, round upwards
+- U wave: none or small
+- hypercalcemia: shorter ST interval
+- hypocalcemia: longer ST interval
+- hyperkalemia: large T wave
+- hypokalemia: flat or inverted T wave, prominent U wave
+Valsalva maneuver: equalize pressure, forced exhalation against closed airways
+Lumbar puncture (LP): needle inserted into spinal cord to collect cerebrospinal fluid, diagnosis of CNS diseases (exclude meningitis)
+Apgar score: newborn health evaluation, appearance + pulse + grimace + activity + respiration
+
+#specialization
+Cytology: cell structure and function
+Histology: microscopic tissue anatomy
+Pathology: tissue and cell analysis
+Radiology: medical imaging
+--
+Bariatrics: obesity treatment
+Anesthesiology: pain management
+Psychiatry: mental health
+Oncology: cancer
+Pediatrics: children
+- Neonatology: newborn
+Internal/General: adults
+Geriatrics: elderly
+--
+Cardiology: cardiovascular system
+Immunology: immune system
+- Rheumatology: autoimmune
+Dermatology: integumentary system
+Endocrinology: endocrine system
+Gastroenterology: digestive system
+- Hepatology: liver
+Gynecology: female reproductive system
+- Obstetrics: pregnancy
+Urology: urinary system
+- Nephrology: kidney
+Neurology: nervous system
+Pulmonology: respiratory system
+Otorhinolaryngology: ear + nose + throat
+Ophthalmology: eye
+Hematology: blood
+
+=psychology
+Taxometrics: statistical approach to differentiate discrete categories from continuous dimensions
+
+Petri dish: shallow transparent plate with lid, used to cultivate microorganisms
+- Agar: growth medium, polysaccharides jelly from cell walls of red algae
+
+#Therapy
+Intravenous therapy: fluids administered into vein (water, electrolytes, nutrients etc)
+- Cannula: tube for repeated usage
+- Syringe pump: gradually administered fluids
+- Infusion pump: automated administration
+Catheter: tube inserted in body cavity allowing drainage of fluids or gases
+Insulin pump: type I diabetes, continuous subcutaneous, battery
+Robotic surgery: telemanipulator or computer controlled
+Endoscopy: examines interior of body
+- Colonoscopy: large intestine
+- Gastroscopy: stomach
+- Enteroscopy: small intestine
+Intensive care unit (ICU): life threatening cases
+Defibrillation: delivers electric shock to heart, treats arrhythmia
+Palliative care: improving quality of life for patients with serious illnesses (pain relief)
+Artificial cardiac pacemaker: implanted, generates electrical pulses to maintain heart rate
+Electroconvulsive therapy: mental disorders, electrically induced seizure
+Extracorporeal membrane oxygenation (ECMO): artificial heart and lung, life support
+Cardiopulmonary bypass (CPB): during surgery, replaces heart and lung function
+Stoma: artificial opening
+- Colostomy: large intestine, feces removal
+Auscultation: listening to internal body sounds (heart, lungs)
+- Stethoscope: resonator device
+Radiation therapy: treatment using ionizing radiation delivered by linear particle accelerator, cancer therapy
+- Intensity-modulated radiation therapy (IMRT): precise radiation doses
+- Parotid sparing: limit radiation dose to parotid glands, avoid xerostomia
+=Mechanical ventilation: oxygenation and/or ventilation
+Tracheal intubation: invasive, plastic tube in trachea, maintain open airway
+Positive airway pressure (PAP): non-invasive, sleep apnea, respiratory failure, hose connects flow generator and face mask
+- Continuous positive airway pressure (CPAP): single pressure, only oxygenation
+- Bi-level positive airway pressure (BPAP): different inspiratory/expiratory pressures, oxygenation + ventilation
+--
+Heimlich maneuver: abdominal thrusts, first aid to airway obstruction (choking) after back slaps, exert pressure by compressing lungs
+Antisense therapy: oligonucleotides target complementary mRNA to block gene translation
+
+#Surgery
+Nephrectomy: kidney removal
+Amputation: removal of limb
+Keyhole surgery / Minimally invasive surgery: small incision, thin instrument with camera
+- Laparoscopy: in abdomen area
+- Thoracoscopy: in chest area
+- Arthroscopy: on joint
+Angioplasty: percutaneous, widening of narrowed vessels, treats atherosclerosis
+- process: catheter inserted, balloon inflated, stent expanded by balloon, balloon deflated
+- Coronary stent: expandable mesh tube, keeps coronary artery open, prevents angina and heart attack
+
+#Epidemiology: distribution of disease in population
+Communicable disease: caused by infection
+Disease vector: agent carrying pathogen (mosquito)
+Transmission: passing of pathogen
+- airborne: particles in air, smaller, long-term
+- droplet: particles in air, larger, short-term
+- physical contact: skin or sexual
+- fecal-oral: contaminated food or water
+Transmissibility: probability of transmission
+Infectivity: probability of infection after transmission
+Virulence: degree of damage caused by pathogen
+Incidence: number of new cases in population over time period
+Prevalence: number of all cases in population at point in time
+
+#Infection
+Discitis: intervertebral space, back pain
+Spondylitis: vertebrae, back pain
+Spondylodiscitis: Spondylitis + Discitis
+
+#Reproduction
+IVF (In vitro fertilisation): assisted reproduction
+Sterilization: permanent birth control
+- Vasectomy: male sterilization by cut spermatic cord
+
+Amyloidosis: buildup of misfolded proteins, in elderly
+- symptoms: fatigue, dyspnea, weight loss
+Hemochromatosis: organ damage (liver, heart) by oxidative stress due to iron overload
+- symptoms: cirrhosis, diabetes, bronze skin
+
+#allergies
+Alpha-gal syndrome: red meat allergy after tick bite, reaction to carbohydrate
+Milk allergy [1]: reaction to milk proteins, 2% of population
+Egg allergy [2]: 1% of population
+Fish allergy [3]: 1% of population
+Shellfish allergy [4]: 1% of population
+Tree nut allergy [5]: 1% of population
+Peanut allergy [6]: 1% of population
+Allergic rhinitis (hay fever): pollen, ~20% of population
+Dust mite allergy
+Penicillin allergy
+Urticaria: skin rash with red itchy bumps
+
+#autoimmune
+Hypersensitivity
+- Type I: IgE antibodies, mast cells, histamine (allergy)
+- Type II: IgG/IgM antibodies
+- Type III: inflammation
+- Type IV: cell mediated (T cells, macrophages)
+
+#mixed types
+Guillain-Barré syndrome
+- rapid onset, often after infection
+- muscle weakness, breathing difficulties
+- damage to myelin sheath in peripheral nervous system (T cells, macrophages)
+- or damage to cell membrane in axon (IgG antibodies)
+
+#autoimmune type I
+Eosinophilic esophagitis: inflammation of esophagus, difficult swallowing
+
+#autoimmune type II
+Rheumatoid arthritis: joint capsule thickening, swollen warm joints
+Rheumatic fever: non-itchy rash, painful joints, heart failure
+Pernicious anemia: lack of intrinsic factor causes vitamin B12 deficiency
+Graves' disease: most common cause of Hyperthyroidism, bulging eye
+
+#autoimmune type III
+Lupus
+- symptoms: swollen joints, hair loss, red rash
+
+#autoimmune type IV
+Coeliac disease: intolerance to gluten, 1% of population
+Hashimoto's thyroiditis: affects thyroid
+- symptoms: weight gain, hair loss, depression
+
+Addison's disease: adrenal gland insufficiency, inadequate production of cortisol and aldosterone, lifelong treatment
+- symptoms: abdominal pain, darkening of skin, weakness
+- diagnosis: low sodium, high potassium, low blood sugar
+
+#Integumentary system - autoimmune
+Lichen planus
+- affects skin and mucous membranes
+- flat topped polygonal purple areas of papules and plaques
+Lichen sclerosus
+- anal and genital areas, white flat patches
+Vitiligo: patches of skin without pigment
+Psoriasis: patches of abnormal skin (red/itchy/scaly)
+Pemphigus: antibodies against desmoglein
+- symptoms: eroding blisters, skin and mucous membranes
+- Acantholysis: loss of intercellular connections (desmosomes)
+Bullous pemphigoid: blisters and itchy skin, antigen in keratinocytes
+
+Cutaneous horn: keratinous skin tumor, underlying epidermal lesion (possible carcinoma)
+Dermatitis: common, skin inflammation
+- symptoms: itch, red skin
+- Atopic dermatitis / Eczema: common, long term, onset in childhood, often with hay fever or asthma
+
+#neurodegenerative
+Alzheimer's disease: loss of neuronal connections, causes dementia
+- symptoms: memory loss
+Lewy body: abnormal aggregation of SNCA protein in neurons
+Lewy body dementia (LBD): Lewy bodies
+- Dementia with Lewy bodies (DLB): cerebral cortex
+- Parkinson's disease dementia (PDD): brainstem, Parkinson's disease
+Parkinson's disease:
+- symptoms: tremor, slowness of movement, dementia
+- cause: misfolded proteins
+- mechanism: cell death in basal ganglia, overactive indirect and underactive direct pathway
+Multiple sclerosis: damage of myelin sheaths
+Kuru: laughing sickness, rare prion disease, tremors
+Creutzfeldt–Jakob disease: rare prion disease, dementia
+
+#neurological
+Epilepsy: recurrent seizures due to excessive electrical discharges in brain
+- can be observed by EEG
+- temporal lobe epilepsy: causes changes in personality
+Congenital insensitivity to pain with anhidrosis (CIPA): rare recessive genetic (NTRK1 gene), no feeling of pain, no sweating
+Serotonin syndrome: serotonin excess caused by drug interactions,
+- symptoms: hyperthermia, tachycardia, sweating, agitation
+Charles Bonnet syndrome (CBS): visual hallucinations after vision loss
+Anton–Babinski syndrome: damage in occipital lobe, blind but not realizing blindness
+Riddoch syndrome: damage in occipital lobe, blind except fast moving objects
+Klüver–Bucy syndrome: lesions in temporal lobe, compulsive eating and hypersexuality
+Narcolepsy: lifelong, Orexin deficiency, excessive daytime sleepiness, cataplexy, poor sleep quality
+Status epilepticus (SE): prolonged seizure activity, emergency (brain damage risk)
+
+Capgras delusion: conviction familiar person was replaced by impostor
+Cotard delusion: conviction of being dead
+
+#other
+Lactose intolerance: common in east asia
+
+Urolithiasis (kidney stone): mineral crystal formed in kidney, can block ureter
+- symptoms: renal colic
+- risk factors: dehydration, high sugar or sodium intake
+- types: calcium oxalate (60%), calcium phosphate, uric acid
+
+Urinary incontinence: uncontrolled urine leakage
+Interstitial cystitis (IC): chronic bladder pain, unknown cause
+
+#cognitive disorder
+Agnosia: inability to process sensory information
+- Anosognosia: unawareness of disability
+- Prosopagnosia: inability to recognize faces
+Synesthesia: stimulation of one sensory pathways leads to involuntary experience in second
+- caused by unusually sticky associations (lack of pruning)
+
+Scoliosis: sideways curvature spine
+Kyphosis: excessive convex curvature of thoracic spine
+Lordosis: excessive concave curvature of lumbar spine
+
+#nail disease
+Koilonychia: spoon nails
+- sign of iron deficiency
+- thin nails that are flat or concave
+Paronychia
+- inflammation of skin around nail
+- caused by bacteria
+Melanonychia
+- dark pigmentation of nail
+Beau's lines
+- deep horizontal ridges on nail
+Onycholysis: painless detachment of nail from nail bed
+
+#respiratory disease
+Asthma: very common, long term, bronchioles constriction caused by allergens (pollen, dust)
+- symptoms: wheeze, cough, dyspnea
+Pneumonia: very common, alveoli inflammation
+- symptoms: cough, dyspnea, chest pain, fever
+- risks: cystic fibrosis, COPD, asthma, diabetes, smoking
+Chronic obstructive pulmonary disease (COPD): very common, progressive, damaged airways
+- symptoms: dyspnea, cough
+- risks: smoking, air pollution
+- Emphysema: alveoli enlargement, loss of elasticity caused by breakdown of walls
+Löffler's syndrome: eosinophils in lungs due to parasitic infection, difficult breathing
+
+#inflammatory
+Sarcoidosis: multi-system inflammation, often affects lungs
+- granulomas formation
+Vestibular neuritis: inflammation of inner ear nerve
+- symptoms: Vertigo, Nystagmus
+
+#cardiovascular disease
+Arteriosclerosis/Atherosclerosis: loss of artery elasticity due to fat buildup, very common with age
+- cause: high cholesterol (LDL), diabetes, smoking, obesity
+- symptoms: hypertension, dizziness, angina
+- diagnosis: EKG, blood test
+Coronary artery disease (CAD): very common, ischemia due to atheroma plaque
+- symptoms: angina
+- diagnosis: EKG
+- risks: hypertension, smoking, diabetes, obesity
+Congenital heart defect (CHD): very common at birth, defect in heart structure (valves, walls)
+- symptoms: rapid breathing, cyanosis
+Cardiomyopathy: thickened/stiffened/weakened heart muscle, can be genetic
+- symptoms: dyspnea, edema
+Myocardial infarction (Heart attack): infarction of heart muscle
+- symptoms: chest pain, dizziness
+Cardiac arrest: heart suddenly stops beating, often due to arrhythmia
+- symptoms: loss of consciousness, may result in coma
+Pericarditis: pericardium inflammation
+- symptoms: chest pain, fever
+Eosinophilic myocarditis: eosinophils in heart, inflammation
+- Löffler's endocarditis: last stadium, connective tissue replaces damaged muscle, poor contractions
+Vasculitis: blood vessels damage by inflammation
+Takayasu's arteritis: autoimmune vasculitis with intimal fibrosis
+- affects aorta and pulmonary artery
+- weak pulse in hands
+Antiphospholipid syndrome (APS): autoimmune, antiphospholipid antibodies
+- symptoms: blood clotting
+Kawasaki disease: vasculitis, affects medium-sized vessels
+- symptoms: fever, large lymph nodes, red tongue
+- in children under 5 years, lasts several weeks
+Giant cell arteritis (GCA): autoimmune vasculitis, affects cranial vessels
+- symptoms: headache, double vision
+Von Willebrand disease (VWD): autosomal dominant, blood clotting disorder, easy bruising + nosebleeds
+Haemophilia: X-linked recessive, prolonged bleeding
+- Haemophilia A: deficient Factor VIII
+- Haemophilia B: deficient Factor IX
+- Haemophilia C: autosomal recessive, deficient Factor XI
+Aortic dissection: sudden onset, severe chest pain, high mortality
+Variant angina / Prinzmetal angina: caused by vasospasm (sudden contraction of smooth muscle tightening coronary arteries)
+Ebstein's anomaly: congenital, malformed tricuspid valve
+- symptoms: larger right atrium and smaller right ventricle, regurgitation
+Eisenmenger syndrome: pulmonary hypertension, right-to-left shunt
+- symptoms: cyanosis, polycythemia
+Takotsubo cardiomyopathy: broken heart syndrome, sudden temporary cardiac muscle weakening caused by massive surge of catecholamines (stress)
+
+Luxation: joint dislocation
+- Subluxation: partial dislocation
+
+#congenital
+Dolichocephaly: head long relative to width
+
+#benign tumor
+Neurofibromatosis (NF): tumors in nervous system, often inherited, usually mild symptoms, Schwann cells
+- Type I: brown skin spots, Lisch nodules (brown spots on iris), neurofibromin gene, peripheral/optic nerves
+- Type II: loss of hearing/balance, merlin gene, cranial nerve
+- Schwannomatosis: chronic pain, peripheral nerves
+Hamartoma: benign, normal tissue, slow abnormal growth, resemble neoplasm
+Dermatofibroma: benign, caused by mild trauma (insect bite), hard brown papule
+
+Endometriosis: common, tissue similar to uterus lining grows elsewhere in body
+- symptoms: pelvic pain, heavy bleeding, infertility
+
+#cancer
+Grading: cell appearance, 1 = well differentiated, 4 = undifferentiated
+Staging: location and spread, 1 = localized, 4 = metastatic
+Oncogene: gain-of-function mutation, cell division
+Anti-oncogene: tumor suppressor, regulate cell division
+=Malignant progression: multistep accumulation of mutations
+Dysplasia: abnormal cell growth
+Metastasis: spread to other body parts
+- Circulating tumor cell (CTC): detached from tumor and entered bloodstream
+=Carcinogen: can cause cancer
+mutagens: radiation, PAH (tobacco smoke, coal tar, charred food)
+inflammation: asbestos, sawdust, air pollution (particulate matter)
+viruses: HPV, Hepatitis B/C, Epstein-Barr
+bacteria: helicobacter pylori
+hormones: estrogen
+=Leukemia: bone marrow, abnormal blood cells
+- symptoms: bleeding, fatigue
+- lymphocytic: white blood cells
+- myelogenous: red blood cells
+Myelodysplastic syndrome (MDS): slower growth, may develop into AML
+Acute promyelocytic leukemia (APL): chromosomal translocation (RARA gene), responsive to all-trans retinoic acid
+Acute myeloid leukemia (AML): rapid growth, in adults
+Acute lymphoblastic leukemia (ALL): rapid growth, most prevalent cancer in children
+- treatment: chemotherapy
+Philadelphia chromosome
+- translocation between chromosomes 9 and 22
+- defective tyrosine kinase signaling, uncontrolled cell division
+=Lymphoma: lymphocytic leukemia
+Hodgkin lymphoma: enlarged lymph nodes, night sweats, often caused by Epstein-Barr virus
+- Reed–Sternberg cell: giant cells, abnormal B cells, often bilobed nucleus (owl eyes)
+=Carcinoma: epithelium
+Adenocarcinoma (AC): exocrine glands
+- Breast cancer: common in women
+- Prostate cancer: common in men
+- Colorectal cancer: common
+- Pancreatic cancer
+Small-cell carcinoma: lung, aggressive with metastases
+Large-cell carcinoma: lung
+Squamous cell carcinoma (SCC): common, skin (UV light), mouth + lung (smoking), genitals (HPV)
+Basal-cell carcinoma (BCC): skin, very common, low danger, caused by UV light
+Melanoma: skin, high danger, metastases, caused by UV light
+Familial adenomatous polyposis (FAP): large intestine, starts as benign polyps
+- cause: inherited, APC gene mutation
+=Sarcoma: connective tissue
+Osteosarcoma: bones, young adults
+Liposarcoma: fat cells
+=Blastoma: precursor cells, usually in children
+Nephroblastoma / Wilms' tumor: kidneys, highly curable
+- treatment: nephrectomy + radiotherapy
+Neuroblastoma
+Retinoblastoma: rare, in children, often hereditary, rapid development in retina
+Hepatoblastoma
+Medulloblastoma: cerebellum
+
+#tumor
+Teratoma: made up of several tissue types (hair, muscle, bone)
+
+#nephrology
+Chronic kidney disease (CKD): very common, long term, progressive damage to nephrons or glomeruli
+- risks: diabetes, hypertension
+- symptoms: none, leg edema, fatigue, vomiting
+Rhabdomyolysis: damaged skeletal muscle breaks down, can cause kidney failure (myoglobin), dark colored urine
+- diagnosis: creatine kinase in blood
+
+Polyp: abnormal tissue growth, protrudes from mucous membrane
+- hyperplastic: cell proliferation
+- metaplastic: transformation of cells to another type
+- dysplastic: abnormal development
+- neoplastic: tumor
+Cyst: closed sac, abnormal envelope
+Abscess: pus built up in tissue, red swelled area, caused by bacterial infection
+
+Muscular dystrophy: breakdown of skeletal muscles, caused by mutation in dystrophin (DMD gene)
+- Duchenne MD: X-linked recessive, mostly young males
+- Becker MD: X-linked recessive, less severe than Duchenne
+
+#Circulatory system
+Raynaud syndrome: reduced blood flow in fingers, white color, triggered by cold or stress
+--
+Infarction: necrosis due to insufficient blood supply
+Stroke (Cerebral infarction): brain cell death due to blood flow lack
+- symptoms: inability to move one side of body, problem speaking or understanding
+- risks: high blood pressure, smoking
+--
+Thrombus: blood clot
+- Thrombosis: blood clot in blood vessel
+Embolus: clot travelling in blood stream, can block blood flow
+- Embolism: blockage caused by clot or fat globule
+--
+Gangrene: tissue death due to lack of blood supply, red or black color, usually feet and hands
+- risks: diabetes, smoking
+Sepsis: blood poisoning, caused by microorganisms, high risk of death
+- symptoms: fever, increased heart rate
+- Septic shock: emergency, systemic inflammation, low blood pressure, organ failure
+Hemothorax: blood accumulation in pleural cavity
+
+Lesion: damage in tissue
+
+Decubitus / Pressure ulcer: damage to skin over bone due to shear and long-term pressure
+
+#Liver
+Cirrhosis: formation of scar tissue due to damage, usually develops slowly
+- symptoms: swelling in legs, buildup of fluid in abdomen, jaundice, varices
+
+Hirschsprung's disease: birth defect, missing nerves in parts of intestine
+- symptoms: constipation, vomiting, diarrhea
+
+Skin tag (Acrochordon): benign tumor, usually where skin folds
+Morton's toe: first metatarsal bone shorter than second, causes short first toe
+
+
+#Gastroenteric
+Hernia: very common, tissue protruding through muscle, caused by muscle strain
+- Hiatal hernia: common, stomach through diaphragm, can cause reflux
+- Inguinal hernia: common, intestines in groin area
+- Femoral hernia: intestines in femoral canal
+- risks: smoking, COPD, obesity, pregnancy
+Irritable bowel syndrome (IBS): abdominal pain and bloating, long term, common (10% of population)
+Gastroesophageal reflux disease (GERD): stomach content flowing into esophagus, long term, common (10% of population)
+- symptoms: heartburn, dysphagia, regurgitation, chest pain
+- risks: obesity, pregnancy, smoking
+Appendicitis: common, appendix inflammation, caused by blockage, surgical removal
+- symptoms: abdomen pain, nausea, vomiting
+Crohn's disease:
+- chronic inflammation anywhere in tract
+- increased risk of cancer and fistulas
+- risks: genetics, smoking
+- symptoms: pain, diarrhea
+Ulcerative colitis: autoimmune
+- chronic inflammation and ulcers in colon and rectum
+- increased risk of cancer and megacolon
+- symptoms: pain, diarrhea with blood
+Coeliac disease: autoimmune, affects small intestine, intolerance to gluten
+Pancreatitis: pancreas inflammation
+- symptoms: abdomen pain + vomiting
+- cause: gallstone blocking bile duct, alcoholism
+Diverticulitis: intestine pouches inflammation
+- symptoms: abdomen pain, diarrhea or constipation
+- risks: obesity, smoking
+
+#Endocrine
+Thyroiditis: inflammation of thyroid gland
+=
+Diabetes mellitus:
+- lack of insulin production, hyperglycemia
+- excessive urination and thirst
+- weight loss, increased hunger
+- Type 1: autoimmune, insulin needed lifelong, GAD antibodies, low c-peptide level
+- Type 2: very common, caused by obesity, increased cancer risk, normal c-peptide level
+- Type 1.5 / LADA (latent autoimmune diabetes in adults): slowly evolving, often mistaken for type 2
+- Gestational diabetes: during pregnancy, high c-peptide level
+- Diabetic foot: peripheral nerve dysfunction, amputation risk
+Diabetes insipidus
+- lack of vasopressin production
+- excessive urination and thirst
+Hyperthyroidism
+- excessive thyroid hormones production
+- Goiter: enlarged thyroid gland
+- symptoms: muscle weakness, fast heartbeat, increased perspiration, heat intolerance, diarrhea, weight loss, trouble sleeping
+- causes: autoimmune, tumor, inflammation, high iodine intake
+Acromegaly: excess growth of some body part, caused by excess growth hormone
+Cushing's syndrome: prolonged glucocorticoids use, excess cortisol
+- abdominal obesity, thin arms and legs
+- round red face, weak bones and muscles, fragile skin
+
+Osteoporosis: bone mass loss, porous bones, risk of fractures
+Arthritis: joints inflammation
+Osteoarthritis: joint cartilage degradation
+- often affects hands, knees, hips or neck
+- common at higher age
+Gout: arthritis, caused by uric acid crystals
+- risk factors: purine-rich diet (meat, alcohol), high age
+
+Meningitis: inflammation of brain membranes, usually due to infection
+- symptoms: fever, headache
+Necrotizing fasciitis: flesh eating bacteria, high mortality
+- symptoms: pain, fever, purple skin
+
+Hyperkalemia
+- treatment: calcium gluconate, insulin + glucose, loop diuretics, dialysis
+
+Schizophrenia: low patient compliance
+Bipolar Disorder: low patient compliance
+
+#Anomalies
+Male
+- Cryptorchidism: undescended testis
+- Hypospadias: lower urinary opening
+- Epispadias: abnormal urinary opening, small penis
+Female
+- Uterus didelphys: two uteri
+
+Thalidomide scandal (1960s): used as sedative, caused severe birth defects (phocomelia)
+
+Couvade syndrome: sympathetic pregnancy, father has symptoms (weight gain, hormones, nausea)
+Alpha-1 antitrypsin deficiency (A1AD): genetic, causes emphysema / COPD / cirrhosis, causes neonatal hepatitis
+Alagille syndrome (ALGS): rare, genetic dominant, liver and heart problems, butterfly vertebrae
+
+#birth defects
+Teratogen: can cause birth defects (alcohol, tobacco, drugs, retinoic acid)
+Conjoined/Siamese twins
+=Dysmelia: limbs
+Amelia: absence of one or more limbs
+Phocomelia: malformation of limbs
+Cephalomelia: extra limb on head
+Notomelia: extra limb on back
+Ectrodactyly: absence of central fingers
+Syndactyly: genetic, two or more digits joined together
+- incomplete: joined partially
+- complete: joined all the way
+- type I: middle + ring finger
+- type II: middle + ring + 6th finger
+- type III: small + ring finger
+- type IV: all fingers
+Polydactyly: extra fingers

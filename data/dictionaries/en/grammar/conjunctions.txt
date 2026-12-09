@@ -1,0 +1,65 @@
+# coordinating
+1 CON and [ænd] = a
+1 PHR and so on [ænd ˈsəʊ ˈɒn] = a tak ďalej
+1 CON or [ɔː] = alebo
+1 CON either [ˈaɪðə] = buď
+1 CON but [bʌt] = ale
+1 CON but rather [bʌt ˈrɑːðə] = ale skôr
+2 CON for [fɔː] = lebo
+2 CON as well as [əz ˈwel əz] = ako aj
+2 CON both [bəʊθ] = ako… tak aj
+2 CON neither [ˈnaɪðə] = ani
+2 CON or rather [ɔː ˈrɑːðə] = respektíve
+3 CON on_the_one_hand [ɒn ðə ˈwʌn ˈhænd] = jednak… jednak
+3 CON admitted|ly [ədˈmɪtɪdli] = síce… ale
+3 CON some|times [ˈsʌmtaɪmz] = niekedy… niekedy
+3 CON part|ly [ˈpɑːtli] = sčasti… sčasti
+
+# subordinating
+1 CON that [ðæt] = že
+1 CON because [bɪˈkɒz] = pretože
+1 CON since [sɪns] = keďže
+1 CON if [ɪf] = ak
+1 CON as long as [əz ˈlɒŋ əz] = dokiaľ
+1 CON as soon as [əz ˈsuːn əz] = len čo
+1 CON whether [ˈweðə] = či
+1 CON although [ɔːlˈðəʊ] = hoci
+1 CON though [ðəʊ] = hoci
+1 PHR as if [əz ˈɪf] = akoby
+1 CON when [wen] = keď
+1 CON as [æz] = ako
+1 CON than [ðæn] = ako
+1 CON before [bɪˈfɔː] = predtým než
+1 CON after [ˈɑːftə] = potom čo
+1 PHR in order to [ɪn ˈɔːdə tə] = aby
+2 CON so that [ˈsəʊ ðæt] = takže
+2 CON in order that [ɪn ˈɔːdə ðæt] = aby
+2 CON especially since [ɪˈspeʃəlɪ sɪns] = najmä keďže
+2 CON as far as [əz ˈfɑː əz] = pokiaľ
+2 CON whenever [wenˈevə] = vždy keď
+2 CON before [bɪˈfɔː] = skôr než
+2 CON by [baɪ] (-ing) = tým že
+2 CON as [əz] = tak… ako
+3 CON all_the_more_so_as [ɔːl ðə ˈmɔː səʊ əz] = tým skôr že
+
+# connecting-adverbs
+1 AV therefore [ˈðeəfɔː] = preto
+1 AV so [səʊ] = takže
+1 AV nevertheless [nevəðəˈles] = napriek tomu
+1 AV however [haʊˈevə] = však
+1 AV otherwise [ˈʌðəwaɪz] = inak (v opačnom prípade)
+1 AV besides [bɪˈsaɪdz] = okrem toho
+1 AV on the one hand [ɒn ðə ˈwʌn ˈhænd] = na jednej strane
+2 AV still [stɪl] = predsa
+2 AV moreover [mɔːrˈəʊvə] = navyše
+2 AV thus [ðʌs] = teda
+2 AV namely [ˈneɪmlɪ] = totiž
+2 AV accordingly [əˈkɔːdɪŋlɪ] = podľa toho
+2 AV admittedly [ədˈmɪtɪdlɪ] = síce
+2 CON plus [plʌs] = plus
+
+# more
+1 CON unless [ənˈles] = ak nie
+
+# language-specific closed words (no Slovak word: a description)
+1 CON that is [ðæt ˈɪz] = čiže

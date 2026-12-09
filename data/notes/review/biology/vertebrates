@@ -1,0 +1,152 @@
+#Chordata: order basal -> derived
+Chordata: notochord, dorsal hollow nerve cord, pharyngeal slits, post-anal tail (at least in embryo), ~75k species
+Cephalochordata [Lancelets]: fish-like, burrow in sand, filter feeders, notochord for life (Branchiostoma)
+Tunicata / Urochordata [Tunicates]: tadpole-like larva with notochord, adult sessile filter feeder in cellulose tunic (sea squirts), salps; closest relatives of vertebrates
+Vertebrata / Craniata: skull, vertebrae around nerve cord, neural crest, closed circulation with chambered heart, paired kidneys
+Key steps: skull (~520 Ma) -> jaws (~440 Ma) -> bone -> lobe fins -> limbs (~375 Ma) -> amniotic egg (~320 Ma), see life
+Classes by species: bony fish ~35k, reptiles ~12k, birds ~11k, amphibians ~9k, mammals ~6.5k, cartilaginous fish ~1.2k, jawless ~120
+
+#Jawless fish
+Agnatha: no jaws, mostly no paired fins, cartilage skeleton, not one clade
+=Cyclostomi: living jawless fish
+Myxini [Hagfish]: scavengers, slime glands (liters in seconds), tie body into knot, vertebrae vestigial
+Petromyzontiformes [Lampreys]: sucker mouth with rasping teeth, many parasitic on fish blood, larvae (ammocoetes) filter feed in rivers for years
+=Extinct jawless
+Conodonta: extinct (Cambrian-Triassic), eel-like, tooth-like microfossils (index fossils)
+Ostracodermi: extinct (Ordovician-Devonian), bony head shields
+Thelodonti: extinct (Ordovician-Devonian), small, covered with tiny scales
+
+#Early jawed fish
+Gnathostomata: jaws from gill arches, paired fins (pectoral + pelvic), ~99% of vertebrates
+Placodermi [Armored fish]: extinct (Silurian-Devonian), bony plates on head + thorax, bony jaw blades instead of teeth (Dunkleosteus, large top predator)
+Acanthodii [Spiny sharks]: extinct (Silurian-Permian), spine in front of each fin, stem cartilaginous fish
+
+#Chondrichthyes: cartilaginous fish
+Chondrichthyes: calcified cartilage skeleton, placoid scales, no swim bladder (oily liver), spiral valve gut, urea in blood, claspers, teeth replaced continuously
+- electroreception (ampullae of Lorenzini), see ethology
+- reproduction: egg cases (mermaid's purse) <> live birth (some with placenta, hammerheads), embryo cannibalism in uterus (sand tiger shark)
+=Holocephali
+Chimaeriformes [Chimaeras / ratfish]: deep sea, plate-like crushing teeth, gill cover, venomous dorsal spine
+=Elasmobranchii
+Selachii [Sharks]: 5-7 gill slits on sides, asymmetric tail (heterocercal), keen smell, lateral line, ~500 species
+- Hexanchiformes [Cow sharks]: 6-7 gill slits, primitive
+- Squaliformes [Dogfish sharks]: spines before dorsal fins, cold + deep water; Somniosus [Greenland shark] (Arctic, ~400 years, longest-lived vertebrate)
+- Orectolobiformes [Carpet sharks]: Rhincodon [Whale shark] (largest fish ~12-18 m, filter feeder, tropical), nurse shark, wobbegongs
+- Lamniformes [Mackerel sharks]: warm muscles; Carcharodon [Great white] (~6 m), Isurus [Mako] (fastest shark), basking shark (filter feeder), thresher (whip tail)
+-- Otodus megalodon: extinct (Miocene-Pliocene), ~15-20 m, largest predatory fish
+- Carcharhiniformes [Ground sharks]: largest order; tiger shark, bull shark (enters rivers), blue shark, catsharks
+-- Sphyrnidae [Hammerheads]: wide flat head (cephalofoil), spread electroreceptors, schools
+Batoidea [Rays]: flat body, pectoral fins fused to head, gill slits on underside, spiracles on top, mostly bottom dwellers, crushing teeth, ~600 species
+- Rhinopristiformes [Sawfish + guitarfish]: Pristis (saw snout with teeth, electrosensing)
+- Rajiformes [Skates]: lay egg cases
+- Torpediniformes [Electric rays]: electric organs, see ethology
+- Myliobatiformes [Stingrays]: venomous tail spine, live birth; Mobula [Manta ray] (filter feeder, ~7 m span, largest fish brain)
+
+#Osteichthyes: bony fish
+Osteichthyes: bone skeleton, swim bladder (from lung), gill cover (operculum), bony scales, ~35k species (largest vertebrate group)
+=Sarcopterygii [Lobe-finned fish]: fleshy fins on bones (≈ limb bones), ancestors of tetrapods
+Coelacanthiformes: Latimeria [Coelacanth], living fossil (known only as fossil until [1938]), deep water, ~100 years, live birth, Comoros + Indonesia
+Onychodontiformes: extinct (Devonian), fang-like tooth whorls
+Porolepiformes: extinct (Devonian)
+Ceratodontiformes [Lungfish]: breathe air with lungs, long-lived, southern hemisphere, huge genomes
+- Neoceratodus: Australia, 1 lung, gills still used
+- Protopterus: Africa, aestivation in mud cocoon through dry season
+- Lepidosiren: South America
+Tetrapodomorpha: Eusthenopteron, Tiktaalik (Devonian ~375 Ma, fishapod with neck, wrist, lungs) -> tetrapods, see #Early tetrapods
+=Actinopterygii [Ray-finned fish]: fins supported by bony rays, ~99% of bony fish species
+Polypteriformes [Bichirs]: lungs, thick scales, African freshwater, basal
+Chondrostei: cartilage-rich skeleton, heterocercal tail, ancient
+- Acipenseridae [Sturgeon]: long body with rows of bony plates, long-lived, caviar, Huso [Beluga] largest
+- Polyodontidae [Paddlefish]: long flat snout with electroreceptors, filter feeder
+Holostei: ganoid scales, air breathing, North America
+- Lepisosteiformes [Gars]: elongated body + snout, hard diamond scales
+- Amiiformes [Bowfin]: long dorsal fin, eyespot on tail
+Teleostei: protrusible jaw, symmetric tail (homocercal), thin flexible scales, ~96% of fish species
+- Osteoglossiformes [Bonytongues]: Arapaima (Amazon, air breathing, ~3 m), elephantfish (weak electric fields)
+- Anguilliformes [Eels]: no pelvic fins, dorsal + caudal + anal fins fused, leptocephalus larva; European eel spawns in Sargasso Sea; morays (pharyngeal jaw), see animal-body
+- Clupeiformes [Herrings]: herring, sardine, anchovy; schooling plankton feeders, major fisheries
+- Cypriniformes [Carps]: largest freshwater order, no jaw teeth (throat teeth); carp, goldfish, Danio [Zebrafish] model organism
+- Characiformes: piranhas, tetras, South America + Africa
+- Siluriformes [Catfish]: barbels, mostly scaleless (armored catfish with bony plates); Silurus [Wels] (Europe, ~2.5 m)
+- Gymnotiformes: Electrophorus [Electric eel] (knifefish, not true eel, strongest electric shock), South America
+- Esociformes [Pikes]: freshwater ambush predators (Esox)
+- Salmoniformes [Salmon + trout]: adipose fin, spawn in freshwater (anadromous), home to birth river by smell, Pacific salmon die after spawning
+--
+- Aulopiformes: deep sea + bottom; Ipnopidae [Tripod fish] (stands on fin rays), lizardfish, lancetfish (high dorsal fin), sabertooth fish
+- Myctophiformes [Lanternfish]: light organs (photophores), most abundant deep-sea fish, daily vertical migration
+- Lampriformes: Regalecus [Oarfish] (longest bony fish ~8 m, sea serpent legends), Lampris [Opah] (warm-blooded whole body)
+- Zeiformes [Dories]: thin tall body, dorsal fin spines, protrusible mouth (Zeus [John Dory])
+- Gadiformes [Cods]: spineless fins, chin barbel; cod, haddock, hake, pollock; Atlantic cod collapse [1992]
+=Percomorpha: spiny-rayed teleosts, largest radiation
+Syngnathiformes: narrow body + tubular mouth, males carry eggs (seahorses with brood pouch, pipefish)
+Scombriformes: open ocean, fast
+- Scombridae: tuna (large, warm muscles, Thunnus) + mackerel, fast predators, two dorsal fins
+Gobiiformes [Gobies]: small, bottom dwellers; mudskippers (walk + breathe on mudflats)
+Ovalentaria: cichlids + damselfish
+- Cichlidae [Cichlids]: ~1.7k species, explosive speciation in African lakes (Victoria, Malawi, Tanganyika), mouthbrooding; tilapia
+- Pomacentridae [Damselfish]: Amphiprion [Clownfish] (lives in sea anemones, mucus protection, male -> female sex change)
+Pleuronectiformes [Flatfish]: larva symmetric -> one eye migrates, both eyes on one side, lie on seafloor, ambush (flounder, sole, halibut, turbot)
+Carangiformes: jacks + relatives, varied body forms
+- Echeneidae [Remora]: sucker-like dorsal fin to attach to larger animals
+- Nematistiidae [Roosterfish]: dorsal fin with 7 long spines, Pacific coast of America
+- Menidae [Moonfish]: thin disc-like body, Indo-Pacific
+- Toxotidae [Archerfish]: spit water jets to shoot down insects, freshwater, predatory
+Istiophoriformes: billfishes + barracudas, fast predators
+- Sphyraenidae [Barracuda]: long body, ambush predators
+- Istiophoridae [Marlin + sailfish]: spear-like snout, long dorsal fin, fast, predatory
+- Xiphiidae [Swordfish]: flat sword snout, no scales as adult, fast, predatory, warms eyes + brain
+Eupercaria: perches + reef fish
+- Percidae [Perches]: freshwater, two dorsal fins; Perca [Perch], Sander [Zander]
+- Labridae [Wrasses + parrotfish]: Labroides [Cleaner wrasse] (cleaning stations); parrotfish bite coral -> sand
+- Lophiiformes [Anglerfish]: first dorsal spine -> lure (illicium), deep-sea lures luminescent (bacteria), dwarf males fuse to females; Lophius [Monkfish] eaten
+- Scorpaeniformes: spiny heads, venomous spines (Synanceia [Stonefish], Pterois [Lionfish]), see toxins
+- Tetraodontiformes: rigid body, beak of fused teeth; pufferfish (inflate, poisonous), Mola [Ocean sunfish] (heaviest bony fish ~2 t), triggerfish
+
+#Early tetrapods
+Tetrapoda: four limbs with digits, from lobe-finned fish, Devonian ~375-360 Ma, limbs evolved in water before land
+Acanthostega: extinct (Devonian), 8 digits, gills, mostly aquatic
+Ichthyostega: extinct (Devonian), 7 digits, strong ribs, partly on land
+Romer's gap: few tetrapod fossils ~360-345 Ma (early Carboniferous)
+Baphetidae: extinct (Carboniferous), crocodile-like, keyhole-shaped eye openings
+Temnospondyli: extinct (Carboniferous-Cretaceous), largest early amphibian group, flat wide heads, likely ancestors of living amphibians
+- Eryopidae: large, robust (Eryops, Permian, ~2 m)
+- Archegosauridae: crocodile-like, long snout
+- Mastodonsaurus: Triassic, huge flat head ~1.3 m
+Lepospondyli: extinct (Carboniferous-Permian), small, varied (snake-like, newt-like)
+- Diplocaulidae: boomerang-shaped skull (Diplocaulus)
+Reptiliomorpha: lineage toward amniotes
+- Anthracosauria / Embolomeri: extinct, large aquatic carnivores, long body
+- Seymouriamorpha: extinct (Permian), robust, mix of amphibian + reptile traits (Seymouria)
+
+#Amphibia
+Amphibia / Lissamphibia: ectothermic, moist permeable skin (breathing, mucus + toxin glands), shell-less eggs in water, gilled larva -> metamorphosis -> lungs, ~9k species
+Decline: ~40% threatened, chytrid fungus (Batrachochytrium), see fungi
+=Anura [Frogs + toads]: no tail in adult, long folded hind legs to jump, sticky projectile tongue, eardrum (tympanum), males call with vocal sacs, ~7.7k species
+Toad <> frog: no taxonomic split; toads = dry warty skin, short legs, walk
+Pipidae: tongueless, aquatic; Xenopus [Clawed frog] (lab model, old pregnancy test), Pipa [Surinam toad] (eggs embedded in back skin)
+Bufonidae [True toads]: warty skin, parotoid glands (bufotoxin); Rhinella marina [Cane toad] invasive in Australia
+Ranidae [True frogs]: smooth skin, long legs, Rana, Pelophylax (edible frog)
+Conraua [Goliath frog]: largest frog (~3 kg), Cameroon
+Hylidae [Tree frogs]: adhesive toe pads, climbing; Hyla, Agalychnis [Red-eyed tree frog]
+Dendrobatidae [Poison dart frogs]: warning colors, poisonous skin, parents carry tadpoles, Latin America, see toxins
+Rhacophoridae: Old World tree frogs, foam nests, gliding with webbed feet (Rhacophorus)
+Rheobatrachus [Gastric-brooding frog]: extinct (1980s), raised young in stomach, Australia
+=Urodela / Caudata [Salamanders + newts]: tail, short limbs, ~800 species
+Cryptobranchidae [Giant salamanders]: Andrias (China, ~1.8 m, largest amphibian), hellbender (North America)
+Salamandridae: Salamandra [Fire salamander] (black + yellow, larvae born live in streams), newts (Triturus, Lissotriton, water phase with crests)
+Ambystomatidae [Mole salamanders]: North America
+- Ambystoma mexicanum [Axolotl]: neoteny (keeps gills as adult), regenerates limbs + heart + spinal cord, Mexico City lakes
+Plethodontidae [Lungless salamanders]: largest family, breathe through skin, mostly Americas
+Proteidae: Proteus [Olm] (blind, pink, caves of Dinaric karst, ~100 years), Necturus [Mudpuppy]
+Sirenidae [Sirens]: eel-like, no hind limbs, gills, North America
+=Gymnophiona [Caecilians]: no limbs, worm-like, ringed, eyes reduced under skin, sensory tentacle, burrowing, tropics, some young eat mother's skin
+
+#Amniota: split into mammal + reptile lines
+Amniota: amniotic egg (amnion + chorion + allantois, shell) -> reproduction away from water, thicker keratinized skin, no metamorphosis, no gills, ~320 Ma
+Temporal fenestrae: skull openings behind eye for jaw muscles
+- anapsid: none (early reptiles; turtles lost theirs secondarily)
+- synapsid: one lower opening -> Synapsida (mammal line), see mammalia
+- diapsid: two openings -> Diapsida (reptiles incl. birds), see reptilia
+Synapsida <> Sauropsida: split ~320 Ma, "mammal-like reptiles" = outdated name for early synapsids
+Sauropsida: reptiles + birds, see reptilia, aves
+Mammalia: hair, milk, 7 neck vertebrae, see mammalia

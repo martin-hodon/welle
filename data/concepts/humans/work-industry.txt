@@ -1,0 +1,394 @@
+# work-career
+N práca
+V pracovať
+N robotník
+N zamestnávateľ
+N spolupracovník
+N pracovisko
+N pracovný čas
+N nezamestnanosť
+N zamestnanosť
+AN nezamestnaný
+N spolupracovníčka
+N nezamestnaný
+N samostatne zárobkovo činná osoba
+N pracujúci
+V brigádovať
+N kariéra
+N povolanie
+AN pracovný
+AN zamestnaný
+AN na voľnej nohe
+AN popri zamestnaní
+N schopnosť
+AN schopný : adverb schopne
+AN neschopný
+N skúsenosť
+V dozvedieť sa
+AN skúsený
+AN neskúsený
+N zodpovednosť
+AN zodpovedný : adverb zodpovedne
+AN nezodpovedný : adverb nezodpovedne
+N stáž
+N stážista
+N mzda
+N minimálna mzda
+V oplatiť sa
+N nadčasy
+N práca na čiastočný úväzok
+N práca na plný úväzok
+N projekt
+N vyhorenie
+N pracovná zmluva
+N úrad práce
+N súkromný život
+N hosťujúci pracovník
+N sociálny pracovník
+N pracovná podmienka
+N pracovná skupina
+N skrátený pracovný čas
+N vyťaženosť
+N dokončenie
+V koučovať
+V flákať sa -- lenivo tráviť čas
+V uliať sa -- vyhnúť sa práci
+V zapracovať -- zaučiť alebo včleniť
+V najať -- vziať do služby
+V drieť -- ťažko pracovať
+N drina -- ťažká driná práca
+
+# hiring-leaving
+V zamestnať
+V prepustiť (z práce)
+N prepustenie
+PHR odísť do dôchodku
+N dôchodca
+N odpočinok
+N dovolenka
+N pracovný pohovor
+V uchádzať sa
+N žiadosť o prácu
+N uchádzač
+N životopis
+N štrajk
+V štrajkovať
+N odbory
+AN odborový
+N povýšenie
+N degradácia
+V povýšiť
+V dať výpoveď
+N výpoveď
+N zamestnanecký pomer
+N odstupné
+N zvýšenie platu
+N deň dovolenky
+N obedňajšia prestávka
+N PN
+N živnosť
+AN živnostenský
+N životné poistenie
+N dôchodkové poistenie
+N rodičovská dovolenka
+V poslať do dôchodku
+
+# bosses-staff
+N zamestnanec
+N učeň
+N šéf : of nadriadený @ hovorovo
+N šéfka
+N kolega
+N kolegyňa
+AN kolegiálny : adverb kolegiálne
+N manažér
+N riaditeľ
+N vedúci
+N tajomník
+N sekretárka
+N asistent
+N expert
+N nadriadený
+N podriadený
+N predchodca
+N vedúca
+N odborník
+N laik
+N zakladateľ
+N zakladateľka
+N ošetrovateľ
+N vedúci pracovník
+V manažovať
+
+# trades-professions
+N inžinier
+N mechanik
+N tesár
+N klampiar
+N elektrikár
+N kováč
+N kováčska dielňa
+V kovať
+N architekt
+N technik
+N školník
+N murár
+N holič
+N obuvník
+N reportér
+N notár
+N lesník
+N stolár
+N taxikár
+N vodič autobusu
+N rušňovodič : of vodič @ vlaky
+N daňový poradca
+N špecialista
+N starostlivosť o deti
+N kožušník
+N sklár -- remeselník, ktorý vyrába sklo
+N vrátnik
+
+# company-meetings
+N personál
+N časový plán
+N podnikateľ
+N podnik
+V podniknúť
+N start-up
+N zamestnanci
+N oddelenie (útvar)
+N pobočka
+N koncern
+N prezentácia
+V prezentovať
+N program rokovania
+N prevádzka
+AN podnikový
+N podnikový výbor
+N porada
+N zápisnica
+N diár
+N vedenie firmy
+N nedostatok odborníkov
+N delegácia
+N valné zhromaždenie
+N dozorná rada
+N predsedníctvo
+N výberové konanie
+N pedagóg
+V reklamovať
+
+# office-paperwork
+N vybavovanie
+N pokyn
+N návod
+N návod na použitie
+N podklad
+N spis
+N formulár
+N pečiatka
+N papierik
+N blok
+N lepidlo
+V povolať
+V žiť z
+
+# making-building
+V robiť
+V napodobniť
+N výrobok
+V vyrábať
+N výroba
+AN produktívny : adverb produktívne
+N produktivita
+V stavať
+V búrať
+V vybudovať
+V rozobrať
+V zmontovať
+N súčiastka
+N stavebný plán
+V dobudovať
+V zastavať
+V zabudovať
+V postaviť podľa vzoru
+V opraviť
+N oprava (poškodeného)
+V zvárať
+V vyrobiť
+N výrobca
+N výstroj
+N prototyp
+N stavebné práce
+V vypracovať
+V zrekonštruovať
+V zhotoviť
+V kutiť
+AN remeselný
+V nasadiť (na hlavu)
+V mutovať
+V lisovať
+V ozeleniť
+V vypreparovať
+V opracovať -- obrábať kov alebo drevo na stroji
+V píliť
+
+# carrying-out-tasks
+V zatvoriť
+V vybaviť (záležitosť)
+V starať sa o
+N starostlivosť
+V presadzovať
+V zintenzívniť
+V adaptovať
+V štandardizovať
+V implementovať
+V plne vyťažiť
+V vyplniť
+V odvolať
+V roztiahnuť
+V nadviazať
+V rozdúchať
+V priškrtiť
+V vypustiť
+V zohnať
+V pilovať
+
+# tools
+N kladivo
+V búchať kladivom
+N sekera
+N píla
+V pílit
+N motorová píla
+N skrutka
+V skrutkovať
+N skrutkovač
+N maticový kľúč
+N svorka (náradie)
+N vrták
+V vŕtať
+N vŕtačka
+N kliešte
+N lopata
+V lopatiť
+N krompáč
+N lano
+N kladka
+N lanovka
+N reťaz
+N rebrík
+N hák
+V lepiť
+N lepiaca páska
+N nálepka
+V prilepiť
+N čap
+N dláto
+V tesať
+V ostriť
+N brúsny papier
+N páčidlo
+N nákovka
+N sud
+N kontajner
+N čepeľ
+N šrot
+N suť
+N prút
+N tyč
+N kolík -- kolík zapichnutý do zeme
+N klin -- zašpicatený kus dreva alebo kovu
+N pilník -- nástroj na obrusovanie
+N tryska -- otvor, ktorým prúdi kvapalina alebo plyn
+N kováčsky mech -- fúka vzduch do výhne
+N ložisko -- súčiastka pre otáčanie hriadeľa
+N zátka -- uzáver otvoru
+N poklop -- kryt otvoru v zemi
+N pinzeta -- malé kliešte na uchopenie
+N pružina
+N pakľúč -- nástroj na otváranie zámkov bez kľúča
+
+# materials
+N materiál
+N drevo
+AN drevený
+N palivové drevo
+N preglejka
+N doska
+N kmeň stromu
+N trám
+N tehla
+N cement
+N betón
+N plast
+AN plastický
+N guma (materiál)
+N oceľ
+N cín
+N lepenka
+N kartón
+N zliatina
+N lak
+V lakovať
+N izolácia (stavebná)
+V zatepliť
+N plech
+N špagát
+N keramika
+N poleno -- hrubý kus dreva
+N piliny -- drobné čiastočky z pílenia dreva
+N trieska -- tenký kúsok dreva
+N hoblina -- pásik dreva z hobľovania
+N puzdro -- tvarovaný obal na predmet
+N riedidlo
+
+# industry-places
+N dielo
+N náradie
+N box na náradie
+N dielňa
+N baňa
+N remeslo
+N remeselník
+N baník
+N baníctvo
+N priemysel
+AN priemyselný
+N továreň
+N žeriav (stroj)
+N rafinéria
+N lom
+N potrubie
+N lešenie
+N generátor
+N turbína
+N dopravný pás
+N vysokozdvižný vozík
+N buldozér
+N ventil
+N os
+N služba (v práci)
+V obsluhovať
+N obsluha
+N služba (poskytovaná)
+AN služobný
+V nainštalovať
+N inštalácia
+N inštalatér
+N logistika
+N obchodný model
+N šachta -- zvislá chodba v bani
+V ťažiť -- získavať suroviny zo zeme
+
+# work
+V vyčleniť
+N cech -- spolok remeselníkov
+V odkopať -- odhrabať zem
+V moriť -- natierať drevo morením
+V hobľovať -- hladiť drevo hoblíkom
+
+# more
+N prax
+N verejnoprospešný podnik

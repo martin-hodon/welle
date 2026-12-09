@@ -1,0 +1,278 @@
+#syntax
+basic
+- selector { property: value; ... }
+override
+- property: value !important
+comment
+- /* text */
+
+#selector
+all: *
+element: element
+class: .class
+ID: "#id"
+multiple: selector, selector
+descendant: selector selector
+child: selector>selector
+following: selector+selector
+preceding: selector~selector
+negation: ":not(selector)"
+attribute, exact value: [attribute=value]
+attribute, contains word: [attribute~=word]
+attribute, contains string: [attribute*=abc]
+attribute, starts with string: [attribute^=abc]
+attribute, ends with string: [attribute$=abc]
+keyboard input: ":focus"
+press down: ":active"
+mouse over: ":hover"
+unvisited link: ":link"
+visited link: ":visited"
+:first-child
+:last-child
+:nth-child(n)
+:nth-last-child(n)
+
+#color
+hexadecimal
+- #FFAA00
+red-green-blue
+- rgb(255, 100, 0)
+hue-saturation-lightness
+- hsl(10, 10%, 10%)
+alpha
+- rgba(255, 100, 0, 0.5)
+- hsl(10, 10%, 10%, 0.5)
+
+#box
+model
+- content: inside
+- border: wrapping
+- padding: space between content and border
+- margin: space behind border
+- outline: draw behind border, no space taken
+height
+width
+(min|max)-(width|height)
+visibility: visible | hidden
+box-sizing: content-box | border-box
+box-shadow: h-offset v-offset blur spread color
+border: border-width border-style border-color
+- border-width
+- border-style: none | dotted | dashed | solid | double | hidden
+- border-color
+- border-radius
+outline: outline-width outline-style outline-color
+- outline-width
+- outline-style: none | dotted | dashed | solid | double | hidden
+- outline-color
+- outline-offset
+padding/margin/border:
+- x: top right bottom left
+- x-top
+- x-right
+- x-bottom
+- x-left
+- x-block: start end
+- x-block-start
+- x-block-end
+- x-inline: start end
+- x-inline-start
+- x-inline-end
+margin: auto (center horizontally)
+
+#box rendering
+display:
+- none: remove
+- inline: no newlines around (span)
+- block: newlines around, full width (div)
+- inline-block: inline, can set width and height
+- contents: directly children
+- flex
+- inline-flex
+- grid
+- inline-grid
+- table
+- inline-table
+- table-caption (caption)
+- table-row (tr)
+- table-cell (td)
+- table-column (col)
+- table-column-group (colgroup)
+- table-header-group (thead)
+- table-footer-group (tfoot)
+- table-row-group (tbody)
+- list-item (li)
+position: uses left/right/top/bottom
+- static
+- relative: relative to static position
+- absolute: relative to ancestor
+- fixed: relative to window
+- sticky: fixed when scrolling
+left
+right
+top
+bottom
+float: position in flow
+- left
+- right
+- none
+clear: reset flow
+- left
+- right
+- both
+- none
+clip-path: set shape
+- circle
+- ellipse
+- polygon
+z-index: higher in front
+overflow: visible | hidden | scroll | auto
+- overflow-x
+- overflow-y
+
+#grid
+parent
+- display: grid
+- grid-auto-columns: default size
+- grid-auto-rows: default size
+- grid-auto-flow: row | column | dense | row dense | column dense
+- grid-template-columns: size1 size2 ...
+- grid-template-rows: size1 size2 ...
+child
+- grid-area: grid-row-start / grid-column-start / grid-row-end / grid-column-end
+- grid-column: grid-column-start / grid-column-end
+- grid-column-start
+- grid-column-end
+- grid-row: grid-row-start / grid-row-end
+- grid-row-start
+- grid-row-end
+- (grid-)gap: both row and column
+- (grid-)column-gap
+- (grid-)row-gap
+
+#flex
+parent
+- display: flex
+- flex-direction: row | row-reverse | column | column-reverse
+- justify-content: flex-start | flex-end | center | space-between | space-around | space-evenly
+- align-items: stretch | flex-start | flex-end | center
+- row-gap
+- column-gap
+- gap: row-gap column-gap
+parent, multiline only
+- flex-wrap: nowrap | wrap | wrap-reverse
+- flex-flow: flex-direction flex-wrap
+- align-content: flex-start | flex-end | center | space-between | space-around | space-evenly | stretch
+child
+- order: X
+- flex-grow: X
+- flex: flex-grow flex-shrink flex-basis
+- align-self: flex-start | flex-end | center
+
+#background
+background: background-color background-image background-repeat background-attachment background-position
+- background-color
+- background-image
+- background-repeat: horizontal vertical (repeat | no-repeat | space | round)
+- background-attachment: fixed | scroll
+- background-position: horizontal offset vertical offset
+
+#text
+color
+font: font-style font-variant font-weight font-size font-family
+- font-style: normal | italic
+- font-family: serif | sans-serif | cursive | monospace
+- font-variant: normal | small-caps
+- font-size: medium | xx-small | x-small | small | large | x-large | xx-large | smaller | larger | X
+- font-weight: normal | bold | bolder | lighter | 100-900
+letter-spacing
+word-spacing
+line-height
+text-indent: first line in paragraph
+tab-size: number (within pre element)
+white-space: normal | nowrap | pre | pre-line | pre-wrap
+text-transform: none | capitalize | uppercase | lowercase
+text-overflow: clip | ellipsis | "string"
+text-shadow: width height blur color
+writing-mode: horizontal-tb | vertical-rl | vertical-lr
+text-orientation: mixed | upright (with vertical writing mode)
+text-decoration: text-decoration-line text-decoration-color text-decoration-style text-decoration-thickness
+- text-decoration-line: none | underline | overline | line-through
+- text-decoration-color
+- text-decoration-style: solid | double | dotted | dashed | wavy
+- text-decoration-thickness
+- text-underline-offset
+text-emphasis: text-emphasis-style text-emphasis-color
+- text-emphasis-position: over | under | left | right
+- text-emphasis-style: none | filled | open | dot | circle | double-circle | triangle | sesame
+- text-emphasis-color
+text-align: left | right | center | justify
+text-align-last: left | right | center | justify | start | end
+
+#transformation
+rotate: (x|y|z) angle(deg|rad|turn)
+rotate: number number number angle(deg|rad|turn)
+scale: x-axis y-axis
+translate: x-axis y-axis
+
+#animation
+transition: transition-property transition-duration transition-timing-function transition-delay
+- transition-duration: X(s|ms)
+- transition-delay: X(s|ms)
+- transition-property: none | all | property
+- transition-timing-function: linear | ease | ease-in | ease-out | ease-in-out | step-start | step-end | steps(int,start|end) | cubic-bezier(n,n,n,n)
+@keyframes name { ... }
+- from { styles }
+- to { styles }
+- X% { styles }
+
+#controls
+accent-color: color
+user-select: auto | none | text
+
+#position
+top
+bottom
+left
+right
+center
+
+#size
+absolute
+- pixel: px
+- millimeter: mm
+- centimeter: cm
+- point: pt
+- pica: pc (12pt)
+- inch: in (6pc)
+relative
+- font-size: em
+- font-size: rem (root)
+- parent: %
+- device: vw (width)
+- device: vh (height)
+- device: vmin
+- device: vmax
+
+#table
+caption-side: top | bottom
+border-collapse: separate | collapse
+border-spacing: between cells
+empty-cells: show | hide
+table-layout: auto | fixed
+
+#list
+list-style: list-style-type list-style-position list-style-image
+- list-style-type: none | disc | circle | square | decimal | decimal-leading-zero | (lower|upper)-(greek|latin|roman)
+- list-style-position: inside | outside
+- list-style-image
+
+#rule
+@media (not) mediatype and (mediafeature and|or|not mediafeature)
+media types: all | print | screen
+media features
+- orientation: landscape | portrait
+- max-height
+- min-height
+- max-width
+- min-width

@@ -1,0 +1,240 @@
+# machines-devices
+N technológia
+AN technologický
+AN technický : adverb technicky
+N stroj
+AN strojový
+N prístroj
+N domáci spotrebič
+N mechanizmus
+AN mechanický : adverb mechanicky
+N robot
+N automat
+AN automatický : adverb automaticky
+V automatizovať
+N automatizácia
+N vynález
+N vynálezca
+N pumpa
+V pumpovať
+V zapínať
+N vypínač
+V zapnúť (prístroj)
+N obvod
+N páka
+N ozubené koleso
+N gadget
+N senzor
+N patent
+N inovácia
+AN inovatívny : adverb inovatívne
+N bager
+N konštrukcia
+AN konštruktívny : adverb konštruktívne
+V zostrojiť
+V rekonštruovať
+N rúra
+N displej
+N škatuľa
+N lupa
+V tikať
+AN hydraulický
+AN nastaviteľný
+N piest -- súčasť motora
+
+# electricity-energy
+N batéria
+N akumulátor
+AN s batériovým pohonom
+N drôt
+N kábel
+AN bezdrôtový
+V strčiť
+N zástrčka (elektrická)
+N zásuvka (elektrická)
+V zastrčiť
+V skrývať sa za tým
+V naložiť
+V vyložiť
+N nabíjačka
+V nabiť
+V stiahnuť
+V nahrať (na server)
+N laser
+AN jadrový
+AN elektrický
+AN elektronický : adverb elektronicky
+N elektronika
+N elektrina
+N baterka
+N jadrová energia
+N solárny článok
+N veterná turbína
+N účet za elektrinu
+N zásobovanie energiou
+N zásobovanie elektrinou
+N dodávateľ energie
+N kilowatthodina
+N watt
+N skrat -- elektrický skrat
+
+# phones-and-media
+N satelit
+N dron
+N telefón
+V telefonovať
+N mobil : of mobilný telefón @ hovorovo
+N smartfón
+N smart hodinky
+N kamera
+N fotka : of fotografia @ hovorovo
+N fotograf
+V fotografovať
+N fotografia
+N fotoaparát
+AN fotografický
+N video
+N televízor
+N televízia
+V pozerať televíziu
+N diaľkový ovládač
+N ďalekohľad
+N rádio
+N mikrofón
+N reproduktor
+N slúchadlo
+N podcast
+N GPS
+N radar
+N projektor
+N telefónne číslo
+N mobilný telefón
+N volajúci
+N poštová priehradka
+N anténa
+N hasiaci prístroj
+AN telefonický : adverb telefonicky
+
+# computer-hardware
+N počítač
+N laptop
+N tablet
+N obrazovka
+N monitor
+N dotyková obrazovka
+N tlačidlo
+N klávesnica
+V vytlačiť
+N tlačiareň
+V potlačiť
+N skener
+V skenovať
+N softvér
+N hardvér
+N kalkulačka
+N čip
+N procesor
+N USB
+N kurzor
+N router
+N bluetooth
+N infraštruktúra
+N pamäť (počítača)
+N notebook
+N pevný disk
+N vyhľadávač
+N počítačová hra
+N medzerník -- kláves na medzeru
+N operačná pamäť -- rýchla pamäť počítača
+
+# software-and-actions
+N program
+V programovať
+N programátor
+N aplikácia
+N súbor
+N priečinok
+N údaje
+N databáza
+N ochrana údajov
+N kód
+V kliknúť
+N kliknutie
+N rozhranie
+N algoritmus
+V rolovať
+V zotrieť
+V priblížiť
+V oddialiť
+V ohlásiť
+N hlásenie
+V prihlásiť sa
+V odhlásiť sa
+N prihlásenie
+N odhlásenie
+V prihlásiť
+V aktualizovať
+N aktualizácia
+N záložná kópia
+N operačný systém
+N stiahnutie
+N nahratie
+V simulovať
+V deaktivovať
+V personalizovať
+V zašifrovať
+V skontrolovať
+V znovu aktivovať
+V konfigurovať
+AN škálovateľný
+N enumerácia -- vymenovanie
+N konštanta -- hodnota, ktorá sa nemení
+
+# internet-and-online
+N heslo
+N internet
+N wifi
+N sieť (počítačová)
+N webová stránka
+N webkamera
+N prehliadač
+N odkaz
+V prepojiť odkazom
+N e-mail
+AV online
+AV offline
+AN digitálny : adverb digitálne
+N digitalizácia
+V digitalizovať
+PHR umelá inteligencia
+N umelá inteligencia
+N signál
+N server
+N spam
+N hacker
+N blog
+N pixel
+N profil
+V vyprofilovať sa
+N emoji
+AN virtuálny : adverb virtuálne
+N používateľ
+N používateľka
+N platforma
+N príloha (dokumentu)
+N registrácia
+N portál
+N internetová stránka
+
+# devices
+V demontovať
+V fotiť : of fotografovať @ hovorovo
+N zakladač
+N okienko
+N kryt -- ochranný obal alebo štít
+
+# more
+N tweet
+AN kybernetický
+N polovodič
+N konektivita

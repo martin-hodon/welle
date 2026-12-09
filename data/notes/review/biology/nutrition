@@ -1,0 +1,174 @@
+#Basics
+Nutrient: substance needed for energy, growth, maintenance; essential = body cannot make it
+Nutrient <> Poison: beneficial <> harmful substance, xenobiotic = foreign substance (pollutants, drugs), dose decides, see toxins
+Macronutrients: carbohydrates + fats + proteins (+ water, fiber)
+Micronutrients: vitamins + minerals
+Energy density: fat 9 kcal/g (37 kJ), alcohol 7, carbohydrates 4 (17 kJ), protein 4, fiber ~2; 1 kcal = 4.184 kJ
+Energy need: basal metabolic rate ~1 kcal/kg/h (~1500-1800 kcal/day), total ~2000 (women)-2500 (men) kcal/day, brain ~20% of basal
+Energy split: carbohydrates ~45-60%, fat ~20-35%, protein ~10-20%
+Body stores: glycogen ~500 g (liver ~100 g + muscle ~400 g, ~1 day), fat ~10-15 kg (weeks), no protein store
+Water: ~2-2.5 l/day (~1.5 l as drinks), see organs
+Alcohol: no nutrient; ethanol -> acetaldehyde (alcohol dehydrogenase, liver + stomach) -> acetate, ~0.1 g/kg/h
+
+#Macronutrients
+=Carbohydrates: main fuel, brain needs ~120 g glucose/day, see chemistry
+Sugars: table sugar, milk, fruit, honey
+Starch: grains, potato, legumes
+Fiber: indigestible plant polysaccharides (cellulose, pectin, inulin), ~30 g/day
+- soluble (oats, legumes, fruit): lowers cholesterol + sugar peaks, fermented in colon -> short-chain fatty acids
+- insoluble (whole grains, bran, vegetables): stool bulk, transit
+Glycemic index (GI): blood glucose rise vs pure glucose (=100); lower with fiber + fat + protein
+FODMAP: bloating, low-FODMAP diet in IBS, see chemistry
+Lactose intolerance: see diseases
+=Fats / Lipids: energy, membranes, hormones, uptake of vitamins A D E K, see chemistry
+Saturated: butter, fatty meat, coconut + palm oil, raise LDL
+Monounsaturated: olive oil, avocado, nuts
+Polyunsaturated: vegetable oils, nuts, fish, two essential families
+- Omega-6: linoleic acid (sunflower, soy, walnut oil)
+- Omega-3: α-linolenic acid (flax, walnut, rapeseed) -> EPA + DHA (fatty fish, algae), conversion poor; brain + retina, anti-inflammatory
+Trans fats: partially hydrogenated oils, raise LDL + lower HDL, most harmful (restricted in many countries)
+Cholesterol: mostly made by liver, diet minor, see chemistry
+Lipoproteins: phospholipid shell + apolipoproteins, core of triglycerides + cholesterol; by density low -> high
+- Chylomicron: dietary fat from gut via lymph -> muscle + fat tissue, largest, lowest density
+- VLDL: from liver, delivers triglycerides to tissues, shrinks to IDL (remnant) -> LDL
+- LDL: "bad cholesterol", delivery to cells (LDL receptor), excess in artery walls -> atherosclerosis
+- HDL: "good cholesterol", made in liver, removes cholesterol from artery walls -> liver
+=Proteins: building material, enzymes, hormones; ~0.8 g/kg/day (more in growth, old age, sport)
+Essential amino acids: 9 (histidine, isoleucine, leucine, lysine, methionine, phenylalanine, threonine, tryptophan, valine), see chemistry
+Conditionally essential: tyrosine (from phenylalanine), cysteine (from methionine), arginine, glutamine (growth, illness)
+Complete protein: all essential amino acids in good ratio (egg, meat, fish, dairy, soy, quinoa); grain + legume complement each other
+Tryptophan: niacin source (~60 mg -> 1 mg niacin), see chemistry
+Nitrogen waste: amino groups -> ammonia -> urea (liver) -> urine
+
+#Vitamins: 13 (8 B + C water-soluble, A D E K fat-soluble), organic, small amounts, (mostly) not made by body
+=Water-soluble: not stored (except B12), excess excreted
+B1 / Thiamine: carbohydrate breakdown, nerves
+- source: whole grains, legumes, pork, nuts, seeds
+- deficit: beriberi; Wernicke-Korsakoff (alcoholics)
+B2 / Riboflavin: FAD + FMN (redox), energy metabolism
+- source: dairy, eggs, meat, almonds, mushrooms
+- deficit: cracked lips + mouth corners
+B3 / Niacin: NAD (redox), catabolism + anabolism
+- source: fish, poultry, peanuts, made from tryptophan
+- deficit: pellagra (dermatitis, diarrhea, dementia)
+B5 / Pantothenic acid: coenzyme A, fat + energy metabolism
+- source: nearly all animal + plant foods, deficit rare
+- Panthenol: provitamin, moisturizer + wound healing (creams, shampoos)
+B6 / Pyridoxine: amino acid metabolism, neurotransmitter synthesis
+- source: meat, fish, potato, banana, chickpea
+- deficit: neuropathy, anemia; excess also neuropathy
+B7 / Biotin: carboxylase cofactor (fatty acid synthesis, gluconeogenesis)
+- source: egg yolk, meat, liver, legumes, nuts, seeds; raw egg white (avidin) blocks it
+B9 / Folate: DNA synthesis, cell division
+- source: green leafy vegetables, legumes, nuts, eggs, liver
+- deficit: megaloblastic anemia, neural tube defects (supplement before pregnancy)
+B12 / Cobalamin: DNA synthesis, fatty acid + amino acid metabolism, myelin; contains cobalt, made only by bacteria, stored in liver for years
+- source: meat, fish, eggs, dairy (vegans supplement); uptake needs intrinsic factor (stomach)
+- deficit: pernicious anemia, neuropathy
+C / Ascorbic acid: collagen synthesis, antioxidant, iron uptake, immune system; humans cannot make it, see evolution
+- source: citrus fruits, kiwi, peppers, strawberry, broccoli, pineapple
+- deficit: scurvy (bleeding gums, poor wound healing)
+=Fat-soluble: stored in liver + fat, overdose possible
+A / Retinol: vision (retinal in rhodopsin), skin, immune system, growth; overdose toxic (liver, birth defects; polar bear liver)
+- source: liver, dairy, eggs; provitamin β-carotene (carrot, sweet potato, spinach)
+- deficit: night blindness, dry eyes
+D / Calciferol: Ca + Mg + P uptake, bone
+- source: skin synthesis under UVB (main), fatty fish, cod liver oil, eggs, UV-exposed mushrooms
+- deficit: rickets (children), osteomalacia (adults)
+- chain: 7-dehydrocholesterol -> cholecalciferol (D3, UVB in skin) -> calcidiol (liver, blood test value) -> calcitriol (kidney, active hormone)
+E / Tocopherol: antioxidant in membranes
+- source: vegetable oils, nuts, seeds; deficit rare
+K / Phylloquinone + Menaquinone: activates clotting factors II, VII, IX, X + bone proteins
+- source: K1 phylloquinone (green leafy vegetables), K2 menaquinone (gut bacteria, fermented food, natto), K3 menadione (synthetic, animal feed)
+- deficit: bleeding (newborns get vitamin K); warfarin = antagonist
+
+#Minerals: inorganic elements, see chemistry
+Macrominerals: need >100 mg/day
+Trace elements: need <100 mg/day
+=Macrominerals
+Calcium (Ca): bones, muscle contraction, nerve signals, blood clotting; ~1 kg in body, 99% in bones + teeth
+- source: dairy, sardines (with bones), sesame + poppy seeds, kale, broccoli, mineral water
+- deficit: osteoporosis, cramps (tetany)
+Phosphorus (P): bones (hydroxyapatite), ATP, DNA, membranes
+- source: meat, dairy, grains, cola; deficit rare
+Potassium (K): main ion inside cells, electrolyte, nerve + muscle, heart rhythm, lowers blood pressure
+- source: banana, potato, legumes, dried fruit, vegetables
+- deficit: weakness, arrhythmia (excess too)
+Sodium (Na): main ion outside cells, electrolyte, fluid volume, nerve signals
+- source: salt, cheese, ham, bacon, bread; WHO <5 g salt/day
+- deficit: muscle spasms, seizures, confusion; excess -> hypertension
+Chloride (Cl): electrolyte, stomach acid (HCl)
+- source: salt
+Magnesium (Mg): ATP binding, >300 enzymes, DNA, muscle relaxation
+- source: whole grains, nuts, seeds, green vegetables (chlorophyll), cocoa
+- deficit: muscle spasms, seizures, arrhythmia
+=Trace elements
+Iron (Fe): oxygen transport (hemoglobin, myoglobin), cytochromes; ~4 g in body, ~2/3 in hemoglobin
+- handling: transferrin (plasma), ferritin (store, liver), ferroportin (cell export); no active excretion, uptake regulated by hepcidin; excess makes free radicals
+- source: meat (heme iron, well absorbed), legumes, grains, nuts, green vegetables (non-heme, better with vitamin C, worse with tea + calcium + phytate)
+- deficit: anemia (most common deficiency worldwide), fatigue
+Zinc (Zn): ~300 enzymes, zinc fingers, immune system, wound healing, taste
+- source: meat, oysters, legumes, nuts, seeds
+- deficit: dermatitis, diarrhea, hair loss, infections
+Copper (Cu): enzymes (respiration, iron metabolism, melanin); stored in liver, overdose toxic; accumulates in Wilson's disease (genetic excretion defect), see diseases
+- source: liver, nuts, seeds, cocoa, shellfish
+- deficit: anemia
+Iodine (I): thyroid hormones
+- source: seafood, seaweed, dairy, eggs, iodized salt
+- deficit: hypothyroidism, goiter; in pregnancy brain damage of child
+Selenium (Se): antioxidant enzymes (glutathione peroxidase), thyroid; narrow range, overdose toxic (hair + nail loss)
+- source: Brazil nuts, fish, meat, eggs, mushrooms
+Manganese (Mn): enzymes, metabolism, bone formation; overdose neurotoxic (parkinsonism)
+- source: whole grains, nuts, legumes, green vegetables, tea, spices
+- deficit: rare, skeletal deformation
+Molybdenum (Mo): enzyme cofactor (xanthine oxidase, sulfite oxidase)
+- source: legumes, grains, nuts, dairy, eggs
+Cobalt (Co): only as part of B12
+Chromium (Cr): insulin action claimed, essentiality disputed ?
+Fluoride (F): hardens enamel (fluorapatite), prevents caries, not essential; excess -> fluorosis (spots)
+
+#Heavy metals + toxic elements: accumulate, no biological role
+Lead (Pb): brain damage (children), anemia, kidney damage, no safe level
+- source: old water pipes, old paint, cocoa, vegetables, seafood
+Mercury (Hg): muscle weakness, kidney + brain damage, harms fetus; Minamata disease [1956]
+- source: methylmercury in large predatory fish (tuna, swordfish, shark)
+Cadmium (Cd): kidney damage, weak bones (itai-itai disease), fever
+- source: tobacco smoke, cocoa, rice, seafood, vegetables
+Arsenic (As): carcinogen (skin, bladder, lung); inorganic form toxic, organic form in seafood mostly harmless
+- source: rice, contaminated groundwater, seafood
+Thallium (Tl): former rat poison, hair loss
+Beryllium (Be): lung disease from dust, carcinogen
+
+#Food groups: what each delivers
+Vegetables: fiber, vitamins C + K + folate + carotene, potassium; greens (spinach, kale, arugula, lettuce, cabbage, broccoli)
+Fruits: fructose, fiber, vitamin C, potassium, polyphenols
+Grains + starch: carbohydrates; whole grain adds fiber + B vitamins + Mg + Fe (bran + germ) (rice, wheat, rye, maize, potato)
+Legumes: ~20-25% protein (dry), fiber, folate, iron, Mg, K; low methionine -> pair with grains (pea, bean, lentil, chickpea, soy)
+Nuts + seeds: unsaturated fats, protein, vitamin E, Mg, Zn (walnut omega-3, Brazil nut Se, sesame + poppy Ca)
+Dairy: protein, Ca, B2, B12, fat; aged cheese low in lactose
+Eggs: complete protein, B12, D, biotin, choline
+Fish: protein, iodine, D; omega-3 in fatty fish (salmon, sardine, herring, mackerel); mercury in large predators
+Meat + poultry: complete protein, heme iron, Zn, B12; processed meat carcinogenic (WHO group 1 [2015]), red meat probable
+Fungi: own kingdom, not plants; B vitamins, fiber (chitin), umami, vitamin D when UV-exposed
+Oils: fat + vitamin E; olive (monounsaturated), sunflower (omega-6), flax + walnut + rapeseed (omega-3)
+Fermented food: live microbes (yogurt, sauerkraut, kimchi), vitamin K2 (natto)
+Phytochemicals: not essential, antioxidant; polyphenols (phenolic acids, flavonoids), carotenoids (β-carotene, lutein protects macula)
+Antinutrients: reduce uptake, lowered by soaking + fermenting + cooking
+- Phytate: grains + legumes, binds Fe + Zn + Ca
+- Oxalate: spinach, rhubarb, binds Ca, kidney stones
+- Lectins: raw beans, destroyed by cooking
+- Avidin: raw egg white, binds biotin
+=Own diet
+More: pea, peanut, egg, cheese, lemon
+Sometimes: liver, sardines
+Less: celery, potato, corn, grape
+
+#Food additives: E numbers (EU), grouped by first digit
+E1xx: colors; curcumin E100, riboflavin E101, tartrazine E102, carmine E120 (cochineal insects), silver E174, gold E175
+E2xx: preservatives; nitrites E249 + E250, nitrates E251 + E252 (cured meat, red color, against botulism; nitrosamines carcinogenic)
+E3xx: antioxidants + acidity regulators; ascorbic acid / vitamin C E300
+E4xx: emulsifiers, stabilizers, thickeners
+E5xx: acidity regulators, anticaking agents
+E6xx: flavor enhancers; monosodium glutamate (MSG) E621 (umami)
+E7xx: antibiotics
+E9xx: glazing agents, sweeteners

@@ -1,0 +1,220 @@
+#DNA + genome
+Nucleic acids: polymers of nucleotides (base + sugar + phosphate), carry genetic information, see chemistry
+DNA (deoxyribonucleic acid): two antiparallel strands in double helix, deoxyribose, stable, long
+- structure: Watson + Crick [1953], from Franklin's X-ray image (photo 51)
+- Chargaff's rule: A = T, G = C
+RNA (ribonucleic acid): single strand, ribose, uracil instead of thymine, less stable, short, can fold + catalyze
+=Bases + pairing
+Bases: purines A + G, pyrimidines C + T (DNA) / U (RNA), see chemistry
+Watson-Crick pairs: G-C (3 hydrogen bonds), A-T / A-U (2 hydrogen bonds)
+2-Aminoadenine (Z): replaces A in some bacteriophages, 3 bonds with T
+Inosine (I): edited from adenine, pairs with A/C/U, common in tRNA
+Wobble base pair: non-Watson-Crick pairing in RNA (G-U), third codon position
+=Packaging: small -> large
+Nucleosome: ~146 bp wound around 8 histones (beads on string)
+Chromatin: DNA + histones, see #Epigenetics
+Chromosome: one DNA molecule, after replication 2 sister chromatids joined at centromere
+Telomere: chromosome end, TTAGGG repeats, shortens each division, protected by shelterin
+Karyotype: chromosome set picture, number + shape
+Ploidy: haploid n (gametes), diploid 2n (body cells), polyploid (wheat 6n, strawberry 8n, many plants)
+Genome: complete genetic information of organism
+=Human genome
+Size: ~3.1 Gbp haploid, ~2 m DNA per cell
+Chromosomes: 46 = 22 autosome pairs + XX/XY
+Genes: ~20k protein-coding, ~1.5% of genome coding
+Repeats: ~45% transposable elements, ~8% endogenous retroviruses (viral remnants), Alu ~10%
+Mitochondrial DNA: 16.6 kb, 37 genes, circular, maternal inheritance
+Similarity: human-chimp ~98.8%, two humans ~99.9%
+=Gene terms
+Gene / Cistron: DNA region coding for RNA or protein
+- Exon: kept in mature RNA
+- Intron: removed by splicing
+- Promoter: start signal for RNA polymerase (TATA box)
+- Enhancer: distant regulatory sequence, bound by transcription factors
+Locus: position of gene on chromosome
+Allele: variant of gene at same locus
+Genotype <> phenotype: genetic makeup <> observable traits
+Homozygous <> heterozygous: two same <> two different alleles
+SNP (single nucleotide polymorphism): one-base variant, ~1 per 1000 bp between people
+Polymorphism: several common variants in population
+Copy number variation (CNV): different number of copies of DNA segment between individuals
+Pseudogene: broken gene copy (GULO vitamin C gene), see evolution
+Transgene: gene transferred into another organism
+
+#RNA types
+mRNA (messenger): copy of gene, template for protein
+tRNA (transfer): brings amino acid, anticodon reads codon
+rRNA (ribosomal): ribosome core, ribozyme, forms peptide bond
+=Non-coding RNA (ncRNA)
+snRNA (small nuclear): splicing (spliceosome)
+snoRNA (small nucleolar): from introns, rRNA modification (C/D box methylation, H/ACA box pseudouridylation)
+scaRNA (small Cajal body): snRNA modification
+miRNA (micro): ~22 nt, endogenous, silences mRNA (imperfect match, many targets), often deregulated in cancer
+siRNA (small interfering): ~21 nt, double-stranded, exogenous (virus), perfect match, cleaves target
+piRNA (Piwi-interacting): germline, silences transposons with PIWI proteins
+lncRNA (long non-coding): >200 nt, imprinting, gene silencing, miRNA sponges
+XIST (X-inactive specific transcript): lncRNA, coats + silences one X in females
+
+#DNA replication: semiconservative (Meselson + Stahl [1958])
+Chain: origin -> helicase unwinds -> topoisomerase relieves twist -> primase lays RNA primer (~10 nt) -> DNA polymerase extends 5'->3' -> primers replaced -> ligase seals
+Leading strand: continuous synthesis toward fork
+Lagging strand: discontinuous, Okazaki fragments (~100-200 nt in eukaryotes)
+Proofreading: polymerase 3'->5' exonuclease, error ~1 in 10^9 after repair
+End-replication problem: telomeres shorten -> telomerase (reverse transcriptase + RNA template) extends them in germ cells, stem cells, cancer, off in most somatic cells
+
+#Gene expression: DNA -> RNA -> protein (central dogma, Crick [1958])
+Exceptions: reverse transcription RNA -> DNA (retroviruses), RNA replication (RNA viruses), prions
+Transcription: RNA polymerase copies template strand into pre-mRNA, nucleus
+- promoter-proximal pause (DSIF + NELF) -> released by P-TEFb (CDK9)
+mRNA processing: 5' cap + poly-A tail + splicing (introns out)
+- Alternative splicing: exons combined differently, one gene -> several proteins (~95% of multi-exon human genes)
+Translation: ribosome reads mRNA codons, tRNA delivers amino acids, cytosol / rough ER
+=Genetic code: triplet, nearly universal, degenerate
+Codon: 3 bases -> 1 amino acid, 64 codons = 61 sense + 3 stop
+Start: AUG (methionine)
+Stop: UAA, UAG, UGA
+Reading frame: set by start codon, shift scrambles protein
+=Regulation
+Operon: prokaryotic gene cluster under one promoter (lac operon, repressor released by lactose, Jacob + Monod [1961])
+Transcription factors (TF): bind DNA, switch genes on/off, ~1600 in human (~8% of genes)
+- Hox: body plan along head-tail axis, see development
+- TBXT / Brachyury: anterior-posterior axis, notochord, tail
+- HIF (hypoxia-inducible factor): low O2 response (EPO, vessels), degraded when O2 present
+- AP-1: FOS + JUN, proliferation, differentiation, apoptosis
+-- ΔFOSB: stable splice variant, accumulates with intense reward, addiction (nucleus accumbens)
+- MYC: proliferation, oncogene
+- OCT4 + SOX2 + KLF4 + MYC: Yamanaka factors, reprogram to pluripotency, see development
+- FOX family (forkhead box): development, FOXP2 speech (also birdsong, echolocation)
+- CREB + CBP: memory + neuroplasticity, CBP acetylates histones, targets BDNF, FOS
+- PPAR (α liver fat burning, γ fat storage): nuclear receptors, drug targets (fibrates, glitazones)
+- AIRE: thymus, displays self-proteins to delete self-reactive T cells
+- PRDM1 / BLIMP1: plasma cell differentiation, germline epigenetic reset
+LIN28: RNA-binding, blocks let-7 miRNA maturation, juvenile state, oncogene
+RNA interference (RNAi): Fire + Mello [1998]
+- miRNA: pri-miRNA -> Drosha (nucleus) -> pre-miRNA (~70 nt hairpin) -> XPO5 export -> Dicer (cytoplasm) -> miRNA -> RISC with Argonaute -> mRNA silenced
+- siRNA: double-stranded RNA -> Dicer -> RISC -> target cleaved, antiviral, lab knockdown tool
+
+#Mutation: heritable change of DNA sequence
+Causes: replication errors, mutagens (UV, ionizing radiation, chemicals), transposons, viruses
+Germline <> somatic: inherited <> only in body cells (cancer)
+=Mutagens + damage
+Intercalators: flat aromatic molecules slip between base pairs, mutagenic (ethidium bromide stain, proflavine, berberine), chemotherapy (doxorubicin)
+DNA adduct: carcinogen bound to DNA (benzopyrene from smoke, aflatoxin)
+DNA damage effects: cancer (fast-dividing cells), aging, see development
+=By scale: small -> large
+Point mutation: one base
+- Transition: purine <> purine or pyrimidine <> pyrimidine, most common
+- Transversion: purine <> pyrimidine
+- Effect: silent (same amino acid), missense (other amino acid, sickle cell), nonsense (premature stop codon)
+Indel: insertion or deletion
+- Frameshift: length not divisible by 3, scrambles downstream protein
+Repeat expansion: triplet repeats grow over generations (CAG in Huntington's disease, CGG in fragile X), see diseases
+Copy number variation: duplications + deletions of segments
+Chromosomal: deletion, duplication, inversion, translocation (Philadelphia chromosome 9;22 -> BCR-ABL)
+Aneuploidy: wrong chromosome number from nondisjunction, mostly miscarriage, survivable trisomies 21 (Down), 18, 13, sex chromosomes (Turner 45,X, Klinefelter 47,XXY), see diseases
+=Mobile elements
+Transposon: jumping gene, McClintock [1940s] (maize)
+Retrotransposon: copies via RNA -> DNA (reverse transcriptase), LTR type related to retroviruses
+- LTR: long terminal repeats, autonomous, endogenous retrovirus-like
+- LINE: long interspersed, autonomous (L1 ~17%)
+- SINE: short interspersed, non-autonomous, uses LINE machinery (Alu)
+
+#DNA repair: by damage type
+Base excision repair (BER): single damaged base (oxidation, deamination)
+Nucleotide excision repair (NER): bulky lesions, UV thymine dimers, XP proteins (xeroderma pigmentosum)
+Mismatch repair (MMR): replication errors, new strand recognized by nicks (Lynch syndrome)
+Single-strand breaks: PARP marks + recruits repair (PARP inhibitors kill BRCA-deficient cancers)
+Double-strand breaks: most dangerous, two main routes
+- Non-homologous end joining (NHEJ): ends ligated directly, fast, error-prone, all phases
+- Microhomology-mediated end joining (MMEJ): aligns short matching sequences, deletions, backup
+- Homologous recombination (HR): copies intact template (sister chromatid in S/G2, homolog in meiosis = crossover)
+-- MRN finds break + resects 5' ends -> ATM signals (p53, CHK2 arrest) -> RPA coats single strand -> BRCA1 -> BRCA2 loads RAD51 -> homology search, D-loop -> copy
+Nick: missing phosphodiester bond in one strand
+D-loop: double strand opened by invading third strand
+
+#Inheritance
+=Mendel [1866]: pea plants, discrete factors
+Law of dominance + uniformity: F1 hybrids uniform, dominant allele masks recessive
+Law of segregation: gametes carry one allele per gene, recessive traits reappear in F2 (3:1)
+Law of independent assortment: genes inherited independently (9:3:3:1), not when linked on same chromosome
+Punnett square: grid of gamete combinations, Aa x Aa -> 1 AA : 2 Aa : 1 aa
+Test cross: unknown x homozygous recessive, reveals genotype
+=Beyond Mendel
+Incomplete dominance: intermediate (red x white snapdragon -> pink)
+Codominance: both expressed (AB blood group)
+Rh blood group: Rh+ (D antigen) dominant over Rh-, see organs
+Multiple alleles: >2 variants in population (ABO blood group alleles A, B, O)
+Polygenic: many genes, continuous traits (height, skin color, intelligence)
+Pleiotropy: one gene, many effects (Marfan, PKU)
+Epistasis: one gene masks another (Labrador coat, e/e yellow regardless of black/brown gene)
+Linkage: genes close on chromosome inherited together, crossover frequency -> gene maps (Morgan, Drosophila)
+Mitochondrial: maternal only
+Penetrance + expressivity: fraction of carriers affected + degree of effect
+Genomic imprinting: parent-of-origin expression, see #Epigenetics
+Uniparental disomy (UPD): both copies of chromosome from one parent, imprinting disorders
+Lamarckian inheritance: acquired traits passed on, mostly rejected, limited epigenetic cases, see evolution
+=Genes + environment
+Heritability: share of trait variance due to genes in population, not in individual (height ~80%)
+Twins: monozygotic (one zygote splits, identical genes) <> dizygotic (two eggs, like siblings, ~50% of varying alleles shared)
+Twin studies: compare monozygotic + dizygotic similarity -> heritability estimate
+Norm of reaction: same genotype, different phenotypes by environment (hydrangea color by soil pH)
+=Modes of genetic disease
+Autosomal dominant: one copy enough, each child 50% (Huntington's disease, achondroplasia, BRCA, Marfan)
+Autosomal recessive: two copies, carriers healthy, 25% (cystic fibrosis, sickle cell, PKU, Tay-Sachs, Wilson's disease)
+X-linked recessive: mostly males, sons of carrier mothers 50% (hemophilia, red-green color blindness, Duchenne)
+De novo: new mutation, not in parents (Rett syndrome), see diseases
+=Human dominant traits: classic school list, many actually polygenic or not simply Mendelian ?
+Hair: widow's peak, baldness (sex-influenced), dark (<> blond), curly (<> straight)
+Face: brown iris (<> blue), broad lips, broad nose, dimples, freckles, free earlobes (<> attached), tongue rolling
+Hand: left thumb over right when clasped, right-handed, straight thumb (<> hitchhiker's), polydactyly (six fingers), webbed fingers
+
+#Epigenetics: heritable gene activity changes without sequence change, through cell divisions
+Uses: cell differentiation, X-inactivation, imprinting, neuroplasticity, silencing transposons
+Chromatin states: euchromatin (open, active) <> heterochromatin (packed, silent)
+- constitutive: same in all cells, centromeres + telomeres + repeats, H3K9 methylation + HP1 (KAP1/TRIM28 + SUV39)
+- facultative: cell-type specific, Polycomb (PRC2 with EZH2 methylates H3K27, EZH2 overexpressed in cancer)
+DNA methylation: methyl on cytosine at CpG, in promoters silences genes
+- CpG island: CpG-rich region at promoters, usually unmethylated
+- DNMT1: maintenance after replication (with UHRF1)
+- DNMT3: de novo (early embryo)
+- TET enzymes: active demethylation via oxidation + base excision repair
+- MECP2: reads methylated DNA, recruits HDAC (Rett syndrome)
+Histone modifications: on histone tails ("histone code" hypothesis)
+- acetylation: opens chromatin, activates (HAT writes, HDAC erases, bromodomain reads)
+- methylation: activating or silencing depending on site (HMT writes, demethylases like LSD1 erase)
+- others: phosphorylation (fast, opens), ubiquitination, sumoylation (represses), ADP-ribosylation (PARP, DNA damage), citrullination (PAD, opens)
+Genomic imprinting: one parental copy silenced, set in germline at imprinting control regions (ICR), protected from reset by ZFP57 + KAP1 (IGF2, GRB10)
+- GRB10: paternal copy in brain (social dominance), maternal in body (growth brake)
+- Prader-Willi (paternal 15 lost) <> Angelman (maternal 15 lost): see diseases
+X-inactivation / Lyonization: one X silenced at random in female cells (XIST), Barr body, calico + tortoiseshell cats
+Reprogramming waves: after fertilization (paternal genome active, maternal passive demethylation, ICRs kept) + in primordial germ cells (ICRs erased + reset)
+Transgenerational inheritance: shown in plants + worms, debated in mammals ?
+Fetal origins hypothesis: see development
+
+#Biotechnology
+Restriction enzymes: bacterial, cut DNA at specific sites (EcoRI)
+Gel electrophoresis: DNA fragments separated by size in electric field
+Recombinant DNA: Cohen + Boyer [1973], gene inserted into plasmid vector -> bacteria produce protein (human insulin [1978], marketed [1982])
+Primer: short single strand starting synthesis (~18-25 nt DNA in PCR, ~10 nt RNA in cell replication)
+PCR (polymerase chain reaction): Mullis [1983], exponential copying, 25-35 cycles
+- denaturation ~95 °C -> primer annealing ~55-65 °C -> extension ~72 °C (Taq polymerase, hot spring bacterium)
+- RT-PCR: RNA -> cDNA by reverse transcriptase, then PCR (RNA viruses)
+- qPCR: fluorescence measures amount each cycle (viral load)
+=Sequencing
+Sanger [1977]: chain-termination, first generation, ~1 kb reads
+Shotgun: random overlapping fragments assembled by computer
+Next-generation / massively parallel (Illumina): second generation, short reads (~150 bp), cheap, weak in repeats
+Long-read (PacBio, Oxford Nanopore): third generation, 10 kb-1 Mb reads, spans repeats
+Human Genome Project: draft [2001], "complete" [2003], truly gapless T2T [2022]
+Metagenomics: sequencing all DNA of environment (gut microbiome, seawater)
+=Editing + applications
+CRISPR-Cas9: bacterial antiviral immunity -> editing tool, Doudna + Charpentier [2012]
+- CRISPR array: repeats + spacers (phage DNA fragments = genetic memory)
+- guide RNA (~20 nt) directs Cas9 to matching DNA -> double-strand cut -> NHEJ (knockout) or HDR with template (precise insert)
+- base + prime editing: change bases without double-strand cut
+Cloning: identical copy by nuclear transfer (Dolly sheep [1996])
+GMO: genetically modified organisms (Bt maize with insect toxin, golden rice with β-carotene)
+Gene therapy: functional gene delivered by viral vector (SMA, hemophilia), first ADA-SCID [1990]
+- Antisense therapy: oligonucleotides block or reshape mRNA (nusinersen for SMA)
+DNA fingerprinting: Jeffreys [1984] minisatellites (VNTR) -> today short tandem repeats (STR), forensics + paternity
+mRNA vaccines: lipid nanoparticles with mRNA of antigen (COVID-19 [2020]), see immune

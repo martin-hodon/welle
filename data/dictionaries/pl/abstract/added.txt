@@ -1,0 +1,18 @@
+# concepts added for words of one language's word lists (HSK ...) that no concept said
+1 N niska cena [ˈɲiska ˈtsɛna], ż, niskie ceny = nízka cena
+1 N pierwsze miejsce [ˈpʲɛrfʂɛ ˈmʲɛjstsɛ], n, pierwsze miejsca = prvé miesto
+2 AN niższy [ˈɲiʂːɨ] = nižší
+2 AN za|awansowany [zaavanˈsɔvanɨ] = pokročilý
+2 AN za|cofany [zatsɔˈfanɨ] = zaostalý
+2 N wysoka temperatura [vɨˈsɔka tɛmpɛraˈtura], ż, wysokie temperatury = vysoká teplota
+2 N początek semestru [pɔˈtʂɔntɛk sɛˈmɛstru], m, początki semestrów = začiatok semestra
+2 N początek miesiąca [pɔˈtʂɔntɛk mʲɛˈɕɔntsa], m, początki miesięcy = začiatok mesiaca
+2 N egzamin pisemny [ɛɡˈzamʲin pʲiˈsɛmnɨ], m, egzaminy pisemne = písomná skúška
+2 N postać drugo|planowa [ˈpɔstatɕ druɡɔplaˈnɔva], ż, postacie drugoplanowe = vedľajšia postava
+2 N średnio|wiecze [ɕrɛdɲɔˈvʲɛtʂɛ], n, - = stredovek
+2 AN hałaśliwy [xawaɕˈlivɨ] = hlučný
+2 N tłum [twum], m, tłumy = dav
+3 AN daleko|wzroczny [dalɛkɔˈvzrɔtʂnɨ] = ďalekozraký
+3 AN o|włosiony [ɔvwɔˈɕɔnɨ] = vlasatý
+3 N wachlarz [ˈvaxlaʂ], m, wachlarze = vejár
+3 N ślicznotka [ɕlitʂˈnɔtka], ż, ślicznotki = krásavica

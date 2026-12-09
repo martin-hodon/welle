@@ -1,0 +1,306 @@
+#Pharmacology
+=Activity
+Agonist <> Antagonist: activates <> blocks receptor; inverse agonist = opposite effect
+Efficacy: maximal response vs endogenous agonist, superagonist >100% > full 100% > partial 0-100% > silent 0 > inverse <0
+Potency: dose needed for effect (fentanyl >> morphine)
+Selectivity: binding to one target or cell type
+Median doses: ED50 effect, TD50 toxicity, LD50 death, each in 50% of subjects
+Therapeutic index: TD50 / ED50, narrow = dangerous (digoxin, lithium, warfarin)
+=ADME: absorption -> distribution -> metabolism -> excretion
+Dosage form: tablet (solid pill), capsule (powder or pellets in shell), drops, spray, patch, injection
+Route: enteral (peroral, sublingual, rectal) <> parenteral (IV, IM, SC, intrathecal); local (skin, eye, nose, inhalation, bladder); transdermal patch = systemic
+Bioavailability: share reaching circulation unchanged, IV = 100%
+Distribution: plasma protein binding, volume of distribution, blood-brain barrier (lipophilic passes)
+First-pass effect: gut wall + liver metabolize oral dose first -> higher oral dose or other route (morphine, lidocaine)
+- avoided: sublingual nitroglycerin; peptides (insulin) digested, not oral
+Metabolism: mainly liver, phase I (oxidation by cytochrome P450) -> phase II (conjugation, water-soluble)
+- CYP3A4: ~1/3 of drugs, inhibited by grapefruit, induced by St John's wort + rifampicin
+- CYP2D6: ~1/4 of drugs, genetically variable (poor <> ultrarapid metabolizers, codeine)
+Prodrug: activated in body (codeine -> morphine, enalapril, levodopa)
+Excretion: kidney (urine), bile (feces), lungs (anesthetic gases)
+=Pharmacokinetics: plasma concentration over time
+Half-life: time to halve plasma concentration
+Steady state: after ~4-5 half-lives of regular dosing; loading dose reaches it at once
+Fluctuation: peak-trough change per dosing interval, smaller with shorter interval or longer half-life
+=Side effects
+Frequency: very common >1/10, common >1/100, uncommon >1/1000, rare >1/10000, very rare <1/10000
+Adverse drug reaction: dose-related or idiosyncratic (genetics, allergy)
+Drug rashes: type IV, maculopapular (common, small red bumps) -> Stevens-Johnson syndrome -> toxic epidermal necrolysis (blisters, peeling skin + mucosa)
+Tolerance: same dose weaker over time (opioids, benzodiazepines)
+Dependence: withdrawal symptoms when stopped
+Drug interaction: additive (sum), synergistic (more than sum), antagonistic (less than sum)
+Food interactions: grapefruit (levels up), leafy greens (vitamin K, warfarin weaker), garlic + ginger (bleeding with anticoagulants)
+=Development: trials + phases, see medicine
+Patent: 20 years incl. development + trials; generic = same substance after expiry; biosimilar = copy of biological drug
+Orphan drug: rare disease, government incentives
+Eroom's law: drug discovery slower + costlier over time despite technology (Moore reversed)
+ATC (Anatomical Therapeutic Chemical): WHO classification, letter = organ system (sections below)
+Monoclonal antibody: one B cell clone (hybridoma), single epitope; -ximab chimeric, -zumab humanized, -umab human
+Name stems: -dipine CCB, -statin, -prazole PPI, -tinib kinase inhibitor, -vir antiviral, -cillin penicillin, -azole antifungal, -caine local anesthetic
+
+#Alimentary + metabolism (A)
+=Acid reducers: reflux, ulcers
+Proton pump inhibitors (PPI): block H+/K+ ATPase, omeprazole, pantoprazole, most used
+H2 blockers: block stomach histamine receptors, famotidine
+Antacids: neutralize acid, calcium carbonate, magnesium hydroxide
+=Antiemetics + gut
+Ondansetron (setrons): 5-HT3 antagonist, chemotherapy nausea, oral + IV
+Metoclopramide, Domperidone: dopamine antagonists, gut motility
+Scopolamine: muscarinic antagonist, motion sickness, transdermal patch (butylscopolamine = Buscopan, cramps + colic)
+Laxatives: osmotic (lactulose, macrogol, sorbitol), stimulant (senna, bisacodyl, castor oil)
+Loperamide: gut opioid agonist, no brain effect, diarrhea
+Oral rehydration salts (ORS): glucose + salt + water, diarrhea in children, saves millions
+Mesalazine: 5-ASA, inflammatory bowel disease, oral + rectal
+=Antidiabetics: type 1 insulin, type 2 metformin first
+Insulin: subcutaneous, rapid (mealtime) + long-acting (basal), hypoglycemia
+Metformin (Glucophage): liver glucose output down, oral, GI upset, rare lactic acidosis
+GLP-1 agonists: insulin up, appetite down, weight loss, subcutaneous
+- semaglutide (Ozempic, Wegovy), liraglutide, dulaglutide (Trulicity), tirzepatide (Mounjaro, + GIP)
+SGLT2 inhibitors / Gliflozins: glucose excreted in urine, heart + kidney protection, empagliflozin (Jardiance), dapagliflozin
+Sulfonylureas: close β cell K-ATP channels -> insulin release, hypoglycemia, glimepiride, gliclazide; meglitinides = short-acting
+=Other
+Orlistat: gut lipase inhibitor, weight loss, fatty stool (sibutramine, rimonabant withdrawn)
+Anabolic steroids: testosterone analogues, medical for anemia + wasting, abuse in sport (nandrolone, stanozolol)
+Supplements: polyphenols (resveratrol, curcumin, quercetin) + nootropics, weak evidence; vitamins + minerals, see nutrition
+
+#Blood (B)
+=Antiplatelets: arterial clots (infarction, stroke, stents)
+Aspirin (ASA): irreversibly blocks COX-1 -> no thromboxane for platelet life (~10 days), low dose 75-100 mg
+Clopidogrel, Ticagrelor, Prasugrel: P2Y12 ADP receptor antagonists, with aspirin after stent
+=Anticoagulants: venous clots, atrial fibrillation
+Apixaban (Eliquis), Rivaroxaban (Xarelto), Dabigatran: DOACs, factor Xa or thrombin inhibitors, oral, no monitoring, most used now
+Heparin: activates antithrombin, IV, fast, reversed by protamine; low-molecular-weight heparin (enoxaparin) SC, thrombosis prevention
+Warfarin: coumarin, vitamin K antagonist, oral, INR monitoring, many interactions, teratogenic
+=Thrombolytics: dissolve fibrin, acute stroke + infarction
+Alteplase (tPA): recombinant, IV (older streptokinase, urokinase)
+=Blood formation
+Iron: deficiency anemia, oral (GI upset) or IV
+Erythropoietin (EPO): kidney disease anemia, epoetin, darbepoetin, doping
+
+#Cardiovascular (C)
+=ACE inhibitors (-pril): block angiotensin I -> II, blood pressure down, heart failure, kidney protection, dry cough, angioedema
+Ramipril, Lisinopril, Enalapril: common, oral, ramipril + enalapril prodrugs
+=Angiotensin receptor blockers (ARB, -sartan): AT1 antagonists, same uses, no cough
+Losartan, Valsartan, Candesartan, Telmisartan: oral, telmisartan longest half-life
+=β blockers (-olol): β-adrenergic antagonists, heart rate + blood pressure down, after infarction, arrhythmia, heart failure; caution in asthma
+Metoprolol, Bisoprolol: β1-selective, common
+Propranolol: nonselective, also tremor, migraine prevention, stage fright
+=Calcium channel blockers (CCB)
+Amlodipine: dihydropyridine, vessels, common, long half-life, ankle edema (also nifedipine)
+Verapamil, Diltiazem: heart, slow rate, antiarrhythmic
+=Diuretics: more urine, blood pressure + edema down
+Hydrochlorothiazide: thiazide, Na-Cl cotransporter (distal tubule), common, low potassium
+Furosemide: loop diuretic, Na-K-Cl cotransporter, strongest, edema
+Spironolactone: aldosterone antagonist, potassium-sparing, heart failure, antiandrogenic
+=Heart + vessels
+Nitroglycerin / Glyceryl trinitrate: NO donor, vasodilator, angina, sublingual, headache (isosorbide = long-acting)
+Statins: HMG-CoA reductase inhibitors, LDL down ~30-50%, atorvastatin, simvastatin, rosuvastatin, muscle pain
+Ezetimibe: blocks gut cholesterol uptake (PCSK9 antibodies = injection, strongest)
+Amiodarone: antiarrhythmic, K channel blocker, contains iodine, accumulates, thyroid + lung + liver damage
+Adenosine: IV, seconds-long heart block, stops supraventricular tachycardia
+Digoxin / Digitalis: cardiac glycoside from foxglove, Na/K pump inhibitor, stronger slower beat, narrow therapeutic index
+
+#Dermatologicals (D)
+Emollients: moisturize, eczema
+Antiseptics: kill microbes on skin, alcohol, chlorhexidine, iodine
+Retinoids: tretinoin (topical acne, oral for APL = ATRA), isotretinoin (oral severe acne, strongly teratogenic)
+
+#Genito-urinary + sex hormones (G)
+Sildenafil (Viagra): PDE5 inhibitor, more cGMP -> vasodilation, erectile dysfunction, headache, blue vision, never with nitrates (tadalafil = long-acting)
+Combined pill: progestin + estrogen, oral, blocks ovulation, thrombosis risk
+Progestin-only: pill, implant, injection, hormonal IUD
+Emergency contraception: levonorgestrel or ulipristal, within 3-5 days
+Mifepristone: progesterone antagonist, + misoprostol (prostaglandin analogue) -> abortion in first trimester
+Oxytocin: induces labor + contractions (also dinoprostone); tocolytics stop them (atosiban, nifedipine)
+Hormone replacement therapy (HRT): estrogen ± progestin, menopause symptoms, thrombosis + breast cancer risk
+Benign prostatic hyperplasia: tamsulosin (α1 blocker, relaxes prostate), finasteride (5α-reductase inhibitor, testosterone -> DHT down, also hair loss)
+
+#Hormones (H)
+=Corticosteroids: glucocorticoid receptor, anti-inflammatory + immunosuppressive; long-term osteoporosis, infections, diabetes, Cushing's syndrome
+Prednisone / Prednisolone: common oral, inflammation, autoimmune, allergies
+Dexamethasone: strong, long-acting, brain edema, chemotherapy nausea
+Hydrocortisone: = cortisol, replacement therapy, also mineralocorticoid
+Inhaled + nasal: budesonide, fluticasone, see #Respiratory
+=Thyroid + pituitary
+Levothyroxine: synthetic T4, hypothyroidism, among most prescribed drugs
+Thiamazole, Carbimazole, Propylthiouracil: block thyroid peroxidase, hyperthyroidism
+Leuprorelin: GnRH superagonist, continuous dose desensitizes -> sex hormones down, prostate + breast cancer
+Desmopressin: vasopressin analogue, diabetes insipidus, bedwetting
+
+#Anti-infectives (J)
+=β-lactams: block transpeptidase -> no cell wall cross-links; resistance by β-lactamase
+Amoxicillin: most prescribed antibiotic, oral, + clavulanic acid (β-lactamase inhibitor)
+Penicillin G (IV) / V (oral): Penicillium [1928], narrow, gram-positive, syphilis
+- also: flucloxacillin (staphylococci; methicillin = historic, MRSA name), piperacillin + tazobactam (Pseudomonas, IV)
+Cephalosporins: generations 1 -> 5 more gram-negative; cefalexin (oral), ceftriaxone (3rd, IV, meningitis), ceftaroline (5th, MRSA)
+Carbapenems: broadest, reserve, meropenem, IV
+=Other antibacterials
+Vancomycin: glycopeptide, cell wall, MRSA, IV (oral only for C. difficile), kidney + hearing damage
+Reserve antibiotics: linezolid + daptomycin (MRSA), colistin (gram-negative, kidney + nerve damage)
+Macrolides: ribosome, azithromycin (common, 3 days), clarithromycin, erythromycin, QT prolongation
+Doxycycline: tetracycline, ribosome, Lyme, acne, tooth discoloration in children
+Aminoglycosides: ribosome, gentamicin, streptomycin (first TB drug [1943]), IV, kidney + hearing damage
+Fluoroquinolones: DNA gyrase inhibitors, ciprofloxacin, levofloxacin, tendon rupture, nerve damage
+Urinary infections: cotrimoxazole (trimethoprim + sulfamethoxazole, folate synthesis, rash), nitrofurantoin, fosfomycin
+Metronidazole: DNA damage, anaerobes + protozoa (Giardia, amoeba, Trichomonas), no alcohol
+Rifampicin: RNA polymerase, tuberculosis, orange urine, enzyme inducer (rifaximin = gut only)
+Tuberculosis regimen: isoniazid + rifampicin + pyrazinamide (liver) + ethambutol (vision), 6 months; bedaquiline for resistant
+Resistance mechanisms: see bacteria
+=Antivirals
+Aciclovir / Valaciclovir: nucleoside analogue, herpes simplex + zoster, activated only in infected cells
+Oseltamivir (Tamiflu): neuraminidase inhibitor, influenza, oral (zanamivir inhaled; amantadine = M2, resistance)
+Paxlovid: nirmatrelvir (protease inhibitor) + ritonavir (booster), COVID-19 (remdesivir = IV polymerase inhibitor)
+Sofosbuvir: hepatitis C polymerase inhibitor, cure in 8-12 weeks in combination (ribavirin older)
+Tenofovir, Entecavir: hepatitis B, suppress lifelong
+HIV antiretroviral therapy (ART): 2-3 drugs, lifelong, undetectable = untransmittable
+- reverse transcriptase inhibitors: nucleoside (zidovudine/AZT first [1987], tenofovir, lamivudine) + non-nucleoside (efavirenz, rilpivirine)
+- integrase inhibitors: dolutegravir, bictegravir (Biktarvy combination)
+- protease inhibitors (-navir): darunavir, boosted by ritonavir (CYP3A4 inhibitor)
+- PrEP: tenofovir + emtricitabine before exposure
+=Antifungals
+Azoles: block ergosterol synthesis, topical clotrimazole + miconazole, systemic fluconazole + voriconazole; ketoconazole oral liver toxic
+Terbinafine: nail + skin fungi, oral or topical
+Amphotericin B: polyene, binds ergosterol -> pores, severe systemic, IV, fever + kidney damage (nystatin = topical Candida)
+Echinocandins: block glucan cell wall, caspofungin, IV
+=Vaccines: types + herd immunity, see immune
+Routine childhood: 6-in-1 (diphtheria, tetanus, pertussis, polio, Hib, hepatitis B), pneumococcal, rotavirus, meningococcal, MMR, varicella
+Optional + travel: influenza (yearly), COVID-19, HPV (Gardasil), tick-borne encephalitis, yellow fever, BCG (tuberculosis), rabies
+
+#Antineoplastic + immunomodulating (L)
+Chemotherapy: kills dividing cells -> side effects in fast-dividing tissue (hair loss, mouth + gut lining, bone marrow)
+- example regimen: CHOP for non-Hodgkin lymphoma, cyclophosphamide + doxorubicin (H) + vincristine (O) + prednisone; R-CHOP + rituximab
+=Classic chemotherapy: by target
+Alkylating agents: crosslink DNA, cyclophosphamide, cisplatin + carboplatin (platinum, kidney + hearing), temozolomide (brain), chlormethine (first)
+Antimetabolites: false building blocks, methotrexate (folate), 5-fluorouracil + capecitabine, gemcitabine, cytarabine, azacitidine (MDS)
+Microtubule poisons: vinca alkaloids (vincristine, Madagascar periwinkle) block assembly <> taxanes (paclitaxel, Pacific yew) stabilize
+Anthracyclines: intercalation + topoisomerase II, doxorubicin (Adriamycin, red), cumulative heart damage
+Topoisomerase inhibitors: irinotecan + topotecan (I), etoposide (II)
+Others: bleomycin (DNA breaks, lung fibrosis), asparaginase (depletes asparagine, ALL), hydroxyurea (CML, sickle cell)
+=Targeted + immunotherapy
+Imatinib (Gleevec): kinase inhibitor (-tinib), BCR-ABL in CML [2001], oral; also erlotinib (EGFR), ibrutinib (BTK)
+Trastuzumab (Herceptin): anti-HER2, breast cancer
+Bevacizumab (Avastin): anti-VEGF, blocks angiogenesis, bleeding + perforation
+Rituximab: anti-CD20, B cell lymphoma, also rheumatoid arthritis
+Pembrolizumab (Keytruda): checkpoint inhibitor anti-PD-1, releases T cell brake, top-selling drug [2020s]; nivolumab (Opdivo); autoimmune side effects
+Myeloma: daratumumab (Darzalex, anti-CD38), bortezomib (proteasome inhibitor), lenalidomide (Revlimid, thalidomide analogue)
+=Hormonal therapy
+Tamoxifen: SERM, blocks estrogen in breast, breast cancer, oral (raloxifene = osteoporosis)
+Aromatase inhibitors: block estrogen synthesis, postmenopausal breast cancer, letrozole, anastrozole
+Antiandrogens: prostate cancer, bicalutamide, enzalutamide; cyproterone (steroidal, hirsutism)
+=Immunosuppressants: transplants + autoimmune
+Calcineurin + mTOR inhibitors: ciclosporin, tacrolimus (kidney toxicity), sirolimus (also stent coating); from fungi + Streptomyces
+Azathioprine, Mycophenolate: block lymphocyte purine synthesis
+TNF inhibitors: adalimumab (Humira), infliximab, etanercept; rheumatoid arthritis, Crohn's, psoriasis; tuberculosis reactivation
+Interleukin blockers: ustekinumab (Stelara), dupilumab (Dupixent, eczema + asthma), anakinra (IL-1)
+
+#Musculoskeletal (M)
+=NSAIDs: block COX -> fewer prostaglandins, analgesic + antipyretic + anti-inflammatory; stomach ulcers, kidney, bleeding
+Ibuprofen (Nurofen): most common, oral
+Diclofenac (Voltaren): oral, rectal, IV, gel
+Naproxen (Aleve): long-acting
+Aspirin: higher dose analgesic, Reye's syndrome in children, overdose ~10 g -> acidosis + lung/brain edema
+Celecoxib: COX-2 selective, less stomach, more heart risk
+=Other
+DMARDs: slow rheumatoid arthritis, methotrexate (first, weekly), hydroxychloroquine, sulfasalazine, leflunomide; biologics, see #Antineoplastic + immunomodulating (L)
+Colchicine: acute gout, microtubule inhibitor, autumn crocus alkaloid, overdose very toxic
+Allopurinol: xanthine oxidase inhibitor, less uric acid, gout prevention (febuxostat; probenecid increases excretion)
+Osteoporosis: bisphosphonates (alendronate weekly, zoledronate yearly IV, block osteoclasts, rare jaw necrosis), denosumab (anti-RANKL, every 6 months)
+Neuromuscular blockers: paralysis for intubation + surgery; rocuronium (non-depolarizing), suxamethonium (depolarizing, fastest)
+
+#Nervous system (N)
+=Anesthetics: general = reversible unconsciousness, local = Na channel block
+Sevoflurane: inhaled, most common (desflurane, isoflurane; nitrous oxide weakest; chloroform + ether historical)
+Propofol: IV induction + maintenance, short-acting, milky
+Ketamine: NMDA antagonist, analgesic, preserves breathing, raises blood pressure, hallucinations, also depression
+Midazolam: benzodiazepine, sedation (thiopental = barbiturate, older induction)
+Lidocaine: local, fast, medium duration, also antiarrhythmic (articaine = dental, bupivacaine = long + epidural, benzocaine = surface)
+=Analgesics: NSAIDs, see #Musculoskeletal (M)
+Paracetamol / Acetaminophen (Panadol): common, antipyretic, weak anti-inflammatory, overdose >~10 g (150 mg/kg) -> liver failure, antidote acetylcysteine
+Metamizole / Dipyrone (Novalgin): antipyretic, antispasmodic (colic), rare agranulocytosis
+Opioids: μ-opioid agonists; respiratory depression, constipation, tolerance + addiction
+- weak: codeine (prodrug of morphine, cough), tramadol (+ SNRI, moderate pain)
+- strong: morphine (opium poppy), oxycodone (US opioid crisis), fentanyl (~100× morphine, patch or IV), methadone (substitution), heroin
+- extreme: carfentanil (~10k× morphine), etorphine (~1000-3000×), large animal tranquilizers
+Naloxone: opioid antagonist, overdose rescue, nasal or IV (naltrexone = oral, addiction)
+Sumatriptan: triptan, 5-HT1B/1D agonist, acute migraine (ergotamine older)
+=Antiepileptics
+Valproate: broad, mood stabilizer, strongly teratogenic
+Lamotrigine: Na channel, also bipolar depression, rash
+Levetiracetam: few interactions, oral + IV
+Carbamazepine, Phenytoin: Na channel; carbamazepine also trigeminal neuralgia + bipolar, enzyme inducer; phenytoin IV, gum overgrowth
+Gabapentin, Pregabalin: Ca channel subunit, also neuropathic pain
+=Parkinson's + dementia
+Levodopa: dopamine precursor crossing blood-brain barrier, + carbidopa (blocks conversion outside brain), + COMT inhibitors (entacapone) for longer effect
+Dopamine agonists: pramipexole, ropinirole, rotigotine (patch); ergoline cabergoline (heart valve fibrosis)
+Add-ons: MAO-B inhibitors (selegiline, rasagiline) slow dopamine breakdown; amantadine against levodopa dyskinesia
+Donepezil: cholinesterase inhibitor, Alzheimer's, modest benefit (memantine = NMDA antagonist)
+=Antipsychotics / Neuroleptics: dopamine D2 antagonists, schizophrenia, mania
+Haloperidol: typical, tremor + spasms + tardive dyskinesia (older chlorpromazine [1952], first antipsychotic)
+Olanzapine, Risperidone, Quetiapine, Aripiprazole: atypical, + serotonin antagonism, weight gain + diabetes
+Clozapine: resistant schizophrenia, agranulocytosis, blood monitoring
+=Antidepressants: weeks to effect
+SSRI: sertraline, escitalopram, fluoxetine (Prozac), citalopram, paroxetine; first line, depression + anxiety, sexual dysfunction, emotional blunting
+SNRI: venlafaxine (withdrawal effects), duloxetine (also nerve pain)
+Bupropion: dopamine + noradrenaline reuptake inhibitor, no sexual side effects, smoking cessation
+Mirtazapine, Trazodone: sedating, sleep aid, mirtazapine raises appetite
+Tricyclics: amitriptyline (also pain, migraine prevention), clomipramine (OCD); dry mouth, constipation, weight gain, overdose cardiotoxic
+MAO inhibitors: block monoamine breakdown; tyramine-rich food -> hypertensive crisis (cheese effect)
+Lithium: mood stabilizer, bipolar, suicide prevention, narrow therapeutic index, tremor, thirst, kidney + thyroid
+=Anxiolytics + hypnotics
+Benzodiazepines: GABA-A positive modulators, anxiety, insomnia, seizures, alcohol withdrawal, dependence, date-rape misuse
+- long: diazepam (Valium, active metabolites, oral + IV + rectal), flunitrazepam (Rohypnol)
+- short + medium: triazolam (sleep), alprazolam (Xanax, panic, abuse), lorazepam (status epilepticus), midazolam (sedation)
+Zolpidem, Zopiclone: Z-drugs, GABA-A, insomnia first line drug
+Flumazenil: benzodiazepine antagonist, antidote, IV
+Melatonin: sleep onset, jet lag
+=Stimulants: ADHD, narcolepsy
+Methylphenidate (Ritalin), Amphetamines: dopamine + noradrenaline up, ADHD first line, narcolepsy, addictive (atomoxetine = non-stimulant)
+Caffeine: xanthine, adenosine receptor antagonist (theobromine in cocoa, theophylline in tea)
+=Recreational
+Alcohol / Ethanol: GABA-A + NMDA, most common, liver + brain damage, moderately addictive
+Nicotine: nicotinic agonist, tobacco, strongly addictive, smoking -> lung cancer + heart disease
+Cocaine: coca leaves, blocks dopamine reuptake, addictive, heart attack risk, first local anesthetic [1884]
+Methamphetamine: strong releaser, highly addictive, neurotoxic
+Cannabis: THC, CB1 agonist; marijuana = dried flowers, hashish = resin
+MDMA / Ecstasy: serotonin releaser, empathogen, hyperthermia
+Psychedelics: 5-HT2A agonists, LSD, psilocybin -> psilocin (mushrooms), mescaline (peyote cactus), DMT (ayahuasca), 5-MeO-DMT (Colorado River toad)
+Addiction treatment: methadone + buprenorphine (opioid substitution), naltrexone (opioids + alcohol), nicotine replacement, varenicline
+
+#Antiparasitic (P)
+Artemisinin: sweet wormwood, peroxide bridge, malaria first line (artemether + lumefantrine, artesunate IV), Tu Youyou Nobel [2015]
+Quinine + Chloroquine: cinchona bark quinine for severe malaria (older), tonic water; chloroquine widespread resistance, hydroxychloroquine for lupus + RA
+Atovaquone + Proguanil (Malarone): malaria prevention (mefloquine = psychiatric side effects; primaquine = liver stage, prevents relapse)
+Albendazole, Mebendazole: block worm microtubules, roundworms + tapeworm cysts, oral
+Praziquantel: worm muscle contraction, tapeworms + flukes (schistosomiasis), oral
+Ivermectin: chloride channels, river blindness, strongyloides, scabies + lice, oral + topical, Nobel [2015]
+Permethrin: synthetic pyrethroid (natural pyrethrins from Chrysanthemum), Na channel, scabies + lice, topical (lindane older, neurotoxic)
+
+#Respiratory (R)
+=Asthma + COPD
+Salbutamol (Ventolin): short-acting β2 agonist, reliever, inhaled
+Salmeterol, Formoterol: long-acting β2 agonists, controller with steroid (clenbuterol = doping, cattle)
+Budesonide (Pulmicort), Fluticasone: inhaled corticosteroids, asthma controller, oral thrush
+Tiotropium (Spiriva): long-acting antimuscarinic, COPD
+Montelukast (Singulair): leukotriene receptor antagonist, oral
+Theophylline: PDE inhibitor + adenosine antagonist, narrow therapeutic index (roflumilast = PDE4, severe COPD)
+Trikafta: elexacaftor + tezacaftor + ivacaftor, CFTR modulator, cystic fibrosis, oral
+=Allergy + nose
+Cetirizine, Loratadine (Claritin): 2nd generation H1 antagonists, non-sedating, hay fever
+Diphenhydramine (Benadryl): 1st generation H1 antagonist, sedating, sleep aid (hydroxyzine, promethazine, dimetindene, cyproheptadine)
+Oxymetazoline, Xylometazoline: α-agonist nasal sprays, vasoconstriction, rebound congestion after ~1 week
+Epinephrine / Adrenaline: anaphylaxis, intramuscular autoinjector (EpiPen)
+
+#Sensory organs (S)
+Glaucoma drops: latanoprost (prostaglandin, more outflow, darker iris), timolol (β blocker, less fluid), dorzolamide, brimonidine, pilocarpine
+Ranibizumab, Aflibercept (Eylea): anti-VEGF injection into eye, macular degeneration + diabetic macular edema
+
+#Various (V)
+=Antidotes: poisons, see toxins
+Acetylcysteine: paracetamol overdose, refills glutathione
+Atropine + Oximes (pralidoxime, obidoxime): organophosphates (pesticides, nerve agents); atropine blocks muscarinic receptors, oximes reactivate acetylcholinesterase
+Fomepizole: blocks alcohol dehydrogenase, methanol + ethylene glycol (antifreeze), IV
+Hydroxocobalamin, Sodium thiosulfate: cyanide (fire smoke)
+Methylene blue: methemoglobinemia, reduces Fe3+ -> Fe2+
+Prussian blue: thallium (rat poison), radioactive cesium
+Chelators: bind metal ions by several bonds; EDTA (lead), dimercaprol (arsenic, mercury, lead), deferoxamine + deferasirox (iron), penicillamine (copper, Wilson's)
+Reversal agents: vitamin K (warfarin), protamine (heparin)

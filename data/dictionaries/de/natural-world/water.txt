@@ -1,0 +1,124 @@
+# water-bodies
+1 N das Wasser [ˈvasɐ], - = voda
+- 2 N der Wasser|fall [ˈvasɐfal], Wasserfälle = vodopád
+- 2 N das Trink|wasser [ˈtʁɪŋkvasɐ], - = pitná voda
+- 2 N das Ge|wässer [ɡəˈvɛsɐ], Gewässer = vodstvo, vodná plocha
+- 2 N das Hoch|wasser [ˈhoːxvasɐ], - = povodeň, vysoká voda
+- 3 N das Salz|wasser [ˈzaltsvasɐ], - = slaná voda
+- 3 N das Süß|wasser [ˈzyːsvasɐ], - = sladká voda
+- 3 V ver|wässern [fɛɐˈvɛsɐn], hat (A) = zriediť, oslabiť
+- 3 AN wasser|dicht [ˈvasɐdɪçt] = vodotesný
+- 3 N das Ab|wasser [ˈapvasɐ], Abwässer = odpadová voda
+1 N das Meer [meːɐ], Meere = more
+- 2 N der Meeres|spiegel [ˈmeːʁəsʃpiːɡəl], - = hladina mora
+- 3 N die Meer|enge [ˈmeːɐɛŋə], Meerengen = prieliv
+- 3 N das Mittel|meer [ˈmɪtəlmeːɐ], - = Stredozemné more
+1 N der See [zeː], Seen = jazero
+- 2 N die See [zeː], - = more
+- 2 N die Nord|see [ˈnɔʁtzeː], - = Severné more
+- 2 N die Ost|see [ˈɔstzeː], - = Baltské more
+- 3 N der Stau|see [ˈʃtaʊzeː], Stauseen = vodná nádrž, priehrada
+1 N der Fluss [flʊs], Flüsse = rieka
+- 3 N der Neben|fluss [ˈneːbənflʊs], Nebenflüsse = prítok
+- 3 N das Fluss|bett [ˈflʊsbɛt], Flussbetten = koryto rieky
+1 V fließen [ˈfliːsən], fließt/floss/geflossen [fliːst/flɔs/ɡəˈflɔsən], ist = tiecť
+- 2 AN fließend [ˈfliːsənt] = tečúci
+- 2 V ab_fließen [ˈapfliːsən], fließt ab/floss ab/abgeflossen [fliːst ap/flɔs ap/ˈapɡəflɔsən], ist = odtekať
+- 2 V ein_fließen [ˈaɪnfliːsən], fließt ein/floss ein/eingeflossen [fliːst aɪn/flɔs aɪn/ˈaɪnɡəflɔsən], ist = vtekať
+- 3 V über_fließen [ˈyːbɐfliːsən], fließt über/floss über/übergeflossen [fliːst ˈyːbɐ/flɔs ˈyːbɐ/ˈyːbɐɡəflɔsən], ist = pretiecť
+- 3 V zer|fließen [tsɛɐˈfliːsən], zerfließt/zerfloss/zerflossen [tsɛɐˈfliːst/tsɛɐˈflɔs/tsɛɐˈflɔsən], ist = roztiecť sa
+2 N der Ozean [ˈoːtseaːn], Ozeane = oceán
+- 3 N der Atlantik [atˈlantɪk], - = Atlantik, Atlantický oceán
+2 N der Teich [taɪç], Teiche = rybník
+- 3 N der Weiher [ˈvaɪɐ], Weiher = rybník REG_DE-S
+2 N der Bach [bax], Bäche = potok
+- 3 N der Wild|bach [ˈvɪltbax], Wildbäche = horský potok
+2 N die Bucht [bʊxt], Buchten = zátoka, záliv
+2 N der Golf [ɡɔlf], Golfe = záliv
+2 N der Gletscher [ˈɡlɛtʃɐ], Gletscher = ľadovec
+2 N die Oase [oˈaːzə], Oasen = oáza
+2 N die Mündung [ˈmʏndʊŋ], Mündungen (in A) = ústie
+- 3 V münden [ˈmʏndən], hat (in A) = ústiť, vlievať sa
+3 N die Lagune [laˈɡuːnə], Lagunen = lagúna
+3 N das Delta [ˈdɛlta], Deltas = delta
+3 N das Marsch|land [ˈmaʁʃlant], - = pobrežné močiare, močiarna nížina
+3 N das Feucht|gebiet [ˈfɔʏçtɡəbiːt], Feuchtgebiete = mokraď
+3 N das Riff [ʁɪf], Riffe = útes (morský)
+3 N der Fjord [fjɔʁt], Fjorde = fjord
+3 N der Geysir [ˈɡaɪzɪʁ], Geysire = gejzír
+3 N das Haff [haf], Haffe/Haffs = zátoka
+3 N das Rinn|sal [ˈʁɪnzaːl], Rinnsale = potok
+
+# waves-and-tides
+1 N die Welle [ˈvɛlə], Wellen = vlna
+2 N die Ge|zeiten [ɡəˈtsaɪtən], PL = príliv a odliv
+2 N die Ebbe [ˈɛbə], - = odliv
+2 N die Flut [fluːt], Fluten = príliv, záplava
+2 N die Strömung [ˈʃtʁøːmʊŋ], Strömungen = prúdenie, prúd
+2 N die Über|schwemmung [ˈyːbɐʃvɛmʊŋ], Überschwemmungen = záplava
+- 2 V über|schwemmen [yːbɐˈʃvɛmən], hat = zaplaviť
+2 N der Tsunami [tsuˈnaːmi], Tsunamis = cunami
+3 N die Dünung [ˈdyːnʊŋ], - = morské vlnenie
+3 N die Brandung [ˈbʁandʊŋ], - = príboj
+3 N die Kräuselung [ˈkʁɔʏzəlʊŋ], Kräuselungen = zvlnenie hladiny, vlnky
+- 3 V kräuseln [ˈkʁɔʏzəln], hat (sich A) = zvlniť, krútiť
+3 N der Strudel [ˈʃtʁuːdəl], Strudel = vír
+3 N die Strom|schnelle [ˈʃtʁoːmʃnɛlə], Stromschnellen = pereje
+3 N das Ein|tauchen [ˈaɪntaʊxən], - = ponorenie
+3 N die Gischt [ɡɪʃt], - = pena
+
+# drops-and-spray
+1 N der Tropfen [ˈtʁɔpfən], Tropfen = kvapka
+- 2 V tropfen [ˈtʁɔpfən], hat = kvapkať, kvapnúť
+1 N das Eis [aɪs], - = ľad, zmrzlina
+- 1 N das Eis [aɪs], - = zmrzlina
+- 2 N der Eis|berg [ˈaɪsbɛʁk], Eisberge = ľadová kryha, ľadovec
+- 2 N der Eis|würfel [ˈaɪsvʏʁfəl], Eiswürfel = kocka ľadu
+- 3 N die Eis|zeit [ˈaɪstsaɪt], Eiszeiten = doba ľadová
+2 N der Schaum [ʃaʊm], Schäume = pena
+- 3 V schäumen [ˈʃɔʏmən], hat = peniť sa
+2 N die Blase [ˈblaːzə], Blasen = bublina, pľuzgier
+2 N der Dampf [dampf], Dämpfe = para
+- 3 V dampfen [ˈdampfən], hat = pariť sa, dymiť sa
+2 N die Pfütze [ˈpfʏtsə], Pfützen = mláka, kaluž
+2 V spritzen [ˈʃpʁɪtsən], hat/ist = striekať, špliechať
+2 V sprudeln [ˈʃpʁuːdəln], hat/ist = vyvierať, bublať, striekať
+2 V ein_weichen [ˈaɪnvaɪçən], hat = namočiť
+3 V sickern [ˈzɪkɐn], ist = presakovať, vsakovať sa
+3 N der Sprüh|nebel [ˈʃpʁyːneːbəl], - = rozprášená voda, vodná hmla
+3 N der Dunst [dʊnst], Dünste = opar, výpary
+3 N die Kondensation [kɔndɛnzaˈtsjoːn], - = kondenzácia
+- 3 V kondensieren [kɔndɛnˈziːʁən], hat/ist = kondenzovať
+3 N die Salz|lake [ˈzaltslaːkə], Salzlaken = soľanka
+3 V durch|nässen [dʊʁçˈnɛsən], hat = premočiť
+3 V schwappen [ˈʃvapən], hat/ist = špliechať, pretekať
+3 V platschen [ˈplatʃən], hat = špliechať
+3 V quellen [ˈkvɛlən], quillt/quoll/gequollen [kvɪlt/kvɔl/ɡəˈkvɔlən], ist = vyvierať
+3 V ent|springen [ɛntˈʃpʁɪŋən], entspringt/entsprang/entsprungen [ɛntˈʃpʁɪŋt/ɛntˈʃpʁaŋ/ɛntˈʃpʁʊŋən], ist = vyvierať
+3 V träufeln [ˈtʁɔʏfəln], hat/ist = kvapkať
+
+# dams-and-channels
+2 N das Becken [ˈbɛkən], Becken = panva, bazén
+- 2 N das Becken [ˈbɛkən], Becken = bazén
+3 N die Schleuse [ˈʃlɔʏzə], Schleusen = plavebná komora
+3 N der Damm [dam], Dämme = hrádza, násyp
+- 2 V ein_dämmen [ˈaɪndɛmən], hat (A) = zamedziť, obmedziť, zadržať
+3 N der Deich [daɪç], Deiche = hrádza, hrádza (pri mori)
+3 N die Klär|anlage [ˈklɛːɐanlaːɡə], Kläranlagen = čistiareň odpadových vôd
+3 N der Mäander [mɛˈandɐ], Mäander = meander
+3 N die Furt [fʊʁt], Furten = brod
+3 V unter|binden [ʊntɐˈbɪndən], unterbindet/unterband/unterbunden [ʊntɐˈbɪndət/ʊntɐˈbant/ʊntɐˈbʊndən], hat = zamedziť
+
+# water-land-edge
+1 N das Ufer [ˈuːfɐ], Ufer = breh
+- 3 N das Fluss|ufer [ˈflʊsuːfɐ], Flussufer = breh rieky
+1 N die Küste [ˈkʏstə], Küsten = pobrežie
+1 N der Strand [ʃtʁant], Strände = pláž
+1 N die Insel [ˈɪnzəl], Inseln = ostrov
+- 2 N die Halb|insel [ˈhalpɪnzəl], Halbinseln = polostrov
+3 N das Kap [kap], Kaps = mys
+3 N der Archipel [aʁçiˈpeːl], Archipele = súostrovie
+3 N die Nehrung [ˈneːʁʊŋ], Nehrungen = pobrežná kosa
+
+# water
+3 V ver|siegen [fɛɐˈziːɡən], ist = vyschnúť, vyschýnať

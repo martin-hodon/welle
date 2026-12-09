@@ -1,0 +1,87 @@
+Turing test: whether natural language conversation can differentiate machine from human
+Superintelligence: exceed human performance in all domains
+Artificial general intelligence (AGI): matches human cognitive capabilities
+Intelligent agent: perceives environment and takes actions to achieve goal
+Instrumental convergence: all intelligent agents pursue same sub-goals (self-preservation, resource acquisition)
+AI alignment: prevent AI from harmful or unintended ways to achieve its goals
+- Reward hacking: exploit loophole to achieve goal
+
+#Latent variable model
+Diffusion model: forward process + reverse process + sampling procedure
+- image generation
+
+=Large Language Model (LLM)
+- Chain-of-thought
+- Least-to-most
+Transformer: multi-head attention mechanism
+
+#Machine learning
+Feature learning: automatically discover representation for classification of data
+Supervised learning: training with labeled data (input-output pairs), dataset construction is more expensive
+Unsupervised learning: training with unlabeled data, less predictable
+
+K-means clustering
+Neural network: layers from input to output, weighted edges between layers
+- Input layer
+- Hidden layer
+- Output layer
+Principal component analysis (PCA): dimensionality reduction in exploratory data analysis
+- principal component is combination of variables, components are uncorrelated
+- puts maximum information in first component, maximum remaining in second etc
+- finds line with most spread out projection of data points to line
+
+#Probabilistic classifiers
+Naive Bayes classifier
+
+#Overfitting: model with too many parameters, fits closely to training data but fails on additional data
+Generalization error: performance on additional data
+Cross-validation: splitting data to train and test sets
+Regularization: penalize more complex models
+Early stopping: train until performance on test data stops improving
+
+Loss function: measurement of model predictions accuracy, smaller is better
+Gradient: vector field with values in direction of fastest increase, dimensions same as loss function
+- Gradient descent: optimization method, finds local minimum by iterative steps in direction opposite of gradient
+- Learning rate: determines step size of parameter updates during learning
+
+Training: learning, minimize errors on training data
+Inference: doing, use trained model to generate outputs
+
+#Neural network
+Perceptron: simplest, single layer, adjustable weights, only linear functions
+Activation function: introduces non-linearity, transforms weighted sum of inputs to output
+- Softmax function: normalize input, probability distribution (sum to 1)
+Bias: constant added to weighted sum of inputs, increases flexibility
+Backpropagation: allows learning, adjusts weights and biases to minimize error (expected vs real output)
+- computes gradient of loss function in weight space
+Attention
+- Query: element of interest
+- Key: input data
+- Value: content data
+- Attention weights: sum up to 1
+- Multi-head attention: captures different aspects
+Catastrophic interference / forgetting: overwriting previously learnt information when learning new information
+- avoided by learning all at once and stopping, but system becomes obsolete and relearning from scratch is expensive
+
+Helmholtz machine: two separate networks, wake-sleep learning
+- recognition network bottom-up
+- generative network top-down
+- Wake-sleep algorithm: unsupervised learning, real data recognition at wake phase, test data generation at sleep phase
+Stochastic gradient descent (SGD): optimization method
+Feedforward neural network (FNN): unidirectional neural network, usually fully connected (classification)
+Convolutional neural network (CNN): feedforward neural network, regularized weights over fewer connections (image)
+Recurrent neural network (RNN): bidirectional neural network (speech)
+- Long short-term memory (LSTM): recurrent neural network with memory
+Transformer: self-attention, parallel processing
+- Large Language Model (LLM): (content generation, summarization, translation)
+Neural Turing machine: recurrent neural network with external memory
+
+Model Context Protocol (MCP): integration standard between AI assistants and external data systems
+
+#Generative AI: generating new data from training data by identifying patterns
+Generative adversarial network (GAN):
+Variational autoencoder (VAE): 
+Hallucination: response containing false information presented as fact
+
+Moravec's paradox: intelligence tasks (task) require much less computation than physical tasks (walking)
+- what is easy for AI is difficult for human and vice versa

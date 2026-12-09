@@ -1,0 +1,295 @@
+#sources
+fossil
+- oil: 30%
+- gas: 25%
+- coal: 25%
+nuclear
+renewables
+- hydro
+- wind
+- solar
+- biomass
+- geothermal
+
+#electricity
+20% of energy consumption
+source: 30% renewables (15% hydro), 10% nuclear, 25% natural gas, 35% coal
+losses: 50% generation, 5% delivery
+globally: 30 PWh
+distribution grid voltage: 5-30 kV
+home voltage:
+- USA: 120 V, 60Hz
+- China: 220 V, 50Hz
+- Europe: 230 V, 50Hz
+plug and socket: connect device
+- Type A/B: North America, 2 vertical flat pins
+- Type C/E: Europe, 2 round pins in line
+- Type D: India, 2 smaller and 1 larger round pins
+- Type F: C compatible, Schuko
+- Type G: UK, 3 rectangular pins
+- Type H: Israel
+- Type I: Australia, 2 rotated and 1 vertical flat pins
+- Type J: C compatible, Switzerland, 3 round pins
+- Type K: C compatible, Denmark
+- Type L: C compatible, Italy, 3 round pins in line
+- Type M: Commonwealth
+- Type N: Brazil, 3 round pins
+Transformer: passive electricity transfer between circuits, used to change AC voltage level
+- core with two coils, core is path for magnetic flux
+Overhead power line: large distance electricity transmission
+- aluminum conductors (usually triplets) suspended by towers, insulation by air
+- polymer/ceramic suspension (hanging) or pin insulators
+- Low voltage: <1kV, residential, pin insulators
+- Medium voltage: <50kV, urban/industrial, 2-6 suspension insulators
+- High voltage: <200kV, regional, 8-18 suspension insulators
+- Extra high voltage: <800kV, national, 20-60 suspension insulators
+
+#oil
+50% on road transport
+
+#LNG
+globally: 400 Mt
+Ras Laffan: Qatar, largest LNG export facility (80 Mt)
+Gorgon/Wheatstone: Barrow Island (Western Australia)
+Sabine Pass: Texas/Louisiana
+Corpus Christi: Texas
+
+=Oil fields
+North Sea: Norway
+Permian Basin: Texas
+Gulf of Mexico: USA
+Persian Gulf
+- Ghawar Field, Saudi Arabia
+- Safaniya Field, Saudi Arabia
+- Rumaila Field, Iraq
+- Burgan Field, Kuwait
+- Ahvaz Field, Iran
+- Zakum Field, UAE
+Alberta Oil Sands: Canada (heavy oil)
+West Siberian Basin, Russia
+Caspian Sea
+- Tengiz Field, Kazakhstan
+- Kashagan Field, Kazakhstan
+Lake Maracaibo Basin: Venezuela (heavy oil)
+Orinoco Belt: Venezuela (heavy oil)
+Santos Basin: Brazil, offshore
+Campos Basin: Brazil, offshore
+Daqing Oil Field: north China
+Angola Basin: offshore
+Sirte Basin: Libya
+Niger Delta Basin: Nigeria
+
+=Oil terminal: oil storage before transportation
+Bunkering: supplying fuel to ships
+Fujairah: UAE, bunkering port, bypasses Strait of Hormuz
+Singapore: largest bunkering port
+Ras Tanura: Saudi Arabia, Persian Gulf
+Yanbu: Saudi Arabia, Red Sea
+Ust-Luga: Russia, Gulf of Finland
+Primorsk: Russia, Gulf of Finland
+
+#pipeline
+Petroleum
+- Druzhba: Russia -> Poland/Slovakia -> Germany
+- Eastern Siberia–Pacific Ocean: Russia
+- Keystone: Canada (Alberta) -> USA
+- Colonial: USA, Texas -> New York
+- Eastern Siberia–Pacific Ocean: Russia -> China
+- Sumer pipeline (1977): in Egypt, between Red Sea (Suez) and Mediterranean Sea (Alexandria), alternative to Suez canal
+- East-West Pipeline (1982): Saudi Arabia, between Abqaiq (Persian Gulf) and Yanbu (Red Sea)
+Natural Gas
+- Bratstvo: Russia -> Ukraine
+- Yamal: Russia -> Poland -> Germany
+- Nord Stream: Russia -> Germany
+- Blue Stream: Russia -> Turkey
+- Rockies Express: USA, Colorado -> Ohio
+- Power of Siberia: Russia -> China
+- Central Asia–China: Turkmenistan -> Uzbekistan -> Kazakhstan -> Xinjiang
+- West-East: China, Xinjiang -> Shanghai | Guangzhou
+- Trans-Mediterranean: Algeria -> Italy
+- Maghreb–Europe: Algeria -> Morocco -> Andalusia
+- Medgaz: Algeria -> Spain
+- Greenstream: Libya -> Sicily
+- GASBOL: Bolivia -> Brazil
+- Trans-Saharan / NIGAL: under construction, Nigeria -> Niger -> Algeria
+
+Enhanced oil recovery (EOR): tertiary recovery, altering oil properties
+- CO2 injection: reduce viscosity
+- Thermal: heat to reduce viscosity
+- Chemical: polymers to increase viscosity of injected water
+
+#wind turbine
+wind globally: almost 1TW (2 PWh)
+onshore
+- tower height: ~100m
+- rotor radius: 40-60m
+- installed power: 2-5MW
+- rotor: 3 blades (3*10t) + hub (25t)
+offshore
+- tower height: ~150m
+- rotor radius: 75-100m
+- installed power: 6-12MW
+- rotor: 3 blades (3*25t) + hub (75t)
+
+#nuclear reactor
+output: ~1 GW
+neutron moderator
+- water (75%)
+- heavy water
+- graphite
+Uranium based: all current
+Thorium based: in development
+- more abundant less weaponizable material
+- more efficient, less waste
+
+#nuclear reactor types
+=slow/thermal reactors: with neutron moderator
+LWR (light-water): water coolant and moderator
+- PWR (pressurized-water): most common
+- BWR (boiling-water)
+HWR (heavy-water): heavy water coolant and moderator
+GCR (gas-cooled): graphite moderator, CO2 coolant (UK)
+RBMK: graphite moderator, water coolant (Soviet)
+=fast reactors: without neutron moderator
+SFR (sodium-cooled fast): liquid sodium coolant, experimental
+LFR (lead-cooled fast): liquid lead coolant, in development
+GFR (gas-cooled fast): He coolant, in development
+=MSR (molten-salt): molten salt coolant (fluorine/chlorine), thermal or fast, in development
+=SMR (small modular): smaller, safer, experimental
+
+#nuclear power station
+complete phase-out in Austria, Italy and Germany
+planned phase-out in Belgium and Switzerland
+France: 70%, PWR
+- English Channel: Gravelines (5.5 GW) + Paluel (5.5 GW) + Penly + Flamanville
+- Moselle River: Cattenom (5 GW)
+- Rhône River: Tricastin + Cruas + Saint-Alban + Bugey
+- Loire River: Belleville + Dampierre + Chinon
+- Seine River: Nogent
+- Garonne River: Golfech
+Slovakia: 60%, PWR
+- Mochovce
+- Bohunice
+Ukraine: 50%, PWR
+- Dnieper River: Zaporizhzhia (6 GW)
+- Rivne
+Belarus: 50%, PWR
+- Ostrovets
+Czechia: 40%, PWR
+- Temelín
+- Dukovany
+Hungary: 40%, PWR
+- Paks: Danube
+Slovenia: 40%, PWR
+- Krško
+Finland: 35%, BWR + PWR, coastline
+- Olkiluoto
+Sweden: 30%, BWR + PWR, coastline
+- Forsmark
+- Oskarshamn
+- Ringhals
+Bulgaria: 30%, PWR
+- Kozloduy
+South Korea: 30%, PWR, coastline
+- Kori (8 GW)
+- Hanul (8 GW)
+Spain: 20%, PWR
+- Tagus River: Almaraz
+Russia: 20%
+- PWR: Novovoronezh + Leningrad + Kalinin + Balakovo
+- RBMK: Kursk + Smolensk
+USA: 20%, BWR + PWR
+- Arizona: Palo Verde
+- Georgia: Vogtle
+- Alabama: Browns Ferry
+Canada: 15%, PHWR
+- Lake Huron: Bruce (6.5 GW)
+- Lake Ontario: Darlington + Pickering
+UK: 10%, coastline
+- Heysham + Torness: GCR
+- Sizewell: PWR
+Japan: 10% (+ suspended 20%), coastline
+- Kashiwazaki-Kariwa: BWR, 8 GW, suspended
+- Takahama: PWR
+Taiwan: 10%
+- Maanshan: PWR
+China: 5%, PWR, coastline
+- Tianwan: 6 GW
+- Fuqing: 6 GW
+- Hongyanhe: 6 GW
+- Yangjiang: 6 GW
+- Fangchenggang
+- Haiyang
+- Ling Ao
+- Ningde
+- Qinshan
+India: Kudankulam (PWR)
+Brazil: Angra (PWR)
+Mexico: Laguna Verde (BWR)
+
+#solar panel
+efficiency ~20%
+power output ~0.5 kW
+area ~2 m^2, 72 silicon cells
+
+#dam
+China
+- Three Gorges Dam: Yangtze River, 22 GW, gravity dam
+- Baihetan Dam: Jinsha River, 16 GW
+- Xiluodu Dam: Jinsha River, 14 GW, arch dam
+- Wudongde Dam: Jinsha River, 10 GW
+- Jinping-I Dam: arch dam
+South America
+- Itaipu Dam: Brazil/Paraguay, Paraná River, 14 GW
+- Belo Monte Dam: Brazil, Xingu River (lower Amazon), 11 GW
+- Guri Dam: Venezuela, 10 GW, gravity/embankment dam
+- Tucuruí Dam: Brazil, Tocantins River, 8 GW, gravity dam
+- Ilha Solteira Dam: Brazil, Paraná River, embankment dam
+- Yacyretá Dam: Argentina/Paraguay, Paraná River
+- Salto Grande Dam: Argentina/Uruguay, Uruguay River
+North America
+- Grand Coulee Dam: USA, Columbia River, Roosevelt Lake, gravity dam
+- Daniel-Johnson Dam: Canada, Lake Manicouagan (impact crater), buttress dam
+- Hoover Dam: USA, Colorado River, Lake Mead, arch-gravity dam
+Russia
+- Sayano-Shushenskaya Dam: Yenisey River, arch-gravity dam
+- Krasnoyarsk Dam: Yenisey River
+- Bratsk Dam: Angara River
+- Ust Ilimskaya: Angara River
+- Chirkey Dam: arch dam
+India
+- Tarbela Dam: Pakistan, Indus River, embankment dam
+- Tehri Dam: India, embankment dam
+- Koyna Dam: India
+- Srisailam Dam: India, Krishna
+Asia
+- Atatürk Dam: Turkey, Euphrates
+- Karakaya Dam: Turkey, Euphrates
+- Keban Dam: Turkey, Euphrates
+- Deriner Dam: Turkey, arch dam
+- Nurek Dam: Tajikistan, embankment dam
+Africa
+- Kariba Dam: Zambia/Zimbabwe, Zambezi River, arch dam
+- Cahora Bassa Dam: Mozambique, Zambezi River
+- Akosombo Dam: Ghana, Volta River, embankment dam
+- Kainji Dam: Nigeria, Niger River
+- Aswan Dam: Egypt, Nile, Lake Nasser, embankment dam
+- Merowe Dam: Sudan, Nile
+- Grand Ethiopian Renaissance Dam: under construction
+- Inga Dams: DRC, Congo River
+EU
+- Almendra Dam: Spain, arch dam
+- Alqueva Dam: Portugal, arch dam
+- Grand'Maison Dam: France, embankment dam
+- Entracque Dam: Italy, pumped storage
+- Kölnbrein Dam: Austria, arch dam
+- Solina Dam: Poland, pumped storage
+- Iron Gate Dams: Romania/Serbia, Danube
+- Gabčíkovo Dam: Slovakia, Danube
+- Kremenchuk Dam: Ukraine, Dnieper River
+- Dnipro Dam: Ukraine, Dnieper River
+- Mauvoisin Dam: Switzerland, arch dam
+- Grande Dixence Dam: Switzerland, pumped storage
+- Contra / Verzasca Dam: Switzerland, arch dam
+- Enguri Dam: Georgia, arch dam
+

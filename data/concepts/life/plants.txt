@@ -1,0 +1,242 @@
+# plant-general
+N rastlina
+AN rastlinný
+N izbová rastlina
+N úžitková rastlina
+N liečivá rastlina
+V osadiť rastlinami
+N strom
+N ovocný strom
+N jabloň
+N čerešňa (strom)
+N ihličnatý strom
+N listnatý strom
+N koruna stromu
+N peň
+N kvetina
+N kytica
+N slnečnica
+N sedmokráska
+N nechtík
+N masliačik
+N tráva
+V pásť sa
+N steblo trávy
+N ker
+N krovie
+N bylina
+N burina
+N mach
+N papraď
+N úponok
+V ovíjať sa
+N vinič
+N trstina
+N kaktus
+N bambus
+N brečtan
+N ďatelina
+N žihľava
+N riasa
+N morská riasa
+N les
+N dažďový prales
+N prales
+N lesík
+N lesný požiar
+N háj
+N džungľa
+N lúka
+N kvetnatá lúka
+N vegetácia
+N živý plot
+N huba
+N hríb
+N muchotrávka červená
+N plesňová huba
+N pleseň
+V plesnivieť
+N bedľa
+N hliva
+N kuriatko jedlé -- jedlá huba, líška
+N plávka
+
+# plant-parts
+N koreň
+V vykoreniť
+N stonka
+N stopka
+N kmeň
+V pochádzať
+N konár
+N vetva
+N list (rastliny)
+N lupienok
+N ďatelinový list
+V listovať
+N lístie
+N kôra
+N puk
+N kvet
+V kvitnúť
+V rozkvitnúť
+V odkvitnúť
+N obdobie kvitnutia
+N semeno
+N tŕň
+AN tŕnitý
+N hloh
+N šťava
+N ovocný džús
+N peľ
+N nektár
+V vyrážať
+N výhonok
+V vädnúť
+V zvädnúť
+N klíčok
+V klíčiť
+N struk
+N živica
+N dužina
+N cibuľa
+N jarná cibuľka
+N hľuza
+N šiška
+N bodliak
+N imelo
+N plod
+AN ovocný
+N záhon
+N semenník (rastlina)
+AN zvädnutý
+V pučať
+N ihličie
+N lyko
+N okolík
+N klas
+N tyčinka
+N peľnica
+N čnelka
+N kvetné lôžko
+N okvetie
+N kališný lístok
+N nažka
+N šupka
+
+# tree-species
+N dub
+N žaluď
+N breza
+N javor
+N javor horský
+N vŕba
+N smútočná vŕba
+N jedľa
+N smrek
+N buk
+N jaseň
+N brest
+N topoľ
+N gaštan
+N céder
+N cyprus
+N lipa
+N palma
+N cezmína
+N osika
+N borievka
+N ginkgo
+N smrekovec
+N sekvoja
+N tuja
+N tis
+N datľovník
+N ľaliovník
+N platan
+N agát
+N štedrec
+N sofora
+N albízia
+N gledíčia
+N jarabina
+N mišpuľa
+N muchovník
+N hrab
+N pagaštan
+N orech kráľovský
+N hikória
+N jelša
+N lieska
+N pajaseň
+N olivovník
+N vavrín
+
+# flower-species
+N ruža
+N pivonka
+N šípka
+N tulipán
+N ľalia
+N fialka
+N mak
+N orchidea
+N karafiát
+N narcis
+N púpava
+N levanduľa
+N orgován
+N jazmín
+N magnólia
+N hyacint
+N pelargónia
+N chryzantéma
+N prvosienka
+N snežienka
+N citrónovník -- strom citrón
+N mandľovník
+N praslička
+N lekno
+N konvalinka
+N šafrán
+N rododendron
+N azalka
+N nevädza
+N aksamietnica
+N astra
+N gerbera
+N zvonček kvetinový -- kvet Campanula, nie malý zvon
+N nezábudka
+
+# herbs-and-wild-plants
+N agáve
+N aloe
+N dracéna
+N lotos
+N repík
+N slez
+N opuncia
+N rumanček
+N podbeľ
+N lopúch
+N rasca
+N fenikel
+N aníz
+N badián
+N koriander
+N ligurček
+N bolehlav
+N bolševník
+N kostihoj
+N medovka
+N majorán
+N oregano
+N hluchavka
+N chmeľ
+N krušpán
+N vtáčí zob
+N baza
+N skorocel
+N hruškový strom -- strom, nie plod
+N slivkový strom -- strom, nie plod
+N marhuľový strom -- strom, nie plod

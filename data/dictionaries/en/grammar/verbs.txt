@@ -1,0 +1,11 @@
+# modal-verbs
+1 V can [kæn], could/- = môcť
+1 V must [mʌst], -/- = musieť
+1 V should [ʃʊd], -/- = mať (povinnosť)
+1 V may [meɪ], might/- = smieť
+1 V be allowed to [bi əˈlaʊd tuː], was allowed to/been allowed to = smieť
+1 V have to [ˈhæv tuː], had to/had to = musieť
+2 N skill [skɪl], skills = zručnosť
+
+# language-specific closed words (no Slovak word: a description)
+1 V could [kʊd], -/- = mohol by (možnosť)

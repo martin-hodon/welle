@@ -1,0 +1,360 @@
+# posture
+V stáť (v stoji)
+V vstať
+V zastaviť sa
+V stáť v rade
+V prestáť
+V byť isté
+V blížiť sa
+V vzďaľovať sa
+V stáť tam
+V vystáť
+V byť pripravený
+V sedieť
+V sadnúť si
+N sedadlo
+V ležať
+V byť k dispozícii
+V podľahnúť
+V ležať v minulosti
+V kľačať
+V pokľaknúť
+V opierať
+V oprieť sa dozadu
+N operadlo
+V uklonit sa
+V skrčiť sa
+V čupieť
+V vystrieť
+N trať (trasa)
+V rozprestierať sa
+V balansovať
+N rovnováha
+V vzpriamiť
+AN vzpriamený
+V rozvaliť sa
+PHR chodiť po špičkách
+V kľaknúť si
+N poklona
+AV postojačky
+AV posediačky
+AV poležiačky
+V zohnúť sa
+V pokloniť sa
+V vystierať sa
+AV obkročmo
+V ležať na bruchu
+PHR so sklonenou hlavou
+AN skrčený
+AN ležiaci
+
+# running-and-jumping
+V skákať
+N skok
+V vyskočiť
+V preskočiť
+V loviť
+N poľovačka
+V zahnať
+V poskakovať
+V šprintovať
+N šprint
+N šprintér
+V behať
+V cválať
+N cval
+V vtrhnúť
+N útočník (v športe)
+V dobyť útokom
+V klusať
+N klus
+V svišťať
+V uháňať -- rýchlo bežať
+V vrhnúť sa
+V prekoprcnúť sa
+
+# walking-and-stumbling
+V kráčať
+N krok
+V vykračovať
+V prekročiť
+V putovať
+N túra
+N pešký turista
+V odsťahovať sa
+V prisťahovať sa
+V ujsť
+V krívať
+V potknúť sa
+V prechádzať sa
+N prechádzka
+V korzovať
+V potácať sa
+V ustúpiť
+V uhnúť
+V odchýliť sa
+N odchýlka
+V unikať
+V brodiť sa
+V plížiť sa
+V votrieť sa
+V bežať
+V vypršať
+V zablúdiť
+V tápať
+V vbehnúť
+V knísať sa
+V cupkať
+V vrtieť sa
+V nasadnúť
+V vydrať sa
+V dupať
+N bežec
+
+# swim-climb-slide
+V liezť
+V plaziť sa
+V liezť po štyroch
+V plávať
+N plavec
+V potápať sa
+V vynoriť sa
+V ponoriť sa
+N potápač
+V ponoriť (sa)
+V lietať
+V odletieť
+V priletieť
+V preletieť
+N letec
+V kĺzať sa
+V pošmyknúť sa
+V zošmyknúť sa
+AN šmykľavý
+N šmykľavka
+V gúľať sa
+V zrolovať
+V váľať
+V robiť kotrmelce
+V vzlietnuť
+V vyletieť
+V obletieť
+V valiť sa
+
+# grab-lift-carry
+V držať
+V pridržať
+V zadržať
+N držanie tela
+AN trvanlivý
+V chytiť
+V chopiť
+V zasiahnuť
+N zásah
+V zobrať si
+V siahnuť (po)
+V podchytiť
+AN hmatateľný
+V niesť
+V zniesť
+V znášať
+N nosič
+AN prenosný
+V prispieť
+AN prenositeľný
+AN nosný
+V dvíhať
+V spúšťať
+V zodvihnúť
+V zdvihnúť
+V nadvihnúť
+V hodiť
+N hod
+V vyhodiť
+V vyčítať
+N výčitka
+V navrhnúť (projektovať)
+V chytať
+V zachytiť
+V chytiť späť
+N úlovok
+AN zajatý
+V odsunúť
+V ťahať
+V nasťahovať sa
+V uprednostniť
+V stiahnuť sa
+V odpočítať
+V odňať
+V podrobiť sa
+V prizvať
+V zahrnúť
+V dotiahnuť do konca
+V natiahnuť
+V potiahnuť
+V ísť ďalej
+V vliecť
+V odvliecť
+V ukázať
+V nahlásiť
+N inzerát
+N ručička
+V poukázať
+V visieť
+V zavesiť
+V zvesiť
+V zakryť
+N natiahnutie (svalu)
+V namáhavo zdvihnúť
+V chňapnúť
+V začuť
+N momentka
+V hltať
+N informačná tabuľa
+V nosiť
+V priklopiť
+V preklopiť
+V vtlačiť
+V zadrapiť
+V hmatať
+V vykĺznuť
+V naniesť -- nanášať, položiť na povrch
+
+# hit-push
+V zhodiť
+V tlieskať
+V biť
+N úder
+V udrieť
+V zabiť úderom
+N bitka (výtržnosť)
+AN neporaziteľný
+V kopnúť
+N kop
+V nastúpiť (do radu)
+V odstúpiť
+N odstúpenie
+V zastupovať
+N zástupca
+V stlačiť
+N dojem
+V zapôsobiť
+AN pôsobivý : adverb pôsobivo
+V klopať
+V zaklopať
+V štipnúť
+N políček
+V dať políčok
+V šťuchnúť
+V postrčiť
+V biť sa
+V zbiť
+V šľahať
+V zatĺkať
+V šliapnúť
+V zažmúriť
+N výprask -- bitka ako trest
+V búchať
+V napriahnuť sa
+N postrčenie
+V rozšliapnuť
+V tresnúť
+N cvrnknutie
+
+# rub-scratch-dig
+V rozdrviť
+V trieť
+V votrieť
+V škrabať
+N škrabanec
+V poškriabať
+V kopať
+V vykopať
+V zakopať
+V hladiť
+V hladkať
+N zápalka
+N škrtnutie
+V prečiarknuť
+V šklbať
+V vyžmýkať
+V poklepať
+V potrieť
+V poutierať
+V krájať
+N rez
+N ostrie
+V odrezať
+V vystrihnúť
+V bodať
+V tetovať
+V leštiť
+V mazať
+V natrieť
+V napichnúť
+V prepichnúť
+V hrabať
+V špárať
+
+# tie-tear-break
+V vybiť
+V vytiecť
+V trhať
+V roztrhnúť
+V rozovrieť
+V strhnúť so sebou
+V ovinúť
+V odvinúť
+V navinúť
+V zapliesť
+V viazať
+V priviazať
+V zviazať dokopy
+N pripútanosť
+V zapojiť
+V zovrieť
+AN zovretý
+V zhluknúť sa
+V vytrhať
+V rozbiť
+V zaseknúť
+V pripnúť
+V obnažiť
+V zaplietť sa
+V lipnúť
+V držať spolu
+V hodiť sa k sebe
+V vyvinúť sa
+V vrtieť
+V zapchať ústa
+V vyhrnúť
+
+# gestures-shaking
+V triasť
+V otriasť
+N otras
+V mávať (rukou)
+V pokynúť k sebe
+V zamávať
+V odmávnuť
+V kmitať
+N elán
+N kmitanie
+V otáčať
+V skrútiť
+V pootočiť
+V prekrúcať
+V prikývnuť
+V trhnúť sa
+PHR pokrčiť plecami
+V striasť sa
+N pokrčenie plecami
+V žmurkať
+V potľapkať
+V ťukať
+N tip
+V ťuknúť
+V lúskať
+V trasť
+V mľasknúť jazykom
+V vyplaziť

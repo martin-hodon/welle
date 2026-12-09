@@ -1,0 +1,5624 @@
+name,country,lat,lon
+Jakarta,ID,-6.175,106.827
+Dhaka,BD,23.764,90.389
+Tokyo,JP,35.677,139.764
+Manila,PH,14.59,120.98
+Shanghai,CN,31.232,121.469
+Ho Chi Minh City,VN,10.774,106.717
+São Paulo,BR,-23.551,-46.633
+Beijing,CN,39.906,116.391
+Chongqing,CN,29.566,106.548
+Seoul,KR,37.567,126.978
+Mexico City,MX,19.433,-99.133
+Cairo,EG,30.044,31.236
+Karachi,PK,24.855,67.021
+Hanoi,VN,21.028,105.854
+Guangzhou,CN,23.129,113.259
+New York,US,40.713,-74.006
+Mumbai,IN,19.055,72.869
+Los Angeles,US,34.052,-118.243
+Shenzhen,CN,22.545,114.055
+Kinshasa,CD,-4.322,15.312
+Delhi,IN,28.666,77.217
+Lagos,NG,6.455,3.394
+Moscow,RU,55.751,37.617
+Bangkok,TH,13.752,100.494
+Chengdu,CN,30.66,104.063
+Buenos Aires,AR,-34.61,-58.389
+Tianjin,CN,39.084,117.196
+Kolkata,IN,22.573,88.364
+Istanbul,TR,41.006,28.976
+Tehran,IR,35.689,51.39
+Rio de Janeiro,BR,-22.911,-43.209
+Wuhan,CN,30.579,114.292
+Xi'an,CN,34.261,108.942
+Lima,PE,-12.046,-77.031
+Luanda,AO,-8.827,13.244
+Paris,FR,48.853,2.348
+Bengaluru,IN,12.977,77.59
+Lahore,PK,31.566,74.314
+London,GB,51.507,-0.128
+Hangzhou,CN,30.249,120.205
+Ahmedabad,IN,23.022,72.58
+Surabaya,ID,-7.246,112.738
+Osaka,JP,34.694,135.501
+Foshan,CN,23.024,113.116
+Nagoya,JP,35.185,136.9
+Nanjing,CN,32.044,118.779
+Johannesburg,ZA,-26.205,28.05
+Bandung,ID,-6.922,107.607
+Bogota,CO,4.653,-74.084
+Chennai,IN,13.084,80.27
+Chicago,US,41.876,-87.624
+New Taipei,TW,25.012,121.466
+Jinan,CN,36.652,117.114
+Dongguan,CN,23.018,113.745
+Abidjan,CI,5.32,-4.016
+Kuala Lumpur,MY,3.152,101.694
+Shenyang,CN,41.803,123.428
+Baghdad,IQ,33.306,44.387
+Riyadh,SA,24.639,46.716
+Hyderabad,IN,17.361,78.474
+Ningbo,CN,29.872,121.55
+Hong Kong,HK,22.282,114.158
+Khartoum,SD,15.564,32.535
+Qingdao,CN,36.066,120.378
+Harbin,CN,45.759,126.628
+Santiago,CL,-33.438,-70.651
+Surat,IN,21.209,72.832
+Semarang,ID,-6.99,110.423
+Zhengzhou,CN,34.747,113.619
+Suzhou,CN,31.311,120.621
+Wuxi,CN,31.578,120.295
+Kampala,UG,0.318,32.581
+Milan,IT,45.464,9.19
+Saint Petersburg,RU,59.939,30.316
+Madrid,ES,40.417,-3.704
+Belo Horizonte,BR,-19.923,-43.945
+Nanning,CN,22.816,108.318
+Changsha,CN,28.2,112.972
+Kunming,CN,25.04,102.717
+Prayagraj,IN,25.438,81.834
+Nairobi,KE,-1.289,36.817
+Singapore,SG,1.29,103.852
+Houston,US,29.759,-95.368
+Shijiazhuang,CN,38.043,114.509
+Changchun,CN,43.884,125.318
+Dalian,CN,38.913,121.61
+Addis Ababa,ET,9.036,38.752
+Onitsha,NG,6.146,6.802
+Philadelphia,US,39.953,-75.164
+Toronto,CA,43.653,-79.384
+Shantou,CN,23.356,116.678
+Alexandria,EG,31.199,29.895
+Dar es Salaam,TZ,-6.816,39.28
+Ankara,TR,39.921,32.854
+Kabul,AF,34.527,69.185
+Chattogram,BD,22.334,91.834
+Monterrey,MX,25.68,-100.315
+Caracas,VE,10.506,-66.915
+Xiamen,CN,24.48,118.085
+Kanpur,IN,26.461,80.322
+Yangon,MM,16.797,96.161
+Hefei,CN,31.867,117.281
+Tangshan,CN,39.63,118.174
+Dallas,US,32.776,-96.797
+Medan,ID,3.589,98.674
+Dubai,AE,25.265,55.292
+Pune,IN,18.521,73.855
+Dong Nai City,VN,10.918,106.848
+Sydney,AU,-33.87,151.208
+Berlin,DE,52.517,13.395
+Guadalajara,MX,20.672,-103.338
+Haiphong,VN,20.883,106.679
+Melbourne,AU,-37.814,144.963
+Lucknow,IN,26.838,80.935
+San Francisco,US,37.788,-122.408
+Guiyang,CN,26.588,106.709
+Changzhou,CN,31.812,119.969
+Taiyuan,CN,37.87,112.544
+Zhongshan,CN,22.52,113.387
+Recife,BR,-8.058,-34.885
+Porto Alegre,BR,-30.032,-51.23
+Bamako,ML,12.649,-8.0
+Kano,NG,11.994,8.522
+Barcelona,ES,41.383,2.177
+Cần Thơ,VN,10.036,105.787
+Fuzhou,CN,26.077,119.292
+Santo Domingo,DO,18.471,-69.892
+Douala,CM,4.043,9.706
+Ürümqi,CN,43.824,87.614
+Amman,JO,31.952,35.924
+Casablanca,MA,33.595,-7.62
+Dakar,SN,14.693,-17.448
+Busan,KR,35.18,129.075
+Phoenix,US,33.448,-112.074
+Fortaleza,BR,-3.73,-38.522
+Nanchang,CN,28.688,115.854
+Ibadan,NG,7.378,3.897
+Pyongyang,KP,39.02,125.753
+Nantong,CN,31.983,120.89
+Yokohama,JP,35.45,139.634
+Abuja,NG,9.064,7.489
+Cape Town,ZA,-33.929,18.417
+Taichung,TW,24.163,120.648
+Detroit,US,42.332,-83.047
+Baku,AZ,40.376,49.833
+Curitiba,BR,-25.43,-49.271
+Xuzhou,CN,34.267,117.181
+Wenzhou,CN,27.996,120.695
+Bac Ninh City,VN,21.288,106.205
+Brasília,BR,-15.794,-47.883
+Salvador,BR,-12.982,-38.481
+Phnom Penh,KH,11.568,104.922
+Lanzhou,CN,36.053,103.839
+Huizhou,CN,23.113,114.413
+Linyi,CN,35.103,118.351
+Medellín,CO,6.244,-75.574
+Guayaquil,EC,-2.19,-79.887
+Kumasi,GH,6.699,-1.623
+Vadodara,IN,22.297,73.194
+Daegu,KR,35.871,128.602
+Kyiv,UA,50.45,30.524
+Algiers,DZ,36.773,3.059
+Zibo,CN,36.813,118.049
+Lisbon,PT,38.708,-9.137
+Jeddah,SA,21.55,39.174
+Durban,ZA,-29.862,31.01
+İzmir,TR,38.419,27.128
+Cologne,DE,50.938,6.96
+Indore,IN,22.72,75.868
+Mashhad,IR,36.297,59.606
+Puebla,MX,19.044,-98.198
+Handan,CN,36.611,114.486
+Luoyang,CN,34.62,112.448
+Guatemala City,GT,14.642,-90.513
+Faisalabad,PK,31.422,73.092
+Seattle,US,47.604,-122.33
+Ouagadougou,BF,12.368,-1.527
+Maroua,CM,10.603,14.328
+Baoding,CN,38.858,115.491
+Taizhou,CN,32.458,119.918
+Athens,GR,37.976,23.735
+Budapest,HU,47.498,19.04
+Jaipur,IN,26.915,75.819
+Varanasi,IN,25.336,83.008
+Malang,ID,-7.977,112.634
+Dushanbe,TJ,38.577,68.785
+San Diego,US,32.716,-117.164
+Da Nang,VN,16.069,108.224
+Shaoxing,CN,29.999,120.577
+Kuwait City,KW,29.38,47.973
+Incheon,KR,37.456,126.705
+Tashkent,UZ,41.312,69.279
+Valencia,VE,10.17,-68.0
+Sana'a,YE,15.354,44.206
+Goiânia,BR,-16.681,-49.253
+Haikou,CN,20.046,110.196
+Cali,CO,3.452,-76.533
+Mbuji-Mayi,CD,-6.126,23.6
+Quito,EC,-0.22,-78.512
+Port-au-Prince,HT,18.547,-72.34
+Manaus,BR,-3.132,-59.983
+Huai'an,CN,33.598,119.02
+Stuttgart,DE,48.778,9.18
+Bremen,DE,53.076,8.807
+Makassar,ID,-5.134,119.412
+George Town,MY,5.414,100.329
+Brazzaville,CG,-4.269,15.271
+Damascus,SY,33.513,36.31
+Kaohsiung,TW,22.62,120.312
+Zhangjiakou,CN,40.817,114.878
+Hohhot,CN,40.818,111.66
+Yantai,CN,37.462,121.443
+Giza,EG,29.987,31.212
+Palembang,ID,-2.989,104.757
+Rome,IT,41.893,12.483
+Taipei,TW,25.038,121.564
+Denver,US,39.739,-104.985
+Vancouver,CA,49.261,-123.114
+Yichang,CN,30.694,111.28
+Ganzhou,CN,25.833,114.929
+Lubumbashi,CD,-11.664,27.483
+Munich,DE,48.137,11.575
+Sapporo,JP,43.062,141.354
+Fukuoka,JP,33.59,130.402
+Mogadishu,SO,2.035,45.342
+São José dos Campos,BR,-23.187,-45.885
+Maoming,CN,21.666,110.921
+Liuzhou,CN,24.328,109.424
+Weifang,CN,36.707,119.156
+Havana,CU,23.135,-82.359
+Hamburg,DE,53.55,10.001
+Accra,GH,5.557,-0.201
+Visakhapatnam,IN,17.694,83.292
+Nagpur,IN,21.15,79.082
+Asuncion,PY,-25.28,-57.634
+Yaoundé,CM,3.869,11.521
+Zhuhai,CN,22.274,113.572
+Zunyi,CN,27.69,106.915
+Yangzhou,CN,32.397,119.408
+Yancheng,CN,33.35,120.158
+Rajkot,IN,22.305,70.803
+Beirut,LB,33.896,35.478
+Mecca,SA,21.421,39.827
+Omdurman,SD,15.645,32.478
+Brisbane,AU,-27.469,153.024
+Santa Cruz de la Sierra,BO,-17.783,-63.182
+Putian,CN,25.456,119.003
+Xiangyang,CN,32.011,112.116
+Baotou,CN,40.617,109.945
+Zaozhuang,CN,34.811,117.318
+Prague,CZ,50.087,14.421
+Frankfurt,DE,50.111,8.682
+Almaty,KZ,43.236,76.946
+Antananarivo,MG,-18.91,47.526
+Bucharest,RO,44.436,26.103
+Colombo,LK,6.939,79.854
+Maracay,VE,10.238,-67.589
+Vienna,AT,48.208,16.373
+El Alto,BO,-16.505,-68.162
+Belém,BR,-1.451,-48.468
+Campinas,BR,-22.906,-47.06
+Wuhu,CN,31.354,118.428
+Lianyungang,CN,34.593,119.217
+Jiujiang,CN,29.665,115.947
+Mianyang,CN,31.46,104.716
+Yibin,CN,28.756,104.641
+Taizhou,CN,28.658,121.416
+Ludhiana,IN,30.909,75.852
+Isfahan,IR,32.671,51.665
+Monrovia,LR,6.32,-10.806
+Cebu City,PH,10.293,123.902
+Lomé,TG,6.13,1.216
+Bursa,TR,40.183,29.068
+Baltimore,US,39.291,-76.611
+Las Vegas,US,36.167,-115.148
+Lusaka,ZM,-15.416,28.282
+Harare,ZW,-17.832,31.046
+La Paz,BO,-16.496,-68.134
+Fuyang,CN,32.893,115.809
+Zhangzhou,CN,24.516,117.642
+Jiangmen,CN,22.582,113.076
+Nanyang,CN,33.001,112.529
+Shangrao,CN,28.458,117.938
+Kochi,IN,9.968,76.244
+Coimbatore,IN,11.002,76.963
+Banjarmasin,ID,-3.319,114.593
+Tripoli,LY,32.897,13.178
+León,MX,21.122,-101.683
+Rabat,MA,34.022,-6.841
+Rawalpindi,PK,33.592,73.054
+Zamboanga City,PH,6.905,122.076
+Aleppo,SY,36.199,37.164
+Taoyuan,TW,24.993,121.301
+Perth,AU,-31.956,115.861
+Minsk,BY,53.902,27.562
+Lu'an,CN,31.738,116.514
+Puning,CN,23.3,116.161
+Xining,CN,36.617,101.776
+Liaocheng,CN,36.444,115.964
+Datong,CN,40.092,113.295
+Goma,CD,-1.667,29.226
+Kananga,CD,-5.895,22.409
+Patna,IN,25.609,85.124
+Karaj,IR,35.822,50.99
+Astana,KZ,51.128,71.43
+Tijuana,MX,32.536,-117.037
+Gujranwala,PK,32.153,74.193
+Peshawar,PK,34.012,71.579
+Warsaw,PL,52.232,21.007
+Doha,QA,25.286,51.526
+Hargeisa,SO,9.562,44.062
+San Jose,US,37.336,-121.891
+San Antonio,US,29.425,-98.495
+Maracaibo,VE,10.65,-71.644
+Huambo,AO,-12.777,15.735
+Zhanjiang,CN,21.274,110.355
+Jieyang,CN,23.553,116.368
+Xingtai,CN,37.062,114.5
+Qinhuangdao,CN,39.937,119.594
+Jilin,CN,43.835,126.544
+Yinchuan,CN,38.487,106.227
+Baoji,CN,34.361,107.232
+Tai'an,CN,36.2,117.081
+Jining,CN,35.413,116.585
+Nanchong,CN,30.792,106.083
+Dazhou,CN,31.21,107.463
+Barranquilla,CO,10.994,-74.793
+Thiruvananthapuram,IN,8.488,76.948
+Bhopal,IN,23.258,77.402
+Kanyakumari,IN,8.079,77.55
+Port Harcourt,NG,4.768,7.019
+Multan,PK,30.198,71.472
+Tainan,TW,22.991,120.185
+Gaziantep,TR,37.063,37.379
+Sacramento,US,38.581,-121.494
+Orlando,US,28.542,-81.379
+Portland,US,45.52,-122.674
+Montreal,CA,45.503,-73.57
+Suzhou,CN,33.648,116.959
+Chaozhou,CN,23.657,116.62
+Daqing,CN,46.597,125.101
+Cixi,CN,30.173,121.262
+Agra,IN,27.175,78.01
+Meru,KE,0.05,37.65
+Maputo,MZ,-25.966,32.567
+Benin City,NG,6.333,5.622
+Davao City,PH,7.065,125.608
+Pretoria,ZA,-25.746,28.188
+Adana,TR,36.986,35.325
+Austin,US,30.271,-97.744
+Montevideo,UY,-34.906,-56.191
+Cordoba,AR,-31.417,-64.183
+Bamenda,CM,5.961,10.152
+Garoua,CM,9.307,13.393
+N'Djamena,TD,12.119,15.05
+Quanzhou,CN,24.876,118.672
+Longyan,CN,25.077,117.012
+Qingyuan,CN,23.683,113.051
+Guilin,CN,25.278,110.291
+Guigang,CN,23.114,109.595
+Kaifeng,CN,34.799,114.305
+Kunshan,CN,31.387,120.976
+Weihai,CN,37.512,122.115
+Changzhi,CN,36.183,113.099
+Lyon,FR,45.758,4.832
+Conakry,GN,9.517,-13.7
+Raipur,IN,21.238,81.634
+Jodhpur,IN,26.297,73.035
+Madurai,IN,9.926,78.114
+Ghaziabad,IN,28.671,77.412
+Ulaanbaatar,MN,47.918,106.918
+Muscat,OM,23.612,58.594
+Hyderabad,PK,25.387,68.371
+Cagayan de Oro,PH,8.476,124.642
+Kigali,RW,-1.953,30.114
+Kharkiv,UA,49.992,36.231
+Indianapolis,US,39.768,-86.158
+Kansas City,US,39.1,-94.578
+Cleveland,US,41.5,-81.694
+Cincinnati,US,39.101,-84.513
+Pittsburgh,US,40.441,-80.003
+Rosario,AR,-32.959,-60.662
+Mendoza,AR,-32.889,-68.845
+Huainan,CN,32.587,117.013
+Sanming,CN,26.267,117.634
+Zhaoqing,CN,23.05,112.46
+Zhoukou,CN,33.631,114.642
+Zhuzhou,CN,27.831,113.128
+Suqian,CN,33.964,118.27
+Xianyang,CN,34.332,108.713
+Heze,CN,35.248,115.446
+Tengzhou,CN,35.084,117.155
+Luzhou,CN,28.874,105.439
+Qujing,CN,25.494,103.794
+Huzhou,CN,30.894,120.085
+Marseille,FR,43.296,5.378
+Siliguri,IN,26.716,88.431
+Bandar Lampung,ID,-5.429,105.263
+Shiraz,IR,29.606,52.538
+Tabriz,IR,38.074,46.298
+Novosibirsk,RU,55.029,82.923
+Valencia,ES,39.47,-0.376
+Stockholm,SE,59.325,18.071
+Donetsk,UA,48.016,37.801
+Abu Dhabi,AE,24.454,54.377
+Birmingham,GB,52.48,-1.903
+Columbus,US,39.962,-83.001
+São Luís,BR,-2.53,-44.296
+Natal,BR,-5.805,-35.208
+Sofia,BG,42.698,23.322
+Bozhou,CN,33.849,115.773
+Shangqiu,CN,34.417,115.651
+Xinyang,CN,32.146,114.085
+Changde,CN,29.035,111.693
+Chifeng,CN,42.281,118.943
+Fuzhou,CN,27.951,116.353
+Anshan,CN,41.108,122.99
+Suining,CN,30.536,105.589
+Jiaxing,CN,30.747,120.751
+Jinhua,CN,29.108,119.649
+Ranchi,IN,23.37,85.325
+Nashik,IN,20.011,73.79
+Mosul,IQ,36.342,43.129
+Dublin,IE,53.349,-6.261
+Kawasaki,JP,35.531,139.704
+Kobe,JP,34.693,135.194
+Kyoto,JP,35.012,135.768
+Benghazi,LY,32.12,20.081
+Ciudad Juárez,MX,31.739,-106.483
+Auckland,NZ,-36.852,174.763
+Niamey,NE,13.525,2.11
+Panama City,PA,8.971,-79.534
+Angeles,PH,15.135,120.591
+Krakow,PL,50.062,19.937
+Yekaterinburg,RU,56.838,60.601
+Dammam,SA,26.437,50.104
+Medina,SA,24.471,39.611
+Freetown,SL,8.479,-13.268
+Gwangju,KR,35.159,126.852
+Antalya,TR,36.887,30.703
+Virginia Beach,US,36.85,-75.976
+Yerevan,AM,40.178,44.513
+Qinzhou,CN,21.965,108.621
+Baise,CN,23.905,106.615
+Liupanshui,CN,26.596,104.828
+Qiqihar,CN,47.339,123.95
+Shiyan,CN,32.631,110.793
+Tongliao,CN,43.615,122.26
+Dongying,CN,37.433,118.669
+Rizhao,CN,35.418,119.521
+Kisangani,CD,0.518,25.206
+Copenhagen,DK,55.687,12.57
+San Salvador,SV,13.698,-89.191
+Helsinki,FI,60.167,24.944
+Nuremberg,DE,49.454,11.077
+Pati,ID,-6.753,111.04
+Tel Aviv,IL,32.085,34.782
+Hiroshima,JP,34.392,132.452
+Mombasa,KE,-4.051,39.667
+Nouakchott,MR,18.079,-15.978
+Amsterdam,NL,52.373,4.892
+Bacolod,PH,10.676,122.951
+Porto,PT,41.15,-8.61
+Khamis Mushayt,SA,18.3,42.733
+Daejeon,KR,36.35,127.385
+Konya,TR,37.873,32.492
+Odesa,UA,46.484,30.732
+Sharjah,AE,25.346,55.421
+Charlotte,US,35.227,-80.843
+Quang Ninh,VN,20.956,107.076
+João Pessoa,BR,-7.122,-34.882
+Buea,CM,4.157,9.232
+Calgary,CA,51.046,-114.058
+Bengbu,CN,32.918,117.383
+Yangjiang,CN,21.86,111.978
+Huazhou,CN,21.667,110.635
+Bijie,CN,27.286,105.287
+Luohe,CN,33.571,114.029
+Xuchang,CN,34.039,113.846
+Yongcheng,CN,33.931,116.444
+Yueyang,CN,29.359,113.123
+Ningxiang,CN,28.279,112.547
+Yixing,CN,31.35,119.817
+Zhenjiang,CN,32.189,119.42
+Fushun,CN,41.869,123.924
+Yulin,CN,38.285,109.729
+Xintai,CN,35.909,117.762
+Zigong,CN,29.342,104.776
+Santiago de los Caballeros,DO,19.451,-70.695
+Asmara,ER,15.339,38.933
+Tbilisi,GE,41.693,44.801
+Dusseldorf,DE,51.225,6.776
+Kurukshetra,IN,29.969,76.848
+Srinagar,IN,34.075,74.82
+Dhanbad,IN,23.795,86.431
+Jabalpur,IN,23.17,79.932
+Bhubaneshwar,IN,20.26,85.839
+Meerut,IN,28.996,77.706
+Tasikmalaya,ID,-7.326,108.22
+Denpasar,ID,-8.665,115.218
+Pekanbaru,ID,0.526,101.452
+Batam,ID,1.103,104.038
+Qom,IR,34.642,50.88
+Basra,IQ,30.495,47.809
+Jerusalem,IL,31.779,35.226
+Bishkek,KG,42.876,74.604
+Torreón,MX,25.543,-103.411
+Mandalay,MM,21.96,96.095
+Bannu,PK,32.986,70.604
+Kazan,RU,55.795,49.112
+Belgrade,RS,44.818,20.457
+Milwaukee,US,43.039,-87.909
+Samarkand,UZ,39.655,66.976
+Adelaide,AU,-34.928,138.6
+Brussels,BE,50.847,4.352
+Antwerp,BE,51.221,4.4
+Edmonton,CA,53.546,-113.491
+Tianshui,CN,34.58,105.706
+Yulin,CN,22.635,110.153
+Anshun,CN,26.255,105.944
+Xiong'an,CN,39.048,115.908
+Anyang,CN,36.098,114.387
+Xinxiang,CN,35.302,113.92
+Changshu,CN,31.657,120.748
+Panjin,CN,41.117,122.066
+Yingkou,CN,40.675,122.236
+Weinan,CN,34.517,109.464
+Binzhou,CN,37.382,117.965
+Shouguang,CN,36.876,118.732
+Jinzhong,CN,37.687,112.738
+Leshan,CN,29.585,103.748
+Meishan,CN,30.079,103.846
+Neijiang,CN,29.583,105.054
+Yiwu,CN,29.309,120.07
+Tegucigalpa,HN,14.106,-87.205
+Vijayawada,IN,16.512,80.616
+Aurangabad,IN,19.877,75.339
+Serang,ID,-6.117,106.152
+Qazvin,IR,36.269,50.006
+Ahwaz,IR,31.323,48.679
+Kirkuk,IQ,35.472,44.395
+Kingston,JM,17.971,-76.793
+Saitama,JP,35.862,139.646
+Shymkent,KZ,42.315,69.588
+Aguascalientes City,MX,21.88,-102.297
+San Luis Potosí City,MX,22.152,-100.976
+Mérida,MX,20.967,-89.624
+Fez,MA,34.035,-5.016
+Nay Pyi Taw,MM,19.775,96.103
+Maiduguri,NG,11.84,13.154
+Callao,PE,-12.052,-77.139
+Krasnoyarsk,RU,56.009,92.873
+Nizhny Novgorod,RU,56.326,44.005
+Chelyabinsk,RU,55.16,61.403
+Ufa,RU,54.726,55.947
+Krasnodar,RU,45.035,38.977
+Samara,RU,53.196,50.101
+Gqeberha,ZA,-33.962,25.619
+Suwon,KR,37.263,127.029
+Ulsan,KR,35.539,129.312
+Bahri,SD,15.648,32.535
+Kayseri,TR,38.722,35.487
+Diyarbakır,TR,37.916,40.236
+Kryvyi Rih,UA,47.91,33.392
+Jacksonville,US,30.326,-81.658
+Nashville,US,36.162,-86.774
+Salt Lake City,US,40.76,-111.887
+Barquisimeto,VE,10.077,-69.322
+Teresina,BR,-5.087,-42.805
+Cuiabá,BR,-15.599,-56.099
+Bujumbura,BI,-3.364,29.368
+Gatineau,CA,45.428,-75.711
+Ottawa,CA,45.421,-75.69
+Hezhou,CN,24.407,111.562
+Langfang,CN,39.53,116.693
+Yuzhou,CN,34.16,113.467
+Ezhou,CN,30.393,114.89
+Jingzhou,CN,30.338,112.234
+Yongzhou,CN,26.424,111.608
+Hengyang,CN,26.897,112.567
+Yiyang,CN,28.556,112.35
+Yichun,CN,27.817,114.411
+Jinzhou,CN,41.109,121.119
+Hanzhong,CN,33.069,107.019
+Yuncheng,CN,35.576,115.933
+Lanling,CN,34.859,118.065
+Dezhou,CN,37.436,116.353
+Zhucheng,CN,35.996,119.404
+Bazhong,CN,31.869,106.742
+Haining,CN,30.514,120.676
+Bukavu,CD,-2.506,28.859
+Toulouse,FR,43.604,1.444
+Lille,FR,50.637,3.064
+Hanover,DE,52.374,9.739
+Mysuru,IN,12.305,76.655
+Amritsar,IN,31.636,74.879
+Utsunomiya,JP,36.555,139.883
+Sendai,JP,38.268,140.869
+Niigata,JP,37.916,139.037
+Morelia,MX,19.703,-101.192
+Kathmandu,NP,27.708,85.321
+Managua,NI,12.155,-86.274
+Abeokuta,NG,7.161,3.348
+Oslo,NO,59.913,10.739
+Trujillo,PE,-8.112,-79.029
+Łódź,PL,51.769,19.457
+Rostov-on-Don,RU,47.222,39.72
+Omsk,RU,54.991,73.372
+Bosaso,SO,11.278,49.18
+Changwon,KR,35.228,128.682
+Seville,ES,37.389,-5.995
+Nyala,SD,12.051,24.88
+Mwanza,TZ,-2.52,32.901
+Tunis,TN,36.8,10.186
+Mersin,TR,36.798,34.63
+Dnipro,UA,48.468,35.042
+Raleigh,US,35.78,-78.639
+Memphis,US,35.146,-90.052
+Richmond,US,37.539,-77.434
+Khulna,BD,22.817,89.564
+Huaibei,CN,33.957,116.793
+Shaoguan,CN,24.814,113.592
+Xingyi,CN,25.095,104.893
+Sanya,CN,18.253,109.503
+Jiaozuo,CN,35.216,113.236
+Gushi,CN,32.171,115.649
+Pingdingshan,CN,33.739,113.29
+Zhumadian,CN,33.012,114.016
+Chenzhou,CN,25.773,113.009
+Deyang,CN,31.124,104.39
+Cartagena,CO,10.427,-75.544
+Tshikapa,CD,-6.423,20.789
+Bordeaux,FR,44.841,-0.58
+Leipzig,DE,51.341,12.375
+Guwahati,IN,26.181,91.754
+Chandigarh,IN,30.733,76.78
+Kota,IN,25.174,75.857
+Tiruchirappalli,IN,10.807,78.688
+Warangal,IN,17.982,79.597
+Samarinda,ID,-0.502,117.139
+Padang,ID,-0.925,100.363
+Erbil,IQ,36.191,44.009
+Vientiane,LA,17.964,102.613
+Tripoli,LB,34.437,35.835
+Cancún,MX,21.153,-86.843
+Saltillo,MX,25.423,-100.993
+Marrakesh,MA,31.626,-7.989
+Salé,MA,34.045,-6.814
+Ogbomosho,NG,8.133,4.25
+Aba,NG,5.113,7.365
+Islamabad,PK,33.694,73.065
+Quetta,PK,30.196,67.017
+Arequipa,PE,-16.399,-71.537
+Poznan,PL,52.408,16.934
+Pointe-Noire,CG,-4.798,11.85
+Voronezh,RU,51.661,39.201
+Perm,RU,58.011,56.232
+Volgograd,RU,48.708,44.515
+Şanlıurfa,TR,37.16,38.792
+Ashgabat,TM,37.94,58.382
+Manchester,GB,53.479,-2.245
+Louisville,US,38.254,-85.759
+Fort Worth,US,32.753,-97.333
+Norfolk,US,36.849,-76.29
+Namangan,UZ,41.0,71.673
+Barcelona,VE,10.133,-64.682
+Solwezi,ZM,-12.182,26.399
+Meizhou,CN,24.292,116.117
+Beihai,CN,21.485,109.117
+Xiaogan,CN,30.919,113.952
+Jiaozhou,CN,36.264,120.028
+Nice,FR,43.701,7.268
+Kolhapur,IN,16.703,74.241
+Bareilly,IN,28.355,79.418
+Blantyre,MW,-15.786,35.004
+Lilongwe,MW,-13.988,33.768
+Chihuahua City,MX,28.637,-106.077
+Chișinău,MD,47.025,28.832
+Guang'an,CN,30.459,106.629
+Ostrava,CZ,49.835,18.293
+Nampo,KP,38.737,125.412
+Oklahoma City,US,35.473,-97.517
+Ma'anshan,CN,31.687,118.505
+Naples,IT,40.836,14.249
+Chiba,JP,35.607,140.106
+Maceió,BR,-9.648,-35.734
+Puyang,CN,35.763,115.023
+Linfen,CN,36.083,111.508
+Xichang,CN,27.899,102.263
+Morigaon,IN,26.252,92.342
+Sfax,TN,34.739,10.76
+New Orleans,US,29.957,-90.063
+Valparaíso,CL,-33.046,-71.62
+Viña del Mar,CL,-33.024,-71.552
+Qingyang,CN,35.711,107.638
+Tamale,GH,9.405,-0.842
+Solapur,IN,17.67,75.901
+Kermanshah,IR,34.324,47.074
+Tangier,MA,35.77,-5.803
+Buffalo,US,42.886,-78.878
+Huludao,CN,40.709,120.832
+Kitakyushu,JP,33.883,130.875
+Laibin,CN,23.753,109.217
+Mudanjiang,CN,44.579,129.611
+Xinyu,CN,27.821,114.912
+Yuncheng,CN,35.028,111.002
+Tampico,MX,22.216,-97.858
+Rotterdam,NL,51.924,4.478
+Oran,DZ,35.704,-0.65
+Hechi,CN,24.488,108.633
+Chengde,CN,40.951,117.957
+Salem,IN,11.655,78.158
+Gdansk,PL,54.348,18.654
+Pietermaritzburg,ZA,-29.6,30.379
+Southampton,GB,50.903,-1.404
+Hengshui,CN,37.736,115.668
+Zhaotong,CN,27.339,103.717
+Culiacán,MX,24.798,-107.393
+La Plata,AR,-34.921,-57.954
+Campo Grande,BR,-20.464,-54.616
+Ngaoundéré,CM,7.321,13.588
+Baoshan,CN,25.115,99.159
+Quzhou,CN,28.974,118.854
+Libreville,GA,0.409,9.442
+Rewari,IN,28.196,76.617
+Jalandhar,IN,31.332,75.577
+Hermosillo,MX,29.095,-110.969
+Nnewi,NG,6.02,6.917
+Jos,NG,9.918,8.898
+Al Ahsa,SA,25.388,49.563
+Bangui,CF,4.364,18.584
+Wuwei,CN,37.928,102.635
+Ankang,CN,32.706,109.018
+Longgang,CN,27.582,120.549
+Bucaramanga,CO,7.127,-73.119
+Wrocław,PL,51.109,17.033
+Saratov,RU,51.53,46.035
+Liaoyang,CN,41.274,123.17
+Guangyuan,CN,32.433,105.856
+Zhoushan,CN,29.987,122.203
+Gurgaon,IN,28.465,77.03
+Tucson,US,32.223,-110.975
+Benxi,CN,41.292,123.759
+Ziyang,CN,30.124,104.648
+Aligarh,IN,27.882,78.069
+Tyumen,RU,57.154,65.542
+Barinas,VE,8.618,-70.227
+Wuzhou,CN,23.479,111.277
+Jiamusi,CN,46.804,130.375
+Pingxiang,CN,27.66,113.883
+Turin,IT,45.068,7.682
+Johor Bahru,MY,1.458,103.765
+Mexicali,MX,32.664,-115.495
+Acapulco de Juárez,MX,16.868,-99.894
+Ilorin,NG,8.496,4.548
+Honolulu,US,21.305,-157.856
+El Paso,US,31.76,-106.487
+Tongling,CN,30.947,117.805
+Anqiu,CN,36.479,119.213
+Yuxi,CN,24.351,102.527
+Sakai,JP,34.574,135.483
+Reynosa,MX,26.093,-98.278
+Meknes,MA,33.898,-5.532
+Cheongju,KR,36.642,127.489
+Zaporizhzhia,UA,47.851,35.118
+Al-Najaf,IQ,32.001,44.33
+Sulaymaniyah,IQ,35.557,45.443
+Bouaké,CI,7.689,-5.028
+Villahermosa,MX,17.988,-92.937
+Xiangtan,CN,27.833,112.939
+Dandong,CN,40.124,124.382
+Laizhou,CN,37.177,119.937
+Eskisehir,TR,39.774,30.519
+Omaha,US,41.259,-95.938
+Ciudad Guayana,VE,8.322,-62.69
+Panzhihua,CN,26.586,101.718
+Shah Alam,MY,3.074,101.519
+Chiclayo,PE,-6.772,-79.839
+Lobito,AO,-12.351,13.546
+Nanping,CN,27.386,118.075
+Cangzhou,CN,38.304,116.851
+Shaoyang,CN,27.243,111.462
+Yan'an,CN,36.603,109.487
+Thessaloniki,GR,40.64,22.935
+Hamamatsu,JP,34.711,137.726
+Jingmen,CN,31.038,112.193
+Dresden,DE,51.049,13.738
+San Pedro Sula,HN,15.505,-88.025
+Zanjan,IR,36.67,48.48
+Santiago de Querétaro,MX,20.592,-100.392
+Sokoto,NG,13.061,5.237
+Lubango,AO,-14.92,13.49
+Cotonou,BJ,6.368,2.425
+Maringá,BR,-23.425,-51.938
+Chuzhou,CN,32.303,118.314
+Cúcuta,CO,7.897,-72.508
+Karbala,IQ,32.598,44.016
+Szczecin,PL,53.43,14.551
+Bilbao,ES,43.263,-2.935
+Xuancheng,CN,30.941,118.754
+Fuxin,CN,42.015,121.645
+Korla,CN,41.724,86.174
+Zagreb,HR,45.813,15.977
+Himeji,JP,34.815,134.685
+Vilnius,LT,54.687,25.283
+Zaria,NG,11.113,7.719
+Hamhung,KP,39.917,127.538
+Dodoma,TZ,-6.179,35.747
+Leeds,GB,53.797,-1.544
+Birmingham,US,33.521,-86.802
+Albuquerque,US,35.084,-106.651
+Winnipeg,CA,49.896,-97.138
+Ipoh,MY,4.599,101.09
+Kaduna,NG,10.518,7.436
+Bahawalpur,PK,29.395,71.664
+KuGompo City,ZA,-33.019,27.9
+Glasgow,GB,55.861,-4.25
+Xiantao,CN,30.364,113.449
+Loudi,CN,27.7,111.989
+Taif,SA,21.27,40.416
+Bloemfontein,ZA,-29.116,26.215
+Sousse,TN,35.829,10.641
+Fuqing,CN,25.724,119.38
+Pereira,CO,4.814,-75.695
+Kerman,IR,30.285,57.065
+Urmia,IR,37.548,45.067
+Kumamoto,JP,32.803,130.708
+Oyo,NG,7.841,3.932
+Malatya,TR,38.349,38.319
+Manama,BH,26.224,50.582
+Quebec,CA,46.814,-71.208
+Hamilton,CA,43.256,-79.873
+Anqing,CN,30.528,117.052
+Yangquan,CN,37.856,113.574
+Brno,CZ,49.192,16.611
+Sagamihara,JP,35.571,139.373
+Kota Kinabalu,MY,5.978,116.073
+Samsun,TR,41.295,36.332
+Sorocaba,BR,-23.5,-47.458
+Bobo-Dioulasso,BF,11.177,-4.296
+Concepción,CL,-36.827,-73.05
+Wuzhong,CN,37.997,106.194
+Shizuishan,CN,38.987,106.377
+Yihe New Area,CN,35.024,118.404
+Okayama,JP,34.655,133.919
+Enugu,NG,6.45,7.514
+Merca,SO,1.715,44.77
+Lviv,UA,49.842,24.032
+Fresno,US,36.739,-119.785
+Tulsa,US,36.156,-95.993
+Hodeidah,YE,14.798,42.954
+Uberlândia,BR,-18.919,-48.277
+Kaili,CN,26.571,107.977
+Huaihua,CN,27.571,109.997
+Rongcheng,CN,37.165,122.482
+Saharanpur,IN,29.964,77.543
+Dehradun,IN,30.326,78.044
+Shizuoka,JP,34.975,138.383
+Oaxaca City,MX,17.06,-96.725
+Latakia,SY,35.52,35.778
+Zanzibar City,TZ,-6.166,39.207
+Bouira,DZ,36.374,3.901
+Homel,BY,52.424,31.013
+Ribeirão Preto,BR,-21.178,-47.81
+Heyuan,CN,23.747,114.695
+Suihua,CN,46.651,126.963
+Suizhou,CN,31.691,113.377
+Huangshi,CN,30.202,115.033
+Mungeli,IN,22.066,81.687
+Balikpapan,ID,-1.24,116.859
+Nasiriyah,IQ,31.044,46.24
+Padawan,MY,1.428,110.326
+Kazaure,NG,12.654,8.415
+General Santos,PH,6.112,125.172
+Rochester,US,43.157,-77.615
+Ordos,CN,39.608,109.776
+Chaoyang,CN,41.575,120.439
+Sinnuris,EG,29.414,30.868
+Nantes,FR,47.219,-1.554
+Pontianak,ID,-0.023,109.345
+Beira,MZ,-19.834,34.836
+Denizli,TR,37.783,29.097
+Washington,US,38.895,-77.036
+Jixi,CN,45.293,130.962
+Dairut,EG,27.559,30.808
+Rasht,IR,37.27,49.589
+Seremban,MY,2.723,101.94
+Matola,MZ,-25.967,32.467
+Buraydah,SA,26.332,43.972
+Boston,US,42.359,-71.058
+Cochabamba,BO,-17.394,-66.157
+Hebi,CN,35.749,114.291
+Jamnagar,IN,22.473,70.055
+Gorakhpur,IN,26.76,83.367
+Amarah,IQ,31.85,47.15
+Chŏngjin,KP,41.783,129.821
+Zaragoza,ES,41.652,-0.881
+Gothenburg,SE,57.707,11.967
+Kahramanmaraş,TR,37.581,36.928
+Mar del Plata,AR,-37.998,-57.548
+Yutian,CN,39.9,117.732
+Xianning,CN,29.844,114.317
+Kashgar,CN,39.467,75.99
+Durango City,MX,24.022,-104.655
+Sialkot,PK,32.494,74.542
+Lublin,PL,51.251,22.57
+Tolyatti,RU,53.51,49.419
+Cheonan,KR,36.815,127.114
+Catia La Mar,VE,10.599,-67.015
+Abomey-Calavi,BJ,6.454,2.354
+Tallinn,EE,59.437,24.757
+Guntur,IN,16.292,80.454
+Amravati,IN,20.932,77.759
+Bikaner,IN,28.016,73.317
+Osh,KG,40.517,72.805
+Jeonju,KR,35.824,127.147
+Homs,SY,34.733,36.717
+Vinnytsia,UA,49.232,28.468
+Bulawayo,ZW,-20.156,28.589
+Ebolowa,CM,2.919,11.152
+Yunfu,CN,22.918,112.039
+Fangchenggang,CN,21.702,108.359
+Ji'an,CN,27.094,114.961
+Shuozhou,CN,39.331,112.426
+Jinghong,CN,22.015,100.798
+Kiel,DE,54.323,10.136
+Jambi,ID,-1.63,103.608
+Baguio,PH,16.412,120.593
+Las Palmas,ES,28.129,-15.435
+Ar-Raqqa,SY,35.95,39.009
+Salta,AR,-24.789,-65.41
+Cumilla,BD,23.461,91.181
+Siping,CN,43.167,124.365
+Tongchuan,CN,34.897,108.94
+Lhasa,CN,29.654,91.117
+Chuxiong,CN,25.036,101.545
+Bhilai,IN,21.212,81.373
+Jamshedpur,IN,22.802,86.203
+Palermo,IT,38.111,13.352
+Calabar,NG,4.98,8.337
+Polokwane,ZA,-23.906,29.461
+Al Ain,AE,24.225,55.745
+Baton Rouge,US,30.449,-91.187
+Uíge,AO,-7.612,15.056
+Joinville,BR,-26.304,-48.849
+Feira de Santana,BR,-12.258,-38.96
+Chizhou,CN,30.667,117.486
+Ningde,CN,26.67,119.543
+Qitaihe,CN,45.77,131.007
+Zhengzhou Airport Economy Zone,CN,34.563,113.85
+Sanmenxia,CN,34.768,111.191
+Songyuan,CN,45.139,124.817
+Ya'an,CN,30.013,103.04
+Wenshan,CN,23.384,104.231
+Villa Nueva,GT,14.531,-90.596
+Imphal,IN,24.799,93.936
+Riga,LV,56.949,24.105
+Macau,MO,22.19,113.538
+Barnaul,RU,53.348,83.779
+Makhachkala,RU,42.983,47.505
+Khabarovsk,RU,48.481,135.076
+Izhevsk,RU,56.853,53.21
+Tabuk,SA,28.401,36.567
+Arusha,TZ,-3.37,36.688
+Kandahar,AF,31.621,65.716
+Gold Coast,AU,-28.002,153.415
+Yingtan,CN,28.274,117.034
+Haidong,CN,36.473,102.409
+Wuppertal,DE,51.264,7.178
+Cuttack,IN,20.469,85.879
+Oujda,MA,34.678,-1.929
+Ulyanovsk,RU,54.315,48.403
+Irkutsk,RU,52.289,104.28
+Aracaju,BR,-10.916,-37.077
+Bafoussam,CM,5.476,10.422
+Tongren,CN,27.734,109.185
+Yichun,CN,47.725,128.834
+Djibouti,DJ,11.594,43.147
+Dortmund,DE,51.514,7.465
+Belagavi,IN,15.857,74.507
+Haifa,IL,32.819,34.998
+Misrata,LY,32.375,15.091
+Jaffna,LK,9.665,80.009
+Mengzi,CN,23.397,103.362
+San Juan de la Maguana,DO,18.807,-71.228
+Bielefeld,DE,52.019,8.531
+Bhavnagar,IN,21.772,72.142
+Arak,IR,34.086,49.689
+Zahedan,IR,29.491,60.864
+Genoa,IT,44.407,8.934
+Kagoshima,JP,31.597,130.557
+Vladivostok,RU,43.115,131.886
+Huế,VN,16.464,107.586
+Linhares,BR,-19.38,-40.061
+Zhangjiajie,CN,29.118,110.474
+Bayannaoer,CN,40.742,107.382
+Jingdezhen,CN,29.271,117.173
+Xinzhou,CN,38.439,112.718
+Manfalut,EG,27.311,30.972
+Adama,ET,8.541,39.271
+Iskandar Puteri,MY,1.452,103.614
+Tuxtla Gutiérrez,MX,16.754,-93.116
+Calamba,PH,14.206,121.156
+Van,TR,38.501,43.395
+Mazar-i-Sharif,AF,36.709,67.111
+Jincheng,CN,35.491,112.845
+Hami,CN,42.817,93.514
+Kabinda,CD,-6.137,24.486
+Essen,DE,51.458,7.016
+Aktobe,KZ,50.284,57.23
+Nakuru,KE,-0.28,36.071
+Seeb,OM,23.655,58.206
+Iloilo City,PH,10.693,122.573
+Yaroslavl,RU,57.626,39.893
+Bakersfield,US,35.374,-119.019
+Ciudad Bolivar,VE,8.103,-63.547
+Tirana,AL,41.328,19.818
+Londrina,BR,-23.311,-51.16
+Wuhai,CN,39.653,106.789
+Lishui,CN,28.47,119.918
+Asyut,EG,27.183,31.185
+Panchkula,IN,30.698,76.855
+Stavropol,RU,45.043,41.969
+San Miguel de Tucumán,AR,-26.83,-65.204
+Rajshahi,BD,24.372,88.592
+Cascavel,BR,-24.955,-53.456
+Longnan,CN,33.372,104.957
+Dongshan,CN,47.336,130.309
+Yanji,CN,42.905,129.504
+Dali,CN,25.597,100.247
+Valledupar,CO,10.465,-73.253
+Villavicencio,CO,4.135,-73.62
+Brunswick,DE,52.265,10.524
+Nellore,IN,14.449,79.987
+Palakunnu,IN,12.424,75.023
+Nanded,IN,19.169,77.311
+Ajmer,IN,26.469,74.639
+Jhansi,IN,25.45,78.58
+Kuantan,MY,3.797,103.322
+Sungai Petani,MY,5.644,100.487
+Uyo,NG,5.032,7.925
+Ciudad del Este,PY,-25.517,-54.617
+Naberezhnye Chelny,RU,55.742,52.399
+Rustenburg,ZA,-25.666,27.241
+Málaga City,ES,36.721,-4.422
+Palma de Mallorca,ES,39.57,2.65
+Port Sudan,SD,19.619,37.212
+Sheffield,GB,53.381,-1.47
+Juiz de Fora,BR,-21.761,-43.35
+Florianópolis,BR,-27.597,-48.55
+London,CA,42.984,-81.25
+Baiyin,CN,36.546,104.169
+Port Said,EG,31.263,32.306
+Kalaburagi,IN,17.331,76.833
+Tomsk,RU,56.489,84.952
+Kemerovo,RU,55.355,86.087
+Orenburg,RU,51.767,55.098
+Santa Cruz de Tenerife,ES,28.467,-16.251
+Mbeya,TZ,-8.907,33.469
+Liverpool,GB,53.407,-2.992
+Des Moines,US,41.587,-93.625
+Akron,US,41.083,-81.518
+Sylhet,BD,24.899,91.869
+Gaborone,BW,-24.658,25.909
+Boa Vista,BR,2.821,-60.672
+Imperatriz,BR,-5.527,-47.478
+Huangshan,CN,29.717,118.332
+Duyun,CN,26.263,107.514
+Zhongwei,CN,37.5,105.193
+Ibagué,CO,4.439,-75.211
+Bandar Abbas,IR,27.184,56.289
+Hamadan,IR,34.799,48.515
+The Hague,NL,52.08,4.311
+Novokuznetsk,RU,53.758,87.147
+Touba,SN,14.865,-15.876
+Gimhae,KR,35.228,128.89
+Luhansk,UA,48.572,39.297
+Santa Teresa del Tuy,VE,10.239,-66.672
+Blida,DZ,36.471,2.827
+San Juan,AR,-31.537,-68.525
+Mymensingh,BD,24.748,90.41
+Serra,BR,-20.125,-40.306
+Zhangye,CN,38.937,100.456
+Pingdu,CN,36.753,119.965
+Aksu,CN,41.169,80.258
+Gaza,XG,31.513,34.458
+Karaganda,KZ,49.816,73.103
+Ryazan,RU,54.63,39.743
+Juba,SS,4.846,31.596
+Newcastle upon Tyne,GB,54.974,-1.613
+Maturin,VE,9.742,-63.189
+Kitwe,ZM,-12.82,28.216
+Benguela,AO,-12.579,13.404
+Shuangyashan,CN,46.674,131.133
+Wolaita Sodo,ET,6.858,37.758
+Mixco,GT,14.631,-90.606
+Banda Aceh,ID,5.553,95.319
+Al-Kut,IQ,32.501,45.83
+Matsuyama,JP,33.84,132.765
+Matamoros,MX,25.881,-97.506
+Kenitra,MA,34.265,-6.57
+Lafia,NG,8.496,8.515
+Sargodha,PK,32.089,72.678
+Iquitos,PE,-3.749,-73.244
+Jubail,SA,27.001,49.653
+Pohang,KR,36.019,129.343
+Trabzon,TR,41.005,39.73
+Atlanta,US,33.754,-84.39
+Aden,YE,12.79,45.029
+Pingliang,CN,35.543,106.661
+Huanggang,CN,30.456,114.867
+Hotan,CN,37.111,79.921
+Shihezi,CN,44.302,86.078
+Santa Marta,CO,11.232,-74.195
+Likasi,CD,-10.989,26.74
+Cuenca,EC,-2.897,-79.004
+Purnia,IN,25.777,87.473
+Jammu,IN,32.719,74.858
+Mangaluru,IN,12.87,74.843
+Hubli,IN,15.352,75.138
+Gwalior,IN,26.204,78.157
+Sangli,IN,16.85,74.595
+Kallakuruchi,IN,11.741,78.964
+Muzaffarnagar,IN,29.466,77.696
+Asansol,IN,23.687,86.975
+Surakarta,ID,-7.569,110.828
+Atyrau,KZ,47.107,51.914
+Agadir,MA,30.421,-9.584
+Pokhara,NP,28.21,83.991
+Ife,NG,7.483,4.56
+Makurdi,NG,7.731,8.538
+Sukkur,PK,27.696,68.859
+Dunyapur,PK,29.803,71.742
+Iași,RO,47.162,27.584
+Cheboksary,RU,56.14,47.248
+Granada,ES,37.173,-3.6
+Wichita,US,37.692,-97.338
+Toledo,US,41.653,-83.538
+Guatire,VE,10.468,-66.543
+Nha Trang,VN,12.247,109.189
+Rangpur,BD,25.757,89.241
+Karamay,CN,45.578,84.887
+Bunia,CD,1.562,30.248
+Suez,EG,29.974,32.537
+Strasbourg,FR,48.585,7.751
+Montpellier,FR,43.611,3.877
+Duisburg,DE,51.435,6.76
+Bissau,GW,11.861,-15.583
+Yazd,IR,31.905,54.37
+Tepic,MX,21.512,-104.892
+Windhoek,NA,-22.578,17.077
+Larkana,PK,27.556,68.21
+Kaliningrad,RU,54.71,20.511
+Penza,RU,53.195,45.019
+Pyeongtaek,KR,36.992,127.113
+Manisa,TR,38.613,27.433
+Edinburgh,GB,55.953,-3.188
+Brookhaven,US,40.779,-72.915
+Canberra,AU,-35.298,149.101
+Campos dos Goytacazes,BR,-21.755,-41.324
+Franca,BR,-20.538,-47.401
+São José do Rio Preto,BR,-20.813,-49.38
+Kolwezi,CD,-10.717,25.467
+Esna,EG,25.294,32.553
+Ballari,IN,15.143,76.917
+Vellore,IN,12.907,79.131
+Ardabil,IR,38.252,48.297
+Kurashiki,JP,34.585,133.772
+Oita,JP,33.239,131.61
+Eldoret,KE,0.52,35.272
+Nampula,MZ,-15.119,39.262
+Minna,NG,9.619,6.548
+Lipetsk,RU,52.605,39.596
+Kirov,RU,58.604,49.667
+Musanze,RW,-1.504,29.636
+Bratislava,SK,48.144,17.108
+Berbera,SO,10.439,45.013
+Murcia City,ES,37.992,-1.131
+Mykolaiv,UA,46.976,31.994
+Sevastopol,UA,44.605,33.522
+Colorado Springs,US,38.834,-104.825
+Worcester,US,42.263,-71.802
+Vila Velha,BR,-20.33,-40.292
+Kitchener,CA,43.451,-80.493
+Guyuan,CN,36.015,106.238
+Shangluo,CN,33.869,109.938
+Mbandaka,CD,0.047,18.256
+Malegaon,IN,20.558,74.525
+Al Hillah,IQ,32.482,44.433
+Kanazawa,JP,36.562,136.657
+Bergen,NO,60.394,5.326
+Sheikhupura,PK,31.709,73.986
+Surab,PK,28.495,66.264
+Piura,PE,-5.197,-80.627
+Tula,RU,54.193,37.618
+Astrakhan,RU,46.35,48.033
+Hafar Al-Batin,SA,28.433,45.963
+Jeju,KR,33.5,126.531
+Morogoro,TZ,-6.816,37.669
+Andijan,UZ,40.783,72.351
+Buon Ma Thuot,VN,12.68,108.045
+Luena,AO,-11.779,19.912
+Caxias do Sul,BR,-29.169,-51.18
+Porto Velho,BR,-8.749,-63.874
+Jiuquan,CN,39.744,98.51
+Liaoyuan,CN,42.901,125.141
+Tieling,CN,42.29,123.839
+Lüliang,CN,37.518,111.138
+Manizales,CO,5.067,-75.507
+Grenoble,FR,45.188,5.736
+Kurnool,IN,15.831,78.043
+Gaya,IN,24.796,85.008
+Jalgaon,IN,21.01,75.57
+Fukuyama,JP,34.486,133.362
+Bhimber,PK,32.974,74.074
+Kismayo,SO,-0.36,42.541
+Bristol,GB,51.454,-2.597
+Little Rock,US,34.747,-92.29
+Nam Định,VN,20.432,106.174
+Taiz,YE,13.575,44.022
+Chipata (Fort Jameson),ZM,-13.639,32.646
+Ndola,ZM,-12.969,28.637
+Constantine,DZ,36.364,6.608
+Coquimbo,CL,-29.953,-71.338
+Shanwei,CN,22.789,115.37
+Hulunbuir,CN,49.213,119.737
+Tonghua,CN,41.726,125.934
+Baishan,CN,41.937,126.418
+Montería,CO,8.751,-75.879
+Santiago de Cuba,CU,20.021,-75.829
+Matadi,CD,-5.826,13.461
+Luxor,EG,25.702,32.647
+Kassel,DE,51.316,9.498
+Piraeus,GR,37.943,23.647
+Udaipur,IN,24.579,73.686
+Kupang,ID,-10.163,123.602
+Parigi,ID,-7.702,108.495
+Duhok,IQ,36.854,42.992
+Malacca City,MY,2.194,102.249
+Irapuato,MX,20.676,-101.352
+Ado Ekiti,NG,7.623,5.223
+Sochi,RU,43.585,39.723
+Hsinchu,TW,24.807,120.969
+Kahama,TZ,-3.829,32.601
+Batman,TR,37.884,41.128
+Adapazarı,TR,40.776,30.402
+Mariupol,UA,47.096,37.55
+Reno,US,39.526,-119.813
+Spokane,US,47.657,-117.424
+Madison,US,43.075,-89.384
+Bogura,BD,24.85,89.373
+Jundiaí,BR,-23.189,-46.885
+Macapá,BR,0.04,-51.057
+Laval,CA,45.557,-73.721
+Chongzuo,CN,22.38,107.361
+Mangshi,CN,24.437,98.589
+Sabana Grande de Palenque,DO,18.253,-70.166
+Sekondi-Takoradi,GH,4.927,-1.749
+Kakinada,IN,16.944,82.235
+Tiruppur,IN,11.102,77.345
+Korhogo,CI,9.458,-5.632
+Sandakan,MY,5.839,118.116
+Xalapa,MX,19.541,-96.915
+Mazatlán,MX,23.204,-106.421
+Salalah,OM,17.017,54.101
+Ulan-Ude,RU,51.836,107.584
+San Sebastián,ES,43.322,-1.984
+Kassala,SD,15.452,36.377
+Zurich,CH,47.374,8.541
+Miami,US,25.774,-80.194
+Port Saint Lucie,US,27.294,-80.35
+Springfield,US,42.102,-72.589
+Corrientes,AR,-27.469,-58.831
+Nangalkot,BD,23.17,91.198
+Campina Grande,BR,-7.225,-35.877
+Ulanqab,CN,40.99,113.132
+El Mahalla El Kubra,EG,30.972,31.168
+Tanta,EG,30.783,30.998
+Davanagere,IN,14.466,75.921
+Kozhikode,IN,11.245,75.775
+Akola,IN,20.712,77.003
+Bulukumba,ID,-5.559,120.193
+Marugame,JP,34.289,133.798
+Sakaide,JP,34.317,133.86
+Takamatsu,JP,34.343,134.047
+Toyota,JP,35.083,137.157
+Taraz,KZ,42.902,71.377
+Ciudad Victoria,MX,23.739,-99.144
+Cuzco,PE,-13.517,-71.979
+Timișoara,RO,45.754,21.226
+Constanța,RO,44.177,28.651
+Kursk,RU,51.731,36.192
+Surgut,RU,61.242,73.395
+Gijón,ES,43.545,-5.663
+El-Obeid,SD,13.183,30.223
+Augusta,US,33.471,-81.975
+Boise,US,43.617,-116.201
+Minneapolis,US,44.977,-93.265
+Santa Fe,AR,-31.619,-60.702
+Barishal,BD,22.705,90.371
+Piracicaba,BR,-22.725,-47.649
+Santos,BR,-23.961,-46.317
+Dingxi,CN,35.581,104.623
+Pu'er,CN,22.827,100.965
+El Mansura,EG,31.038,31.386
+Manado,ID,1.49,124.841
+Yogyakarta,ID,-7.801,110.365
+Daloa,CI,6.887,-6.453
+Toyama,JP,36.696,137.214
+Alor Setar,MY,6.123,100.368
+Tawau,MY,4.244,117.885
+Nuevo Laredo,MX,27.493,-99.506
+Hpa-An,MM,16.89,97.636
+Skopje,MK,41.996,21.432
+Rahim Yar Khan,PK,28.418,70.304
+Białystok,PL,53.132,23.159
+Burao,SO,9.528,45.538
+Gumi,KR,36.12,128.344
+Erzurum,TR,39.906,41.273
+Winston-Salem,US,36.1,-80.244
+Resistencia,AR,-27.451,-58.987
+Montes Claros,BR,-16.75,-43.869
+Talkha,EG,31.052,31.373
+Kawm Ombo,EG,24.476,32.95
+Bhagalpur,IN,25.249,86.983
+Jayapura,ID,-2.539,140.704
+Jeneponto,ID,-5.68,119.747
+Sanandaj,IR,35.312,46.996
+Nagasaki,JP,32.75,129.878
+Kisumu,KE,-0.103,34.754
+Kaunas,LT,54.898,23.904
+Veracruz City,MX,19.2,-96.138
+Jhang,PK,31.273,72.31
+Cluj-Napoca,RO,46.769,23.59
+Tver,RU,56.859,35.921
+Magnitogorsk,RU,53.407,58.981
+Hat Yai,TH,7.007,100.469
+Gebze,TR,40.801,29.432
+Stockton,US,37.958,-121.291
+Tampa,US,27.95,-82.458
+Syracuse,US,43.048,-76.147
+Belkuchi,BD,24.293,89.697
+Anápolis,BR,-16.333,-48.953
+Halifax,CA,44.649,-63.586
+La Serena,CL,-29.903,-71.252
+Jiyuan,CN,35.095,112.581
+Yuyao,CN,30.04,121.15
+Kikwit,CD,-5.038,18.818
+Dire Dawa,ET,9.591,41.857
+Shivamogga,IN,13.933,75.575
+Kollam,IN,8.887,76.591
+Agartala,IN,23.831,91.282
+Mataram,ID,-8.584,116.107
+Bushehr,IR,28.931,50.846
+Ad Diwaniyah,IQ,31.985,44.924
+Gifu,JP,35.423,136.763
+Miyazaki,JP,31.908,131.42
+Zarqa,JO,32.067,36.089
+Batu Pahat,MY,1.847,102.935
+Kota Bharu,MY,6.125,102.238
+Ijebu Ode,NG,6.814,3.915
+Owerri,NG,5.49,7.034
+Dera Ghazi Khan,PK,30.032,70.64
+Huancayo,PE,-12.068,-75.21
+Grozny,RU,43.32,45.693
+Belfast,GB,54.596,-5.93
+Durham,US,35.997,-78.902
+Chattanooga,US,35.046,-85.309
+Posadas,AR,-27.366,-55.894
+Sarajevo,BA,43.857,18.413
+Petrolina,BR,-9.382,-40.497
+Zhangjiagang,CN,31.878,120.551
+Pasto,CO,1.214,-77.279
+Baqubah,IQ,33.745,44.633
+Bologna,IT,44.494,11.343
+San-Pédro,CI,4.759,-6.646
+Okazaki,JP,34.955,137.174
+Al Jahra,KW,29.347,47.672
+Nacala,MZ,-14.558,40.686
+Akure,NG,7.253,5.193
+Gujrat,PK,32.569,74.071
+Sahiwal,PK,30.672,73.111
+Lipa,PH,13.941,121.164
+Butuan,PH,8.948,125.543
+Tarlac City,PH,15.486,120.589
+Tanga,TZ,-5.072,39.099
+Elazığ,TR,38.675,39.223
+Mérida,VE,8.582,-71.166
+Cabinda,AO,-5.558,12.192
+Sumgayit,AZ,40.596,49.67
+Kapashia,BD,24.112,90.566
+Bauru,BR,-22.317,-49.069
+Caruaru,BR,-8.283,-35.972
+Gongyi,CN,34.749,113.016
+Pizhou,CN,34.34,118.007
+Qingzhou,CN,36.684,118.474
+Changji,CN,44.012,87.264
+Tongxiang,CN,30.632,120.561
+Rennes,FR,48.111,-1.68
+Saint-Étienne,FR,45.44,4.387
+Latur,IN,18.398,76.563
+Dhule,IN,20.898,74.773
+Florence,IT,43.77,11.256
+Kuala Terengganu,MY,5.33,103.138
+Monclova,MX,26.9,-101.417
+Celaya,MX,20.522,-100.814
+Christchurch,NZ,-43.531,172.636
+Gusau,NG,12.166,6.661
+Wah Cantonment,PK,33.771,72.752
+Kosti,SD,13.152,32.673
+Al-Qadarif,SD,14.041,35.399
+Serekunda,GM,13.439,-16.675
+İzmit,TR,40.772,29.951
+Cumana,VE,10.45,-64.158
+Nabiganj,BD,24.567,91.516
+Vitória da Conquista,BR,-14.857,-40.841
+Gaozhou,CN,21.921,110.849
+Shaodong,CN,27.263,111.739
+Dongtai,CN,32.871,120.315
+Fengcheng,CN,28.161,115.766
+Lincang,CN,23.888,100.088
+Buenaventura,CO,3.888,-77.074
+Neiva,CO,2.926,-75.289
+Tampere,FI,61.498,23.762
+Tours,FR,47.39,0.689
+Bochum,DE,51.482,7.22
+Rohtak,IN,28.901,76.58
+Sagar,IN,23.842,78.747
+Cilegon,ID,-6.017,106.054
+Jember,ID,-8.169,113.702
+Toyohashi,JP,34.769,137.391
+Nagano,JP,36.649,138.195
+Takasaki,JP,36.322,139.003
+Bharatpur,NP,27.681,84.43
+Iseyin,NG,7.971,3.596
+Bhawana,PK,31.568,72.646
+Bagh,PK,33.98,73.774
+Malakwal,PK,32.555,73.212
+Iligan,PH,8.228,124.241
+Brasov,RO,45.653,25.611
+Bryansk,RU,53.242,34.367
+Košice,SK,48.717,21.25
+Alicante,ES,38.344,-0.488
+Wad Madanī,SD,14.397,33.531
+Keelung,TW,25.132,121.745
+Balıkesir,TR,39.647,27.888
+Antakya,TR,36.204,36.164
+Sivas,TR,39.75,37.015
+Kinh Bac,VN,21.178,106.071
+Menongue,AO,-14.661,17.682
+Cubal,AO,-13.04,14.248
+Sreemangal,BD,24.31,91.731
+Baniachong,BD,24.526,91.363
+Vitsebsk,BY,55.193,30.207
+Hrodna,BY,53.683,23.834
+Sucre,BO,-19.048,-65.259
+Rio Branco,BR,-9.977,-67.822
+Blumenau,BR,-26.92,-49.066
+Ponta Grossa,BR,-25.089,-50.16
+Shishi,CN,24.734,118.644
+Baicheng,CN,45.618,122.832
+Zoucheng,CN,35.403,117.002
+Kalemie,CD,-5.946,29.197
+Bhilwara,IN,25.348,74.636
+Dumai,ID,1.663,101.447
+Yamoussoukro,CI,6.82,-5.278
+Nara,JP,34.685,135.805
+Wakayama,JP,34.234,135.178
+Uruapan del Progreso,MX,19.415,-102.052
+Eket,NG,4.642,7.926
+Warri,NG,5.519,5.748
+Umuahia,NG,5.532,7.492
+Mardan,PK,34.194,72.045
+Kasur,PK,31.118,74.448
+Okara,PK,30.809,73.449
+Chiniot,PK,31.722,72.98
+Port Moresby,PG,-9.474,147.16
+Batangas City,PH,13.755,121.059
+Craiova,RO,44.319,23.797
+Yakutsk,RU,62.027,129.732
+Ivanovo,RU,56.996,40.981
+Yanbu,SA,24.089,38.069
+Newcastle,ZA,-27.754,29.933
+Aydin,TR,37.848,27.844
+Reading,GB,51.456,-0.97
+Modesto,US,37.639,-120.997
+Thái Nguyên,VN,21.595,105.839
+Herat,AF,34.349,62.216
+Newcastle,AU,-32.927,151.781
+Mahilyow,BY,53.909,30.343
+Oruro,BO,-17.97,-67.115
+Cariacica,BR,-20.263,-40.417
+Praia Grande,BR,-24.009,-46.414
+Varna,BG,43.207,27.917
+Antofagasta,CL,-23.646,-70.398
+Jinjiang,CN,24.784,118.548
+Dingzhou,CN,38.511,114.997
+Ruzhou,CN,34.169,112.838
+Rugao,CN,32.373,120.57
+Jiangyin,CN,31.922,120.281
+Jiangyou,CN,31.781,104.743
+Yueqing,CN,28.116,120.981
+Palmira,CO,3.531,-76.299
+Heredia,CR,9.998,-84.117
+Al Ismailiya,EG,30.604,32.277
+Freiburg im Breisgau,DE,47.996,7.849
+Ahilyanagar,IN,19.093,74.749
+Shillong,IN,25.576,91.883
+Cilacap,ID,-7.727,109.01
+Az Zubayr,IQ,30.392,47.703
+Iwaki,JP,37.05,140.888
+Öskemen,KZ,49.948,82.627
+Kuching,MY,1.56,110.345
+Cabo San Lucas,MX,22.894,-109.92
+Yenegoa,NG,4.933,6.275
+Tanchon,KP,40.459,128.904
+Chimbote,PE,-9.074,-78.594
+San Fernando,PH,15.028,120.694
+Sejong,KR,36.48,127.289
+Pattaya,TH,12.937,100.887
+Alanya,TR,36.544,32.002
+Tarsus,TR,36.916,34.895
+Makiivka,UA,48.045,37.964
+Cardiff,GB,51.482,-3.179
+Jackson,US,32.3,-90.183
+Murfreesboro,US,35.846,-86.392
+Matala,AO,-14.738,15.029
+Bahía Blanca,AR,-38.718,-62.265
+Ganja,AZ,40.68,46.36
+Brest,BY,52.094,23.685
+Uberaba,BR,-19.751,-47.937
+Danyang,CN,32.011,119.601
+Laixi,CN,36.862,120.516
+Jianyang,CN,30.392,104.553
+Yining,CN,43.905,81.275
+Pinghu,CN,30.678,121.012
+Shengzhou,CN,29.564,120.827
+San José,CR,9.933,-84.08
+Bonn,DE,50.735,7.102
+Kadapa,IN,14.475,78.822
+Rajamahendravaram,IN,17.005,81.78
+Rasipuram,IN,11.461,78.185
+Garut,ID,-7.216,107.901
+Palu,ID,-0.896,119.868
+Otsu,JP,35.018,135.855
+Pavlodar,KZ,52.286,76.946
+Maseru,LS,-29.31,27.478
+Cuernavaca,MX,18.922,-99.234
+Yola,NG,9.209,12.48
+Naga,PH,13.624,123.185
+Vladimir,RU,56.129,40.408
+Chita,RU,52.033,113.501
+Jinju,KR,35.18,128.108
+Wonju,KR,37.342,127.92
+Yangsan,KR,35.335,129.037
+Simferopol,UA,44.952,34.102
+Coventry,GB,52.408,-1.51
+Fort Wayne,US,41.08,-85.139
+Greensboro,US,36.073,-79.792
+Corpus Christi,US,27.764,-97.403
+Nukus,UZ,42.46,59.618
+Gosford,AU,-33.425,151.342
+Graz,AT,47.071,15.438
+Karimganj,BD,24.465,90.869
+Santarém,BR,-2.438,-54.7
+São Vicente,BR,-23.966,-46.386
+Pelotas,BR,-31.77,-52.341
+Plovdiv,BG,42.142,24.75
+Chaohu,CN,31.601,117.859
+Renqiu,CN,38.706,116.106
+Changyuan,CN,35.2,114.663
+Leiyang,CN,26.426,112.855
+Taicang,CN,31.459,121.126
+Wafangdian,CN,39.624,122.005
+Linqing,CN,36.846,115.712
+Shehong,CN,30.873,105.385
+Aral,CN,40.542,81.277
+Wenling,CN,28.376,121.381
+Saarbrücken,DE,49.234,6.996
+Debrecen,HU,47.531,21.626
+Vizianagaram,IN,18.114,83.411
+Vijayapura,IN,16.827,75.718
+Gorgan,IR,36.838,54.439
+Khorramabad,IR,33.484,48.354
+Cork,IE,51.899,-8.473
+Bari,IT,41.126,16.862
+Asahikawa,JP,43.771,142.365
+Koriyama,JP,37.405,140.333
+Kochi,JP,33.559,133.531
+Toamasina,MG,-18.155,49.41
+Ensenada,MX,31.866,-116.603
+Ciudad Obregón,MX,27.485,-109.934
+Mawlamyine,MM,16.491,97.628
+Wellington,NZ,-41.289,174.777
+Wonsan,KP,39.173,127.428
+Mingora,PK,34.773,72.361
+Pucallpa,PE,-8.382,-74.539
+Cotabato City,PH,7.224,124.247
+Bydgoszcz,PL,53.122,18.0
+Río Piedras,PR,18.397,-66.05
+Kaluga,RU,54.51,36.26
+Nizhny Tagil,RU,57.908,59.971
+Smolensk,RU,54.781,32.046
+Saint-Denis,RE,-20.88,55.448
+Novi Sad,RS,45.255,19.845
+Aksaray,TR,38.371,34.027
+Huntsville,US,34.73,-86.586
+Antioch,US,38.009,-121.811
+Fort Collins,US,40.587,-105.077
+Los Teques,VE,10.344,-67.045
+Jalalabad,AF,34.43,70.46
+Batna,DZ,35.554,6.177
+Haluaghat,BD,25.122,90.34
+Sarishabari,BD,24.75,89.833
+Vitória,BR,-20.32,-40.338
+Saskatoon,CA,52.132,-106.661
+Qian'an,CN,39.998,118.695
+Guangshui,CN,31.619,113.82
+Daye,CN,30.099,114.975
+Yangzhong,CN,32.238,119.792
+Zhuanghe,CN,39.697,122.971
+Turpan,CN,42.943,89.18
+Dongyang,CN,29.292,120.237
+Popayán,CO,2.442,-76.607
+Armenia,CO,4.536,-75.672
+Dili,TL,-8.554,125.578
+Gonaïves,HT,19.446,-72.688
+Junagadh,IN,21.522,70.458
+Thrissur,IN,10.527,76.215
+Yavatmal,IN,20.39,78.133
+Chandrapur,IN,19.951,79.299
+Alwar,IN,27.565,76.613
+Malda,IN,25.006,88.14
+Karandighi community development block,IN,25.816,87.921
+Pekalongan,ID,-6.891,109.676
+Sukabumi,ID,-6.92,106.927
+Bengkulu,ID,-3.792,102.262
+Cirebon,ID,-6.714,108.561
+Maebashi,JP,36.389,139.063
+Naha,JP,26.212,127.679
+Al Zawiyah,LY,32.76,12.736
+Kulim,MY,5.366,100.553
+Safi,MA,32.299,-9.24
+Mohammedia,MA,33.696,-7.389
+Tétouan,MA,35.57,-5.375
+Moma District,MZ,-16.763,39.222
+Balama,MZ,-13.347,38.575
+Pathein,MM,16.783,94.733
+Katsina,NG,12.989,7.601
+Bauchi,NG,10.315,9.845
+Kaechon,KP,39.703,125.889
+Puerto Princesa,PH,9.74,118.744
+San Juan,PR,18.465,-66.117
+Galați,RO,45.434,28.055
+Volzhskiy,RU,48.786,44.752
+Belgorod,RU,50.596,36.587
+Muhanga,RW,-2.085,29.753
+Thiès,SN,14.791,-16.926
+Asan,KR,36.79,127.003
+Bor,SS,6.211,31.561
+Córdoba,ES,37.885,-4.776
+Malmö,SE,55.605,13.0
+Geita,TZ,-2.871,32.234
+Stoke-on-Trent,GB,53.016,-2.181
+Wakefield,GB,53.683,-1.497
+Mobile,US,30.691,-88.044
+Lexington,US,38.046,-84.497
+Lansing,US,42.734,-84.555
+Ann Arbor,US,42.281,-83.748
+Quy Nhon,VN,13.777,109.226
+Chitungwiza,ZW,-18.014,31.073
+Biskra,DZ,34.851,5.729
+Santiago del Estero,AR,-27.788,-64.26
+Ramganj,BD,23.103,90.859
+Taubaté,BR,-23.031,-45.561
+Windsor,CA,42.317,-83.037
+Linxia,CN,35.596,103.211
+Zhaozhou County,CN,45.706,125.262
+Xiangcheng,CN,33.443,114.903
+Xinyi,CN,34.37,118.349
+Feicheng,CN,36.184,116.765
+Camagüey,CU,21.379,-77.918
+Holguín,CU,20.887,-76.259
+Nicosia,CY,35.175,33.364
+Aarhus,DK,56.15,10.213
+Faiyum,EG,29.307,30.84
+Mannheim,DE,49.489,8.467
+Münster,DE,51.963,7.625
+Georgetown,GY,6.803,-58.146
+Parbhani,IN,19.262,76.772
+Haridwar,IN,29.938,78.145
+Sari,IR,36.554,53.06
+Fallujah,IQ,33.353,43.788
+Aomori,JP,40.822,140.747
+Akita,JP,39.72,140.103
+Yokkaichi,JP,34.965,136.625
+Semey,KZ,50.404,80.25
+Bayda,LY,32.761,21.758
+Muar,MY,2.043,102.566
+Pasir Gudang,MY,1.495,103.921
+Sagaing,MM,21.877,95.984
+Birnin Kudu,NG,11.451,9.477
+Nsukka,NG,6.856,7.393
+Kaesong,KP,37.972,126.553
+Sariwon,KP,38.509,125.756
+Juliaca,PE,-15.493,-70.136
+Vologda,RU,59.219,39.893
+Saransk,RU,54.187,45.184
+Ha'il,SA,27.521,41.699
+Iksan,KR,35.948,126.958
+Hama,SY,35.134,36.75
+Kongwa,TZ,-6.193,36.407
+Leicester,GB,52.636,-1.133
+Nottingham,GB,52.953,-1.15
+Kingston upon Hull,GB,53.744,-0.339
+Savannah,US,32.079,-81.092
+Saint Paul,US,44.95,-93.093
+Newark,US,40.736,-74.172
+Fergana,UZ,40.376,71.791
+Long Xuyên,VN,10.39,105.434
+Tlemcen,DZ,34.882,-1.317
+Palmas,BR,-10.184,-48.334
+Xinyi,CN,22.358,110.942
+Kaiping,CN,22.38,112.693
+Dengzhou,CN,32.688,112.082
+Laiyang,CN,36.979,120.707
+Longkou,CN,37.644,120.471
+Xuanwei,CN,26.223,104.102
+Linhai,CN,28.862,121.14
+Machala,EC,-3.259,-79.959
+Quevedo,EC,-1.024,-79.466
+Malabo,GQ,3.742,8.774
+Augsburg,DE,48.369,10.898
+Wiesbaden,DE,50.082,8.242
+Patras,GR,38.246,21.735
+Cap-Haitien,HT,19.76,-72.201
+Hisar,IN,29.156,75.729
+Kalikadavu,IN,12.191,75.169
+Oulgaret,IN,11.941,79.806
+Sorong,ID,-0.881,131.288
+Kediri,ID,-7.811,112.005
+Duri,ID,1.257,101.21
+Kashan,IR,33.988,51.443
+Bandar-e Mahshahr,IR,30.558,49.2
+Zakho,IQ,37.143,42.682
+Ramadi,IQ,33.426,43.3
+Catania,IT,37.502,15.087
+Kurume,JP,33.32,130.508
+Akashi,JP,34.648,134.993
+Ar Ramtha,JO,32.559,36.007
+Port Louis,MU,-20.162,57.503
+Playa del Carmen,MX,20.646,-87.081
+Gómez Palacio,MX,25.573,-103.495
+Los Mochis,MX,25.793,-108.99
+Pachuca,MX,20.117,-98.741
+Utrecht,NL,52.091,5.122
+Awka,NG,6.219,7.077
+Oguta,NG,5.71,6.809
+Nguroje,NG,6.958,11.117
+Allai,PK,34.83,73.061
+Cabanatuan,PH,15.491,120.968
+San Pablo,PH,14.07,121.326
+Tagum,PH,7.447,125.809
+Kurgan,RU,55.441,65.342
+Arkhangelsk,RU,64.541,40.529
+Cherepovets,RU,59.122,37.903
+Najran,SA,17.544,44.225
+Valladolid,ES,41.652,-4.729
+Sumbawanga,TZ,-7.952,31.623
+Poltava,UA,49.59,34.551
+Plymouth,GB,50.371,-4.142
+Santa Rosa,US,38.44,-122.714
+Cabimas,VE,10.395,-71.441
+Mỹ Tho,VN,10.359,106.364
+Djelfa,DZ,34.671,3.254
+Setif,DZ,36.189,5.405
+Bailundo,AO,-12.192,15.861
+Neuquén,AR,-38.952,-68.059
+Mohadevpur,BD,24.917,88.752
+Paikgacha,BD,22.589,89.319
+Guarujá,BR,-23.993,-46.256
+Limeira,BR,-22.562,-47.402
+Juazeiro do Norte,BR,-7.215,-39.315
+Foz do Iguaçu,BR,-25.53,-54.583
+Jiayuguan,CN,39.772,98.289
+Huanghua,CN,38.367,117.333
+Xinzheng,CN,34.397,113.734
+Qianjiang,CN,30.405,112.894
+Zaoyang,CN,32.131,112.767
+Chibi,CN,29.728,113.895
+Qiyang,CN,26.583,111.835
+Jishou,CN,28.265,109.694
+Taixing,CN,32.168,120.017
+Hai'an,CN,32.535,120.463
+Gaomi,CN,36.365,119.801
+Xiaoyi,CN,37.145,111.772
+Lijiang,CN,26.86,100.225
+Arauca,CO,7.085,-70.758
+Riohacha,CO,11.545,-72.915
+Zagazig,EG,30.585,31.504
+Orléans,FR,47.903,1.909
+Metz,FR,49.12,6.176
+Forécariah,GN,9.432,-13.081
+Miskolc,HU,48.103,20.79
+Tirupati,IN,13.632,79.423
+Karnal,IN,29.68,76.99
+Ichalkaranji,IN,16.696,74.456
+Aizawl,IN,23.728,92.718
+Bathinda,IN,30.207,74.946
+Purwokerto,ID,-7.428,109.241
+Tegal,ID,-6.867,109.138
+Kendari,ID,-3.992,122.518
+Divo,CI,5.841,-5.355
+Morioka,JP,39.702,141.155
+Irbid,JO,32.556,35.849
+Kulai,MY,1.657,103.606
+Pulai,MY,1.482,103.62
+Tehuacán,MX,18.46,-97.39
+Magway,MM,20.149,94.921
+Sinuiju,KP,40.094,124.398
+Tacna,PE,-18.014,-70.251
+Tacloban,PH,11.243,125.008
+Nizhnevartovsk,RU,60.938,76.559
+Vladikavkaz,RU,43.025,44.682
+Oryol,RU,52.971,36.064
+Yoshkar-Ola,RU,56.632,47.887
+Ljubljana,SI,46.05,14.507
+Yeosu,KR,34.755,127.66
+Songea,TZ,-10.679,35.648
+Adıyaman,TR,37.76,38.277
+Kherson,UA,46.64,32.614
+Chernihiv,UA,51.494,31.294
+Horlivka,UA,48.306,38.003
+Bradford,GB,53.794,-1.752
+Anchorage,US,61.216,-149.895
+Davenport,US,41.522,-90.576
+Shreveport,US,32.514,-93.748
+Lincoln,US,40.809,-96.708
+Karshi,UZ,38.84,65.793
+Bukhara,UZ,39.776,64.415
+Thái Bình,VN,20.451,106.348
+Caála,AO,-12.848,15.558
+Sunshine Coast,AU,-26.654,153.093
+Wollongong,AU,-34.424,150.894
+Mathbaria,BD,22.288,89.959
+Wuchuan,CN,21.444,110.774
+Zhuozhou,CN,39.483,115.969
+Luanzhou,CN,39.74,118.697
+Macheng,CN,31.171,115.016
+Wugang,CN,26.73,110.628
+Liyang,CN,31.418,119.479
+Qionglai,CN,30.415,103.465
+Artux,CN,39.715,76.166
+Zhuji,CN,29.711,120.242
+Sincelejo,CO,9.297,-75.393
+Karlsruhe,DE,49.007,8.403
+Kissidougou,GN,9.192,-10.098
+Nzérékoré,GN,7.759,-8.816
+Jalna,IN,19.839,75.882
+Firozabad,IN,27.153,78.399
+Haldwani,IN,29.214,79.528
+Pematang Siantar,ID,2.959,99.065
+Ambon,ID,-3.696,128.179
+Netanya,IL,32.329,34.857
+Gagnoa,CI,6.133,-5.951
+Nagaoka,JP,37.447,138.851
+Fukushima,JP,37.761,140.475
+Tsu,JP,34.734,136.515
+Kyzylorda,KZ,44.843,65.504
+Kangar,MY,6.439,100.194
+Banting,MY,2.803,101.496
+Kuala Selangor,MY,3.331,101.251
+Bago,MM,17.337,96.48
+Maastricht,NL,50.851,5.691
+Bichi,NG,12.233,8.24
+Ilesa,NG,7.625,4.741
+Ondo,NG,7.1,4.833
+Pyongsong,KP,39.248,125.872
+Colón,PA,9.355,-79.897
+Ica,PE,-14.064,-75.729
+Lucena,PH,13.936,121.613
+Katowice,PL,50.26,19.022
+Sterlitamak,RU,53.619,55.962
+M'Bour,SN,14.421,-16.971
+Suncheon,KR,34.951,127.487
+Chuncheon,KR,37.881,127.73
+Al-Fashir,SD,13.624,25.356
+İnegöl,TR,40.08,29.51
+Sunderland,GB,54.906,-1.383
+Lakeland,US,28.039,-81.95
+Rockford,US,42.271,-89.094
+South Bend,US,41.683,-86.25
+Springfield,US,37.208,-93.292
+Saint Louis,US,38.625,-90.19
+Concord,US,35.409,-80.58
+San Cristobal,VE,7.776,-72.221
+Punto Fijo,VE,11.693,-70.192
+Rạch Giá,VN,10.011,105.083
+Paraná,AR,-31.733,-60.53
+Linz,AT,48.306,14.286
+Bajitpur,BD,24.215,90.952
+Brahmanbaria,BD,23.969,91.11
+Ghent,BE,51.054,3.725
+Porto-Novo,BJ,6.499,2.625
+Tarija,BO,-21.534,-64.734
+Potosí,BO,-19.589,-65.753
+Santa Maria,BR,-29.686,-53.807
+São José,BR,-27.616,-48.628
+Parauapebas,BR,-6.07,-49.89
+Marabá,BR,-5.346,-49.101
+Governador Valadares,BR,-18.857,-41.944
+Renhuai,CN,27.795,106.398
+Zunhua,CN,40.188,117.96
+Wuxue,CN,29.847,115.556
+Tianmen,CN,30.666,113.161
+Ulanhot,CN,46.07,122.087
+Guanghan,CN,30.982,104.273
+Ruili,CN,24.02,97.855
+Santo Domingo de los Tsachilas,EC,-0.255,-79.169
+Damietta,EG,31.417,31.821
+Clermont-Ferrand,FR,45.777,3.082
+Pita,GN,11.056,-12.395
+Székesfehérvár,HU,47.191,18.411
+Anantapur,IN,14.678,77.607
+Rourkela,IN,22.231,84.868
+Roorkee,IN,29.869,77.89
+Soubré,CI,5.785,-6.593
+Mito,JP,36.366,140.473
+Fukui,JP,36.062,136.226
+Kakogawa,JP,34.757,134.841
+Aktau,KZ,43.635,51.168
+Kostanay,KZ,53.215,63.633
+Zamora de Hidalgo,MX,19.983,-102.284
+Bama,NG,11.523,13.691
+Otukpo,NG,7.191,8.133
+Haeju,KP,38.042,125.708
+Sohar,OM,24.342,56.73
+Tarnów,PL,50.012,20.988
+Sibiu,RO,45.797,24.152
+Murmansk,RU,68.971,33.075
+Kostroma,RU,57.768,40.927
+Ziguinchor,SN,12.563,-16.272
+Gunsan,KR,35.968,126.737
+Chiayi,TW,23.481,120.454
+Kibaha,TZ,-6.786,38.992
+Çorlu,TR,41.159,27.804
+Çorum,TR,40.55,34.954
+Cherkasy,UA,49.445,32.059
+Khmelnytskyi,UA,49.42,26.979
+Sumy,UA,50.912,34.803
+Zhytomyr,UA,50.26,28.67
+Chernivtsi,UA,48.286,25.938
+Columbus,US,32.461,-84.988
+Eugene,US,44.051,-123.095
+Salem,US,44.939,-123.033
+Erie,US,42.129,-80.085
+Lubbock,US,33.586,-101.847
+Puerto La Cruz,VE,10.203,-64.631
+Mumbwa,ZM,-14.985,27.061
+Kunduz,AF,36.718,68.867
+Annaba,DZ,36.898,7.755
+Andulo,AO,-11.487,16.698
+San Salvador de Jujuy,AR,-24.185,-65.299
+Nassau,BS,25.078,-77.338
+Djougou,BJ,9.711,1.665
+Mossoró,BR,-5.19,-37.344
+Itajaí,BR,-26.905,-48.655
+Volta Redonda,BR,-22.522,-44.104
+Indaiatuba,BR,-23.091,-47.218
+Bégoua,CF,4.453,18.534
+Jinchang,CN,38.519,102.181
+Enshi,CN,30.297,109.475
+Liuyang,CN,28.166,113.638
+Qidong,CN,31.795,121.651
+Jingjiang,CN,31.986,120.273
+Ruijin,CN,25.889,116.022
+Dashiqiao,CN,40.635,122.504
+Laoling,CN,37.729,117.214
+Tumshuq,CN,39.866,79.072
+Yongkang,CN,28.892,120.043
+Gelsenkirchen,DE,51.511,7.096
+Mönchengladbach,DE,51.195,6.435
+Arrah,IN,25.56,84.663
+Sivakasi,IN,9.451,77.798
+Banjarbaru,ID,-3.443,114.831
+Ternate,ID,0.785,127.383
+Dezful,IR,32.378,48.403
+Neyshabur,IR,36.211,58.792
+As Samawah,IQ,31.308,45.283
+Verona,IT,45.438,10.992
+Hiratsuka,JP,35.335,139.349
+Shimonoseki,JP,33.958,130.942
+Oral,KZ,51.204,51.371
+Heroica Nogales,MX,31.329,-110.945
+Laayoune,MA,27.155,-13.195
+Taunggyi,MM,20.787,97.039
+Pantanaw,MM,16.983,95.467
+Pyin Oo Lwin,MM,22.033,96.467
+Nawabshah,PK,26.245,68.404
+Gilgit,PK,35.921,74.314
+Sahiwal,PK,31.973,72.33
+La Chorrera,PA,8.884,-79.78
+Olongapo,PH,14.839,120.284
+Novorossiysk,RU,44.724,37.769
+Gyeongju,KR,35.856,129.225
+Gyeongsan,KR,35.825,128.741
+Yei,SS,4.094,30.676
+Santander,ES,43.462,-3.81
+Bariadi,TZ,-2.804,33.987
+Kızıltepe,TR,37.192,40.585
+Kütahya,TR,39.42,29.986
+Afyonkarahisar,TR,38.757,30.539
+Brighton,GB,50.821,-0.14
+Peoria,US,40.694,-89.589
+Wilmington,US,34.235,-77.949
+Killeen,US,31.117,-97.728
+Laredo,US,27.502,-99.506
+Chesapeake,US,36.717,-76.249
+Kokand,UZ,40.541,70.947
+Guarenas,VE,10.466,-66.608
+Quảng Ngãi,VN,15.123,108.804
+Cà Mau,VN,9.176,105.151
+Phan Thiết,VN,10.93,108.104
+Parakou,BJ,9.34,2.628
+Banikoara,BJ,11.3,2.437
+São Carlos,BR,-22.018,-47.891
+Chapecó,BR,-27.092,-52.617
+Macaé,BR,-22.371,-41.787
+Longueuil,CA,45.522,-73.464
+Regina,CA,50.448,-104.616
+Nan'an,CN,24.963,118.384
+Lufeng,CN,22.946,115.641
+Yangchun,CN,22.173,111.786
+Wu'an,CN,36.697,114.195
+Liling,CN,27.65,113.492
+Shenmu,CN,38.823,110.495
+Zouping,CN,36.863,117.737
+Langzhong,CN,31.559,106.001
+Dujiangyan,CN,30.997,103.614
+Bole,CN,44.853,82.05
+Anning,CN,24.925,102.484
+Baní,DO,18.278,-70.332
+San Francisco de Macorís,DO,19.297,-70.257
+Nag Hammadi,EG,26.049,32.242
+10th of Ramadan City,EG,30.29,31.749
+Al Minya,EG,28.089,30.757
+Angers,FR,47.474,-0.552
+Mulhouse,FR,47.747,7.339
+Sunyani,GH,7.338,-2.331
+Choloma,HN,15.613,-87.951
+Pécs,HU,46.077,18.228
+Gyor,HU,47.684,17.634
+Reykjavik,IS,64.146,-21.942
+Bilaspur,IN,22.079,82.148
+New Delhi,IN,28.614,77.209
+Bharatpur,IN,27.215,77.499
+Borujerd,IR,33.894,48.756
+Qaem Shahr,IR,36.464,52.858
+Khomeyni Shahr,IR,32.694,51.525
+Venice,IT,45.437,12.335
+Tokushima,JP,34.07,134.555
+Hakodate,JP,41.769,140.729
+Yamagata,JP,38.255,140.34
+Fuji,JP,35.162,138.676
+Turkistan,KZ,43.302,68.27
+Antsirabe,MG,-19.871,47.035
+Mahajanga,MG,-15.718,46.317
+Miri,MY,4.394,113.988
+Sitiawan,MY,4.216,100.695
+Malé,MV,4.178,73.511
+La Paz,MX,24.162,-110.316
+Campeche City,MX,19.844,-90.537
+Piedras Negras,MX,28.691,-100.54
+Lalitpur,NP,27.677,85.317
+"Nkanu, Enugu State",NG,5.862,7.949
+Kanggye,KP,40.971,126.594
+Kamoke,PK,31.975,74.222
+Islamkot,PK,24.701,70.178
+Hafizabad,PK,32.072,73.688
+Lae,PG,-6.73,147.001
+Gdynia,PL,54.516,18.54
+Tambov,RU,52.722,41.452
+Mytishchi,RU,55.909,37.734
+Taganrog,RU,47.215,38.928
+Niš,RS,43.321,21.896
+Geoje,KR,34.88,128.621
+Vitoria-Gasteiz,ES,42.847,-2.672
+Elche,ES,38.265,-0.699
+El Geneina,SD,13.442,22.446
+Al Kurumuk,SD,10.557,34.285
+Paramaribo,SR,5.825,-55.17
+Siverek,TR,37.754,39.318
+Isparta,TR,37.764,30.555
+Osmaniye,TR,37.073,36.251
+İskenderun,TR,36.59,36.171
+Manavgat,TR,36.787,31.441
+Rivne,UA,50.62,26.251
+Wolverhampton,GB,52.585,-2.128
+Barnsley,GB,53.553,-1.483
+Montgomery,US,32.378,-86.309
+Tallahassee,US,30.438,-84.281
+Margilan,UZ,40.469,71.719
+Valera,VE,9.315,-70.608
+Ciudad Ojeda,VE,10.2,-71.31
+Mostaganem,DZ,35.929,0.09
+Chibia,AO,-15.185,13.69
+Ganda,AO,-13.017,14.636
+Monohorganj,BD,23.162,91.057
+Jashore,BD,23.167,89.209
+Rondonópolis,BR,-16.46,-54.64
+São José de Ribamar,BR,-2.561,-44.056
+Dourados,BR,-22.221,-54.812
+Araraquara,BR,-21.789,-48.177
+Juazeiro,BR,-9.411,-40.505
+Marília,BR,-22.217,-49.95
+Americana,BR,-22.739,-47.331
+Temuco,CL,-38.736,-72.591
+Xingning,CN,24.14,115.726
+Qianxi,CN,27.027,106.035
+Jianli,CN,29.832,112.901
+Xiangxiang,CN,27.752,112.526
+Gaoyou,CN,32.786,119.429
+Yushu,CN,44.838,126.527
+Haiyang,CN,36.688,121.168
+Huairen,CN,39.818,113.126
+Lanxi,CN,29.212,119.455
+Aswan,EG,24.091,32.897
+Qena,EG,26.159,32.716
+Bahir Dar,ET,11.595,37.388
+Batumi,GE,41.651,41.636
+Aachen,DE,50.776,6.084
+Chemnitz,DE,50.832,12.919
+Magdeburg,DE,52.131,11.64
+Szeged,HU,46.255,20.149
+Nyíregyháza,HU,47.956,21.717
+Katihar,IN,25.543,87.569
+Rewa,IN,24.536,81.293
+Sri Ganganagar,IN,29.927,73.876
+Sikar,IN,27.609,75.14
+Ramagundam,IN,18.762,79.479
+Dhulian,IN,24.679,87.955
+Tarakan,ID,3.3,117.633
+Tanjung Pinang,ID,0.924,104.446
+Singkawang,ID,0.907,108.989
+Amol,IR,36.471,52.357
+Najafabad,IR,32.635,51.364
+Man,CI,7.41,-7.55
+Sasebo,JP,33.18,129.715
+Chigasaki,JP,35.329,139.405
+Zliten,LY,32.468,14.566
+Taiping,MY,4.855,100.744
+Bintulu,MY,3.187,113.047
+Sibu,MY,2.291,111.826
+Jitra,MY,6.267,100.42
+Kluang,MY,2.032,103.319
+Chimoio,MZ,-19.144,33.478
+Monywa,MM,22.118,95.132
+Eindhoven,NL,51.439,5.479
+Wukari,NG,7.871,9.778
+Sapele,NG,5.895,5.68
+Anju,KP,39.617,125.661
+Tokchon,KP,39.766,126.313
+Stavanger,NO,58.97,5.732
+Sadiqabad,PK,28.309,70.128
+Chosica,PE,-11.937,-76.697
+Nizhnekamsk,RU,55.641,51.816
+Blagoveshchensk,RU,50.26,127.534
+Nalchik,RU,43.477,43.597
+Komsomolsk-on-Amur,RU,50.543,137.023
+Sakaka,SA,29.978,40.205
+Abha,SA,18.216,42.504
+Mokpo,KR,34.79,126.385
+Ad Da'ein,SD,11.461,26.131
+Uşak,TR,38.674,29.406
+Ordu,TR,40.985,37.88
+Kamianske,UA,48.517,34.607
+Ras Al Khaimah,AE,25.774,55.938
+Ajman,AE,25.394,55.445
+Swansea,GB,51.62,-3.946
+Livermore,US,37.682,-121.768
+Saint Petersburg,US,27.771,-82.634
+Nashua,US,42.766,-71.468
+Arlington,US,38.89,-77.084
+El Tigre,VE,8.886,-64.249
+Dien Ban,VN,15.889,108.249
+Mutare,ZW,-18.975,32.67
+Caluquembe,AO,-13.787,14.689
+Formosa,AR,-26.185,-58.174
+Salzburg,AT,47.798,13.046
+Innsbruck,AT,47.265,11.393
+Arapiraca,BR,-9.755,-36.661
+Divinópolis,BR,-20.16,-44.874
+Ipatinga,BR,-19.478,-42.527
+Sete Lagoas,BR,-19.466,-44.247
+Rio Verde,BR,-17.792,-50.919
+Águas Lindas de Goiás,BR,-15.739,-48.279
+Presidente Prudente,BR,-22.123,-51.388
+Rancagua,CL,-34.17,-70.741
+Sihui,CN,23.329,112.728
+Beiliu,CN,22.711,110.349
+Qingzhen,CN,26.559,106.467
+Sanhe,CN,39.982,117.071
+Xinji,CN,37.943,115.213
+Huixian,CN,35.463,113.798
+Linzhou,CN,36.067,113.811
+Lichuan,CN,30.294,108.932
+Manzhouli,CN,49.591,117.446
+Meihekou,CN,42.537,125.704
+Haicheng,CN,40.852,122.748
+Beni,CD,0.494,29.465
+Higüey,DO,18.613,-68.711
+San Cristóbal,DO,18.416,-70.11
+Damanhur,EG,31.037,30.471
+San Miguel,SV,13.48,-88.177
+Bata,GQ,1.869,9.772
+Le Havre,FR,49.494,0.108
+Mainz,DE,50.0,8.274
+Halle (Saale),DE,51.482,11.971
+Ashaiman,GH,5.694,-0.03
+Machilipatnam,IN,16.182,81.135
+Silchar,IN,24.83,92.797
+Vapi,IN,20.372,72.917
+Pali,IN,25.768,73.328
+Hosur,IN,12.733,77.831
+Mirzapur,IN,25.146,82.569
+Sabzevar,IR,36.213,57.681
+Abadan,IR,30.364,48.259
+Qarchak,IR,35.442,51.57
+Bojnurd,IR,37.476,57.332
+Ashdod,IL,31.798,34.653
+Tsukuba,JP,36.083,140.077
+Saga,JP,33.264,130.301
+Matsumoto,JP,36.238,137.969
+Pristina,XK,42.664,21.164
+Klaipėda,LT,55.713,21.135
+Sikasso,ML,11.317,-5.678
+Chilpancingo,MX,17.554,-99.505
+Jakusko,NG,12.369,10.774
+Atani,NG,6.015,6.747
+Jahun,NG,12.075,9.626
+Sagamu,NG,6.848,3.644
+Mubi,NG,10.268,13.264
+Mirpur Khas,PK,25.526,69.011
+Burewala,PK,30.159,72.68
+Kohat,PK,33.597,71.44
+Khanewal,PK,30.302,71.928
+Ormoc,PH,11.005,124.609
+Petrozavodsk,RU,61.789,34.369
+Khimki,RU,55.892,37.44
+Engels,RU,51.501,46.123
+Korolyov,RU,55.919,37.815
+Bo,SL,7.962,-11.737
+Kimberley,ZA,-28.738,24.764
+Terrassa,ES,41.563,2.01
+Sabadell,ES,41.546,2.108
+Jebrat El Sheikh,SD,14.56,30.752
+Changhua City,TW,24.081,120.542
+Türkmenabat,TM,39.073,63.583
+Kropyvnytskyi,UA,48.511,32.266
+Ivano-Frankivsk,UA,48.922,24.71
+Kremenchuk,UA,49.063,33.404
+Derby,GB,52.923,-1.477
+Northampton,GB,52.238,-0.896
+Milton Keynes,GB,52.041,-0.759
+Swindon,GB,51.562,-1.785
+Macon,US,32.841,-83.632
+Lafayette,US,30.226,-92.018
+Quipungo,AO,-14.826,14.549
+Malanje,AO,-9.548,16.348
+Cox's Bazar,BD,21.442,91.981
+Kushtia,BD,23.899,89.13
+Babruysk,BY,53.145,29.228
+Tchaourou,BJ,8.888,2.596
+Palhoça,BR,-27.645,-48.665
+Cabo Frio,BR,-22.88,-42.019
+Parnaíba,BR,-2.915,-41.766
+Sinop,BR,-11.858,-55.497
+Leizhou,CN,20.917,110.092
+Guiping,CN,23.392,110.074
+Panzhou,CN,25.722,104.47
+Heihe,CN,50.232,127.495
+Laohekou,CN,32.362,111.679
+Zhongxiang,CN,31.17,112.582
+Xinghua,CN,32.914,119.848
+Gao'an,CN,28.421,115.373
+Hunchun,CN,42.865,130.356
+Lingyuan,CN,41.241,119.396
+Rushan,CN,36.92,121.535
+Chongzhou,CN,30.626,103.672
+Rijeka,HR,45.327,14.442
+Santa Clara,CU,22.407,-79.965
+Guantanamo,CU,20.143,-75.203
+La Vega,DO,19.224,-70.531
+San Pedro de Macorís,DO,18.462,-69.303
+Manta,EC,-0.949,-80.719
+Beni Suef,EG,29.073,31.098
+Oulu,FI,65.012,25.47
+Krefeld,DE,51.333,6.562
+Guéckédou,GN,8.562,-10.133
+La Ceiba,HN,15.783,-86.792
+Nadiad,IN,22.69,72.871
+Yamunanagar,IN,30.123,77.286
+Singrauli,IN,24.197,82.666
+Khargone,IN,21.826,75.614
+Nagercoil,IN,8.184,77.432
+Thanjavur,IN,10.786,79.138
+Bulandshahr,IN,28.406,77.854
+Sambhal,IN,28.585,78.571
+Probolinggo,ID,-7.744,113.216
+Palangka Raya,ID,-2.207,113.916
+Bitung,ID,1.443,125.194
+Babol,IR,36.545,52.685
+Cagliari,IT,39.217,9.113
+Messina,IT,38.194,15.554
+Duekoue,CI,6.745,-7.343
+Hachinohe,JP,40.512,141.488
+Ota,JP,36.291,139.375
+Petropavl,KZ,54.867,69.133
+Tala,KE,-1.268,37.324
+Alor Gajah,MY,2.386,102.215
+Chukai,MY,4.219,103.423
+Puerto Vallarta,MX,20.641,-105.22
+Delicias,MX,28.191,-105.47
+Toluca,MX,19.293,-99.657
+Tapachula,MX,14.904,-92.261
+Kalay,MM,23.196,94.015
+Groningen,NL,53.219,6.568
+Daura,NG,13.036,8.319
+Owo,NG,7.196,5.587
+Dera Ismail Khan,PK,31.828,70.909
+Ayacucho,PE,-13.16,-74.226
+Santo Tomas,PH,14.108,121.145
+Valencia,PH,7.903,125.09
+Zielona Góra,PL,51.938,15.505
+Ploiești,RO,44.942,26.024
+Podolsk,RU,55.431,37.545
+Veliky Novgorod,RU,58.521,31.276
+Shakhty,RU,47.709,40.215
+Stary Oskol,RU,51.298,37.833
+Bratsk,RU,56.152,101.633
+Syktyvkar,RU,61.669,50.835
+Angarsk,RU,52.544,103.888
+Cartagena,ES,37.616,-0.988
+Moshi,TZ,-3.349,37.344
+Tabora,TZ,-5.02,32.81
+Tunduma,TZ,-9.31,32.768
+Ubon Ratchathani,TH,15.227,104.859
+Tekirdağ,TR,40.978,27.511
+Lutsk,UA,50.745,25.32
+Ternopil,UA,49.556,25.592
+Hialeah,US,25.827,-80.281
+Athens,US,33.96,-83.376
+Las Cruces,US,32.314,-106.78
+Fargo,US,46.877,-96.79
+Rock Hill,US,34.925,-81.025
+Brownsville,US,25.902,-97.498
+Roanoke,US,37.271,-79.941
+Tacoma,US,47.246,-122.438
+Green Bay,US,44.513,-88.013
+Navoiy,UZ,40.103,65.373
+Guanare,VE,9.041,-69.741
+Que Vo,VN,21.153,106.152
+Việt Trì,VN,21.314,105.395
+Cam Ranh,VN,11.917,109.149
+Tân Châu,VN,10.8,105.24
+Kafue,ZM,-15.745,28.176
+Sidi Bel Abbes,DZ,35.191,-0.634
+Gualeguaychu,AR,-33.008,-58.511
+Baliadangi,BD,26.086,88.276
+Adamdighi,BD,24.821,89.043
+Criciúma,BR,-28.679,-49.37
+Luziânia,BR,-16.254,-47.95
+Passo Fundo,BR,-28.255,-52.397
+Talca,CL,-35.427,-71.666
+Zhaodong,CN,46.072,125.986
+Xinmi,CN,34.531,113.376
+Anlu,CN,31.258,113.683
+Xilinhot,CN,43.931,116.079
+Yizheng,CN,32.275,119.179
+Zhangshu,CN,28.059,115.541
+Xingping,CN,34.299,108.483
+Zhaoyuan,CN,37.354,120.428
+Hejin,CN,35.596,110.706
+Longchang,CN,29.341,105.287
+Rui'an,CN,27.781,120.651
+Yuhuan,CN,28.14,121.228
+Tunja,CO,5.532,-73.362
+Idku,EG,31.306,30.299
+Gonder,ET,12.61,37.467
+Jimma,ET,7.676,36.848
+Bishoftu,ET,8.75,38.982
+Turku,FI,60.452,22.267
+Brest,FR,48.391,-4.485
+Caen,FR,49.181,-0.364
+Rostock,DE,54.089,12.14
+Oberhausen,DE,51.47,6.851
+Lübeck,DE,53.866,10.685
+Erfurt,DE,50.978,11.029
+Heraklion,GR,35.339,25.133
+Gros-Morne Arrondissement,HT,19.672,-72.678
+Nandyal,IN,15.474,78.481
+Munger,IN,25.377,86.473
+Chhapra,IN,25.778,84.751
+Ambikapur,IN,23.123,83.198
+Gandhinagar,IN,23.223,72.649
+Bidar,IN,17.917,77.511
+Hosapete,IN,15.266,76.387
+Burhanpur,IN,21.312,76.229
+Dindigul,IN,10.366,77.969
+Mau,IN,25.939,83.572
+Kharagpur,IN,22.343,87.301
+Lubuklinggau,ID,-3.292,102.87
+Pangkalpinang,ID,-2.121,106.113
+Saveh,IR,35.02,50.365
+Beersheba,IL,31.246,34.793
+Padua,IT,45.408,11.873
+Bouaflé,CI,6.98,-5.746
+Kure,JP,34.248,132.565
+Isesaki,JP,36.311,139.197
+Sepang,MY,2.692,101.752
+Coatzacoalcos,MX,18.141,-94.434
+Beni Mellal,MA,32.334,-6.353
+Myitkyina,MM,25.383,97.4
+Myeik,MM,12.432,98.596
+Almere,NL,52.371,5.219
+Doma,NG,8.392,8.357
+Burutu,NG,5.352,5.508
+Potiskum,NG,11.712,11.076
+Turbat,PK,26.003,63.051
+Muzaffargarh,PK,30.074,71.191
+Abbottabad,PK,34.144,73.213
+Kabankalan,PH,9.989,122.813
+Legazpi,PH,13.139,123.735
+Marawi,PH,8.005,124.285
+Târgu Mureș,RO,46.545,24.561
+Dzerzhinsk,RU,56.238,43.462
+Lyubertsy,RU,55.678,37.894
+Ussurijsk,RU,43.797,131.952
+Waterloo,SL,8.339,-13.07
+Mthatha,ZA,-31.59,28.788
+Gangneung,KR,37.753,128.876
+Icheon,KR,37.281,127.443
+Chungju,KR,36.991,127.926
+A Coruña,ES,43.371,-8.396
+Jerez,ES,36.682,-6.138
+Pamplona,ES,42.818,-1.644
+Ad-Damazin,SD,11.807,34.366
+Deir ez-Zor,SY,35.333,40.15
+Zhubei City,TW,24.84,121.004
+Ifakara,TZ,-8.132,36.685
+Çerkezköy,TR,41.286,27.999
+Viranşehir,TR,37.233,39.762
+Bila Tserkva,UA,49.797,30.116
+Norwich,GB,52.629,1.292
+Chico,US,39.728,-121.837
+Gainesville,US,29.652,-82.325
+Deltona,US,28.905,-81.227
+Evansville,US,37.97,-87.572
+Portland,US,43.657,-70.259
+Fayetteville,US,35.053,-78.878
+College Station,US,30.618,-96.346
+Amarillo,US,35.207,-101.837
+Cúa,VE,10.165,-66.887
+Coro,VE,11.406,-69.668
+Puerto Cabello,VE,10.468,-68.044
+Acarigua,VE,9.551,-69.203
+An Nhơn,VN,13.887,109.113
+Ibb,YE,13.97,44.178
+Chingola,ZM,-12.547,27.86
+Taloqan,AF,36.735,69.541
+Durrës,AL,41.313,19.446
+Tiaret,DZ,35.366,1.319
+Tebessa,DZ,35.404,8.121
+Soyo,AO,-6.139,12.369
+Saurimo,AO,-9.659,20.398
+San Luis,AR,-33.302,-66.337
+Comodoro Rivadavia,AR,-45.863,-67.475
+Hobart,AU,-42.883,147.328
+Barlekha,BD,24.705,92.193
+Charleroi,BE,50.412,4.445
+Liège,BE,50.645,5.574
+Sobral,BR,-3.684,-40.356
+Rio Claro,BR,-22.41,-47.56
+Araçatuba,BR,-21.208,-50.439
+Valparaíso de Goiás,BR,-16.069,-47.976
+Battambang,KH,13.102,103.2
+Dschang,CM,5.447,10.053
+Barrie,CA,44.389,-79.69
+Arica,CL,-18.479,-70.321
+Iquique,CL,-20.214,-70.152
+Yong'an,CN,25.944,117.36
+Lianjiang,CN,21.612,110.282
+Luoding,CN,22.771,111.565
+Dengfeng,CN,34.455,113.044
+Xingyang,CN,34.788,113.373
+Changge,CN,34.216,113.768
+Dangyang,CN,30.824,111.782
+Zhijiang,CN,30.428,111.755
+Ruichang,CN,29.677,115.676
+Dunhua,CN,43.369,128.227
+Kaiyuan,CN,42.543,124.038
+Golmud,CN,36.401,94.903
+Changyi,CN,36.839,119.401
+Yucheng,CN,36.934,116.633
+Jiexiu,CN,37.031,111.915
+Emeishan,CN,29.602,103.482
+Lushui,CN,25.826,98.857
+Kaiyuan,CN,23.717,103.265
+Barrancabermeja,CO,7.067,-73.853
+San Luis de Palenque,CO,5.422,-71.731
+Tuluá,CO,4.086,-76.197
+Boyeros,CU,23.0,-82.388
+Limassol,CY,34.685,33.033
+Besançon,FR,47.238,6.024
+Siguiri,GN,11.42,-9.175
+Ongole,IN,15.506,80.05
+Eluru,IN,16.71,81.115
+Anand,IN,22.559,72.963
+Bhiwani,IN,28.793,76.139
+Ambala,IN,30.384,76.77
+Deoghar,IN,24.49,86.699
+Raichur,IN,16.198,77.353
+Khandwa,IN,21.82,76.356
+Morena,IN,26.491,77.981
+Dewas,IN,22.964,76.055
+Bhind,IN,26.565,78.789
+Puri,IN,19.808,85.825
+Amroha,IN,28.907,78.471
+Haldia,IN,22.028,88.063
+Berhampore,IN,24.104,88.251
+Salatiga,ID,-7.33,110.5
+Pemalang,ID,-6.89,109.381
+Birjand,IR,32.866,59.221
+Sirjan,IR,29.449,55.672
+Khoy,IR,38.548,44.951
+Samarra,IQ,34.2,43.9
+Al-Shatrah,IQ,31.41,46.176
+Parma,IT,44.802,10.328
+Taranto,IT,40.471,17.243
+Matsue,JP,35.468,133.049
+Kumagaya,JP,36.147,139.389
+Suzuka,JP,34.882,136.584
+Higashihiroshima,JP,34.427,132.742
+Numazu,JP,35.096,138.863
+Kisii,KE,-0.669,34.768
+Lahad Datu,MY,5.022,118.328
+Khouribga,MA,32.886,-6.909
+Anjanapura,MM,20.365,93.273
+Myawaddy,MM,16.687,98.507
+Butwal,NP,27.7,83.466
+Tilburg,NL,51.556,5.089
+Ubulu,NG,5.799,6.92
+Nempi,NG,5.775,6.928
+Rason,KP,42.25,130.311
+Kusong,KP,39.979,125.252
+Kimchaek,KP,40.674,129.199
+Trondheim,NO,63.43,10.395
+Jacobabad,PK,28.281,68.436
+Mandi Bahauddin,PK,32.585,73.491
+Ahmedpur East,PK,29.144,71.263
+Shikarpur,PK,27.956,68.641
+Cajamarca,PE,-7.157,-78.517
+Huánuco,PE,-9.929,-76.239
+Koronadal,PH,6.5,124.844
+Pagadian,PH,7.825,123.437
+Częstochowa,PL,50.812,19.113
+Radom,PL,51.402,21.154
+Toruń,PL,53.01,18.605
+Rzeszów,PL,50.037,22.005
+Oradea,RO,47.055,21.929
+Sabt Al 'Alayah,SA,19.563,41.958
+Vigo City,ES,42.238,-8.725
+Ad-Damir,SD,17.583,33.969
+Pingtung City,TW,22.663,120.492
+Khujand,TJ,40.284,69.619
+Mpanda,TZ,-6.343,31.073
+Iringa,TZ,-7.779,35.697
+Daşoguz,TM,41.833,59.971
+Mbarara City,UG,-0.611,30.653
+Luton,GB,51.878,-0.415
+Warrington,GB,53.39,-2.594
+Portsmouth,GB,50.8,-1.091
+Santa Barbara,US,34.422,-119.703
+Waterbury,US,41.554,-73.044
+Kalamazoo,US,42.292,-85.587
+Grand Rapids,US,42.963,-85.668
+Clarksville,US,36.528,-87.359
+Termez,UZ,37.244,67.283
+Calabozo,VE,8.921,-67.423
+Thuan Thanh,VN,21.048,106.092
+Da Lat,VN,11.94,108.438
+Vĩnh Long,VN,10.255,105.971
+Cao Lãnh,VN,10.453,105.631
+Mazabuka,ZM,-15.858,27.761
+Ouargla,DZ,31.944,5.322
+Skikda,DZ,36.88,6.908
+Tômbwa,AO,-15.802,11.854
+Seles,AO,-11.407,14.301
+Caconda,AO,-13.739,15.062
+Dhamoirhat,BD,25.156,88.833
+Dinajpur,BD,25.626,88.635
+Narsingdi,BD,23.92,90.715
+Sacaba,BO,-17.404,-66.04
+Nossa Senhora do Socorro,BR,-10.855,-37.126
+Castanhal,BR,-1.293,-47.922
+Rio Grande,BR,-32.033,-52.099
+New Fribourg,BR,-22.28,-42.533
+Itabuna,BR,-14.793,-39.275
+Cachoeiro de Itapemirim,BR,-20.849,-41.113
+Burgas,BG,42.494,27.472
+Burlington,CA,43.325,-79.797
+St. John's,CA,47.565,-52.707
+Tianchang,CN,32.669,118.999
+Jieshou,CN,33.262,115.354
+Huating,CN,35.218,106.649
+Taishan,CN,22.254,112.788
+Cenxi,CN,22.921,110.99
+Pingguo,CN,23.332,107.586
+Hengzhou,CN,22.683,109.258
+Pingquan,CN,41.006,118.689
+Shenzhou,CN,38.0,115.556
+Wuchang,CN,44.93,127.161
+Lingbao,CN,34.545,110.88
+Jingshan,CN,31.016,113.128
+Hanchuan,CN,30.656,113.833
+Yuanjiang,CN,28.848,112.349
+Diaobingshan,CN,42.453,123.545
+Fengcheng,CN,40.45,124.064
+Qufu,CN,35.596,116.988
+Kuqa,CN,41.713,82.954
+Pilsen,CZ,49.748,13.378
+Odense,DK,55.4,10.385
+Suhaj,EG,26.548,31.699
+Mek'elē,ET,13.497,39.477
+Suva,FJ,-18.142,178.442
+Saint-Nazaire,FR,47.273,-2.214
+Limoges,FR,45.835,1.264
+Hagen,DE,51.358,7.473
+Kankan,GN,10.384,-9.307
+El Progreso,HN,15.401,-87.812
+Kecskemét,HU,46.908,19.692
+Morbi,IN,22.818,70.835
+Hazaribagh,IN,23.992,85.362
+Fatehpur,IN,25.929,80.811
+Raebareli,IN,26.221,81.247
+Orai,IN,25.986,79.453
+Bahraich,IN,27.575,81.595
+Tanjung Balai,ID,2.97,99.802
+Lhokseumawe,ID,5.179,97.148
+Merauke,ID,-8.49,140.396
+Prabumulih,ID,-3.438,104.231
+Purwakarta,ID,-6.556,107.442
+Palopo,ID,-3.0,120.192
+Pasuruan,ID,-7.64,112.907
+Bukan,IR,36.522,46.211
+Semnan,IR,35.577,53.395
+Amiriyeh,IR,36.027,54.141
+Prato,IT,43.881,11.097
+Brescia,IT,45.54,10.22
+Yamaguchi,JP,34.178,131.474
+Tottori,JP,35.494,134.222
+Kofu,JP,35.665,138.571
+Hitachi,JP,36.599,140.65
+Odawara,JP,35.265,139.152
+Joetsu,JP,37.148,138.236
+Anjo,JP,34.948,137.076
+Kokshetau,KZ,53.285,69.381
+Gharyan,LY,32.172,13.021
+Fianarantsoa,MG,-21.456,47.085
+Kota Tinggi,MY,1.734,103.901
+Ayer Keroh,MY,2.256,102.292
+Ciudad del Carmen,MX,18.652,-91.815
+El Jadida,MA,33.243,-8.499
+Quelimane,MZ,-17.878,36.89
+Iwo,NG,7.633,4.183
+Bida,NG,9.083,6.017
+Hyesan,KP,41.403,128.178
+Jongju,KP,39.693,125.21
+Chishtian Sharif,PK,29.795,72.858
+Jhelum,PK,32.925,73.719
+Tanauan,PH,14.085,121.153
+Malaybalay,PH,8.155,125.131
+San Carlos,PH,15.927,120.348
+Digos,PH,6.744,125.356
+Calbayog,PH,12.067,124.595
+Roxas City,PH,11.583,122.753
+Sosnowiec,PL,50.278,19.134
+Rybinsk,RU,58.049,38.856
+Pskov,RU,57.817,28.334
+Balakovo,RU,52.018,47.819
+Orsk,RU,51.231,58.474
+Armavir,RU,44.999,41.129
+Abakan,RU,53.721,91.441
+Kenema,SL,7.886,-11.186
+Erigavo,SO,10.618,47.37
+Klerksdorp,ZA,-26.863,26.666
+Oviedo City,ES,43.362,-5.848
+Geneva,CH,46.202,6.147
+Al-Hasaka,SY,36.501,40.747
+Bokhtar,TJ,37.836,68.782
+Ruangwa District,TZ,-10.067,38.927
+Düzce,TR,40.839,31.16
+Bodrum,TR,37.034,27.431
+Kırıkkale,TR,39.841,33.506
+Mardin,TR,37.321,40.725
+Aberdeen,GB,57.148,-2.093
+Cedar Rapids,US,41.976,-91.67
+Sioux Falls,US,43.548,-96.729
+Knoxville,US,35.96,-83.921
+Waco,US,31.555,-97.133
+League City,US,29.507,-95.095
+Vancouver,US,45.631,-122.674
+Carúpano,VE,10.649,-63.254
+Serenje,ZM,-13.232,30.237
+Chlef,DZ,36.165,1.332
+Bejaia,DZ,36.751,5.064
+Cuango,AO,-9.147,18.043
+Dundo,AO,-7.381,20.834
+La Rioja,AR,-29.413,-66.856
+Geelong,AU,-38.149,144.36
+Chapainawabganj,BD,24.595,88.271
+Baranavichy,BY,53.132,26.018
+Kandi,BJ,11.131,2.932
+Bragança Paulista,BR,-22.952,-46.542
+Santa Bárbara d'Oeste,BR,-22.754,-47.414
+Jaraguá do Sul,BR,-26.49,-49.078
+Guarapuava,BR,-25.395,-51.462
+Ilhéus,BR,-14.793,-39.045
+Oshawa,CA,43.898,-78.864
+Mingguang,CN,32.784,118.013
+Fuding,CN,27.328,120.213
+Hulin,CN,45.764,132.97
+Yingcheng,CN,30.933,113.566
+Yidu,CN,30.382,111.444
+Lianyuan,CN,27.696,111.659
+Dalad,CN,40.409,110.026
+Jungar,CN,40.09,111.268
+Jurong,CN,31.948,119.163
+Gongzhuling,CN,43.503,124.813
+Gaizhou,CN,40.407,122.351
+Yuanping,CN,38.73,112.704
+Tengchong,CN,25.028,98.494
+Santander de Quilichao,CO,3.008,-76.486
+Portoviejo,EC,-1.053,-80.453
+Loja,EC,-3.997,-79.202
+Shibin El Kawm,EG,30.555,31.01
+Sonsonate,SV,13.721,-89.727
+Annecy,FR,45.899,6.129
+Toulon,FR,43.126,5.93
+Reims,FR,49.258,4.032
+Potsdam,DE,52.401,13.059
+Hamm,DE,51.681,7.819
+Obuasi,GH,6.212,-1.689
+Kindia,GN,10.037,-12.826
+Port-de-Paix,HT,19.939,-72.831
+Saint-Michel-de-l'Atalaye,HT,19.374,-72.333
+Adoni,IN,15.626,77.272
+Chittoor,IN,13.216,79.097
+Mahesana,IN,23.602,72.387
+Surendranagar,IN,22.723,71.648
+Sirsa,IN,29.537,75.038
+Alappuzha,IN,9.492,76.329
+Guna,IN,24.648,77.316
+Shivpuri,IN,25.424,77.655
+Sambalpur,IN,21.471,83.976
+Mohali,IN,30.691,76.711
+Khammam,IN,17.247,80.15
+Jaunpur,IN,25.747,82.689
+Unnao,IN,26.544,80.487
+Sitapur,IN,27.562,80.684
+Raiganj,IN,25.627,88.132
+Nabadwip,IN,23.409,88.366
+Tebing Tinggi,ID,3.327,99.162
+Langsa,ID,4.473,97.968
+Sumedang,ID,-6.86,107.921
+Padangsidimpuan,ID,1.373,99.273
+Banjar,ID,-7.37,108.542
+Madiun,ID,-7.629,111.517
+Tal Afar,IQ,36.374,42.443
+Modena,IT,44.646,10.926
+Trieste,IT,45.65,13.777
+Reggio Calabria,IT,38.104,15.64
+Uji,JP,34.885,135.8
+Toyokawa,JP,34.828,137.379
+Kota Kinabatangan,MY,5.589,117.847
+Pasir Mas,MY,6.042,102.143
+San Cristóbal de Las Casas,MX,16.735,-92.639
+Poza Rica,MX,20.532,-97.454
+San Juan del Río,MX,20.395,-99.986
+San Luis Río Colorado,MX,32.439,-114.772
+Thanlyin,MM,16.765,96.251
+Sittwe,MM,20.139,92.897
+Meiktila,MM,20.881,95.862
+Nijmegen,NL,51.847,5.864
+Hamilton,NZ,-37.788,175.282
+León,NI,12.435,-86.879
+Twon-Brass,NG,4.31,6.241
+Epe,NG,6.586,3.976
+Uromi,NG,6.709,6.33
+Biu,NG,10.615,12.191
+Sukchon-up,KP,39.414,125.621
+Khanpur,PK,28.648,70.656
+Khairpur,PK,27.527,68.759
+Khuzdar,PK,27.8,66.617
+Pakpattan,PK,30.342,73.389
+Daska,PK,32.332,74.351
+Sullana,PE,-4.89,-80.687
+Chincha Alta,PE,-13.418,-76.133
+Tarapoto,PE,-6.488,-76.36
+Panabo,PH,7.3,125.681
+Kielce,PL,50.872,20.631
+Braga,PT,41.551,-8.428
+Brăila,RO,45.272,27.974
+Yuzhno-Sakhalinsk,RU,46.957,142.727
+Biysk,RU,52.539,85.215
+Norilsk,RU,69.35,88.201
+Saint-Louis,SN,16.028,-16.505
+Anseong,KR,37.008,127.28
+Seosan,KR,36.784,126.45
+Renk,SS,11.752,32.809
+Castelló de la Plana,ES,39.986,-0.038
+Albacete,ES,38.995,-1.856
+Al-Qamishli,SY,37.05,41.231
+Bunda,TZ,-2.023,33.872
+Det Udom,TH,14.904,105.076
+Bolu,TR,40.733,31.611
+Edirne,TR,41.676,26.559
+Akhisar,TR,38.924,27.84
+Karaman,TR,37.181,33.219
+Budaka town,UG,1.016,33.949
+Peterborough,GB,52.573,-0.243
+Southend-on-Sea,GB,51.539,0.713
+Chelmsford,GB,51.735,0.473
+St Helens,GB,53.454,-2.734
+Bournemouth,GB,50.72,-1.88
+Telford,GB,52.678,-2.451
+Nampa,US,43.578,-116.562
+Aurora,US,41.757,-88.315
+Bloomington,US,39.167,-86.534
+Bowling Green,US,36.993,-86.443
+Gastonia,US,35.262,-81.184
+Providence,US,41.824,-71.413
+Abilene,US,32.446,-99.748
+Newport News,US,36.978,-76.43
+Cam Pha Ward,VN,21.01,107.273
+Long Khánh,VN,10.929,107.242
+Tuy Hoa,VN,13.087,109.307
+Mukalla,YE,14.542,49.123
+Mongu,ZM,-15.267,23.137
+Bir El Djir,DZ,35.72,-0.568
+Bordj Bou Arreridjj,DZ,36.074,4.761
+Bechar,DZ,31.616,-2.218
+Cacula,AO,-14.495,14.117
+Catumbela,AO,-12.433,13.543
+Townsville,AU,-19.257,146.824
+Chandpur,BD,23.226,90.655
+Tangail,BD,24.251,89.915
+Sirajganj,BD,24.457,89.706
+Aplahoué,BJ,6.94,1.675
+Bohicon,BJ,7.182,2.07
+Malanville,BJ,11.862,3.386
+Timon,BR,-5.1,-42.831
+Araguaína,BR,-7.194,-48.206
+Barra Mansa,BR,-22.543,-44.169
+Porto Seguro,BR,-16.443,-39.064
+Itu,BR,-23.264,-47.3
+Angra dos Reis,BR,-23.006,-44.316
+Pindamonhangaba,BR,-22.936,-45.462
+Teresópolis,BR,-22.416,-42.975
+Siem Reap,KH,13.362,103.859
+Puerto Montt,CL,-41.472,-72.94
+Tongcheng,CN,31.038,116.969
+Fu'an,CN,27.091,119.643
+Heshan,CN,22.769,112.959
+Xingren,CN,25.436,105.191
+Botou,CN,38.076,116.57
+Weihui,CN,35.413,114.063
+Yicheng,CN,31.721,112.253
+Changning,CN,26.425,112.394
+Ongniud,CN,42.933,119.0
+Leping,CN,28.98,117.148
+Longnan,CN,24.905,114.8
+Dehui,CN,44.535,125.695
+Hancheng,CN,35.476,110.451
+Yongji,CN,34.866,110.445
+Mile,CN,24.414,103.413
+Jiangshan,CN,28.742,118.623
+Ipiales,CO,0.824,-77.635
+Florencia,CO,1.616,-75.614
+Las Tunas,CU,20.957,-76.954
+Bayamo,CU,20.373,-76.649
+Kindu,CD,-2.949,25.918
+Uvira,CD,-3.406,29.138
+Riobamba,EC,-1.673,-78.648
+Ambato,EC,-1.242,-78.629
+New Borj El Arab,EG,30.87,29.6
+Banha,EG,30.462,31.184
+Idfu,EG,24.98,32.875
+Santa Ana,SV,13.995,-89.557
+Dessie,ET,11.123,39.635
+Osnabrück,DE,52.272,8.048
+Mülheim an der Ruhr,DE,51.427,6.883
+Villanueva,HN,15.316,-87.993
+Chirala,IN,15.836,80.364
+Bharuch,IN,21.708,72.996
+Gandhidham,IN,23.072,70.132
+Jind,IN,29.315,76.314
+Shimla,IN,31.104,77.171
+Adityapur,IN,22.79,86.159
+Hoshiarpur,IN,31.533,75.903
+Tonk,IN,26.161,75.786
+Cuddalore,IN,11.756,79.763
+Jagtial,IN,18.796,78.916
+Faizabad,IN,26.781,82.149
+Medinipur,IN,22.421,87.327
+Cianjur,ID,-6.821,107.14
+Metro,ID,-5.115,105.308
+Baturaja,ID,-4.124,104.168
+Dorud,IR,33.499,49.053
+Shahin Shahr,IR,32.856,51.558
+Ilam,IR,33.638,46.42
+Malayer,IR,34.292,48.822
+Mahabad,IR,36.765,45.722
+Lahijan,IR,37.206,50.003
+Guiglo,CI,6.549,-7.496
+Lakota,CI,5.851,-5.683
+Portmore,JM,17.972,-76.874
+Takaoka,JP,36.736,137.019
+Izumo,JP,35.367,132.755
+Tomakomai,JP,42.634,141.605
+Nishio,JP,34.822,137.07
+Hirosaki,JP,40.603,140.464
+Oyama,JP,36.316,139.801
+Hadano,JP,35.375,139.22
+Obihiro,JP,42.924,143.197
+Iwata,JP,34.718,137.852
+Kushiro,JP,42.985,144.382
+Temirtau,KZ,50.059,72.954
+Taldykorgan,KZ,45.018,78.382
+Toliara,MG,-23.354,43.67
+Pontian Kechil,MY,1.487,103.388
+Teluk Intan,MY,4.023,101.026
+Temerloh,MY,3.451,102.419
+Jiutepec,MX,18.882,-99.177
+Lerma,MX,19.286,-99.512
+Guadalupe,MX,22.747,-102.516
+Chetumal,MX,18.502,-88.296
+Podgorica,ME,42.442,19.262
+Aït Melloul,MA,30.339,-9.504
+Dakhla,MA,23.694,-15.943
+Biratnagar,NP,26.462,87.282
+Nepalgunj,NP,28.059,81.626
+Nouméa,NC,-22.275,166.442
+Maradi,NE,13.501,7.103
+Tessaoua,NE,13.756,7.99
+Zinder,NE,13.806,8.989
+Huichon,KP,40.171,126.276
+Dadu,PK,26.727,67.78
+Mastuj,PK,36.277,72.515
+Muridke,PK,31.801,74.254
+Dagupan,PH,16.043,120.334
+Polomolok,PH,6.22,125.063
+San Miguel,PH,15.141,120.977
+Surigao City,PH,9.791,125.494
+Toledo,PH,10.375,123.634
+Sorsogon City,PH,12.971,124.005
+Tuguegarao,PH,17.612,121.73
+Olsztyn,PL,53.777,20.477
+Bielsko-Biala,PL,49.822,19.045
+Gliwice,PL,50.294,18.666
+Bayamón,PR,18.399,-66.156
+Prokopyevsk,RU,53.888,86.749
+Syzran,RU,53.155,48.474
+Volgodonsk,RU,47.518,42.153
+Arar,SA,30.982,41.016
+Kaolack,SN,14.139,-16.076
+Honiara,SB,-9.431,159.955
+Dangjin,KR,36.89,126.646
+Andong,KR,36.563,128.726
+Burgos city,ES,42.344,-3.697
+Almeria,ES,36.841,-2.463
+Uppsala,SE,59.859,17.639
+Basel,CH,47.558,7.588
+Singida,TZ,-4.82,34.75
+Erciş,TR,39.029,43.359
+Turgutlu,TR,38.5,27.708
+Niğde,TR,37.97,34.676
+Fethiye,TR,36.622,29.115
+Bandırma,TR,40.355,27.97
+Mary,TM,37.594,61.84
+Colchester,GB,51.89,0.899
+Doncaster,GB,53.523,-1.134
+Rogers,US,36.335,-94.119
+Oceanside,US,33.196,-117.379
+Fort Lauderdale,US,26.122,-80.143
+Waterloo,US,42.498,-92.333
+High Point,US,35.956,-80.005
+Midland,US,31.997,-102.078
+La Victoria,VE,10.228,-67.325
+Upata,VE,8.007,-62.398
+San Fernando de Apure,VE,7.884,-67.471
+Bạc Liêu,VN,9.286,105.724
+Kon Tum,VN,14.348,108.0
+Gia Rai,VN,9.238,105.456
+Phủ Lý,VN,20.531,105.919
+Barika,DZ,35.385,5.37
+Guelma,DZ,36.465,7.431
+M'Sila,DZ,35.709,4.537
+Souk Ahras,DZ,36.283,7.954
+Bocoio,AO,-12.469,14.137
+Quibala,AO,-10.733,14.981
+Moçâmedes,AO,-15.195,12.146
+N'dalatando,AO,-9.298,14.914
+San Fernando del Valle de Catamarca,AR,-28.469,-65.779
+Río Cuarto,AR,-33.124,-64.349
+Kaliakair,BD,24.078,90.21
+Basail,BD,24.23,90.052
+Feni,BD,23.007,91.397
+Ouidah,BJ,6.367,2.085
+Kétou,BJ,7.36,2.602
+Quillacollo,BO,-17.398,-66.281
+Lages,BR,-27.817,-50.326
+Poços de Caldas,BR,-21.79,-46.565
+Toledo,BR,-24.722,-53.74
+Barreiras,BR,-12.144,-44.997
+Patos de Minas,BR,-18.604,-46.51
+Jequié,BR,-13.86,-40.072
+Atibaia,BR,-23.118,-46.555
+Abaetetuba,BR,-1.722,-48.879
+Itapetininga,BR,-23.589,-48.048
+Caxias,BR,-4.865,-43.354
+Rio das Ostras,BR,-22.527,-41.945
+Ruse,BG,43.848,25.954
+Gitega,BI,-3.428,29.925
+Greater Sudbury,CA,46.493,-80.991
+Sherbrooke,CA,45.403,-71.889
+Praia,CV,14.916,-23.51
+Chillán,CL,-36.607,-72.103
+Copiapó,CL,-27.366,-70.332
+Calama,CL,-22.462,-68.927
+Zhengding,CN,38.153,114.577
+Hailun,CN,47.458,126.957
+Huadian,CN,42.969,126.743
+Da'an,CN,45.506,124.279
+Donggang,CN,39.861,124.147
+Xiashan,CN,36.518,119.424
+Gujiao,CN,37.907,112.169
+Houma,CN,35.619,111.366
+Shifang,CN,31.13,104.164
+Shigatse,CN,29.271,88.881
+Gejiu,CN,23.362,103.158
+Uribia,CO,11.715,-72.266
+Jamundí,CO,3.262,-76.541
+Pinar del Rio,CU,22.417,-83.7
+Boma,CD,-5.85,13.05
+El Arish,EG,31.124,33.798
+Akhmim,EG,26.563,31.743
+Tartu,EE,58.378,26.729
+Hawassa,ET,7.048,38.479
+Amiens,FR,49.894,2.296
+Dijon,FR,47.322,5.041
+Kutaisi,GE,42.272,42.705
+Darmstadt,DE,49.873,8.651
+Oldenburg,DE,53.139,8.215
+Solingen,DE,51.172,7.085
+Leverkusen,DE,51.032,6.988
+Neuss,DE,51.198,6.692
+Herne,DE,51.538,7.22
+Ludwigshafen,DE,49.47,8.438
+Tema,GH,5.66,-0.01
+Cape Coast,GH,5.108,-1.242
+Tenali,IN,16.238,80.646
+Proddatur,IN,14.756,78.55
+Saharsa,IN,25.876,86.593
+Rajnandgaon,IN,21.096,81.029
+Navsari,IN,20.952,72.932
+Narnaul,IN,28.044,76.106
+Bagodar,IN,24.078,85.832
+Palghar Gold Fields,IN,12.955,78.273
+Vidisha,IN,23.521,77.806
+Chiplun,IN,17.533,73.512
+Batala,IN,31.819,75.2
+Kanchipuram,IN,12.836,79.705
+Erode,IN,11.331,77.728
+Mahbubnagar,IN,16.743,77.992
+Budaun,IN,28.037,79.123
+Bontang,ID,0.124,117.472
+Brebes,ID,-6.871,109.037
+Tanjung Balai Karimun,ID,1.0,103.428
+Pangkalan Kerinci,ID,0.385,101.858
+Maragheh,IR,37.391,46.244
+Shahr-e Kord,IR,32.326,50.85
+Borazjan,IR,29.266,51.212
+Perugia,IT,43.112,12.389
+Livorno,IT,43.551,10.309
+Ravenna,IT,44.416,12.202
+Abengourou,CI,6.727,-3.497
+Ferkessédougou,CI,9.594,-5.198
+Adzopé,CI,6.106,-3.864
+Ube,JP,33.952,131.247
+Matsusaka,JP,34.578,136.528
+Miyakonojo,JP,31.72,131.061
+Ogaki,JP,35.36,136.613
+Tochigi,JP,36.382,139.734
+Ueda,JP,36.402,138.249
+Hitachinaka,JP,36.396,140.535
+Juja,KE,-1.101,37.016
+Kitui,KE,-1.367,38.017
+Sidon,LB,33.564,35.375
+Kota Samarahan,MY,1.464,110.489
+Dungun,MY,4.764,103.418
+Ségou,ML,13.442,-6.268
+Salamanca,MX,20.571,-101.192
+Ciudad Acuña,MX,29.321,-100.96
+Manzanillo,MX,19.051,-104.316
+Cuautla de Morelos,MX,18.829,-98.943
+Nador,MA,35.174,-2.928
+Taza,MA,34.23,-4.01
+Kyaung Kone,MM,17.091,95.184
+Thongwa,MM,16.761,96.524
+Ghorahi,NP,28.039,82.487
+Haarlem,NL,52.389,4.639
+Arnhem,NL,51.984,5.911
+Tauranga,NZ,-37.686,176.168
+Ikom,NG,5.963,8.724
+Gwagwalada,NG,8.936,7.086
+Oshogbo,NG,7.779,4.554
+Oron,NG,4.817,8.237
+Geidam,NG,12.895,11.926
+Bahawalnagar,PK,29.994,73.253
+Chichawatni,PK,30.532,72.691
+Gojra,PK,31.148,72.686
+Panjgur,PK,26.962,64.115
+Samundri,PK,31.065,72.959
+Nuevo Chimbote,PE,-9.122,-78.531
+Ilagan,PH,17.149,121.889
+Sariaya,PH,13.963,121.524
+Cadiz,PH,10.957,123.306
+Kidapawan,PH,7.01,125.091
+Danao,PH,10.52,124.027
+Arad,RO,46.175,21.32
+Novocherkassk,RU,47.411,40.102
+Petropavlovsk-Kamchatsky,RU,53.02,158.647
+Kamensk-Uralsky,RU,56.415,61.918
+Elektrostal,RU,55.785,38.445
+Almetyevsk,RU,54.901,52.296
+Zlatoust,RU,55.167,59.679
+Severodvinsk,RU,64.563,39.824
+Abudwak,SO,6.246,46.225
+George,ZA,-33.96,22.459
+Seogwipo,KR,33.253,126.561
+Girona,ES,41.979,2.82
+Linköping,SE,58.41,15.625
+Musoma,TZ,-1.5,33.808
+Kebili,TN,33.706,8.97
+Salihli,TR,38.486,28.139
+Tokat,TR,40.323,36.552
+Nazilli,TR,37.91,28.324
+Siirt,TR,37.927,41.942
+Yalova,TR,40.658,29.27
+Ceyhan,TR,37.026,35.817
+Cizre,TR,37.332,42.185
+Melitopol,UA,46.847,35.383
+Oxford,GB,51.752,-1.258
+Slough,GB,51.511,-0.594
+Tuscaloosa,US,33.21,-87.568
+Santa Cruz,US,36.974,-122.029
+Salinas,US,36.674,-121.655
+Lake Charles,US,30.231,-93.217
+Manchester,US,42.996,-71.455
+Dayton,US,39.759,-84.192
+Charleston,US,32.788,-79.94
+Alexandria,US,38.805,-77.047
+Eau Claire,US,44.811,-91.498
+Jizzakh,UZ,40.133,67.823
+Güigüe,VE,10.084,-67.776
+Araure,VE,9.583,-69.224
+Sóc Trăng,VN,9.603,105.973
+Phú Quốc,VN,10.216,103.959
+Ha Tinh,VN,18.343,105.898
+Dong Hoi,VN,17.467,106.604
+Hebron,XW,31.529,35.094
+Nablus,XW,32.221,35.257
+Mufulira,ZM,-12.551,28.241
+El Eulma,DZ,36.153,5.691
+Concordia,AR,-31.397,-58.017
+Cairns,AU,-16.921,145.772
+Naogaon,BD,24.807,88.945
+Jamalpur,BD,24.926,89.944
+Godomey,BJ,6.385,2.343
+Nikki,BJ,9.936,3.209
+Francistown,BW,-21.166,27.503
+Mogi Guaçu,BR,-22.372,-46.943
+Pouso Alegre,BR,-22.234,-45.933
+Alagoinhas,BR,-12.134,-38.421
+Paranaguá,BR,-25.515,-48.523
+Teixeira de Freitas,BR,-17.538,-39.745
+Botucatu,BR,-22.888,-48.441
+Stara Zagora,BG,42.425,25.626
+Giteranyi,BI,-2.517,30.459
+Busoni,BI,-2.526,30.217
+Rumonge,BI,-3.975,29.439
+Abbotsford,CA,49.052,-122.329
+Saguenay,CA,48.406,-71.069
+Valdivia,CL,-39.814,-73.246
+Quilpué,CL,-33.05,-71.442
+Talcahuano,CL,-36.714,-73.114
+Osorno,CL,-40.574,-73.136
+Jian'ou,CN,27.026,118.3
+Yingde,CN,24.208,113.396
+Lianzhou,CN,24.784,112.372
+Enping,CN,22.186,112.3
+Wenchang,CN,19.545,110.793
+Hejian,CN,38.443,116.09
+Anda,CN,46.411,125.329
+Yima,CN,34.745,111.866
+Shishou,CN,29.721,112.407
+Honghu,CN,29.829,113.471
+Danjiangkou,CN,32.543,111.507
+Lengshuijiang,CN,27.658,111.453
+Linxiang,CN,29.477,113.445
+Miluo,CN,28.81,113.061
+Jiaohe,CN,43.72,127.336
+Xingcheng,CN,40.62,120.711
+Caijiapo,CN,34.314,107.614
+Qixia,CN,37.305,120.827
+Linyi National High-Tech Zone,CN,34.987,118.252
+Huozhou,CN,36.569,111.749
+Mianzhu,CN,31.341,104.198
+Xinxing,CN,42.796,93.741
+Kuytun,CN,44.425,84.901
+Chamdo,CN,31.143,97.171
+Jiande,CN,29.476,119.275
+Facatativá,CO,4.81,-74.354
+Split,HR,43.512,16.44
+Cienfuegos,CU,22.146,-80.453
+Matanzas,CU,23.047,-81.578
+Butembo,CD,0.125,29.292
+Aketi,CD,2.736,23.779
+Gandajika,CD,-6.734,23.951
+La Romana,DO,18.423,-68.966
+Puerto Plata,DO,19.798,-70.693
+Hurghada,EG,27.223,33.831
+Kafr Al Sheikh,EG,31.109,30.943
+Keren,ER,15.78,38.454
+Jyväskylä,FI,62.242,25.75
+Nîmes,FR,43.837,4.36
+Aix-en-Provence,FR,43.53,5.447
+Le Mans,FR,48.007,0.197
+Heidelberg,DE,49.409,8.695
+Paderborn,DE,51.718,8.753
+Santa Cruz Barillas,GT,15.804,-91.315
+Szombathely,HU,47.229,16.619
+Hindupur,IN,13.831,77.493
+Hajipur,IN,25.691,85.209
+Sasaram,IN,24.951,84.015
+Raigarh,IN,21.898,83.397
+Veraval,IN,20.91,70.365
+Porbandar,IN,21.641,69.611
+Anantnag,IN,33.737,75.146
+Bhadravathi,IN,13.85,75.704
+Beed,IN,18.99,75.754
+Moga,IN,30.822,75.173
+Pathankot,IN,32.269,75.653
+Abohar,IN,30.145,74.196
+Beawar,IN,26.099,74.313
+Hanumangarh,IN,29.576,74.334
+Tiruvannamalai,IN,12.234,79.076
+Banda,IN,25.474,80.331
+"Lakhimpur, Uttar Pradesh",IN,27.946,80.782
+Barabanki,IN,26.927,81.195
+Krishnanagar,IN,23.406,88.496
+Santipur,IN,23.246,88.444
+Balurghat,IN,25.223,88.778
+Baubau,ID,-5.462,122.606
+Nabire,ID,-3.36,135.502
+Pare-Pare,ID,-4.006,119.624
+Kisaran,ID,2.984,99.629
+Sangatta,ID,0.498,117.536
+Gorontalo,ID,0.538,123.059
+Rangkasbitung,ID,-6.354,106.251
+Gonbad-e Qabus,IR,37.249,55.166
+Rafsanjan,IR,30.402,55.994
+Marvdasht,IR,29.876,52.806
+Simele,IQ,36.857,42.847
+Tikrit,IQ,34.616,43.679
+Kalar,IQ,34.631,45.318
+Salerno,IT,40.68,14.759
+Rimini,IT,44.059,12.568
+Foggia,IT,41.462,15.543
+Méagui,CI,5.404,-6.555
+Imabari,JP,34.066,132.998
+Ashikaga,JP,36.34,139.449
+Yonago,JP,35.428,133.331
+Aqaba,JO,29.527,35.008
+Kericho,KE,-0.367,35.283
+Ajdabiya,LY,30.755,20.223
+Mzuzu,MW,-11.461,34.023
+Tumpat,MY,6.2,102.171
+Kuala Besut,MY,5.828,102.556
+Segamat,MY,2.512,102.814
+Keningau,MY,5.332,116.152
+Villa de Álvarez,MX,19.265,-103.736
+Colima City,MX,19.243,-103.728
+Tete,MZ,-16.16,33.587
+Bilene,MZ,-25.28,33.246
+Gurue,MZ,-15.465,36.987
+Mogok,MM,22.923,96.505
+Dawei,MM,14.08,98.199
+Enschede,NL,52.221,6.894
+Breda,NL,51.589,4.776
+Amersfoort,NL,52.156,5.39
+Jinotega,NI,13.092,-86.003
+Tipitapa,NI,12.196,-86.096
+Dargol,NE,13.917,1.242
+Kontagora,NG,10.4,5.469
+Nguru,NG,12.876,10.454
+Ibiasogbe,NG,5.782,6.907
+Abakaliki,NG,6.321,8.113
+Asaba,NG,6.186,6.73
+Isa,NG,13.203,6.406
+Irele,NG,6.489,4.87
+Hoeryong,KP,42.434,129.754
+Ongjin-eup,KP,37.935,125.363
+Shinpo,KP,40.032,128.191
+Tando Adam,PK,25.762,68.658
+Forward Kahuta,PK,33.884,74.105
+Jaranwala,PK,31.333,73.418
+Muzaffarabad,PK,34.373,73.47
+Attock,PK,33.77,72.361
+Caaguazú District,PY,-25.466,-56.018
+Pikit,PH,7.054,124.672
+Liloan,PH,10.4,123.999
+Sagay,PH,10.896,123.415
+Isabela,PH,6.705,121.971
+Minglanilla,PH,10.246,123.796
+Santiago,PH,16.692,121.548
+Mariveles,PH,14.436,120.49
+Calapan,PH,13.415,121.18
+Mati,PH,6.952,126.217
+Zabrze,PL,50.309,18.786
+Opole,PL,50.667,17.924
+Salsk,RU,46.477,41.541
+Miass,RU,55.051,60.109
+Salavat,RU,53.362,55.925
+Unaizah,SA,26.091,43.986
+Kragujevac,RS,44.013,20.92
+Gwangyang,KR,34.941,127.696
+Malakal,SS,9.539,31.658
+Logroño,ES,42.466,-2.44
+Badajoz,ES,38.878,-6.97
+Lleida,ES,41.615,0.627
+Salamanca,ES,40.965,-5.664
+Rabak,SD,13.184,32.74
+Västerås,SE,59.611,16.546
+Khukhan,TH,14.714,104.2
+Lüleburgaz,TR,41.404,27.355
+Erzincan,TR,39.747,39.491
+Kırşehir,TR,39.146,34.161
+Gulu,UG,2.77,32.304
+Kerch,UA,45.356,36.467
+Cambridge,GB,52.206,0.119
+Dundee,GB,56.461,-2.97
+Poole,GB,50.718,-1.982
+Huddersfield,GB,53.647,-1.782
+Flagstaff,US,35.199,-111.652
+Escondido,US,33.122,-117.081
+Cape Coral,US,26.563,-81.944
+Hollywood,US,26.011,-80.149
+Pembroke Pines,US,26.006,-80.287
+Valdosta,US,30.833,-83.278
+Joliet,US,41.526,-88.084
+Naperville,US,41.773,-88.148
+Champaign,US,40.116,-88.243
+Topeka,US,39.049,-95.678
+Santa Fe,US,35.688,-105.938
+Burlington,US,36.096,-79.438
+Medford,US,42.326,-122.872
+Beaumont,US,30.083,-94.098
+Santa Bárbara del Zulia,VE,8.999,-71.908
+Boconó,VE,9.251,-70.253
+Santa Teresa del Tuy,VE,10.114,-66.776
+Anaco,VE,9.432,-64.467
+Tucupita,VE,9.066,-62.054
+El Vigía,VE,8.612,-71.66
+Villa de Cura,VE,10.039,-67.502
+Cai Lậy,VN,10.408,106.119
+Huong Thuy,VN,16.424,107.656
+Đồng Xoài,VN,11.537,106.902
+Luanshya,ZM,-13.132,28.418
+Epworth,ZW,-17.888,31.157
+Sar-e Pol,AF,36.215,65.933
+Ghazni,AF,33.545,68.413
+Puli Khumri,AF,35.94,68.717
+Balkh,AF,36.758,66.898
+Laghouat,DZ,33.806,2.88
+Touggourt,DZ,33.105,6.067
+Ghardaia,DZ,32.486,3.677
+Medea,DZ,36.265,2.767
+Tizi Ouzou,DZ,36.714,4.049
+Negage,AO,-7.766,15.269
+Porto Amboim,AO,-10.728,13.758
+Villa Krause,AR,-31.582,-68.542
+San Carlos de Bariloche,AR,-41.133,-71.31
+Pabna,BD,24.007,89.245
+Saidpur,BD,25.78,88.895
+Lama,BD,21.755,92.213
+Barysaw,BY,54.224,28.512
+Ouèssè,BJ,8.492,2.426
+Savalou,BJ,7.93,1.978
+La Guardia,BO,-17.892,-63.331
+Banja Luka,BA,44.772,17.192
+Garanhuns,BR,-8.891,-36.493
+Brusque,BR,-27.096,-48.914
+Balneário Camboriú,BR,-26.992,-48.634
+Teófilo Otoni,BR,-17.858,-41.508
+Varginha,BR,-21.557,-45.434
+Muyinga,BI,-2.845,30.339
+Kumba,CM,4.638,9.441
+Kaélé,CM,10.11,14.446
+Nkongsamba,CM,4.953,9.939
+Kelowna,CA,49.888,-119.496
+Guelph,CA,43.546,-80.249
+Lévis,CA,46.803,-71.178
+Trois-Rivières,CA,46.343,-72.543
+St. Catharines,CA,43.158,-79.244
+Moundou,TD,8.565,16.074
+Los Ángeles,CL,-37.471,-72.352
+Fuquan,CN,26.705,107.509
+Bazhou,CN,39.112,116.392
+Gaobeidian,CN,39.324,115.87
+Jinzhou,CN,38.033,115.034
+Nangong,CN,37.356,115.392
+Jiagedaqi,CN,50.406,124.132
+Nenjiang,CN,49.173,125.231
+Mengzhou,CN,34.907,112.792
+Qinyang,CN,35.086,112.942
+Songzi,CN,30.175,111.751
+Zixing,CN,25.98,113.231
+Aohan,CN,42.287,119.905
+Beizhen,CN,41.596,121.793
+Beipiao,CN,41.8,120.766
+Qingtongxia,CN,38.021,106.074
+Yushu,CN,32.995,97.008
+Wujiaqu,CN,44.165,87.54
+Apartadó,CO,7.885,-76.623
+Zipaquirá,CO,5.023,-74.004
+Sogamoso,CO,5.715,-72.928
+Pitalito,CO,1.845,-76.046
+Buga,CO,3.9,-76.302
+Cartago Municipality,CO,4.747,-75.912
+Madrid,CO,4.737,-74.265
+Willemstad,CW,12.107,-68.935
+Aalborg,DK,57.046,9.922
+Punta Cana,DO,18.557,-68.369
+Verón,DO,18.604,-68.422
+Santa Cruz de Barahona,DO,18.21,-71.101
+Milagro,EC,-2.129,-79.594
+Mallawi,EG,27.732,30.841
+Bilbeis,EG,30.419,31.565
+Marsa Matruh,EG,31.353,27.24
+Dikirnis,EG,31.088,31.595
+Sokoru,ET,7.926,37.418
+Port-Gentil,GA,-0.715,8.779
+Regensburg,DE,49.02,12.097
+Göttingen,DE,51.533,9.935
+Larissa,GR,39.638,22.416
+Jean-Rabel,HT,19.856,-73.192
+Bhimavaram,IN,16.543,81.527
+Srikakulam,IN,18.295,83.894
+Madanapalle,IN,13.556,78.501
+Dibrugarh,IN,27.484,94.902
+"Bongaigaon, Assam, India",IN,26.48,90.558
+Dehri,IN,24.908,84.19
+Jehanabad,IN,25.211,84.987
+Siwan,IN,26.218,84.359
+Godhra,IN,22.779,73.625
+Bhuj,IN,23.247,69.668
+Kaithal,IN,29.8,76.399
+Chitradurga,IN,14.227,76.401
+Kolar,IN,13.137,78.134
+Mandya,IN,12.524,76.896
+Mandsaur,IN,24.068,75.074
+Chhindwara,IN,22.058,78.939
+Kumbakonam,IN,10.96,79.382
+Nalgonda,IN,17.05,79.267
+Hathras,IN,27.598,78.055
+Rudrapur,IN,28.971,79.397
+Bankura,IN,23.236,87.066
+Subang,ID,-6.569,107.759
+Jombang,ID,-7.538,112.238
+Karangtengah,ID,-6.802,107.177
+Tembilahan,ID,-0.321,103.162
+Manokwari,ID,-0.861,134.077
+Gunungsitoli,ID,1.29,97.615
+Bima,ID,-8.453,118.728
+Sampang,ID,-7.196,113.251
+Rudsar,IR,37.138,50.293
+Jahrom,IR,28.501,53.57
+Torbat-e Heydarieh,IR,35.274,59.219
+Saqqez,IR,36.243,46.271
+Shahrud,IR,36.42,54.965
+Zabol,IR,31.028,61.495
+Yasuj,IR,30.668,51.582
+Bandar-e Anzali,IR,37.472,49.469
+Langarud,IR,37.196,50.153
+Andimeshk,IR,32.458,48.352
+Suq al-Shuyukh,IQ,30.893,46.464
+Hindiya,IQ,32.543,44.222
+Ashkelon,IL,31.665,34.565
+Rehovot,IL,31.895,34.811
+Bondoukou,CI,8.04,-2.798
+Dabou,CI,5.324,-4.372
+Sinfra,CI,6.617,-5.909
+Agboville,CI,5.931,-4.213
+Fujieda,JP,34.867,138.258
+Fukaya,JP,36.197,139.282
+Okinawa,JP,26.334,127.806
+Koga,JP,36.178,139.755
+Tsuchiura,JP,36.079,140.205
+Shunan,JP,34.055,131.806
+Yaizu,JP,34.867,138.323
+Kusatsu,JP,35.013,135.96
+Tyre,LB,33.272,35.196
+Sabha,LY,27.036,14.429
+Šiauliai,LT,55.934,23.316
+Luxembourg,LU,49.611,6.13
+Jasin,MY,2.308,102.43
+Baling,MY,5.674,100.918
+Fresnillo,MX,23.181,-102.873
+Kanasín,MX,20.935,-89.558
+Córdoba,MX,18.894,-96.935
+Zacatecas City,MX,22.775,-102.572
+H. Ayuntamiento de Ciudad Valles,MX,21.992,-99.01
+San José del Cabo,MX,23.06,-109.703
+Cuauhtémoc,MX,28.401,-106.867
+Bălți,MD,47.762,27.929
+Lichinga,MZ,-13.3,35.246
+Pemba,MZ,-12.974,40.522
+Myingyan,MM,21.459,95.392
+Pyay,MM,18.817,95.217
+Birtamod,NP,26.643,87.991
+Birgunj,NP,27.014,84.876
+Apeldoorn,NL,52.216,5.964
+Masaya,NI,11.974,-86.096
+Birni-N'Konni,NE,13.792,5.248
+Aguié,NE,13.504,7.777
+Ikot Ekpene,NG,5.182,7.713
+Pukchang-up,KP,39.572,126.301
+Lodhran,PK,29.539,71.634
+Khushab,PK,32.29,72.352
+Gwādar,PK,25.148,62.325
+Chakwal,PK,32.933,72.863
+Kamalia,PK,30.727,72.645
+Cauayan,PH,16.935,121.774
+San Jose,PH,12.353,121.068
+Malasiqui,PH,15.92,120.414
+La Trinidad,PH,16.45,120.59
+Ozamiz,PH,8.147,123.846
+Nasugbu,PH,14.073,120.633
+Tabaco,PH,13.359,123.73
+San Jose,PH,15.792,120.989
+Candelaria,PH,13.929,121.425
+Talavera,PH,15.584,120.918
+Jolo,PH,6.053,121.001
+Gingoog,PH,8.823,125.101
+Dipolog,PH,8.586,123.345
+Carcar,PH,10.106,123.641
+Bytom,PL,50.347,18.923
+Carolina,PR,18.381,-65.957
+Bacău,RO,46.556,26.915
+Pitești,RO,44.857,24.872
+Pyatigorsk,RU,44.04,43.071
+Rubtsovsk,RU,51.528,81.218
+Kolomna,RU,55.094,38.767
+Khasavyurt,RU,43.247,46.586
+Maykop,RU,44.606,40.104
+Domodedovo,RU,55.437,37.768
+"Motherwell, Eastern Cape",ZA,-33.801,25.591
+Gimcheon,KR,36.14,128.114
+Tongyeong,KR,34.854,128.433
+Jecheon,KR,37.133,128.191
+Wau,SS,7.7,27.991
+Tarragona,ES,41.117,1.255
+Huelva,ES,37.258,-6.948
+Negombo,LK,7.209,79.833
+Sennar,SD,13.542,33.61
+Jönköping,SE,57.783,14.166
+Bukoba,TZ,-1.331,31.813
+Mtwara,TZ,-10.284,40.179
+Shinyanga,TZ,-3.656,33.427
+Prakhon Chai,TH,14.61,103.081
+Kairouan,TN,35.671,10.101
+Bizerte,TN,37.272,9.871
+Çanakkale,TR,40.146,26.403
+Eregli,TR,37.514,34.047
+Bafra,TR,41.567,35.902
+Silopi,TR,37.249,42.471
+Çarşamba,TR,41.198,36.727
+Nizip,TR,37.01,37.797
+Middlesbrough,GB,54.576,-1.234
+Blackpool,GB,53.818,-3.051
+Bolton,GB,53.578,-2.43
+York,GB,53.959,-1.082
+Yuma,US,32.721,-114.62
+Bridgeport,US,41.179,-73.189
+Stamford,US,41.053,-73.539
+Olathe,US,38.884,-94.819
+Frederick,US,39.416,-77.413
+Columbia,US,34.001,-81.035
+McAllen,US,26.204,-98.23
+Hampton,US,37.026,-76.344
+Charleston,US,38.351,-81.633
+Maldonado,UY,-34.909,-54.958
+Chirchik,UZ,41.473,69.581
+Olmaliq,UZ,40.846,69.607
+Urgench,UZ,41.552,60.631
+Gò Công,VN,10.359,106.675
+Tam Kỳ,VN,15.565,108.494
+Đông Hòa,VN,12.993,109.331
+Hòa Thành,VN,11.285,106.13
+Châu Đốc,VN,10.71,105.117
+Tây Ninh,VN,11.314,106.097
+Dhamar,YE,14.543,44.4
+Chongwe,ZM,-15.327,28.681
+Livingstone,ZM,-17.853,25.861
+Gweru,ZW,-19.462,29.821
+Vlora,AL,40.471,19.491
+Jijel,DZ,36.817,5.771
+El Oued,DZ,33.361,6.861
+Relizane,DZ,35.738,0.555
+Saida,DZ,34.83,0.15
+Bou Saada,DZ,35.213,4.181
+El Bouni,DZ,36.855,7.741
+Jamba,AO,-14.69,16.031
+Chinguar,AO,-12.559,16.338
+San Nicolás de los Arroyos,AR,-33.328,-60.217
+Noakhali,BD,22.864,91.1
+Chuadanga,BD,23.644,88.846
+Ajmiriganj,BD,24.558,91.236
+Sreepur,BD,24.199,90.478
+Pinsk,BY,52.111,26.103
+Bembèrèkè,BJ,10.224,2.668
+Allada,BJ,6.666,2.151
+Bassila,BJ,9.008,1.664
+Trinidad,BO,-14.835,-64.904
+Montero,BO,-17.342,-63.256
+Caraguatatuba,BR,-23.62,-45.413
+Salto,BR,-23.199,-47.291
+Cametá,BR,-2.243,-49.498
+Vitória de Santo Antão,BR,-8.121,-35.294
+Jaú,BR,-22.293,-48.559
+Santa Cruz do Sul,BR,-29.714,-52.429
+Três Lagoas,BR,-20.787,-51.706
+Conselheiro Lafaiete,BR,-20.66,-43.786
+Itapipoca,BR,-3.482,-39.566
+Crato,BR,-7.231,-39.413
+Araras,BR,-22.357,-47.384
+Apucarana,BR,-23.553,-51.461
+Araruama,BR,-22.873,-42.343
+Resende,BR,-22.468,-44.446
+Votorantim,BR,-23.538,-47.442
+Sertãozinho,BR,-21.138,-47.991
+Altamira,BR,-3.204,-52.21
+Barbacena,BR,-21.225,-43.774
+Serei Saophoan,KH,13.588,102.97
+Bibemi,CM,9.313,13.871
+Cambridge,CA,43.36,-80.312
+Whitby,CA,43.88,-78.942
+Kamloops,CA,50.676,-120.339
+Curicó,CL,-34.985,-71.239
+Villa Alemana,CL,-33.044,-71.373
+Shaowu,CN,27.347,117.49
+Danzhou,CN,19.517,109.57
+Suifenhe,CN,44.395,131.156
+Mishan,CN,45.545,131.871
+Bei'an,CN,48.24,126.508
+Shangzhi,CN,45.213,127.963
+Fujin,CN,47.24,132.025
+Zalantun,CN,47.995,122.737
+Yakeshi,CN,49.285,120.728
+Holingol,CN,45.523,119.652
+Tumed Right Banner,CN,40.568,110.518
+Alxa Left Banner,CN,38.832,105.661
+Gongqingcheng,CN,29.238,115.78
+Shulan,CN,44.408,126.941
+Shuangliao,CN,43.515,123.5
+Zichang,CN,37.141,109.67
+Gaoping,CN,35.798,112.923
+Kangding,CN,30.0,101.955
+Yopal,CO,5.336,-72.394
+Fusagasugá,CO,4.345,-74.367
+Malambo,CO,10.865,-74.775
+Rio negro,CO,6.154,-75.374
+Duitama,CO,5.828,-73.034
+Turbo,CO,8.095,-76.729
+Ciego de Ávila,CU,21.842,-78.76
+Larnaca,CY,34.924,33.624
+Kipushi,CD,-11.76,27.237
+Azua,DO,18.453,-70.732
+Ahuachapán,SV,13.923,-89.846
+Harar,ET,9.312,42.128
+Kuopio,FI,62.892,27.678
+Cayenne,GF,4.937,-52.326
+Rustavi,GE,41.543,45.011
+Heilbronn,DE,49.142,9.219
+Ingolstadt,DE,48.763,11.425
+Koforidua,GH,6.1,-0.261
+Kamsar,GN,10.664,-14.583
+Boké,GN,10.952,-14.276
+Comayagua,HN,14.453,-87.638
+Veszprém,HU,47.093,17.908
+Guntakal,IN,15.163,77.377
+Jorhat,IN,26.758,94.208
+Bettiah,IN,26.802,84.507
+Motihari,IN,26.651,84.911
+Jagdalpur,IN,19.087,82.024
+Dahod,IN,22.836,74.256
+Botad,IN,22.169,71.668
+Patan,IN,23.851,72.113
+Palwal,IN,28.141,77.326
+Hassan,IN,13.007,76.099
+Udupi,IN,13.342,74.747
+Palakkad,IN,10.768,76.652
+Neemuch,IN,24.465,74.869
+Pithampur,IN,22.611,75.679
+Damoh,IN,23.84,79.444
+Gondia,IN,21.455,80.196
+Khanna,IN,30.701,76.222
+Dholpur,IN,26.701,77.897
+Rajapalayam,IN,9.446,77.554
+Zahirabad Mandal,IN,17.679,77.615
+Lalitpur,IN,24.694,78.418
+Modinagar,IN,28.832,77.577
+Deoria,IN,26.5,83.783
+Pilibhit,IN,28.629,79.805
+Hardoi,IN,27.401,80.133
+Alipurduar,IN,26.485,89.525
+Basirhat,IN,22.661,88.866
+Pagar Alam,ID,-4.021,103.252
+Payakumbuh,ID,-0.224,100.632
+Pasir Pengarayan,ID,0.894,100.309
+Klaten,ID,-7.705,110.602
+Blitar,ID,-8.098,112.165
+Mojokerto,ID,-7.463,112.432
+Perawang,ID,0.665,101.602
+Indramayu,ID,-6.327,108.323
+Shahreza,IR,32.012,51.865
+Miandoab,IR,36.97,46.099
+Khorramshahr,IR,30.433,48.178
+Jiroft,IR,28.67,57.737
+Marand,IR,38.431,45.774
+Bam,IR,29.106,58.357
+Al Qurna,IQ,31.015,47.433
+Reggio nell'Emilia,IT,44.698,10.63
+Ferrara,IT,44.837,11.619
+Latina,IT,41.467,12.904
+Sassari,IT,40.723,8.561
+Vavoua,CI,7.379,-6.48
+Danané,CI,7.263,-8.155
+Grand-Béréby,CI,4.651,-6.925
+Oumé,CI,6.382,-5.418
+Issia,CI,6.488,-6.589
+Spanish Town,JM,17.996,-76.954
+Isahaya,JP,32.843,130.053
+Ishinomaki,JP,38.434,141.303
+Narita,JP,35.777,140.318
+Onomichi,JP,34.409,133.205
+Iwakuni,JP,34.166,132.219
+Fujinomiya,JP,35.222,138.621
+Iizuka,JP,33.647,130.691
+Ise,JP,34.488,136.709
+Kashihara,JP,34.509,135.793
+Uruma,JP,26.379,127.857
+Ekibastuz,KZ,51.728,75.329
+Tobruk,LY,32.077,23.96
+Antsiranana,MG,-12.278,49.291
+Pasir Puteh,MY,5.836,102.405
+Kuala Kangsar,MY,4.772,100.941
+Kayes,ML,14.443,-11.438
+Iguala de la Independencia,MX,18.347,-99.538
+Hidalgo del Parral,MX,26.929,-105.667
+Tiraspol,MD,46.837,29.611
+Inezgane,MA,30.356,-9.546
+Khemisset,MA,33.83,-6.073
+Mocímboa da Praia,MZ,-11.344,40.358
+Hinthada,MM,17.646,95.461
+Mogaung,MM,25.302,96.942
+Kyauktan,MM,16.635,96.325
+Lashio,MM,22.942,97.745
+Thaton,MM,16.914,97.369
+Pakokku,MM,21.334,95.094
+Ciudad Sandino,NI,12.166,-86.349
+Tanout,NE,14.971,8.878
+Illela,NE,14.459,5.246
+Takum,NG,7.255,9.985
+Ejigbo,NG,7.9,4.317
+Birnin Kebbi,NG,12.457,4.201
+Songnim,KP,38.754,125.646
+Drammen,NO,59.744,10.204
+Barka,OM,23.667,57.882
+Umerkot,PK,25.366,69.74
+Tando Allahyar,PK,25.462,68.72
+Kot Addu,PK,30.469,70.968
+Wazirabad,PK,32.442,74.118
+Layyah,PK,30.965,70.946
+Taunsa Sharif,PK,30.703,70.651
+Encarnacion,PY,-27.338,-55.867
+Huacho,PE,-11.109,-77.61
+Puno,PE,-15.841,-70.028
+Dumaguete,PH,9.305,123.308
+Daraga,PH,13.148,123.712
+Naga,PH,10.208,123.759
+San Carlos,PH,10.486,123.419
+Urdaneta,PH,15.976,120.567
+Rosario,PH,13.845,121.203
+Bayambang,PH,15.809,120.457
+Santo Tomas,PH,7.533,125.623
+Santa Cruz,PH,14.282,121.415
+Rybnik,PL,50.096,18.542
+Ruda Śląska,PL,50.286,18.875
+Berezniki,RU,59.408,56.804
+Nakhodka,RU,42.825,132.893
+Neftekamsk,RU,56.088,54.248
+Kyzyl,RU,51.719,94.43
+Kaspiysk,RU,42.892,47.637
+Nefteyugansk,RU,61.09,72.61
+Kovrov,RU,56.374,41.312
+Serpukhov,RU,54.916,37.42
+Kislovodsk,RU,43.906,42.716
+Derbent,RU,42.058,48.289
+Bataysk,RU,47.139,39.742
+Majmaah,SA,25.904,45.346
+Jizan,SA,16.895,42.558
+Bethelsdorp,ZA,-33.872,25.511
+Mataró,ES,41.54,2.445
+Algeciras,ES,36.131,-5.447
+Al Managil,SD,14.247,32.986
+Örebro,SE,59.275,15.215
+Lausanne,CH,46.522,6.633
+Bern,CH,46.948,7.452
+Tarime,TZ,-1.342,34.38
+Surat Thani,TH,9.14,99.324
+Udon Thani,TH,17.408,102.787
+Dan Khun Thot,TH,15.209,101.769
+Chiang Mai,TH,18.788,98.986
+Nakhon Ratchasima,TH,14.975,102.098
+Hua Hin,TH,12.57,99.957
+Gabes,TN,33.888,10.1
+Bingöl,TR,38.886,40.497
+Ödemiş,TR,38.228,27.977
+Polatlı,TR,39.585,32.144
+Kozan,TR,37.448,35.817
+Nevşehir,TR,38.625,34.715
+Ünye,TR,41.126,37.285
+Elbistan,TR,38.202,37.19
+Giresun,TR,40.918,38.384
+Kastamonu,TR,41.377,33.777
+Lincoln,GB,53.229,-0.54
+Exeter,GB,50.726,-3.527
+Newport,GB,51.588,-2.997
+Visalia,US,36.33,-119.292
+Lehigh Acres,US,26.609,-81.652
+Coral Springs,US,26.271,-80.271
+Bloomington,US,40.48,-88.994
+Columbia,US,38.952,-92.334
+Johnson City,US,36.317,-82.353
+Tyler,US,32.351,-95.301
+St. George,US,37.11,-113.583
+Lynchburg,US,37.414,-79.142
+Yakima,US,46.602,-120.511
+Bellingham,US,48.754,-122.479
+Racine,US,42.731,-87.783
+Kenosha,US,42.585,-87.821
+Angren,UZ,41.021,70.08
+Zaraza,VE,9.35,-65.325
+Táriba,VE,7.821,-72.223
+Chư Sê,VN,13.697,108.077
+Lao Cai,VN,22.5,103.966
+Sa Đéc,VN,10.299,105.767
+Vĩnh Yên,VN,21.308,105.593
+Ba Don,VN,17.757,106.43
+Mansa,ZM,-11.201,28.889
+Baghlan,AF,36.12,68.682
+Ain Beida,DZ,35.795,7.389
+Lucapa,AO,-8.42,20.741
+Ondjiva,AO,-17.071,15.728
+Cachiungo,AO,-12.567,16.227
+Cassongue,AO,-11.853,15.05
+Gabela,AO,-10.851,14.38
+San Rafael,AR,-34.613,-68.331
+Tandil,AR,-37.328,-59.136
+Santa Rosa,AR,-36.62,-64.291
+Río Gallegos,AR,-51.622,-69.215
+Darwin,AU,-12.46,130.841
+Faridpur,BD,23.604,89.842
+Bhairab,BD,24.057,90.98
+Bruges,BE,51.209,3.227
+Pobè,BJ,6.982,2.667
+Warnes,BO,-17.51,-63.165
+Santa Cruz do Capibaribe,BR,-7.948,-36.206
+Guarapari,BR,-20.672,-40.498
+Ji-Paraná,BR,-10.878,-61.928
+Tatuí,BR,-23.349,-47.849
+São Mateus,BR,-18.715,-39.854
+Itaituba,BR,-4.263,-55.988
+Bento Gonçalves,BR,-29.166,-51.52
+Bragança,BR,-1.057,-46.764
+Barretos,BR,-20.553,-48.57
+Sorriso,BR,-12.544,-55.723
+Colatina,BR,-19.535,-40.629
+Arapongas,BR,-23.415,-51.429
+Birigui,BR,-21.291,-50.341
+Guaratinguetá,BR,-22.806,-45.191
+Bagé,BR,-31.331,-54.106
+Araguari,BR,-18.651,-48.193
+Uruguaiana,BR,-29.756,-57.087
+Umuarama,BR,-23.762,-53.312
+Formosa,BR,-15.549,-47.33
+Catanduva,BR,-21.133,-48.971
+Várzea Paulista,BR,-23.211,-46.828
+Sliven,BG,42.682,26.315
+Ngozi,BI,-2.909,29.823
+Kampong Cham,KH,11.992,105.463
+Limbe,CM,4.01,9.207
+Kingston,CA,44.231,-76.481
+Moncton,CA,46.099,-64.8
+Saanich,CA,48.459,-123.376
+Bimbo,CF,4.323,18.525
+Punta Arenas,CL,-53.163,-70.908
+Lechang,CN,25.134,113.342
+Baigou,CN,39.12,116.018
+Yongqing,CN,39.296,116.49
+Tieli,CN,46.984,128.026
+Wugang,CN,33.283,113.486
+Ar Horqin Banner,CN,43.869,120.059
+Bairin Left Banner,CN,43.975,119.379
+Guixi,CN,28.295,117.24
+Panshi,CN,42.944,126.054
+Longjing,CN,42.764,129.419
+Taonan,CN,45.329,122.783
+Linghai,CN,41.17,121.354
+Binzhou,CN,35.036,108.08
+Huayin,CN,34.568,110.092
+Guanshan,CN,37.804,113.622
+Fenyang,CN,37.268,111.783
+Wuling,CN,39.442,114.23
+Tongcheng,CN,35.357,111.212
+Chishui,CN,28.593,105.694
+Chía,CO,4.861,-74.06
+Maicao,CO,11.377,-72.239
+Ciénaga,CO,11.011,-74.252
+Ocaña,CO,8.235,-73.354
+Quibdó,CO,5.691,-76.653
+Manzanillo,CU,20.345,-77.12
+Fungurume,CD,-10.617,26.317
+Mit Ghamr,EG,30.717,31.258
+Santa Tecla,SV,13.674,-89.289
+Hawzen,ET,13.98,39.43
+Lahti,FI,60.983,25.661
+Perpignan,FR,42.699,2.895
+Ulm,DE,48.398,9.991
+Pforzheim,DE,48.891,8.703
+Würzburg,DE,49.793,9.931
+Erlangen,DE,49.598,11.004
+Bremerhaven,DE,53.551,8.585
+Wolfsburg,DE,52.421,10.786
+Remscheid,DE,51.18,7.194
+Bottrop,DE,51.522,6.929
+Recklinghausen,DE,51.614,7.198
+Sangarédi,GN,11.104,-13.811
+Saint-Marc,HT,19.102,-72.7
+Jérémie,HT,18.645,-74.114
+Arcahaie,HT,18.77,-72.512
+Puerto Cortés,HN,15.851,-87.943
+Choluteca,HN,13.306,-87.196
+Dharmavaram,IN,14.414,77.721
+Gudivada,IN,16.433,80.994
+Narasaraopet,IN,16.239,80.047
+Nagaon,IN,26.348,92.686
+Palanpur,IN,24.171,72.437
+Jetpur,IN,21.754,70.619
+Jagadhri,IN,30.169,77.302
+Chikkamagaluru,IN,13.318,75.774
+Narmadapuram,IN,22.755,77.72
+Satara,IN,17.688,74.004
+Barshi,IN,18.234,75.688
+Dimapur,IN,25.912,93.722
+Kohima,IN,25.662,94.102
+Sri Muktsar Sahib,IN,30.469,74.518
+Barnala,IN,30.376,75.544
+Sawai Madhopur,IN,26.019,76.352
+Fatehpur,IN,27.996,74.96
+Churu,IN,28.298,74.968
+Gangapur City,IN,26.477,76.723
+Jhunjhunu,IN,28.129,75.399
+Baran,IN,25.098,76.517
+Chittorgarh,IN,24.884,74.624
+Pudukkottai,IN,10.383,78.819
+Adilabad,IN,19.676,78.534
+Mainpuri,IN,27.227,79.027
+Etah,IN,27.56,78.658
+Sultanpur,IN,26.259,82.072
+Bijnor,IN,29.37,78.137
+Purulia,IN,23.329,86.367
+Darjeeling,IN,27.038,88.263
+Kebumen,ID,-7.669,109.652
+Semanding,ID,-6.922,112.063
+Bangil,ID,-7.598,112.785
+Kuningan,ID,-6.982,108.477
+Magelang,ID,-7.477,110.218
+Banyuwangi,ID,-8.209,114.374
+Muara Bungo,ID,-1.516,102.119
+Kotamobagu,ID,0.735,124.315
+Behbahan,IR,30.594,50.243
+Nazarabad,IR,35.956,50.61
+Izeh,IR,31.831,49.879
+Mahmoudiyah,IQ,33.057,44.365
+Tuz Khurmatu,IQ,34.892,44.628
+Bergamo,IT,45.694,9.67
+Trento,IT,46.066,11.126
+Forlì,IT,44.223,12.041
+Pescara,IT,42.47,14.206
+Syracuse,IT,37.065,15.291
+Grand-Bassam,CI,5.213,-3.743
+Bloléquin,CI,6.571,-8.003
+Okrouyo,CI,5.766,-6.408
+Bonoua,CI,5.274,-3.597
+Bonon,CI,6.927,-6.044
+Kirishima,JP,31.741,130.763
+Yatsushiro,JP,32.508,130.602
+Tsuruoka,JP,38.727,139.827
+Osaki,JP,38.578,140.956
+Ebetsu,JP,43.104,141.536
+Nobeoka,JP,32.582,131.665
+Sano,JP,36.314,139.578
+Aizuwakamatsu,JP,37.495,139.93
+Karatsu,JP,33.45,129.968
+Handa,JP,34.894,136.937
+Kitami,JP,43.803,143.895
+Niihama,JP,33.96,133.284
+Nagahama,JP,35.381,136.279
+Urasoe,JP,26.246,127.722
+Beppu,JP,33.285,131.491
+Nasushiobara,JP,36.962,140.047
+Kilifi,KE,-3.633,39.85
+Garissa,KE,-0.457,39.64
+Malindi,KE,-3.217,40.117
+Mumias,KE,0.336,34.49
+Manas,KG,40.93,73.001
+Pakse,LA,15.12,105.804
+Savannakhet,LA,16.57,104.766
+Nabatieh,LB,33.381,35.483
+Tarhuna,LY,32.435,13.635
+Jadu,LY,31.953,12.027
+Panevėžys,LT,55.734,24.358
+Papar,MY,5.733,115.932
+Tanah Merah,MY,5.81,102.148
+Pekan,MY,3.49,103.39
+Parit Buntar,MY,5.13,100.489
+Jerantut,MY,3.937,102.372
+Kuala Krai,MY,5.531,102.199
+Bentong,MY,3.52,101.913
+Mopti,ML,14.488,-4.189
+Navojoa,MX,27.072,-109.444
+Orizaba,MX,18.85,-97.106
+Matamoros,MX,25.529,-103.232
+Guaymas,MX,27.922,-110.899
+El Pueblito,MX,20.54,-100.441
+Al Hoceïma,MA,35.245,-3.93
+Khenifra,MA,32.936,-5.67
+Guelmim,MA,28.986,-10.057
+Settat,MA,33.002,-7.62
+Marromeu,MZ,-18.292,35.94
+Xai-Xai,MZ,-25.044,33.641
+Pinlaung,MM,20.123,96.782
+Rundu,NA,-17.914,19.767
+Dharan,NP,26.813,87.284
+Zoetermeer,NL,52.062,4.49
+Zwolle,NL,52.509,6.094
+Leiden,NL,52.159,4.491
+Ede,NL,52.046,5.67
+Dordrecht,NL,51.814,4.669
+'s-Hertogenbosch,NL,51.689,5.303
+Chinandega,NI,12.631,-87.135
+Agadez,NE,16.973,7.991
+Tahoua,NE,14.89,5.262
+Doguérawa,NE,13.968,5.592
+Katcha,NG,8.762,6.312
+Effurun,NG,5.556,5.785
+Ilobu,NG,7.841,4.485
+Jalingo,NG,8.895,11.36
+Musan-eup,KP,42.224,129.214
+Pyeongsan-eup,KP,38.338,126.398
+Munchon,KP,39.237,127.36
+Manpo,KP,41.155,126.288
+Kristiansand,NO,58.146,7.996
+Nizwa,OM,22.932,57.531
+Sur,OM,22.569,59.53
+Mirpur,PK,33.149,73.748
+Swabi,PK,34.126,72.474
+Chaman,PK,30.916,66.463
+Taxila,PK,33.747,72.807
+Nowshera,PK,34.016,71.981
+Shahdadkot,PK,27.847,67.908
+Mianwali,PK,32.571,71.524
+Naushehra,PK,32.568,72.152
+Hasilpur,PK,29.689,72.553
+Coronel Oviedo,PY,-25.45,-56.441
+Pedro Juan Caballero,PY,-22.55,-55.738
+Huaraz,PE,-9.53,-77.529
+Candaba,PH,15.092,120.827
+Tabuk,PH,17.411,121.441
+Bayawan,PH,9.366,122.805
+Calumpit,PH,14.915,120.766
+San Fernando,PH,16.616,120.317
+Guimba,PH,15.66,120.767
+Malita,PH,6.414,125.611
+Ligao,PH,13.24,123.537
+Manolo Fortich,PH,8.368,124.866
+Midsayap,PH,7.189,124.533
+Himamaylan,PH,10.099,122.871
+Apalit,PH,14.95,120.759
+Los Baños,PH,14.179,121.222
+Samal,PH,7.078,125.712
+Datu Odin Sinsuat,PH,7.024,124.316
+Bongao,PH,5.029,119.771
+San Ildefonso,PH,15.078,120.94
+Tychy,PL,50.114,18.997
+Dąbrowa Górnicza,PL,50.331,19.208
+Elbląg,PL,54.156,19.404
+Dolisie,CG,-4.201,12.679
+Baia Mare,RO,47.657,23.572
+Buzău,RO,45.149,26.831
+Nazran,RU,43.232,44.754
+Pervouralsk,RU,56.905,59.943
+Yessentuki,RU,44.047,42.858
+Novocheboksarsk,RU,56.123,47.492
+Orekhovo-Zuyevo,RU,55.806,38.981
+Shchyolkovo,RU,55.921,37.992
+Obninsk,RU,55.095,36.612
+Novomoskovsk,RU,54.011,38.291
+Ar Rass,SA,25.869,43.504
+Al Qurayyat,SA,31.333,37.342
+Koidu,SL,8.642,-10.972
+Ga Masemola,ZA,-24.569,29.652
+Nonsan,KR,36.187,127.099
+Sacheon,KR,35.003,128.065
+Yeoju,KR,37.298,127.637
+León,ES,42.599,-5.568
+Kandy,LK,7.293,80.635
+Galle,LK,6.033,80.215
+Gereida,SD,11.281,25.141
+Winterthur,CH,47.499,8.729
+Tartus,SY,34.894,35.885
+Yuanlin City,TW,23.959,120.575
+Makambako,TZ,-8.844,34.823
+Fang,TH,19.92,99.216
+Sokodé,TG,8.983,1.144
+Sidi Bouzid,TN,35.038,9.487
+Kadirli,TR,37.374,36.097
+Karabük,TR,41.196,32.623
+Kâhta,TR,37.786,38.622
+Söke,TR,37.752,27.406
+Patnos,TR,39.233,42.861
+Karadeniz Ereğli,TR,41.28,31.423
+Kuşadası,TR,37.863,27.267
+Dörtyol,TR,36.835,36.227
+Doğubayazıt,TR,39.548,44.079
+Ağrı,TR,39.719,43.05
+Rize,TR,41.025,40.52
+Muğla,TR,37.218,28.365
+Muş,TR,38.732,41.49
+Kırıkhan,TR,36.499,36.362
+Balkanabat,TM,39.512,54.354
+Samar,UA,48.632,35.225
+Nikopol,UA,47.569,34.392
+Berdiansk,UA,46.756,36.789
+Watford,GB,51.655,-0.396
+Ipswich,GB,52.058,1.153
+Chester,GB,53.191,-2.891
+Gloucester,GB,51.865,-2.246
+Cheltenham,GB,51.9,-2.071
+Rotherham,GB,53.431,-1.355
+Fort Smith,US,35.388,-94.427
+Fairfield,US,38.249,-122.04
+Hartford,US,41.766,-72.673
+New Haven,US,41.308,-72.925
+Palm Bay,US,27.995,-80.637
+West Palm Beach,US,26.715,-80.053
+Coeur d'Alene,US,47.674,-116.781
+Monroe,US,32.503,-92.116
+Cambridge,US,42.366,-71.104
+Lowell,US,42.641,-71.309
+Saginaw,US,43.42,-83.949
+Rochester,US,44.023,-92.463
+Duluth,US,46.784,-92.105
+Saint Cloud,US,45.562,-94.164
+Bozeman,US,45.679,-111.044
+Billings,US,45.787,-108.496
+Utica,US,43.101,-75.233
+Greenville,US,35.613,-77.372
+Norman,US,35.223,-97.439
+Allentown,US,40.602,-75.472
+Cypress,US,29.969,-95.697
+San Angelo,US,31.465,-100.441
+Round Rock,US,30.509,-97.679
+Victoria,US,28.8,-97.006
+Provo,US,40.234,-111.659
+Burlington,US,44.476,-73.213
+Machiques,VE,10.06,-72.546
+San Carlos,VE,9.663,-68.587
+La Concepción,VE,10.619,-71.839
+Charallave,VE,10.246,-66.859
+La Asuncion,VE,11.034,-63.863
+Caicara del Orinoco,VE,7.625,-66.161
+Song Cau,VN,13.455,109.221
+Mỹ Hào,VN,20.941,106.059
+Seiyun,YE,15.944,48.793
+Mkushi,ZM,-13.619,29.391
+Choma,ZM,-16.814,26.978
+Mbala,ZM,-8.846,31.371
+Kabwe,ZM,-14.443,28.447
+Maymana,AF,35.921,64.784
+Pul-i-Alam,AF,34.006,69.011
+Sheberghan,AF,36.667,65.751
+Maghnia,DZ,34.85,-1.73
+Messaad,DZ,34.154,3.492
+Sidi Chami,DZ,35.658,-0.522
+Mascara,DZ,35.394,0.138
+Khenchela,DZ,35.43,7.146
+Cuito,AO,-12.385,16.939
+Humpata,AO,-15.01,13.377
+Mungo,AO,-11.837,16.221
+Balombo,AO,-12.354,14.772
+Villa Mercedes,AR,-33.675,-65.462
+General Roca,AR,-39.027,-67.575
+La Banda,AR,-27.736,-64.243
+Trelew,AR,-43.253,-65.309
+Chimbas,AR,-31.493,-68.533
+Cipolletti,AR,-38.931,-67.991
+Gyumri,AM,40.785,43.842
+Toowoomba,AU,-27.561,151.953
+Ballarat,AU,-37.562,143.861
+Jhenaidah,BD,23.545,89.173
+Satkhira,BD,22.717,89.075
+Bridgetown,BB,13.098,-59.618
+Salihorsk,BY,52.784,27.542
+Orsha,BY,54.511,30.429
+Namur,BE,50.467,4.866
+Lokossa,BJ,6.646,1.717
+Sakété,BJ,6.738,2.655
+Dassa-Zoumé,BJ,7.782,2.184
+Natitingou,BJ,10.305,1.381
+Kouandé,BJ,10.332,1.692
+N’Dali,BJ,9.862,2.719
+Thimphu,BT,27.471,89.634
+Catalão,BR,-18.17,-47.945
+Codó,BR,-4.456,-43.892
+Eunápolis,BR,-16.377,-39.586
+Itabira,BR,-19.619,-43.226
+Paulo Afonso,BR,-9.4,-38.217
+Itanhaem,BR,-24.183,-46.79
+Cubatão,BR,-23.884,-46.421
+Passos,BR,-20.717,-46.616
+Araxá,BR,-19.601,-46.941
+Tubarão,BR,-28.471,-49.014
+Itumbiara,BR,-18.414,-49.217
+Luís Eduardo Magalhães,BR,-12.087,-45.783
+Santana,BR,-0.031,-51.179
+Cambé,BR,-23.278,-51.278
+Breves,BR,-1.68,-50.479
+Açailândia,BR,-4.952,-47.501
+Tangará da Serra,BR,-14.621,-57.491
+Jataí,BR,-17.886,-51.72
+Erechim,BR,-27.635,-52.274
+Nova Serrana,BR,-19.876,-44.984
+Paragominas,BR,-2.996,-47.355
+Planaltina,BR,-15.457,-47.609
+Pleven,BG,43.409,24.618
+Commune of Nyanza-Lac,BI,-4.338,29.605
+Bugendana,BI,-3.233,29.914
+Terrebonne,CA,45.695,-73.635
+Belleville,CA,44.163,-77.385
+Milton,CA,43.514,-79.883
+Chatham,CA,42.406,-82.185
+Fredericton,CA,45.963,-66.643
+Thunder Bay,CA,48.406,-89.26
+Sarh,TD,9.141,18.394
+Bol,TD,13.468,14.714
+Coronel,CL,-37.016,-73.156
+Alto Hospicio,CL,-20.27,-70.101
+Hezuo,CN,35.001,102.908
+Anguo,CN,38.428,115.33
+Liwu,CN,38.5,115.59
+Jinshi,CN,29.638,111.884
+Fengzhen,CN,40.435,113.157
+Hangjinhou,CN,40.888,107.142
+Jarud,CN,44.556,120.904
+Xinmin,CN,41.994,122.823
+Dengta,CN,41.424,123.334
+Lingwu,CN,38.102,106.336
+Huaying,CN,30.384,106.776
+Altay,CN,47.826,88.129
+Fukang,CN,44.15,87.968
+Wusu,CN,44.417,84.711
+"Vereda El Campano, municipio de Pueblo Nuevo Cordoba",CO,9.239,-75.814
+Girardot,CO,4.305,-74.803
+Aguachica,CO,8.309,-73.604
+Villa del Rosario,CO,10.318,-72.327
+Sahagún,CO,8.947,-75.443
+Tumaco,CO,1.806,-78.765
+Cereté,CO,8.885,-75.792
+Turbaco,CO,10.331,-75.413
+Moroni,KM,-11.704,43.252
+Cartago,CR,9.864,-83.921
+Sancti Spiritus,CU,21.928,-79.443
+Gbadolite,CD,4.281,21.0
+Samana,DO,19.204,-69.339
+Pedernales,DO,18.037,-71.744
+Mao,DO,19.556,-71.076
+La Libertad,EC,-2.221,-80.909
+Ibarra,EC,0.352,-78.12
+Girga,EG,26.337,31.891
+Faqous,EG,30.726,31.798
+Dusuq,EG,31.128,30.646
+Abu Kabir,EG,30.725,31.671
+Al Qusiya,EG,27.439,30.816
+Manzini,SZ,-26.498,31.375
+Asella,ET,7.95,39.133
+Jijiga,ET,9.351,42.8
+Rouen,FR,49.44,1.094
+Reutlingen,DE,48.492,9.211
+Moers,DE,51.451,6.628
+Koblenz,DE,50.353,7.594
+Trier,DE,49.76,6.644
+Jena,DE,50.928,11.588
+Atebubu,GH,7.754,-0.988
+Jacmel,HT,18.235,-72.538
+Catacamas,HN,14.848,-85.894
+Kaposvár,HU,46.356,17.789
+Port Blair,IN,11.665,92.739
+Tadipatri,IN,14.907,78.01
+Bhuragaon,IN,26.405,92.234
+Bagaha,IN,27.098,84.089
+Nawada,IN,24.893,85.545
+Kishanganj,IN,26.101,87.951
+Panaji,IN,15.499,73.828
+Margao,IN,15.273,73.958
+Valsad,IN,20.607,72.927
+Gondal,IN,21.958,70.801
+Deesa,IN,24.259,72.18
+Amreli,IN,21.601,71.217
+Giridih,IN,24.186,86.309
+Bagalkote,IN,16.185,75.697
+Ranebennur,IN,14.617,75.634
+Sehore,IN,23.205,77.085
+Achalpur,IN,21.255,77.509
+Dharashiv,IN,18.185,76.042
+Nandurbar,IN,21.364,74.241
+Wardha,IN,20.746,78.6
+Baripada,IN,21.934,86.731
+Bhadrak,IN,21.063,86.505
+Firozpur,IN,30.961,74.609
+Hindaun,IN,26.733,77.036
+Ambur,IN,12.787,78.719
+Karaikudi,IN,10.073,78.78
+Neyveli,IN,11.536,79.482
+Mancherial,IN,18.876,79.445
+Suryapet,IN,17.141,79.623
+Basti,IN,26.79,82.723
+Chandausi,IN,28.449,78.783
+Gonda,IN,27.133,81.962
+Akbarpur,IN,26.42,82.538
+Khurja,IN,28.253,77.854
+Azamgarh,IN,26.065,83.184
+Ghazipur,IN,25.587,83.59
+Greater Noida,IN,28.467,77.514
+Shikohabad,IN,27.104,78.588
+Shamli,IN,29.448,77.309
+Bangaon,IN,23.043,88.832
+Jalpaiguri,IN,26.524,88.72
+Cooch Behar,IN,26.322,89.459
+Lahat,ID,-3.785,103.539
+Pare,ID,-7.769,112.196
+Demak,ID,-6.895,110.639
+Tanjung Pandan,ID,-2.742,107.654
+Mamuju,ID,-2.675,118.886
+Rengat,ID,-0.375,102.546
+Amuntai,ID,-2.42,115.254
+Iranshahr,IR,27.207,60.688
+Fasa,IR,28.937,53.651
+Marivan,IR,35.522,46.176
+Baneh,IR,35.997,45.885
+Chabahar,IR,25.294,60.647
+Ranya,IQ,36.257,44.883
+Al-Rifa'i,IQ,31.718,46.107
+Al-Iskandariya,IQ,32.885,44.346
+Al Majar al Kabir,IQ,31.584,47.169
+Akre,IQ,36.73,43.875
+Vicenza,IT,45.549,11.548
+Terni,IT,42.564,12.641
+Bolzano,IT,46.498,11.355
+Gabiadji,CI,5.02,-6.559
+Grand-Zattry,CI,6.119,-6.538
+Zouan-Hounien,CI,6.92,-8.209
+Séitifla,CI,7.44,-6.718
+Dania,CI,7.152,-6.842
+Montego Bay,JM,18.472,-77.922
+Kakegawa,JP,34.769,137.999
+Hatsukaichi,JP,34.349,132.332
+Hofu,JP,34.052,131.563
+Hikone,JP,35.274,136.26
+Higashiomi,JP,35.112,136.207
+Ōshū,JP,39.144,141.139
+Sanda,JP,34.89,135.225
+Ichinoseki,JP,38.935,141.127
+Kazo,JP,36.131,139.603
+Kiryu,JP,36.406,139.331
+Otaru,JP,43.191,140.995
+Omuta,JP,33.03,130.446
+Hakusan,JP,36.514,136.566
+Mishima,JP,35.119,138.918
+Komatsu,JP,36.403,136.45
+Rudny,KZ,52.964,63.133
+Machakos,KE,-1.521,37.266
+Bomet,KE,-0.781,35.343
+Kitale,KE,1.018,35.0
+Ngong,KE,-1.367,36.65
+Port Dickson,MY,2.526,101.811
+Pendang,MY,5.992,100.478
+Machang District,MY,5.764,102.214
+Serian,MY,1.169,110.569
+Putrajaya,MY,2.918,101.684
+Sabak,MY,3.763,100.984
+Marang,MY,5.207,103.205
+Vacoas-Phoenix,MU,-20.293,57.498
+Ramos Arizpe,MX,25.541,-100.947
+Comitán de Domínguez,MX,16.252,-92.135
+Ciudad Guzmán,MX,19.7,-103.464
+Lagos de Moreno,MX,21.357,-101.935
+Río Bravo,MX,25.989,-98.095
+La Piedad de Cabadas,MX,20.343,-102.031
+Tulancingo de Bravo Municipality,MX,20.084,-98.364
+Temoaya,MX,19.47,-99.595
+El Kelaa des Sraghna,MA,32.054,-7.407
+Berkane,MA,34.927,-2.329
+Ksar el-Kebir,MA,34.999,-5.899
+Larache,MA,35.195,-6.153
+Maxixe,MZ,-23.862,35.349
+Yenangyaung,MM,20.461,94.873
+Taungoo,MM,18.94,96.433
+Damak,NP,26.665,87.701
+Estelí,NI,13.093,-86.356
+Matagalpa,NI,12.928,-85.918
+Granada,NI,11.93,-85.954
+Madaoua,NE,14.071,5.955
+Malbaza,NE,13.96,5.507
+Tibiri,NE,13.564,7.049
+Arlit,NE,18.739,7.393
+Guéchémé,NE,12.91,3.874
+Gazaoua,NE,13.527,7.913
+Magaria,NE,13.001,8.909
+Guri,NG,12.728,10.42
+Azare,NG,11.673,10.192
+Gyeongseong-eup,KP,41.586,129.605
+Bitola,MK,41.032,21.33
+Charsadda,PK,34.146,71.734
+Shahdadpur,PK,25.922,68.622
+Joharabad,PK,32.286,72.288
+Bhakkar,PK,31.63,71.068
+Skardu,PK,35.287,75.655
+Badin,PK,24.655,68.84
+Arifwala,PK,30.294,73.059
+Ghotki,PK,28.007,69.315
+Sambrial,PK,32.476,74.353
+Jatoi,PK,29.511,70.846
+Haroonabad,PK,29.61,73.139
+Dera Murad Jamali,PK,28.542,68.219
+Buka,PG,-5.432,154.67
+San Juan,PH,13.826,121.396
+Tayabas,PH,14.026,121.592
+Laoag,PH,18.195,120.593
+Baybay,PH,10.678,124.798
+Iriga,PH,13.422,123.413
+Cauayan,PH,9.973,122.626
+Gapan,PH,15.312,120.948
+Quezon,PH,7.73,125.102
+Glan,PH,5.823,125.205
+Libmanan,PH,13.696,123.061
+Catbalogan,PH,11.775,124.883
+Lingayen,PH,16.021,120.231
+Dinalupihan,PH,14.867,120.461
+Mangaldan,PH,16.07,120.404
+Tiaong,PH,13.96,121.322
+Malungon,PH,6.378,125.273
+Sultan Kudarat,PH,7.271,124.292
+Płock,PL,52.546,19.701
+Gorzow,PL,52.731,15.24
+Koszalin,PL,54.191,16.177
+Funchal,PT,32.65,-16.909
+Coimbra,PT,40.211,-8.429
+Ponce,PR,18.012,-66.614
+Botoșani,RO,47.745,26.66
+Oktyabrsky,RU,54.481,53.466
+Mikhaylovsk,RU,45.132,42.026
+Khanty-Mansiysk,RU,61.004,69.019
+Nevinnomyssk,RU,44.625,41.948
+Cherkessk,RU,44.229,42.048
+Dimitrovgrad,RU,54.218,49.625
+Novy Urengoy,RU,66.085,76.68
+Kamyshin,RU,50.081,45.405
+Artyom,RU,43.353,132.18
+Pushkino,RU,56.01,37.846
+Zhukovsky,RU,55.597,38.12
+Ramenskoye,RU,55.571,38.228
+Sergiyev Posad,RU,56.315,38.136
+Seversk,RU,56.603,84.881
+Saint-Paul,RE,-21.001,55.277
+Prešov,SK,49.0,21.239
+Žilina,SK,49.223,18.739
+Guadalcanal,SB,-9.53,160.482
+Paarl,ZA,-33.731,18.964
+Mbombela (Nelspruit),ZA,-25.473,30.977
+Witbank,ZA,-25.876,29.21
+KwaNobuhle,ZA,-33.808,25.395
+Gongju,KR,36.473,127.091
+Miryang,KR,35.504,128.747
+Jeongeup,KR,35.57,126.856
+Naju,KR,35.016,126.711
+Yeongju,KR,36.806,128.624
+Jaén,ES,37.773,-3.788
+Reus,ES,41.156,1.108
+Roquetas de Mar,ES,36.763,-2.612
+Cádiz,ES,36.53,-6.293
+Matara,LK,5.948,80.548
+Badulla,LK,6.99,81.057
+Umm Badr,SD,14.237,27.938
+Atbara,SD,17.691,33.981
+Douliu City,TW,23.705,120.537
+Taitung,TW,22.756,121.146
+Hualien,TW,23.982,121.607
+Kulob,TJ,37.908,69.774
+Sengerema,TZ,-2.65,32.643
+Handeni,TZ,-5.428,38.021
+Khon Kaen,TH,16.43,102.836
+Satuek,TH,15.294,103.29
+Khun Han,TH,14.618,104.424
+Chana,TH,6.914,100.738
+Uthumphon Phisai,TH,15.109,104.14
+Kara,TG,9.549,1.198
+Gafsa,TN,34.422,8.784
+Amasya,TR,40.65,35.833
+Nusaybin,TR,37.067,41.217
+Yüksekova,TR,37.572,44.282
+Kilis,TR,36.717,37.115
+Soma,TR,39.185,27.609
+Bergama,TR,39.119,27.177
+Abim,UG,2.716,33.664
+Mityana,UG,0.402,32.045
+Uzhhorod,UA,48.622,22.302
+Alchevsk,UA,48.47,38.801
+Siverskodonetsk,UA,48.948,38.494
+Pavlohrad,UA,48.532,35.87
+Yevpatoriya,UA,45.191,33.368
+Lysychansk,UA,48.917,38.429
+Hinckley,GB,52.541,-1.373
+Basildon,GB,51.57,0.458
+Preston,GB,53.759,-2.699
+Rochdale,GB,53.615,-2.156
+Oldham,GB,53.542,-2.115
+Maidstone,GB,51.275,0.523
+Crawley,GB,51.11,-0.18
+Worthing,GB,50.812,-0.37
+Basingstoke,GB,51.263,-1.086
+Carlsbad,US,33.135,-117.329
+Santa Maria,US,34.953,-120.436
+Roseville,US,38.752,-121.288
+Pueblo,US,38.264,-104.614
+Boulder,US,40.015,-105.271
+Kendall,US,25.679,-80.317
+Brandon,US,27.938,-82.286
+Miramar,US,25.987,-80.232
+Clearwater,US,27.966,-82.8
+Sandy Springs,US,33.924,-84.379
+Elgin,US,42.037,-88.281
+Springfield,US,39.799,-89.644
+Fishers,US,39.956,-86.014
+Sioux City,US,42.497,-96.406
+Rio Rancho,US,35.311,-106.685
+Jacksonville,US,34.751,-77.431
+Bend,US,44.058,-121.315
+North Charleston,US,32.855,-79.975
+Odessa,US,31.846,-102.368
+Denton,US,33.215,-97.133
+Longview,US,32.501,-94.74
+Georgetown,US,30.637,-97.678
+Everett,US,47.979,-122.213
+Salto,UY,-31.389,-57.961
+Ejido,VE,8.552,-71.241
+Carora,VE,10.17,-70.073
+Saint Lucia,VE,10.306,-66.659
+San Felipe,VE,10.339,-68.742
+Tovar,VE,8.326,-71.758
+Quíbor,VE,9.93,-69.62
+Tinaquillo,VE,9.918,-68.308
+Puerto Ayacucho,VE,5.655,-67.6
+Sơn Tây,VN,21.139,105.505
+Hoi An,VN,15.88,108.332
+Phúc Yên,VN,21.234,105.706
+Dong Ha,VN,16.813,107.098
+Sầm Sơn,VN,19.737,105.899
+Móng Cái,VN,21.53,107.968
+Tam Diep,VN,20.156,105.917
+Kasama,ZM,-10.204,31.188
+Monze,ZM,-16.276,27.476
+Chilanga,ZM,-15.559,28.275
+Lashkar Gah,AF,31.583,64.36
+Bir El Ater,DZ,34.744,8.058
+Mecheria,DZ,33.543,-0.275
+Aflou,DZ,34.113,2.1
+Ain Oussara,DZ,35.449,2.907
+Charef,DZ,34.627,2.806
+Gambos-Chiange,AO,-15.733,13.89
+Cazombo,AO,-11.898,22.906
+Kuvango,AO,-14.466,16.291
+Pergamino,AR,-33.897,-60.575
+Olavarría,AR,-36.894,-60.323
+Puerto Madryn,AR,-42.767,-65.037
+Rivadavia,AR,-31.53,-68.595
+Junín,AR,-34.593,-60.946
+Rafaela,AR,-31.253,-61.492
+Berisso,AR,-34.869,-57.883
+Presidencia Roque Sáenz Peña,AR,-26.791,-60.441
+Bendigo,AU,-36.759,144.283
+Klagenfurt,AT,46.624,14.308
+Mingachevir,AZ,40.765,47.052
+Kishoreganj,BD,24.434,90.786
+Mazyr,BY,52.049,29.268
+Lida,BY,53.892,25.302
+Navapolatsk,BY,55.535,28.645
+Leuven,BE,50.879,4.701
+Dogbo-Tota,BJ,6.801,1.781
+Abomey,BJ,7.182,1.994
+Lavras,BR,-21.243,-44.999
+Coronel Fabriciano,BR,-19.52,-42.628
+Muriaé,BR,-21.131,-42.363
+São Pedro da Aldeia,BR,-22.838,-42.103
+Ourinhos,BR,-22.978,-49.868
+Novo Gama,BR,-16.05,-48.031
+Bacabal,BR,-4.232,-44.781
+Itacoatiara,BR,-3.148,-58.446
+Itabaiana,BR,-10.686,-37.427
+Ubá,BR,-21.12,-42.943
+Patos,BR,-7.026,-37.277
+Camboriú,BR,-27.027,-48.654
+Santo Antônio de Jesus,BR,-12.969,-39.261
+Ituiutaba,BR,-18.969,-49.464
+Manacapuru,BR,-3.3,-60.621
+Balsas,BR,-7.532,-46.037
+Lagarto,BR,-10.915,-37.671
+Assis,BR,-22.662,-50.421
+Itaperuna,BR,-21.207,-41.889
+Waterloo,CA,43.465,-80.522
+Saint-Jérôme,CA,45.778,-74.003
+Red Deer,CA,52.269,-113.814
+Saint-Jean-sur-Richelieu,CA,45.306,-73.253
+Wuyishan,CN,27.759,118.03
+Liulin,CN,34.591,103.5
+Dongxing,CN,21.551,107.968
+Qionghai,CN,19.259,110.47
+Yuzhou,CN,39.842,114.578
+Naiman Banner,CN,42.849,120.652
+Urad Front Banner,CN,40.728,108.66
+Nirgi,CN,48.474,124.504
+Xunyang,CN,32.834,109.356
+Tuanli,CN,35.444,116.393
+Tianning,CN,37.55,112.154
+Tiemenguan,CN,41.863,85.668
+Liberec,CZ,50.77,15.058
+Olomouc,CZ,49.594,17.251
+Bumba,CD,2.184,22.467
+Boca Chica,DO,18.448,-69.608
+San Fernando de Monte Cristi,DO,19.848,-71.646
+Villa Hermosa,DO,18.448,-69.016
+Tocha,ET,7.088,37.041
+Arba Minch,ET,6.022,37.554
+Semera,ET,11.792,41.009
+Nancy,FR,48.694,6.183
+Cottbus,DE,51.757,14.336
+Hanau,DE,50.133,8.917
+Salzgitter,DE,52.15,10.359
+Hildesheim,DE,52.153,9.952
+Schwerin,DE,53.629,11.415
+Gütersloh,DE,51.906,8.378
+Siegen,DE,50.875,8.026
+Flensburg,DE,54.783,9.433
+Wa,GH,10.062,-2.505
+Techiman,GH,7.585,-1.936
+Ouanaminthe,HT,19.549,-71.726
+Sopron,HU,47.68,16.598
+Tadepallegudem,IN,16.817,81.53
+Amaravati,IN,16.51,80.518
+Chilakaluripet,IN,16.095,80.166
+Goalpara,IN,26.178,90.623
+Barpeta,IN,26.326,91.008
+Buxar,IN,25.572,83.973
+Aurangabad,IN,24.754,84.375
+Muzaffarpur,IN,26.118,85.386
+Darbhanga,IN,26.157,85.9
+Durg,IN,21.19,81.285
+Panipat,IN,29.391,76.977
+Faridabad,IN,28.403,77.311
+Mandi,IN,31.708,76.929
+Tumakuru,IN,13.34,77.101
+Dharwad,IN,15.454,75.007
+Gadag-Betageri,IN,15.422,75.638
+Basavakalyana,IN,17.87,76.951
+Malappuram,IN,11.043,76.081
+Betula,IN,21.9,77.896
+Seoni,IN,22.091,79.551
+Datia,IN,25.669,78.458
+Nagda,IN,23.458,75.419
+Ratlam,IN,23.331,75.036
+Ujjain,IN,23.189,75.772
+Katni,IN,23.834,80.392
+Udgir,IN,18.392,77.12
+Hinganghat,IN,20.548,78.841
+Jeypore,IN,18.859,82.572
+Chhatrapur,IN,19.356,84.981
+Puducherry,IN,11.934,79.831
+Tarn Taran Sahib,IN,31.456,74.927
+Patiala,IN,30.33,76.401
+Bhiwadi,IN,28.204,76.837
+Bundi,IN,25.442,75.638
+Nagaur,IN,27.2,73.738
+Sujangarh,IN,27.702,74.469
+Banswara,IN,23.55,74.446
+Gangtok,IN,27.329,88.612
+Nagapattinam,IN,10.765,79.843
+Tirunelveli,IN,8.733,77.71
+Thoothukudi,IN,8.805,78.145
+Valparai,IN,10.328,76.956
+Pollachi,IN,10.659,77.009
+Chinnalapatti,IN,10.277,77.922
+Miryalaguda,IN,16.871,79.562
+Nizamabad,IN,18.673,78.098
+Ballia,IN,25.756,84.15
+Baraut,IN,29.103,77.259
+Kasganj,IN,27.808,78.646
+Mathura,IN,27.496,77.686
+Etawah,IN,26.778,79.022
+Farrukhabad,IN,27.39,79.579
+Jahangirabad,IN,28.403,78.105
+Bisalpur,IN,28.294,79.803
+Bardhaman,IN,23.25,87.868
+Durgapur,IN,23.535,87.338
+Padang Panjang,ID,-0.465,100.393
+Praya,ID,-8.706,116.269
+Tidore Islands,ID,0.679,127.448
+Sungai Penuh,ID,-2.071,101.396
+Tomohon,ID,1.326,124.839
+Bukittinggi,ID,-0.305,100.369
+Quchan,IR,37.106,58.509
+Kashmar,IR,35.245,58.464
+Shushtar,IR,32.049,48.851
+Ahar,IR,38.477,47.066
+Masjed Soleyman,IR,31.946,49.301
+Eghbaliye,IR,36.231,49.925
+Al Musaiyib,IQ,32.78,44.29
+Kanaqin,IQ,34.348,45.392
+Miqdadiyah,IQ,33.972,44.928
+Piacenza,IT,45.053,9.695
+Novara,IT,45.446,8.62
+Andria,IT,41.228,16.295
+Arezzo,IT,43.463,11.878
+Ancona,IT,43.617,13.517
+Udine,IT,46.063,13.236
+Pisa,IT,43.716,10.402
+Séguéla,CI,7.961,-6.67
+Daoukro,CI,7.058,-3.966
+Aboisso,CI,5.467,-3.207
+Buyo,CI,6.251,-7.006
+Saïoua,CI,6.487,-6.276
+Saijo,JP,33.919,133.181
+Mihara,JP,34.397,133.079
+Chikusei,JP,36.305,139.979
+Isehara,JP,35.403,139.315
+Shibata,JP,37.948,139.327
+Kanoya,JP,31.378,130.853
+Izumisano,JP,34.395,135.323
+Sakata,JP,38.915,139.836
+Ukunda,KE,-4.281,39.566
+Liepaja,LV,56.505,21.007
+Zahle,LB,33.848,35.902
+Khoms,LY,32.652,14.268
+Surman,LY,32.755,12.574
+Bani Walid,LY,31.76,14.017
+Zomba,MW,-15.386,35.327
+Tuaran,MY,6.176,116.233
+Temixco,MX,18.845,-99.224
+San Juan Bautista Tuxtepec,MX,18.087,-96.123
+Apatzingán de la Constitución,MX,19.091,-102.354
+Cholula de Rivadavia,MX,19.068,-98.311
+Minatitlán,MX,17.993,-94.557
+Rosarito,MX,32.365,-117.056
+Ouled-Teima,MA,30.393,-9.213
+Taourirt,MA,34.413,-2.894
+Dcheira El Jihadia,MA,30.375,-9.528
+Bhimdatta,NP,28.967,80.179
+Dhangadhi,NP,28.703,80.567
+Kohalpur,NP,28.199,81.691
+Venlo,NL,51.37,6.169
+Delft,NL,52.011,4.358
+Dunedin,NZ,-45.874,170.504
+Sabon-Guida,NE,13.934,5.903
+Simiri,NE,14.14,2.133
+Hadejia,NG,12.453,10.042
+Mafa,NG,11.924,13.6
+Lafiagi,NG,8.854,5.419
+Aji,NG,5.762,6.916
+Unjeon-eup,KP,39.664,125.519
+Al-Buraimi,OM,24.259,55.784
+Ibri,OM,23.216,56.515
+Daharki,PK,28.052,69.703
+Narowal,PK,32.101,74.872
+Behrain,PK,35.208,72.547
+Kot Radha Kishan,PK,31.17,74.101
+Qambar,PK,27.589,68.0
+Mirpur Mathelo,PK,28.022,69.552
+Kandhkot,PK,28.245,69.181
+Bhalwal,PK,32.271,72.897
+Renala Khurd,PK,30.878,73.6
+Dadyal,PK,33.343,73.693
+Mount Hagen,PG,-5.859,144.232
+Tagbilaran,PH,9.64,123.856
+Daet,PH,14.112,122.956
+Subic,PH,14.877,120.234
+Balanga,PH,14.68,120.541
+Sindangan,PH,8.237,122.999
+Bayugan,PH,8.715,125.748
+Paniqui,PH,15.669,120.586
+Naujan,PH,13.324,121.303
+Parang,PH,7.376,124.267
+Guihulngan,PH,10.12,123.274
+Maramag,PH,7.761,125.005
+Santa Cruz,PH,6.834,125.415
+Labo,PH,14.154,122.829
+T'Boli,PH,6.214,124.823
+Lamitan,PH,6.658,122.145
+Bulan,PH,12.669,123.877
+Włocławek,PL,52.66,19.072
+Wałbrzych,PL,50.766,16.283
+Chorzów,PL,50.298,18.954
+Nkayi,CG,-4.184,13.288
+Satu Mare,RO,47.789,22.873
+Râmnicu Vâlcea,RO,45.103,24.365
+Murom,RU,55.579,42.053
+Arzamas,RU,55.386,43.817
+Novoshakhtinsk,RU,47.754,39.935
+Elista,RU,46.307,44.269
+Noginsk,RU,55.855,38.441
+Berdsk,RU,54.758,83.107
+Yelets,RU,52.622,38.5
+Noyabrsk,RU,63.2,75.448
+Zelenodol'sk,RU,55.848,48.51
+Achinsk,RU,56.269,90.495
+Novokuybyshevsk,RU,53.099,49.948
+Ukhta,RU,63.562,53.684
+Votkinsk,RU,57.053,53.991
+Sarapul,RU,56.477,53.819
+Sharurah,SA,17.491,47.113
+Darou Khoudoss,SN,15.105,-16.869
+Tivaouane,SN,14.952,-16.813
+Diourbel,SN,14.655,-16.228
+Kariega,ZA,-33.768,25.398
+Vereeniging,ZA,-26.675,27.926
+Boryeong,KR,36.334,126.613
+Sangju,KR,36.41,128.159
+Yeongcheon,KR,35.988,128.942
+Elda,ES,38.479,-0.796
+Petrer,ES,38.485,-0.77
+Ourense,ES,42.344,-7.867
+Torrevieja,ES,37.978,-0.683
+Trincomalee,LK,8.576,81.234
+Gävle,SE,60.675,17.147
+Sundsvall,SE,62.391,17.307
+Norrköping,SE,58.591,16.19
+Manbij,SY,36.527,37.956
+Idlib,SY,35.93,36.635
+Daraa,SY,32.623,36.107
+Toufen,TW,24.687,120.913
+Nantou City,TW,23.91,120.684
+Nakhon Si Thammarat,TH,8.433,99.963
+Kanthararom,TH,15.103,104.573
+Chaguanas,TT,10.515,-61.408
+Monastir,TN,35.771,10.828
+Zonguldak,TR,41.453,31.788
+Tavşanlı,TR,39.545,29.496
+Mustafakemalpaşa,TR,40.035,28.413
+Iğdır,TR,39.922,44.047
+Masaka,UG,-0.339,31.747
+Kasese,UG,0.172,30.086
+Hoima,UG,1.431,31.353
+Kamianets-Podilskyi,UA,48.678,26.585
+Chesterfield,GB,53.235,-1.426
+Mansfield,GB,53.144,-1.196
+Blackburn,GB,53.749,-2.484
+Royal Tunbridge Wells,GB,51.137,0.267
+Gillingham,GB,51.387,0.546
+Eastbourne,GB,50.766,0.278
+Halifax,GB,53.723,-1.86
+Auburn,US,32.61,-85.481
+Vacaville,US,38.357,-121.988
+Greeley,US,40.423,-104.709
+Pompano Beach,US,26.238,-80.125
+Wichita Falls,US,33.9,-98.502
+Edinburg,US,26.301,-98.162
+Suffolk,US,36.728,-76.583
+Denov,UZ,38.275,67.895
+Bekabad,UZ,40.232,69.253
+Shahrisabz,UZ,39.053,66.828
+Yaritagua,VE,10.081,-69.121
+Porlamar,VE,10.964,-63.846
+Caucagua,VE,10.292,-66.376
+Hồng Ngự,VN,10.808,105.342
+Ky Anh,VN,18.047,106.376
+Chisamba,ZM,-14.98,28.376
+Sinazongwe,ZM,-17.261,27.461
+Shkoder,AL,42.068,19.512
+Maladzyechna,BY,54.307,26.839
+Mons,BE,50.455,3.952
+Pernik,BG,42.609,23.031
+Dongfang,CN,19.098,108.648
+České Budějovice,CZ,48.975,14.474
+Mbabane,SZ,-26.326,31.145
+Iserlohn,DE,51.375,7.7
+Kaiserslautern,DE,49.443,7.769
+Zwickau,DE,50.719,12.494
+Gera,DE,50.877,12.083
+Al Hamzah,IQ,31.723,44.977
+Al Qasim,IQ,32.298,44.683
+Cesena,IT,44.136,12.242
+Pesaro,IT,43.91,12.913
+Barletta,IT,41.321,16.287
+Lecce,IT,40.357,18.172
+La Spezia,IT,44.103,9.822
+Bender,MD,46.822,29.482
+Alkmaar,NL,52.631,4.75
+Purmerend,NL,52.502,4.961
+Oss,NL,51.77,5.525
+Hilversum,NL,52.224,5.172
+Legnica,PL,51.208,16.16
+Kalisz,PL,51.762,18.09
+Focșani,RO,45.697,27.186
+Drobeta-Turnu Severin,RO,44.626,22.653
+Michurinsk,RU,52.895,40.507
+Mezhdurechensk,RU,53.686,88.07
+Zheleznogorsk,RU,52.339,35.351
+Gatchina,RU,59.568,30.125
+Serov,RU,59.605,60.573
+Voskresensk,RU,55.323,38.682
+Glazov,RU,58.141,52.673
+Sarov,RU,54.923,43.343
+Al-Baha,SA,20.014,41.466
+Maribor,SI,46.558,15.646
+Cáceres,ES,39.475,-6.372
+Marbella,ES,36.509,-4.886
+San Fernando,ES,36.465,-6.198
+Guadalajara,ES,40.633,-3.165
+Karlstad,SE,59.381,13.503
+Helsingborg,SE,56.044,12.704
+Tatvan,TR,38.493,42.288
+Burdur,TR,37.725,30.289
+Akşehir,TR,38.359,31.42
+Fujairah,AE,25.124,56.336
+Harlow,GB,51.769,0.095
+Darlington,GB,54.524,-1.556
+Hastings,GB,50.855,0.582
+Worcester,GB,52.191,-2.221
+Hasselt,BE,50.93,5.338
+Aalst,BE,50.938,4.039
+Pazardzhik,BG,42.188,24.332
+Dobrich,BG,43.569,27.83
+Hradec Králové,CZ,50.209,15.833
+Ústí nad Labem,CZ,50.66,14.038
+Pardubice,CZ,50.039,15.779
+Avignon,FR,43.949,4.806
+Poitiers,FR,46.58,0.34
+Tübingen,DE,48.52,9.054
+Giessen,DE,50.586,8.674
+Duren,DE,50.803,6.482
+Ioannina,GR,39.664,20.852
+As Suwayrah,IQ,32.934,44.773
+Soran,IQ,36.655,44.542
+Al-Rumaitha,IQ,31.529,45.211
+Al-Qa'im,IQ,34.396,40.994
+Alessandria,IT,44.913,8.615
+Catanzaro,IT,38.908,16.596
+Pistoia,IT,43.934,10.917
+Lucca,IT,43.843,10.503
+Brindisi,IT,40.638,17.945
+As-Salt,JO,32.039,35.727
+Jezkazgan,KZ,47.804,67.715
+Leeuwarden,NL,53.201,5.792
+Helmond,NL,51.479,5.656
+Grudziądz,PL,53.488,18.756
+Jaworzno,PL,50.203,19.272
+Setúbal,PT,38.524,-8.893
+Suceava,RO,47.647,26.252
+Leninsk-Kuznetsky,RU,54.665,86.166
+Kansk,RU,56.206,95.707
+Magadan,RU,59.565,150.808
+Klin,RU,56.335,36.735
+Solikamsk,RU,59.649,56.771
+Rabigh,SA,22.799,39.034
+Subotica,RS,46.1,19.665
+Lugo city,ES,43.012,-7.557
+El Ejido,ES,36.774,-2.812
+Chiclana de la Frontera,ES,36.419,-6.146
+El Puerto de Santa María,ES,36.6,-6.225
+Batticaloa,LK,7.736,81.694
+Kalmunai,LK,7.413,81.827
+Umeå,SE,63.826,20.263
+Kars,TR,40.607,43.095
+Çankırı,TR,40.597,33.621
+Türkmenbaşy,TM,40.006,52.993
+Konotop,UA,51.24,33.207
+Stevenage,GB,51.902,-0.203
+Hartlepool,GB,54.686,-1.209
+Southport,GB,53.649,-3.004
+High Wycombe,GB,51.632,-0.756
+Bath,GB,51.381,-2.36
+Grimsby,GB,53.567,-0.079
+Shirvan,AZ,39.955,48.946
+Mechelen,BE,51.028,4.48
+Shumen,BG,43.27,26.925
+Haskovo,BG,41.935,25.556
+Zhangping,CN,25.293,117.415
+Pori,FI,61.487,21.797
+Dunkirk,FR,51.035,2.377
+Constance,DE,47.659,9.175
+Worms,DE,49.63,8.362
+Qaladiza,IQ,36.181,45.124
+An Numaniyah,IQ,32.552,45.412
+Al-Hay,IQ,32.171,46.048
+Galway,IE,53.274,-9.049
+Treviso,IT,45.666,12.246
+Como,IT,45.812,9.083
+Prizren,XK,42.213,20.736
+Karakol,KG,42.492,78.397
+Baalbek,LB,34.01,36.212
+Erdenet,MN,49.028,104.044
+Heerlen,NL,50.888,5.977
+Deventer,NL,52.253,6.158
+Tetovo,MK,42.007,20.973
+Słupsk,PL,54.465,17.028
+Jastrzębie-Zdrój,PL,49.952,18.602
+Târgu Jiu,RO,45.042,23.273
+Gubkin,RU,51.284,37.535
+Velikiye Luki,RU,56.342,30.528
+Buzuluk,RU,52.789,52.254
+Kineshma,RU,57.443,42.169
+Kuznetsk,RU,53.113,46.601
+Anapa,RU,44.894,37.317
+Lobnya,RU,56.01,37.467
+Novouralsk,RU,57.247,60.096
+Nitra,SK,48.313,18.089
+Toledo,ES,39.856,-4.024
+Melilla,ES,35.292,-2.941
+Vélez-Málaga,ES,36.782,-4.099
+Fuengirola,ES,36.539,-4.623
+Santiago de Compostela,ES,42.88,-8.546
+Ceuta,ES,35.888,-5.304
+Gandia,ES,38.968,-0.18
+Lund,SE,55.703,13.193
+Lucerne,CH,47.052,8.306
+San Fernando,TT,10.281,-61.465
+Kırklareli,TR,41.737,27.224
+Uman,UA,48.75,30.22
+Yenakiieve,UA,48.231,38.185
+Mukachevo,UA,48.442,22.719
+Khrustalnyi,UA,48.135,38.92
+Stockton-on-Tees,GB,54.564,-1.313
+Lancaster,GB,54.049,-2.801
+Derry,GB,54.998,-7.321
+Nuneaton,GB,52.523,-1.468
+Elbasan,AL,41.113,20.082
+Nakhchivan,AZ,39.217,45.407
+Polatsk,BY,55.485,28.768
+Sint-Niklaas,BE,51.165,4.14
+La Louvière,BE,50.479,4.186
+Tuzla,BA,44.539,18.675
+Pingxiang,CN,22.097,106.763
+Lipu,CN,24.491,110.39
+Wanyuan,CN,32.072,108.036
+Joensuu,FI,62.601,29.762
+Kouvola,FI,60.868,26.704
+Béziers,FR,43.343,3.213
+La Rochelle,FR,46.16,-1.152
+Belfort,FR,47.638,6.863
+Cherbourg-en-Cotentin,FR,49.643,-1.625
+Villingen-Schwenningen,DE,48.063,8.493
+Minden,DE,52.288,8.917
+Neumünster,DE,54.076,9.982
+Volos,GR,39.362,22.94
+Al-Aziziyah,IQ,32.91,45.057
+Grosseto,IT,42.76,11.114
+Marsala,IT,37.798,12.434
+Varese,IT,45.818,8.826
+Fiumicino,IT,41.771,12.228
+Hengelo,NL,52.266,6.792
+Roosendaal,NL,51.533,4.456
+Gouda,NL,52.011,4.711
+Nowy Sącz,PL,49.625,20.691
+Skarżysko-Kamienna,PL,51.114,20.858
+Roman,RO,46.925,26.928
+Piatra-Neamț,RO,46.932,26.37
+Târgoviște,RO,44.927,25.463
+Hunedoara,RO,45.757,22.907
+Bârlad,RO,46.228,27.669
+Novotroitsk,RU,51.196,58.299
+Ust-Ilimsk,RU,57.959,102.734
+Kamensk-Shakhtinsky,RU,48.321,40.265
+Kiselyovsk,RU,54.005,86.635
+Yeysk,RU,46.711,38.275
+Gelendzhik,RU,44.561,38.077
+Vyborg,RU,60.709,28.744
+Azov,RU,47.114,39.426
+Bugulma,RU,54.538,52.796
+Yurga,RU,55.714,84.935
+Banská Bystrica,SK,48.735,19.146
+Manresa,ES,41.729,1.829
+Talavera de la Reina,ES,39.96,-4.831
+Estepona,ES,36.427,-5.147
+Benalmádena,ES,36.595,-4.529
+Luleå,SE,65.583,22.146
+St. Gallen,CH,47.426,9.376
+Yozgat,TR,39.822,34.808
+Kramatorsk,UA,48.739,37.584
+Shostka,UA,51.864,33.473
+Oleksandriia,UA,48.671,33.117
+Kadiivka,UA,48.56,38.65
+Berdychiv,UA,49.894,28.581
+Kostiantynivka,UA,48.535,37.692
+Hemel Hempstead,GB,51.751,-0.473
+Bedford,GB,52.136,-0.468
+Wigan,GB,53.546,-2.632
+Bury,GB,53.593,-2.297
+Redditch,GB,52.306,-1.942
+Scunthorpe,GB,53.592,-0.645
+Zarafshon,UZ,41.572,64.205
+Zhlobin,BY,52.891,30.037
+Kortrijk,BE,50.828,3.266
+Veliko Tarnovo,BG,43.082,25.632
+Yambol,BG,42.484,26.511
+Blagoevgrad,BG,42.011,23.091
+Nanxiong,CN,25.121,114.307
+Wanning,CN,18.796,110.387
+Osijek,HR,45.555,18.695
+Zlín,CZ,49.227,17.667
+Lappeenranta,FI,61.058,28.186
+Quimper,FR,47.996,-4.102
+Pau,FR,43.296,-0.369
+Antibes,FR,43.581,7.124
+Ajaccio,FR,41.926,8.738
+Cannes,FR,43.552,7.013
+Bamberg,DE,49.892,10.887
+Brandenburg an der Havel,DE,52.411,12.55
+Marburg,DE,50.809,8.77
+Wilhelmshaven,DE,53.528,8.106
+Lüneburg,DE,53.249,10.408
+Delmenhorst,DE,53.048,8.629
+Arnsberg,DE,51.4,8.061
+Rheine,DE,52.28,7.437
+Detmold,DE,51.936,8.879
+Lüdenscheid,DE,51.218,7.64
+Dessau-Roßlau,DE,51.831,12.243
+Said Sadiq,IQ,35.353,45.867
+Halabja,IQ,35.179,45.987
+Aprilia,IT,41.594,12.649
+Ragusa,IT,36.926,14.731
+Caserta,IT,41.072,14.331
+Daugavpils,LV,55.871,26.516
+Darkhan,MN,49.492,105.936
+Lelystad,NL,52.515,5.477
+Almelo,NL,52.356,6.664
+Kumanovo,MK,42.136,21.719
+Jelenia Góra,PL,50.903,15.734
+Siedlce,PL,52.166,22.277
+Pila,PL,53.151,16.738
+Mafra,PT,38.937,-9.328
+Bistrița,RO,47.133,24.496
+Tulcea,RO,45.178,28.802
+Reșița,RO,45.289,21.888
+Balashov,RU,51.555,43.143
+Ozyorsk,RU,55.76,60.705
+Mineralnye Vody,RU,44.211,43.135
+Dubna,RU,56.736,37.162
+Chernogorsk,RU,53.828,91.313
+Chaikovsky,RU,56.779,54.15
+Shadrinsk,RU,56.087,63.629
+Kropotkin,RU,45.434,40.575
+Yelabuga,RU,55.758,52.054
+Usolye-Sibirskoye,RU,52.758,103.641
+Pančevo,RS,44.871,20.64
+Benidorm,ES,38.541,-0.129
+Palencia,ES,42.011,-4.533
+Ciudad Real,ES,38.985,-3.929
+Avilés,ES,43.556,-5.922
+Sagunto,ES,39.679,-0.279
+Suwayda,SY,32.709,36.569
+Yalta,UA,44.499,34.169
+Drohobych,UA,49.351,23.506
+Izmail,UA,45.351,28.836
+Nizhyn,UA,51.046,31.881
+Brentwood,GB,51.62,0.302
+Crewe,GB,53.1,-2.441
+Burnley,GB,53.791,-2.244
+Chatham,GB,51.382,0.527
+Maidenhead,GB,51.523,-0.72
+Weston-super-Mare,GB,51.347,-2.978
+Shrewsbury,GB,52.708,-2.754
+Burton upon Trent,GB,52.803,-1.63
+Tamworth,GB,52.635,-1.695
+Harrogate,GB,53.992,-1.539
+Wilmington,US,39.738,-75.553
+Guliston,UZ,40.496,68.776
+Kattakurgan,UZ,39.902,66.268
+Ostend,BE,51.226,2.919
+Tournai,BE,50.606,3.388
+Zenica,BA,44.2,17.909
+Esbjerg,DK,55.466,8.452
+Vaasa,FI,63.096,21.616
+Hämeenlinna,FI,60.997,24.465
+Colmar,FR,48.078,7.358
+Aalen,DE,48.838,10.093
+Bayreuth,DE,49.945,11.574
+Landshut,DE,48.536,12.152
+Aschaffenburg,DE,49.974,9.145
+Kempten,DE,47.727,10.317
+Fulda,DE,50.551,9.676
+Celle,DE,52.624,10.081
+Bocholt,DE,51.838,6.615
+Qalat Sukkar,IQ,31.863,46.073
+Hit,IQ,33.639,42.828
+Balad,IQ,34.001,44.153
+Al Khalis,IQ,33.857,44.517
+Koy Sanjaq,IQ,36.085,44.628
+Balad Ruz,IQ,33.689,45.062
+Asti,IT,44.901,8.207
+Pavia,IT,45.186,9.155
+Gela,IT,37.066,14.25
+Carpi,IT,44.784,10.885
+Altamura,IT,40.829,16.553
+Imola,IT,44.354,11.714
+L'Aquila,IT,42.349,13.398
+Hoorn,NL,52.653,5.074
+Alphen aan den Rijn,NL,52.134,4.656
+Assen,NL,52.995,6.56
+Fredrikstad,NO,59.213,10.936
+Ostrów Wielkopolski,PL,51.65,17.817
+Mysłowice,PL,50.241,19.141
+Lubin,PL,51.397,16.205
+Konin,PL,52.23,18.252
+Inowrocław,PL,52.795,18.26
+Suwałki,PL,54.099,22.928
+Piotrków Trybunalski,PL,51.408,19.696
+Slatina,RO,44.43,24.363
+Chapaevsk,RU,52.981,49.711
+Yegoryevsk,RU,55.383,39.036
+Troitsk,RU,54.085,61.551
+Chekhov,RU,55.143,37.455
+Birobidzhan,RU,48.793,132.927
+Minusinsk,RU,53.71,91.688
+Tuymazy,RU,54.602,53.695
+Belovo,RU,54.419,86.303
+Georgiyevsk,RU,44.148,43.474
+Novi Pazar,RS,43.141,20.518
+Čačak,RS,43.891,20.349
+Trnava,SK,48.377,17.586
+Vilanova i la Geltrú,ES,41.224,1.726
+Torremolinos,ES,36.624,-4.5
+Arrecife,ES,28.964,-13.55
+Sanlúcar de Barrameda,ES,36.776,-6.353
+Eskilstuna,SE,59.372,16.505
+Al-Tabqah,SY,35.831,38.544
+São Tomé,ST,0.339,6.731
+Şırnak,TR,37.522,42.457
+Baýramaly,TM,37.612,62.172
+Lozova,UA,48.884,36.316
+Bakhmut,UA,48.589,38.002
+Kovel,UA,51.212,24.709
+Smila,UA,49.234,31.883
+Sheptytskyi,UA,50.394,24.24
+Feodosia,UA,45.034,35.375
+Kalush,UA,49.029,24.361
+Corby,GB,52.488,-0.703
+Carlisle,GB,54.895,-2.936
+Stafford,GB,52.806,-2.116
+Rugby,GB,52.373,-1.262
+Shaki,AZ,41.203,47.18
+Yevlakh,AZ,40.612,47.147
+Zhodzina,BY,54.096,28.322
+Rechytsa,BY,52.372,30.386
+Genk,BE,50.965,5.5
+Roeselare,BE,50.945,3.124
+Belize City,BZ,17.5,-88.199
+Asenovgrad,BG,42.007,24.876
+Shangri-La,CN,27.836,99.704
+Zadar,HR,44.117,15.235
+Kladno,CZ,50.147,14.103
+Horsens,DK,55.861,9.844
+Randers,DK,56.462,10.037
+Kolding,DK,55.489,9.479
+Seinäjoki,FI,62.791,22.84
+Rovaniemi,FI,66.503,25.73
+Calais,FR,50.952,1.854
+Valence,FR,44.933,4.892
+Bourges,FR,47.081,2.399
+Troyes,FR,48.297,4.075
+Sukhumi,GE,43.003,41.02
+Neubrandenburg,DE,53.557,13.26
+Plauen,DE,50.495,12.135
+Weimar,DE,50.979,11.33
+Szolnok,HU,47.175,20.195
+Tatabánya,HU,47.584,18.398
+Al-Shirqat,IQ,35.518,43.234
+Jalawla,IQ,34.274,45.167
+Hajiawa,IQ,36.235,44.792
+Al Midhatiya,IQ,32.401,44.665
+Viterbo,IT,42.417,12.105
+Potenza,IT,40.638,15.802
+Lamezia Terme,IT,38.965,16.302
+Massa,IT,44.036,10.14
+Vittoria,IT,36.951,14.53
+Cosenza,IT,39.31,16.25
+Pomezia,IT,41.668,12.505
+Madaba,JO,31.717,35.794
+South Tarawa,KI,1.349,173.039
+Prilep,MK,41.344,21.553
+Stargard,PL,53.338,15.035
+Gniezno,PL,52.536,17.596
+Głogów,PL,51.663,16.086
+Călărași,RO,44.196,27.331
+Alba Iulia,RO,46.068,23.566
+Sosnovy Bor,RU,59.897,29.077
+Stupino,RU,54.887,38.077
+Belogorsk,RU,50.921,128.473
+Asbest,RU,57.014,61.466
+Pavlovsky Posad,RU,55.781,38.651
+Dmitrov,RU,56.345,37.52
+Gukovo,RU,48.053,39.944
+Gorno-Altaysk,RU,51.958,85.964
+Sunzha,RU,43.313,45.051
+Ishim,RU,56.109,69.457
+Kogalym,RU,62.268,74.489
+Anzhero-Sudzhensk,RU,56.078,86.019
+Buynaksk,RU,42.826,47.122
+Beloretsk,RU,53.968,58.41
+Nyagan,RU,62.145,65.435
+Leninogorsk,RU,54.599,52.447
+Budyonnovsk,RU,44.781,44.163
+Klintsy,RU,52.759,32.24
+Zrenjanin,RS,45.38,20.391
+La Línea de la Concepción,ES,36.168,-5.348
+Lorca,ES,37.671,-1.699
+Pontevedra,ES,42.432,-8.643
+Ponferrada,ES,42.545,-6.594
+Anuradhapura,LK,8.335,80.411
+Borås,SE,57.721,12.941
+Södertälje,SE,59.196,17.627
+Lugano,CH,46.004,8.951
+Salamiyah,SY,35.012,37.052
+As-Safira,SY,36.079,37.373
+Al-Bab,SY,36.371,37.514
+Istaravshan,TJ,39.908,68.996
+Tejen,TM,37.384,60.504
+Pervomaisk,UA,48.046,30.848
+Dovzhansk,UA,48.081,39.643
+Korosten,UA,50.949,28.642
+Pokrovsk,UA,48.277,37.177
+Kettering,GB,52.399,-0.728
+Lowestoft,GB,52.477,1.754
+Guildford,GB,51.236,-0.573
+Woking,GB,51.32,-0.556
+Torquay,GB,50.465,-3.521
+Villach,AT,46.617,13.85
+Wels,AT,48.157,14.024
+Sankt Pölten,AT,48.204,15.623
+Slutsk,BY,53.028,27.552
+Svietlahorsk,BY,52.633,29.748
+Mostar,BA,43.344,17.808
+Vratsa,BG,43.203,23.548
+Gabrovo,BG,42.871,25.316
+Vejle,DK,55.708,9.533
+Montauban,FR,44.018,1.355
+Chambéry,FR,45.566,5.92
+Niort,FR,46.324,-0.465
+Lorient,FR,47.748,-3.366
+Sindelfingen,DE,48.708,9.004
+Offenburg,DE,48.47,7.943
+Friedrichshafen,DE,47.65,9.48
+Rosenheim,DE,47.856,12.127
+Frankfurt (Oder),DE,52.341,14.549
+Wesel,DE,51.658,6.617
+Euskirchen,DE,50.661,6.787
+Trikala,GR,39.556,21.768
+Chalcis,GR,38.462,23.595
+Kalamata,GR,37.037,22.111
+Baiji,IQ,34.931,43.493
+Al Gharraf,IQ,31.299,46.242
+Al-Nasr,IQ,31.539,46.121
+Ash Shamiya,IQ,31.96,44.592
+Waterford,IE,52.261,-7.112
+Limerick,IE,52.661,-8.63
+Crotone,IT,39.081,17.127
+Savona,IT,44.308,8.481
+Fano,IT,43.842,13.015
+Benevento,IT,41.13,14.782
+Molfetta,IT,41.199,16.597
+Matera,IT,40.667,16.606
+Cremona,IT,45.133,10.025
+Faenza,IT,44.286,11.883
+Caltanissetta,IT,37.49,14.063
+Vigevano,IT,45.317,8.859
+Mafraq,JO,32.342,36.208
+Gao,ML,16.279,-0.041
+Żory,PL,50.045,18.694
+Leszno,PL,51.844,16.574
+Ostrowiec Świętokrzyski,PL,50.94,21.387
+Łomża,PL,53.175,22.073
+Ełk,PL,53.825,22.362
+Zamość,PL,50.717,23.253
+Chełm,PL,51.134,23.471
+Tomaszów Mazowiecki,PL,51.532,20.008
+Przemyśl,PL,49.782,22.775
+Mielec,PL,50.29,21.423
+Stalowa Wola,PL,50.565,22.064
+Aveiro,PT,40.64,-8.654
+Viseu,PT,40.657,-7.914
+Giurgiu,RO,43.896,25.966
+Deva,RO,45.882,22.901
+Revda,RU,56.8,59.909
+Naro-Fominsk,RU,55.384,36.724
+Kotlas,RU,61.254,46.644
+Kungur,RU,57.429,56.944
+Chistopol,RU,55.371,50.637
+Labinsk,RU,44.635,40.724
+Slavyansk-na-Kubani,RU,45.259,38.124
+Rzhev,RU,56.257,34.329
+Tuapse,RU,44.098,39.072
+Lesosibirsk,RU,58.217,92.508
+Rossosh,RU,50.198,39.563
+Alexandrov,RU,56.398,38.727
+Belebey,RU,54.106,54.108
+Aleksin,RU,54.503,37.067
+Pavlovo,RU,55.965,43.071
+Mikhaylovka,RU,50.08,43.234
+Prokhladny,RU,43.759,44.01
+Borisoglebsk,RU,51.368,42.075
+Izberbash,RU,42.565,47.87
+Smederevo,RS,44.665,20.927
+Martin,SK,49.072,18.929
+Alcoy,ES,38.698,-0.475
+Mérida,ES,38.917,-6.344
+Motril,ES,36.745,-3.521
+Zamora,ES,41.506,-5.745
+Ávila,ES,40.656,-4.7
+Ferrol,ES,43.485,-8.233
+Ma'arrat an-Nu'man,SY,35.647,36.678
+Hakkâri,TR,37.577,43.738
+Kolomyia,UA,48.526,25.038
+Stryi,UA,49.256,23.853
+Loughborough,GB,52.772,-1.208
+St Albans,GB,51.753,-0.338
+Hereford,GB,52.055,-2.715
+Scarborough,GB,54.282,-0.401
+Nurafshon,UZ,41.043,69.358
+Paphos,CY,34.774,32.423
+Narva,EE,59.377,28.192
+Schweinfurt,DE,50.045,10.234
+Passau,DE,48.575,13.461
+Wetzlar,DE,50.553,8.507
+Hamelin,DE,52.104,9.356
+Stralsund,DE,54.31,13.082
+Greifswald,DE,54.096,13.382
+Görlitz,DE,51.156,14.991
+Katerini,GR,40.271,22.509
+Serres,GR,41.091,23.55
+Chania,GR,35.512,24.019
+Alexandroupolis,GR,40.846,25.878
+Zalaegerszeg,HU,46.842,16.846
+Békéscsaba,HU,46.68,21.099
+Umm Qasr,IQ,30.032,47.921
+Cerignola,IT,41.265,15.9
+Tivoli,IT,41.961,12.799
+Olbia,IT,40.923,9.503
+Agrigento,IT,37.312,13.575
+Trapani,IT,38.017,12.516
+Sanremo,IT,43.817,7.775
+Anzio,IT,41.447,12.629
+Siena,IT,43.319,11.332
+Qonaev,KZ,43.855,77.061
+Nikšić,ME,42.774,18.949
+Rustaq,OM,23.389,57.426
+Zalău,RO,47.182,23.056
+Sfântu Gheorghe,RO,45.866,25.787
+Vaslui,RO,46.639,27.731
+Neryungri,RU,56.658,124.712
+Kumertau,RU,52.761,55.796
+Meleuz,RU,52.963,55.929
+Iskitim,RU,54.643,83.304
+Lytkarino,RU,55.582,37.908
+Urus-Martan,RU,43.133,45.538
+Sibay,RU,52.72,58.665
+Shuya,RU,56.856,41.384
+Shali,RU,43.154,45.907
+Krymsk,RU,44.93,37.988
+Tikhoretsk,RU,45.855,40.128
+Belorechensk,RU,44.761,39.871
+Megion,RU,61.035,76.108
+Kraljevo,RS,43.723,20.687
+Valjevo,RS,44.271,19.886
+Leskovac,RS,42.995,21.946
+Kruševac,RS,43.583,21.326
+Trenčín,SK,48.892,18.039
+Poprad,SK,49.054,20.298
+Huesca,ES,42.138,-0.408
+Cuenca,ES,40.066,-2.131
+Halmstad,SE,56.674,12.857
+Växjö,SE,56.879,14.809
+Jableh,SY,35.361,35.924
+Bracknell,GB,51.417,-0.749
+Dewsbury,GB,53.691,-1.63
+Khiva,UZ,41.378,60.363
+Lankaran,AZ,38.754,48.854
+Bandar Seri Begawan,BN,4.89,114.942
+Pula,HR,44.87,13.846
+Jihlava,CZ,49.396,15.59
+Karlovy Vary,CZ,50.231,12.87
+Mikkeli,FI,61.688,27.273
+Kokkola,FI,63.839,23.134
+Lamia,GR,38.899,22.434
+Xanthi,GR,41.138,24.886
+Komotini,GR,41.118,25.404
+Eger,HU,47.899,20.374
+Middelburg,NL,51.5,3.614
+Liski,RU,50.987,39.497
+Gudermes,RU,43.349,46.096
+Snezhinsk,RU,56.087,60.733
+Salekhard,RU,66.53,66.615
+Tabarjal,SA,30.501,38.217
+Vranje,RS,42.554,21.898
+Segovia,ES,40.948,-4.117
+Ratnapura,LK,6.68,80.402
+Port of Spain,TT,10.657,-61.518
+Paignton,GB,50.438,-3.563
+Port Vila,VU,-17.741,168.315
+Slavonski Brod,HR,45.158,18.013
+Rhodes,GR,36.444,28.227
+Campobasso,IT,41.56,14.66
+Koulikoro,ML,12.865,-7.556
+Puttalam,LK,8.032,79.83
+Östersund,SE,63.179,14.636
+Wellingborough,GB,52.302,-0.694
+Canterbury,GB,51.28,1.08
+Ramallah,XW,31.903,35.195
+Karlovac,HR,45.489,15.549
+Dubrovnik,HR,42.649,18.094
+Monaco,MC,43.731,7.421
+Faro,PT,37.016,-7.935
+Apia,WS,-13.835,-171.763
+Sloviansk,UA,48.852,37.606
+Durham,GB,54.777,-1.576
+Winchester,GB,51.061,-1.313
+Varaždin,HR,46.308,16.338
+Gibraltar,GI,36.141,-5.354
+Kozani,GR,40.301,21.788
+St. George's,GD,12.054,-61.752
+St Helier,JE,49.186,-2.11
+Timbuktu,ML,16.772,-3.009
+Kalmar,SE,56.663,16.366
+George Town,KY,19.295,-81.381
+Jinggangshan,CN,26.751,114.285
+Tripoli,GR,37.51,22.372
+Douglas,IM,54.15,-4.478
+Majuro,MH,7.091,171.382
+Banjul,GM,13.455,-16.576
+Warwick,GB,52.282,-1.591
+Andorra la Vella,AD,42.507,1.521
+Kidal,ML,18.441,1.408
+Kingstown,VC,13.156,-61.228
+Victoria,SC,-4.623,55.452
+Nuku'alofa,TO,-21.134,-175.202
+St. John's,AG,17.118,-61.845
+Belmopan,BZ,17.25,-88.77
+Tórshavn,FO,62.01,-6.772
+Nuuk,GL,64.177,-51.736
+Saint Peter Port,GG,49.457,-2.539
+Castries,LC,14.01,-60.99
+Road Town,VG,18.426,-64.623
+Roseau,DM,15.299,-61.387
+Basseterre,KN,17.296,-62.722
+Avarua,CK,-21.207,-159.771
+Palikir,FM,6.921,158.163
+Vaduz,LI,47.139,9.523
+Valletta,MT,35.899,14.514
+Marigot,MF,18.067,-63.085
+Funafuti,TV,-8.52,179.198
+City of San Marino,SM,43.936,12.447
+Cockburn Town,TC,21.461,-71.14
+Hamilton,BM,32.294,-64.785
+Stanley,FK,-51.693,-57.857
+Ciudad de la Paz,GQ,1.599,10.827
+Jamestown,SH,-15.928,-5.716
+Philipsburg,SX,18.024,-63.043
+The Valley,AI,18.215,-63.052
+Vatican City,VA,41.904,12.453
+Yaren,NR,-0.548,166.921
+Alofi,NU,-19.053,-169.919
+Arkadag,TM,38.07,58.068
+Ngerulmud,PW,7.501,134.624

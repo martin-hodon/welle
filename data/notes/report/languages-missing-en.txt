@@ -1,0 +1,218 @@
+# welle/languages/english entries whose en word is not in apps/deutsch/en/dict.tsv
+# line: entry   (* = Slovak headword not a concept in any app language either)
+
+=english/difficult-words (211)
+1: abrogate ['æbrəgeit], odvolať
+2: accoutrements [ə'ku:trəmənts], výstroj
+3: accretive [ə'kri:tiv], narastajúci  *
+4: acme ['ækmi], vrchol
+5: acrimony ['ækriməni], trpkosť  *
+6: anatocism [ə'natə,sizəm], úrok z úroku  *
+7: antebellum [,ænti'beləm], pred americkou občianskou vojnou  *
+8: asseverations, ubezpečenia  *
+9: assiduous [ə'sidʒuəs], pracovitý  *
+10: assuage [ə'sweidʒ], upokojiť
+11: austerity, šetrnosť  *
+12: avuncular, zhovievavý
+13: awl [o:l], šidlo  *
+14: barf [ba:f], grcať  *
+15: bellicose ['belikous], bojovný
+16: belligerent [bə'lidʒərənt], bojovný
+17: bellwether ['bel,weðə], vodca
+18: bereft [bi'reft], zbavený  *
+19: blench, zblednúť  *
+20: cajolery, sladké reči  *
+21: cantankerous, hašterivý  *
+22: caul, plodová blana  *
+23: cavort [kə'vort], šantiť  *
+24: chicanery, právnické kľučky  *
+25: churlish, nevrlý  *
+26: clandestine, tajný
+27: compunction, výčitky  *
+28: concupiscence, žiadostivosť
+29: conniption, záchvat hnevu  *
+30: conspicuous, nápadný
+31: contingent, závislý (na budúcnosti)  *
+32: contumely, urážka
+33: corroborate, dosvedčiť
+34: cosset, rozmaznávať
+35: cynosure, centrum pozornosti  *
+36: dalliance, frivoľnosť  *
+37: dawdle, flákať sa  *
+38: dearth, nedostatok
+39: defalcation, sprenevera  *
+40: delectable, delikátny  *
+41: denigrate, očierniť  *
+42: desultory, nesystematický  *
+43: distaff, praslica  *
+44: distended, nafúknutý  *
+45: dodder, potácať sa
+46: doleful, žalostný
+47: dowager, bohatá vdova  *
+48: doyen, prominent  *
+49: droll, komický
+50: ebullient, prekypujúci
+51: eke out, vystačiť s málom  *
+52: elocution, prednes  *
+53: emollient, zmäkčujúci  *
+54: enunciate, vysloviť
+55: excoriate, kritizovať
+56: exigent, naliehavý
+57: exude, vyžarovať
+58: farrago, splátanina  *
+59: finagle, fígľovať  *
+60: finicky, vyberavý
+61: foible, chyba charakteru  *
+62: forceps, chirurgické kliešte  *
+64: furtive, kradmý  *
+65: fusty ['fasti], zatuchnutý  *
+66: gaol, väzenie
+67: geld, vykastrovať  *
+68: genuflect, pokľaknúť
+69: germane, relevantný
+70: glib ['glib], povrchný
+71: goad, popohnať  *
+72: gossamer, pavučinka  *
+73: gumption, dôvtip  *
+75: haunch, bedro  *
+76: hirsute, chlpatý
+77: hovel ['hovəl], chatrč  *
+78: hoyden ['hoidən], divoška  *
+79: huddle, chúliť sa  *
+80: ignominious, potupný  *
+81: imbricate, prekrývať sa  *
+82: immure [i'mju:r], zamurovať  *
+83: impertinent, drzý
+84: imprecation, urážka
+85: in lieu, namiesto
+86: inanity, nezmysel
+87: inchoate, nevyzrelý  *
+88: inculcate, vštepovať  *
+89: ineluctable, nevyhnutný
+90: ingress, vniknúť
+91: inimical, nepriaznivý
+92: insipid, nevýrazný  *
+93: inspissate, zahusťovať  *
+94: interdict, zakázať
+95: internecine, bratovražedný  *
+96: intransigent, neústupný  *
+97: inveigle, zmanipulovať  *
+98: jalopy, kraksňa  *
+99: jocose, veselý
+100: jocular, vtipný
+101: kibosh, stopka (ručná brzda)  *
+102: knave [neiv], darebák  *
+103: lassitude, malátnosť  *
+104: lee, závetrie  *
+105: legerdemain, podvod
+106: loquacious, výrečný
+107: lugubrious, smutný
+108: meed, zásluha  *
+109: moil, makať  *
+110: moribund, umierajúci  *
+111: motility, pohyblivosť  *
+112: myopic, krátkozraký
+113: nadir, úplné dno  *
+114: nonplussed, vyvedený z miery  *
+115: nubile, súci na vydaj  *
+116: obdurate, tvrdohlavý
+117: obstreperous, neposlušný
+118: opprobrium, kritika
+119: ornery, nepríjemný
+120: pail, vedro
+121: palaver, opletačka  *
+122: panegyric, chválospevný  *
+123: panoply, plejáda  *
+124: paramour ['perəmur], milenec
+125: paroxysm, záchvat
+126: parturition, pôrod
+127: pauper, bedár  *
+128: percolate, presakovať
+129: peremptory, rázny  *
+130: perfidy, zrada
+131: perquisite, výhoda
+132: perspicacious, bystrý
+133: pertinent, relevantný
+134: petulant, mrzutý
+135: pilfer, ukradnúť
+136: pique, urazenosť  *
+137: plod, vliecť sa  *
+138: portentous, zlovestný  *
+139: potamic, riečny  *
+140: preen, parádiť sa  *
+141: prerogative, privilégium  *
+142: proclivity, náchylnosť  *
+143: profligate, márnotratný  *
+144: prolix, zdĺhavý
+145: promontory, výbežok  *
+146: puerile, detinský
+147: pugnacious, hádavý  *
+148: quaint, kuriózny
+149: quandary, dilema
+150: quisling, kolaborant  *
+151: raconteur, bavič  *
+152: rambunctious, bujarý
+153: repudiate, poprieť
+154: rescind, anulovať
+155: ribald, neslušný
+156: riparian, pozdĺž rieky  *
+157: risible, smiešny
+158: scion, potomok
+159: scrump [skramp], kradnúť ovocie  *
+161: sedulous, usilovný
+162: shibboleth, poznávacie znamenie  *
+163: shirk, zanedbať
+164: sibilant, sykavý  *
+165: sinecure, teplé miesto  *
+166: sinus, dutina
+167: slattern, bordelár  *
+168: slatternly, nedbalo
+169: slovenly, neupravený  *
+171: smorgasbord, švédsky stôl  *
+172: snicker, rehotať sa  *
+173: solecism, spoločenský prehrešok  *
+174: soliloquize, rozprávať sa sám so sebou  *
+175: soliloquy, monológ
+176: soporific, uspávajúci  *
+177: spigot, kohútik/zátka  *
+179: stoop, zohnúť sa  *
+180: sty, chliev  *
+181: succour, podpora
+182: supercilious, povýšenecký  *
+183: suppurate, hnisať  *
+184: surreptitious, tajný
+185: svelte, štíhly
+186: swale, priekopa
+187: sward, trávny porast  *
+188: sybaritic, pôžitkársky  *
+189: syncope, mdloba
+190: tatterdemalion, bedár  *
+191: temerity, trúfalosť  *
+192: travail, náročná práca  *
+193: trestle, podstavec (koza)  *
+194: trollop ['troləp], ľahká žena  *
+195: truant, záškolák  *
+196: tryst, tajná schôdzka  *
+197: tumescence, stoporenie  *
+198: tyro, začiatočník
+199: unctuous, úlisný  *
+200: vacillate, váhať
+201: vagaries, vrtochy  *
+202: valise, malý kufor  *
+203: venal, úplatný  *
+204: venereal, pohlavný  *
+205: vestigial, zostatkový  *
+206: viand, pokrm
+207: vicissitude, nestálosť  *
+208: victuals, potraviny  *
+209: virile, mužný  *
+210: vitiate, pokaziť
+211: voluptuous [və'laptʃuəs], zmyselný/dráždivý  *
+212: waif [weif], opustené dieťa  *
+213: welter ['weltə], zmätok
+214: winnow ['winou], preosiať  *
+216: ejaculate, vyhŕknuť  *
+218: promiscuous, svojský  *
+
+=english/grammar (1)
+2: feminine: moon, sea, storm, ship, city  *

@@ -1,0 +1,143 @@
+#Evolution: change in heritable traits of populations over generations
+=History of theory: old -> new
+Lamarck [1809]: inheritance of acquired characteristics (giraffe neck), rejected
+Darwin + Wallace [1858], On the Origin of Species [1859]: natural selection, common descent
+Mendel [1866]: particulate inheritance, rediscovered [1900], see genetics
+Modern synthesis [1930s-1940s]: Darwin + Mendel + population genetics (Fisher, Haldane, Wright, Dobzhansky, Mayr)
+Neutral theory: Kimura [1968], most molecular change by drift of neutral mutations
+Punctuated equilibrium: Eldredge + Gould [1972], long stasis + rapid bursts
+Evo-devo: evolution of developmental genes (Hox), see development
+Hologenome theory: holobiont (host + microbiome) as unit of selection ?
+
+#Mechanisms
+Mutation: source of new variation, see genetics
+Recombination: sex reshuffles alleles (crossing over, independent assortment)
+Natural selection: variants with higher survival + reproduction become more frequent
+- directional: one extreme favored (peppered moth, antibiotic resistance)
+- stabilizing: average favored (human birth weight)
+- disruptive: both extremes favored -> can split population (Darwin's finch beak sizes)
+- balancing: keeps variation, heterozygote advantage (sickle cell carriers resist malaria)
+Genetic drift: random allele frequency change, strong in small populations
+- bottleneck: population crash -> low diversity (cheetah, northern elephant seal)
+- founder effect: few colonists (Amish, island species)
+Artificial selection: human breeding, Darwin's model for natural selection (pigeons, dogs from wolves, maize from teosinte)
+Domestication: dog first (>15 ka ?), wheat, barley, sheep, goat ~10 ka (Fertile Crescent)
+Gene flow: migration moves alleles between populations, opposes divergence
+Horizontal gene transfer: genes between unrelated organisms (bacterial plasmids, viruses), endosymbiont genes into nucleus
+Fitness: reproductive success relative to others
+Hardy-Weinberg equilibrium: p² + 2pq + q² = 1, no evolution if no selection, drift, mutation, migration + random mating
+=Levels of selection
+Kin selection: helping relatives spreads shared genes, Hamilton's rule rB > C (haplodiploid insects, helpers at nest)
+Group selection: debated, mostly replaced by kin selection + multilevel selection ?
+Selfish gene: gene as unit of selection (Dawkins [1976])
+Evolutionarily stable strategy (ESS): once common, cannot be invaded by alternative (Maynard Smith)
+Fisher's principle: 1:1 sex ratio = ESS (rarer sex has higher reproductive value)
+=Sexual selection: competition for mates within species
+Intrasexual: males compete (antlers, size, fights, sperm competition)
+Intersexual: female choice of best males (ornaments, song, display, lekking), see ethology
+Bateman's principle: males gain more from extra matings (cheap sperm <> costly eggs), see development #Gametes
+Sexual dimorphism: sexes differ (peacock, deer antlers, elephant seal size)
+Fisherian runaway: preference + trait reinforce each other (peacock tail)
+Handicap principle: costly signal = honest signal of quality (Zahavi)
+Sensory exploitation / bias: signal exploits preexisting preference (water mite male mimics prey vibration)
+- Sensory trap: mimicking high-value stimulus (food, prey) in courtship
+Signaling theory: communication within + between species, honest <> deceptive (mimicry)
+
+#Adaptation: trait improving fitness in environment
+Exaptation: trait co-opted for new function (feathers, warmth -> flight)
+Vestigial structure: reduced or changed function (human appendix, tailbone, whale pelvis, flightless bird wings)
+Atavism: reappearance of lost ancestral trait (whale hind limbs, human tail)
+Coevolution: reciprocal change (flowers + pollinators, predator-prey arms race)
+- Red Queen hypothesis: constant adaptation needed to keep pace (host-parasite, sex against parasites)
+Adaptive radiation: rapid diversification into many niches (Darwin's finches, African lake cichlids, Hawaiian honeycreepers, mammals after K-Pg)
+Divergent evolution: related species become different (homologous structures)
+Convergent evolution: independent evolution of similar features (analogous structures)
+- swimmers: shark / ichthyosaur / dolphin
+- wings: pterosaur / bird / bat (/ insect)
+- saber teeth: Thylacosmilus (sparassodont, marsupial relative) / Barbourofelis / Smilodon
+- spines: echidna / hedgehog / porcupine
+- armor: armadillo / pangolin
+- long neck: sauropods / giraffe
+- camera eye: octopus / vertebrates
+- marsupial <> placental pairs: thylacine / wolf, sugar glider / flying squirrel
+Homology: shared ancestry (pentadactyl limb in human arm, bat wing, whale flipper)
+Analogy / Homoplasy: same function, independent origin (bird + insect wings)
+Snake detection theory: snakes drove evolution of primate vision + fear (Isbell)
+
+#Speciation: one species -> two
+Species (biological concept): interbreeding populations, reproductively isolated (Mayr)
+- other concepts: morphological, phylogenetic (asexual organisms, fossils)
+=Reproductive isolation
+Prezygotic: habitat, temporal (allochronic, different breeding time), behavioral (song, courtship), mechanical (genitals), gametic
+Postzygotic: hybrid inviability, hybrid sterility (mule = horse + donkey), hybrid breakdown (F2 weak)
+Bateson-Dobzhansky-Muller model: incompatible mutations in two separated lineages make hybrids unfit
+PRDM9: fast-evolving recombination-hotspot gene, hybrid sterility in mice
+=Modes: by geography
+Allopatric: populations separated geographically (river, mountain, island), most common
+Peripatric: small isolated peripheral population, founder effect (island species)
+Parapatric: adjacent populations, narrow hybrid zone
+Sympatric: same area, by ecology, polyploidy (plants), host shift (apple maggot fly)
+Ring species: chain of interbreeding populations, ends don't (greenish warbler ?)
+Endemism: see ecology
+
+#Evidence for evolution
+Fossils: ordered layers, transitional forms (Tiktaalik, Archaeopteryx, Pakicetus -> whales)
+Comparative anatomy: homologous + vestigial structures
+Embryology: shared stages (pharyngeal arches, tail in human embryo)
+Molecular: DNA + protein similarity mirrors tree, shared pseudogenes + viral insertions
+Biogeography: island faunas, marsupials in Australia, continental drift
+Observed: antibiotic + pesticide resistance, Lenski E. coli long-term experiment, peppered moth, Galápagos finch beaks
+
+#Phylogenetics: evolutionary relationships
+Phylogeny: tree of descent
+Cladogram: branching order only, no time scale
+Clade / Monophyletic: ancestor + all descendants (mammals, dinosaurs incl. birds)
+Paraphyletic: ancestor + some descendants (reptiles without birds, fish without tetrapods)
+Polyphyletic: grouped by convergent trait, no common ancestor included (warm-blooded animals)
+Sister group: closest relative clade
+Outgroup: reference outside studied group
+Molecular clock: mutation rate dates divergences
+LUCA: last universal common ancestor, see life
+
+#Extinction
+Background extinction: normal steady rate
+Mass extinction: widespread rapid biodiversity loss
+=Big five: old -> new
+End-Ordovician: 444 Ma, glaciation + sea level drop, ~85% species
+Late Devonian: ~372 Ma, ocean anoxia, reef collapse, ~75%
+End-Permian / Great Dying: 252 Ma, Siberian Traps volcanism, warming + acidification, ~90% marine species, worst ever
+End-Triassic: 201 Ma, Central Atlantic magmatic province, ~75%, opens way for dinosaurs
+End-Cretaceous / K-Pg: 66 Ma, Chicxulub asteroid + Deccan Traps, ~75%, non-avian dinosaurs, ammonites, pterosaurs
+Holocene / Sixth extinction: ongoing ?, human-caused (habitat loss, hunting, invasive species, climate)
+=Related terms
+Extinction debt: future extinctions owed to past habitat loss, time lag (panda ?)
+Dead clade walking: clade survives mass extinction, then fades
+Lazarus taxon: reappears after presumed extinction (coelacanth [1938])
+Living fossil: little change over long time (coelacanth, horseshoe crab, ginkgo, tuatara)
+
+#Human evolution
+Hominins: human lineage after split from chimpanzees, ~7-6 Ma, Africa
+=Species: old -> new, brain volume
+Sahelanthropus: ~7 Ma, Chad, possibly bipedal
+Ardipithecus: ~4.4 Ma, Ethiopia, bipedal + climbing (Ardi)
+Australopithecus: 4.2-2 Ma, bipedal, ape-sized brain ~450 cm³ (Lucy = A. afarensis 3.2 Ma, Laetoli footprints 3.7 Ma)
+Paranthropus: 2.7-1.2 Ma, robust jaws + skull crest, plant chewers, dead end
+Homo habilis: ~2.4-1.5 Ma, ~600 cm³, Oldowan stone tools
+Homo erectus: ~1.9 Ma-110 ka, ~900 cm³, human body proportions, Acheulean hand axes, fire ?, first out of Africa (Dmanisi 1.8 Ma, Java, China)
+Homo heidelbergensis: ~600-300 ka, ancestor of Neanderthals + maybe sapiens ?
+Homo neanderthalensis: ~400-40 ka, Europe + West Asia, cold-adapted, ~1500 cm³, burials, tools
+Denisovans: Siberia + Tibet + Southeast Asia, known mostly from DNA, high-altitude gene EPAS1 in Tibetans
+Homo naledi: ~335-236 ka, South Africa, small brain ~500 cm³, late survivor
+Homo floresiensis: ~100-50 ka, Flores, ~1 m tall "hobbit", island dwarfism
+Homo sapiens: ~300 ka (Jebel Irhoud, Morocco), ~1350 cm³
+=Spread + mixing
+Out of Africa: H. sapiens left ~70-50 ka, Australia ~50 ka ?, Americas ~23-15 ka ? (White Sands footprints ~23-21 ka)
+Admixture: ~1-2% Neanderthal DNA in non-Africans, up to ~5% Denisovan in Papuans
+=Human traits + adaptations
+Bipedalism: first key trait (before big brain), S-shaped spine, arched foot, birth harder
+Brain growth: tools, meat, cooking, social life
+Loss of fur + sweating: endurance running in heat
+Skin color: dark near equator (UV protection, folate) <> light at high latitudes (vitamin D)
+Lactase persistence: lactose digestion in adults, spread with dairying (Europe, East Africa), independent mutations
+FOXP2: speech-related gene, variant shared with Neanderthals
+Lost genes: GULO (vitamin C synthesis, dry-nosed primates + guinea pigs + some bats + many passerines ?), urate oxidase (apes incl. humans -> high uric acid, gout)

@@ -1,0 +1,110 @@
+# water-bodies
+N voda
+N vodopád
+N pitná voda
+N slaná voda
+N sladká voda
+N vodstvo
+N povodeň
+V zriediť
+AN vodotesný
+N prieliv
+N hladina mora
+N Stredozemné more
+N oceán
+N Atlantik
+N jazero
+N vodná nádrž
+N more
+N Severné more
+N Baltské more
+N rieka
+N prítok
+N koryto rieky
+V tiecť
+N rybník
+N potok
+N horský potok
+N zátoka
+N záliv
+N ľadovec
+N oáza
+N lagúna
+N delta
+N ústie
+V ústiť
+N pobrežné močiare
+N mokraď
+N útes (morský)
+N fjord
+N gejzír
+AN tečúci
+V odtekať
+V vtekať
+V pretiecť -- tiecť cez okraj
+V roztiecť sa -- rozliať sa po ploche
+
+# waves-and-tides
+N vlna
+N príliv a odliv
+N odliv
+N príliv
+N morské vlnenie
+N príboj
+N prúdenie
+N záplava
+V zaplaviť
+N cunami
+N zvlnenie hladiny
+V zvlniť
+N vír
+N pereje
+N ponorenie
+
+# drops-and-spray
+N kvapka
+V kvapkať
+N pena
+V peniť sa
+N bublina
+N ľad
+N ľadová kryha
+N kocka ľadu
+N doba ľadová
+N para
+V pariť sa
+N mláka
+V striekať
+V presakovať
+N rozprášená voda
+N opar
+N kondenzácia
+V kondenzovať
+N soľanka
+V vyvierať
+V namočiť
+V premočiť
+V špliechať
+
+# dams-and-channels
+N panva
+N plavebná komora
+N hrádza
+V zamedziť
+N odpadová voda
+N čistiareň odpadových vôd
+N meander
+N brod
+
+# water-land-edge
+N breh
+N breh rieky
+N pobrežie
+N pláž
+N ostrov
+N polostrov
+N mys
+N bazén
+N zmrzlina
+N súostrovie
+N pobrežná kosa -- úzky pás zeme vybiehajúci do mora

@@ -1,0 +1,97 @@
+# welle/languages/espanol words still not in apps/deutsch/es after the 2026-10-19 sync (languages-app-sync.md)
+# by kind; line: source:line  slovak, foreign  [app note]
+
+=idioms + phrases (no app type yet) (20)
+espanol/basic:4  ani náhodou, ni por asomo
+espanol/frazy:1  mirar a/pensar en las musarañas, hľadieť do prázdna
+espanol/frazy:2  mirar de soslayo, pozerať sa po očku
+espanol/frazy:4  quedarse para vestir santos, zostať na ocot
+espanol/frazy:5  érase una vez, kde bolo tam bolo
+espanol/frazy:8  la flor y nata, elita
+espanol/frazy:10  de tal palo tal astilla, jablko nepadá ďaleko od stromu
+espanol/frazy:11  tomar el pelo, uťahovať si z niekoho
+espanol/frazy:13  de perros, pod psa = mizerný
+espanol/frazy:14  echar agua al mar, hádzať hrach o stenu
+espanol/frazy:16  sacar de quicio, vyviesť z rovnováhy
+espanol/frazy:18  valer la pena, stáť za to
+espanol/abstract/space:19  vzadu, a la zaga
+espanol/abstract/time:9  po chvíli, al cabo de un rato
+espanol/economy/industry:51  alobal, papel de aluminio
+espanol/economy/services:16  hladovka, huelga de hambre
+espanol/life/movement:13  pokľaknúť, hincar la rodilla
+espanol/psychology/creativity:3  rozprávka, cuento de hadas
+espanol/psychology/creativity:18  snehuliak, muñeco de nieve
+espanol/taxonomy/arthropoda:9  vážka, caballito del diablo
+
+=proper names (35)
+espanol/culture/history:30  Krištof Kolumbus, Cristóbal Colón
+espanol/life/names:2  Pyreneje, Pirineos
+espanol/life/names:3  Sahara, Sáhara
+espanol/life/names:5  Amazonka, Amazonas
+espanol/life/names:6  Dunaj, Danubio
+espanol/life/names:7  Mississippi, Misisipí
+espanol/life/names:8  Níl, Nilo
+espanol/life/names:10  Cejlón, Ceilán
+espanol/life/names:11  Cyprus, Chipre
+espanol/life/names:12  Grónsko, Groenlandia
+espanol/life/names:13  Korzika, Córcega
+espanol/life/names:14  Madagaskar, Madagascar
+espanol/life/names:15  Sardínia, Cerdeña
+espanol/life/names:16  Sicília, Sicilia
+espanol/taxonomy/cities:1  Londýn, Londres
+espanol/taxonomy/cities:2  Paríž, París
+espanol/taxonomy/cities:3  Moskva, Moscú
+espanol/taxonomy/cities:4  Viedeň, Viena
+espanol/taxonomy/cities:5  Praha, Praga
+espanol/taxonomy/cities:6  Rím, Roma
+espanol/taxonomy/cities:7  Atény, Atenas
+espanol/taxonomy/cities:9  Geneva, Ginebra
+espanol/taxonomy/cities:10  Aachen, Aquisgrán
+espanol/taxonomy/cities:11  Mainz, Maguncia
+espanol/taxonomy/cities:12  Regensburg, Ratisbona
+espanol/taxonomy/cities:13  Trier, Tréveris
+espanol/taxonomy/cities:14  Antverpy, Amberes
+espanol/taxonomy/cities:16  Istanbul, Estambul
+espanol/taxonomy/cities:17  Peking, Pekín
+espanol/taxonomy/cities:19  New York, Nueva York
+espanol/taxonomy/cities:20  Káhira, El Cairo
+espanol/taxonomy/countries:6  Škótsko, Escocia
+espanol/taxonomy/countries:20  Maroko, Marruecos
+espanol/taxonomy/countries:21  Tunis, Túnez
+espanol/taxonomy/countries:22  Alžírsko, Argelia
+
+=spelling variant of an app word (no action; a few welle typos) (3)
+espanol/economy/tovar:10  vysávač, aspirador(a)  [aspiradora = vysávač]
+espanol/life/movement:37  dotýkať sa, rozar  [rodar = filmovať/gúľať sa]
+espanol/taxonomy/mammalia:14  dikobraz, puerco espín  [puercoespín = dikobraz]
+
+=accent variant of an app word (1)
+espanol/life/terrain:11  oceán, oceáno  [oceán]
+
+=app has only a more specific word (1)
+espanol/abstract/space:29  pozdĺž, a lo largo  [a lo largo de = pozdĺž]
+
+=concept exists, word left out (rejected as wrong/rare, or notation differs) (7)
+espanol/other:171  napätý, turgente
+espanol/abstract/pohyb:61  šnúra, sarta
+espanol/abstract/shape:55  obvod, perímetro
+espanol/culture/jedlo:3  citrón, citrón
+espanol/culture/jedlo:63  zvyšky jedla, piltrafa
+espanol/economy/gastro:19  slamka, pajilla
+espanol/taxonomy/countries:28  USA, EE.UU.
+
+=left out (rejected, idiom-like, or notation differs) (14)
+espanol/frazy:3  salir/quedar airoso, uspieť
+espanol/frazy:6  en torno a, ohľadom
+espanol/frazy:7  sin embargo, napriek tomu
+espanol/frazy:9  en vez de, namiesto
+espanol/frazy:12  ser pan comido, byť jednoduché
+espanol/frazy:15  en cueros, nahý
+espanol/frazy:17  hasta las cejas, totálne
+espanol/frazy:19  mato el rato, zabíjať čas
+espanol/economy/gastro:33  súprava riadu, vajilla
+espanol/economy/tovar:45  cestovný vak, alforja
+espanol/economy/transportation:47  korčule, patines
+espanol/economy/transportation:48  lyže, esquís
+espanol/psychology/cognitive:34  skúmanie, tanteo
+espanol/psychology/use:9  jednotvárny, apelmazado

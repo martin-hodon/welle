@@ -1,0 +1,390 @@
+# welle/languages/deutsch words still not in apps/deutsch/de after the 2026-10-19 sync (languages-app-sync.md)
+# by kind; line: source:line  slovak, foreign  [app note]
+
+=idioms + phrases (no app type yet) (80)
+deutsch/phrases:1  to ti môžem odprisahať, das kann ich dir flüstern
+deutsch/phrases:2  už len to chýbalo!, auch das noch!
+deutsch/phrases:3  je najvyšší čas, es ist höchste Eisenbahn
+deutsch/phrases:4  úspešne dokončiť, unter Dach und Fach
+deutsch/phrases:5  a to je čo povedať, und das will was heissen
+deutsch/phrases:7  podvádzať, übers Ohr hauen
+deutsch/phrases:8  drzý ako opica, frech wie Dreck
+deutsch/phrases:9  mať maslo na hlave, Dreck am Stecken haben
+deutsch/phrases:10  s ním nie sú žarty, mit ihm ist nicht gut Kirschen essen
+deutsch/phrases:11  ešte nie je všetkým dňom koniec, es ist noch nicht aller Tage Abend
+deutsch/phrases:12  ide do tuhého, es geht hart auf hart
+deutsch/phrases:21  robiť z komára somára, aus einer Mücke einen Elefanten machen
+deutsch/phrases:23  zhodnúť sa, auf einen Nenner kommen
+deutsch/phrases:24  mať plné zuby, Nase voll haben
+deutsch/phrases:26  urobiť capa záhradníkom, den Bock zum Gärtner machen
+deutsch/phrases:27  nenechať sa znechutiť, es sich nicht verdriessen lassen
+deutsch/phrases:28  úplne, über und über
+deutsch/phrases:29  nevidieť niečo úplne očividné, Tomaten auf den Augen haben
+deutsch/phrases:30  vôbec tomu nerozumieť, nur Bahnhof verstehen
+deutsch/phrases:31  chodiť okolo horúcej kaše, um den heissen Brei herumreden
+deutsch/phrases:32  na to môžeš vziať jed, darauf kannst du Gift nehmen
+deutsch/phrases:33  robiť zo seba hlupáka, sich zum Affen machen
+deutsch/phrases:34  zabiť dve muchy jednou ranou, zwei Fliegen mit einer Klappe schlagen
+deutsch/phrases:35  trafiť klinec po hlavičke, den Nagel auf den Kopf treffen
+deutsch/phrases:36  ísť na dračku, weggehen wie warme Semmeln
+deutsch/phrases:37  musieť sa do všetkého miešať, seinen Senf dazugeben
+deutsch/phrases:38  jasný ako facka, klar wie Klossbrühe
+deutsch/phrases:39  voňať fialky odspodu, Radieschen von unten ansehen/betrachten
+deutsch/phrases:40  je mi to fuk, das ist mir Wurst
+deutsch/phrases:41  hojne, in Hülle und Fülle
+deutsch/phrases:42  trepať dve na tri, aus einem hohlen Hafen reden
+deutsch/phrases:43  prekĺznuť pomedzi prsty, durch die Lappen gehen
+deutsch/phrases:45  dávne časy, Schnee von gestern
+deutsch/phrases:46  v zápale boja, im Eifer des Gefechts
+deutsch/phrases:47  zbiehajú sa slinky, läuft das Wasser im Mund zusammen
+deutsch/phrases:48  nesiahať ani po členky, das Wasser nicht reichen können
+deutsch/phrases:49  až naprší a uschne, wenn Ostern und Pfingsten auf einen Tag fallen
+deutsch/phrases:50  kúpiť mačku vo vreci, die Katze im Sack kaufen
+deutsch/phrases:51  byť nanič, für die Katz sein
+deutsch/phrases:52  chtiac-nechtiac, wohl oder übel
+deutsch/phrases:53  lichotiť, nach dem Mund reden
+deutsch/phrases:56  chopiť sa príležitosti, die Gunst der Stunde nutzen
+deutsch/phrases:57  nasadiť chrobáka do hlavy, einen Floh ins Ohr setzen
+deutsch/phrases:58  spať ako zabitý, wie ein Murmeltier schlafen
+deutsch/phrases:60  byť v peknej kaši, in der Tinte sitzen
+deutsch/phrases:61  byť jasné ako facka, klar wie dicke Tinte sein
+deutsch/phrases:62  smiať sa popod fúzy, sich ins Fäustchen lachen
+deutsch/phrases:63  mať sa na pozore, auf der Hut sein
+deutsch/phrases:64  to nie je moja starosť, das ist nicht mein Bier
+deutsch/phrases:65  byť v háji, im Eimer sein
+deutsch/phrases:66  mať svoje muchy, seine Mucken haben
+deutsch/phrases:67  bez vyhovárania, ohne Wenn und Aber
+deutsch/phrases:68  mať niečo v hlave, Grütze im Kopf haben
+deutsch/phrases:69  mať ešte niečo v zálohe, noch einen Pfeil im Köcher haben
+deutsch/phrases:70  nemať ani potuchy, keinen blassen Dunst haben (von)
+deutsch/phrases:71  strápniť sa, ins Fettnäpfchen treten
+deutsch/phrases:73  mať neľahkú úlohu, die Qual der Wahl haben
+deutsch/phrases:74  ako sa patrí, nach Strich und Faden
+deutsch/phrases:75  držať jazyk za zubami, Zunge im Zaum halten
+deutsch/phrases:76  vodiť za nos, hinter die Fichte führen
+deutsch/phrases:77  byť nemožné, zum Mäusemelken sein
+deutsch/phrases:78  tvrdý oriešok, ein harter Brocken
+deutsch/phrases:80  stáť veľa síl, viel Schmalz kosten
+deutsch/phrases:81  mimo kontrolu, ausser Rand und Band
+deutsch/phrases:83  utiecť, sich aus dem Staub machen
+deutsch/phrases:84  celú noc nespať, sich die Nacht um die Ohren schlagen
+deutsch/phrases:85  dôkladne skontrolovať, auf Herz und Nieren prüfen
+deutsch/phrases:86  byť umelecky inšpirovaný, von der Muse geküsst
+deutsch/phrases:87  poklepať si po čele, Vogel zeigen
+deutsch/phrases:88  alfa a omega, das A und O
+deutsch/phrases:89  neprichádzať do úvahy, nicht in die Tüte kommen
+deutsch/phrases:91  aha ho!, ei der Daus
+deutsch/abstract/time:61  sem-tam, ab und zu
+deutsch/deutsch/akcia:46  ako predtým (naďalej, stále), nach wie vor
+deutsch/deutsch/common:6  bez toho aby, ohne .. zu
+deutsch/deutsch/jazyk/prislovky:41  akokoľvek, wie auch immer
+deutsch/deutsch/jazyk/prislovky:62  ktokoľvek, wer auch immer
+deutsch/deutsch/jazyk/prislovky:63  čokoľvek, was auch immer
+deutsch/deutsch/jazyk/spojky:10  nie len.. ale aj.., nicht nur.. sondern auch..
+deutsch/economy/transport:110  sťažne + rahná + plachty, e Takelage
+
+=proper names (98)
+deutsch/culture/media:2  Bulbasaur, Bisasam
+deutsch/culture/media:3  Charmander, Glumanda
+deutsch/culture/media:4  Charizard, Glurak
+deutsch/culture/media:5  Squirtle, Schiggy
+deutsch/culture/media:6  Butterfree, Smettbo
+deutsch/culture/media:7  Beedrill, Bibor
+deutsch/culture/media:8  Pidgey, Taubsi
+deutsch/culture/media:9  Ekans, Rettan
+deutsch/culture/media:10  Psyduck, Enton
+deutsch/culture/media:11  Growlithe, Fukano
+deutsch/culture/media:12  Geodude, Kleinstein
+deutsch/culture/media:13  Gastly, Nebulak
+deutsch/culture/media:14  Cubone, Tragosso
+deutsch/culture/media:15  Lickitung, Schlurp
+deutsch/culture/media:16  Koffing, Smogon
+deutsch/culture/media:17  Eevee, Evoli
+deutsch/culture/media:18  Chikorita, Endivie
+deutsch/culture/media:19  Cyndaquil, Feurigel
+deutsch/culture/media:20  Totodile, Karnimani
+deutsch/culture/media:21  Skarmory, Panzaeron
+deutsch/culture/_names/cities:1  Londýn, s London
+deutsch/culture/_names/cities:2  Paríž, s Paris
+deutsch/culture/_names/cities:3  Rím, s Rom
+deutsch/culture/_names/cities:5  Atény, s Athen
+deutsch/culture/_names/cities:6  Madrid, s Madrid
+deutsch/culture/_names/cities:7  Barcelona, s Barcelona
+deutsch/culture/_names/cities:8  Lisabon, s Lissabon
+deutsch/culture/_names/cities:9  Miláno, s Mailand
+deutsch/culture/_names/cities:10  Benátky, s Venedig
+deutsch/culture/_names/cities:11  Florencia, s Florenz
+deutsch/culture/_names/cities:12  Janov, s Genua
+deutsch/culture/_names/cities:13  Neapol, s Neapel
+deutsch/culture/_names/cities:15  Viedeň, s Wien
+deutsch/culture/_names/cities:16  Berlín, s Berlin
+deutsch/culture/_names/cities:17  Mníchov, s München
+deutsch/culture/_names/cities:18  Kolín, s Köln
+deutsch/culture/_names/cities:19  Praha, s Prag
+deutsch/culture/_names/cities:20  Varšava, s Warschau
+deutsch/culture/_names/cities:21  Budapešť, s Budapest
+deutsch/culture/_names/cities:22  Kodaň, s Kopenhagen
+deutsch/culture/_names/cities:23  Štokholm, s Stockholm
+deutsch/culture/_names/cities:24  Brusel, s Brüssel
+deutsch/culture/_names/cities:25  Amsterdam, s Amsterdam
+deutsch/culture/_names/cities:26  Zürich, s Zürich
+deutsch/culture/_names/cities:27  Ženeva, s Genf
+deutsch/culture/_names/cities:29  Káhira, s Kairo
+deutsch/culture/_names/cities:30  Tokio, s Tokio
+deutsch/culture/_names/cities:31  Peking, s Peking
+deutsch/culture/_names/cities:33  Moskva, s Moskau
+deutsch/culture/_names/cities:34  Kyjev, s Kiew
+deutsch/culture/_names/cities:35  Bukurešť, s Bukarest
+deutsch/culture/_names/countries:5  Južná Kórea, s Südkorea
+deutsch/culture/_names/countries:9  Bangladéš, s Bangladesch
+deutsch/culture/_names/countries:10  Indonézia, s Indonesien
+deutsch/culture/_names/countries:11  Malajzia, s Malaysia
+deutsch/culture/_names/countries:12  Filipíny, e Philippinen
+deutsch/culture/_names/countries:13  Thajsko, s Thailand
+deutsch/culture/_names/countries:14  Vietnam, s Vietnam
+deutsch/culture/_names/countries:15  Kambodža, s Kambodscha
+deutsch/culture/_names/countries:20  Azerbajdžan, s Aserbaidschan
+deutsch/culture/_names/countries:22  Kazachstan, s Kasachstan
+deutsch/culture/_names/countries:23  Uzbekistan, s Usbekistan
+deutsch/culture/_names/countries:24  Turkménsko, s Turkmenistan
+deutsch/culture/_names/countries:25  Tadžikistan, s Tadschikistan
+deutsch/culture/_names/countries:26  Kirgizsko, s Kirgisistan
+deutsch/culture/_names/countries:27  Mongolsko, e Mongolei
+deutsch/culture/_names/countries:33  Spojené kráľovstvo, s Vereinigtes Königreich
+deutsch/culture/_names/countries:34  Škótsko, s Schottland
+deutsch/culture/_names/countries:51  Bielorusko, s Weissrussland
+deutsch/culture/_names/countries:78  Alžírsko, s Algerien
+deutsch/culture/_names/countries:79  Maroko, s Marokko
+deutsch/culture/_names/countries:80  Tunisko, s Tunesien
+deutsch/culture/_names/countries:81  Líbya, s Libyen
+deutsch/culture/_names/countries:82  Sudán, s Sudan
+deutsch/culture/_names/countries:83  Etiópia, s Äthiopien
+deutsch/culture/_names/countries:84  Somálsko, s Somalia
+deutsch/culture/_names/countries:85  Keňa, s Kenia
+deutsch/culture/_names/countries:86  Tanzánia, s Tansania
+deutsch/culture/_names/countries:87  Nigéria, s Nigeria
+deutsch/culture/_names/countries:89  Spojené štáty, e Vereinigte Staaten
+deutsch/culture/_names/countries:91  Grónsko, s Grönland
+deutsch/culture/_names/countries:95  Čile, s Chile
+deutsch/culture/_names/countries:96  Peru, s Peru
+deutsch/culture/_names/countries:97  Bolívia, s Bolivien
+deutsch/culture/_names/countries:98  Kolumbia, s Kolumbien
+deutsch/culture/_names/countries:99  Venezuela, s Venezuela
+deutsch/culture/_names/countries:100  Ekvádor, s Ecuador
+deutsch/culture/_names/countries:106  Nový Zéland, s Neuseeland
+deutsch/culture/_names/countries:108  Ďaleký východ, Fernost
+deutsch/deutsch/ľudské správanie/oslava:11  Veľký piatok, r Kar|freitag
+deutsch/deutsch/ľudské správanie/oslava:13  Dušičky, r Aller|seelen
+deutsch/nature/_names:1  Dunaj, e Donau
+deutsch/nature/_names:2  Vltava, e Moldau
+deutsch/nature/_names:8  Čierne more, s Schwarzes Meer
+deutsch/nature/_names:10  Lamanšský prieliv, r Ärmelkanal
+deutsch/nature/_names:12  Sicília, s Sizilien
+deutsch/nature/_names:13  Cyprus, s Zypern
+deutsch/science/nature:1  Big Bang, Urknall
+
+=abbreviations (61)
+deutsch/abbreviations:1  pán, Hr.
+deutsch/abbreviations:2  pani, Fr.
+deutsch/abbreviations:3  slečna, Frl.
+deutsch/abbreviations:5  respektíve, bzw.
+deutsch/abbreviations:6  napríklad, z.B. + bspw.
+deutsch/abbreviations:7  a tak ďalej, usw.
+deutsch/abbreviations:8  to znamená, d.h.
+deutsch/abbreviations:9  a iné, u.a.
+deutsch/abbreviations:10  niečo, etw.
+deutsch/abbreviations:11  podľa mňa, m.E.
+deutsch/abbreviations:12  prípadne, evtl.
+deutsch/abbreviations:14  a, u.
+deutsch/abbreviations:15  alebo, od.
+deutsch/abbreviations:16  prípadne, u.U.
+deutsch/abbreviations:17  všeobecný, allg.
+deutsch/abbreviations:18  ohľadom, bzgl.
+deutsch/abbreviations:19  poprípade, ggf.
+deutsch/abbreviations:20  porovnaj, vgl.
+deutsch/abbreviations:21  vrátane, zzgl.
+deutsch/abbreviations:22  v súčasnosti, z.Z. + zz.
+deutsch/abbreviations:24  narodený, geb.
+deutsch/abbreviations:25  zomretý, gest.
+deutsch/abbreviations:26  podpísaný, gez.
+deutsch/abbreviations:28  ako hore, w.o.
+deutsch/abbreviations:29  pozri nižšie, s.u.
+deutsch/abbreviations:30  pozri vyššie, s.o.
+deutsch/abbreviations:31  pozri aj, s.a.
+deutsch/abbreviations:33  číslo, Nr.
+deutsch/abbreviations:34  tisíc, Tsd.
+deutsch/abbreviations:35  milión, Mio.
+deutsch/abbreviations:36  miliarda, Mrd.
+deutsch/abbreviations:38  hodina, Std.
+deutsch/abbreviations:39  storočie, Jh.
+deutsch/abbreviations:40  mesačne, mtl.
+deutsch/abbreviations:41  ročne, jhrl.
+deutsch/abbreviations:42  pred našim letopočtom, v.u.Z. + v.Chr.
+deutsch/abbreviations:43  nášho letopočtu, n.u.Z. + n.Chr.
+deutsch/abbreviations:45  strana, S.
+deutsch/abbreviations:46  obrázok, Abb.
+deutsch/abbreviations:47  skratka, Abk.
+deutsch/abbreviations:49  PSČ, PLZ
+deutsch/abbreviations:50  DPH, MwSt.
+deutsch/abbreviations:51  s.r.o., GmbH
+deutsch/abbreviations:52  a.s., AG
+deutsch/abbreviations:54  ústava, GG
+deutsch/abbreviations:55  občiansky zákonník, BGB
+deutsch/abbreviations:56  obchodný zákonník, HGB
+deutsch/abbreviations:57  trestný zákonník, StGB
+deutsch/abbreviations:58  všeobecné obchodné podmienky, AGB
+deutsch/abbreviations:60  nasledujúci, ff.
+deutsch/abbreviations:61  hovorovo, ugs.
+deutsch/abbreviations:63  MHD, ÖPNV (öffentlicher Personennahverkehr)
+deutsch/abbreviations:64  freóny, FCKW (Fluorchlorkohlenwasserstoffe)
+deutsch/abbreviations:65  otorinolaryngológia, HNO (Hals-Nasen-Ohren)
+deutsch/abbreviations:68  podkrovie, DG (Dachgeschoss)
+deutsch/abbreviations:69  prízemie, EG (Erdgeschoss)
+deutsch/abbreviations:70  suterén, UG (Untergeschoss)
+deutsch/abbreviations:72  bez ohľadu na pohlavie, gn* (geschlechtsneutral)
+deutsch/abbreviations:73  s pozdravom, MfG (mit freundlichen Grüssen)
+deutsch/abbreviations:76  RPG, RSP (Rollenspiel)
+deutsch/abbreviations:77  kultúrny dom, DGH (Dorfgemeinschaftshaus)
+
+=grammar notes (41)
+deutsch/grammar:86  Ge: r Gesang, r Gewinn, r Geruch, r Gestank, r Gedanke, e Gegend, e Gewalt, e Geschwulst, e Geschichte, e Gebühr, e Geburt, e Gefahr, e Geduld, e Gestalt, e Gemeinde
+deutsch/grammar:90  countries (DIE: -ei, Schweiz, Ukraine)
+deutsch/grammar:91  chemical elements (DER: Phosphor, Schwefel)
+deutsch/grammar:93  s Wiesel, s Krokodil, s Zebra
+deutsch/grammar:94  Bein, Hirn, Horn, Kinn
+deutsch/grammar:95  Mehl, Öl, Pferd, Seil, Spiel
+deutsch/grammar:96  Bier, Haar, Jahr, Ohr, Tier, Ziel
+deutsch/grammar:97  Bett, Blatt, Brot, Gift, Nest, Schwert
+deutsch/grammar:98  Buch, Haus, Rad, Stück, Zelt, Heim
+deutsch/grammar:99  Abenteuer, Alter, Feuer, Fenster, Fieber, Messer, Opfer, Pulver, Wasser, Wetter, Wunder, Zimmer
+deutsch/grammar:100  Kamel, Mittel, Möbel, Rätsel, Segel, Siegel, Wiesel
+deutsch/grammar:101  Becken, Kissen, Wesen
+deutsch/grammar:114  fruit (DER: Apfel, Pfirsich)
+deutsch/grammar:115  /en: Bahn, Stirn, Jagd
+deutsch/grammar:117  /ä-e: Gans, Laus, Maus, Hand, Wand
+deutsch/grammar:118  Gier, Tür, Uhr, Schuld, Heimat
+deutsch/grammar:119  /ä-e: Angst, Braut, Faust, Macht, Nacht, Not, Post, Stadt
+deutsch/grammar:120  Butter, Elster, Feder, Kammer, Leber, Leiter, Mauer, Nummer, Schulter, Steuer, Trauer, Wimper
+deutsch/grammar:121  Gabel, Hantel, Kugel, Insel, Muschel, Nadel, Nudel, Regel, Sichel, Wurzel, Zwiebel
+deutsch/grammar:140  Papagei, Streit, Schaft, Moment
+deutsch/grammar:150  g (s Zeug, e Burg)
+deutsch/grammar:151  e (s Ende, s Knie, s Auge)
+deutsch/grammar:152  e (r Name, r Wille, r Glaube, r Gedanke, r Funke, r Buchstabe)
+deutsch/grammar:153  e (r Schnee, r Klee, r Tee, r Kaffee, r Käse, r Drache, r Krake, r Löwe, r Kojote, r Hase, r Falke, r Rabe, r Affe)
+deutsch/grammar:193  niekedy má 3. pád jednotného čísla mužského a stredného rodu koncovku -e (Haus, Jahr, Tag, Zug)
+deutsch/grammar:205  Name, Buchstabe, Gedanke, Funke, Wille, Glaube, Herz
+deutsch/grammar:226  ä-e: (an.) Wand, Bank, Hand, Band; Nacht, Match, Naht, Stadt
+deutsch/grammar:227  ü-e: (u*t) Kluft, Nuss, Wurst, Zunft, Gruft, Braut, Kunst, Axt, Wulst, Laus, Frucht, Brust, Faust, Angst, Brunft
+deutsch/grammar:235  s :Hotel, Restaurant, Terrain, Metier, Schach
+deutsch/grammar:247  ä-er: Bad, Blatt, Gehalt, Kraut, Haus, Amt, Rad, Fass, Gras, Dach, Grab, Maul, Glas
+deutsch/grammar:248  ö-er: Korn, Dorf, Wort, Horn, Volk, Loch, Schloss
+deutsch/grammar:249  ü-er: Huhn, Buch, Tuch
+deutsch/grammar:250  i-er: Licht, Kind, Bild, Lied, Glied, Gesicht
+deutsch/grammar:251  e-er: Brett, Ei, Schwert, Kleid, Geld, Geschlecht, Nest
+deutsch/grammar:272  en: Zins, Schmerz, Bär, Strahl, Staat, Soldat, Typ, Graph, Graf, Held, Herr, Narr, Mensch, Prinz, Chirurg, Diamant, Patient, Elefant, Student, -ant, -ent
+deutsch/grammar:278  s: Champignon, Cousin, Slip, Etat, Dollar, Scheck, Bluff, Puck
+deutsch/grammar:279  äöü-er: -tum, Gott, Rand, Wurm, Mund, Mann
+deutsch/grammar:284  NO: fish, amphibian, birds, plants, Hund
+deutsch/grammar:285  YES: body parts, mammals
+deutsch/grammar:286  Baum, Frosch, Kraut, Ast, Blatt, Stamm, Wurm
+deutsch/pronunciation:3  long: before 1 consonant, before H
+
+=spelling variant of an app word (no action; a few welle typos) (20)
+deutsch/abstract/movement:33  triasť sa, schlottern  [schlittern = šmýkať sa | skĺznuť]
+deutsch/abstract/time:69  ešte raz, noch|mals  [nochmal = ešte raz | znova]
+deutsch/culture/communication:26  oznámiť, bekannt geben  [bekanntgeben = oznámiť]
+deutsch/culture/family:13  predok, r Vor|fahr/en  [vorfahre = predok]
+deutsch/culture/magic:54  ryby, e Fische  [fischen = loviť ryby | rybárčiť]
+deutsch/culture/stravovanie:36  chrumkavý, knusperig  [knusprig = chrumkavý]
+deutsch/culture/food/food:54  držky, e Kuttel/n  [kutteln = držky]
+deutsch/culture/food/meal:33  cestoviny, e Teig|ware/n  [teigwaren = cestoviny]
+deutsch/deutsch/nicenie:9  vytrhať, ausrupfen  [auszupfen = vytrhať]
+deutsch/deutsch/jazyk/predlozky:46  pre nedostatok, mangels  [mangel = nedostatok | chyba]
+deutsch/deutsch/jazyk/prislovky:56  taký, solche  [solcher = taký]
+deutsch/deutsch/jazyk/prislovky:60  niektorý, manche  [mancher = niektorý | mnohý]
+deutsch/deutsch/jazyk/prislovky:61  akýkoľvek, jegliche  [jeglicher = akýkoľvek | každý]
+deutsch/deutsch/jazyk/prislovky:82  od seba, auseinander  [aufeinander = na seba | jeden na druhého]
+deutsch/deutsch/ľudské správanie/spravanie-socialita:45  zhromaždiť sa, scharen sich  [schamen = hanbiť sa]
+deutsch/human/behavior:23  prezieravý, weit blickend  [weitblickend = prezieravo/prezieravý]
+deutsch/life/life:37  neresiť sa (ryby), laichen  [lachen = smiať sa/smiech]
+deutsch/life/movement:105  klbčiť sa, balgen sich  [bangen = strachovať sa | obávať sa | báť sa (o)]
+deutsch/life/movement:139  motať sa, trödeln  [trudeln = krútiť sa | točiť sa | krúžiť]
+deutsch/life/senses:21  pozerať sa,  nachsehen/sieht/sah/nachgesehen  [nachgehen = venovať sa | skúmať | ísť po stope]
+
+=app has only a more specific word (1)
+deutsch/culture/family:71  rozviesť, scheiden/schied/geschieden  [scheiden lassen = rozviesť sa]
+
+=concept exists, word left out (rejected as wrong/rare, or notation differs) (31)
+deutsch/pronoun:15  pajác, r Popanz/e
+deutsch/abstract/count:17  napoly, entzwei
+deutsch/abstract/value:11  špičkový, astrein
+deutsch/culture/family:12  príbuzný, r/e Verwandte/n
+deutsch/culture/food/food:58  tlačenka, s Gesülze
+deutsch/culture/food/meal:16  kečup, r|s Ketchup/s
+deutsch/culture/food/meal:66  cukrík, r|s Bonbon/s
+deutsch/culture/food/meal:68  sušienka, r|s Keks/e
+deutsch/deutsch/akcia:113  disponovať, verfügen über
+deutsch/deutsch/akcia:217  zaraziť sa, stutzig werden
+deutsch/deutsch/akcia:231  trvať na, beharren auf
+deutsch/deutsch/jazyk/prislovky:37  trochu, bisschen
+deutsch/deutsch/jazyk/prislovky:55  každý, jede
+deutsch/deutsch/jazyk/spojky:17  tým skôr že, umso.. als/weil
+deutsch/deutsch/kultúra/hry:6  herný automat, r Flipper
+deutsch/deutsch/ludske akcie/stretnutie:8  navštíviť, Besuch abstatten
+deutsch/economy/cloths:20  klbko, r/s Knäuel
+deutsch/economy/construction:16  pristavať, zu|bauen
+deutsch/economy/food:14  pripáliť, verbraten/verbrät/verbriet/verbraten
+deutsch/economy/media:3  povesť, e Mär/en
+deutsch/economy/school:11  vzdelaný, ausgebildet
+deutsch/economy/school:31  študent, r Lerner
+deutsch/human/courage:73  zmieriť sa, verschmerzen
+deutsch/human/duty:35  povinný, Pflicht-
+deutsch/human/trust:17  spoliehať sa, bauen auf
+deutsch/human/trust:90  tajiť, geheim halten
+deutsch/life/life:38  narodiť sa, geboren sein
+deutsch/life/movement:103  búchať, bumsen gegen
+deutsch/life/_animalia/tetrapoda:21  slepúch, e Schleiche/n
+deutsch/life/_animalia/tetrapoda:26  pytón, e|r Python/s
+deutsch/life/_plantae/herbs:60  rododendron, r/s Rhododendron/-dren
+
+=left out (rejected, idiom-like, or notation differs) (40)
+deutsch/phrases:22  cítiť nebezpečenstvo, Lunte riechen
+deutsch/phrases:25  príliš riešiť detaily, Haare spalten
+deutsch/phrases:44  do čerta, zum Kuckuck
+deutsch/phrases:55  čeliť niečomu, die Stirn bieten
+deutsch/phrases:59  mať šťastie, Schwein haben
+deutsch/phrases:72  riadne vyhrešiť, Standpauke halten
+deutsch/phrases:79  niečo dávno známe, alte Kamellen
+deutsch/phrases:82  byť jedno, schnurz sein
+deutsch/phrases:90  stiahnuť chvost, Schwanz einziehen
+deutsch/abstract/algorithm:3  keď.. tak.., wenn.. dann..
+deutsch/culture/media:25  šmolinka, Schlumpfine
+deutsch/culture/media:26  mudroš, Schlaubi
+deutsch/culture/media:27  hundroš, Muffi
+deutsch/culture/sex:7  k ošukaniu, bumsbar
+deutsch/deutsch/akcia:179  byť vhodný, taugen für/zu
+deutsch/deutsch/jazyk/prislovky:59  oný, jene
+deutsch/deutsch/jazyk/spojky:5  nie.. ale.., nicht.. sondern..
+deutsch/deutsch/jazyk/spojky:11  buď.. alebo.., entweder.. oder..
+deutsch/deutsch/jazyk/spojky:12  ani.. ani.., weder.. noch..
+deutsch/deutsch/jazyk/spojky:13  aj.. aj.., sowohl.. als (auch)..
+deutsch/deutsch/jazyk/spojky:14  práve tak ako, ebenso.. wie
+deutsch/deutsch/jazyk/spojky:15  jednak.. jednak.., einerseits.. andererseits..
+deutsch/deutsch/jazyk/spojky:16  čím.. tým.., je.. desto.. + je.. umso..
+deutsch/deutsch/jazyk/spojky:18  síce.. ale.., zwar.. aber..
+deutsch/deutsch/jazyk/spojky:19  niekedy.. niekedy.., bald.. bald..
+deutsch/deutsch/jazyk/spojky:20  sčasti.. sčasti.., teils.. teils..
+deutsch/deutsch/jazyk/spojky:40  aj keď, wenn.. auch
+deutsch/deutsch/jazyk/spojky:46  preto.. lebo, deshalb.. weil
+deutsch/deutsch/jazyk/spojky:60  tak.. ako, so.. wie
+deutsch/deutsch/ľudské správanie/povaha:6  puntičkársky, ping(e)lig
+deutsch/deutsch/ľudské správanie/spravanie-vlastnosti:5  hýčkanie, e Verhätschlung
+deutsch/economy/medicine:139  napuchnutý, wulstig
+deutsch/economy/services:10  cestovný, Reise-
+deutsch/economy/war:24  doraziť (zabiť), Garaus machen
+deutsch/human/trust:25  ctený, geehrt
+deutsch/human/trust:79  skrývať, bergen/birgt/barg/geborgen
+deutsch/life/animal:15  nozdry, e Nüstern
+deutsch/life/plant:30  nitka, r Staub|faden
+deutsch/nature/energy:47  roztaviť/roztopiť, zerschmelzen
+deutsch/nature/light:30  rozžiariť, verklären

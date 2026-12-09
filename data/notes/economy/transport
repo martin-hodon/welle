@@ -1,0 +1,166 @@
+convoy: group of vehicles, mutual protection
+charter: leasing of vessel
+logistics: supply chain process
+terminal: designated area for (un)loading cargo
+
+Tare weight: weight of empty vehicle
+Net weight: weight of goods
+Gross weight: vehicle with goods
+
+#transport: uses most of oil production
+shipping/freight transport: transport of commodities and goods
+passenger: transport of people, private or public
+
+#passenger transport
+largest airports:
+- America: Atlanta, Dallas, Denver, Chicago, Los Angeles, Las Vegas
+- Europe: London, Paris, Amsterdam, Frankfurt, Madrid, Barcelona, Moscow
+- East Asia: Chengdu, Chongqing, Shenzhen, Shanghai, Beijing, Xi'an, Tokyo
+- West Asia: Istanbul, Dubai, Delhi, Mumbai
+
+#cargo
+bulk cargo: unpackaged in large quantity, liquid or dry, ~70%
+- iron ore, coal, grains, fertilizers, steel
+containers: truck-sized package, dry cargo, ~20%
+
+#train
+railway coupling: connect train cars when pushed together
+
+#air
+worldwide count
+- civil planes: 25k
+- military planes: 50k
+- military helicopters: 25k
+- civil helicopters: 50k
+largest airports
+- asia: Hong Kong, Shanghai, Seoul, Taiwan, Tokyo
+- america: Memphis, Anchorage, Louisville, Los Angeles
+
+#planes
+single-aisle: narrow body
+- Airbus A320: 10k
+- Boeing 727: 1.5k
+- Boeing 737: 10k
+twin-aisle: wide body
+- Airbus A330: 1.5k
+- Boeing 747: 1.5k
+- Boeing 777: 1.5k
+
+=helicopter
+Coaxial rotors: two rotors in one axis, contra rotating (instead of tail rotor)
+Tandem rotors: two rotors in one plane, contra rotating (instead of tail rotor)
+NOTAR: uses Coandă effect (instead of tail rotor)
+=jet
+Trijet: central engine within tail, 1980s
+
+#road
+truck
+- max 7.5t per axle
+- mostly ICE diesel
+EV: electric vehicle
+- BEV: battery, mostly Li-ion
+- HEV: hybrid
+ICE: internal combustion engine
+- petrol
+- diesel
+
+#car types
+A-segment: city car
+B-segment: small car
+C-segment: medium car
+D-segment: large car
+E-segment: executive car
+F-segment: luxury car
+S-segment: sport car
+M-segment: minivan
+J-segment: off-road, SUV
+
+#car style
+Cabriolet: removable roof
+Coupé: two doors
+Sedan: four doors
+Hatchback: larger cargo
+Pickup: cargo bed without roof
+
+#rail
+track gauge: distance between two rails
+driverless: mostly only some metro lines
+
+#gauge
+historically different within a single country 
+standard gauge: 1435mm, europe, north america, china, australia, 
+broad gauges: iberia, india, russia
+narrow gauges: brazil, southeast asia
+
+#maritime: waterways, ~90% of international trade, annually ~10G tons
+drydocking: out of service period for repair and maintenance
+largest ports:
+- Asia: Shanghai, Singapore, Shenzhen, Busan, Qingdao, Tianjin, Xiamen, Dalian
+- Europe: Rotterdam, Antwerp, Hamburg, Valencia, Algeciras, Barcelona, Gdańsk, Piraeus, Amsterdam, Bremen
+- America: Los Angeles, New York
+chokepoints: narrow passage
+- Malacca strait: 30% of trade, piracy risk
+- Suez canal: 30% of container traffic
+- Panama canal: extension in 2016, locks, Gatun lake - drought risk
+- Hormuz strait: 30% of oil, piracy risk
+- Bosphorus strait
+- Gibraltar strait
+- Danish straits
+- English channel
+sea routes
+- Shanghai/Rotterdam (Suez): 20 000 km
+- Shanghai/Rotterdam (Cape): 26 000 km
+- Shanghai/New York (Panama): 20 000 km
+- Shanghai/New York (Suez): 23 000 km
+- Shanghai/Los Angeles: 10 000 km
+
+#vessels
+tanker: oil transport
+container ship: container transport
+bulk carrier: bulk cargo transport
+roll-on/roll-off (RORO): wheeled, (un)loaded by ramp
+lift-on/lift-off (LOLO): (un)loaded by crane
+pure car carrier (PCC)
+
+#RORO
+lanes in meter (LIM): capacity in 2m wide strips of deck
+
+#container
+reefer: refrigerated container (food, pharmaceuticals)
+TEU: capacity of 20*8*8 ft (tare mass ~2t, max gross mass 20-30t)
+FEU: capacity of 40*8*8 ft
+worldwide shipping ~1G TEU
+Drewry: world container index (rates)
+
+#container ship
+worldwide capacity ~25M TEU
+speed 30-45 km/h
+categories
+- Feeder: max 3k TEU
+- Panamax: max 5k TEU
+- Neopanamax: max 15k TEU
+- ULCV: ~20k TEU
+
+#bulk carrier
+categories
+- Panamax: max 50k DWT
+
+#tanker:
+crude tanker: bulk transport of crude oil 
+product tanker: smaller, bulk transport of refined products
+DWT: max cargo weight in tons
+worldwide capacity ~600M DWT
+categories
+- product: max 60k DWT
+- Panamax: max 80k DWT
+- Aframax: max 120k DWT
+- Suezmax: max 200k DWT
+- VLCC: ~400k DWT
+
+#water canals
+Amu Darya
+- Qosh Tepa Canal: Afghanistan
+- Karakum Canal: Turkmenistan
+Grand Canal: China, Yellow river to Yangtze river
+Kiel Canal: Germany, North sea to Baltic sea
+Welland Canal: Canada, bypasses Niagara Falls

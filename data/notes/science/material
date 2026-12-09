@@ -1,0 +1,193 @@
+Isotropic: identical properties in all directions
+Isotopic signature: ratio of isotopes
+
+#Processing
+#Structure: depend on processing
+#Properties: depend on structure
+mechanical
+electrical
+magnetic
+thermal
+optical
+deteriorative
+#Performance: depend on properties
+
+Annealing: heat treatment to improve ductility, heating above recrystallization temperature and slow cooling
+- prepares metal for further processing
+- recovery: softening metal by removing dislocations
+- recrystallization: new strain-free grains grow
+- grain-growth: metal loses strength
+Hardening: treatment to improve hardness
+- Grain boundary strengthening: decreasing grain size
+- Work hardening: plastic deformation
+- Quenching: heat treatment by rapid cooling, reduces grain size
+Tempering: heat treatment to improve toughness, usually after hardening
+- reheat metal under critical temperature
+- decrease hardness but increase toughness (less brittle)
+
+#Alloys: stronger
+Amalgam: mercury + others, dentistry
+Alnico: iron + Al + Ni + Co, permanent magnet
+Duralumin: aluminum + copper, aviation
+Electrum: gold + silver, coins
+Pewter: tin + 2% copper + 5% antimony, tableware
+Beryllium-aluminium: 2:1, light, rigid, high thermal conductivity and stability, use in precision optics
+=Aluminium
+2xxx series (copper): Al + 3-6% Cu, high strength, used in aerospace
+4xxx series / Silumin: Al + Si, used for casting
+5xxx series (magnesium): Al + 1-5% Mg, high strength, corrosion-resistant
+7xxx series (zinc): Al + 5-8% Zn + 1-3% Mg + 1-2% Cu, high strength, used in aerospace
+=Copper
+Brass: copper + zinc, gold-like, corrosion-resistant
+- Nordic Gold: 90% Cu + 5% Al + 5% Zn, coins
+Bronze: copper + tin, low melting point, ductile
+Beryllium bronze: copper + 2% beryllium, good conductivity, non-magnetic, electronics springs, non-sparking tools (mining)
+=Nickel
+Inconel: nickel + chromium, high temperature, jet engine
+Invar: 64% Fe + 36% Ni, low thermal expansion
+Chromel: 90% nickel + 10% chromium, thermocouple
+Nicrosil: 85% nickel + 14% chromium + 1% silicon, thermocouple
+Nisil: 95% nickel + 4% silicon + magnesium, thermocouple
+Alumel: 95% Ni + 2% Al + 2% Mn + 1% Si, thermocouple
+=Cupronickel: silver color, coins
+Constantan: 55% copper + 45% nickel, strain gauge
+Monel: nickel + copper, corrosion resistance, marine industry
+
+#Steel: iron + carbon (<2%), construction
+- more carbon makes it brittle
+Production
+- Fe2O3 + CO -> FeO + CO2
+- FeO + C -> Fe + CO2
+- C + CO2 -> CO
+- sulfur removal: FeS + CaO -> CaS + FeO
+- sulfur removal: Mg + S -> MgS
+- slag: CaO + SiO2 -> CaSiO3
+Stainless: chromium (10+%), corrosion-resistant
+Mangalloy: manganese (10+%), very hard, used in mining
+Electrical: iron + silicon, electromagnetic devices
+
+#Superalloys
+high strength, high temperature engineering, corrosion resistance
+usually based on Ni, Co, Fe
+often cast as single crystal
+corrosion resistance: Cr, Al (at higher temperatures)
+use: turbine engine
+
+#Metals: small grains
+Plasticity: creation and movement of dislocations
+- higher melting temperature means less plasticity
+- higher temperature means more plasticity
+
+#Ceramic
+- hard, brittle, corrosion and heat resistant
+- production: firing clay at high temperature
+Glaze: glassy coating from ash/salt/tin/lead, impermeable to water
+Porcelain: from Kaolinite, strong
+Brick: construction
+Silicon carbide / carborundum (SiC): abrasive, semiconductor
+Tungsten carbide (WC): abrasive
+Cubic boron nitride (BN): abrasive
+
+#Paper: tiny compressed fibres
+
+#Glass: non-crystalline solid
+brittle, transparent, chemically inert
+use: windows, optics
+green by FeO, brown by Fe2O3
+Silicate: molten and cooled SiO2 (quartz)
+Soda-lime: with Na2CO3 lowering transition temperature
+Borosilicate: with B2O3 adding resistance to thermal stress
+Tempered/toughened: rapidly cooled, stronger, shatters into small pieces
+Laminated: thin polymer layer between glass layers, prevents breaking, car windshields
+Bulletproof: multiple layers of laminated glass
+
+Nitroglycerin
+- colorless explosive liquid
+- production: glycerol + nitric acid
+- use: dynamite
+
+Nitrocellulose/Guncotton
+- highly flammable
+- production: cellulose + nitric acid
+- use: gunpowder in firearms, celluloid
+
+Camphor
+- colorless solid, strong aroma
+- found in wood of Lauraceae trees
+
+Celluloid
+- production: nitrocellulose + camphor
+- use: photographic film
+
+#Composites: matrix material embedded with fibers or granules
+Fiberglass (GFK)
+- plastic reinforced with glass fiber
+- lightweight, strong
+Kevlar
+- aramid (aromatic polyamide)
+- used in bulletproof vests and protective clothing
+- lightweight, strong, heat-resistant
+Plywood: odd number of thin wood layers glued by resin, strong
+
+#Concrete
+cement + sand + water
+production releases CO2
+reinforced by metal bars
+
+Plaster
+- production: gypsum + water, exothermic
+- use: wall finishing, orthopedic cast
+
+#Graphite
+- layered crystalline carbon
+- good conductor
+- use: pencils, lubricants, electrodes
+Fullerene: hollow sphere
+Graphene: single layer of hexadecimal structure, great strength and conductivity
+Carbon nanotube: graphene rolled into tube, great strength and conductivity
+Carbon fiber: strong, low thermal expansion, aerospace, sports
+
+#Coal: fossil fuel
+Lignite: brown coal, 25-35% carbon
+Bituminous coal: 40-80% carbon
+Anthracite: black coal, 85%+ carbon
+
+#Polymers
+Polyethylene (PE): packaging
+Polypropylene (PP): thermoplastic, living hinges, containers
+Polyvinyl chloride (PVC): thermoplastic, pipes, windows, wall cladding
+Polystyrene (PS): protective packaging, disposable cutlery
+Polyurethane (PUR): foams, sponges
+Polyester: clothing
+- Polyethylene terephthalate (PET): containers
+Polytetrafluoroethylene (PTFE) / Teflon: thermoplastic, low friction, non-stick pans
+Perfluoroalkoxy alkanes (PFA): piping
+Nylon: polyamide; silk-like thermoplastic, elastic, fabric
+Silicone: siloxane; repels water, cookware, coating, sealant
+Synthetic rubber: elastomer; tires, seals
+- isoprene
+- neoprene
+Smart rubber: self-healing, tears can re-bond
+Synthetic resins:
+- Epoxy: thermoset, adhesive
+- Phenolic: thermoset, adhesive
+- Urea: thermoset, low water absorption, fiberboard (particle board)
+- Melamine: thermoset, laminates, tableware
+
+Epoxy glue: two components, epoxy resin + hardener, strong + durable + resistant, brittle, 24h curing
+Hardener: added to liquid resin, triggers polymerization (crosslinking)
+
+#Smart materials
+Shape-memory alloy: can be deformed when cold, reverts to original shape when heated
+- phase transformation between Martensite and Austenite crystal structure
+- Nitinol (NiTi)
+Piezoelectric ceramics: expand and contract in response to electric field, create electric field when stressed
+Magnetostrictive material: expand and contract in response to magnetic field
+Magnetorheological fluid: viscosity change in response to magnetic field
+- magnetic particles in fluid
+Electrorheological fluid: viscosity change in response to electric field
+- electric particles in fluid
+
+Particulate matter (PM): microscopic airborne
+- PM10: coarse particles
+- PM2.5: fine particles

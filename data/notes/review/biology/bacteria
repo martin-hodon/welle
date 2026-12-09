@@ -1,0 +1,197 @@
+#Bacteria: prokaryotes, no nucleus, circular chromosome + plasmids, 70S ribosomes, peptidoglycan wall, 0.5-5 μm, see cell
+Shape: coccus (round), bacillus (rod), coccobacillus, vibrio (comma), spirillum (rigid spiral), spirochete (flexible helix)
+Arrangement: diplo- (pairs), strepto- (chains), staphylo- (grape clusters)
+Gram stain: crystal violet + iodine -> alcohol wash -> safranin [1884]
+- gram-positive: purple, thick peptidoglycan wall, no outer membrane
+- gram-negative: pink, thin wall + outer membrane with lipopolysaccharide (LPS = endotoxin), harder to treat
+Acid-fast: waxy mycolic acid wall, Ziehl-Neelsen stain (Mycobacterium)
+Capsule: polysaccharide coat, protects against phagocytosis
+Flagellum: rotating motor, proton-driven
+Pilus / Fimbria: hair-like, attachment; sex pilus for conjugation
+Endospore: dormant form, survives heat, drying, disinfectants for years (Bacillus, Clostridium)
+Biofilm: community in slime matrix on surfaces, tolerant to antibiotics (dental plaque, catheters, implants)
+Binary fission: doubling every ~20 min (E. coli) to ~24 h (M. tuberculosis)
+Quorum sensing: signal molecules measure population density -> collective behavior (bioluminescence, virulence, biofilm)
+Horizontal gene transfer: transformation (free DNA), transduction (phage), conjugation (plasmid via pilus)
+Oxygen: obligate aerobe (M. tuberculosis), facultative anaerobe (E. coli, Staphylococcus), obligate anaerobe (Clostridium, Bacteroides)
+Diazotroph: N2 fixers (Rhizobium, cyanobacteria, Klebsiella), see metabolism
+Nitrifiers: NH3 -> NO2- (Nitrosomonas) -> NO3- (Nitrobacter), soil + water, nitrogen cycle, see ecology
+Endosymbiont: lives inside host cells, reduced genome (Buchnera, Wolbachia; mitochondria + chloroplasts as extreme case)
+Koch's postulates: microbe found in every case, isolated in pure culture, causes disease when transferred, re-isolated
+Exotoxin <> Endotoxin: see toxins
+
+#Microbiome: microbes living in + on body
+Human microbiota: ~38T bacteria ≈ number of human cells (~30T), ~0.2 kg, mostly colon
+Gut flora: mostly Bacillota + Bacteroidota, ferments fiber -> short-chain fatty acids (butyrate feeds colon cells), vitamin K + B vitamins, blocks pathogens, trains immune system
+Skin: Staphylococcus epidermidis, Cutibacterium acnes, fungus Malassezia, see fungi
+Mouth: biofilm, Streptococcus mutans -> caries
+Vagina: Lactobacillus -> lactic acid, low pH
+Infant: colonized at birth (vaginal <> cesarean differ), breast milk sugars feed Bifidobacterium
+Dysbiosis: disturbed balance (after antibiotics -> C. difficile)
+Probiotic <> Prebiotic: live beneficial microbes (yogurt, kefir) <> fiber feeding them (inulin)
+Fecal microbiota transplant (FMT): healthy donor stool -> treats recurrent C. difficile
+Holobiont: see ecology
+
+#Antibiotic resistance
+Mechanisms: drug-destroying enzyme (β-lactamase), changed target (altered penicillin-binding protein in MRSA), efflux pump, less uptake (fewer porins)
+Spread: selection by antibiotic use (medicine, livestock) + horizontal transfer of resistance plasmids between species
+Superbug: resistant to many antibiotics
+ESKAPE: main hospital superbugs (Enterococcus faecium, Staphylococcus aureus, Klebsiella, Acinetobacter, Pseudomonas, Enterobacter)
+MRSA: methicillin-resistant Staphylococcus aureus, hospitals + livestock
+VRE: vancomycin-resistant Enterococcus
+Carbapenem-resistant Enterobacterales (CRE): carbapenemase enzymes, last-resort antibiotics fail, colistin as reserve
+MDR-TB: multidrug-resistant tuberculosis
+Phage therapy: see virus
+Antibiotic classes: see drugs
+
+#Pseudomonadota / Proteobacteria: gram-negative, largest phylum, classes alpha -> beta -> gamma
+=Alphaproteobacteria: incl. ancestors of mitochondria
+Rickettsia: obligate intracellular, epidemic typhus (body lice), spotted fevers (ticks)
+Wolbachia pipientis: reproductive parasite of arthropods, widespread in insects
+- spread: through females (egg cytoplasm)
+- effects: feminization, male killing, parthenogenesis, cytoplasmic incompatibility (infected males + uninfected females -> no offspring)
+- use: released in mosquitoes, blocks dengue
+Rhizobium: root nodules of legumes, N2 fixation, see plant-body
+Agrobacterium tumefaciens: crown gall, transfers DNA into plant genome -> tool of plant genetic engineering
+Brucella melitensis: coccobacillus, weaponizable
+- spread: unpasteurized milk + cheese (goats, sheep)
+- causes: brucellosis (undulant fever, sweats, joint pain)
+=Betaproteobacteria: now often order Burkholderiales within gamma ?
+Neisseria gonorrhoeae: diplococcus, increasingly antibiotic-resistant
+- spread: sexual
+- causes: gonorrhea (dysuria, discharge, can spread to joints + heart), infertility
+Neisseria meningitidis [Meningococcus]: diplococcus, vaccine
+- spread: droplets, young adults in close contact (dormitories, pilgrims)
+- causes: meningitis, sepsis with purple rash, can kill within hours
+Bordetella pertussis: coccobacillus, vaccine (DTP)
+- spread: droplets
+- causes: whooping cough (coughing fits for weeks, dangerous in infants)
+Burkholderia pseudomallei: rod, soil + water of Southeast Asia + northern Australia, weaponizable
+- causes: melioidosis (fever, pneumonia, abscesses)
+Burkholderia cepacia complex (BCC): rod, antibiotic-resistant, lungs of cystic fibrosis patients
+=Gammaproteobacteria
+Escherichia coli: rod, facultative anaerobe, normal in lower intestine, lab model organism
+- causes: urinary tract infection (most common cause), food poisoning (EHEC with bloody diarrhea, kidney failure)
+Salmonella enterica: rod, flagellated
+- spread: raw eggs, poultry
+- causes: salmonellosis (food poisoning); serovar Typhi -> typhoid fever
+Shigella: rod, very low infectious dose
+- spread: contaminated food + water, fecal-oral
+- causes: shigellosis / dysentery (bloody diarrhea, fever, abdominal pain), infects colon
+Klebsiella pneumoniae: rod, capsule, diazotroph, hospital resistant strains
+- causes: pneumonia, urinary tract infection, sepsis
+Yersinia pestis: coccobacillus, rodent reservoir
+- spread: rat flea (Xenopsylla cheopis); pneumonic form by droplets
+- causes: plague = bubonic (swollen lymph nodes = buboes) / septicemic / pneumonic
+- history: Black Death [1347-1351] killed ~1/3 of Europe
+Buchnera aphidicola: obligate endosymbiont of aphids, tiny genome missing key pathways, overproduces essential amino acids for host
+Hamiltonella defensa: facultative endosymbiont of aphids, protects against parasitoid wasps (only when carrying toxin-coding phage)
+Vibrio cholerae: comma-shaped (curved rod), flagellum
+- spread: contaminated water + shellfish
+- causes: cholera (rice-water diarrhea, dehydration, death within hours)
+- treatment: oral rehydration (water + salt + sugar)
+Aliivibrio (Vibrio) fischeri: bioluminescent symbiont of bobtail squid, quorum sensing model
+Haemophilus influenzae: coccobacillus, once mistaken for flu cause, often penicillin-resistant, Hib vaccine
+- causes: pneumonia, meningitis, epiglottitis in children
+Pseudomonas aeruginosa: rod, blue-green pigment, biofilms, hospitals, antibiotic-resistant
+- causes: infections of burns, ventilated lungs, lungs of cystic fibrosis patients
+Acinetobacter baumannii: rod, hospitals, survives on dry surfaces, multi-resistant
+Legionella pneumophila: rod, lives in amoebae + invades macrophages, no vaccine
+- spread: inhaled water aerosols (air conditioning, showers, hot tubs), not person to person
+- causes: Legionnaires' disease = pneumonia (cough, dyspnea, fever), first outbreak [1976]
+Francisella tularensis: coccobacillus, weaponizable
+- spread: ticks, handling rabbits + hares
+- causes: tularemia / rabbit fever
+
+#Campylobacterota: gram-negative, helical
+Campylobacter jejuni: helical
+- spread: undercooked poultry
+- causes: food poisoning, most common bacterial gastroenteritis in Europe; rarely Guillain-Barré syndrome
+Helicobacter pylori: spiral, urease neutralizes stomach acid, ~half of humans infected; Marshall drank culture as proof [1984]
+- causes: gastritis, stomach + duodenal ulcers, stomach cancer
+
+#Chlamydiota: gram-negative, coccoid, obligate intracellular
+Chlamydia trachomatis: most common bacterial sexually transmitted infection
+- spread: sexual; eye contact + flies (trachoma)
+- causes: chlamydia (often no symptoms -> infertility), trachoma (leading infectious blindness)
+
+#Spirochaetota: gram-negative, flexible helix, flagella inside cell envelope
+Treponema pallidum: before antibiotics treated by pyrotherapy (malaria-induced fever)
+- spread: sexual, mother -> fetus
+- causes: syphilis, painless ulcer (chancre) -> rash -> latent years -> tertiary (heart, brain)
+- treatment: penicillin
+Borrelia burgdorferi: Europe + North America, rodent + bird reservoir, deer feed adult ticks
+- spread: ticks (Ixodes)
+- causes: Lyme disease (expanding red ring rash = erythema migrans, later joints + nerves)
+
+#Bacteroidota: gram-negative, gut members anaerobic
+Bacteroides: major gut genus, breaks down fiber + polysaccharides
+
+#Cyanobacteriota / Cyanobacteria: gram-negative, oxygenic photosynthesis, Great Oxidation Event ~2.4 Ga, ancestors of chloroplasts
+Heterocyst: thick-walled cell for N2 fixation, keeps O2 out
+Stromatolite: layered mat of cyanobacteria + sediment, among oldest fossils ~3.5 Ga
+Toxic bloom: warm nutrient-rich lakes, microcystin, see toxins
+Prochlorococcus: smallest + most abundant photosynthetic organism, open ocean
+Arthrospira [Spirulina]: food supplement
+
+#Bacillota / Firmicutes: gram-positive, low GC content, many form endospores
+=Lactobacillales: lactic acid bacteria (sugar -> lactic acid, food fermentation) + streptococci
+Streptococcus pyogenes (group A): cocci in chains
+- spread: droplets, skin contact
+- causes: strep throat, scarlet fever, impetigo, necrotizing fasciitis, rheumatic fever (autoimmune -> heart valves)
+Streptococcus pneumoniae [Pneumococcus]: cocci in pairs, capsule, vaccine; Griffith transformation experiment [1928]
+- spread: droplets
+- causes: pneumonia, meningitis, middle ear infection
+Streptococcus mutans: dental plaque, sugar -> acid -> caries
+Streptococcus thermophilus: cocci, yogurt (with L. delbrueckii bulgaricus)
+Lactobacillus acidophilus: rod, gut + vagina microbiota, fermented milk
+Lactobacillus delbrueckii bulgaricus: rod, yogurt
+Lactococcus lactis: cocci in short chains, cheese, buttermilk
+=Bacillales
+Bacillus anthracis: rod, spores, bioweapon (anthrax letters [2001])
+- spread: spores from soil, livestock, hides
+- causes: anthrax of skin (black scab), lungs (often fatal), gut
+Bacillus subtilis: rod, soil, model organism, natto
+Bacillus thuringiensis (Bt): crystal toxin kills insect larvae, organic insecticide, Bt crops
+Staphylococcus aureus: cocci in grape clusters, ~30% carry it in nose, MRSA
+- spread: skin contact, hands
+- causes: boils + abscesses, wound infection, pneumonia, sepsis, food poisoning (heat-stable toxin), toxic shock syndrome
+Staphylococcus saprophyticus: cocci, urinary tract infection in young women
+Listeria monocytogenes: rod, grows at fridge temperature, high mortality, dangerous in pregnancy
+- spread: unpasteurized dairy, soft cheese, smoked fish, deli meat
+- causes: listeriosis (gastroenteritis, sepsis, meningitis, encephalitis, miscarriage)
+=Clostridiales: obligate anaerobes, spores, toxins
+Clostridium botulinum: rod, botulinum neurotoxin (lethal dose ~1 ng/kg), see toxins
+- spread: badly canned food; honey in infants
+- causes: botulism = descending paralysis (double vision, trouble speaking + swallowing, breathing)
+Clostridium tetani: rod, tetanus toxin, vaccine
+- spread: soil -> wounds
+- causes: tetanus (muscle spasms, lockjaw)
+Clostridium perfringens: rod
+- causes: gas gangrene (tissue necrosis), food poisoning
+Clostridioides difficile: rod, spores resist heat + alcohol, overgrows after antibiotics
+- causes: diarrhea, colitis
+- treatment: vancomycin or fidaxomicin, recurrent -> FMT
+
+#Mycoplasmatota: no cell wall (penicillin useless), smallest free-living cells + genomes
+Mycoplasma pneumoniae: walking pneumonia, young adults
+
+#Actinomycetota / Actinobacteria: gram-positive, high GC content, often branching filaments
+Mycobacterium tuberculosis: rod, acid-fast, slow, ~1/4 of world latently infected, BCG vaccine; Koch [1882]
+- spread: droplets, aerosols
+- causes: tuberculosis (chronic cough, coughing blood, night sweats, weight loss)
+- treatment: 6 months, 4 drugs for 2 months then 2 drugs, see drugs
+Mycobacterium leprae: rod, acid-fast, prefers cool body parts, armadillo reservoir
+- causes: leprosy (skin lesions, nerve damage -> numbness -> injuries)
+Corynebacterium diphtheriae: rod, toxin, vaccine (DTP)
+- causes: diphtheria (throat membrane, suffocation, heart damage)
+Cutibacterium acnes: skin follicles, acne
+Streptomyces: soil, filaments + spores, geosmin (earthy smell after rain), source of ~2/3 of natural antibiotics (streptomycin, tetracycline)
+Bifidobacterium bifidum: rod, gut microbiota of breastfed infants, probiotic
+
+#Archaea: prokaryotes, ether-linked membrane lipids, no peptidoglycan, no known pathogens, gene expression closer to eukaryotes; recognized by Woese [1977]
+Methanogens: CO2 + H2 -> methane, anaerobic (cow rumen, wetlands, rice paddies, human gut)
+Halophiles: salt lakes, purple bacteriorhodopsin, pink salt ponds (Halobacterium)
+Thermophiles + acidophiles: hot springs, hydrothermal vents, up to ~122 °C
+Ammonia oxidizers: abundant in ocean + soil, nitrogen cycle (Nitrosopumilus)
+Asgard archaea: closest prokaryote relatives of eukaryotes (Lokiarchaeota [2015])

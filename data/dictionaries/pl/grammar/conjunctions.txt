@@ -1,0 +1,96 @@
+# coordinating
+1 CON i [i] = a
+1 CON a [a] = a
+1 PHR i tak dalej [i tak ˈdalɛj] = a tak ďalej
+1 CON albo [ˈalbɔ] = alebo
+1 CON lub [lup] = alebo
+1 CON albo [ˈalbɔ] = buď
+1 CON ale [ˈalɛ] = ale
+1 CON bo [bɔ] = lebo
+1 CON ale [ˈalɛ] = ale skôr
+1 CON ani [ˈaɲi] = ani
+2 CON lecz [lɛtʂ] = ale skôr
+2 CON oraz [ˈɔras] = ako aj
+2 CON jak również [jak ˈruvɲɛʂ] = ako aj
+2 CON zarówno [zaˈruvnɔ] = ako… tak aj
+2 CON bądź [bɔɲtɕ] = respektíve
+2 CON zaś [zaɕ] = a
+2 CON z jednej strony… z drugiej strony [z ˈjɛdnɛj ˈstrɔnɨ z ˈdruɡɛj ˈstrɔnɨ] = jednak… jednak
+2 CON wprawdzie… ale [ˈfpravdʑɛ ˈalɛ] = síce… ale
+2 CON czasem… czasem [ˈtʂasɛm ˈtʂasɛm] = niekedy… niekedy
+2 CON po części… po części [pɔ ˈtʂɛ̃ɕtɕi pɔ ˈtʂɛ̃ɕtɕi] = sčasti… sčasti
+3 CON lecz [lɛtʂ] = ale
+3 CON gdyż [ɡdɨʂ] = lebo
+3 CON względnie [ˈvzɡlɛndɲɛ] = respektíve
+
+# subordinating
+1 CON że [ʐɛ] = že
+1 CON żeby [ˈʐɛbɨ] = aby
+1 CON ponieważ [pɔˈɲɛvaʂ] = pretože
+1 CON bo [bɔ] = pretože
+1 CON skoro [ˈskɔrɔ] = keďže
+1 CON jeśli [ˈjɛɕli] = ak
+1 CON jeżeli [jɛˈʐɛli] = ak
+1 CON dopóki [dɔˈpuki] = dokiaľ
+1 CON gdy tylko [ɡdɨ ˈtɨlkɔ] = len čo
+1 CON jak tylko [jak ˈtɨlkɔ] = len čo
+1 CON czy [tʂɨ] = či
+1 CON chociaż [ˈxɔtɕaʂ] = hoci
+1 CON choć [xɔtɕ] = hoci
+1 PHR jakby [ˈjakbɨ] = akoby
+1 CON gdy [ɡdɨ] = keď
+1 CON kiedy [ˈkjɛdɨ] = keď
+1 CON jak [jak] = ako
+1 CON niż [ɲiʂ] = ako
+1 CON zanim [ˈzaɲim] = predtým než
+1 CON zanim [ˈzaɲim] = skôr než
+1 CON po tym, jak [pɔ tɨm jak] = potom čo
+1 PHR żeby [ˈʐɛbɨ] = aby
+1 CON jako [ˈjakɔ] = ako
+1 CON tak… jak [tak jak] = tak… ako
+2 CON tak że [tak ʐɛ] = takže
+2 CON aby [ˈabɨ] = aby
+2 CON ponieważ [pɔˈɲɛvaʂ] = keďže
+2 CON zwłaszcza że [ˈzvwaʂtʂa ʐɛ] = najmä keďže
+2 CON o ile [ɔ ˈilɛ] = pokiaľ
+2 CON zawsze gdy [ˈzafʂɛ ɡdɨ] = vždy keď
+2 PHR jak gdyby [jak ˈɡdɨbɨ] = akoby
+2 CON przez to, że [pʂɛs tɔ ʐɛ] = tým že
+2 PHR aby [ˈabɨ] = aby
+2 CON tym bardziej że [tɨm ˈbardʑɛj ʐɛ] = tým skôr že
+3 CON ilekroć [iˈlɛkrɔtɕ] = vždy keď
+3 CON iż [iʂ] = že
+
+# connecting-adverbs
+1 AV dlatego [dlaˈtɛɡɔ] = preto
+1 AV więc [vʲɛnts] = takže
+1 AV mimo to [ˈmʲimɔ tɔ] = napriek tomu
+1 AV jednak [ˈjɛdnak] = predsa
+1 AV jednak [ˈjɛdnak] = však
+1 AV inaczej [iˈnatʂɛj] = inak (v opačnom prípade)
+1 AV poza tym [ˈpɔza tɨm] = okrem toho
+1 AV oprócz tego [ˈɔprutʂ ˈtɛɡɔ] = okrem toho
+1 AV więc [vʲɛnts] = teda
+1 AV z jednej strony [z ˈjɛdnɛj ˈstrɔnɨ] = na jednej strane
+1 CON plus [plus] = plus
+2 AV stąd [stɔnt] = preto
+2 AV zatem [ˈzatɛm] = takže
+2 AV mimo wszystko [ˈmʲimɔ ˈfʂɨstkɔ] = predsa
+2 AV natomiast [naˈtɔmʲast] = však
+2 AV w przeciwnym razie [f pʂɛˈtɕivnɨm ˈraʑɛ] = inak (v opačnom prípade)
+2 AV ponadto [pɔˈnadtɔ] = navyše
+2 AV dodatkowo [dɔdatˈkɔvɔ] = navyše
+2 AV zatem [ˈzatɛm] = teda
+2 AV bowiem [ˈbɔvʲɛm] = totiž
+2 AV mianowicie [mʲanɔˈvʲitɕɛ] = totiž
+2 AV odpowiednio [ɔtpɔˈvʲɛdɲɔ] = podľa toho
+2 AV zgodnie z tym [ˈzɡɔdɲɛ s tɨm] = podľa toho
+2 AV wprawdzie [ˈfpravdʑɛ] = síce
+2 AV co prawda [tsɔ ˈpravda] = síce
+
+# more
+2 CON chyba że [ˈxɨba ʐɛ] = ak nie
+
+# language-specific closed words (no Slovak word: a description)
+1 CON gdyby [ˈɡdɨbɨ] = keby
+1 CON czyli [ˈtʂɨli] = čiže

@@ -1,0 +1,15 @@
+# modal-verbs
+1 V poder [poˈðeɾ], o>ue = môcť
+1 V tener que [teˈneɾ ke], irr = musieť
+1 V deber [deˈβeɾ] = mať (povinnosť)
+1 V poder [poˈðeɾ], o>ue = smieť
+2 N la habilidad [aβiliˈðað], habilidades = zručnosť
+3 N la destreza [desˈtɾeθa], destrezas = zručnosť
+
+# language-specific closed words (no Slovak word: a description)
+1 V haber [aˈβeɾ], irr = pomocné sloveso zložených časov
+2 V brindar [bɾinˈdaɾ] (por) = pripiť si
+2 V revelar [reβeˈlaɾ] = prezradiť
+3 V delatar [delaˈtaɾ] = prezradiť
+- 3 V chivar|se [tʃiˈβaɾse] = prezradiť REG_ES
+- 3 V chivarse [tʃiˈβaɾse] (de) = žalovať (donášať) REG_ES

@@ -1,0 +1,178 @@
+#Basics
+Ecology: interactions of organisms with each other + environment
+Levels: organism -> population -> community -> ecosystem -> biome -> biosphere
+Population: one species in one area
+Community / Biocenosis: all populations in one area
+Ecosystem: community + nonliving environment (biotope)
+Habitat: place where species lives
+Niche: role + requirements of species (food, space, time)
+- Competitive exclusion: two species cannot share one niche long-term (Gause)
+Biotic <> Abiotic factors: living (predators, competitors) <> nonliving (temperature, water, light, soil)
+Biodiversity: genetic + species + ecosystem diversity
+Endemism: species found in one place only, often island or mountain (lemurs on Madagascar)
+Holobiont: host + its symbiotic microbiome as one unit
+Microbe transmission: passing on microbiome
+- Vertical: parent -> offspring
+-- Transovarial: inside eggs (tick, mosquito)
+-- Transovum: on egg surface (stink bug)
+-- Pap: microbe-rich feces fed by mother to young (koala)
+- Horizontal: between peers
+-- Trophallaxis: mouth-to-mouth or anus-to-mouth food exchange (termite)
+-- Coprophagy: eating feces (earwig, elephant)
+
+#Populations
+Exponential growth: unlimited resources, J-curve
+Logistic growth: S-curve, levels off at carrying capacity
+Carrying capacity (K): maximum population environment sustains
+Predator-prey cycle: populations oscillate, predator lags (lynx + snowshoe hare, Lotka-Volterra)
+r/K selection: see development
+Invasive species: introduced, spreads without natural enemies (rabbits + cane toads in Australia)
+
+#Interactions: effect on species A / B
+Competition (-/-): same limited resource, within or between species
+Predation (+/-): predator kills + eats prey, hunting strategies, see ethology
+Herbivory (+/-): plant partly eaten, usually survives
+Mutualism (+/+): both benefit (gut flora, pollination, mycorrhiza = roots + fungi, lichen, clownfish + sea anemone)
+- Ants: farm fungi (leafcutter ants), tend aphids for honeydew
+- Acacia ant (Pseudomyrmex): guards acacia, nests in hollow thorns, fed by leaf nectar + Beltian bodies (nutrient tips of leaflets)
+- Tarantula + narrow-mouthed frog (Microhylidae): spider shelters frog, frog protects spider eggs from ants
+Commensalism (+/0): one benefits, other unaffected (epiphytes, spider webs on plants)
+Amensalism (-/0): one harmed, other unaffected
+- Allelopathy: plants release inhibiting chemicals into soil (walnut Juglans, tree of heaven Ailanthus)
+Parasitism (+/-): parasite benefits, host harmed, usually not killed, parasite groups, see parasites
+- Obligate <> Facultative: needs host to reproduce (viruses, helminths) <> can live freely (some fungi)
+- Parasitoid: develops in host, kills it at end (parasitoid wasps)
+- Micropredator: feeds briefly on many hosts, small harm, often blood (mosquitoes, leeches)
+- Hyperparasite: parasite of parasite
+- Brood parasitism: tricking host into raising own young (cuckoo with egg mimicry + tossing host eggs)
+- Social parasitism: exploiting social species (slave-making ants raid nests for workers)
+-- Emery's rule: social parasites closely related to their hosts
+- Transmission: vector-borne (blood-sucking arthropods carry microbes), trophic (eaten, parasitic worms), direct (lice, mites)
+Symbiosis: long-term close living together (mutualism, commensalism, parasitism)
+
+#Food webs
+Food chain: linear sequence of who eats whom (examples land, soil, water)
+- nectar -> moths -> bats -> owls
+- grasses -> ruminants -> big cats + wolves
+- grasses -> hares -> foxes + cats -> birds of prey
+- seeds -> rodents -> cats + foxes + snakes -> birds of prey
+- fruits -> monkeys + parrots -> big cats + constrictor snakes + eagles
+- leaves -> caterpillars -> wasps -> birds -> birds of prey
+- plants -> insects -> spiders -> birds -> birds of prey
+- plants -> insects -> frogs -> snakes -> birds of prey
+- detritus -> earthworms -> moles -> owls
+- detritus -> fungi -> nematodes -> mites -> insects
+- phytoplankton -> zooplankton -> fish -> seals + tuna -> sharks -> orca
+Food web: interconnected food chains
+Trophic levels: producers -> primary consumers (herbivores) -> secondary consumers -> tertiary consumers -> apex predators; decomposers recycle all levels
+Producers / Autotrophs: plants, algae, cyanobacteria, see metabolism
+Decomposers: fungi + bacteria return nutrients to soil
+10% rule: ~10% of energy passes to next level (rest heat, respiration, waste) -> chains rarely >4-5 levels
+Ecological pyramid: energy, biomass, numbers shrink upward (biomass inverted in oceans, fast-dividing phytoplankton)
+Biomagnification: see toxins
+Primary productivity: highest in rainforests, reefs, estuaries; lowest in deserts, open ocean
+Apex predator: no natural predators (orca, crocodile, bears, wolf, big cats, eagle, pike)
+Keystone species: effect much larger than abundance, removal reshapes ecosystem
+- Sea otter: eats sea urchins -> kelp forests survive
+- Starfish Pisaster: removed -> mussels take over shore (Paine, term coined [1969])
+- Wolf in Yellowstone [1995]: elk controlled -> riverbank trees recover (cascade strength debated ?)
+- Elephant: keeps savanna open
+Trophic cascade: change at top propagates down chain (wolves -> elk -> willows)
+Ecosystem engineer: physically reshapes habitat (beaver, elephant, corals, earthworm)
+
+#Succession
+Ecological succession: community change over time after disturbance
+Primary succession: on bare ground without soil (lava, glacier retreat)
+Secondary succession: soil remains (after fire, abandoned field)
+Pioneer species: first to (re)colonize barren ground (lichens, mosses, grasses)
+Climax community: stable end state (temperate forest)
+Extinction events: see evolution
+
+#Nutrient cycles
+Water cycle: evaporation + transpiration -> condensation -> precipitation -> runoff + groundwater -> sea
+Carbon cycle: CO2 -> photosynthesis -> organic matter -> respiration + decomposition + combustion -> CO2
+- stores: rocks (limestone, fossil fuels) > ocean (largest active) > soil > atmosphere (~870 GtC, ~420 ppm CO2) > vegetation (~450-650 GtC)
+Nitrogen cycle: N2 (78% of air) -> fixation (NH3) -> nitrification (NO2- -> NO3-) -> plant uptake -> decomposition (ammonification) -> denitrification -> N2
+- Fixation by diazotrophs: see metabolism
+- Haber-Bosch: industrial fixation for fertilizer, feeds ~half of humanity
+Phosphorus cycle: rock weathering -> soil -> organisms -> sediment, no gas phase, often limiting (guano)
+Eutrophication: excess N + P runoff -> algal bloom -> decomposition uses O2 -> dead zones
+
+#Biomes: by climate (temperature + precipitation), pole -> equator
+Polar ice: ice sheets, almost no plants (Antarctica, Greenland)
+Tundra: permafrost, short summer, mosses, lichens, dwarf shrubs (reindeer, arctic fox, lemming)
+Taiga / Boreal forest: largest land biome, conifers (spruce, pine, larch), long cold winter (moose, lynx, brown bear)
+Temperate deciduous forest: four seasons, broadleaf trees drop leaves (oak, beech; deer, wild boar)
+Temperate rainforest: cool, very wet coasts (Pacific Northwest, Valdivia, New Zealand)
+Temperate grassland: steppe, prairie, pampas, cold winter, fertile soils (bison, saiga)
+Mediterranean: dry hot summer, mild wet winter, evergreen shrubs (maquis, chaparral, fynbos)
+Desert: <250 mm rain per year, hot (Sahara) or cold (Gobi), succulents (camel, fennec)
+Savanna: tropical grassland + scattered trees, wet + dry season, fire (lion, zebra, acacia)
+Tropical dry forest: seasonal, leaves dropped in dry season (monsoon forest)
+Tropical rainforest: hot + wet all year (>2000 mm), ~6% of land but ~half of species, layered canopy, poor soils (Amazon, Congo, Borneo)
+Mountains: vegetation zones by altitude mirror latitude
+=Aquatic
+Freshwater: rivers, lakes (littoral shore zone, open water, deep profundal zone)
+Wetlands: marsh, swamp, bog (peat = carbon store)
+Estuary + Mangrove: brackish, fish nurseries, highly productive
+Coral reef: warm shallow tropical sea, coral + algae symbiosis (zooxanthellae), <1% of ocean floor but ~25% of marine species, bleaching when too warm
+Ocean by depth: sunlit epipelagic (0-200 m) -> twilight mesopelagic (-1000 m) -> dark bathypelagic (-4000 m) -> abyssopelagic (-6000 m) -> hadal trenches (-11 km)
+Ocean by shore distance: intertidal -> neritic (continental shelf) -> oceanic
+Hydrothermal vent: chemosynthetic bacteria base food web (tube worms)
+
+#Biogeography: realms + signature animals
+Realm: continental unit with shared evolutionary history (8 realms) -> Bioregion (along hydrological boundaries, river basins) -> Ecoregion (smallest)
+Wallace line: deep-water boundary between Bali/Lombok + Borneo/Sulawesi, Asian vs Australian fauna
+Holarctic: Palearctic + Nearctic, shared wolf, red fox, brown bear, red deer, elk/moose, lynx
+=Palearctic: Europe + North Asia + North Africa
+Regions: Mediterranean, Europe (plain, mountains, British Isles, Scandinavia), steppe + Central Asia, Siberia, Arabia + Persia, East Asia (Tibet, Gobi, Manchuria, China, Japan)
+Sahara: largest hot desert, ~9M km²
+Signature: few endemic groups; dormice, hamsters, saiga ?
+=Nearctic: North America
+Regions: Coastal Plain, Appalachians, Great Lakes, Great Plains, Rocky Mountains, Canada + Alaska, Cascadia, California, Sonora + Mojave + Chihuahua deserts
+Signature: rattlesnakes, bison, pronghorn
+=Neotropic: Central + South America
+Regions: Caribbean, Central American isthmus, Amazonia, Orinoco, Cerrado, Andes, Pampas
+Amazonia: largest tropical rainforest, basin ~7M km², ~15-20% of global river discharge
+Valdivian temperate forest: southern Andes (pudu, kodkod)
+Signature: xenarthrans (sloths, anteaters, armadillos), New World monkeys, llamas; macaws, toucans; boas
+=Afrotropic: Sub-Saharan Africa
+Regions: Sahel, Horn of Africa, rainforest (Congo), savanna, Kalahari + Karoo, Madagascar
+Signature mammals: hippopotamus, African buffalo, African elephant, leopard, cheetah, hyraxes, aardvark, honey badger, warthog
+Signature birds + reptiles: ostrich, crowned crane, secretary bird; chameleons, mambas, pythons
+Savanna: lion, giraffe, zebra, rhinoceros, impala
+Rainforest: chimpanzee, gorilla, okapi, African gray parrot
+Madagascar: lemurs, fossa
+=Indomalaya: South + Southeast Asia
+Regions: India, Indochina, Philippines, Java + Sumatra + Borneo
+Signature: orangutan, gibbons, Asian elephant, tiger; king cobra, pythons, Draco (gliding lizards)
+India: Bengal tiger, blackbuck, peafowl
+=Australasia: Australia, New Guinea, New Zealand, Wallacea
+Australia: monotremes (platypus, echidna), marsupials (kangaroo, koala, Tasmanian devil), dingo; emu, cassowary, lyrebird, cockatoos, black swan; taipans, thorny devil
+New Guinea: tree-kangaroos, echidnas; crowned pigeon, Papuan eagle, cassowary
+New Zealand: no native land mammals except bats; kiwi, kakapo, kea; tuatara
+Wallacea: Sulawesi + Lesser Sundas, anoa (dwarf buffalo), babirusa, maleo, Komodo dragon
+=Oceania + Antarctica
+Oceania: Pacific islands, bats only native mammals, many endemic birds
+Antarctica: penguins, seals, krill-based food web
+
+#Ecological rules
+Bergmann's rule: larger body in colder climates within clade (smaller surface-to-volume ratio keeps heat)
+Allen's rule: shorter limbs + ears in cold (arctic fox vs fennec)
+Gloger's rule: darker pigmentation in warm humid regions
+Island rule / Foster's rule: body size changes on islands
+- Island gigantism: small species grow larger without predators (Komodo dragon, giant tortoises)
+- Island dwarfism: large species shrink with limited resources (dwarf elephants, Homo floresiensis)
+Deep-sea gigantism: larger body in cold deep water (giant squid, giant isopod)
+Kleiber's law: metabolic rate ∝ mass^3/4, rate per kg falls with size -> slower metabolism + longer life in large animals
+Endotherm <> Ectotherm, homeotherm <> poikilotherm: see animal-body
+Latitudinal diversity gradient: species richness rises toward equator
+Species-area relationship: larger islands hold more species, near islands more than far (island biogeography, MacArthur + Wilson)
+
+#Human impact
+Greenhouse effect: CO2 + CH4 + water vapor trap outgoing heat
+Climate change: ~1.2-1.3 °C warming since 1850-1900 (2020s), shifting ranges + seasons, more extremes, sea level rise, coral bleaching
+Ocean acidification: CO2 -> carbonic acid, pH down ~0.1 since industrialization, shells + reefs dissolve
+Biodiversity loss drivers: habitat loss > overexploitation > climate change, pollution, invasive species; sixth mass extinction ?, see evolution
+Conservation: IUCN Red List categories (least concern -> extinct), protected areas, corridors, reintroductions
+Ecosystem services: pollination, clean water, soil formation, carbon storage, fisheries

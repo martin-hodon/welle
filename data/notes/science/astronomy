@@ -1,0 +1,230 @@
+Hertzsprung–Russell diagram: shows relationship between absolute magnitude and spectral class of stars
+Absolute magnitude: apparent magnitude at distance of 10 parsecs
+Apparent magnitude: brightness of star observed from Earth, reverse logarithmic
+
+#Apparent magnitudes
+Sun: -26
+Moon: -12
+Jupiter: -3/-1.7
+Sirius: -1.4
+Arcturus: 0
+Vega: 0
+Betelgeuse: 0.5
+Polaris: 2
+
+#Spectral class: temperature of shell
+Class O: blue, hottest, rarest
+Class B: blue (Rigel)
+Class A: white (Sirius, Deneb, Vega)
+Class F: white
+Class G: yellow (Sun)
+Class K: orange (Arcturus)
+Class M: red, most common (Betelgeuse)
+Class L: brown
+Class T: brown
+
+#Luminosity class
+0: hypergiant
+I: supergiant (Betelgeuse, Rigel, Deneb)
+II: bright giant
+III: giant (Arcturus)
+IV: subgiant
+V: dwarf (Sun, Sirius, Vega)
+VI: subdwarf
+VII: white dwarf
+
+Cosmic microwave background: uniform thermal energy from all parts of sky
+
+=Cosmic distance ladder: methods to determine distance of celestial objects
+Parallax: difference in apparent position from two different lines of sight, measure distance up to 10 kly
+Standard candle: object with known luminosity, used to measure distance
+Cepheid variable: radially pulsating star, luminosity changes with stable period and amplitude, strong luminosity-period relationship, measure distance up to 100 Mly
+- doubly ionized helium is more opaque, singly ionized helium is more transparent
+- helium expands fast, cools, becomes singly ionized -> more transparent -> helium contracts slow, heats, becomes doubly-ionized -> more opaque, heats faster
+- larger star = higher luminosity, greater radius = lower surface density and weaker surface gravity = longer period
+Tully–Fisher relation (TFR): strong relationship between luminosity and rotation speed of spiral galaxies, measure distance up to 200 Mly
+- larger galaxy = higher luminosity and faster rotation
+
+#Cosmic ray
+high energy particles from star
+moving close to speed of light
+90% solitary protons, 9% alpha particles, 1% heavier nuclei + solitary electrons + antimatter
+produce pions + muons + neutrinos in atmosphere
+Spallation: production of unstable isotopes in atmosphere
+- N14 to C14
+- N/O to Be / B / Li
+- Ar to various lighter nuclei
+
+#K40
+radioactive, long life-time ~1Gy
+largest source of natural radioactivity
+K40 isotope decays to Ca40 (90%) or Ar40 (10%)
+used in K–Ar dating by measuring K40/Ar40 ratio in minerals
+produces Ar40 in atmosphere
+
+#Star
+luminous spheroid of plasma
+10^24 stars in universe, 10^10 stars in Milky way
+lifetime
+- gravitational collapse of gaseous nebula
+- hot core with high pressure
+- hydrostatic equilibrium: gravity balanced by pressure
+- composed primarily of hydrogen and helium
+- radiation by thermonuclear fusion of hydrogen to helium in core
+- collapse as supernova, can result in nebula
+Habitable zone / Goldilocks zone: range of orbits where planet surface can support liquid water
+Supernova
+- luminous explosion of star, comparable to galaxy
+- source of heavy elements
+- Kepler's in 1604, Tycho's in 1572
+Kilonova: merge of neutron stars
+White dwarf
+- Sirius B, Procyon B
+- collapsed core of small mass star
+- low luminosity by residual thermal energy
+- electron degenerate matter (Pauli exclusion principle)
+- mass of Sun, volume of Earth
+- Chandrasekhar limit: maximum mass
+Neutron star
+- collapsed core of medium mass star
+- neutron degenerate matter
+- mass 1.5 of Sun, radius ~10km
+- Tolman–Oppenheimer–Volkoff limit: maximum mass
+- Pulsar: regular quick rotation, emits radiation out of magnetic poles
+- Magnetar: powerful magnetic field
+Black hole
+- e.g. Cygnus X-1
+- collapsed core of large mass star
+- Event horizon: boundary where light can not escape
+- Hawking radiation: radiation outside of event horizon, reduces mass of black hole
+Accretion disc: diffuse material orbiting star
+--
+Naked singularity: theoretical singularity without event horizon, observable from outside
+Cosmic censorship hypothesis: naked singularities can not exist
+
+#Planet: spherical body with mass smaller than star and orbiting star
+Brown dwarf: fuse deuterium, mass 20x of Jupiter
+
+Comet: small icy body releasing gases when passing close to star, highly elliptic orbit
+- Shoemaker–Levy 9: collided with Jupiter in 1994, large explosions creating scars
+Asteroid: minor planet without atmosphere
+Meteor: falling star, light streak created by heated object passing through atmosphere
+- Meteor shower: higher number of meteors from one point
+Meteorite: solid debris from outer space object
+
+Meteor showers
+- Quadrantids: early January
+- Lyrids: late April
+- Eta Aquariids: early May (Halley comet)
+- Delta Aquariids: late July
+- Alpha Capricornids: late July
+- Perseids : mid August
+- Orionids: late October (Halley comet)
+- Taurids: early November
+- Leonids: mid November
+- Geminids: mid December
+
+#Galaxy
+Milky way: galaxy including Solar system
+Large and Small Magellanic Cloud: satellite galaxies of Milky way
+Classes
+- Starburst: high rate of star formation (Cigar, Sculptor)
+- Elliptical
+- Lenticular: Spindle
+- Spiral: Pinwheel, Sunflower, Black Eye, Bode's
+- Barred spiral: Milky way, Andromeda
+Disc galaxy rotation curve: orbital speed of stars vs radial distance from center
+- discrepancy between observed and expected values (dark matter theory)
+
+#Quasar
+very luminous active galactic nucleus
+powered by supermassive black hole
+luminosity 100x of galaxy
+
+#Nebula: luminous interstellar medium, often star-forming
+Supernova remnant: Crab
+Dark nebula: dense, obscures visible light, Coalsack, Horsehead
+Emission nebula: gas ionized by young star, Ring, Omega
+Planetary nebula: ionized gas of red giant, Cat's Eye, Helix
+Reflection nebula: reflects light of nearby star
+
+=motion
+Orbit: regularly repeating elliptic trajectory of body around center of mass
+- Inclination: tilt of orbit, retrograde orbit if angle greater than 90°
+- Eccentricity: deviation from circle (0), below 1 elliptical, above 1 hyperbolic
+- Orbital speed: faster when closer to center
+- Periapsis/Pericenter: nearest point of orbit
+- Apoapsis/Apocenter: furthest point of orbit
+Rotation: circular movement around central axis
+- Axial tilt / Obliquity: angle between rotational and orbital axis
+Retrograde: motion in direction opposite of primary
+Prograde: motion in direction of primary
+Conservation of angular momentum:
+- galaxy/star/planet material collapses under gravity, spins faster and flattens
+- stars and planets mostly share rotation axis of galaxy
+
+Galactic plane: plane with most of disc galaxy mass
+
+=Star formation
+Molecular cloud: gas and dust, forms stars if cold and dense
+- inward gravity pull against outward thermal pressure
+Protostar: young star, infrared radiation from thermal energy due to gravitational compression
+
+Barycenter: center of mass of two or more orbiting bodies
+Satellite: smaller body orbiting larger body, star and planet, planet and moon
+- Regular satellite: prograde orbit, low inclination and eccentricity, formed in orbit, usually tidally locked
+- Irregular satellite: distant or inclined or retrograde or eccentric orbit, captured
+Trojan: celestial body sharing orbit of larger body, ahead/behind by 60°
+Tidal locking
+- rotation around partner takes as long as around own axis
+- rotation slowed down by gravitation
+- only satellite if body mass is different, both bodies if comparable mass
+Roche limit
+- distance where satellite will disintegrate and form ring
+- tidal forces exceed satellite self-gravitation
+
+Eclipse season: every ~6 months for ~1 month, solar eclipse at new moon, lunar eclipse at full moon
+- Saros cycle: ~18 years period between eclipses (repeated Sun-Moon-Earth position)
+- Exeligmos: 3x Saros, period between eclipses on similar location
+Synodic month: moon orbit period in respect to sun, 29.5 days
+Sidereal month: moon orbit period in respect to stars, 27.3 days
+
+Conjunction: astronomical objects appearing close to each other in sky
+
+#Stellar nucleosynthesis: creation of elements by nuclear fusion
+=p-p chain: star mass <= 1.3 Sun, H => He4
+Proton–proton chain (p-p I): temperature 10-18 MK, 90% of Sun energy
+- H + H -> D
+- D + H -> He3
+- He3 + He3 -> He4 + 2H
+Lithium burning (p-p II): He3 + He4 -> Be7 -> Li7, Li7 + H -> 2He4, temperature 18-25 MK, 10% of Sun energy
+Boron branch (p-p III): He3 + He4 -> Be7, Be7 + H -> B8 -> Be8 -> 2He4, temperature >25 MK, high energy neutrino
+=CNO cycle: star mass > 1.3 Sun, H => He4, catalytic cycle, temperature 15-100 MK
+C12 + H -> N13 -> C13
+C13 + H -> N14
+N14 + H -> O15 -> N15
+N15 + H -> C12 + He4
+=Triple-alpha process: 3He4 => C12, temperature >100 MK
+=Alpha ladder: helium to heavier elements (up to Fe56), star mass > 10 Sun, supernova
+=heavier elements
+Carbon burning: 
+- 2C12 -> Ne20 + He4
+- 2C12 -> Na23 + H
+Neon burning:
+- Ne20 -> O16 + He4
+- Ne20 -> Mg24
+Oxygen burning:
+- 2O16 -> Si28 + He4
+- 2O16 -> S32
+Silicon burning: alpha ladder
+=Neutron capture: elements beyond iron
+r-process (rapid): another capture before decay, neutron star merger
+s-process (slow): decay before another neutron captured
+=Proton capture:
+rp-process (rapid): capture until decay is necessary, accreting neutron star
+=Photodisintegration: atomic nucleus excited by high energy gamma ray decays
+
+Milankovitch cycles: Earth orbit changes influencing climate over long periods
+- orbital eccentricity: 100ky / 400ky cycles, caused by Jupiter+Saturn gravitational pull, affects total annual solar energy
+- axial tilt: 40ky cycle, caused by Sun+Moon torque, lower tilt = milder seasons = ice sheets growth, latitudinal contrast
+- axial precession: 25ky cycle, caused by Sun+Moon tidal forces, hemisphere seasons contrast

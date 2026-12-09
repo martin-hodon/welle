@@ -1,0 +1,249 @@
+#Basics
+Central nervous system (CNS): brain + spinal cord
+Peripheral nervous system (PNS): cranial + spinal nerves + ganglia
+Somatic NS: voluntary, skeletal muscles + senses
+Autonomic NS (ANS): involuntary, organs + glands + vessels
+- Sympathetic: fight or flight, thoracolumbar origin, noradrenaline (+ adrenaline from adrenal medulla); pupils + bronchi open, heart faster, digestion stops, glucose up
+- Parasympathetic: rest and digest, craniosacral origin (vagus nerve), acetylcholine; opposite effects
+- Enteric NS: gut wall network, ~500M neurons, works on its own ("second brain")
+Afferent <> Efferent: sensory, toward CNS <> motor, away from CNS
+Gray <> White matter: cell bodies (cortex, nuclei, spinal cord core) <> myelinated axon tracts
+Stimulus: change in environment
+Receptor: converts stimulus into electrical signal
+Umwelt: world as perceived by organism, shaped by stimuli it can detect
+
+#Cells
+Neuron: electrically excitable, network via synapses, ~86B in brain
+- Soma: cell body, nucleus
+- Dendrites: many short branches, input
+- Axon: single long projection, output, up to ~1 m (sciatic)
+- Myelin sheath: insulating wraps, ~70-80% lipid (cholesterol ~40% of it), conduction up to ~120 m/s vs ~1 m/s unmyelinated
+- Node of Ranvier: gap in myelin, Na+ + K+ channels, signal jumps node to node (saltatory)
+- Synapse: junction axon terminal -> next cell; chemical (transmitter) or electrical (gap junction)
+Sensory neuron: carries input from receptors
+Motor neuron: controls muscles + glands
+Interneuron: between neurons inside CNS, most neurons
+Rosehip neuron: inhibitory GABAergic interneuron of human cortex
+=Glia: support cells, about as many as neurons
+Astrocyte: CNS, star-shaped, nutrients, blood-brain barrier, clears K+ + glutamate
+Oligodendrocyte: CNS, myelinates several axons
+Microglia: CNS, resident macrophage, immune defense, prunes synapses
+Ependymal cell: CNS, lines ventricles, forms cerebrospinal fluid (choroid plexus)
+Schwann cell: PNS, myelinates one axon segment (or supports unmyelinated axons)
+Satellite cell: PNS, wraps neuron bodies in ganglia, protective
+=Signal
+Resting potential: ~-70 mV inside; Na+/K+ pump (3 Na+ out, 2 K+ in) + K+ leak
+Action potential: threshold ~-55 mV -> Na+ in (depolarization to ~+30 mV) -> K+ out (repolarization) -> undershoot -> refractory; all-or-none, ~1 ms
+Synaptic transmission: AP -> Ca2+ in at terminal -> vesicles release transmitter -> receptors on next cell -> reuptake or enzyme breakdown
+Ionotropic <> Metabotropic receptor: ligand-gated ion channel, fast <> GPCR + second messengers, slow + lasting
+Excitatory <> Inhibitory: EPSP depolarizes <> IPSP hyperpolarizes (Cl- in, K+ out); summed at axon hillock
+Long-term potentiation (LTP): repeated use strengthens synapse (NMDA + AMPA receptors), basis of learning; "fire together, wire together" (Hebb)
+=Neurotransmitters
+Glutamate: main excitatory, most abundant; receptors NMDA (Ca2+, plasticity, co-agonist glycine or D-serine), AMPA (Na+), kainate (Na+ + K+)
+GABA: main inhibitory in brain; GABA-A (Cl- channel, target of benzodiazepines + alcohol), GABA-B (GPCR, opens K+, closes Ca2+)
+Glycine: inhibitory in spinal cord + brainstem, Cl- channel
+Acetylcholine (ACh): neuromuscular junction (nicotinic), parasympathetic (muscarinic), attention + memory; broken down by acetylcholinesterase
+Dopamine: from tyrosine, reward prediction + motivation + movement (substantia nigra -> striatum), loss -> Parkinson's; triggers vomiting
+Noradrenaline / Norepinephrine: alertness, sympathetic, locus coeruleus
+Serotonin (5-HT): from tryptophan, mood + sleep + appetite + gut motility, raphe nuclei; ~90% in gut; 5-HT3 = ion channel (vomiting), other 5-HT receptors GPCRs
+Histamine: wakefulness (antihistamines sedate), see immune
+Neuropeptides: endorphins (opioids, block pain), substance P (pain, inflammation), oxytocin, orexin, somatostatin, CART
+Gases: NO, CO, H2S, diffuse without vesicles
+=Nerve fibers: thick -> thin, fast -> slow
+Aα: thick myelinated, motor to skeletal muscle + sensory from muscle spindles + tendon organs, fastest (~70-120 m/s)
+Aβ: myelinated, touch mechanoreceptors
+Aγ: myelinated, motor to muscle spindles
+Aδ: thin myelinated, free nerve endings, sharp localized pain + cold, neospinothalamic tract (direct to thalamus)
+B: thin myelinated, preganglionic autonomic
+C: unmyelinated, slow (~1 m/s), dull burning pain + warmth + itch, paleospinothalamic tract (via reticular formation)
+Functional classes: general/special × somatic/visceral × afferent/efferent
+- afferent: GSA pain + touch + temperature, GVA organ sensation (vagus), SSA vision + hearing + balance, SVA taste + smell
+- efferent: GSE skeletal muscle, GVE autonomic, SVE muscles from gill arches (face, jaw, larynx)
+
+#Brain: ~1.4 kg, ~2% of body mass, ~20% of resting energy
+=Protection
+Meninges: outer -> inner
+- Dura mater: thick, dense fibrous, lines skull
+- Arachnoid mater: thin, transparent, web-like; subarachnoid space with CSF below
+- Pia mater: very thin, on brain surface, vascular
+Cerebrospinal fluid (CSF): ~150 ml, ~500 ml/day made in ventricles (choroid plexus), cushion + waste removal
+Ventricles: 4 CSF cavities (2 lateral, third, fourth)
+Blood-brain barrier (BBB): tight junctions of capillary cells + astrocyte feet, blocks most large + polar molecules
+=Divisions: embryonic, front -> back
+Forebrain / Prosencephalon: telencephalon (cerebrum) + diencephalon (thalamus, hypothalamus, epithalamus with pineal, subthalamus)
+Midbrain / Mesencephalon: tectum (visual + auditory reflexes) + tegmentum (substantia nigra, red nucleus) + cerebral peduncles
+Hindbrain / Rhombencephalon: pons + medulla + cerebellum
+Brainstem: midbrain + pons + medulla, vital functions, cranial nerves III-XII, reticular formation (arousal)
+- Pons: relay cerebrum -> cerebellum, breathing rhythm, REM sleep
+- Medulla oblongata: breathing, heart rate, blood pressure; swallowing, cough, vomiting reflexes
+- Raphe nuclei: along brainstem, serotonin
+- Locus coeruleus: pons, noradrenaline
+=Cerebrum: 2 hemispheres
+Cerebral cortex: folded gray layer 2-4 mm, ~90% neocortex (6 layers) + allocortex (hippocampus, olfactory); high energy use
+- attention, perception, cognition, memory, language
+Frontal lobe: planning, decisions, personality, motor cortex (precentral gyrus), Broca's area (speech production, left)
+Parietal lobe: touch + body sense (postcentral gyrus), spatial attention, numbers
+Temporal lobe: hearing, Wernicke's area (language comprehension, left), object + face recognition, memory (medial)
+Occipital lobe: vision (primary visual cortex)
+Insula: interoception, taste, disgust
+Limbic lobe: cingulate gyrus, emotion + motivation
+Prefrontal cortex: front of frontal lobe, executive control, intent (selects among simulations)
+- Granular prefrontal cortex: working memory, logic, planning, rule-based decisions
+- Agranular prefrontal cortex: missing/thin layer IV, goals, value-based decisions
+Homunculus: body map in motor + somatosensory cortex, hands + lips + face oversized
+Brodmann areas: 52 regions by cell structure [1909]
+- areas: somatosensory 3+1+2, motor 4+6, primary visual 17, Wernicke 22, auditory 41+42, taste 43 ?, Broca 44+45
+Cortical layers: outer -> inner
+- I molecular: few cells, apical dendrites + top-down feedback
+- II external granular + III external pyramidal: cortex-to-cortex connections
+- IV internal granular: input from thalamus (thick in sensory cortex)
+- V internal pyramidal: output to basal ganglia + brainstem + spinal cord
+- VI multiform: feedback to thalamus
+Cortical column: vertical microcircuit across all 6 layers (~100 neurons in minicolumn), predictive coding unit (hypothesis)
+Corpus callosum: ~200M axons linking hemispheres, largest of commissures (+ anterior, hippocampal, habenular)
+Lateralization: language left (~95% right-handers), spatial attention + faces + prosody right; "left analytical / right intuitive + emotional" = pop-science oversimplification
+=Deep structures: diencephalon -> basal ganglia -> limbic -> cerebellum
+Thalamus: paired, relay of sensory signals (all but smell) to cortex, consciousness, sleep, alertness
+Hypothalamus: below thalamus, homeostasis, controls pituitary, see hormones
+Basal ganglia: paired nuclei, action selection, motor control, learning + habits, reward
+- Dorsal striatum: caudate nucleus (goal-directed learning) + putamen (habits, movement)
+- Ventral striatum: nucleus accumbens (reward prediction, motivation, addiction) + olfactory tubercle (smell)
+- Globus pallidus: output, mostly inhibitory; direct pathway = go, indirect = no-go
+- Subthalamic nucleus: stops movement (hyperdirect pathway)
+- Ventral pallidum: reward value (valence)
+- Substantia nigra: dopamine signal = actual minus expected reward (prediction error); loss -> Parkinson's
+Limbic system: emotion + memory + motivation; hippocampus + amygdala + cingulate + hypothalamus
+Hippocampus: paired, seahorse-shaped, medial temporal lobe, short -> long-term memory, spatial navigation (place cells), see psychology
+- Entorhinal cortex: gateway to hippocampus, grid cells
+Amygdala: paired, almond-shaped, in temporal lobes, fear + emotional memory + salience, triggers fight or flight
+- destroyed amygdala (Urbach-Wiethe) -> fearless, fails to recognize fear in others
+Piriform cortex: primary smell cortex
+Pineal gland: melatonin, see hormones
+Cerebellum: ~10% of brain volume but ~80% of neurons, balance, coordination, timing, motor learning (muscle memory)
+
+#Spinal cord: ~45 cm, ends at L1-L2 (cauda equina below), 31 nerve pairs (8 C, 12 T, 5 L, 5 S, 1 Co)
+Gray matter: butterfly-shaped core; dorsal horn (sensory in) + ventral horn (motor out)
+White matter: ascending + descending tracts
+- Corticospinal tract: voluntary movement, crosses in medulla
+- Spinothalamic tract: pain + temperature, crosses in spinal cord
+- Dorsal columns: fine touch + vibration + position
+Reflex arc: receptor -> sensory neuron -> (interneuron) -> motor neuron -> muscle, without brain (knee jerk = one synapse)
+Dermatome: skin area of one spinal nerve
+Plexus: network of spinal nerves; cervical, brachial (arm), lumbar, sacral (leg)
+Sciatic nerve: largest + longest nerve, L4-S3 -> back of thigh + leg
+Lumbar puncture: see medicine
+
+#Cranial nerves: 12 pairs, front -> back
+Olfactory (I): smell
+Optic (II): vision
+Oculomotor (III): most eye muscles, pupil constriction, eyelid lift
+Trochlear (IV): superior oblique eye muscle
+Trigeminal (V): face sensation, chewing muscles
+Abducens (VI): lateral eye movement
+Facial (VII): facial expression, taste front 2/3 of tongue, tears, saliva
+- extracranial branches: temporal (forehead), zygomatic (eyelids), buccal (cheeks + upper lip), marginal mandibular (chin + lower lip), cervical (platysma)
+- palsy: Bell's palsy (one side of face)
+Vestibulocochlear (VIII): hearing + balance
+Glossopharyngeal (IX): taste back 1/3 of tongue, swallowing, carotid sensors
+Vagus (X): longest, parasympathetic to heart + lungs + gut, speech, swallowing
+Accessory (XI): sternocleidomastoid + trapezius
+Hypoglossal (XII): tongue muscles
+
+#Sleep
+Need: adults ~7-9 h, newborns ~16 h; cycles of ~90 min, 4-6 per night
+=Stages: in order of first cycle
+NREM 1 (N1): transition, light, ~5%, theta waves, hypnic jerks
+NREM 2 (N2): ~50%, sleep spindles + K-complexes, body temperature drops
+NREM 3 (N3) / Slow-wave sleep: deep, delta waves, ~20%, mostly first half of night, growth hormone release, hard to wake, sleepwalking
+REM sleep: ~20-25%, rapid eye movements, vivid dreams, muscle atonia (except eyes + breathing), brain ≈ awake, longer toward morning
+Functions: memory consolidation (N3 + REM), synaptic downscaling, waste clearance (glymphatic CSF flow ?), immune + metabolic regulation
+EEG waves: delta 0.5-4 Hz (deep sleep), theta 4-8 (drowsy, light sleep), alpha 8-13 (relaxed, eyes closed), beta 13-30 (alert), gamma >30 (focused processing)
+- mu 8-13 Hz: over motor cortex, at rest, blocked by movement
+=Regulation: two processes
+Process S / Sleep pressure: adenosine builds up while awake (ATP breakdown), inhibitory -> sleepiness, cleared in sleep; caffeine blocks adenosine receptors
+Process C / Circadian rhythm: ~24 h internal clock, suprachiasmatic nucleus (SCN) in hypothalamus, reset by light via retina (melanopsin ganglion cells, blue light)
+- Clock genes: CLOCK + BMAL1 -> PER + CRY -> inhibit CLOCK + BMAL1, ~24 h feedback loop, Nobel [2017]
+- Melatonin: rises ~2 h before sleep in darkness, see hormones
+- Cortisol: peak shortly after waking
+- Body temperature: minimum ~2 h before waking
+- Chronotype: lark <> owl, partly genetic, later in adolescence
+- Jet lag: clock adapts ~1 h per day
+Orexin / Hypocretin: hypothalamic neuropeptide, stabilizes wakefulness; loss -> narcolepsy
+Deprivation: attention + memory loss, mood, microsleeps, immune + metabolic harm
+Sleep disorders (insomnia, apnea, narcolepsy): see diseases
+
+#Senses
+=Receptor types: by stimulus
+Mechanoreceptor: pressure, stretch, vibration, sound
+Thermoreceptor: heat (TRPV1, also capsaicin, >43 °C painful), cold (TRPM8, also menthol)
+Nociceptor: tissue damage -> pain; activated by H+, K+, histamine, bradykinin, prostaglandins, substance P, capsaicin
+Chemoreceptor: smell, taste, blood O2 + CO2 + pH
+Photoreceptor: light
+Baroreceptor: blood pressure (carotid sinus, aortic arch)
+Electro- + magnetoreception: not in humans, see ethology
+=Vision: eye front -> back
+Cornea: transparent front, ~2/3 of focusing power, no vessels; epithelium + Bowman's layer + stroma (collagen by keratocytes) + Descemet's membrane + endothelium
+Sclera: white tough outer coat
+Aqueous humor: fluid between cornea + lens, made by ciliary body, drained by Schlemm's canal into veins (pressure; blocked -> glaucoma)
+Uvea: middle vascular layer, nutrition
+- Iris: controls pupil size, eye color (brown = much melanin, blue = little melanin + light scattering)
+- Pupil: opening; narrows in light (parasympathetic), widens in dark + fear (sympathetic)
+- Ciliary body: makes aqueous humor, muscle shapes lens
+- Choroid: vessels behind retina, absorbs stray light
+Lens: transparent, focusing by shape change (accommodation), stiffens with age -> presbyopia (~45 years)
+Vitreous humor: transparent gel between lens + retina, ~80% of eye volume
+Retina: light-sensitive neuron layers, inverted (light passes neurons first); photoreceptors -> bipolar -> ganglion cells -> optic nerve
+- Macula lutea: yellow central spot (lutein + zeaxanthin)
+- Fovea centralis: center of macula, only cones, sharpest vision
+- Optic disc / Blind spot: nerve exit, no receptors
+Rods: ~120M, periphery, dim light, no color, rhodopsin
+Cones: ~6M, center, color, bright light; S (blue, ~430 nm), M (green, ~540 nm), L (red, ~570 nm)
+- color blindness: missing/shifted cone type, see diseases
+Opsins: GPCRs with retinal (vitamin A); photon -> retinal shape change -> signal
+Visual pathway: optic nerve -> optic chiasm (nasal halves cross) -> thalamus (LGN) -> primary visual cortex (occipital)
+Refraction errors: myopia (eyeball too long, far blurry), hyperopia (too short, near blurry), astigmatism (uneven cornea)
+Purkinje effect: dim light shifts sensitivity toward blue (rods), reds look darker
+Saccade: quick jump of both eyes, ~3 /s
+Tapetum lucidum: absent in humans, see animal-body
+Entoptic phenomena: images from inside own eye
+- Blue field entoptic phenomenon: moving dots on blue sky = white blood cells in capillaries over retina
+- Floaters / Muscae volitantes: shadows of vitreous debris on retina
+Eyelid glands: Meibomian (oil, slows tear evaporation), Zeis (sebaceous, at lashes), Moll (apocrine, lid margin)
+Lacrimal apparatus: lacrimal gland (upper outer orbit) + accessory glands (Krause, Wolfring) -> tears -> nasolacrimal duct -> nose
+Epicanthic fold: upper eyelid skin fold over inner eye corner (East Asian, infants)
+=Hearing: ~20 Hz-20 kHz, best ~2-5 kHz; ear outer -> inner
+Outer ear: pinna (collects sound) + ear canal (~2.5 cm, earwax)
+Eardrum / Tympanic membrane: between outer + middle ear
+Middle ear: air-filled, ossicles amplify ~20× (large eardrum -> small oval window)
+- Malleus / Hammer -> Incus / Anvil -> Stapes / Stirrup (smallest bone, ~3 mm) -> oval window
+- Eustachian tube: middle ear -> pharynx, pressure equalization
+Inner ear: fluid-filled bony labyrinth in temporal bone
+- Cochlea: spiral ~2.5 turns, basilar membrane with high tones at base, low at apex; organ of Corti
+- Hair cells: stereocilia bend -> ion channels open -> signal; no regrowth in mammals (noise damage permanent)
+Loudness: decibel log scale, +10 dB = 10× intensity; damage from ~85 dB long exposure, pain ~120-130 dB
+=Balance / Vestibular system
+Semicircular canals: 3, perpendicular, fluid-filled, rotation
+Otolith organs: utricle + saccule, linear acceleration + gravity, calcium carbonate crystals
+Motion sickness: mismatch of vestibular + visual input
+=Smell / Olfaction
+Olfactory epithelium: roof of nasal cavity, ~400 receptor types (GPCRs), one type per neuron
+Olfactory neurons: cilia with receptors, renew every ~1-2 months
+- path: ethmoid -> olfactory bulb -> piriform cortex + amygdala, no thalamus relay -> strong emotion + memory link
+Retronasal smell: odors from mouth while eating, most of "flavor"
+Geosmin: earthy after-rain smell, detected at extremely low concentrations
+=Taste / Gustation
+Basic tastes: sweet (sugars), salty (Na+), sour (H+), bitter (toxins, ~25 receptor types), umami (glutamate); fat ?
+Taste buds: ~2000-5000, on fungiform + foliate + circumvallate papillae, renew ~10 days; all tastes over whole tongue ("tongue map" = myth)
+Nerves: facial VII (front 2/3), glossopharyngeal IX (back 1/3), vagus X (throat) -> gustatory cortex (insula + frontal operculum)
+Not tastes: hot (capsaicin) + cool (menthol) = thermoreceptors, astringent (tannins) = touch
+=Touch / Somatosensation: skin receptors, slow- vs fast-adapting
+Merkel cell: slow-adapting, pressure + fine detail (edges, texture), basal epidermis
+Meissner's corpuscle: fast-adapting, light touch + flutter, myelinated ending, hairless skin (fingertips, lips)
+Ruffini ending: slow-adapting, skin stretch, collagen-encapsulated, deep dermis
+Pacinian corpuscle: fast-adapting, vibration (~250 Hz), large onion-like capsule, deep dermis + hypodermis
+Free nerve endings: pain, temperature, itch
+Two-point discrimination: ~2 mm fingertips, ~40 mm back
+=Pain + inner senses
+Pain: referred pain (heart -> left arm); gate control (rubbing dampens pain); endorphins inhibit
+Proprioception: position + movement of body parts (muscle spindles = length, Golgi tendon organs = tension, joint receptors)
+Interoception: internal state (heartbeat, hunger, breathing), insula

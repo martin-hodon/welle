@@ -1,0 +1,51 @@
+párnokopytník, r Paarhufer
+nepárnokopytník, r Unpaarhufer
+
+#nepárnokopytníky
+=nosorožec, s Nashorn
+=kôň, s Pferd + r Gaul/ä-e
+=somár, r Esel + s Grautier
+zebra, s Zebra
+tapír, r Tapir
+
+#párnokopytníky
+=hroch, s Fluss|pferd + s Nil|pferd
+=diviak, s Wild|schwein
+=ťava, s Kamel
+ťava dvojhrbá, s Trampel|tier
+ťava jednohrbá, s Dromedar
+lama, s Lama
+
+#veľryby
+=veľryba, r Wal
+=delfín, r Delfin
+kosatka, r Schwert|wal
+sviňucha, r Schweins|wal
+beluga, r Weiss|wal
+narval, r Nar|wal
+vorvaň, r Pott|wal
+
+#prežúvavce
+=žirafa, e Giraffe
+antilopa, e Antilope
+gazela, e Gazelle
+vidloroh, r Gabel|bock
+
+#jeleňovité
+=jeleň, r Hirsch
+srnec, s Reh
+daniel, r Dam|hirsch
+sob, s Ren + s Ren|tier
+los, r Elch
+
+#turovité
+=ovca, s Schaf
+=koza, e Ziege
+kozorožec, r Stein|bock
+kamzík, e Gämse
+pižmoň, r Moschus|ochse
+zubor, r Wisent
+bizón, r Bison
+pakôň, s Gnu
+byvol, r Büffel
+

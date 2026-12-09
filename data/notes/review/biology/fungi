@@ -1,0 +1,108 @@
+#Fungi: eukaryotes, heterotrophic, digest outside + absorb, chitin cell wall, glycogen storage, closer to animals than plants (Opisthokonta), ~150k described, est. 2-4M species
+Ergosterol: membrane sterol instead of cholesterol, target of antifungals (azoles, amphotericin), see drugs
+Lifestyle: saprotroph (decomposer of dead matter), mutualist (mycorrhiza, lichen), parasite (plants, insects, humans)
+Reproduction: spores, sexual + asexual; yeasts by budding
+Radiosynthesis ?: melanized fungi in Chernobyl reactor (Cladosporium, Cryptococcus), see metabolism
+Uses: food (mushrooms, mycoprotein), fermentation (bread, beer, wine, cheese, soy sauce), drugs (penicillin, ciclosporin, statins), enzymes + citric acid
+=Body: thread -> network -> fruiting body
+Hypha: tubular cell thread, chitin wall, growth at tip
+Septum: cross wall dividing hyphal cells, pores let nutrients + organelles flow
+Mycelium: branched network of hyphae, secretes enzymes to break down polymers, absorbs nutrients
+- Rhizomorph: root-like cord of hyphae ("bootlaces", Armillaria)
+- Sclerotium: compact hardened mycelium, dark shell, resting or survival structure (ergot)
+- Haustorium: modified hypha penetrating host cell, absorbs nutrients (parasites)
+Fruiting body / Sporocarp: spore-producing structure, only visible part
+Mushroom: fleshy fruiting body, mostly above ground
+- Agaric: gills under cap
+- Bolete: spongy pores (tubes) under cap
+- Puffball: ball-shaped, releases spore cloud on contact
+- Bracket / Polypore: woody shelf on tree trunk
+- Truffle: underground, spread by animals (smell)
+Mushroom parts: top -> base
+- Pileus: cap
+- Hymenium: spore-producing tissue layer (on gills, in pores)
+- Lamellae / Gills: radial plates under cap
+- Annulus: ring on stipe, remnant of partial veil
+- Stipe: stalk supporting cap
+- Volva: cup at base, remnant of universal veil (Amanita warning sign)
+Spore print: spore color, used for identification
+Fairy ring: mycelium grows outward -> ring of mushrooms
+Yeast: single-celled growth form
+
+#Groups: evolutionary order
+Chytridiomycota [Chytrids]: aquatic, flagellated spores; Batrachochytrium -> worldwide amphibian decline
+Mucoromycota: fast molds, zygospores (Rhizopus bread mold)
+Glomeromycota: phylum or subphylum of Mucoromycota ?, arbuscular mycorrhiza, see #Mycorrhiza
+Ascomycota + Basidiomycota: see #Ascomycota, #Basidiomycota
+
+#Ascomycota [Sac fungi]: spores in sac (ascus), largest phylum, yeasts + molds + morels + truffles + most lichens
+=Saccharomycetales: yeasts
+Saccharomyces cerevisiae [Baker's yeast]: sugar -> ethanol + CO2, bread, beer, wine, model organism, first eukaryote genome sequenced [1996]
+Candida albicans: normal flora (mouth, gut, vagina), opportunistic (thrush, vaginal yeast infection, blood infection in immunosuppressed), C. auris multi-resistant in hospitals
+=Eurotiales: green + blue molds
+Penicillium: blue cheese (P. roqueforti), white rind (P. camemberti), penicillin (Fleming [1928])
+Aspergillus: A. oryzae koji (soy sauce, miso, sake), A. niger citric acid, A. flavus aflatoxin, A. fumigatus lung infection (aspergillosis)
+=Onygenales
+Trichophyton: dermatophyte, eats keratin, tinea / ringworm, athlete's foot, nail fungus
+=Hypocreales
+Claviceps purpurea [Ergot]: black sclerotia on rye, ergotism = St. Anthony's fire (gangrene, hallucinations), lysergic acid -> LSD
+Ophiocordyceps unilateralis [Zombie-ant fungus]: infects ants, makes them climb + bite leaf before death, stalk grows from head
+Tolypocladium inflatum: white soil mold, ciclosporin (immunosuppressant, transplants)
+Fusarium: grain molds, mycotoxins, Panama disease of banana; F. venenatum -> mycoprotein (Quorn)
+=Pezizales: cup fungi
+Morchella [Morel]: honeycomb cap, spring, edible cooked
+Tuber [Truffle]: underground, mycorrhizal with oak + hazel, found by pigs + dogs (black Périgord, white Alba)
+=Other ascomycetes
+Pneumocystis jirovecii: pneumonia in AIDS patients
+Ophiostoma: Dutch elm disease, spread by bark beetles
+Hymenoscyphus fraxineus: ash dieback, Europe
+Erysiphales [Powdery mildew]: white coating on leaves (rose, grapevine, cucurbits)
+Botrytis cinerea [Gray mold]: soft fruit rot; noble rot -> sweet wines (Tokaji, Sauternes)
+
+#Basidiomycota [Club fungi]: spores on club (basidium), most mushrooms, rusts + smuts
+=Agaricales: gilled mushrooms
+Agaricus bisporus [Button mushroom]: most cultivated mushroom in Europe + North America (white, brown, portobello)
+Amanita: white gills + ring + volva
+- A. phalloides [Death cap]: amatoxin, most mushroom deaths, see toxins
+- A. muscaria [Fly agaric]: red cap with white spots, muscimol + ibotenic acid, psychoactive
+Armillaria [Honey fungus]: on wood, root rot, rhizomorphs, huge long-lived networks (A. ostoyae, Oregon ~9 km², one of largest organisms)
+Flammulina [Enoki]: dead wood, long stipe + small cap, edible, winter
+Pleurotus [Oyster mushroom]: dead wood, cultivated, traps nematodes
+Lentinula edodes [Shiitake]: cultivated on logs, East Asia
+Psilocybe: psilocybin, magic mushrooms
+Coprinus comatus [Shaggy ink cap]: gills dissolve into black ink
+=Boletales: pores
+Boletus edulis [Porcini / Cep]: prized edible, mycorrhizal
+Rubroboletus satanas [Satan's bolete]: red pores, toxic (bloody diarrhea)
+=Cantharellales
+Cantharellus [Chanterelle]: false gills (ridges), apricot smell, mycorrhizal
+=Polyporales: bracket fungi, wood decay
+Fomes fomentarius [Tinder fungus]: tinder since prehistory (Ötzi carried it)
+Ganoderma [Reishi]: lacquered bracket, traditional medicine
+=Pucciniales [Rusts]: plant pathogens, complex cycle with 2 hosts (wheat stem rust on wheat + barberry)
+=Ustilaginales [Smuts]: black spore masses (corn smut = huitlacoche, eaten in Mexico)
+=Malasseziales
+Malassezia: part of skin microbiota, lipophilic, metabolizes triglycerides
+- causes: dandruff (flaking scalp skin), seborrheic dermatitis (inflamed flaking skin), pityriasis / tinea versicolor (patchy skin rash)
+=Tremellales
+Cryptococcus neoformans: in pigeon droppings, cryptococcosis (pneumonia, meningitis with behavior change), AIDS patients
+Cryptococcus gattii: on trees, cryptococcosis (pneumonia)
+
+#Lichen: fungus (mostly ascomycete) + photobiont (green alga or cyanobacterium)
+Symbiosis: fungus gives shelter + water + minerals, partner gives sugar by photosynthesis
+Pioneer: bare rock, slow growth (mm/year), weathers rock -> soil
+Forms: crustose (crust), foliose (leaf-like), fruticose (shrubby)
+Air quality indicator: sensitive to SO2
+Cladonia rangiferina [Reindeer lichen]: winter food of reindeer
+
+#Mycorrhiza: fungus-root symbiosis, fungus gives water + phosphate + nitrogen, plant gives sugar
+Ectomycorrhiza: hyphal sheath around root tips, trees of temperate + boreal forests (boletes, Amanita, chanterelles, truffles)
+Arbuscular / Endomycorrhiza: hyphae inside root cells (arbuscules), ~70-80% of plants, crops + grasses (Glomeromycota)
+Ericoid mycorrhiza: heaths, acidic poor soils (Erica, blueberry)
+Mycorrhizal network ("wood wide web"): fungi connect roots of several plants, exchange of carbon + signals ?
+Mycoheterotroph: plant taking sugar from fungi, no chlorophyll (Monotropa, orchid seedlings)
+
+#Wood decay: digests moist wood, enters via bark wounds or excess moisture, heartwood attack -> tree hollow
+Brown rot: cellulose broken down by H2O2, lignin left, brown brittle cubical wood (Serpula lacrymans = dry rot in houses)
+White rot: cellulose + lignin broken down, pale spongy wood (tinder fungus, oyster mushroom)
+Soft rot: cellulose broken down by cellulase, slow, wet wood (ascomycetes)

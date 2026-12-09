@@ -1,0 +1,296 @@
+#Synapsida: mammal line, order basal -> derived
+Synapsida: one temporal opening behind eye, split from reptile line ~320 Ma, see vertebrates
+Edaphosauridae: extinct (Carboniferous-Permian), large herbivores, small head, tall back sail
+Sphenacodontidae: extinct (Permian), carnivores; Dimetrodon (large, tall back sail, no dinosaur), Sphenacodon (low back crest)
+=Therapsida: erect-ish limbs, differentiated teeth, Permian-Triassic
+Biarmosuchia: Permian, carnivores, light build
+Dinocephalia: Permian, large body, thick skull (head-butting)
+- herbivores, high shoulders: Moschops, Tapinocephalus, Ulemosaurus, Styracocephalus; Estemmenosuchus (multiple large horns)
+- carnivores, long tail, short limbs: Anteosaurus, Titanophoneus, Syodon
+Dicynodontia: Permian-Triassic, herbivores, horny beak, often only 2 tusks
+- Lystrosaurus: survived end-Permian extinction, most common land animal of early Triassic
+- others: Placerias + Kannemeyeria (large, Triassic), Diictodon (small, burrowing, only males tusked), Cistecephalus (small, burrowing)
+Gorgonopsia: Permian, top predators, long narrow skull, saber teeth; Inostrancevia + Rubidgea (large), Gorgonops, Lycaenops
+Cynodontia: Permian-Triassic, differentiated teeth, secondary palate, likely fur + warm-blooded
+- by lifestyle: Thrinaxodon (burrowing), Cynognathus (carnivore), Diademodon (omnivore), Massetognathus (herbivore), Procynosuchus (semiaquatic)
+=Mammaliaformes: Late Triassic-Jurassic, small, mostly nocturnal
+Morganucodonta: teeth replaced once, nocturnal insectivores (Morganucodon, Megazostrodon)
+Docodonta: small, varied lifestyles; Agilodocodon (squirrel-like, arboreal), Castorocauda (beaver-like, semiaquatic), Docofossor (mole-like, burrowing)
+Haramiyida: small, arboreal, long tail, gliding membranes, hang upside down (bat-like); Maiopatagium, Vilevolodon, Arboroharamiya, Shenshou
+
+#Mammalia
+Mammalia: hair, milk (mammary glands), 3 middle ear bones, dentary-only lower jaw, diaphragm, 4-chambered heart, enucleate red blood cells, endothermic, ~6.5k species
+Neck: 7 vertebrae (exceptions sloths 5-10, manatees 6), even in giraffe
+Teeth, jaw -> ear bones, horns + antlers, hooves: see animal-body
+=Early + extinct groups
+Multituberculata: extinct (Jurassic-Eocene), rodent-like, multi-cusped molars, longest-lasting mammal group (~120 My); Ptilodus (squirrel-like), Taeniolabis (large)
+Eutriconodonta: Repenomamus (badger-sized, dinosaur babies in stomach, Cretaceous China)
+Dryolestida + Vincelestes: extinct (Jurassic-Cretaceous), close to Theria, Vincelestes in South America
+=Monotremata: lay eggs, cloaca, no nipples (milk from skin patches), electroreception, low body temperature, Australia + New Guinea
+Steropodon: extinct (Cretaceous), platypus-like
+Ornithorhynchidae [Platypus]: semiaquatic, broad leathery bill (electroreceptors), flat tail, webbed feet, venomous spur on male hind legs, no stomach
+Tachyglossidae [Echidnas]: spines on back, long snout, long thin tongue for ants + termites, egg in pouch, Australia + New Guinea
+=Theria: live birth, nipples; Metatheria + Eutheria
+Juramaia + Eomaia: extinct (Jurassic ~160 Ma + Cretaceous), shrew-like, climbing, China, earliest eutherians ?
+
+#Metatheria
+Stagodontidae: extinct (Cretaceous), carnivorous, Didelphodon (North America)
+Sparassodonta: extinct (Paleocene-Pliocene), carnivores, South America; Borhyaena (hyena-like), Thylacosmilus (saber-toothed ≈ Smilodon, convergence)
+=Marsupialia: short pregnancy, tiny embryo crawls to teat, often in pouch (marsupium), 2 uteri + 2 vaginas, baby called joey, ~350 species
+Didelphimorphia [Opossums]: long naked prehensile tail, resistant to snake venom, play dead, nocturnal, America (Didelphis)
+Paucituberculata [Shrew opossums]: small, Andes
+Microbiotheria [Monito del monte]: Chile, closer to Australian marsupials
+Dasyuromorphia: carnivores + insectivores, Australia + New Guinea
+- Thylacinus [Tasmanian tiger]: extinct [1936], wolf-like, dark stripes on back, long stiff tail
+- Dasyuridae: quolls (white spots), Sarcophilus [Tasmanian devil] (black, strong bite, facial tumor disease), dunnarts, nocturnal
+- Myrmecobius [Numbat]: white stripes on back, long tail and snout, long thin tongue to feed on termites, diurnal
+Peramelemorphia: Australia + New Guinea
+- Peramelidae [Bandicoots]: short tail, long snout, digging
+- Macrotis [Bilby]: dig burrows, long ears and tail, long snout, nocturnal
+Notoryctemorphia [Marsupial moles]: blind, sand swimmers, Australian deserts
+Diprotodontia: herbivores, 2 large forward lower incisors, toes 2 + 3 fused (grooming comb), Australia + New Guinea
+- Phascolarctos [Koala]: arboreal, tail vestigial, round fluffy ears + large black nose, eats eucalyptus leaves only, sleeps ~20 h/day
+- Vombatidae [Wombats]: short tail, cube-shaped feces, rootless ever-growing teeth, backward pouch, dig burrows, nocturnal
+- Macropodidae [Kangaroos + wallabies]: long hind legs + tail, hopping, embryonic diapause; Osphranter [Red kangaroo], Macropus [Gray kangaroos]
+- Phalangeridae [Cuscuses + possums]: arboreal, long prehensile tail, nocturnal
+- Petaurus [Sugar glider]: gliding membrane (≈ flying squirrel)
+- Diprotodon: extinct (Pleistocene), largest marsupial ever (~2.7 t), wombat-like; Thylacoleo [Marsupial lion] (Pleistocene, shearing teeth)
+
+#Placentalia: long pregnancy with placenta, 4 superorders
+=Xenarthra: South America origin, extra joints between lumbar vertebrae, low metabolism, color vision lost (rods only)
+Cingulata [Armadillos]: dorsal bony armor, digging; Dasypus (nine-banded, always identical quadruplets, leprosy carrier)
+- Glyptodontidae: extinct (Miocene-Pleistocene), car-sized armored shell (Glyptodon), tail club (Doedicurus)
+Pilosa: anteaters + sloths
+- Vermilingua [Anteaters]: no teeth, long snout + long thin tongue for ants + termites, long tail (Myrmecophaga [Giant anteater], Tamandua)
+- Folivora [Sloths]: long curved claws, hang in trees, algae in fur, descend weekly to defecate, 5-10 neck vertebrae; Bradypus (3-toed), Choloepus (2-toed)
+- Megatherium: extinct (Pleistocene), elephant-sized ground sloth, South America
+=Afrotheria: African origin, grouped by DNA only
+Tubulidentata: Orycteropus [Aardvark], long ears + snout + tail, long tongue for ants + termites, peg teeth without enamel, burrows, nocturnal, Africa
+Afrosoricida: tenrecs (some spiny ≈ hedgehog, Madagascar), golden moles (blind, iridescent fur, southern Africa)
+Macroscelidea [Elephant shrews / sengis]: fast small insectivores, long flexible snout, long legs + tail, Africa
+Hyracoidea [Hyraxes]: small rodent-like herbivores, rubbery foot pads, close relatives of elephants (Paenungulata), Africa + Middle East
+Sirenia [Sea cows]: large aquatic herbivores (seagrass), tropics, slow, dense bones, closest living relatives of elephants
+- Trichechus [Manatees]: paddle-shaped tail, 6 neck vertebrae, Atlantic coasts + Amazon + West African rivers
+- Dugong: fluked tail, Indo-Pacific
+- Hydrodamalis [Steller's sea cow]: extinct [1768], ~8 m, Bering Sea
+Proboscidea [Elephants]: largest land animals, trunk (nose + upper lip), tusks = incisors, ears for cooling, 6 molar sets from back, 22-month pregnancy, matriarchal herds
+- early, no or short trunk: Moeritherium (pig-like, semiaquatic, Eocene), Phiomia (Oligocene, small trunk + tusks)
+- Deinotherium: extinct (Miocene-Pleistocene), downward-curved tusks on lower jaw, Africa + Eurasia
+- Gomphotherium: extinct (Miocene), two pairs of tusks (upper + lower); Amebelodontidae with shovel-like lower tusks (Platybelodon)
+- Mammut [Mastodon]: extinct (Pleistocene), cone-cusped teeth for browsing, forests, North America
+- Stegodon: extinct (Pleistocene), long straight tusks close together, Asia + Africa; Anancus (long straight tusks)
+- Mammuthus [Mammoth]: extinct, woolly mammoth (thick fur, small ears, curved tusks, mammoth steppe), last on Wrangel Island ~4 ka
+- Elephas [Asian elephant]: smaller ears, two-domed head, one "finger" on trunk tip, females mostly tuskless, South + SE Asia
+- Loxodonta [African elephants]: large ears, two "fingers" on trunk tip; savanna + forest species, Africa
+
+#Euarchontoglires
+Euarchontoglires: rodents, rabbits, treeshrews, colugos, primates, grouped by DNA
+=Glires: rodents + lagomorphs, ever-growing incisors
+Lagomorpha: herbivores, all teeth grow continuously, 4 upper incisors (small 2nd pair behind 1st) + 2 lower, eat own soft feces (cecotropes)
+- Ochotonidae [Pikas]: small, no tail, round ears, mountains, hay piles
+- Leporidae: long ears (cooling), long hind legs; Oryctolagus [Rabbit] (burrows, young naked + blind) <> Lepus [Hares] (no burrows, young furred + open eyes)
+Rodentia: 2 upper + 2 lower ever-growing incisors (enamel only in front -> chisel), gap (diastema), ~2.5k species (~40% of mammals)
+- Sciuromorpha: squirrels + dormice
+-- Sciuridae [Squirrels]: Sciurus (tree squirrel, ear tufts in winter), Pteromys (flying squirrels), Marmota [Marmots] (hibernation), Cynomys [Prairie dogs] (alarm calls)
+-- others: Gliridae [Dormice] (nocturnal, long hibernation), Aplodontia [Mountain beaver] (primitive, North America)
+- Castorimorpha: beavers + gophers
+-- Castoridae: Castor [Beaver] (semiaquatic, flat scaly tail, dams + lodges, Europe + North America), Castoroides (extinct, Pleistocene, bear-sized)
+-- burrowers: Geomyidae [Gophers] (cheek pouches), Heteromyidae [Kangaroo rats + pocket mice] (never drink, hear snakes + owls, America)
+- Anomaluromorpha: Pedetes [Springhare] (kangaroo-like hopping, burrows, large eyes, nocturnal, Africa)
+- Hystricomorpha: guinea pig relatives, mostly South America (rafted from Africa)
+-- Hystricidae [Old World porcupines]: large, long quills, short tail, Africa + South Asia + Italy
+-- Erethizontidae [New World porcupines]: barbed quills, arboreal; Coendou (prehensile tail), Erethizon (short tail, North America)
+-- Caviidae: Hydrochoerus [Capybara] (largest rodent, semiaquatic, social), Cavia [Guinea pig] (domesticated in Andes for meat), Dolichotis [Mara] (hare-like)
+-- smaller families: Chinchillidae (dense fur, Andes), Dasyproctidae [Agoutis], Cuniculidae [Pacas] (spotted), Octodontidae [Degus]
+-- Bathyergidae [Mole rats]: Heterocephalus [Naked mole-rat] (eusocial with queen, cancer + hypoxia resistant, acid-insensitive skin, ~30+ years, East Africa)
+- Myomorpha: mice + rats, largest group
+-- Dipodidae [Jerboas]: long hind legs, hopping, tail with tuft at end, deserts; Zapodinae [Jumping mice]
+-- Cricetidae: Cricetus [Hamster] (cheek pouches), Ondatra [Muskrat], Lemmus [Lemming] (population cycles, no mass suicide), Arvicola [Water voles]
+-- Muridae: Mus [House mouse] (lab model), Rattus [Rats] (black rat spread plague; brown rat), Gerbillus [Gerbils], Acomys [Spiny mice] (shed skin, regenerate)
+=Euarchonta
+Scandentia [Treeshrews]: squirrel-like, SE Asia, close to primates
+Dermoptera [Colugos]: nocturnal herbivores, gliding membrane from neck to tail, SE Asia
+Primates: grasping hands + feet, nails, forward-facing eyes (binocular vision), reduced snout, large brain, few young with long care, see #Primates
+
+#Primates
+Plesiadapiformes: extinct (Paleocene-Eocene), basal primate relatives; Purgatorius (squirrel-like, small, insectivorous), Plesiadapis (rodent-like teeth)
+=Strepsirrhini: wet nose, toothcomb (lower front teeth), grooming claw
+Lemuriformes: Madagascar lemurs, arboreal
+- Lemuridae: long bushy tail, herbivore (Lemur catta with ringed tail, females dominant)
+- Indriidae: long limbs, vertical clingers + leapers; Indri (black-and-white, short tail, loud songs), Propithecus [Sifaka] (sideways hopping), Avahi [Woolly lemurs]
+- Daubentonia [Aye-aye]: thin long middle finger (taps wood, picks grubs), ever-growing incisors, bat-like ears, nocturnal
+- Cheirogaleidae [Mouse lemurs]: smallest primates (~30 g), long tail, large eyes, nocturnal
+- Lepilemuridae [Sportive lemurs]: long tail, large eyes, nocturnal
+- Megaladapidae [Koala lemurs] + Palaeopropithecidae [Sloth lemurs]: extinct (Holocene, after human arrival), large
+Lorisiformes: nocturnal, mainland
+- Galagidae [Galagos / bushbabies]: long bushy tail, bat-like ears, leapers, Africa
+- Lorisidae [Lorises + pottos]: no tail, slow, slow lorises with venomous bite, Africa + South + SE Asia
+=Haplorhini: dry nose, no toothcomb
+Tarsiiformes [Tarsiers]: small insectivores, huge eyes (each ≈ brain size), long tail, long legs to jump, nocturnal, SE Asia
+Platyrrhini [New World monkeys]: flat nose with sideward nostrils, 3 premolars, some with prehensile tail, Latin America
+- Callitrichidae: small, claws, twins; Saguinus [Tamarins], Leontopithecus [Lion tamarins] (golden mane), marmosets
+- Cebidae: Cebus [Capuchins] (tool use, stone nut cracking), Saimiri [Squirrel monkeys]
+- Aotus [Night monkeys]: only nocturnal monkey
+- Pitheciidae: Pithecia [Sakis], Cacajao [Uakari] (bald red face)
+- Atelidae: long limbs + long prehensile tail; Ateles [Spider monkey], Lagothrix [Woolly monkey], Alouatta [Howler monkeys] (loudest land animal calls)
+Catarrhini: narrow nose with downward nostrils, 2 premolars, trichromatic vision, Africa + Asia
+- Cercopithecidae [Old World monkeys]: tail never prehensile, sitting pads (ischial callosities)
+-- Cercopithecinae: cheek pouches, omnivores; Papio [Baboons] (ground troops), Mandrillus [Mandrill] (colorful face), Macaca [Macaques] (widest range, snow monkeys in Japan)
+-- Colobinae: leaf eaters, chambered stomach, arboreal; Colobus (black + white, Africa), Nasalis [Proboscis monkey] (large nose, Borneo), Semnopithecus [Langurs] (India)
+- Hylobatidae [Gibbons]: long arms, no tail, brachiation, duet songs, monogamous, SE Asia; Symphalangus [Siamang] (throat sac), Hoolock (white brows)
+- Hominidae [Great apes]: large, no tail, long arms, large brain, tool use
+-- Pongo [Orangutan]: orange, mostly solitary, arboreal, fruit, Borneo + Sumatra
+-- Gorilla: largest primate, eats leaves, silverback leads group, Africa
+-- Pan: chimpanzee (tools, hunts, wars) + bonobo (peaceful, female-led), closest living relatives of humans (~98.8% DNA), Africa
+-- Homo: see evolution
+
+#Laurasiatheria
+Laurasiatheria: northern (Laurasian) origin, grouped by DNA; insectivores, bats, carnivores, ungulates, whales
+Eulipotyphla: small insectivores, poor vision
+- Solenodontidae [Solenodons]: elongated snout, long scaly tail, venomous saliva, Cuba + Hispaniola
+- Erinaceidae [Hedgehogs]: sharp spines, roll into ball, resistant to snake venom, hibernate, nocturnal; Deinogalerix (extinct, Miocene, giant island form, Gargano)
+- Soricidae [Shrews]: mouse-like, very high metabolism, some venomous saliva, Etruscan shrew among lightest mammals (~2 g)
+- Talpidae [Moles]: subterranean, spade-like forelimbs, tiny eyes; Talpa (Europe), Condylura [Star-nosed mole] (22 touch rays, fastest forager)
+Chiroptera [Bats]: wing membrane between long fingers, only flying mammals, nocturnal, ~1.4k species (~20% of mammals), virus reservoirs (rabies, Nipah), see virus
+- Pteropodidae [Fruit bats / flying foxes]: large eyes, mostly no echolocation, pollinators + seed dispersers, Old World tropics
+- microbats: echolocation for insects; Desmodus [Vampire bat] (blood, anticoagulant saliva, shares food), Craseonycteris [Bumblebee bat] (~2 g)
+Pholidota [Pangolins]: keratin scales, roll into ball, no teeth, long tongue for ants, digging claws, nocturnal, most trafficked mammal, Africa + South + SE Asia
+Carnivora: carnassial teeth (shearing), forward-facing eyes, see #Carnivora
+Perissodactyla + Artiodactyla [Ungulates]: hoofed, see #Ungulates
+=Extinct early placentals: Paleocene-Eocene, placement uncertain
+Pantodonta: large, herbivorous, long tail; Barylambda (largest, bear-like, thick tail), Bemalambda (pig-like), Pantolambda (cat-like), Coryphodon (semiaquatic)
+Periptychidae: extinct (Paleocene), North America, early hoofed "condylarths" (Periptychus, Ectoconus)
+=South American native ungulates: extinct, Litopterna + Notoungulata related to Perissodactyla (collagen protein evidence [2015])
+Litopterna: Thoatherium (one toe ≈ horse, convergence), Diadiaphorus (3 toes), Macrauchenia (camel-like, 3 toes, short trunk ?, Pleistocene)
+Notoungulata: ever-growing high-crowned teeth; Toxodon (Pliocene-Pleistocene, hippo-like, large), Hegetotheriidae (rabbit-like), Mesotheriidae (rodent-like, burrowing)
+Astrapotheria: large, short trunk, tusks, semiaquatic ? (Astrapotherium, Oligocene-Miocene)
+Pyrotheria: extinct (Eocene-Oligocene), elephant-like, small trunk, two tusk pairs, 5 toes (Pyrotherium large)
+Xenungulata: Paleocene, large, tapir-like (Carodnia)
+
+#Carnivora
+Amphicyonidae [Bear-dogs]: extinct (Eocene-Miocene), dog-bear mix (Amphicyon, Daphoenus, Magericyon)
+=Caniformia: dog-like, non-retractile claws
+Canidae [Dogs]: long snout, pointed ears, bushy tail, long-distance runners, pack hunters
+- Canis: Canis lupus [Wolf] (dog domesticated >15 ka), coyote, golden jackal; Lupulella [Jackals] (black-backed, side-striped, Africa)
+- Cuon [Dhole]: red, packs, Asia
+- Lycaon [African wild dog]: patchy coat, 4 toes, cooperative hunting, Africa
+- Chrysocyon [Maned wolf]: very long legs, eats fruit, South America
+- Nyctereutes [Raccoon dog]: winter dormancy, invasive in Europe
+- Vulpes [Foxes]: red fox (widest range), fennec (huge ears, Sahara), Arctic fox (white in winter); Otocyon [Bat-eared fox] (insectivore, most teeth)
+Ursidae [Bears]: large, long snout, rounded ears, short tail, plantigrade, omnivores, winter dormancy
+- Ailuropoda [Giant panda]: eats bamboo, pseudo-thumb (wrist bone), China
+- Tremarctos [Spectacled bear]: South America; Arctodus + Arctotherium [Short-faced bears] (extinct, Pleistocene, huge)
+- Asian bears: Melursus [Sloth bear] (sucks termites, India), Helarctos [Sun bear] (smallest, long tongue, SE Asia)
+- Ursus: brown bear, American black bear, polar bear (largest land carnivore); Ursavus (extinct, Miocene, small early bear)
+Pinnipedia: marine with flippers, haul out on land to breed
+- Phocidae [Earless seals]: no ear flaps, hind flippers can't turn forward (crawl on belly); elephant seal (deepest diving seal, nose), leopard seal
+- Otariidae [Eared seals]: ear flaps, walk on all four flippers; sea lions + fur seals
+- Odobenus [Walrus]: large, long tusks (canines), whiskers for clams, Arctic Ocean
+Musteloidea: long tail, scent glands
+- Ailuridae [Red panda]: bamboo eater, orange with white ears + muzzle + brows + cheeks, ringed tail, Himalayas
+- Mephitidae [Skunks]: black-and-white, bushy tail, spray from anal glands to deter predators; Mydaus [Stink badgers] (short tail, SE Asia)
+- Mustelidae: long thin body, short legs, ~60 species
+-- badgers (short tail, burrows, nocturnal): Meles (Europe, striped head, setts), Mellivora [Honey badger] (white back, loose tough skin, fearless, Africa + South Asia)
+-- otters (webbed feet, dense fur): Lutra (Eurasia), Enhydra [Sea otter] (densest fur, stone tools, North Pacific), Pteronura [Giant otter] (Amazon)
+-- Gulo [Wolverine]: short tail, solitary scavenger, strong, dense fur, arctic + boreal
+-- Martes [Martens]: arboreal, long bushy tail, nocturnal
+-- Mustela [Weasels + stoats + ferret]: small, brown above + white below, stoat white in winter (ermine); Neogale [Mink] (American mink invasive in Europe)
+- Procyonidae: America; Procyon [Raccoon] (ringed tail, eye mask, urban), Nasua [Coati] (long snout, day active), Potos [Kinkajou] (prehensile tail, nocturnal)
+=Feliformia: cat-like, short snout, mostly retractile claws
+Nandiniidae: Nandinia [African palm civet], most basal feliform
+Felidae [Cats]: short rounded head, retractable claws, ambush predators, obligate carnivores, can't taste sweet
+- Panthera [Big cats]: most can roar
+-- Panthera leo [Lion]: males have mane, tail with tuft at end, social (prides), Africa + India
+-- Panthera tigris [Tiger]: largest cat, orange with black stripes, solitary, Asia
+-- Panthera onca [Jaguar]: rosettes with central spots, strongest bite, solitary, Latin America
+-- Panthera pardus [Leopard]: black spots in rosettes, carries prey into trees, solitary, Africa + Asia
+-- Panthera uncia [Snow leopard]: rosettes, long thick tail, solitary, Himalayas
+- Neofelis [Clouded leopard]: long canines, SE Asia
+- Acinonyx [Cheetah]: fastest land animal (~100 km/h), small round head, solid black spots, non-retractile claws, Africa + Iran
+- Puma [Cougar]: largest purring cat, solitary, America
+- Lynx: tufted pointed ears, short tail, northern forests
+- Caracal + Leptailurus [Serval]: long legs, big ears (caracal tufted), Africa
+- small cats: Leopardus [Ocelot] (Latin America), Herpailurus [Jaguarundi] (America), Pardofelis [Marbled cat] (SE Asia)
+- Felis: Felis catus [Domestic cat] (from African wildcat, ~10 ka), European wildcat, sand cat
+- Smilodon [Saber-toothed cat]: extinct (Pleistocene), long upper canines, America
+Prionodontidae [Linsangs]: large spots and banded very long tail, SE Asia
+Viverridae [Civets + genets]: long body, musk glands, Africa + Asia; Asian palm civet (coffee beans -> kopi luwak)
+Hyaenidae: front legs longer, bone-crushing teeth
+- Crocuta [Spotted hyena]: hunter, female-dominated clans, Africa
+- Hyaena [Striped hyena]: scavenger, Africa + Asia
+- Proteles [Aardwolf]: eats termites, weak teeth
+Herpestidae [Mongooses]: resistant to snake venom, long tail; Herpestes, Suricata [Meerkat] (sentinels, southern Africa), Mungos [Banded mongoose] (social)
+Eupleridae: Madagascar carnivores; Cryptoprocta [Fossa] (cat-like, hunts lemurs)
+
+#Ungulates
+=Perissodactyla: odd-toed, weight on middle toe (1 or 3 toes), hindgut fermenters (cecum)
+Brontotheriidae: extinct (Eocene), rhino-like, Y-shaped nose horn (Megacerops, North America)
+Chalicotheriidae: extinct (Eocene-Pleistocene), claws instead of hooves, knuckle-walking; Chalicotherium (long forelimbs, gorilla-like), Moropus (horse-like)
+Tapiridae [Tapirs]: short trunk, 4-toed front + 3-toed back feet, striped young, Latin America + SE Asia; Helaletes (extinct, North America)
+Equidae [Horses]: 1-toed feet with hoof, long face, tufted tail, grazers; Hippidion extinct (Pleistocene) South American branch
+- line: Eohippus (Eocene, 4 front toes) -> Mesohippus (Oligocene, 3 toes) -> Merychippus (Miocene, grazer) -> Dinohippus (Pliocene, 1 toe) -> Equus; Hipparion = 3-toed side branch
+- Equus: horse (domesticated ~4.2 ka, steppe), Przewalski's horse, donkey (from African wild ass), zebras (stripes deter biting flies)
+Rhinocerotoidea: rhinos + extinct mostly hornless relatives
+- Amynodontidae + Hyracodontidae: extinct (Eocene-Oligocene), hornless; Metamynodon (hippo-like, semiaquatic), Hyracodon (running)
+- Paraceratheriidae: extinct (Eocene-Oligocene), hornless; Paraceratherium / Indricotherium (largest land mammal ever, ~5 m shoulder, ~15-20 t, Asia)
+- Rhinocerotidae [Rhinos]: keratin nose horns, thick skin, large, 3-toed feet
+-- Elasmotherium: extinct (Pliocene-Pleistocene), one huge forehead horn, Eurasian steppe
+-- Coelodonta [Woolly rhino]: extinct (Pleistocene), two horns, thick hair, cave paintings; Stephanorhinus (extinct, Pleistocene, two horns)
+-- Ceratotherium [White rhino]: largest, square lip (grazer), two horns, Africa
+-- Diceros [Black rhino]: hooked lip (browser), two horns, Africa
+-- Rhinoceros: one horn, skin folds + bumps, India + Nepal (Indian), Java (Javan)
+-- Dicerorhinus [Sumatran rhino]: two horns, hairy, smallest
+=Artiodactyla: even-toed, weight between 3rd + 4th toes, double-pulley ankle bone, incl. whales
+Andrewsarchus: extinct (Eocene), large skull, carnivorous ?, Mongolia
+Entelodontidae [Hell pigs]: extinct (Eocene-Miocene), boar-like, omnivorous, big skull with bony flanges (Archaeotherium, Daeodon large)
+Tylopoda: long neck and legs, padded feet (not hooves), split upper lip, oval red blood cells, origin North America (Eocene)
+- Camelus: dromedary (1 hump) + Bactrian (2 humps), humps = fat, tolerate dehydration, arid regions, Old World
+- Lama + Vicugna: narrow pointed ears, South America; llama + alpaca (domesticated), guanaco + vicuña (wild)
+Suina: pigs + peccaries, snout disk, omnivores
+- Suidae [Pigs]: 4 toes; Sus scrofa [Wild boar] -> pig, Phacochoerus [Warthog] (facial warts, tusks), Babyrousa [Babirusa] (upper tusks grow through snout)
+- Tayassuidae [Peccaries]: America, scent gland on back
+Ruminantia: 4-chambered stomach (rumen -> reticulum -> omasum -> abomasum), chew cud, no upper incisors (dental pad)
+- Tragulidae [Mouse deer]: small, no horns, tusks, simpler stomach, Africa + Asia
+- Antilocapridae [Pronghorn]: forked horn sheath shed yearly, fastest North American runner
+- Giraffidae: ossicones; Giraffa [Giraffe] (tallest ~5.5 m, 7 neck vertebrae), Okapia [Okapi] (forest, striped legs, Congo [1901]); Sivatherium (extinct, moose-like)
+- Moschidae [Musk deer]: saber-like upper canines, no antlers, musk gland, Asia
+- Cervidae [Deer]: antlers on males (shed yearly), ~50 species
+-- Alces [Moose]: largest deer, palmate antlers, northern forests
+-- Rangifer [Reindeer / caribou]: both sexes with antlers, longest land migrations, domesticated in Eurasia
+-- Old World deer: Cervus [Red deer, wapiti], Dama [Fallow deer] (palmate antlers, spotted), Axis [Chital] (spotted, India), Rucervus [Barasingha]
+-- New World deer: Odocoileus [White-tailed + mule deer], Blastocerus [Marsh deer], Mazama [Brockets], Pudu (smallest deer, Andes)
+-- Muntiacus [Muntjacs] + Elaphodus [Tufted deer]: small, tusk-like canines, short antlers, Asia
+-- extinct: Megaloceros [Irish elk] (Pleistocene, antlers ~3.6 m span), Eucladoceros (Pliocene-Pleistocene, many-branched antlers)
+- Bovidae: permanent horns (bone core + keratin sheath), often both sexes, ~140 species
+-- Aepyceros [Impala]: leaps, Africa
+-- Alcelaphini: Alcelaphus [Hartebeest], Connochaetes [Wildebeest] (great Serengeti migration), Beatragus [Hirola]
+-- gazelles: Gazella, Antidorcas [Springbok] (pronking), Litocranius [Gerenuk] (browses on hind legs), Saiga (bulbous nose, steppes), Madoqua [Dik-dik] (tiny)
+-- reedbucks + duikers: Redunca [Reedbuck] (wetlands), Cephalophus [Duikers] (forest, small)
+-- Hippotragus [Sable + roan antelope], Oryx, Addax: long horns, tufted tails, oryx + addax in deserts
+-- Caprinae: rectangular pupils, mountains; Ovis [Sheep], Capra [Goats + ibex], Rupicapra [Chamois], Ovibos [Muskox] (Arctic, defensive circle)
+-- Bovinae: Bos [Cattle + yak] (aurochs extinct [1627]), Syncerus [African buffalo], Tragelaphus [Kudu], Taurotragus [Eland] (largest antelope), Pseudoryx [Saola] ([1992])
+Whippomorpha: hippos + whales, skin without fur
+- Hippopotamidae: semiaquatic, 4 toes, huge tusks, red skin secretion (sunscreen), spread feces with tail; Hippopotamus (Africa), Choeropsis [Pygmy hippo] (West Africa)
+- Cetacea [Whales]: see #Cetacea
+
+#Cetacea
+Cetacea: fully aquatic, flippers, tail flukes (horizontal), blowhole, blubber, no hind limbs, closest living relatives = hippos
+=Evolution: Eocene, land -> sea, India + Pakistan
+Raoellidae: Indohyus (small, deer-like, semiaquatic, thick bones)
+Pakicetidae: terrestrial, ear bone of whales; Pakicetus (wolf-like), Ichthyolestes (fox-like)
+Ambulocetidae: Ambulocetus [Walking whale], crocodile-like, semiaquatic, long snout
+Basilosauridae: fully aquatic, tiny hind legs; Basilosaurus (serpent-like, ~18 m), Dorudon (dolphin-like), Chrysocetus, Cynthiacetus, Zygorhiza
+=Odontoceti [Toothed whales]: one blowhole, echolocation (melon), simple peg teeth, social
+Physeteridae [Sperm whale]: largest toothed predator, block-shaped head (spermaceti), narrow lower jaw, largest brain, dives >2 km for squid, ambergris
+Ziphiidae [Beaked whales]: deepest + longest dives (~3 km, >2 h)
+River dolphins: long snout, poor eyes, not one clade; Platanistidae (Ganges + Indus), Iniidae (pink, Amazon), Lipotes [Baiji] (Yangtze, functionally extinct [2006])
+Monodontidae: Arctic Ocean; Monodon [Narwhal] (males with spiral tusk = upper left canine), Delphinapterus [Beluga] (white, flexible neck, chirping calls)
+Phocoenidae [Porpoises]: small, spade-shaped teeth; vaquita (critically endangered, Gulf of California)
+Delphinidae [Dolphins]: ~40 species
+- Orcinus [Orca]: largest dolphin, black-and-white, apex predator, family pods with local hunting cultures
+- Tursiops [Bottlenose dolphin]: signature whistles (names), tool use (sponges)
+- others: Delphinus [Common dolphin] (dark back + light belly), Orcaella [Irrawaddy dolphin] (blunt head, rivers + coasts)
+=Mysticeti [Baleen whales]: baleen plates (keratin) filter krill + fish, two blowholes, largest animals
+Balaenidae [Right whales + bowhead]: arched upper jaw with long baleen, fused neck vertebrae, slow; bowhead lives ~200 years (longest-lived mammal)
+Balaenopteridae [Rorquals]: throat pleats, lunge feeding; Balaenoptera musculus [Blue whale] (largest animal ever, ~30 m, ~150 t), Megaptera [Humpback] (songs, bubble nets)
+Eschrichtiidae [Gray whale]: bottom feeder, dorsal bumps instead of fin, ~20k km yearly migration, North Pacific

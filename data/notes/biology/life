@@ -1,0 +1,493 @@
+Incertae sedis: uncertain placement
+Taxonomy: naming of organisms
+
+=Taxonomic rank
+Domain
+Kingdom
+Phylum/Division
+Class
+Order
+Family: -idae
+- Superfamily: -oidea
+- Subfamily: -inae
+Genus
+Species
+
+=Domains and kingdoms
+Archaea
+Bacteria
+Eukaryota
+- Protozoa: single-celled
+- Plantae
+- Fungi
+- Animalia
+
+=Protozoa phylums and classes
+Amoebozoa
+Metamonada
+
+=Fungi divisions
+Mucoromycota: molds
+Ascomycota: sac fungi
+Basidiomycota
+- Agaricomycetes: mushrooms
+
+=Plantae divisions and classes
+Rhodophyta: red algae
+Chlorophyta: green algae
+Charophyta
+Marchantiophyta: liverworts, non-vascular
+Anthocerotophyta: hornworts, non-vascular
+Bryophyta: mosses, non-vascular
+Pteridophyta: vascular
+- Lycopodiopsida: clubmosses
+- Polypodiopsida: ferns
+Cycadophyta
+Ginkgophyta
+Pinophyta: conifers
+Gnetophyta
+Magnoliophyta: 300k species
+
+=Magnoliophyta classes
+--magnoliids
+Magnoliales: large flowers with numerous petals
+Laurales
+Canellales
+Piperales: oval leaves, small flowers without petals in spikes
+--monocots:
+Poales: 20k species, long narrow leaves with parallel veins, underground rhizomes, no petals, grain fruit
+Zingiberales: tropical climate, long leaves, underground rhizomes, large flowers with colorful petal-like stamens
+Arecales: tropical climate, unbranched trunk, large palmate or pinnate leaves, small flowers in large clusters, drupe fruit
+Liliales: linear leaves with parallel veins, underground rhizomes, large flowers with 6 tepals
+Alismatales: aquatic, underground rhizomes, small flowers in spadix surrounded by spathe
+Asparagales: 40k species, includes orchids
+Commelinales
+Pandanales
+--eudicots
+Buxales
+Proteales
+Ranunculales
+Trochodendrales
+Dilleniales
+Gunnerales
+--superrosids
+Saxifragales
+Vitales
+Fabales: 20k species
+Rosales
+Fagales: wind pollinated
+Cucurbitales
+Malpighiales
+--malvids
+Brassicales: lobed leaves, flowers with 4 petals
+Malvales
+Sapindales
+Myrtales: fleshy fruits, radially symmetrical flowers with numerous stamens
+--superasterids
+Asterales: 30k species, composite flower head, inferior ovary
+Lamiales: 20k species, zygomorphic flowers with 5 petals
+Apiales: umbel inflorescence, small flowers with 5 petals, often deeply lobed leaves
+Gentianales: flowers with 5 fused petals
+Solanales: flowers with 5 fused petals
+Ericales: flowers with 5 petals
+
+#Animalia phylums and classes
+Porifera: sponges, aquatic, adults are sessile
+Cnidaria: aquatic, gelatinous body
+--Myxozoa: small parasites
+--Anthozoa: corals, marine, adults are sessile, colonial, predatory
+- Octocorallia: 8-fold symmetry, soft
+- Hexacorallia: 6-fold symmetry, hard
+- Ceriantharia
+--Medusozoa: medusa stage (umbrella-shaped body with stinging tentacles)
+- Hydrozoa: small predators
+- Polypodiozoa: fish egg parasites
+- Scyphozoa: jellyfish
+- Cubozoa: box jellyfish
+- Staurozoa: stalked jellyfish, attached to substrate
+=Deuterostomia
+Echinodermata
+- Asteroidea: starfish
+- Ophiuroidea: brittle star
+- Echinoidea: sea urchin
+- Crinoidea: sea lily
+- Holothuroidea: sea cucumber
+Hemichordata
+Chordata: 100k species
+=Lophotrochozoa: ciliated tentacles around mouth
+Platyhelminthes: flat worms
+- Turbellaria
+- Trematoda: flukes, internal parasites
+- Cestoda: tapeworms, digestive tract parasites
+Annelida: segmented worms, paired lateral outgrowths (parapodium) with chitinous bristle (chaeta)
+Brachiopoda: bivalve molluscs
+Mollusca: 100k species
+- Cephalopoda: marine, squirt ink
+- Gastropoda: snails (shell) and slugs (no shell), asymmetric
+- Bivalvia: aquatic, pair of shells
+=Ecdysozoa
+Nematoda
+Priapulida: penis worms
+Onychophora: velvet worms, segmented, conical feet, pair of antennae
+Tardigrada
+Arthropoda: 1M species, exoskeleton (chitin)
+
+#Arthropoda
+Trilobita
+Chelicerata
+- Arachnida: eight legs, chelicerae, pedipalps, body = cephalothorax + abdomen
+- Pycnogonida: sea spiders, eight legs
+- Eurypterida: sea scorpions, predators
+- Xiphosura: horseshoe crabs, ten legs, semicircular cephalothorax, abdomen with long mobile spine
+Insecta: six legs, most have 4 wings, metamorphosis, body = head + thorax + abdomen, usually 2 compound eyes and 3 ocelli
+- Zygentoma: silverfish, 3 long caudal filaments (2 cerci + epiproct), no ocelli
+- Archaeognatha: 3 caudal filaments - medial is longer
+- Ephemeroptera: mayflies, aquatic larvae, 2 cerci and optional epiproct
+- Odonata: dragonflies, aquatic larvae, insectivorous, 2 pairs of wings
+- Dermaptera: earwigs, pincer-like cerci
+- Zoraptera: angel insects, small, short cerci, beaded antennae
+- Plecoptera: stoneflies, long antennae and cerci, nymphs aquatic and sensitive to pollution
+- Orthoptera
+- Phasmatodea: stick insects
+- Mantodea: mantises, ambush predators, grasping forelegs, sexual cannibalism
+- Blattodea: cockroaches, termites
+- Paraneoptera: no cerci
+- Endopterygota: complete metamorphosis
+Myriapoda
+- Chilopoda: centipedes, one pair of legs per segment, nocturnal predators, many legs, poisonous
+- Diplopoda: millipedes, two pairs of legs per segment, herbivores, many legs
+Crustacea
+- Malacostraca
+
+#Orthoptera: elongated hindlegs for jumping
+Ensifera: nocturnal, chirping, long antennae
+- Tettigoniidae: katydids, green, long wings
+- Gryllidae: crickets, brown
+Caelifera: diurnal, short antennae
+- Acrididae: grasshoppers, green, long wings
+- Tetrigidae: groundhoppers, brown, long pronotum, short wings
+
+Malacostraca: 20 segments
+- Decapoda: crabs, scavengers or predators
+- Euphausiacea: krill, small marine, daily vertical migration
+--
+- Isopoda
+- Branchiopoda: small, freshwater, oval body, long flexible abdomen with forked tail
+- Cirripedia: barnacles, covered with hard plates
+
+#Isopoda
+Oniscidea: woodlice / pillbugs, terrestrial, 7 pairs of legs
+Cirolanidae
+- Bathynomus: large (up to 50cm), deep sea, similar to pillbug, scavenger
+
+#Decapoda
+- cephalothorax/pereon: 2 pairs of antennae, 3 pairs of mouthparts (maxillipeds), 5 pairs of legs (pereiopods)
+- abdomen/pleon: 5 pairs of swimmerets (pleopods), tail fan (telson)
+Pleocyemata
+- Cancroidea: crabs, very short antennae and abdomen, 1st pair of legs with large pincers, walk sideways
+- Astacidea: lobsters, long antennae, 3 pairs of legs with pincers (1st pair is large)
+- Caridea: shrimps, long antennae, curved body, 2 pairs of legs with pincers
+Dendrobranchiata: prawns, long antennae, straight body, 3 pairs of legs with pincers
+
+#Brachiopoda
+Diplostraca: water fleas
+Notostraca: tadpole shrimps
+
+#Odonata
+Anisoptera: dragonflies, hold wings apart, transparent wings, large eyes
+Zygoptera: damselflies, fold wings
+- Calopterygidae: blue/green metallic-coloured
+
+#Arachnida
+Opiliones: harvesters, long legs, no venom or silk glands
+Scorpiones: grasping pincers, tail stinger with venom
+Pseudoscorpiones: pincer-like pedipalps
+Araneae: spiders, most have 8 eyes
+- Mygalomorphae: trapdoor spiders, tarantulas, large chelicerae, longer lifespan
+- Araneomorphae
+Solifugae
+Acariformes: mites
+Parasitiformes: ticks
+
+#Araneomorphae
+Pholcidae: cellar spiders, long thin legs, nonsticky web
+--
+Agelenidae: fast runners, nonsticky web
+- Eratigena: Europe, large, in houses
+- Agelena: Europe
+- Agelenopsis: North America, 2 dark bands
+Salticidae: jumping spiders, short legs, 2 large frontal eyes
+Oxyopidae: lynx spiders, spines on legs, ambush hunters
+Thomisidae: crab spiders, robust front legs, ambush hunters
+
+#Araneomorphae
+Araneidae: orb-weavers, flat webs
+Gnaphosidae: ground spiders, hunt at night, no webs
+Linyphiidae: sheet weavers, small, webs
+Lycosidae: wolf spiders, hunt, no webs
+Salticidae: jumping spiders, large central pair of eyes
+Sparassidae: huntsman spiders, big, hairy, no webs
+Theridiidae: tangle-web spiders
+Thomisidae: crab spiders, ambush predators, two front legs larger, no webs
+Zodariidae: ant spiders, mimic and hunt ants
+
+#Paraneoptera
+=Psocodea: lice
+=Hemiptera: true bugs
+Sternorrhyncha: aphids, whiteflies
+- Aphididae: suck sap from leaves, small soft body, pair of cornicles to excrete sugar-rich honeydew
+Auchenorrhyncha: cicadas
+Coleorrhyncha: moss bugs
+Heteroptera
+=Thysanoptera: thrips
+
+#Heteroptera
+Cimicidae: bedbugs, parasitic, feed on blood
+Reduviidae: assassin bugs, ambush predators, curved proboscis
+Pentatomidae: shield bugs, mostly herbivore, triangular scutellum, pungent defensive spray
+Scutelleridae: jewel bugs, pungent defensive spray
+Gerridae: water striders, walk on water, mostly freshwater, hydrophobic hair
+
+#Endopterygota
+Panorpida
+- Diptera: flies, single pair of wings
+- Mecoptera: scorpionflies
+- Siphonaptera: fleas
+- Trichoptera: caddisflies
+- Lepidoptera: butterflies
+Hymenoptera
+- Symphyta: sawflies
+- Apocrita: wasps, bees, ants
+Neuropterida
+- Raphidioptera: snakeflies, prolongated mobile head
+- Neuroptera: lacewings
+- Megaloptera: alderflies
+Coleopterida
+- Coleoptera: beetles
+- Strepsiptera: endoparasites
+
+#Apocrita: narrow waist, mostly parasitoids
+=Aculeata: ovipositor modified into stinger
+Chrysididae: cuckoo wasps, metallic colors, lay eggs in host nests
+Scoliidae: black with yellow marks, lay eggs in scarab beetle larvae
+Vespidae
+- Vespa [Hornet]: northern hemisphere, large, tree nests
+- Vespula [Yellowjacket]: wasps, northern hemisphere, black and yellow
+Pompilidae: spider wasps, long spiny legs, solitary, lay eggs in paralyzed spiders
+Formicidae: ants, bent antennae, live in colonies, wingless females
+Apidae: pollinators
+- Apis [Honeybee]: eusocial, wax nest of honeycombs (hexagonal cells), produce wax and honey (dark honey is not from nectar but from honeydew)
+- Bombus [Bumblebee]: America + Eurasia, plump and furry, ground nests
+- Melipona: stingless bees, Latin America, eusocial
+- Austroplebeia: stingless bees, Australia, eusocial
+- Euglossa: orchid bees, blue-green metallic color, solitary
+- Xylocopa: carpenter bees, black color, solitary, nectar robbers
+Sphecidae: thread-waisted wasps, black color, solitary predators
+
+#Coleoptera
+Adephaga
+- Carabidae: ground beetles, mostly carnivorous, most have ridged wing covers
+Polyphaga
+- Cerambycidae: longhorn beetles, long antennae
+- Coccinellidae: ladybugs
+- Curculionoidea: weevils, elongated snout
+
+#Chordata classes
+=Tunicata
+=Vertebrata
+Cyclostomi: jawless fish
+†Thelodonti
+†Placodermi: armoured fish
+Acanthodii
+Chondrichthyes
+Osteichthyes: bony fish, 30k species, 3y-30y lifespan
+- Sarcopterygii: lobe-finned fish
+-- Coelacanthiformes: latimeria, living fossil, long-lived, deepwater
+-- Onychodontiformes: extinct
+-- Porolepiformes: extinct
+-- Ceratodontiformes: lungfish, can breathe air, long-lived, southern hemisphere
+- Actinopterygii: ray-finned fish
+Tetrapoda: four legs
+- Acanthostega: extinct
+- Ichthyostega: extinct
+- Baphetidae: extinct
+- Anthracosauria / Embolomeri: extinct, large carnivores, long body
+- Seymouriamorpha: extinct, robust
+- Amphibia: 10k species
+- Reptilia: 10k species
+- Aves: 10k species, variable number of neck vertebrae (usually 14)
+- Mammalia: produce milk to feed young, endothermic, 7 neck vertebrae
+
+#Tetrapoda
+=Amniota: fetal membranes to reproduce on land, thicker keratinized skin to live on land, loss of metamorphosis and gills
+Synapsida: mammal-like, single temporal fenestra
+- Edaphosauridae: Carboniferous/Permian, large, herbivores, small head, tall back sail
+- Sphenacodontidae: Permian, carnivores
+-- Dimetrodon: large, tall back sail
+-- Sphenacodon: low back crest
+- Therapsida:
+Sauropsida: reptile-like
+- Parareptilia/Anapsida: no temporal fenestrae
+- Reptilia/Diapsida: two temporal fenestrae
+
+=Therapsida:
+Biarmosuchia: Permian, carnivores, light build
+Dinocephalia: Permian, large body, thick skull
+- Estemmenosuchus: multiple large horns
+-- herbivores, high shoulders
+- Moschops:
+- Tapinocephalus:
+- Ulemosaurus:
+- Styracocephalus:
+-- carnivores, long tail, short limbs
+- Titanophoneus: 
+- Anteosaurus: 
+- Syodon: 
+Dicynodontia: Permian/Triassic, herbivores, horny beak, tusks
+- Lystrosaurus: common in early Triassic
+- Dicynodon:
+- Dinodontosaurus:
+- Kannemeyeria:
+- Placerias: large
+- Diictodon: small, only males had tusks
+- Cistecephalus: small, no tusks, burrowing
+- Endothiodon: no tusks
+Gorgonopsia: Permian, carnivores, long narrow skull, sabre-toothed
+- Inostrancevia: large
+- Rubidgea: large
+- Gorgonops: 
+- Lycaenops:
+Cynodontia: Permian/Triassic, differentiated teeth, fur, warm-blooded
+- Procynosuchus: semi-aquatic
+- Thrinaxodon: burrowing
+- Cynognathus: predator
+- Diademodon: omnivore
+- Traversodon: herbivore
+- Massetognathus: herbivore
+- Chiniquodon: carnivore
+- Tritylodon: burrowing
+Morganucodonta: Jurassic, permanent teeth, nocturnal, insectivorous
+- Morganucodon:
+- Megazostrodon:
+Docodonta: Jurassic, small
+- Agilodocodon: squirrel-like, arboreal
+- Castorocauda: beaver-like, semi-aquatic
+- Docofossor: mole-like, burrowing
+Haramiyida: Jurassic, small, arboreal, long tail, gliding, upside-down hanging (bat-like)
+- Maiopatagium: 
+- Vilevolodon: 
+- Arboroharamiya: 
+- Shenshou: 
+=Mammalia
+Pantodonta: large, herbivorous, long tail
+- Barylambda: largest, bear-like, thick tail
+- Bemalambda: pig-like
+- Pantolambda: cat-like
+- Coryphodon: semi-aquatic, small brain
+Multituberculata: extinct (Jurassic-Eocene), rodent-like
+-- Paulchoffatiidae:
+- Rugosodon: rat-like, East Asia
+-- Lambdopsalidae:
+- Lambdopsalis: Central Asia
+-- Ptilodontidae:
+- Ptilodus: squirrel-like, North America
+-- Taeniolabididae:
+- Kimbetopsalis: large, North America
+- Taeniolabis: large, North America
+-- Djadochtatheriidae:
+- Kryptobaatar: Central Asia
+- Catopsbaatar: Central Asia
+
+#Amphibia
+Lepospondyli: extinct
+- Diplocaulidae: boomerang-shaped skull
+Temnospondyli: extinct
+- Archegosauridae: crocodile-like, long snout
+- Eryopidae: large, robust
+Anura: frogs, no tail, long folded legs to jump, long thin tongue to catch insects, predators
+Urodela: salamanders, short limbs
+Gymnophiona: caecilians, no limbs, no eyes, tropical regions
+
+#Actinopterygii
+=Chondrostei
+Acipenseriformes
+- Acipenseridae: sturgeon, long body with bony plates, long-lived
+- Polyodontidae: paddlefish, long flat snout
+=Holostei
+Lepisosteiformes: gar, elongated body and snout, North America
+=Teleostei
+Anguilliformes: eels, nocturnal, elongated, without pelvis fins, dorsal + caudal + anal fins fused 
+--
+Esociformes: pikes, freshwater, ambush predator
+Salmoniformes: predatory, spawn in freshwater
+--
+Aulopiformes:
+- Ipnopidae: tripod fish, deepsea
+- Synodontidae: lizardfish, benthic
+- Alepisauridae: long high dorsal fin, deepsea
+- Evermannellidae: sabertooth fish, deepsea
+--
+Zeiformes: dories, dorsal fin spines
+Gadiformes: cods, spineless fins
+--
+--
+
+=Percomorpha
+Syngnathiformes: narrow body and tubular mouth, males house eggs
+Scombriformes
+- Scombridae: tuna (large) + mackerel, predators, two dorsal fins
+--
+Pleuronectiformes: flatfish, flat oval body, eyes on one side, live on seafloor, ambush predators
+Carangiformes
+- Echeneidae: remora, sucker-like dorsal fin to attach to larger animals
+- Nematistiidae: roosterfish, dorsal fin with 7 long spines, Pacific coast of America
+- Menidae: moonfish, thin disc-like body, Indo-Pacific
+- Toxotidae: archerfish, spit water to catch insects, freshwater, predatory
+Istiophoriformes
+- Sphyraenidae: barracuda, long body, ambush predators
+- Istiophoridae: marlin, spear-like snout, long dorsal fin, fast, predatory
+- Xiphiidae: swordfish, spear-like snout, long dorsal fin, fast, predatory
+--
+Lophiiformes: anglerfish, seawater, ambush predators, luminescent, fin modified to lure (illicium)
+Scorpaeniformes: predatory, spiny heads
+Tetraodontiformes: rigid body, slow
+
+#Reptilia
+Rhynchocephalia: tuatara
+Squamata
+- Gekkota: geckos
+- Scincomorpha: skinks
+- Laterata: lizards
+- Serpentes: snakes
+- Iguanomorpha: iguanas
+- Anguimorpha: varans
+Testudines: turtles, hard shell
+- Cryptodira: hidden-necked
+- Pleurodira: side-necked
+Crocodilia: crocodiles
+- Crocodylidae
+- Alligatoridae
+- Gavialidae
+
+#Iguanomorpha
+Agamidae: agamas
+- Agama
+- Moloch: thorny devil
+- Chlamydosaurus: frilled lizard
+- Draco: flying lizards
+Chamaeleonidae: chameleons
+Dactyloidae: anoles
+Iguanidae: iguanas
+
+#Serpentes
+Boidae: boas, not venomous
+Pythonidae: pythons, not venomous
+Viperidae: vipers, venomous
+- Crotalus: rattlesnakes
+- Vipera: Adder
+Colubridae: not venomous
+Elapidae: venomous
+- Naja: cobras
+- Dendroaspis: mambas
+- Oxyuranus: taipans
+

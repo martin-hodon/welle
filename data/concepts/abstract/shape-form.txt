@@ -1,0 +1,166 @@
+# solid-figures
+N tvar
+V tvarovať
+V formovať
+AN formálny : adverb formálne
+N kruh
+AN kruhový
+V krúžiť
+N polkruh
+V obiehať
+AN v celom okrese
+N štvorec
+AN štvorcový
+N roh (uhol)
+N trojuholník
+N štvoruholník
+N obdĺžnik
+AN trojuholníkový
+AN obdĺžnikový
+N guľa
+N kocka
+V hádzať kockou
+N valec
+N kužeľ
+N ovál
+AN oválny
+N kríž
+V krížiť
+V zakrúžkovať
+V prekrížiť
+N postava
+N lichobežník
+N kosoštvorec
+N elipsa
+N kváder
+N ihlan
+N kosodĺžnik -- rovnobežník s kosými uhlami
+N opísaná kružnica
+N vpísaná kružnica
+N krúžok -- malý kruh, prstenec (nie záujmový krúžok)
+
+# lines-and-curves
+N špirála
+V ohnúť
+N oblúk
+AN ohnutý
+N ohyb
+N čiara
+AN lineárny : adverb lineárne
+N prúžok
+AN pruhovaný
+N uhol
+AN pravouhlý
+N zorný uhol
+N zákruta
+V vinúť
+N závit
+V prekonať
+N slučka
+N vydutie
+N zúženie
+AN zúžený
+N cikcak
+N očko
+N pútko
+V klenúť sa -- tvoriť oblúk
+AN natiahnutý
+
+# edges-and-outlines
+N bod
+N stredobod
+AN bodový
+N okraj
+N obrys
+N rám
+V zarámovať
+V orámovať
+N mreža
+N mrežovanie
+N zárez
+N hrana
+AN hranatý
+N kontúra
+N silueta
+N hlavica
+N drážka
+N zhluk
+N cíp
+
+# shapes-and-angles
+AN okrúhly
+N zaoblenie
+AN guľatý
+AN rovný : adverb rovno
+N priamka
+N krivka
+AV rovno
+AN šikmý : adverb šikmo
+N tuposť
+AN tupý : adverb tupo
+N pahýľ
+AN špicatý
+N symetria
+N asymetria
+AN symetrický : adverb symetricky
+AN asymetrický
+AN uhlopriečny : adverb uhlopriečne
+N uhlopriečka
+AN vydutý
+AN vypuklý
+AN skrútený
+AN vlnitý
+N proporcia
+N rozmer
+AN trojrozmerný
+AN dvojrozmerný
+AN nadrozmerný
+
+# surface-and-structure
+N plocha
+N povrch
+AN ostrý : adverb ostro
+V brúsiť
+N ostrosť
+AN neostrý : adverb neostro
+V zneškodniť
+AN dutý
+V vyhĺbiť
+AN masívny
+AN hladký : adverb hladko
+V uhladiť
+N hladkosť
+AN drsný : adverb drsne
+AN plochý
+AN nerovný
+N nerovnosť
+N diera
+AN deravý
+N medzera
+AN medzerovitý
+N trhlina
+N vrstva
+V vrstviť
+N rad
+N stĺpec
+V štiepiť
+N rozštiepenie
+N vzor (dezén)
+AN vzorovaný
+V prezerať si
+V vyradiť zo služby
+N štruktúra
+V štruktúrovať
+AN štrukturálny
+N textúra
+N uzol
+N uzlový bod
+N hrča
+N preliačina
+N hrot
+AN zúbkovaný
+AN zubatý
+AN priliehavý -- tesne priliehajúci k telu
+N rozloha -- veľkosť plochy alebo priestoru
+V prehnúť -- ohnúť na dve časti
+N záhyb

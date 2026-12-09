@@ -1,0 +1,123 @@
+=Egyptian hieroglyphs: writing system in ancient Egypt, hundreds of distinct characters
+Gardiner's sign list: common hieroglyphs
+- A: man and his occupations
+- B: woman and her occupations
+- C: anthropomorphic (Thoth, Khnum, Anubis, Seth)
+- D: parts of human body (Eye of Horus/Ra)
+- E: mammals (Set animal, jackal, lion)
+- F: parts of mammals (horns)
+- G: birds (vulture, falcon, owl, ibis)
+- H: parts of birds (Maat feather)
+- I: reptiles and amphibians (uraeus)
+- K: fish
+- L: invertebrates (scarab)
+- M: trees and plants (lotus)
+- N: sky, earth, water
+- O: buildings (obelisk)
+- P: ships
+- Q: domestic furniture
+- R: temple furniture
+- S: crowns and dress (Ankh, Was)
+- T: warfare and hunting (mace, bow)
+- U: agriculture and crafts
+- V: rope and baskets
+- W: vessels
+- X: loaves and cakes
+- Y: games and music
+- Z: geometrical signs
+Cartouche: enclosed royal name, oval with tangent line at end
+
+Lemma: canonical form of set of word forms
+Lexeme: set of words related by inflection
+Inflection: modification of word to express tense, person, gender etc
+- Conjugation: inflection of verbs
+- Declension: conjugation of non-verbs
+Pangram: sentence using every letter of alphabet
+Anagram: word formed by letter rearrangement of another word (listen/silent)
+Palindrome: reads same backwards and forwards (madam)
+Alliteration: repetition of initial consonant between words
+
+Morpheme: smallest unit with meaning
+Word stem: part of word with lexical meaning
+Affix: morpheme attached to word stem
+- prefix
+- suffix
+
+Person: pronouns
+- number: singular / plural
+- person: first / second / third
+
+Gender: noun classes
+- masculine
+- feminine
+- neuter
+- common (masculine or feminine)
+common/neuter: dutch, swedish, danish
+masculine/feminine: romance, arabic, hindi
+masculine/feminine/neuter: german, slavic
+none: english, chinese, japanese, korean, turkish, persian, indonesian
+
+Aspect: verb forms
+- perfect: completed / repeated
+- imperfect: unfinished / continued
+
+Tense: verb forms, time reference
+- past / present / future
+- preterite: simple past
+- plusquamperfect: past before past
+
+Mood: verb forms
+- indicative: true statement
+- imperative: command
+- conditional: statement depends on condition
+- subjunctive / conjunctive: hypothetical/uncertain statement
+- potential: probable statement
+
+Voice: verb forms
+- active: focus on subject
+- passive: focus on object
+
+Case: noun/pronoun forms
+- nominative: subject of verb
+- genitive: possessor of object/subject
+- dative: indirect object of verb
+- accusative: direct object of verb
+- locative: location
+- instrumental: tool or companion in action
+none: english, romance, chinese, indonesian
+NGA: arabic
+NGDA: german
+6-7: slavic, turkish
+8-9: japanese, korean, hindi
+
+=word order
+Subject: does action
+Object: action is being done to it
+Transitive verb: requires object to complete meaning
+Word order:
+- SVO (Subject–verb–object): germanic, italic, slavic, chinese, arabic, malay, thai, vietnamese
+- SOV (Subject–object–verb): indo-iranian, dravidian, japanese, korean, turkic
+
+#word
+#Part of speech
+=Function word: grammatical meaning
+Auxiliary verb:
+Pronoun: noun substitute
+Preposition: space/time relation
+Conjunction: connection
+Interjection: feeling
+Determiner: with noun
+- Article: the
+- Demonstrative: this/that
+- Possessive: my/your
+- Cardinal: number
+- Quantifier: few/many
+- Distributive: none/every
+- Interrogative: what/who
+=Content word: lexical meaning
+- Noun: object
+- Adjective: modifies noun
+- Lexical verb: action
+- Adverb: modifies verb
+
+Epithet: descriptive term accompanying name (Richard the Lionheart)

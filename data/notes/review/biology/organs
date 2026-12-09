@@ -1,0 +1,268 @@
+#Basics
+Homeostasis: steady internal conditions, negative feedback (sensor -> control center -> effector)
+- body temperature ~37 °C, fluid balance, electrolytes, blood sugar, blood pH 7.35-7.45
+Perfusion: blood supply to tissue per time
+Body water: ~60% of body mass (~50-55% women), 2/3 intracellular + 1/3 extracellular
+Organ masses: skin largest organ, liver largest internal (~1.5 kg), brain ~1.4 kg, heart ~300 g
+Organ systems overview: see anatomy
+
+#Integumentary system: skin + hair + nails + glands
+Skin: ~15% of body mass, ~2 m², acidic surface pH ~5 (acid mantle)
+- functions: barrier, UV protection, temperature control, sensation, vitamin D synthesis, water loss control
+=Layers: outer -> inner
+Epidermis: thin, keratinized stratified epithelium, no blood vessels, renews in ~4 weeks
+- Stratum corneum: dead flat keratinized cells (corneocytes), no nucleus + organelles, shed
+- Stratum lucidum: clear layer, only thick skin of palms + soles
+- Stratum granulosum: secretes lipids + proteins -> waterproof envelope
+- Stratum spinosum: cytokeratin bundles + desmosomes, strong cell-to-cell links
+- Stratum basale: dividing cells with large nuclei, melanocytes, Merkel cells
+Dermis: thick connective tissue (collagen + elastin), vessels, nerve endings, hair roots, glands
+Hypodermis / Subcutis: fat cells (adipocytes), insulation, energy store, cushioning
+=Cells
+Keratinocyte: ~90% of epidermal cells, keratin barrier
+Melanocyte: melanin from tyrosine (tyrosinase, copper enzyme), passes melanosomes to keratinocytes, UV protection; same number in all skin colors, activity differs
+Langerhans cell: resident dendritic cell of epidermis, antigen presenting, see immune
+Merkel cell + touch corpuscles: see nervous
+=Appendages
+Hair: keratin, grows from follicle ~1 cm/month
+- Terminal hair: thick, long, pigmented (scalp, brows; armpit + pubic after puberty)
+- Vellus hair: short, thin, light (most of body)
+- Sebaceous gland: oily acidic sebum into follicle
+- Arrector pili: smooth muscle on follicle
+Horripilation / Piloerection: goose bumps, reflex, arrector pili pull hair upright, cold or fear
+Nails: keratin plates, ~3 mm/month (fingers)
+Eccrine sweat gland: watery sweat (water + NaCl + urea + lactic acid + uric acid + citric acid + ascorbic acid), cooling + waste removal
+- densest on palms + soles + head; palms + soles also sweat in emotional stress
+Apocrine sweat gland: oily fluid with proteins + lipids, periodic bursts, active from puberty, odor by bacterial breakdown
+- armpit + nipple + nostril + eyelid + perineum
+Mammary gland: modified apocrine gland, milk; areola = pigmented area around nipple
+=Pigmentation
+Freckle / Ephelis: flat, melanin overproduction on UV, seasonal, young age
+Liver spot / Solar lentigo: flat, accumulated UV damage, permanent, old age
+Melasma: irregular brown patches on face, hormones (pregnancy)
+
+#Circulatory system: heart + vessels + blood
+Circulation: systemic (left heart -> body -> right heart) + pulmonary (right heart -> lungs -> left heart)
+=Heart: fist size, ~300 g, between lungs slightly left, ~100k beats/day
+Chambers: in blood path order
+- Right atrium: deoxygenated blood from venae cavae
+- Right ventricle: -> pulmonary artery -> lungs
+- Left atrium: oxygenated blood from pulmonary veins
+- Left ventricle: -> aorta, thickest wall
+Valves: one-way flow; "lub" = AV valves close, "dub" = semilunar valves close
+- Tricuspid: three cusps, right atrium -> ventricle
+- Pulmonary: three cusps, right ventricle -> pulmonary artery
+- Mitral / Bicuspid: two cusps, left atrium -> ventricle
+- Aortic: three cusps, left ventricle -> aorta
+Pericardium: protective double sac with fluid
+Septum: wall between left + right side
+Conduction: SA node -> atria -> AV node (delay) -> bundle of His -> Purkinje fibers -> ventricles
+- Sinoatrial node (SA): pacemaker cells in right atrium wall, sets rhythm
+- Atrioventricular node (AV): delay, atria empty before ventricles contract
+- Purkinje fibers: in ventricle walls, fast spread of excitation
+Coronary arteries: from aorta root, supply heart muscle; blockage -> heart attack, see diseases
+Foramen ovale: fetal opening between atria, blood bypasses lungs before birth
+- closes at first breaths (left atrial pressure rises), fuses -> fossa ovalis (depression in right atrium)
+- Patent foramen ovale (PFO): incomplete fusion (~25%), paradoxical embolism -> stroke
+Ductus arteriosus: fetal shortcut pulmonary artery -> aorta, closes after birth
+Dextrocardia: heart on right side, rare variant
+=Cardiac function
+Systole <> Diastole: contraction + ejection <> relaxation + filling
+Heart rate (HR): 60-100 /min at rest, lower in sleep + athletes
+Stroke volume (SV): blood per beat per ventricle, ~70 ml
+End-diastolic volume (EDV): ventricle volume at end of filling, ~120 ml
+Ejection fraction: SV / EDV, normal ~55-70%
+Cardiac output (CO): SV × HR, ~5 l/min at rest, up to ~20-25 l/min in exercise
+Preload: muscle stretch at end of diastole
+Afterload: resistance against ejection in systole
+Frank-Starling law: stroke volume rises with EDV (more filling -> stronger beat), balances both sides
+Heart rate variability (HRV): beat-to-beat change of RR interval, high = relaxed/fit
+Blood pressure: systolic/diastolic mmHg, optimal <120/80, high-normal 130-139/85-89, hypertension ≥140/90, hypotension <90/60, see diseases
+Vasodilation: vessel widening, smooth muscle relaxes, pressure down, heat loss (NO, adenosine, histamine, prostacyclin)
+Vasoconstriction: vessel narrowing, pressure up, heat retention, less blood loss (Ca2+, vasopressin, angiotensin II, endothelin, noradrenaline)
+=Vessels: heart -> periphery -> heart
+Artery: away from heart, thick elastic + muscular wall, high pressure, oxygenated blood (except pulmonary artery)
+- Aorta: largest, from left ventricle
+- Carotid: aorta -> head
+- Subclavian: aorta -> arm
+- Renal: aorta -> kidney
+- Iliac: aorta -> leg
+Arteriole: small artery, main resistance (pressure control)
+Capillary: wall one cell thick, ~5-10 μm, exchange with tissue
+Venule: small vein
+Vein: toward heart, thin wall, valves, low pressure, holds ~2/3 of blood, deoxygenated blood (except pulmonary veins)
+- Jugular: head -> superior vena cava
+- Subclavian: arm -> superior vena cava
+- Hepatic: liver -> inferior vena cava
+- Renal: kidney -> inferior vena cava
+- Iliac: leg -> inferior vena cava
+- Superior + Inferior vena cava: upper + lower body -> right atrium
+- Hepatic portal vein: gut + spleen -> liver (nutrients processed first)
+Muscle pump: leg muscle contractions + valves push venous blood up
+Anastomosis: connection between vessels, redundancy
+- Circle of Willis: arterial ring at base of brain
+- Scapular anastomosis: arteries around shoulder
+=Blood: ~5 l, ~7-8% of body mass
+Plasma: ~55%, water + proteins (albumin, globulins, fibrinogen) + electrolytes + nutrients + hormones; serum = plasma without clotting factors
+Hematocrit: cell fraction, ~40-50%; all cells from red bone marrow stem cells (hematopoiesis)
+Erythrocyte / Red blood cell (RBC): biconcave disc, no nucleus, O2 + CO2 transport, lives ~120 days, removed in spleen + liver
+- Hemoglobin (Hb): 4 globins + 4 heme (Fe2+), binds 4 O2; heme -> bilirubin
+- Erythropoiesis: low O2 -> EPO from kidney -> bone marrow; needs iron + B9 + B12
+Leukocyte / White blood cell (WBC): defense, see immune
+Thrombocyte / Platelet: cell fragment, no nucleus, lives ~7-10 days, plugs leaks
+- Megakaryocyte: large bone marrow cell, lobed nucleus, copies DNA without dividing (endomitosis), sheds platelets
+Hemostasis: vasoconstriction -> platelet plug (von Willebrand factor) -> coagulation (fibrin net) -> later fibrinolysis (plasmin)
+Coagulation: protease cascade, factors made in liver
+- extrinsic (tissue factor III + VII, fast) + intrinsic (XII -> XI -> IX + VIII, slow)
+- common path: X + V -> thrombin (from prothrombin II) -> fibrin (from fibrinogen I), XIII crosslinks
+- needs Ca2+ (factor IV) + vitamin K, see nutrition
+- brakes: antithrombin (serpin), protein C + S (inactivate V + VIII); D-dimer = fibrin breakdown product (clot marker)
+Iron: see nutrition
+=Blood groups
+ABO system: Landsteiner [1901], A/B antigens on RBC, antibodies against missing antigen in plasma
+- A: anti-B antibodies (~40% Europeans)
+- B: anti-A (~10%)
+- AB: no antibodies, universal RBC recipient (~5%)
+- O: anti-A + anti-B, universal RBC donor (~40%)
+Rh system: D antigen, Rh- ~15% Europeans
+- Rh- mother + Rh+ fetus -> anti-D antibodies -> hemolytic disease of newborn in next pregnancy, prevented by anti-D injection
+=Reference values: adult blood
+RBC: 4-6 T/l
+Hemoglobin: 120-170 g/l (women lower)
+WBC: 4-10 G/l
+Platelets: 150-400 G/l
+Na+: 135-145 mmol/l (~3.1-3.3 g/l)
+K+: 3.5-5 mmol/l (~0.15-0.2 g/l)
+Cl-: 96-106 mmol/l (~3.4-3.8 g/l)
+Glucose: fasting 4-5.5 mmol/l (~70-100 mg/dl)
+Immunoglobulins: see immune
+
+#Respiratory system: air path top -> bottom
+Nose / Nasal cavity: warms + humidifies + filters air, conchae, smell, see nervous
+Pharynx: shared path, food -> esophagus, air -> larynx
+Larynx / Voice box: pharynx -> trachea, thyroid cartilage (Adam's apple)
+- Epiglottis: leaf-shaped flap, closes airway when swallowing
+- Vocal cords: vibrate, pitch + volume
+Trachea / Windpipe: ~10-12 cm, C-shaped cartilage rings (open toward esophagus), ciliated epithelium + goblet cells (mucus escalator)
+Bronchi: 2 main bronchi, right shorter + steeper (inhaled objects), ~23 branching generations
+Bronchioles: no cartilage, smooth muscle (constricts in asthma)
+Alveoli: ~500M air sacs, ~70 m² surface, ~90% of lung volume, gas exchange by diffusion through ~0.5 μm wall
+- Type I cells: thin, gas exchange
+- Type II cells: surfactant (phosphatidylcholine + phosphatidylglycerol), keeps alveoli open (lacking in premature babies)
+Lungs: right 3 lobes, left 2 lobes (space for heart)
+Pleura: visceral + parietal layer with fluid film, lung sticks to chest wall; air between -> pneumothorax
+=Breathing
+Inhalation: active, diaphragm contracts + flattens, intercostals lift ribs -> negative pressure
+Exhalation: passive at rest, elastic recoil
+Volumes: tidal ~0.5 l, vital capacity ~4-5 l, total lung capacity ~6 l
+Rate: 12-20 /min at rest
+Control: brainstem (medulla + pons), driven mainly by CO2/pH, less by O2
+Gas transport: O2 ~98% on hemoglobin; CO2 ~70% as bicarbonate (carbonic anhydrase), rest on hemoglobin + dissolved
+Air: inhaled 21% O2 + 0.04% CO2, exhaled ~16% O2 + ~4% CO2
+
+#Digestive system: mouth -> anus, total transit ~1-3 days
+=Path with times
+Mouth: chewing, saliva (~1 l/day), amylase starts starch digestion; seconds-minutes
+- Teeth: 32 permanent (per quadrant 2 incisors + 1 canine + 2 premolars + 3 molars), 20 deciduous (erupt 6 months-~3 years, replaced ~6-12 years)
+-- structure: crown + root; enamel (hardest body substance) -> dentin -> pulp (nerves + vessels), cementum on root
+- Tongue: muscle, moves bolus, taste buds on papillae, see nervous
+- Lingual papillae: filiform (most, no taste buds, grip), fungiform (tip + edges), foliate (back sides), circumvallate (V-row at back)
+- Soft palate + Uvula: close nasopharynx when swallowing, speech, throat lubrication; uvula only in humans ?
+Salivary glands: 3 pairs, exocrine
+- Parotid: largest, in front of + below ear, watery saliva with amylase, flow drops in sleep (mumps)
+- Submandibular: under jaw, mixed, most of resting saliva
+- Sublingual: under tongue, mucous
+- saliva: amylase (ptyalin), lipase, mucins, lysozyme, IgA, opiorphin (painkiller)
+Pharynx -> Esophagus: ~25 cm, peristalsis, ~5-10 s to stomach; lower sphincter blocks reflux
+Stomach: J-shaped muscular sac, ~1-1.5 l, food stays ~2-4 h -> chyme
+- Parietal cell: HCl (stomach pH ~1.5-3.5) + intrinsic factor (B12 uptake)
+- Chief cell: pepsinogen -> pepsin (protein digestion)
+- G cell: gastrin
+- Mucous cells: mucus + bicarbonate layer protects wall
+- Pylorus: sphincter -> duodenum
+Small intestine: ~6 m, ~2-6 h, main digestion + absorption, folds + villi + microvilli -> ~30 m²
+- Duodenum: ~25 cm, bile + pancreatic juice enter
+- Jejunum: ~2.5 m, most absorption
+- Ileum: ~3.5 m, B12 + bile acid uptake, Peyer's patches, see immune
+Large intestine: ~1.5 m, ~10-40 h, water + salt absorption, bacterial fermentation, feces
+- cecum + appendix -> ascending -> transverse -> descending -> sigmoid colon -> rectum -> anus (internal involuntary + external voluntary sphincter)
+- Goblet cells: mucin, lubrication + protection (also airways)
+Gut microbiome: ~38T bacteria, mostly colon, see bacteria
+Stool: ~100-200 g/day, ~75% water, ~40% of dry mass bacteria, brown from bilirubin breakdown
+Enteric nervous system: see nervous
+=Accessory organs
+Liver: largest gland, ~1.5 kg, upper right abdomen, 2 main lobes, blood from portal vein (~75%) + hepatic artery
+- stores: glycogen, iron, copper, vitamins A D B12
+- makes: plasma proteins (albumin, clotting factors), bile, urea from ammonia, glucose (gluconeogenesis)
+- breaks down: old RBC -> bilirubin, drugs + toxins (cytochrome P450), see drugs
+- Hepatocyte: ~80% of liver volume, all main functions
+- Kupffer cell: liver macrophage, recycles hemoglobin
+- regenerates after up to ~70% removed
+Gallbladder: pear-shaped sac under liver, stores + concentrates bile, empties on fatty meal (CCK)
+Bile: ~0.5-1 l/day, bile acids (from cholesterol) emulsify fat, bilirubin gives color
+Pancreas: behind stomach, exocrine + endocrine
+- Pancreatic juice: ~1.5 l/day into duodenum, bicarbonate (neutralizes acid) + enzymes (trypsin, chymotrypsin, amylase, lipase, nucleases)
+- Islets of Langerhans: insulin, glucagon, see hormones
+=Digestion by nutrient: site -> enzyme -> product
+Carbohydrates: mouth + small intestine, amylase -> brush border (lactase, sucrase, maltase) -> monosaccharides
+Proteins: stomach (pepsin) + small intestine (trypsin, chymotrypsin, peptidases) -> amino acids
+Fats: small intestine, bile emulsion + lipase -> fatty acids + monoglycerides -> chylomicrons -> lymph
+Nucleic acids: nucleases -> nucleotides
+
+#Urinary system: kidneys -> ureters -> bladder -> urethra
+Kidney: pair, bean-shaped, ~150 g, back wall of abdomen (T12-L3), gets ~20% of cardiac output (~1 l blood/min)
+- functions: filters blood, water + salt + pH balance, blood pressure (renin), EPO, active vitamin D (calcitriol)
+- cortex (glomeruli) + medulla (pyramids, loops) -> calyces -> renal pelvis -> ureter
+=Nephron: functional unit, ~1M per kidney, in flow order
+Glomerulus: capillary knot in Bowman's capsule, filtration (cells + large proteins stay)
+Proximal tubule: reabsorbs ~65% of water + Na+, all glucose (SGLT) + amino acids
+Loop of Henle: countercurrent, makes medulla salty (NKCC in thick ascending limb)
+Distal tubule: fine tuning of Na+ (NCC) + K+ + Ca2+ (PTH), aldosterone
+Collecting duct: water via aquaporins under vasopressin (ADH) -> final concentration
+Filtration: ~180 l/day primary urine (GFR ~120 ml/min) -> ~1.5 l urine, ~99% reabsorbed
+Ureter: ~25-30 cm tube, peristalsis
+Bladder: muscular (detrusor), urge from ~200-300 ml, capacity ~400-600 ml
+Urethra: ~4 cm female (more infections), ~20 cm male (through prostate + penis)
+Urine: water + urea + creatinine + uric acid + salts, yellow from urobilin
+=Water balance: ~2.5 l/day turnover, depends on heat + activity
+Intake: drinks ~1.5 l + food ~0.7 l + metabolic water ~0.3 l
+Urine output: ~1-1.5 l/day (minimum ~0.5 l)
+Perspiration: ~0.5 l/day, 10× more in exercise
+Exhaled water: ~0.5 l/day
+Stool water: ~0.1-0.2 l/day
+
+#Reproductive system
+=Male
+Testis / Testicle: pair, egg-shaped, in scrotum (~2-3 °C below core), sperm (seminiferous tubules, ~70 days per cycle) + testosterone (Leydig cells)
+Scrotum: skin sac holding testes outside body
+Epididymis: sperm maturation + storage
+Vas deferens: sperm duct -> ejaculatory duct (cut in vasectomy)
+Seminal vesicles: ~60-70% of semen volume, fructose
+Prostate: around urethra below bladder, ~30% of semen, PSA
+Penis: urethra + erectile tissue (corpora cavernosa + spongiosum), erogenous zone
+- Glans: rounded tip
+- Foreskin: skin fold covering glans
+- Frenulum: thin elastic strip, foreskin -> glans
+Penile raphe: ridge along underside of penis + scrotum
+Semen: ~2-5 ml, ≥15M sperm/ml normal
+Erection: parasympathetic, NO -> cGMP -> smooth muscle relaxation -> blood filling
+Ejaculation: sympathetic, discharge of semen
+=Female
+Ovary: pair, oocytes (~1-2M at birth, ~400 ovulated in life) + estrogen + progesterone (≈ testis)
+- Follicle: oocyte + granulosa cells (estrogen), usually one matures per cycle
+- Corpus luteum: follicle remnant after ovulation, temporary endocrine, yellow (carotenoids), progesterone, maintains early pregnancy
+Fallopian tube / Oviduct: ovary -> uterus, fimbriae catch egg, fertilization site
+Uterus / Womb: muscular wall (myometrium) + lining (endometrium), embryo development
+- Cervix: lower narrow part, opening to vagina
+Vagina: elastic canal cervix -> vulva, acidic (lactobacilli)
+Vulva: external genitalia, mons pubis + labia + clitoris + vestibule
+- Mons pubis: fat pad over pubic symphysis
+- Labia majora: outer skin folds (≈ scrotum)
+- Labia minora: inner skin folds (≈ penile raphe / underside of penis)
+- Clitoris: above urethral opening, erogenous zone (≈ penis); clitoral hood covers it
+Breast: mammary glands + fat
+Perineum: between anus + scrotum/vulva
+Menstrual cycle: see hormones
+Menarche: first menstruation (~12-13 years)
+Menopause: end of menstruation (~45-55 years), estrogen drop
+Pregnancy: see development

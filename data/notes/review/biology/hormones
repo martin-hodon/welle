@@ -1,0 +1,116 @@
+#Basics
+Hormone: chemical messenger, secreted by gland into blood, acts on distant cells with matching receptors
+Endocrine <> Exocrine: into blood <> through duct (sweat, saliva, digestive juices)
+Signaling range: endocrine (blood, distant) > paracrine (neighbor cells) > autocrine (same cell); neuroendocrine (neuron -> blood)
+Autacoids / Local hormones: brief, metabolized on site (prostaglandins, histamine, bradykinin), see immune
+Neuroendocrine cells: release hormones on nerve input (pancreas α + β + δ cells, stomach G cells, thyroid C cells)
+=Chemical classes
+Peptide / Protein: water-soluble, surface receptors + second messengers, fast (insulin, glucagon, oxytocin, GH)
+Steroid: from cholesterol, lipid-soluble, cross membrane, nuclear receptors -> gene expression, slow + lasting (cortisol, aldosterone, sex hormones, calcitriol)
+Amine: from amino acids; tyrosine -> catecholamines (dopamine, noradrenaline, adrenaline) + thyroid hormones (lipid-soluble); tryptophan -> serotonin -> melatonin
+Eicosanoid: from arachidonic acid, local, see immune
+Second messengers: cAMP (adenylyl cyclase), cGMP (guanylate cyclase, activated by NO), IP3 + Ca2+, see metabolism
+=Feedback
+Negative feedback: hormone inhibits own release -> stable level (most axes)
+Positive feedback: hormone boosts own release -> one-off event (LH surge before ovulation, oxytocin in labor + milk ejection)
+Axis: hypothalamus (releasing hormone) -> pituitary (stimulating hormone) -> gland (end hormone) -> negative feedback on both
+- HPA (adrenal): CRH -> ACTH -> cortisol
+- HPT (thyroid): TRH -> TSH -> T4 + T3
+- HPG (gonads): GnRH (pulses) -> LH + FSH -> testosterone / estrogen + progesterone
+- Growth: GHRH (+) / somatostatin (-) -> GH -> IGF-1 (liver)
+Rhythms: circadian (cortisol morning peak, melatonin at night, GH in deep sleep), monthly (menstrual cycle), pulsatile (GnRH)
+
+#Glands: head -> neck -> chest -> abdomen -> pelvis, adipose (whole body) last
+=Hypothalamus: links nervous + endocrine systems via pituitary
+Controls: body temperature, hunger, thirst, fatigue, sleep + circadian rhythm, sexual behavior
+Releasing hormones: via portal vessels to anterior pituitary; CRH, TRH, GnRH, GHRH (+); somatostatin (- GH, TSH), dopamine (- prolactin)
+Oxytocin: 9 amino acids (CYIQNCPLG), made in hypothalamus, released by posterior pituitary; uterus contraction in labor, milk ejection, social bonding
+Vasopressin / Antidiuretic hormone (ADH, AVP): 9 amino acids (CYFQNCPRG, 2 differ from oxytocin)
+- released on high blood osmolality or low volume
+- kidney water reabsorption (aquaporins), constricts arterioles -> blood pressure up
+- sexual motivation, pair bonding
+- alcohol inhibits -> more urine; lack -> diabetes insipidus
+=Pituitary gland / Hypophysis: pea-sized, in sella turcica of sphenoid, "master gland"
+Anterior pituitary / Adenohypophysis: makes own hormones
+- Growth hormone (GH) / Somatotropin: growth via IGF-1, protein synthesis, fat breakdown, raises blood sugar; excess -> gigantism/acromegaly, lack -> short stature
+- Thyroid-stimulating hormone (TSH): thyroid -> T4 + T3
+- Adrenocorticotropic hormone (ACTH): stress, stimulates cortisol release (adrenal cortex); shares precursor POMC with MSH -> excess darkens skin
+- Follicle-stimulating hormone (FSH): follicle growth (female), sperm production (male)
+- Luteinizing hormone (LH): ovulation + corpus luteum (female), testosterone (male)
+- Prolactin (PRL): milk production, held down by dopamine
+Posterior pituitary / Neurohypophysis: stores + releases hypothalamic oxytocin + vasopressin
+=Pineal gland / Epiphysis: in epithalamus, profuse blood flow
+Melatonin: from serotonin, released in darkness, inhibited by light (retina -> SCN), sleep timing
+=Thyroid: butterfly shape, two lobes, front of neck below larynx
+Thyroxine (T4) + Triiodothyronine (T3): tyrosine + iodine (4 or 3 I atoms), T4 converted to active T3 in tissue
+- raise metabolic rate, heat, heart rate; needed for growth + brain development
+- Thyroid peroxidase: oxidizes iodide for incorporation
+- Levothyroxine: synthetic T4 (therapy of hypothyroidism)
+- overactive (Graves' disease) <> underactive (Hashimoto's thyroiditis, iodine lack -> goiter), see diseases
+Calcitonin: C cells (parafollicular), lowers blood Ca2+, inhibits osteoclasts, minor role in humans
+=Parathyroid glands: 4 small glands behind thyroid
+Parathyroid hormone (PTH / Parathyrin): raises blood Ca2+ via osteoclasts (bone Ca release) + kidney (keeps Ca, activates vitamin D -> gut uptake)
+Calcium balance: PTH + calcitriol (up) <> calcitonin (down)
+=Thymus + heart
+Thymosin: thymus, T-cell maturation, see immune
+Atrial natriuretic peptide (ANP): on atrial stretch, Na+ + water excretion, lowers blood pressure (counterpart of RAAS)
+=Liver
+IGF-1 (insulin-like growth factor 1): mediates GH growth effects
+Hepcidin: iron regulator, blocks ferroportin -> less iron uptake; rises in inflammation (anemia of inflammation), see nutrition
+Angiotensinogen: RAAS precursor
+=Stomach + intestine
+Gastrin: G cells in stomach, stimulates acid
+Ghrelin: stomach, hunger hormone, rises before meals, stimulates gastric acid + GH
+Secretin: duodenum, acid -> pancreatic bicarbonate; first hormone discovered [1902]
+Cholecystokinin (CCK): duodenum, fat + protein -> gallbladder contraction + pancreatic enzymes, satiety
+Incretins: released after eating, enhance insulin release
+- Gastric inhibitory polypeptide (GIP): K cells of small intestine
+- Glucagon-like peptide-1 (GLP-1): L cells in ileum + colon, also slows stomach emptying + satiety, drug target, see drugs
+Somatostatin: delta cells (stomach, intestine, pancreas) + hypothalamus, general brake, inhibits insulin, glucagon, GH, TSH, prolactin, gastrin
+=Pancreas: islets of Langerhans, ~1-2% of pancreas
+Insulin: β cells, lowers blood glucose via uptake into muscle + fat (GLUT4), glycogen + fat + protein synthesis
+- lack (type 1) or resistance (type 2) -> diabetes mellitus, see diseases
+- C-peptide: links insulin chains in proinsulin (folding), released 1:1 with insulin -> marker of own production
+Glucagon: α cells, raises blood glucose via liver glycogen breakdown + gluconeogenesis, fasting
+Blood glucose: insulin (down) <> glucagon, adrenaline, cortisol, GH (up), see organs
+=Adrenal glands: on top of kidneys, cortex + medulla
+Adrenal cortex: outer -> inner ("salt, sugar, sex")
+- Zona glomerulosa: aldosterone (mineralocorticoid), kidney Na+ + water retention, K+ + H+ excretion
+- Zona fasciculata: cortisol (glucocorticoid), stress hormone, raises blood sugar, breaks down protein, suppresses immune system + inflammation, reduces bone formation
+- Zona reticularis: DHEA, weak androgens
+Adrenal medulla: modified sympathetic ganglion, catecholamines within seconds
+- Adrenaline / Epinephrine: ~80%, fight or flight, heart rate + force up, bronchi open, blood to muscles, blood sugar up
+- Noradrenaline / Norepinephrine: vasoconstriction, blood pressure up, alertness
+- synthesis: from tyrosine, see chemistry
+Stress response: fast (sympathetic + adrenaline, seconds) + slow (HPA cortisol, minutes-hours); chronic -> immune suppression, hypertension, bone loss
+=Kidneys
+Renin: juxtaglomerular cells on low pressure / low Na+, cleaves angiotensinogen -> angiotensin I
+Erythropoietin (EPO): on low O2, red blood cell production in bone marrow (doping)
+Calcitriol: active vitamin D, made in kidney, gut Ca2+ uptake, see nutrition
+Renin-angiotensin-aldosterone system (RAAS): blood pressure regulation
+- chain: low pressure -> angiotensinogen (liver) -> angiotensin I (renin, kidney) -> angiotensin II (ACE, lung)
+- angiotensin II -> vasoconstriction + thirst + vasopressin + aldosterone -> Na+ + water retention -> pressure up
+- blocked by ACE inhibitors + sartans, see drugs
+=Gonads
+Testosterone: testes (Leydig cells, LH), sperm production, male puberty (voice, hair, muscle), libido; -> DHT (stronger; prostate, hair loss) + -> estradiol (aromatase)
+Estrogens (estradiol): ovarian follicles, also fat tissue; female puberty, breasts, endometrium growth, bone protection
+Progesterone: corpus luteum + placenta, prepares + keeps endometrium, maintains pregnancy, body temperature +0.3-0.5 °C after ovulation
+Inhibin: gonads, inhibits FSH
+Anti-Müllerian hormone (AMH): male embryo removes female ducts; in women marker of ovarian reserve
+=Placenta
+Human chorionic gonadotropin (hCG): from syncytiotrophoblast, keeps corpus luteum alive, maternal recognition of pregnancy, detected by pregnancy tests (~2 weeks after conception)
+Progesterone + Estrogens: placenta takes over from corpus luteum (~2nd-3rd month)
+=Adipose tissue
+Leptin: fat cells, proportional to fat mass, satiety signal to hypothalamus; obesity -> leptin resistance
+Adiponectin: fat cells, insulin sensitivity + fatty acid breakdown, lower in obesity
+
+#Menstrual cycle: ~28 days (21-35), HPG feedback in action
+Menstruation: days 1-5, estrogen + progesterone low -> endometrium shed
+Follicular phase: FSH -> follicles grow -> estrogen rises -> endometrium thickens; estrogen first negative feedback on LH + FSH
+Ovulation: ~day 14, high estrogen flips to positive feedback -> LH surge -> egg released ~1-1.5 days later; fertile window ~6 days
+Luteal phase: ~14 days, fixed length; corpus luteum -> progesterone + estrogen -> negative feedback, secretory endometrium
+- no pregnancy: corpus luteum dies -> hormones drop -> menstruation
+- pregnancy: hCG keeps corpus luteum alive
+Hormonal contraception: estrogen + progestin feedback prevents LH surge -> no ovulation, see drugs
+Menopause: follicles used up -> estrogen low, FSH + LH high
+Puberty: GnRH pulses start (girls ~8-13, boys ~9-14 years), leptin (enough body fat) permissive

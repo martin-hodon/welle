@@ -1,0 +1,162 @@
+#Metabolism: chemical reactions in organism
+Anabolism: build macromolecules from small units, consumes energy (protein synthesis, photosynthesis)
+Catabolism: break molecules into small units, releases energy (respiration, digestion)
+Nutrient <> poison <> xenobiotic: see nutrition
+Metabolic rate: scales with mass^3/4 (Kleiber), see ecology
+=Energy + electron carriers
+Exergonic <> endergonic: releases <> needs free energy, coupled via ATP
+Redox: oxidation = electron loss, reduction = electron gain (OIL RIG)
+ATP (adenosine triphosphate): energy currency, ATP -> ADP + Pi releases energy, body recycles ~own weight per day
+ADP / AMP: interconverted with ATP, high AMP = energy stress signal
+GTP: energy for protein synthesis, G-protein switch
+Creatine phosphate: fast ATP buffer in muscle (seconds)
+NAD+ / NADH: electron carrier in catabolism, NADH -> ~2.5 ATP
+FAD / FADH2: electron carrier, FADH2 -> ~1.5 ATP
+NADP+ / NADPH: electron donor in anabolism (photosynthesis, fatty acid synthesis), antioxidant defense
+Acetyl-CoA: hub, two-carbon unit from sugar + fat + protein -> Krebs cycle or fat synthesis
+Pyruvate: CH3-CO-COOH, end of glycolysis -> acetyl-CoA (O2) or lactate/ethanol (no O2)
+=Regulators: energy sensors
+AMPK: kinase, activated by high AMP:ATP, switches on catabolism (glycolysis, fat burning, ketogenesis, autophagy), inhibits fat + cholesterol synthesis
+mTOR: kinase, nutrients + growth factors + leucine, switches on protein synthesis + growth, inhibits autophagy
+Sirtuins (SIRT): NAD-dependent deacetylases, raised by fasting + exercise, DNA repair, autophagy, fat burning
+Insulin <> glucagon: blood glucose down <> up, see hormones
+
+#Enzymes: biological catalysts, mostly proteins, -ase suffix
+Function: lower activation energy, not consumed, specific
+Active site: binds substrate, lock-and-key -> induced fit (better model)
+Cofactor: metal ion (Zn, Mg, Fe, Cu) or coenzyme (organic, often from vitamin)
+- apoenzyme + cofactor = holoenzyme
+Ribozyme: RNA enzyme (ribosome rRNA forms peptide bond)
+Optimum: temperature (~37 °C human) + pH (pepsin ~2, trypsin ~8), denaturation beyond
+Zymogen / Proenzyme: inactive precursor, activated by cleavage (pepsinogen, trypsinogen, clotting factors)
+Substrate presentation: activation by exposure to substrate (membrane domains)
+=Kinetics
+Michaelis-Menten: v = Vmax·S / (Km + S), S = substrate concentration, saturates at high S
+Vmax: maximal rate, all enzyme busy
+Km: substrate concentration at half Vmax, low Km = high affinity
+Competitive inhibitor: binds active site, raises Km, overcome by more substrate (statins)
+Non-competitive inhibitor: binds elsewhere, lowers Vmax
+Irreversible inhibitor: covalent (aspirin acetylates COX, nerve agents block acetylcholinesterase)
+Allosteric regulation: effector at other site changes shape
+Feedback inhibition: end product inhibits first enzyme of pathway
+=Classes (EC number)
+Oxidoreductase (EC1): oxidation/reduction (dehydrogenase, oxidase, peroxidase)
+Transferase (EC2): transfer of functional group
+- Kinase: phosphate from ATP to substrate
+- Polymerase: synthesis of long chains (DNA/RNA polymerase)
+- Transaminase: amino group between amino + keto acids (ALT + AST as liver tests)
+- Methyltransferase: -CH3 from SAM (DNA + histone methylation)
+- Acetyltransferase: -CO-CH3 (histone acetylation)
+Hydrolase (EC3): cleavage by water
+- Protease / Peptidase: proteins
+- Lipase: fats
+- Amylase: starch -> sugars (ptyalin in saliva, pancreatic)
+- Phosphatase: removes phosphate (<> kinase)
+- Nuclease: cleaves phosphodiester bond in DNA/RNA
+- GTPase: GTP -> GDP + Pi (RAS)
+Lyase (EC4): breaks bonds without water or oxidation, forms double bonds (dehydratase, decarboxylase, adenylyl cyclase)
+Isomerase (EC5): rearrangement within molecule (epimerase, racemase, topoisomerase)
+Ligase (EC6): joins molecules with covalent bond, uses ATP (DNA ligase)
+Translocase (EC7): moves molecules across membrane
+=Proteases: by catalytic residue
+Serine proteases: trypsin + chymotrypsin (digestion), elastase, thrombin + plasmin (clotting), see organs
+Cysteine proteases: caspases (apoptosis), papain (papaya) + bromelain (pineapple) as meat tenderizers
+Aspartic proteases: pepsin (stomach), renin, HIV protease
+Threonine proteases: proteasome
+Glutamic proteases: fungi
+=Notable enzymes
+Alcohol dehydrogenase: ethanol -> acetaldehyde, liver + stomach, zinc
+Aldehyde dehydrogenase (ALDH): acetaldehyde -> acetate, weak variant = alcohol flush (East Asia)
+Carbonic anhydrase: CO2 + H2O <-> HCO3- + H+, zinc, blood pH + CO2 transport, among fastest enzymes
+Cyclooxygenase (COX): arachidonic acid -> prostaglandins + thromboxane, blocked by NSAIDs + aspirin
+Aromatase: androgens -> estrogens
+Thyroid peroxidase: iodide oxidation for thyroid hormones
+Cytochrome P450 (CYP): heme monooxygenases, liver detoxification + drug metabolism, see drugs
+Lactase: lactose -> glucose + galactose, persists in adults only with mutation, see evolution
+Other enzymes: RuBisCO + nitrogenase (below), DNA polymerase + telomerase + reverse transcriptase, see genetics
+
+#Photosynthesis: light -> chemical energy, chloroplast (plants, algae), cyanobacteria
+Oxygenic: 6 CO2 + 6 H2O + light -> C6H12O6 + 6 O2, O2 from water
+Light reactions: thylakoid membrane, chlorophyll, photosystem II -> I, water splitting -> O2 + ATP + NADPH
+Calvin cycle: stroma, light-independent, RuBisCO fixes CO2 to RuBP -> 3-PGA -> G3P -> glucose, uses ATP + NADPH
+RuBisCO: most abundant protein on Earth, slow, also binds O2 (photorespiration, wasteful), Mg2+
+=Carbon fixation types: by water saving
+C3: RuBisCO directly, ~85% of plants, temperate (wheat, rice, trees)
+C4: CO2 first fixed by PEP carboxylase into C4 acid in mesophyll, released around RuBisCO in bundle sheath (Kranz anatomy), hot + sunny (maize, sugarcane, sorghum)
+CAM: stomata open at night, CO2 stored as malate, used by day, deserts (cacti, agave, pineapple)
+=Other energy sources
+Anoxygenic photosynthesis: no O2, electron donor H2S -> sulfur, green + purple sulfur bacteria
+Chemosynthesis: CO2 or CH4 -> organic matter using energy from oxidizing inorganic compounds (H2S, NH3, Fe2+), hydrothermal vents
+Radiosynthesis ?: energy from ionizing radiation via melanin, proposed for fungi (Chernobyl)
+
+#Cellular respiration: glucose + O2 -> CO2 + H2O + ATP
+Overall: C6H12O6 + 6 O2 -> 6 CO2 + 6 H2O + ~30-32 ATP
+Chain: glycolysis (cytosol) -> pyruvate oxidation -> Krebs cycle (mitochondrial matrix) -> electron transport chain + oxidative phosphorylation (inner membrane)
+Glycolysis: glucose -> 2 pyruvate + 2 ATP net + 2 NADH, no O2 needed, all organisms
+Pyruvate oxidation: pyruvate -> acetyl-CoA + CO2 + NADH (pyruvate dehydrogenase, needs B1)
+Krebs cycle / Citric acid cycle: per acetyl-CoA -> 2 CO2 + 3 NADH + 1 FADH2 + 1 GTP
+- citric -> cis-aconitic -> isocitric -> oxalosuccinic -> α-ketoglutaric -> succinyl-CoA -> succinic -> fumaric -> malic -> oxaloacetic -> (+ acetyl-CoA) citric
+-- citric acid: (COOH)CH2C(OH)(COOH)CH2COOH
+-- aconitic acid: (COOH)CH=C(COOH)CH2COOH
+-- isocitric acid: (COOH)CH(OH)CH(COOH)CH2COOH
+-- oxalosuccinic acid: (COOH)CO-CH(COOH)CH2COOH
+-- α-ketoglutaric acid: (COOH)CO-CH2CH2COOH
+-- succinic acid: (COOH)CH2CH2(COOH)
+-- fumaric acid: (COOH)CH=CH(COOH)
+-- malic acid: (COOH)CH2CH(OH)(COOH)
+-- oxaloacetic acid: (COOH)CH2CO(COOH)
+Electron transport chain: NADH + FADH2 -> complexes I-IV -> O2 final acceptor -> H2O, pumps H+ out
+ATP synthase: H+ flow back drives rotary motor -> ATP (chemiosmosis, Mitchell [1961])
+- poisons: cyanide + CO block complex IV, uncouplers -> heat (brown fat thermogenin)
+=Without oxygen
+Lactic acid fermentation: glucose -> 2 lactate + 2 ATP (muscle sprint, yogurt, sauerkraut, lactobacilli)
+Alcoholic fermentation: glucose -> 2 ethanol + 2 CO2 + 2 ATP (yeast, dough rising, beer, wine, biofuel)
+Anaerobic respiration: electron transport chain with other final acceptor than O2 (nitrate, sulfate, Fe3+, CO2 -> methane), bacteria + archaea
+Cori cycle: muscle lactate -> liver -> glucose -> muscle
+
+#Other pathways
+Glycogenesis <> glycogenolysis: glucose <-> glycogen, liver + muscle, insulin <> glucagon/adrenaline
+Gluconeogenesis: new glucose from lactate, glycerol, amino acids, liver (+ kidney), fasting
+Pentose phosphate pathway: glucose -> NADPH + ribose (nucleotides), red cells, G6PD deficiency, see diseases
+Lipogenesis: acetyl-CoA -> fatty acids, liver + fat tissue, NADPH
+β oxidation: fatty acids -> acetyl-CoA + NADH + FADH2, mitochondria
+Ketogenesis: acetyl-CoA -> ketone bodies (acetoacetate, β-hydroxybutyrate, acetone), liver, fasting + low carbohydrate, fuel for brain
+Mevalonate pathway: acetyl-CoA -> HMG-CoA -> mevalonate -> isoprenoids -> cholesterol, rate limited by HMG-CoA reductase (statin target)
+Deamination + transamination: amino acids -> keto acids + NH3
+Urea cycle: NH3 + CO2 + ATP -> urea, mainly liver
+- NH3 -> carbamoyl phosphate -> (+ ornithine) citrulline -> argininosuccinic acid -> arginine -> urea + ornithine
+Protein turnover: ubiquitin-proteasome + autophagy, see cell
+
+#Trophic types: carbon source + energy source + electron donor
+Autotroph: carbon from CO2 (plants, algae, cyanobacteria)
+Heterotroph: carbon from organic matter (animals, fungi, most bacteria)
+Phototroph: energy from light
+Chemotroph: energy from chemical oxidation
+Lithotroph: electrons from inorganic matter (H2O in plants, H2S, NH3, Fe2+)
+Organotroph: electrons from organic matter (animals, fungi)
+Feeding types by food: see ethology
+=Combinations
+Photoautotroph: plants, algae, cyanobacteria
+Chemoautotroph / Chemolithoautotroph: nitrifying bacteria, sulfur bacteria at vents, iron bacteria
+Chemoheterotroph: animals, fungi, most bacteria
+Photoheterotroph: light energy + organic carbon (purple non-sulfur bacteria, heliobacteria)
+Mixotroph: photosynthesis + feeding (Euglena, many dinoflagellates)
+=Nitrogen fixation
+Diazotroph: fixes N2 -> NH3 with nitrogenase, FeMo cofactor, O2-sensitive (Rhizobium in legume nodules, Klebsiella, Azotobacter, cyanobacteria), see ecology
+
+#Signaling pathways: signal -> receptor -> cascade -> response
+Receptor types + first/second messengers: see cell
+=Second messenger cascades
+cAMP: ligand -> GPCR -> Gs protein -> adenylyl cyclase -> cAMP -> PKA -> phosphorylation (adrenaline, glucagon)
+IP3 + DAG: ligand -> GPCR -> Gq -> phospholipase C -> IP3 (Ca2+ release from ER) + DAG (PKC)
+cGMP: NO -> guanylate cyclase -> cGMP -> PKG -> smooth muscle relaxation, ended by PDE5 (blocked by sildenafil)
+=Growth + development pathways
+MAPK/ERK: mitogen -> receptor tyrosine kinase (RTK) -> RAS -> RAF -> MEK -> ERK -> proliferation genes
+PI3K/AKT/mTOR: growth factor / insulin -> RTK -> PI3K -> AKT -> mTOR -> growth, protein synthesis, survival, PTEN brakes
+JAK-STAT: cytokine -> receptor -> JAK -> STAT -> nucleus, immune response
+WNT/β-catenin: WNT -> Frizzled -> Dishevelled -> destruction complex (Axin + APC + GSK3 + CK1) blocked -> β-catenin to nucleus -> proliferation + differentiation genes
+Hedgehog: HH (Sonic) -> Patched inhibited -> Smoothened active -> GLI, embryonic patterning
+TGF-β/BMP: ligand -> receptor serine/threonine kinase -> SMAD -> nucleus, growth control, bone
+Notch: neighbor cell contact -> Notch cleaved -> intracellular domain to nucleus, cell fate choices
+Hippo: MST -> LATS -> YAP/TAZ phosphorylated + kept out of nucleus -> stops proliferation, organ size control, Merlin upstream
+Apoptosis pathways: see cell

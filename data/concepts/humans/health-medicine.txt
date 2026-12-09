@@ -1,0 +1,338 @@
+# diseases
+N infekcia
+V nakaziť
+AN infekčný
+AN nákazlivý
+N nákaza
+N pandémia
+N epidémia
+N horúčka
+V mať horúčku
+V kašľať
+N kašeľ
+V prechladnúť
+N prechladnutie
+AN prechladnutý
+N nádcha
+N chrípka
+N alergia
+AN alergický
+N rakovina
+AN imúnny
+N imunita
+N imunitný systém
+V imunizovať
+N zápal
+N zápal pľúc
+N akné
+N nádor
+N migréna
+N kóma
+N astma
+N mor
+N obezita
+N srdcový infarkt
+N depresia
+N nadváha
+AN obézny
+AN epidemiologický
+AN vysoko nákazlivý
+AN odkázaný na opateru
+N streptokok -- druh baktérie
+N malária -- tropická choroba prenášaná komármi
+N ekzém -- kožné ochorenie
+N besnota -- vírusová choroba po uhryznutí zvieraťom
+N žltačka -- ochorenie pečene so zožltnutím kože
+N hepatitída -- zápal pečene
+N osýpky -- detská choroba s červenými škvrnami
+N kiahne -- vírusová choroba s pľuzgiermi
+N svrab -- kožná choroba od roztočov
+N vred -- hlboká rana na koži alebo sliznici
+N pôvodca choroby -- mikrób, vírus, ktorý spôsobuje chorobu
+
+# injuries-and-wounds
+N rana
+V zraniť
+N zranenie
+AN zranený
+N zranený
+AN zraniteľný
+PHR modrina
+N pomliaždenina
+N jazva
+V napúchať
+N opuch
+N zlom
+N vyrážka
+N otras mozgu
+V vymknúť si
+N vymknutie
+AN nezranený
+N krvácanie
+N bodnutie
+AN otrávený (jedom)
+N kŕč
+V vykĺbiť
+N chrasta -- zaschnutá kôra na rane
+N popálenina -- poškodenie kože ohňom alebo teplom
+AN pomliaždený -- s pomliaždeninou
+N bradavica -- malý kožný výrastok
+V vykrvácať -- zomrieť stratou krvi
+N seknutie v krížoch -- náhla bolesť v krížoch
+V zmrzačiť -- spôsobiť trvalé poškodenie tela
+N mozoľ -- zhrubnutá koža
+N hnis -- žltá tekutina v zapálenej rane
+V hnisať -- tvoriť hnis
+AN hnisavý -- plný hnisu
+AN opuchnutý -- zväčšený opuchom
+N čierna bodka -- upchatý pór na koži
+N pálenie záhy -- pálenie v pažeráku
+N podráždenie -- podráždenie kože, očí, slizníc
+N pľuzgier
+
+# symptoms-and-feelings
+AN zdravý : adverb zdravo
+N zdravie
+AN nezdravý : adverb nezdravo
+V uzdraviť sa
+AN zdravotnícko-politický
+AN chorý
+N choroba
+V ochorieť
+N ochorenie
+N chorý
+N nemocnica
+N zdravotná sestra
+N sanitka
+N bolesť
+V bolieť
+AN bolestivý : adverb bolestivo
+AN bezbolestný : adverb bezbolestne
+N bolesť hlavy
+N bolesť zubov
+N bolesť brucha
+N bolesť hrdla
+N liek proti bolesti
+V kýchať
+N symptóm
+AN príznačný
+AN chromý
+N ochrnutie
+V paralyzovať
+AN ochrnutý
+N závrat
+AN so závratom
+AN nevoľný : adverb nevoľno
+N nevoľnosť
+V zvracať
+N mdloba
+AN v mdlobách
+PHR omdlieť
+AN v bezvedomí
+V trpieť
+V utrpieť
+AN nespavý
+N nespavosť
+N porucha
+AN bez porúch
+AN chronický
+N záchvat
+N mozgová príhoda
+AN náchylný
+N cukrovka
+N bolesti chrbta
+N ťažkosti
+AN traumatický
+AN smrteľne chorý -- chorý na smrť
+AN omráčený -- ohlušený a v šoku
+AN malátny -- slabý a ospalý
+AN ochabnutý -- bez sily a napätia
+AN podnapitý -- mierne opitý
+N kontrakcia -- sťah maternice pri pôrode
+
+# medical-care
+AN slepý
+AN vidiaci
+V prekážať
+AN zdravotne postihnutý
+N postihnutie
+PHR prebrať sa
+N izolácia (oddelenie)
+N krvný tlak
+N krvná skupina
+N odber krvi
+N hnačka
+N vedľajší účinok
+N drogy
+N výsledok vyšetrenia
+N ohrozenie života
+AN sexuálny
+AN psychický
+AN ambulantný
+AN stacionárny
+AN zdravotný
+V narušiť
+V aplikovať
+V zdecimovať
+AN jednooký
+AN prašivý -- postihnutý prašinou, chrastavitý
+
+# remedies-and-supplies
+N medicína
+AN lekársky
+AN intenzívnej medicíny
+N tabletka
+N pilulka
+N masť
+N obväz
+N náplasť
+N injekcia
+V očkovať
+N očkovanie
+N vakcína
+N antibiotikum
+N sadra
+N antiseptikum
+N injekčná striekačka -- na podanie injekcie
+
+# care-and-recovery
+N liek
+V vyliečiť
+N liečenie
+AN liečiteľný
+AN nevyliečiteľný
+V zahojiť sa
+V liečiť
+N liečba
+V zotaviť sa
+N zotavenie
+AN oddychový
+N terapia
+N terapeut
+N masáž
+V masírovať
+N karanténa
+V ošetrovať
+N ošetrovanie
+N ošetrovateľka
+N záchrana
+N liečebný pobyt
+N rehabilitácia
+V zmierniť
+V resuscitovať
+AN terapeutický
+N hypnóza -- stav podobný spánku navodený inou osobou
+
+# diagnosis-and-surgery
+N operácia
+V operovať
+V vyšetriť
+N vyšetrenie
+N preventívna prehliadka
+N diagnóza
+V diagnostikovať
+N röntgen
+V röntgenovať
+N röntgenová snímka
+N transplantácia
+N darca
+N milodar
+N darca orgánu
+N narkóza
+N ultrazvuk
+N stetoskop
+AN sterilný
+V sterilizovať
+AN psychiatrický
+N pitva -- skúmanie mŕtveho tela
+N skalpel -- chirurgický nôž
+
+# medical-people-places
+N lekár
+N lekárka
+N zubár
+N veterinár : of lekár @ zvieratá
+N obvodný lekár
+N lekár záchrannej služby
+N chirurg
+N pacient
+N pacientka
+N klinika
+AN klinický
+N lekáreň
+N lekárnik
+N lekárnička
+N núdzový prípad
+N záchranár
+N teplomer
+N invalidný vozík
+N barla
+N nosidlá
+N pôrodná asistentka
+N psychiater
+N psychiatria
+N oddelenie (nemocničné)
+N ordinácia
+V praktizovať
+N jednotka intenzívnej starostlivosti
+N zdravotný úrad
+N klinické centrum
+N zdravotná poisťovňa
+N zdravotné poistenie
+N pohotovosť
+N ordinačné hodiny
+N čakáreň
+N odborný lekár
+N detský lekár
+N domov pre seniorov (ošetrovateľský)
+N domov dôchodcov
+N opatrovateľská služba
+N záchranná služba
+N očkovací preukaz
+N kozmetika
+AN kozmetický
+N zdravotníctvo
+N uzdravený
+N márnica -- miesto pre mŕtvych
+N šarlatán -- nepoctivý lekár
+
+# hygiene-substances
+N hygiena
+AN hygienický : adverb hygienicky
+N jed
+AN jedovatý : adverb jedovato
+V otráviť
+N otrava
+N protijed
+N tabak
+N cigareta
+V fajčiť
+N fajčiar
+N nefajčiar
+AN opitý
+AN triezvy : adverb triezvo
+N diéta
+N vitamín
+N vírus
+AN vírusový
+N baktéria
+N závislosť (choroba)
+AN závislý (na droge)
+N kalória
+N droga
+N konope
+N steh
+N sprchový gél -- mydlo na sprchovanie
+V kúpať sa -- ísť sa umyť do vody
+V drhnúť -- čistiť silným trením
+V zmyť -- odstrániť vodou
+N rúško -- ochrana úst a nosa
+V mydliť
+N inzulín
+N cholesterol
+N glukóza
+
+# more
+N potrat
+N samovražda
+N kokaín

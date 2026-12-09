@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night sky</title>
+<style>
+:root { --bg: #04060b; --panel: rgba(11, 15, 25, .9); --fg: #d6dbe6; --mute: #8a93a6; --line: #273047; --accent: #e8c66a; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--fg); font: 13px/1.4 system-ui, sans-serif; overflow: hidden; }
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+canvas.drag { cursor: grabbing; }
+#panel { position: fixed; top: 8px; left: 8px; width: min(300px, calc(100% - 16px)); max-height: calc(100% - 16px); overflow: auto;
+         background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px 8px; box-sizing: border-box; }
+#panel.closed { width: auto; }
+#panel.closed .body { display: none; }
+.head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.head b { font-size: 14px; }
+h2 { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--mute); margin: 10px 0 3px; }
+input, select, button { font: inherit; color: var(--fg); background: #111726; border: 1px solid var(--line); border-radius: 4px; padding: 2px 5px; }
+input[type=number] { width: 72px; }
+input[type=range] { flex: 1; padding: 0; }
+button { cursor: pointer; } button:hover, select:hover { border-color: #4a5675; }
+button.on { border-color: var(--accent); color: var(--accent); }
+.row { display: flex; gap: 4px; align-items: center; margin: 3px 0; flex-wrap: wrap; position: relative; }
+.row > input[type=text] { flex: 1; min-width: 0; }
+.row > select { flex: 1; min-width: 0; }
+.row label { white-space: nowrap; }
+.checks { display: grid; grid-template-columns: 1fr 1fr; gap: 1px 6px; }
+.checks label { display: flex; gap: 4px; align-items: center; color: var(--fg); }
+.note { color: var(--mute); font-size: 12px; }
+.sugg { position: absolute; z-index: 2; left: 0; right: 0; top: 100%; background: #0e1320; border: 1px solid var(--line); border-radius: 4px; max-height: 260px; overflow: auto; }
+.sugg div { padding: 3px 6px; cursor: pointer; } .sugg div:hover, .sugg div.hi { background: #1b2337; }
+.sugg span { color: var(--mute); }
+#info { position: fixed; right: 8px; bottom: 30px; width: min(320px, calc(100% - 16px)); background: var(--panel); border: 1px solid var(--line);
+        border-radius: 8px; padding: 8px 10px; box-sizing: border-box; }
+#info h3 { margin: 0 0 2px; font-size: 15px; color: var(--accent); }
+#info .x { float: right; border: 0; background: none; color: var(--mute); font-size: 16px; padding: 0 2px; }
+#info p { margin: 3px 0; }
+#status { position: fixed; left: 8px; right: 8px; bottom: 6px; color: var(--mute); font-size: 12px; pointer-events: none; text-align: right; text-shadow: 0 0 3px #000; }
+#error { position: fixed; inset: 40% 10% auto; text-align: center; color: #f99; }
+@media (max-width: 640px) { #info { bottom: 26px; } #status { font-size: 11px; } }
+</style>
+</head>
+<body>
+<canvas id="sky"></canvas>
+<div id="panel">
+  <div class="head"><b>Night sky</b><button id="fold" title="Fold the panel">☰</button></div>
+  <div class="body">
+    <h2>Place</h2>
+    <div class="row"><input id="place" type="text" placeholder="City…" autocomplete="off" spellcheck="false"><button id="here" title="This device's location">Here</button><div class="sugg" id="placeSugg" hidden></div></div>
+    <div class="row"><label>lat <input id="lat" type="number" step="0.01" min="-90" max="90"></label><label>lon <input id="lon" type="number" step="0.01" min="-180" max="180"></label></div>
+
+    <h2>Time</h2>
+    <div class="row"><input id="when" type="text" spellcheck="false" title="YYYY-MM-DD HH:MM in the zone below. Years are astronomical: 0 is 1 BC, -0499 is 500 BC. Before 1582-10-15 the Julian calendar."><button id="now">Now</button></div>
+    <div class="row"><select id="zone"></select><input id="offset" type="number" step="0.25" min="-14" max="14" title="Hours from UTC" hidden></div>
+    <div class="row" id="steps"></div>
+    <div class="row"><button id="play" title="Let time run">▶</button><select id="speed"></select></div>
+    <div class="note" id="calnote"></div>
+
+    <h2>Conditions</h2>
+    <div class="row"><label for="bortle">Sky</label><select id="bortle"></select></div>
+    <div class="row"><label for="air">Air</label><select id="air"></select></div>
+    <div class="row"><label for="clouds">Clouds</label><input id="clouds" type="range" min="0" max="100" step="5"><span id="cloudsV" class="note"></span></div>
+    <div class="row"><label for="horizon">Horizon</label><select id="horizon"></select></div>
+
+    <h2>Show</h2>
+    <div class="checks" id="show"></div>
+
+    <h2>Look</h2>
+    <div class="row" id="look"></div>
+    <div class="row"><input id="find" type="text" placeholder="Find a star, planet, constellation…" autocomplete="off" spellcheck="false"><div class="sugg" id="findSugg" hidden></div></div>
+    <p class="note">Drag to turn your head (the arrow keys too). Point at a star, planet or constellation for its name and figure; click it to select it, click it again to let go. The Sun (and Moon) are left out: the sky is always shown as at night.</p>
+  </div>
+</div>
+<div id="info" hidden></div>
+<div id="status"></div>
+<div id="error" hidden></div>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script type="module">
+import * as A from "./js/sky/astro.js";
+
+const DEG = A.DEG, $ = (id) => document.getElementById(id);
+const mod = (x, m) => ((x % m) + m) % m;
+const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+const mix = (a, b, t) => a.map((x, i) => x + (b[i] - x) * t);
+
+// --- settings ----------------------------------------------------------------------------------------------------------
+
+// Bortle's dark-sky scale: the faintest star the eye sees at the zenith (naked-eye limiting magnitude)
+const BORTLE = [[7.8, "excellent dark site"], [7.3, "truly dark site"], [6.8, "rural sky"], [6.3, "rural / suburban"],
+                [5.8, "suburban sky"], [5.3, "bright suburban sky"], [4.8, "suburban / urban"], [4.3, "city sky"], [3.8, "inner city"]];
+// extinction: magnitudes the air takes from a star per air mass
+const AIR = [[0.12, "very clear (mountain)"], [0.2, "clear"], [0.3, "average"], [0.45, "hazy"], [0.7, "very hazy"]];
+const HORIZONS = { sea: "sea / flat plain", open: "open country", hills: "hills", forest: "forest clearing", town: "town", mountains: "mountain valley" };
+// (unticked, figures and names show only for what the pointer is over or what is selected)
+const SHOW = { lines: ["Figures", 0], areas: ["Areas", 0], bounds: ["Boundaries", 0], cnames: ["Constellation names", 0],
+               snames: ["Star names", 0], pnames: ["Planet names", 0], ecl: ["Ecliptic", 0], eq: ["Equatorial grid", 0],
+               altaz: ["Alt / az grid", 0], milky: ["Milky Way", 1], ground: ["Solid ground", 1] };
+const SPEEDS = [[1, "real time"], [60, "1 min / s"], [600, "10 min / s"], [3600, "1 hour / s"], [86400, "1 day / s"]];
+const STEPS = [[-365.25, "−1 y"], [-1, "−1 d"], [-1 / 24, "−1 h"], [-10 / 1440, "−10 m"], [10 / 1440, "+10 m"], [1 / 24, "+1 h"], [1, "+1 d"], [365.25, "+1 y"]];
+const LOOK = [[0, "N"], [90, "E"], [180, "S"], [270, "W"]];
+const PLANET_RGB = { Mercury: [205, 195, 185], Venus: [255, 252, 238], Mars: [255, 165, 125], Jupiter: [255, 238, 212],
+                     Saturn: [242, 222, 168], Uranus: [190, 232, 238], Neptune: [155, 178, 255] };
+const AREA_RGB = [[90, 120, 200], [200, 120, 90], [100, 180, 120], [190, 170, 80], [160, 100, 190]];
+
+const FOV = 100;           // degrees across the screen's longer side: about what the eyes take in without turning
+const S = { lat: 51.4779, lon: 0, place: "Greenwich, GB", zone: "device", offset: 0, bortle: 3, air: 1, clouds: 0, horizon: "open",
+            az: 180, alt: 25, speed: 600, show: Object.fromEntries(Object.entries(SHOW).map(([k, v]) => [k, v[1]])),
+            jd: nowJd(), playing: false, sel: null, hover: null, v: 2 };
+const SAVED = ["v", "lat", "lon", "place", "zone", "offset", "bortle", "air", "clouds", "horizon", "az", "alt", "speed", "show"];
+let stored = null;
+try {
+    stored = localStorage.getItem("sky");
+    const got = JSON.parse(stored || "{}");
+    if (got.v !== S.v) delete got.show;                             // (saved before names went on hover: the new defaults)
+    delete got.fov;
+    Object.assign(S, got, { v: S.v, show: { ...S.show, ...got.show } });     // (a layer added since: its default)
+} catch (e) { /* no storage: defaults */ }
+const save = () => { try { localStorage.setItem("sky", JSON.stringify(Object.fromEntries(SAVED.map((k) => [k, S[k]])))); } catch (e) { /* none */ } };
+
+function nowJd() { return Date.now() / 864e5 + 2440587.5; }
+
+// --- noise (clouds, the horizon) --------------------------------------------------------------------------------------
+
+function hash(i, j, seed) {
+    let h = (Math.imul(i, 374761393) + Math.imul(j, 668265263) + Math.imul(seed, 1442695041)) | 0;
+    h = Math.imul(h ^ (h >>> 13), 1274126177);
+    return ((h ^ (h >>> 16)) >>> 0) / 4294967296;
+}
+function noise(x, y, seed) {
+    const i = Math.floor(x), j = Math.floor(y), fx = x - i, fy = y - j, u = fx * fx * (3 - 2 * fx), v = fy * fy * (3 - 2 * fy);
+    const a = hash(i, j, seed), b = hash(i + 1, j, seed), c = hash(i, j + 1, seed), d = hash(i + 1, j + 1, seed);
+    return a + (b - a) * u + (c - a) * v + (a - b - c + d) * u * v;
+}
+function fbm(x, y, seed, oct = 4) {
+    let s = 0, w = 0.5, t = 0;
+    for (let o = 0; o < oct; o++) { s += w * noise(x, y, seed + o); t += w; x *= 2.03; y *= 2.03; w *= 0.5; }
+    return s / t;
+}
+
+// --- data -------------------------------------------------------------------------------------------------------------
+
+function parseCSV(text) {
+    const lines = text.trim().split("\n"), keys = lines[0].split(","), out = new Array(lines.length - 1);
+    for (let n = 1; n < lines.length; n++) {
+        const l = lines[n];
+        let f;
+        if (!l.includes('"')) f = l.split(",");
+        else {                                          // quoted fields
+            f = []; let cur = "", q = false;
+            for (let i = 0; i < l.length; i++) {
+                const ch = l[i];
+                if (q) { if (ch === '"') { if (l[i + 1] === '"') { cur += '"'; i++; } else q = false; } else cur += ch; }
+                else if (ch === '"') q = true; else if (ch === ",") { f.push(cur); cur = ""; } else cur += ch;
+            }
+            f.push(cur);
+        }
+        const o = {};
+        for (let i = 0; i < keys.length; i++) o[keys[i]] = f[i] ?? "";
+        out[n - 1] = o;
+    }
+    return out;
+}
+
+let ST, CONS, BND, ELS, PLACES, FIND, GROUND, F, PL = [];
+const CON = new Map();                                  // abbreviation -> constellation
+
+function loadStars(rows) {
+    const n = rows.length, f64 = () => new Float64Array(n), f32 = () => new Float32Array(n);
+    ST = { n, ra: f64(), dec: f64(), pmra: f64(), pmdec: f64(), mag: f32(), col: new Uint8Array(n), hip: new Int32Array(n),
+           name: new Array(n), desig: new Array(n), con: new Array(n), byHip: new Map(), epoch: NaN,
+           u: new Float64Array(3 * n), h: new Float32Array(3 * n), az: f32(), alt: f32(), meff: f32(), drawn: new Int32Array(n), sx: f32(), sy: f32() };
+    rows.forEach((r, i) => {
+        ST.ra[i] = +r.ra; ST.dec[i] = +r.dec; ST.pmra[i] = +r.pmra || 0; ST.pmdec[i] = +r.pmdec || 0; ST.mag[i] = +r.mag;
+        ST.col[i] = clamp(Math.round((+r.bv + 0.4) / 2.4 * 23), 0, 23) | 0; ST.hip[i] = +r.hip || 0;
+        ST.name[i] = r.name; ST.desig[i] = r.desig; ST.con[i] = r.con;
+        if (ST.hip[i]) ST.byHip.set(ST.hip[i], i);
+    });
+}
+
+// each star where its proper motion has taken it, years from J2000
+function moveStars(years) {
+    for (let i = 0; i < ST.n; i++) {
+        const v = A.moved(ST.ra[i], ST.dec[i], ST.pmra[i], ST.pmdec[i], years);
+        ST.u[3 * i] = v[0]; ST.u[3 * i + 1] = v[1]; ST.u[3 * i + 2] = v[2];
+    }
+    ST.epoch = years;
+}
+
+// the constellations: figures (star indices), outlines from the IAU boundary edges (B1875, chained by their vertices)
+function loadConstellations(rows, edges) {
+    CONS = rows.map((r) => ({ abbr: r.abbr, name: r.name, english: r.english,
+        lines: r.lines.split(" ").map((l) => l.split("-").map((h) => ST.byHip.get(+h))), rings: [], ll: [] }));
+    for (const c of CONS) { CON.set(c.abbr, c); c.fig = [...new Set(c.lines.flat())]; }
+    const toJ2000 = A.fromB1875();
+    const dense = (e) => {                              // a parallel's edge every degree at most (a meridian's is a great circle)
+        const ra1 = +e.ra1, ra2 = +e.ra2, d1 = +e.dec1, d2 = +e.dec2;
+        if (e.kind === "M") return [[ra1, d1], [ra2, d2]];
+        const span = mod(ra2 - ra1, 360), n = Math.max(1, Math.ceil(span));
+        return Array.from({ length: n + 1 }, (_, i) => [ra1 + span * i / n, d1]);
+    };
+    BND = [];
+    const byCode = new Map();
+    for (const e of edges) {
+        const pts = dense(e);
+        BND.push(pts.map(([ra, dec]) => A.apply(toJ2000, A.vec(ra, dec))));
+        for (const code of [e.a, e.b]) {
+            if (!byCode.has(code)) byCode.set(code, []);
+            byCode.get(code).push({ from: +e.from, to: +e.to, pts });
+        }
+    }
+    for (const [code, list] of byCode) {
+        const c = CON.get(code.slice(0, 3));
+        const first = list[0], left = new Set(list.slice(1)), ring = [...first.pts];
+        let at = first.to;
+        while (at !== first.from) {                     // on to the edge that starts or ends where this one ended
+            const next = [...left].find((x) => x.from === at || x.to === at);
+            if (!next) { console.warn("outline does not close:", code); break; }
+            left.delete(next);
+            const fwd = next.from === at;
+            ring.push(...(fwd ? next.pts : [...next.pts].reverse()).slice(1));
+            at = fwd ? next.to : next.from;
+        }
+        if (left.size) console.warn(code, left.size, "edges left over");
+        let poly = { type: "Polygon", coordinates: [ring] };
+        if (d3.geoArea(poly) > 2 * Math.PI) poly = { type: "Polygon", coordinates: [[...ring].reverse()] };
+        c.ll.push(poly);                                // (for a look-up: in which constellation is a point)
+        c.rings.push(poly.coordinates[0].map(([ra, dec]) => A.apply(toJ2000, A.vec(ra, dec))));
+    }
+    for (const c of CONS) c.area = c.ll.reduce((s, p) => s + d3.geoArea(p), 0) / DEG / DEG;
+    // a colour each, no two neighbours alike (the areas layer)
+    const next = new Map(CONS.map((c) => [c.abbr, new Set()]));
+    for (const e of edges) { const a = e.a.slice(0, 3), b = e.b.slice(0, 3); if (a !== b) { next.get(a).add(b); next.get(b).add(a); } }
+    for (const c of [...CONS].sort((a, b) => next.get(b.abbr).size - next.get(a.abbr).size)) {
+        const used = new Set([...next.get(c.abbr)].map((a) => CON.get(a).color));
+        c.color = AREA_RGB.findIndex((_, i) => !used.has(i));
+        if (c.color < 0) c.color = 0;
+    }
+}
+
+// colours: a star's tint from its B-V (24 steps), paler the fainter it is (the eye sees colour in bright stars only)
+const TINT = Array.from({ length: 24 }, (_, i) => A.starColor(i / 23 * 2.4 - 0.4));
+const PALE = 5;
+const STAR_FILL = TINT.map((rgb) => Array.from({ length: PALE + 1 }, (_, s) => {
+    const c = mix([255, 255, 255], rgb, s / PALE * 0.85).map(Math.round);
+    return `rgb(${c})`;
+}));
+
+// --- the horizon ------------------------------------------------------------------------------------------------------
+
+// the ground's outline against the sky: [[azimuth, altitude]] around, and its altitude every half degree
+function horizonProfile(kind) {
+    const around = (az, r, seed, oct) => fbm(50 + r * Math.cos(az * DEG), 50 + r * Math.sin(az * DEG), seed, oct);
+    const pts = [];
+    if (kind === "town") {                              // roofs: blocks of a few degrees, now and then a gap
+        for (let az = 0, k = 0; az < 360; k++) {
+            const end = Math.min(360, az + 2 + 9 * hash(k, 1, 7));
+            const h = hash(k, 2, 7) < 0.25 ? 1 + 2 * hash(k, 3, 7) : 4 + 16 * hash(k, 4, 7) ** 1.5;
+            pts.push([az, h], [end, h]);
+            az = end;
+        }
+    } else {
+        for (let i = 0; i <= 720; i++) {
+            const az = i / 2;
+            pts.push([az, kind === "sea" ? 0
+                : kind === "open" ? 0.15 + 1.8 * around(az, 3, 11, 3) ** 2
+                : kind === "hills" ? 0.3 + 8 * around(az, 3, 12, 4) ** 2
+                : kind === "forest" ? 4 + 6 * around(az, 4, 13, 3) + 3 * around(az, 70, 14, 2) ** 2
+                : 2 + 26 * around(az, 2.5, 15, 5) ** 1.8]);
+        }
+    }
+    const at = new Float32Array(721);
+    for (let i = 0, j = 0; i <= 720; i++) {
+        const az = i / 2;
+        while (j < pts.length - 2 && pts[j + 1][0] <= az) j++;
+        const [a0, h0] = pts[j], [a1, h1] = pts[j + 1];
+        at[i] = a1 > a0 ? h0 + (h1 - h0) * clamp((az - a0) / (a1 - a0), 0, 1) : Math.max(h0, h1);
+    }
+    let ground = { type: "Polygon", coordinates: [[...pts, pts[0]]] };
+    if (!d3.geoContains(ground, [0, -90])) ground = { type: "Polygon", coordinates: [[...pts, pts[0]].reverse()] };
+    return { at, ground, line: { type: "LineString", coordinates: pts } };
+}
+const horizonAt = (az) => GROUND.at[Math.round(mod(az, 360) * 2)];
+
+// --- the sky's light ---------------------------------------------------------------------------------------------------
+
+const lightPollution = () => (S.bortle - 1) / 8;
+function skyColors() {
+    const t = lightPollution(), k = AIR[S.air][0];
+    return {
+        zen: mix([2, 4, 10], [50, 45, 44], t ** 1.4),
+        hor: mix([9, 13, 26], [128, 100, 74], t ** 1.1).map((x) => x * (0.85 + k)),
+        width: 7 + 12 * t + 10 * k,                     // the glow's height over the horizon, degrees
+        cloud: mix([3, 4, 6], [150, 122, 98], t ** 0.8),
+        ground: mix([5, 6, 8], [30, 27, 25], t),
+    };
+}
+
+// clouds: a layer at a height of 1, its pattern drifting with the wind; seen at a low angle, an even haze of its cover
+function windAt(jd) {
+    const h = mod(jd * 24, 100000) * 0.6;
+    return [h * 0.8, h * 0.6];
+}
+function cloudAt(az, alt) {
+    const cov = S.clouds / 100;
+    if (cov <= 0) return 0;
+    if (cov >= 1) return 1;
+    const a = Math.max(alt, 1.5) * DEG, dist = Math.cos(a) / Math.sin(a);
+    const x = dist * Math.sin(az * DEG) * 0.35 + F.wind[0], y = dist * Math.cos(az * DEG) * 0.35 + F.wind[1];
+    const thr = 0.5 + (0.5 - cov) * 0.62;
+    const d = clamp((fbm(x, y, 3) - thr) / 0.1 + 0.5, 0, 1);
+    const far = Math.min(1, dist / 12);
+    return d * (1 - far) + Math.min(1, cov * 1.15) * far;
+}
+// the Milky Way's glow at a galactic direction (unit vector): a band along the galactic plane, wide and bright towards
+// the centre in Sagittarius, split by the dust of the Great Rift from Cygnus to Sagittarius, mottled -- 0 ... ~1
+function milkyWay(g) {
+    const l = Math.atan2(g[1], g[0]) / DEG, b = Math.asin(clamp(g[2], -1, 1)) / DEG;
+    const core = Math.exp(-((l / 45) ** 2)), w = 6 + 8 * core;
+    let I = (0.3 + 0.7 * core) * Math.exp(-((b / w) ** 2));
+    if (l > -15 && l < 80) I *= 1 - 0.55 * Math.exp(-(((b - 1) / 2.5) ** 2)) * Math.exp(-(((l - 30) / 35) ** 2));
+    return I * (0.65 + 0.7 * fbm(9 * g[0] + 4 * g[2] + 40, 9 * g[1] - 4 * g[2] + 40, 21, 3));
+}
+const cloudDim = (d) => d <= 0 ? 0 : d >= 0.95 ? 20 : -2.5 * Math.log10(1 - d);
+
+// --- time and place -----------------------------------------------------------------------------------------------------
+
+const deviceZone = Intl.DateTimeFormat().resolvedOptions().timeZone || "this device";
+function zoneHours(jdUT) {
+    if (S.zone === "utc") return 0;
+    if (S.zone === "lmt") return S.lon / 15;
+    if (S.zone === "fixed") return +S.offset || 0;
+    const d = new Date((jdUT - 2440587.5) * 864e5);
+    return isNaN(d) ? S.lon / 15 : -d.getTimezoneOffset() / 60;
+}
+const localToUT = (jdLocal) => { const ut = jdLocal - zoneHours(jdLocal) / 24; return jdLocal - zoneHours(ut) / 24; };
+const pad = (n, w = 2) => String(n).padStart(w, "0");
+const yearText = (y) => (y < 0 ? "-" : "") + pad(Math.abs(y), 4);
+function dateText(jdUT, withDate = true) {
+    const c = A.calendar(jdUT + zoneHours(jdUT) / 24);
+    return (withDate ? `${yearText(c.y)}-${pad(c.m)}-${pad(c.d)} ` : "") + `${pad(c.h)}:${pad(c.min)}`;
+}
+function parseDate(text) {
+    const m = text.trim().match(/^(-?\d{1,6})-(\d{1,2})-(\d{1,2})(?:[ T]+(\d{1,2})(?::(\d{1,2}))?(?::(\d{1,2}))?)?$/);
+    if (!m) return null;
+    const [y, mo, d, h = 0, mi = 0, s = 0] = m.slice(1).map((x) => (x === undefined ? undefined : +x));
+    if (mo < 1 || mo > 12 || d < 1 || d > 31 || h > 24 || mi > 59 || s > 59) return null;
+    return localToUT(A.julianDay(y, mo, d, h, mi, s));
+}
+
+// --- one moment: every object's place in the sky -------------------------------------------------------------------------
+
+// a direction (unit vector) through a frame to the observer's [azimuth, apparent altitude]
+const seen = (M, v) => { const [az, alt] = A.lonLat(A.apply(M, v)); return [az, A.apparent(alt)]; };
+
+function compute() {
+    const jd = S.jd, dT = A.deltaT(jd), tt = jd + dT / 86400, T = (tt - A.J2000) / 36525;
+    const lst = mod(A.gmst(jd) + S.lon, 360);
+    const P = A.precession(T), H = A.horizon(lst, S.lat), M = A.mul(H, P), k = AIR[S.air][0];
+    F = { jd, tt, T, dT, lst, P, H, M, k, wind: windAt(jd) };
+    const years = (tt - A.J2000) / 365.25;
+    if (!(Math.abs(years - ST.epoch) < 0.05)) moveStars(years);
+    const u = ST.u, h = ST.h, clouds = S.clouds > 0;
+    for (let i = 0; i < ST.n; i++) {
+        const x = u[3 * i], y = u[3 * i + 1], z = u[3 * i + 2];
+        const N = M[0] * x + M[1] * y + M[2] * z, E = M[3] * x + M[4] * y + M[5] * z, U = M[6] * x + M[7] * y + M[8] * z;
+        h[3 * i] = N; h[3 * i + 1] = E; h[3 * i + 2] = U;
+        const az = mod(Math.atan2(E, N) / DEG, 360), alt = A.apparent(Math.asin(clamp(U, -1, 1)) / DEG);
+        ST.az[i] = az; ST.alt[i] = alt;
+        ST.meff[i] = ST.mag[i] + k * (A.airmass(alt) - 1) + (clouds && alt > -1 ? cloudDim(cloudAt(az, alt)) : 0);
+    }
+    PL = A.planets(ELS, tt).map((p) => {
+        const hv = A.apply(M, p.v), [az, alt] = seen(M, p.v);
+        return { ...p, h: hv, az, alt, meff: p.mag + k * (A.airmass(alt) - 1) + (clouds && alt > -1 ? cloudDim(cloudAt(az, alt)) : 0) };
+    });
+    const pt = (i) => [ST.az[i], ST.alt[i]];
+    for (const c of CONS) {
+        c.geo = { type: "MultiLineString", coordinates: c.lines.flatMap((l) => l.slice(1).map((s, j) => [pt(l[j]), pt(s)])) };
+        let ring = c.rings.map((r) => r.map((v) => seen(M, v)));
+        c.area_geo = { type: "MultiPolygon", coordinates: ring.map((r) => [d3.geoArea({ type: "Polygon", coordinates: [r] }) > 2 * Math.PI ? r.reverse() : r]) };
+        const m = [0, 0, 0];
+        for (const i of c.fig) for (let a = 0; a < 3; a++) m[a] += u[3 * i + a];
+        c.label = seen(M, m.map((x) => x / Math.hypot(...m)));
+    }
+    F.bounds = { type: "MultiLineString", coordinates: BND.map((e) => e.map((v) => seen(M, v))) };
+    const eps = A.obliquity(T) * DEG;
+    F.ecliptic = { type: "LineString", coordinates: Array.from({ length: 181 }, (_, i) => {
+        const l = i * 2 * DEG; return seen(H, [Math.cos(l), Math.sin(l) * Math.cos(eps), Math.sin(l) * Math.sin(eps)]); }) };
+    F.equator = { type: "MultiLineString", coordinates: [
+        ...Array.from({ length: 24 }, (_, i) => Array.from({ length: 41 }, (_, j) => seen(H, A.vec(i * 15, -80 + j * 4)))),
+        ...[-75, -60, -45, -30, -15, 0, 15, 30, 45, 60, 75].map((d) => Array.from({ length: 121 }, (_, j) => seen(H, A.vec(j * 3, d)))),
+    ] };
+    showTime();
+    info();
+}
+
+// --- drawing ---------------------------------------------------------------------------------------------------------
+
+const canvas = $("sky"), ctx = canvas.getContext("2d"), bg = document.createElement("canvas"), bgx = bg.getContext("2d");
+const proj = d3.geoStereographic().precision(0.4), path = d3.geoPath(proj, ctx);
+const ALTAZ = d3.geoGraticule().step([15, 10])();
+let W = 0, H = 0, view, labels;
+
+function setView() {
+    const dpr = window.devicePixelRatio || 1;
+    W = innerWidth; H = innerHeight;
+    if (canvas.width !== Math.round(W * dpr) || canvas.height !== Math.round(H * dpr)) { canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr); }
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const scale = Math.max(W, H) / 2 / Math.tan(FOV / 4 * DEG);
+    const clip = Math.min(179, 2 * Math.atan(Math.hypot(W, H) / 2 / scale) / DEG + 2);
+    proj.rotate([-S.az, -S.alt, 0]).scale(scale).translate([W / 2, H / 2]).clipAngle(clip);
+    view = { f: A.vec(S.az, S.alt), cos: Math.cos(clip * DEG), scale };
+}
+const inView = (hv) => hv[0] * view.f[0] + hv[1] * view.f[1] + hv[2] * view.f[2] > view.cos;
+
+function drawBackground(col) {
+    const step = 6, bw = Math.ceil(W / step), bh = Math.ceil(H / step);
+    if (bg.width !== bw || bg.height !== bh) { bg.width = bw; bg.height = bh; }
+    const img = bgx.createImageData(bw, bh), d = img.data;
+    // the Milky Way: plain from a dark site, gone under a city's sky; dimmed by the air like a star
+    const mw = S.show.milky ? clamp((4.6 - S.bortle) / 3.6, 0, 1) : 0, k = AIR[S.air][0];
+    const Q = A.mul(A.GALACTIC, A.mul(A.transpose(F.P), A.transpose(F.H)));
+    for (let y = 0; y < bh; y++)
+        for (let x = 0; x < bw; x++) {
+            const ll = proj.invert([x * step + step / 2, y * step + step / 2]);
+            let c = col.hor;
+            if (ll && isFinite(ll[1])) {
+                const alt = ll[1];
+                c = mix(col.zen, col.hor, Math.exp(-Math.max(alt, 0) / col.width));
+                const cl = S.clouds > 0 && alt > -1 ? cloudAt(ll[0], alt) : 0;
+                if (mw > 0 && alt > -1) {
+                    const I = mw * milkyWay(A.apply(Q, A.vec(ll[0], ll[1]))) * 10 ** (-0.4 * k * (A.airmass(alt) - 1)) * (1 - cl);
+                    c = [c[0] + 62 * I, c[1] + 66 * I, c[2] + 78 * I];
+                }
+                if (cl > 0) c = mix(c, col.cloud, cl * 0.92);
+            }
+            const o = 4 * (y * bw + x);
+            d[o] = c[0]; d[o + 1] = c[1]; d[o + 2] = c[2]; d[o + 3] = 255;
+        }
+    bgx.putImageData(img, 0, 0);
+    ctx.imageSmoothingEnabled = true;
+    ctx.drawImage(bg, 0, 0, bw * step, bh * step);
+}
+
+function stroke(geo, style, width = 1, dash = []) {
+    ctx.beginPath(); path(geo);
+    ctx.strokeStyle = style; ctx.lineWidth = width; ctx.setLineDash(dash); ctx.stroke(); ctx.setLineDash([]);
+}
+
+// a point of light: d magnitudes brighter than the faintest seen, its colour paler the fainter it is
+function light(x, y, d, tint, alpha = 1) {
+    const r = Math.min(5.5, 0.5 * 10 ** (0.088 * d)), a = Math.min(1, 0.22 + 0.4 * d) * alpha;
+    if (d > 6) {
+        const g = ctx.createRadialGradient(x, y, 0, x, y, r * 4);
+        g.addColorStop(0, `rgba(255,255,255,${0.14 * Math.min(1, (d - 6) / 4) * alpha})`); g.addColorStop(1, "rgba(255,255,255,0)");
+        ctx.fillStyle = g; ctx.globalAlpha = 1; ctx.fillRect(x - r * 4, y - r * 4, r * 8, r * 8);
+    }
+    ctx.globalAlpha = a; ctx.fillStyle = tint(clamp(Math.round((d - 1.5) / 5 * PALE), 0, PALE));
+    if (r < 0.8) ctx.fillRect(x - r, y - r, 2 * r, 2 * r);
+    else { ctx.beginPath(); ctx.arc(x, y, r, 0, 2 * Math.PI); ctx.fill(); }
+    ctx.globalAlpha = 1;
+    return r;
+}
+
+function label(x, y, text, font, color, align = "left") {
+    ctx.font = font;
+    const w = ctx.measureText(text).width, x0 = align === "center" ? x - w / 2 : x, box = [x0 - 2, y - 7, x0 + w + 2, y + 7];
+    if (x0 < 0 || x0 + w > W || y < 8 || y > H - 8) return false;
+    for (const b of labels) if (box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1]) return false;
+    labels.push(box);
+    ctx.fillStyle = color; ctx.textAlign = "left"; ctx.textBaseline = "middle";
+    ctx.fillText(text, x0, y);
+    return true;
+}
+
+let pending = false;
+function draw() { if (!pending) { pending = true; requestAnimationFrame(() => { pending = false; render(); }); } }
+
+function render() {
+    setView();
+    const col = skyColors(), lim = BORTLE[S.bortle - 1][0], show = S.show, solid = show.ground, sel = S.sel, hov = S.hover;
+    const focus = new Set([conOf(sel), conOf(hov)].filter((a) => CON.has(a)));     // (constellations named and drawn anyway)
+    labels = [];
+    drawBackground(col);
+    if (show.altaz) stroke(ALTAZ, "rgba(90,150,110,.35)");
+    if (show.eq) stroke(F.equator, "rgba(90,120,180,.35)");
+    if (show.ecl) stroke(F.ecliptic, "rgba(210,180,100,.55)", 1, [5, 4]);
+    if (show.areas)
+        for (const c of CONS) { ctx.beginPath(); path(c.area_geo); ctx.fillStyle = `rgba(${AREA_RGB[c.color]},.10)`; ctx.fill(); }
+    if (show.bounds) stroke(F.bounds, "rgba(170,140,100,.45)", 1, [4, 3]);
+    const selCon = sel && sel.kind === "con" ? CON.get(sel.abbr) : null;
+    if (selCon) {
+        ctx.beginPath(); path(selCon.area_geo); ctx.fillStyle = "rgba(232,198,106,.09)"; ctx.fill();
+        stroke(selCon.area_geo, "rgba(232,198,106,.6)", 1.2);
+    }
+    if (show.lines) {
+        ctx.beginPath();
+        for (const c of CONS) if (!focus.has(c.abbr)) path(c.geo);
+        ctx.strokeStyle = "rgba(110,145,210,.5)"; ctx.lineWidth = 1; ctx.stroke();
+    }
+    for (const a of focus) if (CON.get(a) !== selCon) stroke(CON.get(a).geo, "rgba(140,175,240,.85)", 1.3);
+    if (selCon) stroke(selCon.geo, "rgba(232,198,106,.9)", 1.6);
+
+    // stars, faintest first
+    let shown = 0, cands = [];
+    const nameLim = Math.min(lim, 2.8);     // (with star names ticked: the bright stars only)
+    const h = ST.h;
+    for (let i = ST.n - 1; i >= 0; i--) {
+        let m = ST.meff[i], alpha = 1;
+        const alt = ST.alt[i], below = alt < (solid ? horizonAt(ST.az[i]) : 0);
+        if (below) { if (solid) continue; m = ST.mag[i]; alpha = 0.4; }
+        if (m > lim) continue;
+        const f = view.f;
+        if (h[3 * i] * f[0] + h[3 * i + 1] * f[1] + h[3 * i + 2] * f[2] < view.cos) continue;
+        const p = proj([ST.az[i], alt]);
+        const r = light(p[0], p[1], lim - m, (s) => STAR_FILL[ST.col[i]][s], alpha);
+        ST.drawn[shown] = i; ST.sx[shown] = p[0]; ST.sy[shown] = p[1]; shown++;
+        if (ST.name[i] && !below && ((show.snames && m < nameLim) || focus.has(ST.con[i]))) cands.push([m, p, r, i]);
+    }
+    ST.shown = shown;
+    let planetsUp = 0;
+    for (const p of PL) {
+        const below = p.alt < (solid ? horizonAt(p.az) : 0);
+        if (!below) planetsUp++;
+        p.xy = null;
+        if (below && solid) continue;
+        const m = below ? p.mag : p.meff;
+        if (m > lim || !inView(p.h)) continue;
+        p.xy = proj([p.az, p.alt]);
+        const rgb = PLANET_RGB[p.name], tint = (s) => `rgb(${mix([255, 255, 255], rgb, 0.4 + s / PALE * 0.6).map(Math.round)})`;
+        p.r = light(p.xy[0], p.xy[1], lim - m, tint, below ? 0.4 : 1);
+    }
+
+    // the ground in front of it all
+    ctx.beginPath(); path(GROUND.ground);
+    ctx.fillStyle = solid ? `rgb(${col.ground})` : `rgba(${col.ground},.55)`; ctx.fill();
+    stroke(GROUND.line, "rgba(150,160,180,.45)");
+    for (let a = 0; a < 360; a += 45) {
+        const v = A.vec(a, -2);
+        if (!inView(v)) continue;
+        const [x, y] = proj([a, -2]);
+        label(x, y + 6, ["N", "NE", "E", "SE", "S", "SW", "W", "NW"][a / 45], a % 90 ? "12px system-ui" : "bold 14px system-ui", a % 90 ? "rgba(170,180,200,.7)" : "#c9a95a", "center");
+    }
+
+    // marks and names
+    const mark = (xy, r) => { ctx.beginPath(); ctx.arc(xy[0], xy[1], r + 6, 0, 2 * Math.PI); ctx.strokeStyle = "rgba(232,198,106,.9)"; ctx.lineWidth = 1.3; ctx.stroke(); };
+    for (const [t, color] of [[sel, "#e8c66a"], [hov, "#f2f4fa"]]) {        // (the selected one first: its name wins a clash)
+        if (t && t.kind === "star") {
+            const i = t.i, v = [h[3 * i], h[3 * i + 1], h[3 * i + 2]];
+            if (inView(v)) { const xy = proj([ST.az[i], ST.alt[i]]); if (t === sel) mark(xy, 2); label(xy[0] + 10, xy[1], starName(i), "bold 12px system-ui", color); }
+        }
+        if (t && t.kind === "planet") {
+            const p = PL.find((q) => q.name === t.name);
+            if (p && p.xy) { if (t === sel) mark(p.xy, p.r || 2); label(p.xy[0] + (p.r || 2) + 10, p.xy[1], p.name, "bold 12px system-ui", color); }
+        }
+    }
+    if (show.pnames)
+        for (const p of PL) if (p.xy) label(p.xy[0] + p.r + 4, p.xy[1], p.name, "12px system-ui", `rgb(${PLANET_RGB[p.name]})`);
+    const conName = (c) => {
+        const [az, alt] = c.label;
+        if ((solid && alt < horizonAt(az)) || !inView(A.vec(az, alt))) return;
+        const [x, y] = proj(c.label);
+        label(x, y, c.name.toUpperCase(), "11px system-ui", c === selCon ? "#e8c66a" : focus.has(c.abbr) ? "rgba(170,195,245,.95)" : "rgba(130,155,205,.75)", "center");
+    };
+    for (const a of focus) conName(CON.get(a));
+    for (const [, p, r, i] of cands.sort((a, b) => a[0] - b[0])) label(p[0] + r + 3, p[1], ST.name[i], "11px system-ui", "rgba(205,212,228,.8)");
+    for (const c of show.cnames ? CONS.filter((c) => !focus.has(c.abbr)) : []) conName(c);
+    $("status").textContent = `${S.place || `${S.lat.toFixed(2)}°, ${S.lon.toFixed(2)}°`} · stars to magnitude ${lim} at the zenith · ` +
+        `${shown.toLocaleString("en")} stars and ${PL.filter((p) => p.xy && p.alt >= horizonAt(p.az)).length} planets in view`;
+}
+
+// --- what is where -------------------------------------------------------------------------------------------------------
+
+const starName = (i) => ST.name[i] || ST.desig[i] || (ST.hip[i] ? `HIP ${ST.hip[i]}` : "star");
+const raText = (ra) => { const s = Math.round(mod(ra, 360) / 15 * 3600) % 86400; return `${Math.floor(s / 3600)}h ${pad(Math.floor(s / 60) % 60)}m ${pad(s % 60)}s`; };
+const decText = (d) => { const m = Math.round(Math.abs(d) * 60); return `${d < 0 ? "−" : "+"}${Math.floor(m / 60)}° ${pad(m % 60)}′`; };
+const azText = (az) => `${az.toFixed(1)}° (${["N", "NNE", "NE", "ENE", "E", "ESE", "SE", "SSE", "S", "SSW", "SW", "WSW", "W", "WNW", "NW", "NNW"][Math.round(az / 22.5) % 16]})`;
+
+// position lines for an object: azimuth/altitude, RA/Dec of date, when it rises, culminates and sets
+function where(vJ2000, az, alt) {
+    const [ra, dec] = A.lonLat(A.apply(F.P, vJ2000));
+    const rs = A.riseSet(ra, dec, F.lst, S.lat), t = (d) => dateText(F.jd + d, false);
+    const up = alt >= horizonAt(az);
+    let sky = rs.up ? `never sets here · highest ${t(rs.transit)} (${rs.top.toFixed(0)}°)`
+        : rs.rise === null ? "never rises here"
+        : `rises ${t(rs.rise)} · highest ${t(rs.transit)} (${rs.top.toFixed(0)}°) · sets ${t(rs.set)}`;
+    return `<p>azimuth ${azText(az)} · altitude ${alt.toFixed(1)}°${up ? "" : alt >= 0 ? " — behind the horizon's " + GROUND_NAME() : " — below the horizon"}</p>
+            <p>RA ${raText(ra)} · Dec ${decText(dec)} (equinox of date)</p><p>${sky}</p>`;
+}
+const GROUND_NAME = () => ({ sea: "sea", open: "land", hills: "hills", forest: "trees", town: "houses", mountains: "mountains" })[S.horizon];
+function seenText(m, mag, az, alt) {
+    const lim = BORTLE[S.bortle - 1][0];
+    if (alt < horizonAt(az)) return "";
+    if (m > lim) return ` · too faint to see here (${m.toFixed(1)} after the air${S.clouds ? " and clouds" : ""})`;
+    return m - mag > 0.05 ? ` · ${m.toFixed(1)} through the air${S.clouds ? " and clouds" : ""}` : "";
+}
+
+function info() {
+    const el = $("info"), s = S.sel;
+    if (!s) { el.hidden = true; return; }
+    let html = "";
+    if (s.kind === "star") {
+        const i = s.i, v = [ST.u[3 * i], ST.u[3 * i + 1], ST.u[3 * i + 2]], c = CON.get(ST.con[i]);
+        const ids = [ST.name[i] && ST.desig[i], ST.hip[i] && `HIP ${ST.hip[i]}`].filter(Boolean).join(" · ");
+        html = `<h3>${starName(i)}</h3><p>${ids}${c ? ` · in ${c.name}` : ""}</p>
+            <p>magnitude ${ST.mag[i].toFixed(2)}${seenText(ST.meff[i], ST.mag[i], ST.az[i], ST.alt[i])}</p>${where(v, ST.az[i], ST.alt[i])}`;
+    } else if (s.kind === "planet") {
+        const p = PL.find((q) => q.name === s.name);
+        html = `<h3>${p.name}</h3><p>magnitude ${p.mag.toFixed(1)}${seenText(p.meff, p.mag, p.az, p.alt)}</p>
+            <p>${p.d.toFixed(3)} au away (light ${(p.d * 8.3168).toFixed(1)} min) · ${(p.lit * 100).toFixed(0)} % lit · ${p.elong.toFixed(0)}° from the Sun${p.name === "Saturn" ? ` · rings tilted ${Math.abs(p.ring).toFixed(0)}°` : ""}</p>
+            ${where(p.v, p.az, p.alt)}`;
+    } else {
+        const c = CON.get(s.abbr), lim = BORTLE[S.bortle - 1][0];
+        const brightest = c.fig.length ? c.fig.reduce((a, b) => (ST.mag[a] < ST.mag[b] ? a : b)) : null;
+        let seen = 0;
+        for (let i = 0; i < ST.n; i++) if (ST.con[i] === c.abbr && ST.meff[i] <= lim && ST.alt[i] >= horizonAt(ST.az[i])) seen++;
+        html = `<h3>${c.name}</h3><p>${c.english !== c.name ? c.english + " · " : ""}${c.abbr} · ${Math.round(c.area).toLocaleString("en")} square degrees</p>
+            ${brightest !== null ? `<p>brightest star ${starName(brightest)} (${ST.mag[brightest].toFixed(1)})</p>` : ""}
+            <p>${seen ? `${seen} of its stars visible now` : "none of its stars visible now"}</p>`;
+    }
+    el.innerHTML = `<button class="x" title="Close">×</button>${html}`;
+    el.querySelector(".x").onclick = () => { S.sel = null; info(); draw(); };
+    el.hidden = false;
+}
+
+function select(sel, center = false) {
+    S.sel = sel;
+    if (center && sel) {
+        let az, alt;
+        if (sel.kind === "star") [az, alt] = [ST.az[sel.i], ST.alt[sel.i]];
+        else if (sel.kind === "planet") { const p = PL.find((q) => q.name === sel.name); [az, alt] = [p.az, p.alt]; }
+        else [az, alt] = CON.get(sel.abbr).label;
+        S.az = az; S.alt = S.show.ground ? Math.max(alt, 15) : alt;    // (one below the ground: face its way)
+        save();
+    }
+    info(); draw();
+}
+
+// what is at a point of the screen: the nearest star or planet drawn within reach, else the constellation the point is in
+function pick(x, y) {
+    let best = null, bd = 12 * 12;                      // (a planet or a bright star wins a near tie)
+    const lim = BORTLE[S.bortle - 1][0];
+    for (const p of PL) if (p.xy) { const d = (p.xy[0] - x) ** 2 + (p.xy[1] - y) ** 2 - 40; if (d < bd) { bd = d; best = { kind: "planet", name: p.name }; } }
+    for (let k = 0; k < ST.shown; k++) {
+        const d = (ST.sx[k] - x) ** 2 + (ST.sy[k] - y) ** 2 - 4 * (lim - ST.meff[ST.drawn[k]]);
+        if (d < bd) { bd = d; best = { kind: "star", i: ST.drawn[k] }; }
+    }
+    if (!best) {
+        const ll = proj.invert([x, y]);
+        if (ll) {
+            const toB1875 = A.precession((A.B1875 - A.J2000) / 36525);
+            const v = A.apply(toB1875, A.apply(A.transpose(F.P), A.apply(A.transpose(F.H), A.vec(ll[0], ll[1]))));
+            const p = A.lonLat(v), c = CONS.find((c) => c.ll.some((poly) => d3.geoContains(poly, p)));
+            if (c) best = { kind: "con", abbr: c.abbr };
+        }
+    }
+    return best;
+}
+const same = (a, b) => !!a && !!b && a.kind === b.kind && a.i === b.i && a.name === b.name && a.abbr === b.abbr;
+const conOf = (t) => (t && t.kind === "con" ? t.abbr : t && t.kind === "star" ? ST.con[t.i] : null);
+
+// a click selects what is there, or lets go of it when it is already selected
+function identify(x, y) {
+    const t = pick(x, y);
+    select(same(t, S.sel) ? null : t);
+}
+function hover(x, y) {
+    const t = x === null ? null : pick(x, y);
+    if (same(t, S.hover) || (!t && !S.hover)) return;
+    S.hover = t; draw();
+}
+
+// --- the panel ----------------------------------------------------------------------------------------------------------
+
+function showTime() {
+    const el = $("when");
+    if (document.activeElement !== el) el.value = dateText(S.jd);
+    const c = A.calendar(S.jd), dt = Math.abs(F.dT);
+    $("calnote").textContent = `${c.julian ? "Julian calendar · " : ""}${c.y <= 0 ? `${1 - c.y} BC · ` : ""}UT ${fmtUT()} · ` +
+        `sidereal time ${raText(F.lst).replace(/ \d+s$/, "")} · ΔT ${dt < 120 ? Math.round(F.dT) + " s" : dt < 7200 ? Math.round(F.dT / 60) + " min" : (F.dT / 3600).toFixed(1) + " h"}`;
+}
+function fmtUT() { const c = A.calendar(S.jd); return `${pad(c.h)}:${pad(c.min)}`; }
+
+function zoneOptions() {
+    const z = $("zone");
+    z.innerHTML = [["device", `${deviceZone} (this device)`], ["lmt", "local mean time (the place's longitude)"], ["utc", "UTC"], ["fixed", "UTC + hours…"]]
+        .map(([v, t]) => `<option value="${v}">${t}</option>`).join("");
+    z.value = S.zone; $("offset").hidden = S.zone !== "fixed"; $("offset").value = S.offset;
+}
+
+function suggest(input, box, search, pick) {
+    let hits = [], hi = 0;
+    const paint = () => {
+        box.innerHTML = "";
+        hits.forEach((h, k) => {
+            const d = document.createElement("div");
+            d.innerHTML = h.html; if (k === hi) d.className = "hi";
+            d.onmousedown = (e) => { e.preventDefault(); done(h); };
+            box.append(d);
+        });
+        box.hidden = !hits.length;
+    };
+    const done = (h) => { box.hidden = true; hits = []; pick(h); input.blur(); };
+    input.addEventListener("input", () => { const q = input.value.trim().toLowerCase(); hits = q ? search(q).slice(0, 12) : []; hi = 0; paint(); });
+    input.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowDown" || e.key === "ArrowUp") { hi = clamp(hi + (e.key === "ArrowDown" ? 1 : -1), 0, hits.length - 1); paint(); e.preventDefault(); }
+        else if (e.key === "Enter" && hits[hi]) done(hits[hi]);
+        else if (e.key === "Escape") { box.hidden = true; input.blur(); }
+    });
+    input.addEventListener("blur", () => setTimeout(() => (box.hidden = true), 100));
+}
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+function matcher(list) {                                // starts with the words first, then contains them
+    return (q) => {
+        const a = [], b = [];
+        for (const e of list) { const k = e.key.indexOf(q); if (k === 0) a.push(e); else if (k > 0) b.push(e); if (a.length >= 12) break; }
+        return a.concat(b);
+    };
+}
+
+function setPlace(name, lat, lon) {
+    S.place = name; S.lat = clamp(+lat, -90, 90); S.lon = mod(+lon + 180, 360) - 180;
+    $("place").value = name; $("lat").value = S.lat.toFixed(4); $("lon").value = S.lon.toFixed(4);
+    save(); compute(); draw(); placeLinks();
+}
+// the place on the map, in the apps' menu (js/nav.js): by its name where it has one, else the nearest
+function placeLinks() {
+    const name = (S.place || "").replace(/,\s*[A-Z]{2}$/, "");
+    window.welleNav?.here(name && name !== "here" ? [{ icon: "🗺️", label: `${name} on the map`, href: `map.html#find=${encodeURIComponent(name)}` }] : []);
+}
+
+function panel() {
+    $("fold").onclick = () => $("panel").classList.toggle("closed");
+    if (innerWidth < 640) $("panel").classList.add("closed");
+    $("place").value = S.place; $("lat").value = S.lat; $("lon").value = S.lon;
+    suggest($("place"), $("placeSugg"), matcher(PLACES), (p) => setPlace(`${p.name}, ${p.country}`, p.lat, p.lon));
+    for (const id of ["lat", "lon"]) $(id).onchange = () => setPlace("", $("lat").value, $("lon").value);
+    $("here").onclick = () => navigator.geolocation?.getCurrentPosition(
+        (p) => setPlace("here", p.coords.latitude, p.coords.longitude), (e) => alert("No location: " + e.message));
+
+    $("when").onchange = () => { const jd = parseDate($("when").value); if (jd === null) { $("when").style.borderColor = "#c55"; return; } $("when").style.borderColor = ""; S.jd = jd; compute(); draw(); };
+    $("now").onclick = () => { S.jd = nowJd(); compute(); draw(); };
+    zoneOptions();
+    $("zone").onchange = () => { S.zone = $("zone").value; $("offset").hidden = S.zone !== "fixed"; save(); compute(); };
+    $("offset").onchange = () => { S.offset = +$("offset").value || 0; save(); compute(); };
+    for (const [d, t] of STEPS) {
+        const b = document.createElement("button"); b.textContent = t;
+        b.onclick = () => { S.jd += d; compute(); draw(); };
+        $("steps").append(b);
+    }
+    $("speed").innerHTML = SPEEDS.map(([v, t]) => `<option value="${v}">${t}</option>`).join("");
+    $("speed").value = S.speed;
+    $("speed").onchange = () => { S.speed = +$("speed").value; save(); };
+    $("play").onclick = () => { S.playing = !S.playing; $("play").textContent = S.playing ? "❚❚" : "▶"; $("play").classList.toggle("on", S.playing); if (S.playing) run(); };
+
+    $("bortle").innerHTML = BORTLE.map(([m, t], i) => `<option value="${i + 1}">${i + 1} · ${t} (stars to ${m})</option>`).join("");
+    $("air").innerHTML = AIR.map(([k, t], i) => `<option value="${i}">${t}</option>`).join("");
+    $("horizon").innerHTML = Object.entries(HORIZONS).map(([k, t]) => `<option value="${k}">${t}</option>`).join("");
+    $("bortle").value = S.bortle; $("air").value = S.air; $("horizon").value = S.horizon; $("clouds").value = S.clouds;
+    $("cloudsV").textContent = S.clouds + " %";
+    const cond = () => {
+        S.bortle = +$("bortle").value; S.air = +$("air").value; S.clouds = +$("clouds").value;
+        $("cloudsV").textContent = S.clouds + " %";
+        if (S.horizon !== $("horizon").value) { S.horizon = $("horizon").value; GROUND = horizonProfile(S.horizon); }
+        save(); compute(); draw();
+    };
+    for (const id of ["bortle", "air", "horizon"]) $(id).onchange = cond;
+    $("clouds").oninput = cond;
+
+    $("show").innerHTML = Object.entries(SHOW).map(([k, [t]]) => `<label><input type="checkbox" data-k="${k}"${S.show[k] ? " checked" : ""}>${t}</label>`).join("");
+    $("show").onchange = (e) => { S.show[e.target.dataset.k] = e.target.checked ? 1 : 0; save(); draw(); };
+
+    for (const [az, t] of LOOK) {
+        const b = document.createElement("button"); b.textContent = t;
+        b.onclick = () => { S.az = az; S.alt = 25; save(); draw(); };
+        $("look").append(b);
+    }
+    const up = document.createElement("button"); up.textContent = "Up"; up.title = "Looking straight up";
+    up.onclick = () => { S.alt = 90; save(); draw(); };
+    $("look").append(up);
+    suggest($("find"), $("findSugg"), matcher(FIND), (e) => { $("find").value = ""; select(e.sel, true); });
+}
+
+// --- moving around --------------------------------------------------------------------------------------------------
+
+function interaction() {
+    const ptrs = new Map();
+    let drag = null;
+    canvas.addEventListener("pointerdown", (e) => {
+        canvas.setPointerCapture(e.pointerId);
+        ptrs.set(e.pointerId, [e.clientX, e.clientY]);
+        drag = ptrs.size === 1 ? { x: e.clientX, y: e.clientY, ll: proj.invert([e.clientX, e.clientY]), moved: false } : null;
+    });
+    canvas.addEventListener("pointermove", (e) => {
+        if (!ptrs.has(e.pointerId)) { if (e.pointerType === "mouse") hover(e.clientX, e.clientY); return; }
+        ptrs.set(e.pointerId, [e.clientX, e.clientY]);
+        if (drag) {
+            if (Math.hypot(e.clientX - drag.x, e.clientY - drag.y) > 3) { drag.moved = true; canvas.classList.add("drag"); }
+            if (!drag.moved || !drag.ll) return;
+            for (let k = 0; k < 3; k++) {                   // turn until the point grabbed is under the pointer again
+                setView();
+                const cur = proj.invert([e.clientX, e.clientY]);
+                if (!cur) break;
+                S.az = mod(S.az + ((drag.ll[0] - cur[0] + 540) % 360 - 180), 360);
+                S.alt = clamp(S.alt + drag.ll[1] - cur[1], -90, 90);
+            }
+            draw();
+        }
+    });
+    const up = (e) => {
+        if (!ptrs.has(e.pointerId)) return;
+        ptrs.delete(e.pointerId);
+        if (drag && !drag.moved && ptrs.size === 0) identify(e.clientX, e.clientY);
+        if (ptrs.size === 0) { drag = null; canvas.classList.remove("drag"); save(); }
+    };
+    canvas.addEventListener("pointerup", up);
+    canvas.addEventListener("pointercancel", up);
+    canvas.addEventListener("pointerleave", () => hover(null));
+    addEventListener("resize", draw);
+    addEventListener("keydown", (e) => {
+        if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT") return;
+        const step = 5;
+        if (e.key === "ArrowLeft") S.az = mod(S.az - step, 360); else if (e.key === "ArrowRight") S.az = mod(S.az + step, 360);
+        else if (e.key === "ArrowUp") S.alt = clamp(S.alt + step, -90, 90); else if (e.key === "ArrowDown") S.alt = clamp(S.alt - step, -90, 90);
+        else if (e.key === "Escape") S.sel = null, info();
+        else return;
+        draw();
+    });
+}
+
+let last = 0;
+function run() {
+    last = performance.now();
+    const tick = (t) => {
+        if (!S.playing) return;
+        S.jd += S.speed * (t - last) / 1000 / 86400; last = t;
+        compute(); render();
+        requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+}
+
+// --- start ------------------------------------------------------------------------------------------------------------
+
+try {
+    const [stars, cons, bounds, planets, places] = await Promise.all(["stars", "constellations", "boundaries", "planets", "places"]
+        .map((n) => fetch(`data/sky/${n}.csv`).then((r) => { if (!r.ok) throw new Error(`data/sky/${n}.csv: ${r.status}`); return r.text(); })));
+    loadStars(parseCSV(stars));
+    loadConstellations(parseCSV(cons), parseCSV(bounds));
+    ELS = A.elements(parseCSV(planets));
+    PLACES = parseCSV(places).map((p) => ({ ...p, key: p.name.toLowerCase(), html: `${esc(p.name)} <span>${p.country}</span>` }));
+    if (!stored) {               // first visit: the city the device's time zone is named after
+        const city = deviceZone.split("/").pop().replace(/_/g, " "), p = PLACES.find((q) => q.name === city);
+        if (p) { S.place = `${p.name}, ${p.country}`; S.lat = +p.lat; S.lon = +p.lon; }
+    }
+    // a link from another page (the map: "the sky over it"): #lat=48.14&lon=17.11&place=Bratislava -- that place, now
+    const h = new URLSearchParams(location.hash.slice(1));
+    if (h.has("lat") && h.has("lon") && isFinite(+h.get("lat")) && isFinite(+h.get("lon"))) {
+        S.place = h.get("place") ?? ""; S.lat = clamp(+h.get("lat"), -90, 90); S.lon = +(mod(+h.get("lon") + 180, 360) - 180).toFixed(4); S.jd = nowJd(); save();
+        history.replaceState(null, "", location.pathname);
+    }
+    FIND = [
+        ...["Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune"].map((n) => ({ key: n.toLowerCase(), html: `${n} <span>planet</span>`, sel: { kind: "planet", name: n } })),
+        ...CONS.flatMap((c) => [{ key: c.name.toLowerCase(), html: `${c.name} <span>${c.english !== c.name ? esc(c.english) + " · " : ""}constellation</span>`, sel: { kind: "con", abbr: c.abbr } },
+                                ...(c.english !== c.name ? [{ key: c.english.toLowerCase(), html: `${esc(c.english)} <span>${c.name}</span>`, sel: { kind: "con", abbr: c.abbr } }] : [])]),
+        ...Array.from({ length: ST.n }, (_, i) => i).filter((i) => ST.name[i]).map((i) => ({ key: ST.name[i].toLowerCase(), html: `${esc(ST.name[i])} <span>${ST.desig[i]} · ${ST.mag[i].toFixed(1)}</span>`, sel: { kind: "star", i } })),
+        ...Array.from({ length: ST.n }, (_, i) => i).filter((i) => ST.desig[i]).map((i) => ({ key: ST.desig[i].toLowerCase(), html: `${esc(ST.desig[i])} <span>${ST.name[i] || ""} ${ST.mag[i].toFixed(1)}</span>`, sel: { kind: "star", i } })),
+    ];
+    GROUND = horizonProfile(S.horizon);
+    panel();
+    interaction();
+    compute();
+    draw();
+    placeLinks();
+    window.sky = { S, F: () => F, ST, CONS, PL: () => PL, compute, render, select, identify, proj };   // (for checks)
+} catch (e) {
+    $("error").hidden = false;
+    $("error").textContent = "Could not start: " + e.message + (location.protocol === "file:" ? " — open it through a web server (see README.md)" : "");
+    console.error(e);
+}
+</script>
+<script src="js/nav.js" data-theme="dark"></script>
+</body>
+</html>

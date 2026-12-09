@@ -1,0 +1,3859 @@
+# welle/languages entries not in welle/apps/corpus [Dec 2024 build] -- line: entry
+
+#deutsch (89 of 6680 missing)
+=deutsch/grammar (36)
+86: Ge: r Gesang, r Gewinn, r Geruch, r Gestank, r Gedanke, e Gegend, e Gewalt, e Geschwulst, e Geschichte, e Gebühr, e Geburt, e Gefahr, e Geduld, e Gestalt, e Gemeinde
+90: countries (DIE: -ei, Schweiz, Ukraine)
+93: s Wiesel, s Krokodil, s Zebra
+94: Bein, Hirn, Horn, Kinn
+95: Mehl, Öl, Pferd, Seil, Spiel
+96: Bier, Haar, Jahr, Ohr, Tier, Ziel
+97: Bett, Blatt, Brot, Gift, Nest, Schwert
+98: Buch, Haus, Rad, Stück, Zelt, Heim
+99: Abenteuer, Alter, Feuer, Fenster, Fieber, Messer, Opfer, Pulver, Wasser, Wetter, Wunder, Zimmer
+100: Kamel, Mittel, Möbel, Rätsel, Segel, Siegel, Wiesel
+101: Becken, Kissen, Wesen
+115: /en: Bahn, Stirn, Jagd
+117: /ä-e: Gans, Laus, Maus, Hand, Wand
+118: Gier, Tür, Uhr, Schuld, Heimat
+119: /ä-e: Angst, Braut, Faust, Macht, Nacht, Not, Post, Stadt
+120: Butter, Elster, Feder, Kammer, Leber, Leiter, Mauer, Nummer, Schulter, Steuer, Trauer, Wimper
+121: Gabel, Hantel, Kugel, Insel, Muschel, Nadel, Nudel, Regel, Sichel, Wurzel, Zwiebel
+140: Papagei, Streit, Schaft, Moment
+151: e (s Ende, s Knie, s Auge)
+152: e (r Name, r Wille, r Glaube, r Gedanke, r Funke, r Buchstabe)
+153: e (r Schnee, r Klee, r Tee, r Kaffee, r Käse, r Drache, r Krake, r Löwe, r Kojote, r Hase, r Falke, r Rabe, r Affe)
+193: niekedy má 3. pád jednotného čísla mužského a stredného rodu koncovku -e (Haus, Jahr, Tag, Zug)
+205: Name, Buchstabe, Gedanke, Funke, Wille, Glaube, Herz
+226: ä-e: (an.) Wand, Bank, Hand, Band; Nacht, Match, Naht, Stadt
+227: ü-e: (u*t) Kluft, Nuss, Wurst, Zunft, Gruft, Braut, Kunst, Axt, Wulst, Laus, Frucht, Brust, Faust, Angst, Brunft
+235: s :Hotel, Restaurant, Terrain, Metier, Schach
+247: ä-er: Bad, Blatt, Gehalt, Kraut, Haus, Amt, Rad, Fass, Gras, Dach, Grab, Maul, Glas
+248: ö-er: Korn, Dorf, Wort, Horn, Volk, Loch, Schloss
+249: ü-er: Huhn, Buch, Tuch
+250: i-er: Licht, Kind, Bild, Lied, Glied, Gesicht
+251: e-er: Brett, Ei, Schwert, Kleid, Geld, Geschlecht, Nest
+272: en: Zins, Schmerz, Bär, Strahl, Staat, Soldat, Typ, Graph, Graf, Held, Herr, Narr, Mensch, Prinz, Chirurg, Diamant, Patient, Elefant, Student, -ant, -ent
+278: s: Champignon, Cousin, Slip, Etat, Dollar, Scheck, Bluff, Puck
+279: äöü-er: -tum, Gott, Rand, Wurm, Mund, Mann
+284: NO: fish, amphibian, birds, plants, Hund
+286: Baum, Frosch, Kraut, Ast, Blatt, Stamm, Wurm
+=deutsch/phrases (5)
+11: ešte nie je všetkým dňom koniec, es ist noch nicht aller Tage Abend
+88: alfa a omega, das A und O
+89: neprichádzať do úvahy, nicht in die Tüte kommen
+90: stiahnuť chvost, Schwanz einziehen
+91: aha ho!, ei der Daus
+=deutsch/pronoun (4)
+7: fagan, r Balg
+40: bifľoš, r Streber
+44: kočka, r Feger
+52: mrcha, s Luder
+=deutsch/abstract/movement (3)
+19: napnúť, straffen
+20: napnutý, straff
+68: kotúľať sa, kullern
+=deutsch/abstract/shape (1)
+27: plochý, flach
+=deutsch/abstract/value (1)
+23: dominanta/symbol, s Wahrzeichen
+=deutsch/change/shape (1)
+19: roztrieskať, zerdeppern
+=deutsch/culture/art (1)
+16: animovaný film, r Trick|film/e
+=deutsch/culture/communication (2)
+23: informovať sa, erkundigen (nach) + nachfragen
+51: presvedčivý, überzeugend
+=deutsch/culture/family (1)
+57: zosobášiť sa, vermählen sich
+=deutsch/culture/sex (1)
+16: homosexuálny, schwul
+=deutsch/deutsch/akcia (2)
+46: ako predtým (naďalej, stále), nach wie vor
+223: prejsť (vzdialenosť), überqueren
+=deutsch/deutsch/communication (1)
+59: konferencia, e Tagung/en
+=deutsch/deutsch/emotions (1)
+61: cudný, keusch
+=deutsch/deutsch/moznosti (1)
+47: prísť o, verwirken
+=deutsch/deutsch/presuny (1)
+17: vypadnúť/zmiznúť, fortscheren sich
+=deutsch/deutsch/survival (1)
+13: dobrodruh, r Abenteurer
+=deutsch/deutsch/kultúra/estetika (1)
+34: mizerný, mickrig
+=deutsch/deutsch/kultúra/hry (1)
+6: herný automat, r Flipper
+=deutsch/deutsch/ľudské správanie/povaha (1)
+18: zhovievavý, nachsichtig
+=deutsch/economy/finance (2)
+15: vyplatiť, ablösen
+117: daňový raj, e Steuer|oase
+=deutsch/economy/medicine (2)
+2: genotyp, s Erbgut
+112: prechladnúť, erkälten sich
+=deutsch/economy/services (1)
+33: doporučená zásielka, s Einschreiben
+=deutsch/economy/transport (1)
+64: výhybka, e Weiche/n
+=deutsch/economy/work (2)
+9: najať, heuern
+69: porucha, e Panne/n
+=deutsch/human/behavior (1)
+14: prechovávať pocit, hegen
+=deutsch/human/character (1)
+4: prefíkaný, gewieft
+=deutsch/human/duty (1)
+12: potreba, s Bedürfnis/se
+=deutsch/human/love (1)
+11: vášnivý, leidenschaftlich
+=deutsch/human/mood (1)
+44: posmešný, höhnisch
+=deutsch/human/trust (2)
+65: podvádzať, mogeln
+93: ututlať, vertuschen
+=deutsch/human/wisdom (1)
+29: vytušiť, erahnen
+=deutsch/life/body (1)
+49: kľúčna kosť, s Schlüssel|bein
+=deutsch/life/movement (3)
+106: sotiť, rempeln
+137: vrhnúť sa, hechten
+199: svižný, beschwingt
+=deutsch/life/plant (1)
+10: lyko, r Bast/e
+=deutsch/nature/chemia (1)
+40: blikať, flackern
+=deutsch/nature/sound (1)
+149: nôtiť si melódiu, trällern
+
+#russkiy (28 of 1060 missing)
+=russkiy/abstract/structure (2)
+5: postupne, поочерёдно
+10: celý, весь
+=russkiy/culture/calendar (2)
+3: dnes, ны́нче
+4: sviatok, пра́здник
+=russkiy/culture/fantasy (1)
+8: dvorná dáma, фре́йлина
+=russkiy/economy/cloth (1)
+15: topánka (staro), башма́к
+=russkiy/life/behaviour (2)
+4: strašiť, пуга́ть
+5: posmech, насме́шка
+=russkiy/life/body (3)
+59: krídlo, крыло́
+60: chápadlo, щу́пальце
+61: žihadlo, жа́ло
+=russkiy/life/movement (1)
+31: ohmatávať, щу́пать
+=russkiy/nature/terrain (16)
+1: more, мо́ре
+2: oceán, океа́н
+3: rieka, река́
+4: jazero, о́зеро
+5: vodopád, водопа́д
+7: ostrov, о́стров
+8: súostrovie, архипела́г
+9: pobrežie, побере́жье
+10: pláž, пляж
+12: pôda, по́чва
+13: les, лес
+14: púšť, пусты́ня
+15: močiar, боло́то
+17: hora, гора́
+18: jaskyňa, пеще́ра
+19: údolie, доли́на
+
+#polski (683 of 725 missing)
+=polski/__polish-words (683)
+17: styczeń, január
+18: luty, február
+19: marzec, marec
+20: kwiecień, apríl
+21: maj, máj
+22: czerwiec, jún
+23: lipiec, júl
+24: sierpień, august
+25: wrzesień, september
+26: październik, október
+27: listopad, november
+28: grudzień, december
+30: Włochy, Taliansko
+31: Węgry, Maďarsko
+32: Hiszpania, Španielsko
+33: Stany Zjednoczone, USA
+34: Meksyk, Mexiko
+36: księżyc, Mesiac
+38: Kopciuszek, Popoluška
+40: wąż, had
+41: pająk, pavúk
+42: biedronka, lienka
+43: mrówka, mravec
+44: pszczoła, včela
+45: karaluch, šváb
+46: owad, hmyz
+47: rekin, žralok
+48: małpa, opica
+49: żółw, korytnačka
+50: smok, drak
+51: węgorz, úhor
+52: foka, tuleň
+53: tygrys, tiger
+54: wróbel, vrabec
+55: gęś, hus
+57: książka, kniha
+58: gwóźdź, klinec
+59: czołg, tank
+60: łóżko, posteľ
+61: młot, kladivo
+63: azot, dusík
+64: tlen, kyslík
+65: wodór, vodík
+66: węgiel, uhlík
+67: siarka, síra
+68: cynk, zinok
+70: żonkil, narcis
+71: świerk, smrek
+72: truskawka, jahoda
+73: herbata, čaj
+74: mniszek, púpava
+75: klon, javor
+76: wiąz, brest
+77: modrzew, smrekovec
+78: szczypiorek, pažitka
+80: dywan, koberec
+81: fartuch, zástera
+82: szmata, handra
+83: firanka, záclona
+85: butelka, fľaša
+86: szklanka, pohár
+87: filiżanka, hrnček
+88: garnek, hrniec
+90: książę, princ
+91: kobieta, žena
+92: córka, dcéra
+93: ksiądz, kňaz
+95: warga, pera
+96: mięsień, sval
+97: ogon, chvost
+98: kostka, členok
+100: żwir, štrk
+101: kurz, prach
+103: kwas, kyselina
+104: klej, lepidlo
+106: burza, búrka
+107: tęcza, dúha
+108: chmura, oblak
+110: północ, sever
+111: południe, juh
+112: zachód, západ
+113: wschód, východ
+115: sztućce, príbor
+116: tarka, strúhadlo
+118: majtki, nohavičky
+119: stanik, podprsenka
+120: skarpetka, ponožka
+121: marynarka, sako
+123: paciorkowiec, streptokok
+125: dla, pre
+126: szczotka, kefa
+127: pralka, práčka
+128: ofiara, obeť
+129: unicestwić, zničiť
+130: poczta, pošta
+131: namiot, stan
+132: stan, stav
+133: przekonać, presvedčiť
+134: wyperswadować, vyhovoriť
+135: podobać się, páčiť sa
+136: worek, vrece
+137: zatruty, otrávený
+138: urlop, dovolenka
+139: brzask, úsvit
+140: kolejny, ďalší
+141: chyba, asi
+142: knajpa, krčma
+143: skupić, sústrediť
+144: zboże, obilie
+145: urok, šarm
+146: tylko, iba
+147: więc, tak
+148: niewolnik, otrok
+149: wiosna, jar
+150: kiepski, zlý
+151: ciąża, tehotenstvo
+152: gotować, variť
+153: treść, obsah
+154: wyspa, ostrov
+155: słynny, povestný
+156: drzewo, strom
+157: zgadywać, hádať
+158: szukać, hľadať
+159: tani, lacný
+160: bardzo, veľmi
+161: pocałunek, bozk
+162: ładny, pekný
+163: brzydki, škaredý
+164: wolny, pomalý
+165: szybki, rýchly
+166: jutro, zajtra
+167: fala, vlna
+168: cierń, tŕň
+169: lub, alebo
+170: ołówek, ceruzka
+171: wąski, úzky
+172: ongiś, kde bolo tam bolo
+173: drzwi, dvere
+174: stożek, kužeľ
+175: powtarzać, opakovať
+176: droga, cesta
+177: szosa, cesta
+178: gwałtowny, násilný
+179: duży, veľký
+180: olbrzymi, obrovský
+181: właściwie, vlastne
+182: nawet, dokonca
+183: sześcian, kocka
+184: statek, loď
+185: samolot, lietadlo
+186: samochód, auto
+187: rząd, vláda
+188: uważać, veriť
+189: pętla, slučka
+190: błąd, chyba
+191: dżuma, mor
+192: koszmar, nočná mora
+193: tarcza, štít
+194: kurczyć, scvrknúť sa
+195: pionowy, vertikálny
+196: poziomy, horizontálny
+197: gadać, hovoriť
+198: spadochron, padák
+199: kilka, niekoľko
+200: podróż, jazda
+201: westchnąć, povzdychnúť si
+202: westchnienie, povzdych
+203: odcinek, epizóda
+204: ilość, množstvo
+205: tryb, spôsob
+206: trujący, jedovatý
+207: sprężony, stlačený
+208: nagroda, odmena
+209: kara, trest
+210: karny, trestný
+211: Murzyn, černoch
+212: blacha, plech
+213: puszcza, prales
+214: nadajnik, vysielač
+215: dzisiaj, dnešok
+216: wariat, blázon
+217: tom, diel
+218: osłona, kryt
+219: wrażliwy, citlivý
+220: ogier, žrebec
+221: szyna, koľaj
+222: akapit, odsek
+223: żagiel, plachta (loď)
+224: środek, stred
+225: prawie, takmer
+226: osłupieć, užasnúť
+227: ogarnąć, zachvátiť
+228: aluzja, náznak
+229: złudzenie, klam
+230: pokład, paluba
+231: brzmieć, znieť
+232: wstrząs, otras
+233: cuchnąć, smrdieť
+234: zwłoki, mŕtvola
+235: wilgotny, vlhký
+236: plajta, bankrot
+237: świerszcz, svrček
+238: sprzątaczka, upratovačka
+239: zajrzeć, nahliadnuť
+240: emeryt, dôchodca
+241: pociąg, vlak
+242: papieros, cigareta
+243: zwariować, zblázniť sa
+244: kawał, kusisko
+245: kawałek, kus
+246: awantura, bitka
+247: szafa, skriňa
+248: gafa, faux pas
+249: oprócz, okrem
+250: zespół, tím
+251: szczątki, trosky
+252: pudło, krabica
+253: przepis, recept
+254: łazienka, kúpeľňa
+255: łza, slza
+256: łańcuch, reťaz
+257: kieszeń, vrecko
+258: ulga, úľava
+259: sztywny, tuhý
+260: scyzoryk, vreckový nožík
+261: ekran, obrazovka
+262: zmierzch, súmrak
+263: liczba, číslo / počet
+264: ogół, súhrn
+265: torba, taška
+266: łódź, čln
+267: pusty, prázdny
+268: wertować, listovať
+269: baśń, rozprávka
+270: beczka, sud
+271: ciąg, postupnosť
+272: wówczas, vtedy
+273: biegun, pól
+274: łącznie, vrátane
+275: gęstość, hustota
+276: dane, údaje
+277: obóz, tábor
+278: kształcić, vzdelávať
+279: warunek, podmienka
+280: dopiąć, presadiť sa
+281: zresztą, napokon
+282: obiecać, sľúbiť
+283: wartość, hodnota
+284: mieszkać, bývať
+285: uparty, tvrdohlavý
+286: jechać, ísť
+287: skarga, sťažnosť
+288: kropka, bodka
+289: przecinek, čiarka
+290: nawias, zátvorka
+291: myślnik, pomlčka
+292: świetny, skvelý
+293: patyk, palica
+294: lody na patyku, nanuk
+295: przerażać, desiť
+296: szczery, úprimný
+297: szczerze, úprimne
+298: kadłub, trup
+299: wachlarz, vejár
+301: meczet, mešita
+302: krata, mreža
+303: kpina, posmech
+304: sztuka, umenie
+305: sztuka, kus
+306: gałąź, konár
+307: zegar, hodiny
+308: wątpić, pochybovať
+309: wątpliwość, pochybnosť
+310: wątpliwy, pochybný
+311: powód, dôvod
+312: błękit, modrá
+313: sufit, strop
+314: koperta, obálka
+315: dziedzina, oblasť
+316: majaczyć, blúzniť
+317: rzeczywisty, reálny
+318: facet, chlap
+319: oskarżyć, obviniť
+320: udawać, napodobňovať
+321: rachunek, účet
+322: plik, zväzok
+323: uprawiać, venovať sa
+324: arkusz, hárok
+325: tynk, omietka
+326: pokaźny, značný
+327: hantle, činka
+328: sztanga, činka (veľká)
+329: kaloryfer, radiátor
+330: rzecz, vec
+331: żegluga, plavba
+332: żeglować, plaviť sa
+333: rzadki, vzácny
+334: bierny, pasívny
+335: pułapka, pasca
+336: okropny, strašný
+337: wreszcie, konečne
+338: pieszczota, pohladenie
+339: pełen, plný
+340: opętany, posadnutý
+341: guzik, gombík
+342: cios, úder
+343: wniosek, žiadosť
+344: wniosek, záver
+345: szacunek, úcta
+346: wyzwolić, oslobodiť
+347: pokazać, ukázať
+348: szydzić, posmievať sa
+349: skoro, keďže
+350: lustro, zrkadlo
+351: śmigło, vrtuľa
+352: węzeł, uzol
+353: ser, syr
+354: zatrucie, otrava
+355: kierunek, smer
+356: poufny, dôverný/tajný
+357: mrugać, žmurkať
+358: skurcz, kŕč
+359: paznokieć, necht
+360: karzeł, trpaslík
+361: dokuczać, provokovať
+362: rozpraszać, rozptyľovať
+363: pędzić, hnať sa
+364: rozpędzić, rozohnať
+365: obszar, oblasť
+366: szczelina, štrbina
+367: zmartwienie, trápenie
+368: kęs, hlt
+369: piorun, blesk
+370: stosować, aplikovať
+371: zwarcie, skrat
+372: zwiastować, veštiť
+373: szczegół, detail
+374: sztuczny, umelý
+375: szorstki, drsný
+376: wspólny, spoločný
+377: rodzaj, druh
+378: broń, zbraň
+379: przekazać, odovzdať
+380: w opałach, v problémoch
+381: robak, červ
+382: zachwycić, nadchnúť
+383: galareta, rôsol
+384: kaprys, rozmar
+385: szczyt, vrchol
+386: kolarstwo, cyklistika
+387: łatwy, ľahký
+388: posążek, soška
+389: otchłań, priepasť
+390: skrzele, žiabre
+391: drabina, rebrík
+392: brakować, chýbať
+393: łodyga, stonka
+394: potęga, mocnina
+395: dążyć, smerovať
+396: cudowny, zázračný
+397: giętkość, pružnosť
+398: dźwięk, zvuk
+399: przypadkowy, náhodný
+400: bulgotać, bublať
+401: ohydny, ohavný
+402: ocknąć się, precitnúť
+403: kręg, stavec
+404: spiskowy, sprisahanecký
+405: wsparcie, podpora
+406: wilk, vlk
+407: nieruchomość, nehnuteľnosť
+408: ochota, túžba
+409: celowo, úmyselne
+410: ruchać, trtkať
+411: zarzut, námietka
+412: nagana, výčitka
+413: pocisk, guľka
+414: jeniec, zajatec
+415: wróg, nepriateľ
+416: ciężarówka, nákladné auto
+417: kierować, šoférovať
+418: państwo, štát
+419: poparcie, podpora
+420: brzoza, breza
+421: zatrzymać, zadržať
+422: wytrzymać, vydržať
+423: trzymać, držať
+424: otrzymać, dostať
+425: małżonek, manžel
+426: zarzucać, vyčítať
+427: rzucać, hádzať
+428: zamieszki, výtržnosti
+429: wieczór, večer
+430: wąwóz, roklina
+431: czaszka, lebka
+432: skroń, spánok (hlava)
+433: rejs, plavba loďou
+434: sprytny, prešibaný
+435: bzdura, nezmysel
+436: były, bývalý
+437: siatkówka, volejbal
+438: ulgowy, zvýhodnený
+439: wbrew, napriek
+440: warsztat, dielňa
+441: bałagan, bordel
+442: zdrada, zrada
+443: wynik, dôsledok
+444: wynik, výsledok
+445: mówić, hovoriť
+446: umówić, dohodnúť
+447: wymówić, vysloviť
+448: porwać, uniesť
+449: spodziewać się, očakávať
+450: dzięcioł, ďateľ
+451: wobec, voči
+452: zmęczyć, unaviť
+453: potrafić, zvládnuť
+454: taśma, páska
+455: korowód, sprievod
+456: sedno, podstata
+457: oraz, aj
+458: ślad, stopa
+459: powiat, okres
+460: rządzić, vládnuť
+461: ląd, pevnina
+462: kusić, lákať
+463: wciąż, stále
+464: odetchnąć, oddýchnuť si
+465: dziadek, dedo
+466: zamach, atentát
+467: tło, pozadie
+468: dołączyć, pridať
+469: piłkarz, futbalista
+470: kontuzja, zranenie
+471: wuj, strýko
+472: złom, šrot
+473: rozdział, kapitola
+474: wzgórze, kopec
+475: dreszcz, chvenie tela
+476: ruszyć, rozbehnúť sa
+477: okręt, bojová loď
+478: kąt, kút
+479: kłopot, problém
+480: spędzać, tráviť čas
+481: oszczędności, úspory
+482: wypadek, nehoda
+483: poturbować, zmlátiť
+484: przygnębiać, sužovať
+485: zwlekać, otáľať
+486: wymarzony, vysnívaný
+487: obcas, podpätok
+488: rower, bicykel
+489: ganek, prístrešok
+490: sylwetka, silueta
+491: według, podľa
+492: ciastko, zákusok
+493: lśniący, lesklý
+494: spojrzeć, pozrieť sa
+495: staw, rybník
+496: kwestia, otázka
+497: sprawa, záležitosť
+498: zwykły, obyčajný
+499: siedzieć, sedieť
+500: wędrować, putovať
+501: latarka, baterka
+502: szlak, chodník
+503: wyprostowany, vzpriamený
+504: widmo, prízrak
+505: sterta, hromada
+506: belka, trám
+507: szyb, šachta
+508: przykucnąć, skrčiť sa
+509: grzeczny, zdvorilý
+510: dziki, divoký
+511: furtka, bránka
+512: baczny, bedlivý
+513: głaz, balvan
+514: szarpnąć, šklbnúť
+515: trop, nápoveda
+516: strefa, zóna
+517: rozrywka, zábava
+518: kuśtykać, krívať
+519: kilof, krompáč
+520: smukły, útly
+521: łoskot, rachot
+522: lichy, chabý
+523: nurkować, potápať sa
+524: podobno, vraj
+525: otyły, obézny
+526: doniczka, kvetináč
+527: pędzel, štetec
+528: szkoła podstawowa, základná škola
+529: zakładnik, rukojemník
+530: oszust, podvodník
+531: brezent, plachta
+532: maszt, tyč
+533: błąkać się, motať sa
+534: nurt, prúd
+535: dziób, zobák
+536: połysk, lesk
+537: awaria, porucha
+538: sęp, sup
+539: przebranie, prestrojenie
+540: sprzęt, výbava
+541: silnik, motor
+542: migać, blikať
+543: przemyt, pašovanie
+544: traktować, zaobchádzať s
+545: but, topánka
+546: myszkować, pátrať
+547: usterka, vada
+548: cwany, prefíkaný
+549: ubijać, šľahať
+550: choinka, vianočný stromček
+551: grasować, zakrádať sa
+552: wytrych, pakľúč
+553: zgubić, stratiť
+554: kucyk, poník
+555: oziębły, chladný
+556: czupryna, štica
+557: kapelusz, klobúk
+558: skrawek, ústrižok
+559: dźwig, výťah
+560: obcy, cudzí
+561: świadomość, vedomie
+562: przytyć, pribrať
+563: zatuszować, ututlať
+564: strych, povala
+565: framuga, zárubňa
+566: portfel, peňaženka
+567: osiłek, silák
+568: kojarzyć, asociovať si
+569: hałaśliwy, hlučný
+570: zakneblować, zalepiť ústa
+571: żmudny, namáhavý
+572: oszołomić, omámiť
+573: pył, prach
+574: zachłanny, zištný
+575: szwendać się, potulovať sa
+576: spośród, spomedzi
+577: łudzić, klamať
+578: włączyć, zapnúť/spustiť
+579: świdrować, vŕtať
+580: wybaczyć, ospravedlniť
+581: hałas, hluk
+582: walizka, kufor
+583: ślicznotka, krásavica
+584: nękać, obťažovať
+585: mrok, šero
+586: święto, sviatok
+587: świętować, sláviť
+588: tarapaty, malér
+589: zgrzytać, škrípať
+590: zarośla, húština
+591: smagać, šľahať
+592: ocknąć się, precitnúť
+593: kępka, chumáč
+594: zsiąść się, zraziť sa (mlieko)
+595: dotrzeć, dôjsť
+596: fikać koziołki, robiť kotrmelce
+597: błazen, klaun
+598: treser, tréner
+599: łagodny, mierny
+600: paszcza, papuľa
+601: zachęcić, povzbudiť
+602: gawędzić, kecať
+603: niesamowity, neuveriteľný
+604: ciamajda, nešika
+605: oszczędzić, ušetriť
+606: płynąć, prúdiť
+607: zwieńczyć, zavŕšiť
+608: trzaskać, trieskať
+609: rzutki, šípky
+610: stragan, malá predajňa
+611: wróżka, víla
+612: wróżyć, veštiť
+613: zdążyć, stihnúť
+614: lornetka, triéder
+615: zbir, gauner
+616: paczka, balík
+617: stygnąć, chladnúť
+618: skarb, poklad
+619: szanować, vážiť si
+620: kruszec, ruda
+621: łajdak, darebák
+622: gruchot, rachot
+623: przyrząd, prístroj
+624: zlecić, poveriť
+625: cera, pleť
+626: gruntowny, dôkladný
+627: obfity, hojný
+628: zanim, skôr než
+629: giełda, burza
+630: mina, výraz tváre
+631: zniknąć, zmiznúť
+632: bazgrać, čmárať
+633: sypialnia, spálňa
+634: pchnąć, zatlačiť
+635: tłum, dav
+636: spaść, spadnúť
+637: tuzin, tucet
+638: szpon, pazúr
+639: posąg, socha
+640: mundur, uniforma
+641: wprawny, šikovný
+642: wprawdzie, síce
+643: przepraszać, ospravedlniť sa
+644: pęknięcie, prasklina
+645: pierś, hruď
+646: zerknąć, letmo pozrieť
+647: pulchny, bucľatý
+648: zderzak, nárazník
+649: luźny, voľný
+650: wszelki, všetok
+651: grzywna, pokuta
+652: spory, značný
+653: szajka, tlupa
+654: kołdra, deka
+655: lufa, hlaveň
+656: tytoń, tabak
+657: zmagać się, zápasiť
+658: budynek, budova
+659: krawędź, okraj
+660: afisz, plagát
+661: kubeł, vedro
+662: kask, helma
+663: gardzić, pohŕdať
+664: guz, hrča
+665: gzyms, rímsa
+666: chusteczka, vreckovka
+667: soczysty, šťavnatý
+668: pilnować, strážiť
+669: pstryknąć, lusknúť prstami
+670: zdjęcie, fotka
+671: gapić się, zízať
+672: imię, krstné meno
+673: skarbiec, pokladnica
+674: wybitny, vynikajúci
+675: gablota, vitrína
+676: kajdanki, putá
+677: szorować, drhnúť
+678: sumienie, svedomie
+679: podziw, obdiv
+680: smarkacz, sopliak
+681: tropić, sledovať
+682: otoczenie, okolie
+683: zmęczony, unavený
+684: czuwać, bdieť
+685: paskudny, hnusný
+686: harcerz, skaut
+687: szafka, skrinka
+688: zepsuć, pokaziť
+689: zaufać, spoľahnúť sa
+690: laska, palica na chodenie
+691: kuchnia, kuchyňa
+692: przeziębić się, prechladnúť
+693: przeziębienie, prechladnutie
+694: skorzystać, využiť
+695: sfora, svorka
+696: merdać, vrtieť
+697: istnieć, existovať
+698: wywiad, interview
+699: zapraszać, pozývať
+700: cyfrowy, digitálny
+701: czerstwy, starý (jedlo)
+702: klaskać, tlieskať
+703: katować, mučiť
+704: węch, čuch
+705: gatunek, druh
+706: ubrania, oblečenie
+707: godzina policyjna, zákaz vychádzania
+708: unieważnić, stornovať
+709: dużo, veľa
+710: ważny, dôležitý
+711: szantaż, vydieranie
+712: szmelc, šmejd
+713: chłam, šmejd
+714: dźgnąć, bodnúť
+715: kundel, kríženec (pes)
+716: ruchomy, pohyblivý
+717: szczerzyć, ceriť (zuby)
+718: klawy, parádny
+719: wisienka, čerešnička
+
+#espanol (353 of 2561 missing)
+=espanol/basic (4)
+3: iba ak, a menos que
+4: ani náhodou, ni por asomo
+6: ale, pero
+7: avšak, mas
+=espanol/frazy (2)
+18: valer la pena, stáť za to
+19: mato el rato, zabíjať čas
+=espanol/other (20)
+97: mdloba, desmayo
+161: chýbajúci, carente (de)
+166: dizajn, diseño
+167: podlý, malvado
+168: nepodarok, pacotilla
+169: počítať, contar
+170: nedbalo, al desgaire
+171: napätý, turgente
+172: zmeniť sa, tornar
+173: nedostatok, falta
+174: nedostatok, penuria
+175: prikryť, tapar
+176: stávka, envite
+177: podmaniť si, doblegar
+178: ozdoba, adorno
+179: do riti, joder
+180: vyškrtnúť, tachar
+181: výmena, canje
+182: kút, rincón
+183: stať sa, suceder
+=espanol/pronoun (11)
+3: dav, turba
+4: zástup, fila india
+7: pätolízač, zalamero
+8: truľo, zoquete
+9: hajzel, cabrón
+10: sympaťák, majo
+11: hulvát, patán
+12: kumpán, compinche
+14: paráda, fetén
+15: doparoma, diantre
+16: kraviny (kecy), pamplinas
+=espanol/abstract/material (8)
+17: vlna, lana
+25: plech, hojalata
+37: keramika, loza
+63: vosk, cera
+72: bridlica, pizarra
+83: hustý (vlasy), tupido
+84: tesný, prieto
+85: tuhý, tieso
+=espanol/abstract/pohyb (12)
+8: prehýbať sa, cimbrar
+22: žmýkať, estrujar
+43: vyliať, verter
+55: prasknúť, reventar
+61: šnúra, sarta
+67: naplniť, henchir
+70: zviazať, atar
+71: zviazaný, atado
+74: uskladniť, almacenar
+79: unáhlený, arrebatado
+80: uvoľniť, aflojar
+81: voľný, flojo
+=espanol/abstract/shape (10)
+5: ohnúť do oblúka, enarcar
+7: strmý, empinado
+40: špicatý, aguzado
+46: ubúdať, menguar
+64: osteň, púa
+67: dutina, hueco
+74: zašpiniť, manchar
+76: jadro, cogollo
+102: mriežka, malla
+104: pás, franja
+=espanol/abstract/space (3)
+19: vzadu, a la zaga
+30: bok, costado
+51: susedný, aledaño
+=espanol/abstract/time (6)
+6: svitať, amanecer
+8: chvíľa, rato
+9: po chvíli, al cabo de un rato
+15: kedysi, antaño
+17: pred, hace
+18: po, tras
+=espanol/biology/botany (3)
+8: peň, tocón
+12: stopka, rabillo
+20: huba, hongo
+=espanol/biology/ethology (4)
+12: samica, hembra
+13: samec, macho
+21: stádo, hato
+49: zosnulý, difunto
+=espanol/biology/physiology (10)
+5: nariekať, sollozar
+10: svrbenie, comezón
+15: pľuť, escupir
+21: dychčať, jadear
+25: odkašlať si, carraspear
+31: jesť, comer
+35: opiť sa, emborrachar
+62: jednooký, tuerto
+65: nevidiaci, invidente
+80: sladkosť, dulzura
+=espanol/culture/history (2)
+24: palác, alcázar
+30: Krištof Kolumbus, Cristóbal Colón
+=espanol/culture/jazyk (2)
+20: tučné písmo, negrita
+21: hranatá zátvorka, corchete
+=espanol/culture/jedlo (25)
+2: hruška, pera
+5: višňa, guinda
+7: banán, plátano
+8: pomaranč, naranja
+10: čučoriedka, arándano
+11: jahoda, fresa
+12: malina, frambuesa
+13: černica, zarzamora
+15: cibuľa, cebolla
+16: pažitka, cebollino
+17: cesnak, ajo
+18: zázvor, jengibre
+20: mrkva, zanahoria
+21: petržlen, perejil
+23: kapusta, repollo
+24: červená kapusta, lombarda
+25: kel, berza
+27: paradajka, tomate
+28: paprika, pimiento
+29: uhorka, pepino
+30: baklažán, berenjena
+31: tekvica, calabaza
+58: omrvinka, migaja + miaja
+60: ryža, arroz
+63: zvyšky jedla, piltrafa
+=espanol/culture/náboženstvo (2)
+31: hriech, pecado
+41: rakva, ataúd
+=espanol/culture/oblecenie (5)
+10: vesta, chaleco
+11: džínsy, vaqueros
+31: klobúk, sombrero
+32: vojenský klobúk, chambergo
+33: slamený klobúk, pamela
+=espanol/culture/politika (3)
+19: vodca, cabecilla
+20: koalícia, coligación
+21: angažovať, involucrar
+=espanol/culture/právo (6)
+19: väzenská cela, celda
+23: súdny spor, pleito
+30: odsúdený, condenado
+34: popravisko, cadalso
+36: trestný čin, delito
+46: vreckár, ratero
+=espanol/culture/umenie (2)
+21: načrtnúť, bosquejar
+22: počmárať, emborronar
+=espanol/culture/vojna (6)
+4: šarvátka, trifulca
+5: výprask, paliza
+16: pochytiť sa, enzarzar
+33: tulec, carcaj + aljaba
+36: obrniť, blindar
+37: pasca, emboscada
+=espanol/culture/šport (2)
+8: hojdačka, columpio
+9: hojdať, columpiar
+=espanol/economy/agriculture (9)
+14: vidly, horca
+17: háčik, anzuelo
+18: navijak, carrete
+36: kopať, cavar
+38: vatra, hoguera
+40: rúbať, talar
+42: tráva, hierba
+61: vôl, buey
+75: šľahnutie bičom, latigazo
+=espanol/economy/buildings (3)
+5: chodba, pasillo
+14: podkrovie, buhardilla
+25: pódium, tarima
+=espanol/economy/cloths (4)
+1: vešiak/háčik, percha
+3: obal, forro
+6: deka, colcha
+15: špagát, cordel
+=espanol/economy/finance (7)
+23: clo, arancel
+25: majiteľ, dueño
+26: patriť, pertenecer
+27: výživné, manutención
+29: dlh, deuda
+37: zjednávať, regatear
+53: získať, conseguir
+=espanol/economy/furniture (2)
+9: operadlo, respaldo
+12: školská lavica, pupitre
+=espanol/economy/gastro (12)
+1: raňajky, desayuno
+2: obed, almuerzo
+3: večera, cena
+4: olovrant, merienda
+5: občerstvenie, tentempié
+28: lopár, tabla de cortar
+36: tácka, bandeja
+39: pohár, tarro
+47: dusiť, estofar
+53: osoliť a okoreniť, salpimentar
+58: pripáliť, chamuscar
+60: cediť, colar
+=espanol/economy/health (4)
+4: opuch, hinchazón
+10: vyvrtnutie, esguince
+23: migréna, jaqueca
+38: steh, sutura
+=espanol/economy/industry (8)
+19: vŕtačka, taladro
+20: kováčsky mech, fuelle
+35: vyrezávať, tallar
+46: dlaždica (malá), baldosa
+53: ďalekohľad, catalejo
+60: palica, palo
+61: trieska, astilla
+65: zátka, tapón
+=espanol/economy/services (2)
+1: objednávka, pedido
+7: pekáreň, tahona
+=espanol/economy/tovar (9)
+1: obchod, tienda
+2: haraburdy, bártulos
+12: lampáš, farol
+23: leták, octavilla
+27: priečka, peldaño
+40: batoh, hato
+45: cestovný vak, alforja
+46: truhlica, baúl
+51: známka, sello
+=espanol/economy/transportation (8)
+18: zadná časť lode, popa
+19: predná časť lode, proa
+28: dráha, pista
+61: čierny pasažier, polizón
+64: naklonená (loď), escorado
+70: ľavobok, babor
+71: pravobok, estribor
+75: zabrzdiť, sofrenar
+=espanol/life/action (8)
+1: zničiť, destruir
+2: pokaziť, estropear
+3: opraviť, arreglar
+4: zmiznúť, desaparecer
+5: odkryť, descubrir
+6: zmeniť, cambiar
+7: premeniť, convertir
+9: konať sa, celebrar
+=espanol/life/body (3)
+16: podnebie, paladar
+32: palec, pulgar
+52: vnútornosti, entrañas
+=espanol/life/bývanie (4)
+15: hostiteľ, anfitrión
+17: domov, hogar
+18: prichýliť, albergar
+20: ohnisko, fogón
+=espanol/life/life (1)
+6: vykĺznuť, escabullirse
+=espanol/life/movement (18)
+7: chromý, cojo
+8: zmrzačiť, tullir
+9: ochrnutý, tullido
+12: obkročmo, a horcajadas
+13: pokľaknúť, hincar la rodilla
+14: padnúť na kolená, postrarse
+15: mávať krídlami, aletear
+16: vykopávať nohami, cocear
+17: špliechať, chapotear
+18: vyhnúť sa, esquivar
+19: zastaviť, detener
+21: stopa, huella
+28: brnknutie (prstom), papirotazo
+31: zmlátiť, zurrar + tundir
+32: dať facku, abofetear
+33: facka, bofetada
+38: uhladiť vlasy, atusar
+49: ponorenie, chapuzón
+=espanol/life/shape (4)
+3: drdol, moño
+6: kučera, bucle
+8: výraz tváre, semblante
+10: ofina, cerquillo
+=espanol/life/správanie (6)
+6: trpký, aciago
+7: zarmútiť, afligir
+8: zarmútený, afligido
+30: odvaha, arrojo
+55: smelý, osado
+64: pretvárka, tapujo
+=espanol/life/tajomstvo (2)
+6: vyzradiť, chivar
+7: prezradiť, delatar
+=espanol/life/terrain (3)
+8: potôčik, regato
+26: pahorok, altozano
+27: vrchol, cúspide
+=espanol/life/work (15)
+1: práca, labor
+2: pracovitý, laborioso
+3: splniť, cumplir
+4: rozvinúť, desarrollar
+6: tím, equipo
+7: kariéra, carrera
+8: firma, empresa
+10: úmorný, ímprobo
+11: náročný, exigente
+12: lenivý, perezoso
+13: šikovný, mañoso
+15: opotrebovaný, sobado
+17: hľadať, buscar
+18: hrabať sa, hurgar
+19: nájsť, encontrar
+=espanol/nature/light (3)
+13: okrový, pardo
+15: bledý, pálido
+16: zblednúť, palidecer
+=espanol/nature/liquid (1)
+2: postriekať, salpicar
+=espanol/nature/movement (2)
+4: väzba, vínculo
+13: vztýčiť, izar
+=espanol/nature/sound (2)
+10: štebotať, gorjear
+11: erdžať (kôň), relinchar
+=espanol/nature/terrain (5)
+6: krovie, matorral
+11: potok, riachuelo
+13: bahnisko, barrizal
+17: priepasť, sima
+18: pahorok, cerro
+=espanol/nature/weather (4)
+27: hrmieť, tronar
+34: zmierniť sa, amainar
+40: vlna horúčav, canícula
+42: premoknutý, calado
+=espanol/psychology/behaviour (12)
+1: správať sa, portarse
+5: úškrn, rictus
+52: udavač, delator
+53: podfuk, estafa
+58: krotký, manso
+74: chvála, alabanza
+76: lichôtka, halago
+81: skúpy, tacaño
+90: skrotiť, domar
+91: skrotený, domado
+92: stresovať sa, atosigarse
+93: huckať, azuzar
+=espanol/psychology/cognitive (8)
+30: vyriešiť, resolver
+31: vyriešený, resuelto
+38: vybrať si, escoger
+40: zručnosť, destreza
+41: bystrý, listo
+42: bystrý, perspicaz
+43: predtucha, agüero
+44: predpovedať, agorar
+=espanol/psychology/creativity (1)
+32: hrkálka, cascabel
+=espanol/psychology/komunikácia (6)
+1: mlčať, callar
+2: mať prečítaného, calar (a)
+3: vyvolávať na slávu, vitorear
+13: žiadať, pedir
+28: tvrdiť, alegar
+45: hundrať, rezongar
+=espanol/psychology/opinion (3)
+12: povýšenecký, altivo
+22: vychvaľovať sa, jactarse
+31: pohŕdavý, despectivo
+=espanol/psychology/relationships (2)
+25: priateľský, amistoso
+27: mať odpor, aborrecer
+=espanol/psychology/responsibility (5)
+9: naliehať, instar (a)
+10: spravovať, gestionar
+11: správa, gestión
+26: nútiť, forzar
+27: mať chuť/náladu, apetecer
+=espanol/psychology/security (5)
+10: podvodník, estafador
+14: odhad, tino
+17: dôverovať, fiar (en)
+35: odvážiť sa, atreverse (a)
+36: statočný, intrépido
+=espanol/psychology/správanie (3)
+5: elán, brío
+69: vyzvať, desafiar
+70: výzva, desafío
+=espanol/psychology/use (3)
+6: kvalita, calidad
+7: chabý, burdo
+9: jednotvárny, apelmazado
+=espanol/taxonomy/cities (6)
+9: Geneva, Ginebra
+10: Aachen, Aquisgrán
+11: Mainz, Maguncia
+12: Regensburg, Ratisbona
+13: Trier, Tréveris
+14: Antverpy, Amberes
+=espanol/taxonomy/countries (1)
+10: Dánsko, Dinamarca
+=espanol/taxonomy/tetrapoda (1)
+3: žubrienka, renacuajo
+
+#francais (1915 of 1915 missing)
+=francais/abstract-grammar (18)
+1: ja, je [ʒə] + moi [mwa]
+2: môj X, mon [mõ] + ma [ma]
+3: môj, mien [mjẽ]
+4: ty, tu [ty] + toi [twa]
+5: tvoj X, ton [tõ] + ta [ta]
+6: tvoj, tien [tjẽ]
+7: on, il [il] + lui [lui]
+8: ona, elle [el]
+9: my, nous [nu]
+10: vy, vous [vu]
+11: oni, eux [o]
+13: kto, qui [ki]
+14: čo, que [kə]
+16: každý, chacun
+17: nikto, personne
+18: niekto, quelqu'un
+19: tento, ce ... -ci
+20: tamten, ce ... -là
+=francais/abstract-logic (48)
+1: príčina, cause [koz]
+2: spôsobiť, causer [koze]
+3: následok, conséquence [kõsekãs]
+4: účinok, effet [efe]
+5: vyplývať, découler de [dekule]
+7: pôvod, origine [oriʒin]
+8: zdroj, source [surs]
+10: vec, chose [ʃoz]
+11: predmet, objet [obʒe]
+12: prípad, cas [ka]
+13: vlastnosť, qualité [kalite]
+15: byť, exister [egziste]
+16: stať sa, devenir [dəvənir]
+17: prestať, cesser [sese]
+18: objaviť sa, apparaître [aparetr]
+19: zmiznúť, disparaître [disparetr]
+21: zmeniť, changer [ʃãʒe]
+22: zmena, changement [ʃãʒmã]
+24: pravda, vérité [verite]
+25: klamstvo, mensonge [mãsõʒ]
+26: skutočný, réel [reel]
+27: dôkaz, preuve [prœv]
+28: dokázať, prouver [pruve]
+29: vyvrátiť, réfuter [refyte]
+31: vzťah, relation [rəlasjõ]
+32: súvislosť, contexte [kõtekst]
+33: spojiť, joindre [ʒwẽdr]
+34: časť, partie [parti]
+35: celok, total [total]
+36: okolnosť, circonstance [sirkõstãs]
+37: podmienka, condition [kõdisjõ]
+39: cyklus, cycle [sikl]
+40: zoznam, liste [list]
+41: poradie, ordre [ordr]
+42: rad, file [fil]
+43: zásobník, pile [pil]
+44: množina, ensemble [ãsãbl]
+45: tabuľka, table [tabl]
+46: graf, graphique [grafik]
+47: diagram, diagramme [djagram]
+49: kategória, catégorie [kategori]
+50: spôsob, sorte [sort]
+51: metóda, méthode [metod]
+52: postup, procédé [prosede]
+53: postupovať, procéder [prosede]
+55: a, et [e]
+56: alebo, ou [u]
+57: nie, non [nõ] + ne pas
+=francais/abstract-number (48)
+1: číslo, nombre [nõbr]
+2: číslica, chiffre [ʃifr]
+5: dva, deux [do]
+6: tri, trois [trwa]
+7: štyri, quatre [katr]
+8: päť, cinq [sẽk]
+9: šesť, six [sis]
+10: sedem, sept [set]
+11: osem, huit [ui]
+12: deväť, neuf [nœf]
+13: desať, dix [dis]
+14: jedenásť, onze [õz]
+15: dvanásť, douze [duz]
+16: trinásť, treize [trez]
+17: štrnásť, quatorze [katorz]
+18: pätnásť, quinze [kẽz]
+19: šestnásť, seize [sez]
+20: sedemnásť, dix-sept
+21: osemnásť, dix-huit
+22: devätnásť, dix-neuf
+23: dvadsať, vingt [vẽ]
+24: tridsať, trente [trãt]
+25: štyridsať, quarante [karãt]
+26: päťdesiat, cinquante [sẽkãt]
+27: šesťdesiat, soixante [swasãt]
+28: sedemdesiat, soixante-dix
+29: osemdesiat, quatre-vingts
+30: deväťdesiat, quatre-vingt-dix
+31: sto, cent [sã]
+32: tisíc, mille [mil]
+33: nula, zéro [zero]
+34: polovica, moitié [mwatje]
+35: tretina, tiers [tjer]
+36: štvrtina, quart [kar]
+38: súčet, somme [som]
+39: rozdiel, différence [diferãs]
+40: súčin, produit [produi]
+41: podiel, quotient [kosjã]
+42: odmocnina, racine [rasin]
+43: výsledok, résultat [rezylta]
+44: zlomok, fraction [fraksjõ]
+45: vzorec, formule [formyl]
+47: všetko, tout [tu]
+48: nič, rien [rjẽ]
+49: veľa, beaucoup [boku]
+50: málo, peu [po]
+51: dosť, assez [ase]
+52: príliš, trop [tro]
+=francais/abstract-place (59)
+1: miesto, lieu [ljo]
+2: miesto, endroit [ãdrwa]
+3: miesto, place [plas]
+4: poloha, position [pozisjõ]
+6: blízko, près [pre]
+7: blízky, proche [proʃ]
+8: ďaleko, loin [lwẽ]
+9: ďaleký, lointain [lwẽtẽ]
+10: vzdialenosť, distance [distãs]
+11: vzdialený, distant [distã]
+12: blízkosť, proximité [proksimite]
+13: susedný, voisin [vwazẽ]
+14: priľahlý, attenant [atənã]
+15: oddelený, séparé [separe]
+16: samostatný, isolé [izole]
+18: smer, direction [direksjõ]
+19: sever, nord [nor]
+20: juh, sud [syd]
+21: východ, est [est]
+22: západ, ouest [west]
+23: ľavý, gauche [goʃ]
+24: pravý, droit [drwa]
+25: pred/vpredu, devant [dəvã]
+26: za/vzadu, derrière [derjer]
+27: hore, dessus [dəsy]
+28: dolu, dessous [dəsu]
+29: stred, centre [sãtr]
+30: stred, milieu [miljo]
+32: veľký, grand [grã]
+33: veľkosť, grandeur [grãdœr]
+34: malý, petit [pəti]
+35: vysoký, haut [o]
+36: výška, hauteur [otœr]
+37: nízky, bas [ba]
+38: dlhý, long [lõ]
+39: dĺžka, longueur [lõgœr]
+40: krátky, court [kur]
+41: široký, large [larʒ]
+42: šírka, largeur [larʒœr]
+43: úzky, étroit [etrwa]
+44: hlboký, profond [profõ]
+45: hĺbka, profondeur [profõdœr]
+47: kde, où [u]
+48: tu, ici [isi]
+49: tam, là [la]
+50: všade, partout [partu]
+51: inde, ailleurs [ajœr]
+53: v, en [ã] + dans [dã]
+54: na, sur [syr]
+55: medzi, entre [ãtr]
+57: vedľa, à côté
+58: blízko, à proximité
+60: mimo, hors
+61: do, à
+62: od, de
+64: von, dehors
+65: dnu, dedans
+66: hore, en haut
+67: dolu, en bas
+=francais/abstract-shape (19)
+1: tvar, forme [form]
+3: bod, point [pwẽ]
+4: čiara, ligne [liɲ]
+5: priamka, droite [drwat]
+6: krivka, courbe [kurb]
+7: uhol, angle [ãgl]
+9: trojuholník, triangle [trijãgl]
+10: štvorec, carré [kare]
+11: obdĺžnik, rectangle [rektãgl]
+12: kruh, cercle [serkl]
+13: kríž, croix [krwa]
+15: kocka, cube [kyb]
+16: guľa, sphère [sfer]
+17: valec, cylindre [silẽdr]
+18: kužeľ, cône [kon]
+19: ihlan, pyramide [piramid]
+21: povrch, surface [syrfas]
+22: objem, volume [volym]
+23: polomer, rayon [rejõ]
+=francais/abstract-time (80)
+1: čas, temps [tã]
+2: dlho, longtemps [lõtã]
+4: teraz, maintenant [mẽtənã]
+5: dnes, aujourd'hui [aʒurdui]
+6: včera, hier [jer]
+7: zajtra, demain [dəmẽ]
+8: kedysi, autrefois [otrəfwa]
+9: dávno, jadis [ʒadis]
+10: nedávno, récemment [resamã] + naguère [nager]
+11: čoskoro, bientôt [bjẽto]
+12: minulý, passé [pase]
+13: súčasný, présent [prezã]
+14: budúci, futur [fytyr]
+15: nasledujúci, prochain [proʃẽ]
+16: predchádzajúci, précédent [presedã]
+18: chvíľa, moment [momã]
+19: okamih, instant [ẽstã]
+20: trvanie, durée [dyre]
+21: obdobie, période [perjod]
+22: večnosť, éternité [eternite]
+23: dočasný, temporaire [tãporer]
+24: prechodný, provisoire [provizwar]
+25: trvalý, permanent [permanã]
+27: pred, avant [avã]
+28: predtým, auparavant [oparavã]
+29: po, après [apre]
+30: potom, puis [pui]
+31: počas, pendant [pãdã]
+32: od, depuis [dəpui]
+34: vždy, toujours [tuʒur]
+35: často, souvent [suvã]
+36: občas, parfois [parfwa]
+37: nikdy, jamais [ʒame]
+39: rýchly, rapide [rapid]
+40: rýchlo, rapidement [rapidmã]
+41: rýchlo, vite [vit]
+42: pomalý, lent [lã]
+43: pomaly, lentement [lãtmã]
+45: skoro, tôt [to]
+46: neskoro, tard [tar]
+47: čakať, attendre [atãdr]
+48: čakanie, attente [atãt]
+50: začiatok, début [deby]
+51: koniec, fin [fẽ]
+52: začať, commencer [komãse]
+53: skončiť, terminer [termine]
+54: zastaviť, arrêter [arete]
+55: pokračovať, continuer [kõtinue]
+56: prestať, cesser [sese]
+57: prerušiť, suspendre [syspãdr]
+58: udržať, maintenir [mẽtənir]
+60: kalendár, calendrier [kalãdrije]
+62: storočie, siècle [sjekl]
+63: rok, année [ane]
+64: mesiac, mois [mwa]
+65: týždeň, semaine [səmen]
+66: deň, jour [ʒur]
+67: hodina, heure [œr]
+68: minúta, minute [minyt]
+69: sekunda, seconde [səgõd]
+71: január, janvier [ʒãvje]
+72: február, février [fevrje]
+73: marec, mars [mars]
+74: apríl, avril [avril]
+75: máj, mai [me]
+76: jún, juin [ʒuẽ]
+77: júl, juillet [ʒuije]
+78: august, août [ut]
+79: september, septembre [septãbr]
+80: október, octobre [oktobr]
+81: november, novembre [novãbr]
+82: december, décembre [desãbr]
+84: pondelok, lundi [lœ̃di]
+85: utorok, mardi [mardi]
+86: streda, mercredi [merkrədi]
+87: štvrtok, jeudi [ʒodi]
+88: piatok, vendredi [vãdrədi]
+89: sobota, samedi [samdi]
+90: nedeľa, dimanche [dimãʃ]
+92: pravidelne, régulièrement [regyljermã]
+=francais/abstract-value (56)
+1: riziko, risque [risk]
+2: riskantný, risqué [riske]
+3: nebezpečenstvo, danger [dãʒe]
+4: nebezpečný, dangereux [dãʒro]
+5: nebezpečenstvo, péril [peril]
+6: bezpečnosť, sécurité [sekyrite]
+7: bezpečný, sûr [syr]
+8: zraniteľnosť, vulnérabilité [vylnerabilite]
+9: zraniteľný, vulnérable [vylnerabl]
+10: istota, certitude [sertityd]
+11: istý, certain [sertẽ]
+12: spoľahlivosť, fiabilité [fjabilite]
+13: spoľahlivý, fiable [fjabl]
+15: škoda, dommage [domaʒ]
+16: poškodiť, endommager [ãdomaʒe]
+18: dobrý, bon [bõ]
+19: zlý, mauvais [move]
+20: dobre, bien [bjẽ]
+21: zle, mal [mal]
+22: škodlivý, nuisible [nuizibl]
+23: užitočný, utile [ytil]
+24: účinný, efficace [efikas]
+25: výborný, excellent [ekselã]
+26: dokonalý, parfait [parfe]
+28: dôležitý, important [ẽportã]
+29: podstatný, essentiel [esãsjel]
+30: zbytočný, superflu [syperfly]
+31: potrebný, nécessaire [neseser]
+32: zanedbateľný, négligeable [negliʒabl]
+33: základný, fondamental [fõdamãtal]
+34: hlavný, principal [prẽsipal]
+35: vedľajší, accessoire [akseswar]
+37: obyčajný, ordinaire [ordiner]
+38: zvyčajný, habituel [abituel]
+39: bežný, courant [kurã]
+40: zriedkavý, rare [rar]
+41: častý, fréquent [frekã]
+42: príležitostný, occasionnel [okazjonel]
+44: rovnaký, même [mem]
+45: odlišný, différent [diferã]
+46: podobný, similaire [similer]
+48: kvalita, qualité [kalite]
+49: nedostatok/chyba, défaut [defo]
+51: hodnota, valeur [valœr]
+52: zisk, gain [gẽ]
+53: strata, perte [pert]
+54: stratiť, perdre [perdr]
+55: plytvanie, gaspillage [gaspijaʒ]
+56: plytvať, gaspiller [gaspije]
+57: nedostatok, manque [mãk]
+58: chýbať, manquer [mãke]
+60: krásny, beau [bo] + belle [bel]
+61: pekný, joli [ʒoli]
+62: škaredý, laid [le]
+63: škaredý, moche [moʃ]
+64: ohavný, hideux [ido]
+=francais/character (49)
+1: krása, beauté
+2: pekný, joli
+3: krásny, beau/belle
+4: škaredý, laid
+6: milý, gentil
+7: nepríjemný, fâcheux
+9: odvaha, courage
+10: odvážny, audacieux
+11: zbabelý, poltron + lâche
+13: múdry, sage
+14: hlúpy, sot
+16: trpezlivý, patient
+17: usilovný, appliqué
+18: lenivý, paresseux
+19: lenivosť, paresse
+21: štedrý, généreux
+22: štedrosť, générosité
+23: lakomý, avare
+24: lakomosť, avarice
+26: šetrný, économe
+27: márnotratný, dépensier + prodigue
+28: mrhať, gaspiller
+29: mrhanie, gaspillage
+30: márnotratník, gaspilleur
+32: zaujímavý, intéressant
+33: nudný, ennuyeux
+35: zábavný, amusant
+36: vážny, sérieux
+38: zdvorilý, poli
+39: zdvorilosť, politesse
+40: drzý, impertinent
+42: pravda, vérité
+43: úprimný, sincère
+44: čestný, honnête
+45: zákerný, insidieux
+46: škodoradostný, malicieux
+47: prefíkaný (pos), malin
+48: prefíkaný (neg), rusé
+49: klamať, mentir
+50: klamstvo, mensonge
+51: pomstiť, venger
+52: pomsta, vengeance
+53: pomstychtivý, vindicatif
+55: bohatý, riche
+56: chudobný, pauvre
+58: skromný, modeste
+59: namyslený, prétentieux
+61: vzácny, rare
+62: bežný, courant
+=francais/education (11)
+2: škola, école
+3: školák, écolier
+4: učiť sa, apprendre
+5: vyučovať, enseigner
+6: učiteľ, enseignant
+7: žiak, élève
+9: objaviť, découvrir
+10: objav, découverte
+11: vynájsť, inventer
+12: vynález, invention
+14: myseľ, esprit
+=francais/human-art (38)
+1: umenie, art [ar]
+2: umelec, artiste [artist]
+4: maľovať, peindre [pẽdr]
+5: maľba, peinture [pẽtyr]
+6: maliar, peintre [pẽtr]
+7: kresliť, dessiner [desine]
+8: kresba, dessin [desẽ]
+9: tesať, sculpter [skylte]
+10: socha, sculpture [skyltyr]
+11: sochár, sculpteur [skyltœr]
+13: ceruzka, crayon [krejõ]
+14: atrament, encre [ãkr]
+15: štetec, pinceau [pẽso]
+16: plátno, toile [twal]
+17: plagát, affiche [afiʃ]
+18: obraz, tableau [tablo]
+19: dielo, œuvre [œvr]
+21: hudba, musique [myzik]
+22: spev, chant [ʃã]
+23: spievať, chanter [ʃãte]
+24: pieseň, chanson [ʃãsõ]
+25: spevák, chanteur [ʃãtœr]
+26: gitara, guitare [gitar]
+27: klavír, piano [pjano]
+28: husle, violon [vjolõ]
+29: flauta, flûte [flyt]
+30: bubon, tambour [tãbur]
+32: divadlo, théâtre [teatr]
+33: kino, cinéma [sinema]
+34: herec, acteur [aktœr]
+35: tanec, danse [dãs]
+36: tancovať, danser [dãse]
+37: tanečník, danseur [dãsœr]
+38: hra, jeu [ʒo]
+39: hračka, jouet [ʒwe]
+40: hrať, jouer [ʒwe]
+41: hráč, joueur [ʒwœr]
+42: žart, blague [blag]
+=francais/human-cloth (80)
+1: oblečenie, vêtement [vetmã]
+3: košeľa, chemise [ʃəmiz]
+4: sveter, pull [pyl]
+5: bunda, veste [vest] + blouson [bluzõ]
+6: sako, veston [vestõ]
+7: kabát, manteau [mãto]
+8: vesta, gilet [ʒile]
+9: šaty, robe [rob]
+10: tielko, débardeur [debardœr]
+11: podprsenka, soutien-gorge [sutjẽgorʒ]
+13: nohavice, pantalon [pãtalõ]
+14: sukňa, jupe [ʒyp]
+15: silonky, collant [kolã]
+16: ponožka, chaussette [ʃoset]
+17: spodky, caleçon [kalsõ]
+18: nohavičky, slip [slip] + culotte [kylot]
+19: kombinéza, salopette [salopet]
+20: dres, maillot [majo]
+21: plavky, maillot de bain
+23: topánka, chaussure [ʃosyr]
+24: čižma, botte [bot]
+25: žabky, tong [tõg]
+26: lodička, escarpin [eskarpẽ]
+27: papuča, chausson [ʃosõ] + pantoufle [pãtufl]
+29: podpätok, talon [talõ]
+30: podrážka, semelle [səmel]
+31: šnúrka, lacet [lase]
+33: klobúk, chapeau [ʃapo]
+34: čiapka, bonnet [bone]
+35: šiltovka, casquette [kasket]
+36: šatka, foulard [fular]
+37: šál, écharpe [eʃarp]
+39: koruna, couronne [kuron]
+40: čelenka, diadème [djadem]
+42: taška, sac [sak]
+43: kabelka, sac à main
+44: peňaženka, portefeuille [portəfœj] + porte-monnaie
+45: opasok, ceinture [sẽtyr]
+46: rukavica, gant [gã]
+47: okuliare, lunettes [lynet]
+48: hodinky, montre [mõtr]
+49: šperk, bijou [biʒu]
+50: náhrdelník, collier [kolje]
+51: náramok, bracelet [brasle]
+52: prsteň, bague [bag]
+53: náušnica, boucle d'oreille
+54: prívesok, pendentif [pãdãtif]
+56: gombík, bouton [butõ]
+57: golier, col [kol]
+58: rukáv, manche [mãʃ]
+59: vrecko, poche [poʃ]
+61: niť, fil [fil]
+62: ihla, aiguille [eguij]
+63: nožnice, ciseaux [sizo]
+65: šiť, coudre [kudr]
+66: pliesť, tricoter [trikote]
+67: tkať, tisser [tise]
+68: vyšívať, broder [brode]
+70: umývať/prať, laver [lave]
+71: opláchnuť, rincer [rẽse]
+72: žmýkať, essorer [esore]
+73: žehliť, repasser [rəpase]
+74: čistiť, nettoyer [netwaje]
+76: mydlo, savon [savõ]
+77: mydliť, savonner [savone]
+78: zubná pasta, dentifrice [dãtifris]
+79: kefa, brosse [bros]
+80: kefovať, brosser [brose]
+81: hrebeň, peigne [peɲ]
+82: česať, peigner [peɲe]
+83: zrkadlo, miroir [mirwar]
+84: vreckovka, mouchoir [muʃwar]
+86: účes, coiffure [kwafyr]
+87: kaderník, coiffeur [kwafœr]
+88: ofina, frange [frãʒ]
+89: vrkoč, natte [nat] + tresse [tres]
+90: drdol, chignon [ʃiɲõ]
+91: brada, barbe [barb]
+92: fúzy, moustache [mustaʃ]
+93: líčenie, maquillage [makijaʒ]
+=francais/human-faith (30)
+1: viera, foi [fwa]
+2: náboženstvo, religion [rəliʒjõ]
+3: náboženský, religieux [rəliʒjo]
+5: boh, dieu [djo]
+6: bohyňa, déesse [dees]
+7: božstvo, divinité [divinite]
+8: duša, âme [am]
+10: modliť sa, prier [prije]
+11: modlitba, prière [prijer]
+12: uctievať, vénérer [venere]
+13: obetovať, sacrifier [sakrifje]
+14: obeta, offrande [ofrãd] + sacrifice [sakrifis]
+15: pôst, jeûne [ʒon]
+16: púť, pèlerinage [pelrinaʒ]
+17: spoveď, confession [kõfesjõ]
+18: sväté prijímanie, communion [komynjõ]
+19: krst, baptême [batem]
+20: birmovanie, confirmation [kõfirmasjõ]
+21: kázeň, sermon [sermõ]
+22: kázať, prêcher [preʃe]
+23: požehnanie, bénédiction [benediksjõ]
+24: rozhrešenie, absolution [apsolysjõ]
+26: kostol, église [egliz]
+27: chrám, temple [tãpl]
+28: kláštor, couvent [kuvã]
+29: fara, paroisse [parwas]
+31: kňaz, prêtre [pretr]
+32: biskup, évêque [evek]
+33: mních, moine [mwan]
+34: veriaci, croyant [krwajã]
+=francais/human-food (116)
+1: farma, ferme [ferm]
+2: farmár, fermier [fermje]
+3: pole, champ [ʃã]
+4: orať, labourer [labure]
+5: orba, labour [labur]
+6: siať, semer [səme]
+7: žať, faucher [foʃe] + moissonner [mwasone]
+8: sadiť, planter [plãte]
+9: zalievať, arroser [aroze]
+10: zberať, récolter [rekolte]
+11: rýľ, bêche [beʃ]
+12: rýľovať, bêcher [beʃe]
+14: chovať, élever [eləve]
+15: dojiť, traire [trer]
+16: stajňa, écurie [ekyri]
+17: maštaľ, étable [etabl]
+19: chlieb, pain [pẽ]
+20: múka, farine [farin]
+21: cesto, pâte [pat]
+22: cestoviny, pâtes
+23: rezance, nouille [nuj]
+24: koláč, gâteau [gato]
+25: sušienka, biscuit [biskui]
+27: mäso, viande [vjãd]
+28: hovädzie, bœuf [bœf]
+29: bravčové, porc [por]
+30: kuracie, poulet [pule]
+31: divina, gibier [ʒibje]
+32: údeniny, charcuterie [ʃarkytri]
+33: šunka, jambon [ʒãbõ]
+34: klobása, saucisse [sosis]
+35: slanina, lard [lar]
+36: rezeň, escalope [eskalop]
+38: mlieko, lait [le]
+39: smotana, crème [krem]
+40: maslo, beurre [bœr]
+41: syr, fromage [fromaʒ]
+42: vajce, œuf [œf]
+44: olej, huile [uil]
+45: ocot, vinaigre [vinegr]
+46: cukor, sucre [sykr]
+47: med, miel [mjel]
+48: omáčka, sauce [sos]
+50: soľ, sel [sel]
+51: osoliť, saler [sale]
+52: čierne korenie, poivre [pwavr]
+53: okoreniť, poivrer [pwavre]
+54: korenie, épice [epis]
+55: horčica, moutarde [mutard]
+56: škorica, cannelle [kanel]
+58: čaj, thé [te]
+59: víno, vin [vẽ]
+60: pivo, bière [bjer]
+61: polievka, soupe [sup]
+63: variť, cuisiner [kuizine]
+64: kuchyňa, cuisine [kuizin]
+65: krájať, couper [kupe]
+66: šúpať, éplucher [eplyʃe]
+68: strúhať, râper [rape]
+69: strúhadlo, râpe [rap]
+70: miesiť, pétrir [petrir]
+71: rozotrieť/rozvaľkať, étaler [etale]
+72: ochutnať, goûter [gute]
+74: variť/piecť, cuire [kuir]
+75: dusiť, mijoter [miʒote]
+76: smažiť, frire [frir]
+77: piecť, rôtir [rotir]
+79: nôž, couteau [kuto]
+80: panvica, poêle [pwal]
+81: hrniec, faitout [fetu]
+82: kastról, casserole [kasrol]
+83: pec, four [fur]
+84: cedidlo, passoire [paswar]
+85: sitko, tamis [tami]
+86: naberačka, louche [luʃ]
+87: špachtľa, spatule [spatyl]
+88: lyžica, cuillère [kuijer]
+89: varecha, cuillère en bois
+91: tanier, assiette [asjet]
+92: miska, bol [bol]
+93: šálka, tasse [tas]
+94: pohár, verre [ver]
+95: vidlička, fourchette [furʃet]
+97: jedlo, repas [rəpa]
+98: obed, déjeuner [deʒœne]
+99: raňajky, 	petit déjeuner
+100: večera, dîner [dine]
+102: orech, noix
+103: arašid, cacahouète
+104: mandľa, amande
+106: ryža, riz
+108: jablko, pomme
+109: hruška, poire
+110: slivka, prune
+111: broskyňa, pêche
+112: marhuľa, abricot
+113: čerešňa, cerise
+114: pomaranč, orange
+115: citrón, citron
+116: jahoda, fraise
+117: malina, framboise
+118: čučoriedka, myrtille
+120: zemiak, pomme de terre
+121: paradajka, tomate
+122: paprika, piment
+123: uhorka, concombre
+124: kapusta, chou
+125: špenát, épinard
+126: šalát, laitue
+127: mrkva, carotte
+128: petržlen, persil
+129: cibuľa, oignon
+130: cesnak, ail
+132: fazuľa, haricot
+133: šošovica, lentille
+134: hrach, pois
+=francais/human-govern (61)
+1: ríša, empire [ãpir]
+2: štát, état [eta]
+3: národ, nation [nasjõ]
+4: krajina, pays [pei]
+5: ľud, peuple [pœpl]
+6: obyvateľstvo, population [popylasjõ]
+8: vláda, gouvernement [guvernəmã]
+9: parlament, parlement [parləmã]
+10: úrad, bureau [byro]
+11: radnica, mairie [meri]
+13: voľby, élection [eleksjõ]
+14: volebný hlas, vote [vot]
+15: hlasovanie, suffrage [syfraʒ]
+16: strana, parti [parti]
+18: právo, droit [drwa]
+19: zákon, loi [lwa]
+20: ústava, constitution [kõstitysjõ]
+21: zmluva, contrat [kõtra]
+22: pokuta, amende [amãd]
+24: väznica, prison [prizõ]
+25: sloboda, liberté [liberte]
+26: súd, cour [kur]
+27: sudca, juge [ʒyʒ]
+28: porota, jury [ʒyri]
+29: rozsudok, jugement [ʒyʒmã]
+30: svedok, témoin [temwẽ]
+31: trestný čin, délit [deli]
+32: zločin, crime [krim]
+33: priestupok, infraction [ẽfraksjõ]
+34: žaloba, plainte [plẽt]
+35: obeť, victime [viktim]
+36: vinný, coupable [kupabl]
+37: nevinný, innocent [inosã]
+39: vražda, meurtre [mœrtr]
+40: vrah, meurtrier [mœrtrje]
+41: krádež, vol [vol]
+42: ukradnúť, voler [vole]
+43: zlodej, voleur [volœr]
+44: znásilnenie, viol [vjol]
+45: znásilniť, violer [vjole]
+47: vojsko, armée [arme]
+48: vojenský, militaire [militer]
+49: vojak, soldat [solda]
+50: kasáreň, caserne [kazern]
+51: zbraň, arme [arm]
+52: puška, fusil [fyzi]
+53: samopal, mitraillette [mitrajet]
+54: delo, canon [kanõ]
+55: bomba, bombe [bõb]
+57: vojna, guerre [ger]
+58: mier, paix [pe]
+59: boj, combat [kõba]
+60: bojovať, combattre [kõbatr]
+61: bitka, bataille [bataj]
+62: prímerie, armistice [armistis]
+63: útok, attaque [atak]
+64: útočiť, attaquer [atake]
+65: obrana, défense [defãs]
+66: brániť sa, défendre [defãdr]
+67: napadnúť, assaillir [asajir]
+68: streľba, tir [tir]
+=francais/human-industry (95)
+1: práca, travail [travaj]
+2: pracovať, travailler [travaje]
+3: dovolenka, congé [kõʒe]
+4: dôchodok, retraite [rətret]
+5: nezamestnanosť, chômage [ʃomaʒ]
+6: nezamestnaný, chômeur [ʃomœr]
+7: štrajk, grève [grev]
+8: odbory, syndicat [sẽdika]
+10: baňa, mine [min]
+11: baník, mineur [minœr]
+12: lom, carrière [karjer]
+13: drevorubač, bûcheron [byʃrõ]
+14: ťažiť, extraire [ekstrer]
+16: vyrobiť, fabriquer [fabrike]
+17: výroba, fabrication [fabrikasjõ]
+18: továreň, usine [yzin]
+19: obrábať, usiner [yzine]
+20: kuť, forger [forʒe]
+21: kováč, forgeron [forʒərõ]
+22: zvariť, souder [sude]
+23: baliť, emballer [ãbale]
+24: dielňa, atelier [atəlje]
+25: stavenisko, chantier [ʃãtje]
+26: zostrojiť, construire [kõstruir]
+28: remeslo, métier [metje]
+29: robotník, ouvrier [uvrije]
+30: remeselník, artisan [artizã]
+31: murár, maçon [masõ]
+32: tesár, charpentier [ʃarpãtje]
+34: nástroj, outil [uti]
+35: stroj, machine [maʃin]
+36: prístroj, appareil [aparej]
+37: motor, moteur [motœr]
+38: žeriav, grue [gry]
+39: lopata, pelle [pel]
+40: kladivo, marteau [marto]
+41: klinec, clou [klu]
+42: píla, scie [si]
+43: vŕtačka, perceuse [persoz]
+44: skrutka, vis [vis]
+45: skrutkovač, tournevis [turnəvis]
+46: kliešte, pince [pẽs]
+47: štipnúť, pincer [pẽse]
+48: páka, levier [ləvje]
+49: kladka, poulie [puli]
+50: pružina, ressort [rəsor]
+51: piest, piston [pistõ]
+52: rúra, tuyau [tuijo]
+53: lešenie, échafaudage [eʃafodaʒ]
+54: tehla, brique [brik]
+56: kľúč, clé [kle]
+57: zámka, serrure [seryr]
+59: sklo, verre [ver]
+60: oceľ, acier [asje]
+61: mosadz, laiton [letõ]
+62: papier, papier [papje]
+64: lepidlo, colle [kol]
+65: lepiť, coller [kole]
+66: riedidlo, diluant [diluã]
+67: vosk, cire [sir]
+69: budova, bâtiment [batimã]
+70: dom, maison [mezõ]
+71: veža, tour [tur]
+72: schodisko, escalier [eskalje]
+73: výťah, ascenseur [asãsœr]
+74: izba, chambre [ʃãbr]
+75: stena, mur [myr]
+76: strecha, toit [twa]
+77: podlaha, plancher [plãʃe]
+78: dlaždička, carreau [karo]
+80: sviečka, bougie [buʒi] + chandelle [ʃãdel]
+81: lampa, lampe [lãp]
+82: žiarovka, ampoule [ãpul]
+84: nábytok, meuble [mœbl]
+85: stôl, table [tabl]
+86: stolička, chaise [ʃez]
+87: kreslo, fauteuil [fotœj]
+88: skriňa, armoire [armwar]
+89: zásuvka, tiroir [tirwar]
+90: polica, étagère [etaʒer]
+91: koberec, moquette [moket] + tapis [tapi]
+92: posteľ, lit [li]
+93: paplón, édredon [edrədõ]
+94: vankúš, oreiller [oreje]
+96: kozub, cheminée [ʃəmine]
+97: dvere, porte [port]
+98: kľučka, poignée [pwaɲe]
+99: prah, seuil [sœj]
+100: okno, fenêtre [fənetr]
+101: žalúzia, persienne [persjen]
+103: batéria, pile [pil]
+104: obrazovka, écran [ekrã]
+105: klávesnica, clavier [klavje]
+106: chladnička, frigidaire [friʒider]
+107: vysávač, aspirateur [aspiratœr]
+=francais/human-social (87)
+1: rodina, famille [famij]
+2: rodič, parent [parã]
+3: dieťa, enfant [ãfã]
+4: otec, père [per]
+5: krstný otec, parrain [parẽ]
+6: svokor, beau-père [boper]
+7: matka, mère [mer]
+8: krstná mama, marraine [maren]
+9: svokra, belle-mère [belmer]
+10: syn, fils [fis]
+11: dcéra, fille [fij]
+12: krstný syn, filleul [fijœl]
+13: brat, frère [frer]
+14: sestra, sœur [sœr]
+16: strýko, oncle [õkl]
+17: teta, tante [tãt]
+18: synovec, neveu [nəvo]
+19: neter, nièce [njes]
+20: bratranec, cousin [kuzẽ]
+22: predok, ancêtre [ãsetr]
+23: potomok, descendant [desãdã]
+25: snúbenec, fiancé [fjãse]
+26: manžel, mari [mari]
+27: manželka, femme [fam]
+28: manžel/ka, époux [epu]
+29: milenec, amant [amã]
+30: milenka, maîtresse [metres]
+32: slobodný, célibataire [selibater]
+33: svadba, mariage [marjaʒ]
+34: ženatý, marié [marje]
+35: rozvod, divorce [divors]
+36: rozvedený, divorcé [divorse]
+37: vdovec, veuf [vœf]
+38: rozchod, rupture [ryptyr]
+39: pohreb, funérailles [fyneraj]
+41: sviatok, fête [fet]
+42: sláviť, fêter [fete]
+43: oslava, célébration [selebrasjõ]
+44: narodeniny, anniversaire [aniverser]
+45: Vianoce, Noël [noel]
+46: Veľká noc, Pâques [pak]
+48: priateľ, ami [ami]
+49: priateľstvo, amitié [amitje]
+50: nepriateľ, ennemi [enəmi]
+51: sused, voisin [vwazẽ]
+52: rival, concurrent [kõkyrã]
+53: cudzinec, étranger [etrãʒe]
+55: tím, équipe [ekip]
+56: združenie, association [asosjasjõ]
+58: hovoriť, parler [parle]
+59: povedať, dire [dir]
+60: otázka, question [kestjõ]
+61: pýtať sa, demander [dəmãde]
+62: odpoveď, réponse [repõs]
+63: odpovedať, répondre [repõdr]
+64: vysvetliť, expliquer [eksplike]
+65: vysvetlenie, explication [eksplikasjõ]
+66: rozprávať, raconter [rakõte]
+67: opísať, décrire [dekrir]
+68: presvedčiť, convaincre [kõvẽkr]
+69: prehovoriť, persuader [persuade]
+70: sľúbiť, promettre [prometr]
+71: sľub, promesse [promes]
+72: vyhrážať sa, menacer [mənase]
+73: prikázať, ordonner [ordone]
+74: príkaz, ordre [ordr]
+75: zakázať, interdire [ẽterdir]
+76: zákaz, interdiction [ẽterdiksjõ]
+77: zakázaný, interdit [ẽterdi]
+78: povoliť, permettre [permetr]
+79: odmietnuť, refuser [rəfyze]
+80: schváliť, accepter [aksepte]
+81: gratulovať, féliciter [felisite]
+82: ďakovať, remercier [rəmersje]
+83: ospravedlniť sa, s'excuser [ekskyze]
+84: kritizovať, critiquer [kritike]
+85: utešiť, consoler [kõsole]
+86: povzbudiť, encourager [ãkuraʒe]
+87: pozdraviť, saluer [salue]
+88: pozdrav, salut [saly]
+89: predstaviť, présenter [prezãte]
+90: pozvať, inviter [ẽvite]
+91: pomôcť, aider [ede]
+92: pomoc, aide [ed]
+93: prezradiť, révéler [revele]
+94: poradiť, conseiller [kõseje]
+95: odporučiť, recommander [rəkomãde]
+=francais/human-story (46)
+1: drak, dragon [dragõ]
+2: jednorožec, licorne [likorn]
+4: obor, géant [ʒeã]
+5: trpaslík, nain [nẽ]
+6: víla, fée [fe]
+8: anjel, ange [ãʒ]
+9: duch, esprit [espri]
+10: strašidlo, fantôme [fãtom]
+11: strašidlo, revenant [rəvənã]
+12: príšera, monstre [mõstr]
+13: vlkolak, loup-garou [lugaru]
+14: upír, vampire [vãpir]
+16: peklo, enfer [ãfer]
+17: raj, paradis [paradi]
+19: čarodejník, sorcier [sorsje]
+20: začarovať, ensorceler [ãsorsəle]
+21: kliatba, malédiction [malediksjõ]
+22: prekliaty, maudit [modi]
+23: počarenie, maléfice [malefis]
+24: osud, destin [destẽ]
+25: temnota, ténèbres [tenebr]
+27: dejiny, histoire [istwar]
+28: príbeh, récit [resi]
+29: rozprávka, conte [kõt]
+30: výmysel, fable [fabl] + fiction [fiksjõ]
+31: vymyslieť si, imaginer [imaʒine]
+32: vymyslený, imaginé [imaʒine]
+33: predstavivosť, imagination [imaʒinasjõ]
+35: rytier, chevalier [ʃəvalje]
+36: panoš, écuyer [ekuije]
+37: rytiersky súboj, joute [ʒut]
+38: hrad, château [ʃato]
+39: palác, palais [pale]
+40: pevnosť, forteresse [fortəres]
+41: meč, épée [epe]
+42: luk, arc [ark]
+43: šíp, flèche [fleʃ]
+44: kuša, arbalète [arbalet]
+45: brnenie, armure [armyr]
+46: kráľ, roi [rwa]
+47: kráľovná, reine [ren]
+48: cisár, empereur [ãprœr]
+49: šašo, bouffon [bufõ]
+50: kat, bourreau [buro]
+51: trón, trône [tron]
+52: žezlo, sceptre [septr]
+=francais/human-study (17)
+1: škola, école [ekol]
+2: školák, écolier [ekolje]
+3: učiteľ, maître [metr]
+4: knižnica, bibliothèque [biblijotek]
+5: knihovník, bibliothécaire [biblijoteker]
+6: maturita, baccalauréat [bakalorea]
+8: kniha, livre [livr]
+9: noviny, journal [ʒurnal]
+10: novinár, journaliste [ʒurnalist]
+12: matematika, mathématique [matematik]
+13: fyzika, physique [fizik]
+14: chémia, chimie [ʃimi]
+15: biológia, biologie [bjoloʒi]
+17: nemocnica, hôpital [opital]
+18: lekáreň, pharmacie [farmasi]
+19: lekár, médecin [medəsẽ]
+20: liek, médicament [medikamã]
+=francais/human-travel (52)
+1: sedlo, selle [sel]
+2: strmeň, étrier [etrije]
+3: opraty, rêne [ren]
+4: uzda, bride [brid]
+5: bič, fouet [fwe]
+7: loď, bateau [bato]
+8: parník, paquebot [pakəbo]
+9: čln, canot [kano]
+10: plť, radeau [rado]
+11: nákladná loď, cargo [kargo]
+12: tanker, pétrolier [petrolje]
+13: ponorka, sous-marin [sumarẽ]
+14: prístav, port [por]
+15: kotva, ancre [ãkr]
+16: kormidlo, gouvernail [guvernaj]
+17: plachta, voile [vwal]
+18: plachetnica, voilier [vwalje]
+19: paluba, pont [põ]
+20: maják, phare [far]
+22: vozík, chariot [ʃarjo]
+23: koč, carrosse [karos]
+24: sane, traîneau [treno]
+25: bicykel, vélo [velo]
+27: vlak, train [trẽ]
+28: koľaj, rail [raj]
+29: nástupište, quai [ke]
+30: lanovka, funiculaire [fynikyler]
+32: vozidlo, voiture [vwatyr]
+33: auto, auto [oto]
+35: lietadlo, avion [avjõ]
+36: vetroň, planeur [planœr]
+37: vzducholoď, dirigeable [diriʒabl]
+38: letisko, aéroport [aeropor]
+39: medzipristátie, escale [eskal]
+41: raketa, fusée [fyze]
+43: cesta, chemin [ʃəmẽ]
+44: cesta, route [rut]
+45: cesta, voie [vwa]
+46: cestovanie, voyage [vwajaʒ]
+47: cestovať, voyager [vwajaʒe]
+48: cestovateľ, voyageur [vwajaʒœr]
+49: vozovka, chaussée [ʃose]
+50: ulica, rue [ry]
+51: chodník, trottoir [trotwar]
+52: most, pont [põ]
+53: križovatka, carrefour [karfur]
+55: výlet, excursion [ekskyrsjõ]
+56: túra, randonnée [rãdone]
+57: batožina, bagage [bagaʒ]
+59: koleso, roue [ru]
+60: brzda, frein [frẽ]
+61: podvozok, châssis [ʃasi]
+=francais/language (20)
+1: reč, langage
+2: hovoriť, parler
+3: rozprávať, raconter
+4: povedať, dire
+6: písať, écrire
+7: písmo, écriture
+8: čítať, lire
+10: kniha, livre
+11: kapitola, chapitre
+12: strana, page
+13: riadok, ligne
+14: písmeno, lettre
+16: veta, phrase
+17: slovo, mot
+18: spoluhláska, consonne
+19: samohláska, voyelle
+21: čiarka, virgule
+22: úvodzovky, guillemets
+23: pomlčka, tiret
+24: zátvorka, parenthèse
+=francais/life-animal (131)
+1: zviera, animal [animal]
+3: červ, ver [ver]
+4: pijavica, sangsue [sãsy]
+6: chobotnica, poulpe [pulp] + pieuvre [pjœvr]
+7: sépia, seiche [seʃ]
+8: slimák, escargot [eskargo]
+9: ústrica, huître [uitr]
+11: krab, crabe [krab]
+13: pavúk, araignée [areɲe]
+14: kosec, faucheux [foʃo]
+15: kliešť, tique [tik]
+16: roztoč, acarien [akarjẽ]
+17: škorpión, scorpion [skorpjõ]
+19: hmyz, insecte [ẽsekt]
+20: včela, abeille [abej]
+21: čmeliak, bourdon [burdõ]
+22: osa, guêpe [gep]
+23: sršeň, frelon [frəlõ]
+24: mravec, fourmi [furmi]
+25: chrobák, coléoptère [koleopter]
+26: lienka, coccinelle [koksinel]
+27: motýľ, papillon [papijõ]
+28: húsenica, chenille [ʃənij]
+29: mucha, mouche [muʃ]
+30: ovad, taon [tã]
+31: komár, moustique [mustik]
+32: blcha, puce [pys]
+33: voš, pou [pu]
+34: ploštica, punaise [pynez]
+35: kobylka, sauterelle [sotrel]
+36: svrček, grillon [grijõ]
+37: pakobylka, phasme [fasm]
+38: šváb, blatte [blat]
+39: modlivka, mante [mãt]
+40: vážka, libellule [libelyl]
+42: ryba, poisson [pwasõ]
+43: žralok, requin [rəkẽ]
+44: losos, saumon [somõ]
+45: pstruh, truite [truit]
+46: kapor, carpe [karp]
+47: šťuka, brochet [broʃe]
+48: úhor, anguille [ãgij]
+49: tuniak, thon [tõ]
+50: treska, morue [mory]
+52: žaba, grenouille [grənuj]
+53: ropucha, crapaud [krapo]
+54: plaz, reptile [reptil]
+55: korytnačka, tortue [torty]
+56: krokodíl, crocodile [krokodil]
+57: had, serpent [serpã]
+58: užovka, couleuvre [kulœvr]
+59: vretenica, vipère [viper]
+61: vták, oiseau [wazo]
+62: pštros, autruche [otryʃ]
+63: kačka, canard [kanar]
+64: hus, oie [wa]
+65: labuť, cygne [siɲ]
+66: sliepka, poule [pul]
+67: kohút, coq [kok]
+68: morka, dinde [dẽd]
+69: páv, paon [pã]
+70: bažant, faisan [fəzã]
+71: plameniak, flamant [flamã]
+72: holub, pigeon [piʒõ]
+73: holubica, colombe [kolõb]
+74: hrdlička, tourterelle [turtərel]
+75: čajka, mouette [mwet] + goéland [goelã]
+76: tučniak, pingouin [pẽgwẽ] + manchot [mãʃo]
+77: bocian, cigogne [sigoɲ]
+78: volavka, héron [erõ]
+79: ďateľ, pic [pik]
+80: sova, chouette [ʃwet] + hibou [ibu]
+81: plamienka, effraie [efre]
+82: orol, aigle [egl]
+83: sup, vautour [votur]
+84: sokol, faucon [fokõ]
+85: papagáj, perroquet [peroke]
+87: havran, corbeau [korbo]
+88: vrana, corneille [kornej]
+89: straka, pie [pi]
+90: sojka, geai [ʒe]
+91: lastovička, hirondelle [irõdel]
+92: sýkorka, mésange [mezãʒ]
+93: škovránok, alouette [alwet]
+94: škorec, étourneau [eturno]
+95: drozd, merle [merl] + grive [griv]
+96: slávik, rossignol [rosiɲol]
+97: vrabec, moineau [mwano]
+98: pinka, pinson [pẽsõ]
+99: stehlík, chardonneret [ʃardonre]
+101: klokan, kangourou [kãguru]
+102: slon, éléphant [elefã]
+103: krt, taupe [top]
+104: jež, hérisson [erisõ]
+105: myš, souris [suri]
+106: netopier, chauve-souris [ʃovsuri]
+107: veverica, écureuil [ekyrœj]
+108: bobor, castor [kastor]
+109: zajac, lièvre [ljevr]
+110: králik, lapin [lapẽ]
+111: opica, singe [sẽʒ]
+113: mačka, chat [ʃa]
+114: lev, lion [ljõ]
+115: pes, chien [ʃjẽ]
+116: vlk, loup [lu]
+117: líška, renard [rənar]
+118: medveď, ours [urs]
+119: jazvec, blaireau [blero]
+120: lasica, belette [bəlet]
+121: vydra, loutre [lutr]
+122: tuleň, phoque [fok]
+123: mrož, morse [mors]
+125: kôň, cheval [ʃəval]
+126: somár, âne [an]
+127: nosorožec, rhinocéros [rinoseros]
+128: ťava, chameau [ʃamo]
+129: prasa, cochon [koʃõ]
+130: diviak, sanglier [sãglije]
+131: srnec, chevreuil [ʃəvrœj]
+132: los, élan [elã]
+133: sob, renne [ren]
+134: krava, vache [vaʃ]
+135: býk, taureau [toro]
+136: teľa, veau [vo]
+137: ovca, mouton [mutõ]
+138: jahňa, agneau [aɲo]
+139: koza, chèvre [ʃevr]
+140: jeleň, cerf [ser]
+141: hroch, hippopotame [ipopotam]
+142: veľryba, baleine [balen]
+143: delfín, dauphin [dofẽ]
+=francais/life-eco (31)
+1: príroda, nature [natyr]
+3: les, forêt [fore]
+4: lúka, prairie [preri]
+5: púšť, désert [dezer]
+7: dravec, prédateur [predatœr]
+8: korisť, proie [prwa]
+9: loviť, chasser [ʃase]
+10: lov, chasse [ʃas]
+11: utiecť, fuir [fuir]
+12: útek, fuite [fuit]
+13: skryť, cacher [kaʃe]
+14: skrýša, cachette [kaʃet]
+15: hľadať, chercher [ʃerʃe]
+17: zniesť (vajcia), pondre [põdr]
+18: sedieť (vajcia), couver [kuve]
+19: znáška, couvée [kuve]
+20: vrh, portée [porte]
+22: druh, espèce [espes]
+24: hniezdo, nid [ni]
+25: nora, terrier [terje]
+26: brloh, tanière [tanjer]
+27: ulita, coquille [kokij]
+28: pancier, carapace [karapas]
+29: škrupina, coque [kok]
+31: črieda, troupeau [trupo]
+32: svorka, meute [mot]
+33: roj (včiel), essaim [esẽ]
+34: roj, nuée [nue]
+35: kŕdeľ, volée [vole]
+36: úľ, ruche [ryʃ]
+37: mravenisko, fourmilière [furmiljer]
+=francais/life-feel (148)
+1: pocit, sentiment [sãtimã]
+3: strach, peur [pœr]
+4: vystrašený, apeuré [apœre]
+5: bojazlivý, peureux [poro]
+6: hrôza, terreur [terœr]
+7: hrozný, terrifiant [terifjã]
+8: vystrašený, terrifié [terifje]
+9: des, effroi [efrwa]
+10: desivý, effrayant [efrejã]
+11: vydesiť, effrayer [efreje]
+12: zdesenie, épouvante [epuvãt]
+13: hrôza, frayeur [frejœr]
+14: úzkosť, angoisse [ãgwas]
+15: nedôvera, méfiance [mefjãs]
+16: podozrenie, suspicion [syspisjõ]
+17: obava, crainte [krẽt]
+18: obávať sa, craindre [krẽdr]
+19: bojazlivý, craintif [krẽtif]
+20: obava, appréhension [apreãsjõ]
+21: obávať sa, redouter [rədute]
+23: hnev, colère [koler]
+24: zúrivosť, rage [raʒ]
+25: zúrivý, enragé [ãraʒe]
+26: zúriť, enrager [ãraʒe]
+27: zlosť, fureur [fyrœr]
+28: zúrivý, furieux [fyrjo]
+29: zatrpknutosť, rancœur [rãkœr]
+30: nevraživosť, rancune [rãkyn]
+31: pomsta, vengeance [vãʒãs]
+32: pomstychtivý, vindicatif [vẽdikatif]
+33: nenávisť, haine [en]
+34: rozhorčenie, indignation [ẽdiɲasjõ]
+35: vyhrážať sa, menacer [mənase]
+36: vyhrážka/hrozba, menace [mənas]
+37: podráždený, agacé [agase]
+38: nepriateľský, hostile [ostil]
+40: smútok, tristesse [tristes]
+41: smutný, triste [trist]
+42: žiaľ, chagrin [ʃagrẽ]
+43: zármutok, deuil [dœj]
+44: utrpenie, souffrance [sufrãs]
+45: trpieť, souffrir [sufrir]
+46: plakať, pleurer [plœre]
+47: uplakaný, éploré [eplore]
+48: zarmútený, affligé [afliʒe]
+49: skormútený, accablé [akable]
+51: radosť, joie [ʒwa]
+52: radostný, joyeux
+53: šťastie, bonheur [bonœr]
+54: šťastný, heureux [oro]
+55: blaho, félicité [felisite]
+56: potešenie, plaisir [plezir]
+57: uspokojenie, satisfaction [satisfaksjõ]
+58: uspokojiť, satisfaire [satisfer]
+59: spokojnosť, contentement [kõtãtmã]
+60: spokojný, content [kõtã]
+61: úľava, soulagement [sulaʒmã]
+62: jasanie, jubilation [ʒybilasjõ]
+63: nadšenie, ravissement [ravismã]
+64: smiech, rire [rir]
+65: úsmev, sourire [surir]
+66: potešený, enchanté [ãʃãte]
+68: láska, amour [amur]
+69: ľúbiť, aimer [eme]
+70: milujúci, aimant [emã]
+71: zaľúbený, amoureux [amuro]
+72: náklonnosť, affection [afeksjõ]
+73: náklonnosť, attachement [ataʃmã]
+74: neha, tendresse [tãdres]
+75: nežný, tendre [tãdr]
+76: zbožňovanie, adoration [adorasjõ]
+77: zbožňovať, adorer [adore]
+78: vášeň, passion [pasjõ]
+79: vášnivý, passionné [pasjone]
+80: túžba, désir [dezir]
+81: túžiť, désirer [dezire]
+82: zvádzanie, séduction [sedyksjõ]
+83: žiarlivosť, jalousie [ʒaluzi]
+84: žiarlivý, jaloux [ʒalu]
+85: ľúbiť, chérir [ʃerir]
+86: milovaný, chéri [ʃeri]
+87: závisť, envie [ãvi]
+88: závidieť, envier [ãvje]
+90: hanba, honte [õt]
+91: hanebný, honteux [õto]
+92: pýcha, orgueil [orgœj]
+93: pyšný, orgueilleux [orgœjo]
+94: hrdosť, fierté [fjerte]
+95: namyslený, fier [fjer]
+96: márnivosť, vanité [vanite]
+97: pohŕdanie, mépris [mepri]
+98: pohŕdať, mépriser [meprize]
+99: pohŕdavý, méprisant [meprizã]
+100: obdiv, admiration [admirasjõ]
+101: obdivovať, admirer [admire]
+102: vďačnosť, gratitude [gratityd]
+103: zľutovanie, pitié [pitje]
+104: súcit, compassion [kõpasjõ]
+105: súcitiť, compatir [kõpatir]
+106: súcitný, compatissant [kõpatisã]
+107: odpustenie, pardon [pardõ]
+108: odpustiť, pardonner [pardone]
+109: poďakovať, remercier [rəmersje]
+110: skromnosť, humilité [ymilite]
+111: skromný, humble [œ̃bl]
+113: nádej, espoir [espwar]
+114: zvedavosť, curiosité [kyrjozite]
+115: zvedavý, curieux [kyrjo]
+116: vôľa, volonté [volõte]
+118: odvážny, courageux [kuraʒo]
+119: odvaha, courage [kuraʒ]
+120: zbabelý, lâche [laʃ]
+121: zbabelosť, lâcheté [laʃte]
+122: trpezlivý, patient [pasjã]
+123: trpezlivosť, patience [pasjãs]
+124: čestný, honnête [onet]
+125: čestnosť, honnêteté [onette]
+126: štedrý, généreux [ʒenero]
+127: lakomý, avare [avar]
+128: lakomosť, avarice [avaris]
+129: krutý, cruel [kryel]
+130: krutosť, cruauté [kryote]
+131: láskavý, gentil [ʒãti]
+132: opatrný, prudent [prydã]
+133: opatrnosť, prudence [prydãs]
+135: utrápený, désolé
+136: trápiť, désoler
+138: znepokojený, inquiet
+139: znepokojiť, inquiéter
+140: znepokojenie, inquiétude
+142: zlostný, coléreux
+143: nahnevaný, fâché
+144: nahnevať, fâcher
+145: zahanbený, humilié
+146: zahanbiť, humilier
+148: znechutený, dégoûté
+149: zhnusiť, dégoûter
+150: prekvapený, surpris
+151: prekvapiť, surprendre
+152: udivený, étonné
+153: udiviť, étonner
+154: rozhorčený, indigné
+155: rozhorčiť, indigner
+156: nadšený, enthousiaste
+157: nadchnúť, enthousiasmer
+158: zmätok, confusion
+159: zmätený, confus
+160: zmätený, perplexe
+=francais/life-move (102)
+1: kosť, os [os]
+2: kostra, squelette [skəlet]
+3: lebka, crâne [kran]
+4: čeľusť, mâchoire [maʃwar]
+5: stavec, vertèbre [vertebr]
+6: rebro, côte [kot]
+7: hrudná kosť, sternum [sternom]
+8: kľúčna kosť, clavicule [klavikyl]
+9: lopatka, omoplate [omoplat]
+11: hlava, tête [tet]
+12: krk, cou [ku]
+13: plece, épaule [epol]
+14: rameno, bras [bra]
+15: lakeť, coude [kud]
+16: zápästie, poignet [pwaɲe]
+17: ruka, main [mẽ]
+18: hruď, poitrine [pwatrin]
+19: chrbát, dos [do]
+20: krídlo, aile [el]
+21: prsia, seins [sẽ]
+22: brucho, ventre [vãtr]
+23: pás, taille [taj]
+24: bedrá, hanche [ãʃ]
+25: zadok, fesse [fes]
+26: zadok, derrière [derjer]
+27: chvost, queue [ko]
+28: noha, jambe [ʒãb]
+29: koleno, genou [ʒənu]
+30: členok, cheville [ʃəvij]
+31: chodidlo, pied [pje]
+32: päta, talon [talõ]
+33: šija, nuque [nyk]
+34: čelo, front [frõ]
+35: brada, menton [mãtõ]
+36: líce, joue [ʒu]
+38: sval, muscle [myskl]
+39: šľacha, tendon [tãdõ]
+40: kĺb, articulation [artikylasjõ]
+41: kŕč, crampe [krãp]
+43: kráčať, marcher [marʃe]
+44: bežať, courir [kurir]
+45: skočiť, sauter [sote]
+46: plávať, nager [naʒe]
+47: plaziť sa, ramper [rãpe]
+48: šplhať sa, grimper [grẽpe]
+49: spadnúť, tomber [tõbe]
+50: šmyknúť sa, glisser [glise]
+51: letieť, voler [vole]
+52: ponoriť sa, plonger [plõʒe]
+53: točiť sa, tourner [turne]
+54: otáčať sa, pivoter [pivote]
+55: posadiť sa, s'asseoir [aswar]
+56: zohnúť sa, se baisser [bese]
+57: čupieť, accroupir [akrupir]
+59: uchopiť, saisir [sezir]
+60: držať, tenir [tənir]
+61: hodiť, lancer [lãse]
+62: odhodiť, jeter [ʒəte]
+63: zatlačiť, pousser [puse]
+64: stisnúť, serrer [sere]
+65: ťahať, tirer [tire]
+66: udrieť, frapper [frape]
+67: hladiť, caresser [karese]
+68: dotknúť sa, toucher [tuʃe]
+69: trieť, frotter [frote]
+70: škrabať, gratter [grate]
+71: potľapkať, tapoter [tapote]
+73: kývať hlavou, hocher [oʃe]
+74: triasť, secouer [səkwe]
+75: zvraštiť, froncer [frõse]
+76: zívať, bâiller [baje]
+77: kýchať, éternuer [eternue]
+78: kašlať, tousser [tuse]
+79: chrápať, ronfler [rõfle]
+80: triasť sa, trembler [trãble]
+82: postojačky, debout [dəbu]
+83: posediačky, assis [asi]
+84: poležiačky, couché [kuʃe]
+86: vlas, cheveu
+87: chlp, poil
+89: obočie, sourcil
+90: mihalnica, cil
+91: viečko, paupière
+92: zrenička, pupille
+95: pera, lèvre
+96: zub, dent
+97: ďasno, gencive
+98: slina, salive
+100: dlaň, paume
+101: palec, pouce
+102: necht, ongle
+104: stehno, cuisse
+105: lýtko, mollet
+107: krv, sang
+109: miecha, moelle épinière
+110: srdce, cœur
+111: pľúca, poumon
+112: žalúdok, estomac
+113: pečeň, foie
+114: oblička, rein
+115: slezina, rate
+117: panva, bassin
+=francais/life-plant (99)
+1: rastlina, plante [plãt]
+2: huba, champignon [ʃãpiɲõ]
+4: mach, mousse [mus]
+5: papraď, fougère [fuʒer]
+6: praslička, prêle [prel]
+8: ihličnan, conifère [konifer]
+9: borovica, pin [pẽ]
+10: jedľa, sapin [sapẽ]
+11: smrek, épicéa [episea]
+12: smrekovec, mélèze [melez]
+13: tis, if [if]
+14: borievka, genévrier [ʒənevrije]
+16: mak, coquelicot [kokliko]
+17: púpava, pissenlit [pisãli]
+18: bodliak, chardon [ʃardõ]
+19: nezábudka, myosotis [mjozotis]
+20: brečtan, lierre [ljer]
+21: žihľava, ortie [orti]
+22: slnečnica, tournesol [turnəsol]
+24: hloh, aubépine [obepin]
+25: baza, sureau [syro]
+26: vinič, vigne [viɲ]
+28: strom, arbre [arbr]
+29: dub, chêne [ʃen]
+30: buk, hêtre [etr]
+31: gaštan, châtaignier [ʃateɲe]
+32: orech, noyer [nwaje]
+33: lieska, noisetier [nwazətje]
+34: breza, bouleau [bulo]
+35: brest, orme [orm]
+36: vŕba, saule [sol]
+37: topoľ, peuplier [poplije]
+38: pagaštan, marronnier [maronje]
+39: lipa, tilleul [tijœl]
+40: javor, érable [erabl]
+41: jaseň, frêne [fren]
+43: cibuľa, oignon [oɲõ]
+44: cesnak, ail [aj]
+45: pažítka, ciboulette [sibulet]
+46: mrkva, carotte [karot]
+47: petržlen, persil [persi]
+48: kôpor, aneth [anet]
+49: chren, raifort [refor]
+50: zázvor, gingembre [ʒẽʒãbr]
+52: kapusta, chou [ʃu]
+53: karfiol, chou-fleur [ʃuflœr]
+54: kaleráb, chou-rave [ʃurav]
+55: šalát, laitue [lety]
+56: špenát, épinard [epinar]
+58: paradajka, tomate [tomat]
+59: baklažán, aubergine [oberʒin]
+60: paprika, piment [pimã]
+61: uhorka, concombre [kõkõbr]
+62: tekvica, courgette [kurʒet]
+64: jablko, pomme [pom]
+65: zemiak, pomme de terre
+66: jabloň, pommier [pomje]
+67: hruška, poire [pwar]
+68: hruška, poirier [pwarje]
+69: slivka, prune [pryn]
+70: slivka, prunier [prynje]
+71: broskyňa, pêche [peʃ]
+72: broskyňa, pêcher [peʃe]
+73: marhuľa, abricot [abriko]
+74: marhuľa, abricotier [abrikotje]
+75: čerešňa, cerise [səriz]
+76: čerešňa, cerisier [sərizje]
+77: mandľa, amande [amãd]
+78: mandľa, amandier [amãdje]
+79: pomaranč, orange [orãʒ]
+80: pomaranč, oranger [orãʒe]
+81: citrón, citron [sitrõ]
+82: citrón, citronnier [sitronje]
+84: jahoda, fraise [frez]
+85: čučoriedka, myrtille [mirtij]
+86: brusnica, airelle [erel]
+87: malina, framboise [frãbwaz]
+88: ríbezľa, groseillier [grozeje]
+90: pšenica, blé [ble]
+91: jačmeň, orge [orʒ]
+92: raž, seigle [segl]
+93: ovos, avoine [avwan]
+94: kukurica, maïs [mais]
+95: ryža, riz [ri]
+97: hrach, pois [pwa]
+98: fazuľa, haricot [ariko]
+99: šošovica, lentille [lãtij]
+100: arašid, cacahouète [kakawet]
+102: koreň, racine [rasin]
+103: list, feuille [fœj]
+104: kvet, fleur [flœr]
+105: peľ, pollen [polen]
+106: plod, fruit [frui]
+107: struk, gousse [gus]
+108: zrno, grain [grẽ]
+109: bobuľa, baie [be]
+110: kmeň, tronc [trõ]
+111: konár, branche [brãʃ]
+112: stonka, tige [tiʒ]
+=francais/life-sense (65)
+1: cítiť, sentir [sãtir]
+3: oko, œil/yeux [œj]
+4: zrenička, pupille [pypij]
+5: viečko, paupière [popjer]
+6: mihalnica, cil [sil]
+7: obočie, sourcil [sursi]
+9: pohľad, regard [rəgar]
+10: pozerať sa, regarder [rəgarde]
+11: zrak, vue [vy]
+12: vidieť, voir [vwar]
+13: zbadať, apercevoir [apersəvwar]
+14: viditeľný, visible [vizibl]
+15: nepriehľadný, opaque [opak]
+16: prižmúriť oči, cligner [kliɲe]
+17: slepý, aveugle [avœgl]
+19: farba, couleur [kulœr]
+20: biely, blanc [blã]
+21: čierny, noir [nwar]
+22: červený, rouge [ruʒ]
+23: modrý, bleu [blo]
+24: zelený, vert [ver]
+25: žltý, jaune [ʒon]
+26: hnedý, brun [brœ̃]
+27: fialový, violet [vjole]
+28: sivý, gris [gri]
+30: ucho, oreille [orej]
+31: ušný bubienok, tympan [tẽpã]
+33: sluch, ouïe [wi]
+34: počuť, entendre [ãtãdr]
+35: počúvať, écouter [ekute]
+36: hluchý, sourd [sur]
+37: počuteľný, audible [odibl]
+38: zvuk, son [sõ]
+39: hluk, bruit [brui]
+40: ticho, silence [silãs]
+41: ozvena, écho [eko]
+43: nos, nez [ne]
+45: čuch, odorat [odora]
+46: pach, odeur [odœr]
+47: vôňa, arôme [arom]
+48: smrad, puanteur [puãtœr]
+49: ovoňať, humer [yme]
+50: čuchať, flairer [flere]
+51: voňavý, odorant [odorã]
+52: smradľavý, fétide [fetid]
+54: ústa, bouche [buʃ]
+55: jazyk, langue [lãg]
+57: chuť, goût [gu]
+58: ochutnať, goûter [gute]
+59: chuť, saveur [savœr]
+60: pochutnať sa, savourer [savure]
+61: slaný, salé [sale]
+62: sladký, sucré [sykre]
+63: sladký, doux [du] +  douce [dus]
+64: horký, amer [amer]
+65: kyslý, acide [asid]
+66: kyslý, aigre [egr]
+67: štipľavý, piquant [pikã]
+69: koža, peau [po]
+70: prst (ruka), doigt [dwa]
+71: prst (noha), orteil [ortej]
+73: dotknúť sa, toucher [tuʃe]
+74: dotyk, touche [tuʃ]
+75: hladiť, caresser [karese]
+76: bolesť, douleur [dulœr]
+=francais/life-think (38)
+1: mozog, cerveau [servo]
+2: mozoček, cervelet [servəle]
+3: nerv, nerf [ner]
+5: myslieť, penser [pãse]
+6: myšlienka, pensée [pãse]
+7: uvažovať, réfléchir [refleʃir]
+8: premýšľať, raisonner [rezone]
+9: rozum, raison [rezõ]
+10: pochopiť, comprendre [kõprãdr]
+11: rozumieť, concevoir [kõsəvwar]
+12: predstaviť si, imaginer [imaʒine]
+13: predpokladať, supposer [sypoze]
+14: pochybovať, douter [dute]
+15: veriť, croire [krwar]
+16: názor, opinion [opinjõ]
+17: nápad, idée [ide]
+19: pamäť, mémoire [memwar]
+20: zapamätať si, mémoriser [memorize]
+21: pamätať si, souvenir [suvənir]
+22: spomienka, souvenir [suvənir]
+23: spomenúť si, se rappeler [rapəle]
+24: zabudnúť, oublier [ublije]
+26: vedomie, conscience [kõsjãs]
+27: vedomý, conscient [kõsjã]
+28: pozornosť, attention [atãsjõ]
+29: nepoznať, ignorer [iɲore]
+30: neznalý, ignorant [iɲorã]
+31: rozptýliť, distraire [distrer]
+32: bdieť, veiller [veje]
+33: spať, dormir [dormir]
+34: spánok, sommeil [somej]
+35: snívať, rêver [reve]
+36: ospalý, somnolent [somnolã]
+37: zobudiť, éveiller [eveje]
+38: bdelý, éveillé [eveje]
+40: vedieť, savoir [savwar]
+41: poznať, connaître [konetr]
+42: znalosť, connaissance [konesãs]
+=francais/material (19)
+1: voda, eau
+2: ľad, glace
+3: sneh, neige
+4: para, vapeur
+6: kvapalina, liquide
+7: plyn, gaz
+9: dusík, azote
+10: síra, soufre
+12: ropa, pétrole
+13: uhlie, charbon
+14: guma, gomme
+15: kov, métal
+16: drevo, bois
+17: kameň, pierre
+18: hlina, terre
+21: mydlo, savon
+22: popol, cendre
+23: prach, poudre
+26: pôda, sol
+=francais/medicine (21)
+1: choroba, maladie
+2: chorý, malade
+3: zdravie, santé
+4: zdravý, sain
+6: nakaziť, contaminer
+7: vyliečiť, guérir
+9: bolesť, douleur
+10: horúčka, fièvre
+11: kašeľ, toux
+12: jazva, cicatrice
+13: rana, blessure + plaie
+15: rakovina, cancer
+16: chrípka, grippe
+17: mor, peste
+19: lekár, médecin
+20: pacient, patient
+22: nemocnica, hôpital
+23: lekáreň, pharmacie
+25: liek, médicament
+26: obväz, bandage
+27: striekačka, seringue
+=francais/movement (10)
+1: ísť, aller
+2: odísť, partir
+3: prísť, arriver
+4: niesť, porter
+5: ťahať, tirer
+6: tlačiť, pousser
+8: bežec, coureur
+9: plavec, nageur
+10: preskočiť, franchir
+11: potknúť sa, trébucher
+=francais/shape (33)
+1: tvar, forme
+2: bod, point
+3: čiara, ligne
+4: uhol, angle
+6: priamka, droite
+7: krivka, courbe
+8: oblúk, arc
+9: hák, crochet
+10: špirála, spirale
+11: vlna, onde
+13: kruh, cercle
+14: elipsa, ellipse
+16: kríž, croix
+17: trojuholník, triangle
+18: štvorec, carré
+19: kosoštvorec, losange
+20: obdĺžnik, rectangle
+22: šnúra, cordon
+23: páska, ruban
+25: guľa, sphère
+26: kvapka, goutte
+27: krúžok, anneau
+29: kocka, cube
+30: hranol, prisme
+31: ihlan, pyramide
+32: valec, cylindre
+33: kužeľ, cône
+34: tyč, barre
+36: diera, trou
+37: otvor, ouverture
+38: drážka, rainure
+40: okraj, bordure
+41: stred, centre
+=francais/world-atmo (45)
+1: počasie, temps [tã]
+2: horúčava, chaleur [ʃalœr]
+3: vlna horúčav, canicule [kanikyl]
+4: chládok, fraîcheur [freʃœr]
+6: vzduch, air [er]
+7: obloha, ciel [sjel]
+8: oblak, nuage [nuaʒ]
+9: oblačný, nuageux [nuaʒo]
+10: hmla, brume [brym]
+11: hmla, brouillard [brujar]
+12: para, vapeur [vapœr]
+14: vietor, vent [vã]
+15: veterný, venteux [vãto]
+16: vánok, brise [briz]
+17: nápor vetra, bourrasque [burask]
+18: náraz vetra, rafale [rafal]
+19: víchrica, tempête [tãpet]
+21: dážď, pluie [plui]
+22: pršať, pleuvoir [plovwar]
+23: sneh, neige [neʒ]
+24: snežiť, neiger [neʒe]
+25: krúpy, grêle [grel]
+26: mrholenie, bruine [bruin]
+27: lejak, averse [avers]
+28: inovať, givre [ʒivr]
+29: námraza, givrage [ʒivraʒ]
+30: rosa, rosée [roze]
+31: poľadovica, verglas [vergla]
+32: mráz, gel [ʒel]
+33: námraza, gelée [ʒəle]
+35: búrka, orage [oraʒ]
+36: blesk, éclair [ekler]
+37: blesk, foudre [fudr]
+38: hrom, tonnerre [toner]
+40: dúha, arc-en-ciel [arkãsjel]
+41: úsvit, aube [ob]
+42: súmrak, crépuscule [krepyskyl]
+44: ročné obdobie, saison [sezõ]
+45: jar, printemps [prẽtã]
+46: leto, été [ete]
+47: jeseň, automne [oton]
+48: zima, hiver [iver]
+50: kyslík, oxygène [oksiʒen]
+51: dusík, azote [azot]
+52: vodík, hydrogène [idroʒen]
+=francais/world-cosmos (12)
+1: vesmír, univers [yniver]
+2: vesmír, cosmos [kosmos]
+3: galaxia, galaxie [galaksi]
+4: Mliečna cesta, Voie lactée
+6: hviezda, étoile [etwal]
+7: slnko, soleil [solej]
+8: čierna diera, trou noir
+9: hmlovina, nébuleuse [nebyloz]
+11: planéta, planète [planet]
+12: mesiac, lune [lyn]
+13: kométa, comète [komet]
+15: zatmenie, éclipse [eklips]
+=francais/world-energy (55)
+1: hmota, matière [matjer]
+2: látka, substance [sypstãs]
+4: skupenstvo, état [eta]
+5: pevný, solide [solid]
+6: tekutina, liquide [likid]
+7: tekutý, liquide [likid]
+8: plyn, gaz [gaz]
+9: plynný, gazeux [gazo]
+10: topenie, fusion [fyzjõ]
+11: odparovanie, évaporation [evaporasjõ]
+12: hustota, densité [dãsite]
+14: hmotnosť, masse [mas] + poids [pwa]
+15: objem, volume [volym]
+16: ťažký, pesant [pəzã]
+17: ľahký, léger [leʒe]
+18: vážiť, peser
+20: energia, énergie [enerʒi]
+21: magnet, aimant [emã]
+23: náboj, charge [ʃarʒ]
+24: napätie, tension [tãsjõ]
+26: iskra, étincelle [etẽsel]
+27: oheň, feu [fo]
+28: plameň, flamme [flam]
+29: výbuch, explosion [eksplozjõ]
+30: horenie, ignition [iɲisjõ]
+31: horieť, brûler [bryle]
+33: svetlo, lumière [lymjer]
+34: jasný, clair [kler]
+35: tma, obscurité [opskyrite]
+36: tieň, ombre [õbr]
+37: tmavý, sombre [sõbr]
+38: svietiť, luire [luir]
+39: lesknúť sa, reluire [rəluir]
+40: žiariť, briller [brije]
+41: lúč, rayon [rejõ]
+43: zvuk, son [sõ]
+44: hluk, bruit [brui]
+45: ticho, silence [silãs]
+48: sila, force [fors]
+49: tlak, pression [presjõ]
+50: odpor, résistance [rezistãs]
+51: zotrvačnosť, inertie [inersi]
+52: zrýchlenie, accélération [akselerasjõ]
+53: rýchlosť, vitesse [vites]
+54: výkon, puissance [puisãs]
+56: silný, fort [for]
+57: slabý, faible [febl]
+59: teplota, température [tãperatyr]
+60: teplo, chaleur [ʃalœr]
+61: studený, froid [frwa]
+62: teplý, chaud [ʃo]
+64: príťažlivý, attractif
+65: odpudivý, répulsif
+67: rýchly, rapide [rapid]
+68: pomalý, lent [lã]
+=francais/world-geo (33)
+1: hora, montagne [mõtaɲ]
+2: kopec, colline [kolin]
+3: údolie, vallée [vale]
+4: nížina, plaine [plen]
+5: priepasť, précipice [presipis]
+6: svah, versant [versã]
+7: vrchol, sommet [some]
+8: priesmyk, col [kol]
+10: skala, roche [roʃ]
+11: kameň, pierre [pjer]
+12: drahokam, gemme [ʒem]
+13: vápenec, calcaire [kalker]
+14: krieda, craie [kre]
+15: mramor, marbre [marbr]
+16: alabaster, albâtre [albatr]
+17: pieskovec, grès [gre]
+18: uhlie, charbon [ʃarbõ]
+19: ropa, pétrole [petrol]
+20: zem, terre [ter]
+21: hlina, argile [arʒil]
+22: piesok, sable [sabl]
+23: štrk, gravier [gravje]
+25: zlato, or [or]
+26: striebro, argent [arʒã]
+27: meď, cuivre [kuivr]
+28: olovo, plomb [plõ]
+29: železo, fer [fer]
+30: cín, étain [etẽ]
+31: ortuť, mercure [merkyr]
+33: sopka, volcan [volkã]
+34: zemetrasenie, tremblement de terre
+36: pláž, plage
+37: jaskyňa, caverne + grotte
+=francais/world-hydro (43)
+1: voda, eau [o]
+3: oceán, océan [oseã]
+4: more, mer [mer]
+5: jazero, lac [lak]
+6: lagúna, lagune [lagyn]
+7: močiar, marais [mare]
+8: mokraď, marécage [marekaʒ]
+10: prieliv, détroit [detrwa]
+11: záliv, golfe [golf]
+12: zátoka, baie [be]
+14: veľtok, fleuve [flœv]
+15: rieka, rivière [rivjer]
+16: potok, ruisseau [ruiso]
+17: bystrina, torrent [torã]
+19: prameň, source [surs]
+20: ústie rieky, estuaire [estuer]
+21: prítok, affluent [aflyã]
+23: príliv a odliv, marée [mare]
+24: príliv, flux [fly]
+25: odliv, reflux [rəfly]
+26: vlna, vague [vag]
+27: prúd, courant [kurã]
+28: vír, tourbillon [turbijõ]
+29: odtok, écoulement [ekulmã]
+30: vodopád, cascade [kaskad]
+31: vodopád, chute d'eau
+33: záplava, inondation [inõdasjõ]
+34: sucho, sécheresse [seʃres]
+36: ľad, glace [glas]
+37: ľadovec (hora), glacier [glasje]
+38: ľadovec (more), iceberg [ajsberg]
+39: pobrežný ľad, banquise [bãkiz]
+41: pláž, plage [plaʒ]
+42: pobrežie, côte [kot]
+43: breh rieky, rive [riv]
+44: morský útes, falaise [falez]
+45: morská hlbina, abysse [abis]
+46: ostrov, île [il]
+47: polostrov, presqu'île [preskil]
+48: mys, cap [kap]
+50: vlhkosť, humidité [ymidite]
+51: mokrý, humide [ymid]
+52: suchý, sec [sek] + sèche [seʃ]
+
+#chinese (494 of 2856 missing)
+=chinese/basic (60)
+9: a tak ďalej, 等等 [děng děng]
+11: budúca akcia, 将 [jiāng]
+12: suffix, zmena na sloveso, 化 [huà]
+13: suffix, zmena na podstatné meno, 性 [xìng]
+14: suffix, zmena na príslovku, 地 [de]
+17: strašne/veľmi nejaký, adjective + 得很
+18: strašne/veľmi nejaký, adjective + 死了
+19: strašne, adjective + 坏了
+20: absolútne, adjective + 透了
+23: veľmi nejako, verb + 得 [de] + adverb
+28: zápor, 弗 [fú]
+34: nebyť/nemať, 没有 [méi yǒu]
+38: vlastniť, 所有 [suǒ yǒu]
+52: aj keď, 纵使 [zòng shǐ]
+53: aj keby, 纵然 [zòng rán]
+61: dosť, 挺 [tǐng]
+64: veľmi, 好不 [hǎo bù]
+65: relatívne, 比较 [bǐ jiào]
+67: značne, 相当 [xiāng dāng]
+68: úplne, 十分 [shí fēn]
+70: extrémne, 极其 [jí qí]
+71: obzvlášť, 格外 [gé wài]
+72: príliš, 过于 [guò yú]
+74: takmer, 几乎 [jī hū]
+87: za každú cenu, 千万 [qiān wàn]
+89: trochu moc, 未免 [wèi miǎn]
+91: pre istotu, 万一 [wàn yī]
+92: koniec koncov, 究竟 [jiū jìng]
+96: je / nie je ?, verb 不 verb
+104: ak ... tak, 如果 [rú guǒ] ... 就 [jiù]
+105: iba ak ... tak, 只有 [zhǐ yǒu] ... 才 [cái]
+106: pokiaľ ... tak, 只要 [zhǐ yào] ... 就 [jiù]
+107: keďže ... tak, 因为 [yīn wèi] ... 所以 [suǒ yǐ]
+108: keďže ... tak, 既然 [jì rán] ... 就 [jiù]
+109: nie len ... ale aj, 不但 / 不仅 / 不只 ... 而且 / 还 / 也
+110: hoci ... ale, 虽然 [suī rán] ... 但是 [dàn shì]
+111: až keď ... tak, 等到 [děng dào] ... 再 [zài]
+112: aj ... aj, 既 [jì] ... 又 [yòu]
+113: ani ... ani, 既不 [jì bù] ... 也不 [yě bù]
+114: napriek tomu že, 尽管 [jǐn guǎn]
+116: preto, 因此 [yīncǐ]
+120: avšak, 然而 [rán ér]
+121: a okrem toho, 另外 [lìng wài]
+122: a ešte, 还有 [hái yǒu]
+123: a navyše, 再说 [zài shuō]
+129: alebo, 或 [huò]
+130: aj, 及 [jí] + 以及 [yǐ jí]
+133: vedieť, 会 [huì]
+137: musieť, 得 [děi]
+143: (object before verb), 把 [bǎ]
+144: (passive), 被 [bèi]
+148: podľa, 按照 [àn zhào]
+152: naopak, 却 [què]
+155: či, 是否 [shì fǒu]
+157: akoby, 仿佛 [fǎng fú]
+162: vo všeobecnosti, 总的来说
+163: vo všeobecnosti, 一般来说
+164: v porovnaní s, 相对来说
+165: striktne vzato, 严格来说
+171: osobne, 亲自 [qīn zì]
+=chinese/measures (6)
+6: ploché (textil), 幅 [fú]
+25: opakovanie (-krát), 遍 [biàn]
+29: cesta, 趟 [tàng]
+30: porcia, 顿 [dùn]
+31: malé cenné, 枚 [méi]
+32: húf, 群 [qún]
+=chinese/phrases (27)
+7: prepáčte, 抱歉 [bào qiàn]
+8: doriti, 他妈的 [tā mā de]
+33: všeobecne známe, 众所周知
+46: koniec sveta, 天崩地裂
+47: vziať všetko naraz, 一网打尽
+48: meniť nálady ako počasie, 喜怒无常
+49: veľmi ťažko, 好不容易
+50: neochvejný, 坚定不移
+51: vytrvalosť, 坚持不懈
+52: bezchybný, 无懈可击
+53: hlava na hlave (dav), 人山人海
+54: veľmi rýchlo, 流星赶月
+55: déjà vu, 似曾相识
+56: zmiznúť bez stopy, 不翼而飞
+57: získať krídla, 如虎添翼
+58: veľmi opatrne, 小心翼翼
+59: urobiť všetko možné, 不遗余力
+60: pretrvávajúce obavy, 心有余悸
+61: podľa predstáv, 称心如意
+62: podlizovať sa, 卑躬屈膝
+63: vynaložiť všetko úsilie, 鞠躬尽瘁
+64: ani trošku, 一丝一毫
+65: jeden za druhým, 接二连三
+66: na pokraji kolapsu, 摇摇欲坠
+67: neustále sa meniť, 千变万化
+68: sme na jednej lodi, 兔死狐悲
+69: ani neceknúť, 一声不吭
+=chinese/abstract/action (3)
+23: nestály, 无常 [wú cháng]
+40: objaviť sa, 呈现 [chéng xiàn]
+58: pustošiť, 肆虐 [sì nüè]
+=chinese/abstract/beauty (10)
+7: odporný, 可恶 [kěwù]
+8: hnusiť sa, 厌恶 [yàn wù]
+19: pozoruhodný, 出色 [chū sè]
+20: výdatný, 丰盛 [fēng shèng]
+22: vzhľad, 长相 [zhǎng xiàng]
+29: slávny, 闻名 [wén míng]
+33: reputácia, 荣誉 [róng yù]
+34: povesť, 信誉 [xìn yù]
+35: česť, 光荣 [guāng róng]
+36: velebnosť, 荣耀 [róng yào]
+=chinese/abstract/importance (9)
+9: vzácny, 罕见 [hǎn jiàn]
+12: obyčajný, 凡 [fán]
+14: normálny, 正常 [zhèng cháng]
+15: cudzí, 陌生 [mò shēng]
+20: exkluzívny, 专属 [zhuān shǔ]
+33: mať za následok, 导致 [dǎo zhì]
+34: využiť, 趁 [chèn]
+48: vyhnúť sa, 免 [miǎn]
+52: dôkladný, 彻底 [chè dǐ]
+=chinese/abstract/information (10)
+1: rozlíšiť, 辨 [biàn]
+3: rozoznať, 辨别 [biàn bié]
+4: rozpoznať, 辨认 [biàn rèn]
+8: ďalší, 另 [lìng]
+9: ostatní, 其余 [qí yú]
+12: zvyčajný, 通常 [tōng cháng]
+19: kombinovať, 配 [pèi]
+20: prislúchať, 属于 [shǔ yú]
+28: záležitosť, 事情 [shì qing]
+39: princíp, 原则 [yuán zé]
+=chinese/abstract/number (7)
+1: počítať, 数 [shǔ]
+2: číslica, 数字 [shù zì]
+3: matematika, 数学 [shù xué]
+37: miera, 率 [lǜ]
+38: pravdepodobnosť, 概率 [gài lǜ]
+39: pomer, 比率 [bǐ lǜ]
+40: rovnať sa, 等于 [děng yú]
+=chinese/abstract/process (6)
+4: napodobniť, 模仿 [mó fǎng]
+5: simulovať, 仿真 [fǎng zhēn]
+27: štádium/fáza, 阶段 [jiē duàn]
+30: zdroj, 来源 [lái yuán]
+32: odhadnúť, 估 [gū]
+34: podceniť, 低估 [dī gū]
+=chinese/abstract/risk (5)
+11: byť opatrný, 小心 [xiǎo xīn]
+12: opatrný, 谨慎 [jǐn shèn]
+13: neopatrný, 粗心 [cū xīn]
+15: postihnúť, 遭到 [zāo dào]
+16: utrpieť, 遭受 [zāoshòu]
+=chinese/abstract/shape (2)
+3: diera, 窟窿 [kū long]
+18: okraj, 尽头 [jìn tóu]
+=chinese/abstract/size (15)
+9: nízky (všeobecne), 低 [dī]
+15: znížiť, 减 [jiǎn]
+16: znížiť, 减少 [jiǎn shǎo]
+19: obsiahly, 广泛 [guǎng fàn]
+36: extrém, 极端 [jí duān]
+37: ani trochu, 毫不 [háo bù]
+38: čo najviac, 尽 [jǐn]
+39: do sýtosti, 开怀 [kāi huái]
+50: plný, 充满 [chōng mǎn]
+51: vyplniť, 填 [tián]
+52: doplniť, 填补 [tián bǔ]
+56: rozloha, 面积 [miàn jī]
+59: zhromaždiť sa, 聚集 [jù jí]
+60: zvolať, 召集 [zhào jí]
+61: hromada, 堆 [duī]
+=chinese/abstract/space (1)
+2: miesto, 地方 [dì fāng]
+=chinese/abstract/time (17)
+3: začiatok, 初 [chū]
+4: koniec, 末 [mò]
+5: čakať, 等 [děng]
+8: do, 至 [zhì]
+9: až do, 截至 [jié zhì]
+11: storočie, 世纪 [shì jì]
+30: kedysi, 曾 [céng]
+42: vždy, 一向 [yī xiàng]
+47: večný, 永 [yǒng]
+48: večný, 永恒 [yǒng héng]
+49: navždy, 永远 [yǒng yuǎn]
+50: konečne, 终于 [zhōng yú]
+51: dlhý čas, 久 [jiǔ]
+52: zvyčajne, 平时 [píng shí]
+75: načas, 按时 [àn shí]
+77: ako predtým, 依旧 [yī jiù]
+78: ešte stále, 依然 [yī rán]
+=chinese/culture/_people (1)
+31: Beethoven, 贝多芬
+=chinese/culture/activity (12)
+9: zablokovať, 拦 [lán]
+11: voľný čas, 休闲 [xiū xián]
+20: víťazný, 凯 [kǎi]
+24: výhra, 奖品 [jiǎng pǐn]
+30: príležitosť, 机遇 [jī yù]
+40: gól, 进球 [jìn qiú]
+41: basketbal, 篮球 [lán qiú]
+42: tenis, 网球 [wǎng qiú]
+43: hokej, 冰球 [bīng qiú]
+44: futbal, 足球 [zú qiú]
+45: volejbal, 排球 [pái qiú]
+46: biliard, 	台球 [tái qiú]
+=chinese/culture/art (6)
+4: socha, 塑像 [sù xiàng]
+8: báseň, 诗 [shī]
+16: hudba, 音乐 [yīn yuè]
+17: nota, 音符 [yīn fú]
+18: melodický, 悠扬 [yōu yáng]
+40: harmónia, 和谐 [hé xié]
+=chinese/culture/fantasy (2)
+3: zázrak, 奇迹 [qí jì]
+8: jednorožec, 独角兽 [dú jiǎo shòu]
+=chinese/culture/history (1)
+3: civilizácia, 文明 [wén míng]
+=chinese/culture/law (4)
+16: odsúdiť, 判处 [pàn chǔ]
+17: poprava, 死刑 [sǐ xíng]
+18: krivdiť, 冤枉 [yuān wang]
+33: vreckový zlodej, 扒手 [pá shǒu]
+=chinese/culture/politics (14)
+7: provincia, 省 [shěng]
+8: štát, 州 [zhōu]
+9: región, 区 [qū]
+10: okres, 县 [xiàn]
+12: oblasť, 区域 [qū yù]
+22: oligarcha, 寡头 [guǎ tóu]
+23: korupcia, 腐败 [fǔ bài]
+34: moc, 权 [quán]
+35: moc, 权势 [quán shì]
+36: manažér, 主管 [zhǔ guǎn]
+37: riadiť, 掌管 [zhǎng guǎn]
+38: viesť, 带领 [dài lǐng]
+41: vlajka, 旗 [qí]
+51: kauza, 案件 [àn jiàn]
+=chinese/culture/food/fruit (1)
+45: hrozienko, 葡萄干 [pú táo gān]
+=chinese/culture/food/meal (2)
+2: lízatko, 棒棒糖 [bàng bàng táng]
+3: čokoláda, 巧克力 [qiǎo kè lì]
+=chinese/culture/food/vegetable (2)
+11: čili, 辣椒 [làjiāo]
+48: obilniny, 粮食 [liáng shi]
+=chinese/economy/agriculture (1)
+16: kvetináč, 花盆 [huā pén]
+=chinese/economy/cloth (6)
+2: nosiť, 戴 [dài]
+6: šiť, 缝 [féng]
+7: tkať, 织 [zhī]
+8: pliesť, 编 [biān]
+19: dekolt, 乳沟 [rǔ gōu]
+27: taška, 袋 [dài]
+=chinese/economy/construction (4)
+28: zrútiť sa, 崩塌 [bēng tā]
+31: križovatka, 十字路口 [shízì lùkǒu]
+50: ubytovňa, 宿舍 [sù shè]
+51: ubytovanie, 住宿 [zhù sù]
+=chinese/economy/education (6)
+8: múdrosť, 智慧 [zhì huì]
+28: preskúmať, 细看 [xì kàn]
+32: učebnica, 课本 [kè běn]
+47: patent, 专利 [zhuān lì]
+48: rozvíjať, 养成 [yǎng chéng]
+53: rozpor, 矛盾 [máo dùn]
+=chinese/economy/finance (16)
+13: zarobiť, 赚 [zhuàn]
+14: účtenka, 收据 [shōu jù]
+16: akcia, 股 [gǔ]
+17: burza, 股市 [gǔ shì]
+23: plytvať, 浪费 [làng fèi]
+33: cenný, 珍贵 [zhēn guì]
+35: majetok, 财 [cái]
+36: majetok, 财产 [cái chǎn]
+37: bohatstvo, 财富 [cái fù]
+39: chudobný, 贫 [pín]
+40: chudobný, 贫穷 [pín qióng]
+45: získať, 获取 [huò qǔ]
+46: získať, 获得 [huò dé]
+47: získať, 得到 [dé dào]
+51: opustiť, 舍 [shě]
+52: zbaviť sa, 舍弃 [shě qì]
+=chinese/economy/gastro (3)
+5: čerstvý, 鲜 [xiān]
+6: čerstvý, 新鲜 [xīn xiān]
+21: doska, 案板 [àn bǎn]
+=chinese/economy/health (10)
+6: vyšetriť, 诊 [zhěn]
+7: diagnóza, 诊断 [zhěn duàn]
+8: pohotovosť, 急诊 [jí zhěn]
+18: bezvedomie, 昏迷 [hūn mí]
+19: omdlieť, 昏倒 [hūn dǎo]
+22: chrípka, 流感 [liú gǎn]
+23: prechladnúť, 感冒 [gǎn mào]
+24: žltačka, 黄疸 [huáng dǎn] + 肝炎 [gān yán]
+28: kiahne, 天花 [tiān huā]
+29: malária, 疟疾 [nüè jí]
+=chinese/economy/industry (3)
+8: košík, 筐 [kuāng]
+9: palica, 棍子 [gùn zǐ]
+11: zápalka, 火柴 [huǒ chái]
+=chinese/economy/manufacture (2)
+36: toaleta, 厕所 [cè suǒ]
+41: pinzeta, 镊子 [niè zi]
+=chinese/economy/religion (4)
+4: nebesá, 苍天 [cāng tiān]
+8: démon, 恶煞 [è shà]
+28: požehnať, 庇佑 [bì yòu]
+29: požehnať, 保佑 [bǎo yòu]
+=chinese/economy/retail (2)
+5: obchodík, 铺子 [pù zi]
+14: strihať vlasy, 理发 [lǐ fà]
+=chinese/economy/technology (3)
+8: upload, 上传 [shàng chuán]
+9: download, 下载 [xià zài]
+10: internet, 互联网 [hù lián wǎng]
+=chinese/economy/transportation (3)
+1: verejná doprava, 公交 [gōng jiāo]
+29: navigovať, 航行 [háng xíng]
+30: letectvo, 航空 [háng kōng]
+=chinese/economy/war (11)
+22: štít, 盾 [dùn]
+35: útok, 袭击 [xí jī]
+37: boj, 战役 [zhàn yì]
+43: strážiť, 守望 [shǒu wàng]
+46: zmocniť sa, 夺 [duó]
+47: ovládnuť, 夺取 [duó qǔ]
+48: pasca, 圈套 [quān tào]
+49: hliadkovať, 巡逻 [xún luó]
+51: byť umiestnený (vojsko), 驻 [zhù]
+52: stiahnuť sa, 缩 [suō]
+53: zaváhať, 退缩 [tuì suō]
+=chinese/economy/work (19)
+4: drina, 劳 [láo]
+8: ulievať sa, 懈怠 [xiè dài]
+9: odpočinúť si, 歇 [xiē]
+13: zaneprázdnený, 忙碌 [máng lù]
+17: pomoc, 援助 [yuán zhù]
+22: povinnosť, 责 [zé]
+23: povinnosť, 责任 [zé rèn]
+24: byť zodpovedný, 负责 [fù zé]
+25: bezmocnosť, 无奈 [wú nài]
+36: zarobiť, 挣 [zhèng]
+42: zamestnanec, 员工 [yuán gōng]
+53: zbrzdiť, 压制 [yā zhì]
+57: aktívny, 活跃 [huó yuè]
+58: aktivita, 活动 [huó dòng]
+61: plný úväzok, 专职 [zhuān zhí]
+63: otrok, 奴 [nú]
+64: sluha, 奴仆 [nú pú]
+65: zanedbať, 疏忽 [shū hu]
+66: zapliesť do problémov, 连累 [lián lèi]
+=chinese/human/communication (28)
+10: potichu, 悄悄 [qiāo qiāo]
+17: predstierať, 装 [zhuāng]
+48: opísať, 描述 [miáo shù]
+49: opísať, 描写 [miáo xiě]
+52: propagovať, 宣传 [xuān chuán]
+53: vyhlásiť, 宣告 [xuān gào]
+55: vyhlasovať, 宣称 [xuān chēng]
+56: tvrdiť, 声称 [shēng chēng]
+58: listovať, 翻看 [fān kàn]
+73: tolerovať (neg), 纵容 [zòng róng]
+74: tolerovať (pos), 包容 [bāo róng]
+77: chváliť, 赞 [zàn]
+78: chváliť, 称赞 [chēng zàn]
+79: velebiť, 赞扬 [zàn yáng]
+80: velebiť, 赞美 [zàn měi]
+81: obdivovať, 赞赏 [zàn shǎng]
+82: obdivovať, 欣赏 [xīn shǎng]
+83: opovrhovať, 鄙视 [bǐ shì]
+84: pochváliť, 表扬 [biǎo yáng]
+86: sťažovať sa, 埋怨 [mán yuàn]
+87: sťažnosť, 怨言 [yuàn yán]
+88: klebety, 闲话 [xián huà]
+89: ohováranie, 诽谤 [fěi bàng]
+90: osočovanie, 污蔑 [wū miè]
+112: nariadiť, 吩咐 [fēn fù]
+113: naliehať, 催 [cuī]
+122: pozdraviť, 问好 [wèn hǎo]
+129: nadávať, 骂 [mà]
+=chinese/human/family (10)
+2: člen, 成员 [chéng yuán]
+3: bežní ľudia, 百姓 [bǎi xìng]
+10: spoločník, 伴 [bàn]
+11: kamarát, 伙伴 [huǒ bàn]
+15: rodina, 家庭 [jiā tíng]
+16: dievča, 姑娘 [gū niang]
+17: chlapec, 男孩 [nán hái]
+34: vdova, 寡妇 [guǎ fù]
+38: sestra, 姐妹 [jiě mèi]
+41: brat, 兄弟 [xiōng dì]
+=chinese/human/society (6)
+14: navštíviť, 访 [fǎng]
+15: hosť, 客 [kè]
+16: hosť, 访客 [fǎng kè]
+25: udeliť, 授予 [shòu yǔ]
+26: poskytnúť, 给予 [jǐ yǔ]
+27: obdariť, 赐予 [cì yǔ]
+=chinese/life/body (5)
+2: po celom tele, 浑身 [hún shēn]
+16: obočie, 眉 [méi]
+27: zadok, 屁股 [pì gu]
+32: stopa, 脚印 [jiǎo yìn]
+68: dutina, 腔 [qiāng]
+=chinese/life/feeling (29)
+7: romantický, 浪漫 [làng màn]
+11: bremeno, 负担 [fù dān]
+16: byť šokovaný, 震惊 [zhèn jīng]
+18: panikáriť, 惊慌 [jīng huāng]
+19: nervózny, 紧张 [jǐn zhāng]
+25: veselý, 快活 [kuài huó]
+26: srdečný, 热烈 [rè liè]
+31: humor, 幽默 [yōu mò]
+32: srandovať, 逗 [dòu]
+43: tragický, 悲惨 [bēi cǎn]
+55: zľutovanie, 慈悲 [cí bēi]
+61: divoký, 猛 [měng]
+63: vyliať si zlosť, 发泄 [fā xiè]
+76: očakávať, 望 [wàng]
+78: túžiť, 欲 [yù]
+79: túžba, 欲望 [yù wàng]
+92: komický, 滑稽 [huá jī]
+95: panovačný, 专横 [zhuān hèng]
+96: dominantný, 霸气 [bà qì]
+97: zdvorilý, 客气 [kè qì]
+106: nezbedný, 顽皮 [wán pí]
+107: nezbedný, 淘气 [táo qì]
+109: pyšný, 骄傲 [jiāo ào]
+110: arogantný, 傲慢 [ào màn]
+111: povýšenecký, 高傲 [gāo ào]
+112: závidieť, 眼红 [yǎn hóng]
+114: skromný, 谦虚 [qiān xū]
+115: pokorný, 谦卑 [qiān bēi]
+116: úctivý, 恭 [gōng]
+=chinese/life/pohyby (22)
+3: krok, 步 [bù]
+11: padnúť, 摔倒 [shuāi dǎo]
+13: spadnúť, 跌倒 [diē dǎo]
+22: ponáhľať sa, 奔 [bēn]
+23: utekať, 窜 [cuàn]
+24: valiť sa, 涌 [yǒng]
+36: zdvihnúť sa, 起来 [qǐ lai]
+39: technika, 技巧 [jì qiǎo]
+40: šikovný, 灵巧 [líng qiǎo]
+43: cestovať, 旅行 [lǚ xíng]
+44: cestovanie, 旅游 [lǚ yóu]
+62: naraziť, 撞 [zhuàng]
+66: masáž, 按摩 [àn mó]
+88: utiecť, 逃 [táo]
+89: utiecť, 逃走 [táo zǒu]
+90: utiecť, 逃亡 [táo wáng]
+91: zutekať, 逃窜 [táo cuàn]
+97: nakloniť, 倾斜 [qīng xié]
+105: chytiť, 捉 [zhuō]
+112: prasknúť, 裂 [liè]
+115: odtrhnúť sa, 脱离 [tuō lí]
+118: zhromaždiť sa, 凑 [còu]
+=chinese/life/senses (9)
+23: zazvoniť, 敲响 [qiāo xiǎng]
+26: potlesk, 掌声 [zhǎng shēng]
+30: vydesiť, 吓坏 [xià huài]
+31: hlučný, 闹 [nào]
+41: dusiť sa, 窒息 [zhì xī]
+43: zívať, 打哈欠 [dǎ hā qian]
+44: zívať (formal), 打呵欠 [dǎ hē qiàn]
+45: chrápať, 打呼噜 [dǎ hū lu]
+46: chrápať (formal), 打鼾 [dǎ hān]
+=chinese/life/spravanie (7)
+4: prežiť, 生存 [shēng cún]
+5: zmrzačiť, 残害 [cán hài]
+7: generácia, 辈 [bèi]
+8: za celý život, 辈子 [bèi zi]
+25: zmätený, 迷糊 [mí hu]
+29: hlad, 饥饿 [jī è]
+43: bedákať, 痛哭 [tòng kū]
+=chinese/life/stromy (1)
+1: rastlina, 植物 [zhí wù]
+=chinese/life/thinking (14)
+3: bystrý, 灵敏 [líng mǐn]
+4: prefíkaný, 狡猾 [jiǎo huá]
+5: génius, 天才 [tiān cái]
+11: jednoduchý, 简 [jiǎn]
+12: jednoduchý, 简单 [jiǎn dān]
+29: vymyslieť, 想出 [xiǎng chū]
+32: pomyslieť si, 心想 [xīn xiǎng]
+33: predpokladať, 认为 [rèn wéi]
+43: definovať, 定义 [dìng yì]
+61: dobre poznať, 熟知 [shú zhī]
+62: postihnúť, 遭 [zāo]
+63: skúsenosť, 遭遇 [zāo yù]
+71: prefíkaný, 狡猾 [jiǎo huá]
+78: fantázia, 想像 [xiǎng xiàng]
+=chinese/life/vision (5)
+5: svetlo červený, 红彤彤 [hóng tóng tóng]
+14: úplná tma, 漆黑 [qī hēi]
+15: trblietať sa, 闪耀 [shǎn yào]
+18: hľadieť, 瞧 [qiáo]
+19: zízať, 盯 [dīng]
+=chinese/nature/fyzika (14)
+4: frekvencia, 频率 [pín lǜ]
+18: zaseknúť sa, 卡住 [kǎ zhù]
+19: gúľať, 滚 [gǔn]
+25: hojdať sa, 摆动 [bǎi dòng]
+36: obsah, 内容 [nèi róng]
+37: objem, 容量 [róng liàng]
+53: tieň, 影子 [yǐng zi]
+54: silueta, 身影 [shēn yǐng]
+65: oheň, 火 [huǒ]
+66: iskra, 火星 [huǒ xīng]
+67: horieť, 烧 [shāo]
+68: horieť, 燃烧 [rán shāo]
+69: zapáliť, 燃 [rán]
+70: zapáliť, 点燃 [diǎn rán]
+=chinese/nature/liquid (3)
+8: prskať, 喷 [pēn]
+9: chrliť, 喷射 [pēn shè]
+10: fontána, 喷泉 [pēn quán]
+=chinese/nature/material (1)
+60: bavlna, 棉被 [mián bèi]
+=chinese/nature/movement (3)
+14: upchať, 堵塞 [dǔ sè]
+20: šikmý, 斜 [xié]
+21: nakloniť, 倾斜 [qīng xié]
+=chinese/nature/stavba rastlín (2)
+19: zrnko, 粒子 [lì zǐ]
+21: šúpať, 剥 [bō]
+=chinese/nature/terrain (3)
+4: pevnina, 陆地 [lù dì]
+18: oceán, 汪洋 [wāng yáng]
+20: roklina, 沟壑 [gōu hè]
+=chinese/nature/vesmir (7)
+4: Mliečna dráha, 银河 [yín hé]
+12: satelit, 卫星 [wèi xīng]
+46: Európa, 欧洲 [ōu zhōu]
+47: Afrika, 非洲 [fēi zhōu]
+48: Ázia, 亚洲 [yà zhōu]
+49: Amerika, 美洲 [měi zhōu]
+50: Antarktída, 南极洲 [nán jí zhōu]
+=chinese/nature/weather (4)
+19: suchý, 干 [gān]
+20: vyschnúť, 干涸 [gān hé]
+49: zaplaviť, 淹没 [yān mò]
+50: zaplaviť, 泛滥 [fàn làn]
+=chinese/nature/_animals/dinosaury (1)
+20: spinosaurus, 脊背龙 [jǐbèi lóng]
+=chinese/nature/_animals/hmyz (1)
+53: sršeň, 虎头蜂 [hǔtóufēng]
+=chinese/science/medicína (3)
+24: cholesterol, 胆固醇 [dǎn gù chún]
+26: enzým, 酶 [méi]
+27: glukóza, 葡萄糖 [pú táo táng]
+
+#english (75 of 219 missing)
+=english/difficult-words (74)
+3: accretive [ə'kri:tiv], narastajúci
+6: anatocism [ə'natə,sizəm], úrok z úroku
+8: asseverations, ubezpečenia
+9: assiduous [ə'sidʒuəs], pracovitý
+11: austerity, šetrnosť
+12: avuncular, zhovievavý
+19: blench, zblednúť
+23: cavort [kə'vort], šantiť
+26: clandestine, tajný
+28: concupiscence, žiadostivosť
+30: conspicuous, nápadný
+32: contumely, urážka
+34: cosset, rozmaznávať
+42: desultory, nesystematický
+43: distaff, praslica
+44: distended, nafúknutý
+48: doyen, prominent
+49: droll, komický
+50: ebullient, prekypujúci
+51: eke out, vystačiť s málom
+58: farrago, splátanina
+61: foible, chyba charakteru
+62: forceps, chirurgické kliešte
+64: furtive, kradmý
+65: fusty ['fasti], zatuchnutý
+66: gaol, väzenie
+67: geld, vykastrovať
+70: glib ['glib], povrchný
+74: hammock, hojdacia sieť
+75: haunch, bedro
+77: hovel ['hovəl], chatrč
+78: hoyden ['hoidən], divoška
+79: huddle, chúliť sa
+81: imbricate, prekrývať sa
+82: immure [i'mju:r], zamurovať
+84: imprecation, urážka
+89: ineluctable, nevyhnutný
+101: kibosh, stopka (ručná brzda)
+102: knave [neiv], darebák
+108: meed, zásluha
+109: moil, makať
+114: nonplussed, vyvedený z miery
+115: nubile, súci na vydaj
+124: paramour ['perəmur], milenec
+134: petulant, mrzutý
+138: portentous, zlovestný
+145: promontory, výbežok
+146: puerile, detinský
+147: pugnacious, hádavý
+151: raconteur, bavič
+154: rescind, anulovať
+155: ribald, neslušný
+157: risible, smiešny
+158: scion, potomok
+159: scrump [skramp], kradnúť ovocie
+166: sinus, dutina
+167: slattern, bordelár
+168: slatternly, nedbalo
+169: slovenly, neupravený
+172: snicker, rehotať sa
+177: spigot, kohútik/zátka
+178: squint, žmúriť
+179: stoop, zohnúť sa
+183: suppurate, hnisať
+184: surreptitious, tajný
+188: sybaritic, pôžitkársky
+189: syncope, mdloba
+190: tatterdemalion, bedár
+192: travail, náročná práca
+194: trollop ['troləp], ľahká žena
+195: truant, záškolák
+204: venereal, pohlavný
+206: viand, pokrm
+213: welter ['weltə], zmätok
+=english/grammar (1)
+2: feminine: moon, sea, storm, ship, city

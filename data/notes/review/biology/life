@@ -1,0 +1,111 @@
+#Life
+Life: self-sustaining chemical system capable of Darwinian evolution (NASA working definition [1994])
+Properties: cells, metabolism, homeostasis, growth, reproduction, response to stimuli, heredity + evolution
+- mnemonic: MRS GREN (movement, respiration, sensitivity, growth, reproduction, excretion, nutrition)
+Borderline: virus (no own metabolism, replicates only in host cell), viroid (naked circular RNA, plants), prion (misfolded protein, no nucleic acid)
+Abiogenesis: origin of life from non-living chemistry, ~4 Ga
+- Miller-Urey experiment [1953]: amino acids from water + methane + ammonia + hydrogen + electric sparks
+- RNA world: RNA as both gene + catalyst (ribozyme) before DNA + proteins
+- Hydrothermal vents: alkaline vents, mineral compartments, natural proton gradients ?
+- Panspermia: life seeded from space, unproven
+Cell theory: see cell
+
+#Levels of organization: small -> large
+Atom -> molecule -> organelle -> cell -> tissue -> organ -> organ system -> organism
+Organism -> population -> community -> ecosystem -> biome -> biosphere
+- molecule -> organelle: see chemistry, cell
+- tissue -> organ system: see anatomy, organs
+- population -> biosphere: see ecology
+
+#Taxonomy: naming + classifying organisms
+Systematics: taxonomy + phylogeny, see evolution
+Binomial nomenclature: Genus + species epithet, italic, genus capitalized (Homo sapiens)
+- Linnaeus: Species Plantarum [1753] = start of plant names, Systema Naturae 10th edition [1758] = start of animal names
+- codes: ICZN (animals), ICN (algae, fungi, plants)
+Type specimen: physical reference specimen for name
+Incertae sedis: uncertain placement
+Species concept: see evolution
+Number of species: ~2.1M described (~1M insects), ~8.7M estimated eukaryotes ?
+=Taxonomic ranks: high -> low
+Domain: 3 (Bacteria, Archaea, Eukaryota)
+Kingdom: Animalia, Plantae, Fungi, protist groups
+Phylum / Division (plants, fungi): body plan
+Class: Mammalia, Aves, Insecta
+Order: -formes in fish + birds (Passeriformes), -ales in plants (Rosales)
+- Superfamily: -oidea (animals)
+Family: -idae in animals (Felidae), -aceae in plants (Rosaceae)
+- Subfamily: -inae (animals), -oideae (plants)
+- Tribe: -ini (animals), -eae (plants)
+Genus: capitalized, italic
+Species: genus + epithet
+- Subspecies: trinomial (Panthera tigris altaica)
+Example lion: Eukaryota -> Animalia -> Chordata -> Mammalia -> Carnivora -> Felidae -> Panthera -> Panthera leo
+Mnemonic: Dear King Philip Came Over For Good Soup
+
+#Tree of life
+Kingdom systems: Linnaeus 2 (plants, animals) -> Whittaker 5 kingdoms [1969] (Monera, Protista, Fungi, Plantae, Animalia) -> Woese 3 domains
+- domains: by 16S rRNA, archaea recognized [1977], three-domain system [1990]
+- eukaryotes arose from Asgard archaea host + alphaproteobacterium (mitochondrion)
+=Domains + major groups: prokaryotes -> eukaryotes
+Virus: not cellular, outside tree, see virus
+Bacteria: prokaryote, peptidoglycan wall, ester lipids, see bacteria
+Archaea: prokaryote, ether lipids, no peptidoglycan, many extremophiles (methanogens, halophiles, thermophiles), see bacteria
+Eukaryota: nucleus, membrane organelles, see cell
+=Eukaryote supergroups + kingdoms
+Protista / Protozoa: single-celled eukaryotes, not one clade, catch-all, see protista
+- Amoebozoa: amoebae, slime molds
+- Excavata / Discoba + Metamonada: flagellates (Euglena, Trypanosoma, Giardia)
+- SAR: stramenopiles (diatoms, brown algae, oomycetes) + alveolates (ciliates, dinoflagellates, apicomplexans (Plasmodium)) + rhizaria (foraminifera, radiolaria)
+Archaeplastida / Plantae: primary chloroplast from cyanobacterium
+- red algae (Rhodophyta), green algae (Chlorophyta, Charophyta), land plants (Embryophyta): see plants
+Opisthokonta: single posterior flagellum (sperm, chytrid spores), fungi + animals closer to each other than to plants
+- Fungi: chitin wall, absorptive heterotrophs (Chytridiomycota, Mucoromycota molds, Ascomycota sac fungi, Basidiomycota mushrooms), see fungi
+- Animalia: multicellular heterotrophs, embryo with blastula, mostly motile
+=Animal phyla: early-branching -> bilaterians
+Ctenophora: comb jellies, cilia combs, possibly earliest-branching animals ?
+Porifera: sponges, no tissues, filter feeders, see invertebrates
+Cnidaria: radial, stinging cells (cnidocytes), polyp + medusa (corals, jellyfish), see invertebrates
+Bilateria: bilateral symmetry, three germ layers
+- Protostomia: blastopore -> mouth
+-- Spiralia / Lophotrochozoa: ciliated larvae or tentacle crown (flatworms, annelids, molluscs, brachiopods), see invertebrates
+-- Ecdysozoa: molting cuticle (nematodes, tardigrades, velvet worms, arthropods), see invertebrates
+- Deuterostomia: blastopore -> anus
+-- Echinodermata: pentaradial adults (starfish, sea urchin), see invertebrates
+-- Chordata: notochord, dorsal nerve tube, pharyngeal slits, tail (tunicates, lancelets, vertebrates), see vertebrates
+
+#Geologic time: eon/era -> period, start in Ma
+Precambrian: Hadean 4540 (no rock record), Archean 4000, Proterozoic 2500
+Paleozoic: Cambrian 539, Ordovician 485, Silurian 444, Devonian 419, Carboniferous 359, Permian 299
+Mesozoic: Triassic 252, Jurassic 201, Cretaceous 145
+Cenozoic: Paleogene 66, Neogene 23, Quaternary 2.58
+- epochs: Paleocene 66, Eocene 56, Oligocene 34, Miocene 23, Pliocene 5.3, Pleistocene 2.58, Holocene 0.0117
+
+#Timeline of life: Ga, Ma, ka = billion, million, thousand years ago
+=Precambrian: 4.54 Ga -> 539 Ma
+Earth: 4.54 Ga, Moon-forming impact soon after
+LUCA (last universal common ancestor): ~4 Ga ?
+Oldest life traces: ~3.7 Ga (isotopes ?), stromatolites ~3.5 Ga (microbial mats)
+Oxygenic photosynthesis: cyanobacteria, by ~2.7 Ga ?
+Great Oxidation Event: ~2.4 Ga, free O2 in atmosphere
+Eukaryotes: ~2-1.6 Ga (mitochondrial endosymbiosis)
+Multicellular algae: ~1.6 Ga ? (red algae)
+Sexual reproduction: ~1 Ga (Bangiomorpha, red alga)
+Snowball Earth: 720-635 Ma, global glaciations
+Ediacaran biota: 575-539 Ma, first large soft-bodied animals (Dickinsonia)
+=Phanerozoic: 539 Ma -> today
+Cambrian explosion: 539 Ma, most animal phyla appear, hard shells, eyes (trilobites, Burgess Shale, Chengjiang)
+First vertebrates: ~520 Ma, jawless fish
+Land plants: ~470 Ma (liverwort-like spores)
+Jawed fish: ~440 Ma
+Land arthropods + insects: ~430-400 Ma
+Forests: ~385 Ma (Archaeopteris), coal forests in Carboniferous
+Tetrapods: fishapod Tiktaalik ~375 Ma -> Acanthostega + Ichthyostega ~365 Ma
+Amniotes: ~320 Ma, egg independent of water
+Dinosaurs: ~233 Ma, Triassic
+Mammals (mammaliaforms): ~205 Ma, Late Triassic, small, nocturnal
+Birds: ~150 Ma (Archaeopteryx)
+Flowering plants: ~130 Ma, radiation in Cretaceous
+Non-avian dinosaur extinction: 66 Ma (K-Pg) -> mammal radiation
+Human lineage: hominins ~7-6 Ma, Homo ~2.8 Ma, Homo sapiens ~300 ka, see evolution
+Agriculture: ~12 ka (Fertile Crescent)
+Mass extinctions: big five, see evolution

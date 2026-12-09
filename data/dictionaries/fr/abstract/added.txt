@@ -1,0 +1,17 @@
+# concepts added for words of one language's word lists (HSK ...) that no concept said
+1 N le début du mois [deby dy mwa], débuts du mois = začiatok mesiaca
+2 AN inférieur [ɛ̃feʁˈjœʁ], inférieure = nižší
+2 AN avancé [avɑ̃ˈse], avancée = pokročilý
+2 AN sous-dé|veloppé [sudevlɔˈpe], sous-développée = zaostalý
+2 N le prix bas [pʁi ba], prix bas = nízka cena
+2 N la température élevée [tɑ̃peʁatyʁ eleˈve], températures élevées = vysoká teplota
+2 N le début du semestre [deby dy səmɛstʁ], débuts du semestre = začiatok semestra
+2 N l'examen écrit (m) [ɛɡzamɛ̃ eˈkʁi], examens écrits = písomná skúška
+2 N l'écrit (m) [eˈkʁi], écrits = písomná skúška
+2 N le personnage secondaire [pɛʁsɔnaʒ səɡɔ̃ˈdɛʁ], personnages secondaires = vedľajšia postava
+2 N le Moyen Âge [mwa jɛ nɑʒ], - = stredovek
+2 N la première place [pʁəmjɛʁ plas], premières places = prvé miesto
+3 AN hyper|métrope [ipɛʁmeˈtʁɔp] = ďalekozraký
+3 AN arriéré [aʁjeˈʁe], arriérée = zaostalý
+3 AN chevelu [ʃəvəˈly], chevelue = vlasatý
+3 AN fétide [feˈtid] = smradľavý

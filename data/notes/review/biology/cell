@@ -1,0 +1,211 @@
+#Cell: basic unit of life
+Cell theory: all organisms of cells, cell from cell (Schleiden + Schwann [1838-1839], Virchow "omnis cellula e cellula" [1855])
+Hooke [1665]: named "cells" in cork
+Size: human egg ~0.1 mm, ostrich egg yolk largest single cell, nerve cells up to ~1 m long
+Surface-to-volume ratio: falls as cell grows -> limits cell size, small cells exchange faster
+Endosymbiosis: mitochondria from alphaproteobacteria, chloroplasts from cyanobacteria, own circular DNA + double membrane (Margulis [1967])
+=Prokaryote <> eukaryote
+Nucleus: none, DNA in nucleoid <> nucleus with double membrane + pores
+Chromosome: single circular + plasmids <> several linear with histones
+Ribosomes: 70S <> 80S (70S in mitochondria + chloroplasts, endosymbiont origin)
+Organelles: none membrane-bound <> many
+Division: binary fission <> mitosis + meiosis
+Size: ~1 μm (0.5-5) <> ~10-100 μm
+Examples: bacteria, archaea <> protists, fungi, plants, animals
+
+#Prokaryotic cell
+Prokaryotes: bacteria + archaea, see bacteria
+Cell wall: peptidoglycan / murein (sugar chains cross-linked by peptides, transpeptidase = penicillin target)
+- gram-positive: thick peptidoglycan, stains purple
+- gram-negative: thin peptidoglycan + outer membrane with lipopolysaccharide (endotoxin), stains pink
+- archaea: no peptidoglycan, ether lipids
+Capsule: polysaccharide, prevents phagocytosis + desiccation
+Slime layer: loose, adhesion to smooth surfaces, biofilms
+Flagellum: rotary motor, motility
+Pilus: hairlike, DNA transfer in conjugation
+Fimbria: short hairs, attachment to surfaces
+Plasmid: small circular DNA, antibiotic resistance genes, horizontal transfer
+Endospore: dormant, extremely resistant form (Bacillus, Clostridium)
+
+#Eukaryotic cell
+Plant cell: cellulose wall, chloroplasts, large central vacuole, plasmodesmata, no centrioles
+Animal cell: no wall, centrioles, lysosomes, cilia
+Fungal cell: chitin wall, vacuoles, ergosterol in membrane
+Cytoplasm: everything inside membrane except nucleus
+Cytosol: fluid part of cytoplasm
+=Organelles: genetic -> synthesis -> energy -> other
+Nucleus: double membrane + nuclear pores, chromatin, lamin scaffold
+- Nucleolus: rRNA synthesis, ribosome assembly
+Ribosome: protein synthesis, no membrane, rRNA + proteins
+- free ribosomes: proteins for cytosol
+- on rough ER: proteins for membrane or secretion
+Endoplasmic reticulum (ER): membrane network continuous with nuclear envelope
+- rough: ribosomes, protein folding + modification
+- smooth: lipid + steroid synthesis, detoxification, Ca2+ store (sarcoplasmic reticulum in muscle)
+Golgi apparatus: modifies, sorts, packs proteins into vesicles
+Vesicle: membrane bubble, transport (ER -> Golgi -> membrane = secretory pathway)
+Lysosome: animals, acidic, digestive enzymes, breaks down biomolecules + worn organelles
+Peroxisome: fatty acid breakdown, H2O2 -> H2O by catalase
+Glyoxysome: plants, peroxisome type, fat -> sugar in germinating seeds
+Mitochondrion: double membrane (cristae), aerobic respiration -> ATP, own DNA (maternal), apoptosis control
+Chloroplast: plants + algae, photosynthesis, thylakoids + stroma, own DNA
+Vacuole: plants + fungi, water, turgor, waste + pigment + toxin storage
+Centrosome: animals, microtubule organizing center, two centrioles (9 triplets of microtubules)
+Cilium / Flagellum (eukaryotic): 9+2 microtubules, dynein motors, cilia short + many (airways), flagellum long + single (sperm)
+Melanosome: pigment granule (melanocytes)
+Stress granule: membraneless condensate of proteins + mRNA under stress
+Porosome ?: proposed secretion pore, contested
+
+#Cell membrane: phospholipid bilayer ~5-10 nm
+Fluid mosaic model: proteins float in lipid bilayer (Singer + Nicolson [1972])
+Components: phospholipids, cholesterol (fluidity buffer), integral + peripheral proteins, glycocalyx (sugar coat, recognition, blood groups)
+Asymmetry: PS + PE inside, PC outside
+Membrane potential: inside negative, ~-70 mV resting (neurons), kept by Na+/K+ pump + K+ leak
+=Transport: passive -> active -> bulk
+Simple diffusion: small nonpolar (O2, CO2, steroids), down gradient
+Osmosis: water toward higher solute concentration
+- hypertonic -> cell shrinks (plasmolysis in plants) <> hypotonic -> swells (red cells burst, plants turgid)
+Facilitated diffusion: via channel or carrier, down gradient
+- ion channels: voltage-gated, ligand-gated, mechanosensitive
+- Aquaporins (AQP): water channels, tetramers (kidney, roots)
+- GLUT: glucose carriers
+Primary active: ATP pumps against gradient
+- Na+/K+-ATPase: 3 Na+ out, 2 K+ in per ATP, ~20-40% of resting energy ?, cell volume + potential
+- Ca2+ pump, H+ pump (stomach, lysosome)
+Secondary active: uses Na+ gradient
+- SGLT: Na+ + glucose (gut, kidney)
+- NKCC: Na+ + K+ + 2 Cl- (kidney loop, electroneutral)
+- NCC: Na+ + Cl- (distal kidney)
+Endocytosis: membrane engulfs material
+- phagocytosis: particles, "cell eating" (macrophages)
+- pinocytosis: fluid, "cell drinking"
+- receptor-mediated: clathrin pits (LDL receptor takes up LDL)
+Exocytosis: vesicle fuses with membrane, secretion (neurotransmitters, hormones)
+=Junctions + adhesion
+Tight junction: seals neighbors, blocks leaks (gut, blood-brain barrier)
+Adherens junction: cadherin -> β-catenin -> α-catenin -> actin, Ca2+-dependent
+Desmosome: spot weld to intermediate filaments, mechanically stressed tissue (skin, heart)
+Gap junction: connexin channels between cells, ions + small molecules (heart, smooth muscle)
+Hemidesmosome: cell to basement membrane, integrin -> keratin filaments
+Focal adhesion: cell to extracellular matrix, integrin -> talin -> actin, vinculin reinforces
+Plasmodesmata: plants, cytoplasmic channels through walls
+Contact inhibition: of locomotion (fibroblasts, wound healing) + of proliferation (epithelium, organ size), lost in cancer
+=Cell migration
+Amoeboid: fast, little matrix binding, blebs (pressure) or pseudopodia (actin)
+Mesenchymal: slow, matrix-bound crawling (protrusion -> adhesion -> contraction -> rear detachment)
+- Lamellipodium: thin sheet of actin mesh at leading edge
+- Filopodia: actin microspikes beyond lamellipodium, probe surroundings
+Gliding: slide with little deformation (apicomplexans)
+Swimming: flagella or cilia
+
+#Cytoskeleton: thin -> thick
+Microfilament: actin, 2-stranded helix ~7 nm, cell shape, movement, muscle (with myosin), cytokinesis ring
+Intermediate filament: ~10 nm, rope-like coiled coils, tough, mechanical strength
+- type I + II: keratin (epithelia, hair, nail, horn)
+- type III: vimentin (mesenchymal), desmin (muscle), GFAP (astrocytes), peripherin (neurons)
+- type IV: neurofilaments (neurons), synemin + syncoilin ? (muscle)
+- type V: lamins (nuclear envelope, mutated in progeria)
+Microtubule: tubulin hollow tube ~25 nm, tracks for transport, mitotic spindle, cilia (taxol + colchicine target)
+Motor proteins: myosin (on actin), kinesin (on microtubules, outward), dynein (on microtubules, inward + cilia beat)
+
+#Cell cycle: G1 -> S -> G2 -> M
+G0: resting, out of cycle (most neurons, cardiomyocytes)
+Interphase: G1 + S + G2, ~90% of cycle
+G1: longest, growth, mRNA + protein synthesis
+S: DNA replication, chromatids doubled
+G2: growth, preparation for mitosis
+M: mitosis + cytokinesis
+=Checkpoints + regulators
+Checkpoints: G1/S (DNA damage, size), G2/M (replication done), spindle (all chromosomes attached)
+G1/S: growth factors -> cyclin D + CDK4/6 -> phosphorylate RB (retinoblastoma protein) -> E2F released -> S phase genes
+Cyclins + CDKs (cyclin-dependent kinases): cyclin levels rise + fall, activate CDKs phase by phase
+MPF (maturation promoting factor): CDK1 + cyclin B, starts M phase, activated by CDC25 (phosphatase), inhibited by WEE1 (kinase)
+CDK inhibitors: p21 (DNA damage via p53), p27 (lack of growth factors)
+p53: "guardian of genome", low stress -> p21 -> arrest + repair, high stress -> apoptosis, most mutated gene in cancer
+=Cancer genes
+Proto-oncogenes: accelerators, gain of function -> oncogene (RAS, MYC, SRC, ABL as BCR-ABL in CML, HER2)
+Tumor suppressors: brakes, both copies lost = two-hit (TP53, RB1, PTEN, APC, BRCA1/2), see diseases
+=Mitosis: one diploid -> two identical diploid cells
+Prophase: chromosomes condense (condensin, CDK1), spindle forms, centrosomes separate
+Prometaphase: nuclear envelope breaks, kinetochores attach to microtubules (Aurora B corrects errors)
+Metaphase: chromosomes aligned at equator
+Anaphase: cohesin cleaved (separase), sister chromatids pulled apart
+Telophase: nuclear envelopes reform, chromosomes decondense
+Cytokinesis: actin-myosin ring pinches (animals), cell plate (plants)
+Endoreplication / Endomitosis: DNA replication without division, polyploid (megakaryocyte, liver)
+=Meiosis: one diploid -> four haploid gametes, two divisions, one replication
+Meiosis I: reductional, homologous chromosomes separate
+- Prophase I: longest, homologs pair (synapsis, synaptonemal complex, tetrad), crossing over at chiasmata
+-- stages: leptotene (condense, SPO11 breaks) -> zygotene (pairing) -> pachytene (1-3 crossovers per pair, ≥1 obligate) -> diplotene (held at chiasmata) -> diakinesis
+- Metaphase I: pairs align randomly (independent assortment, 2^23 ~8.4M combinations in human)
+- Anaphase I: homologs separate, sister chromatids stay together (shugoshin protects centromere cohesin)
+Meiosis II: equational, like mitosis, sister chromatids separate
+Nondisjunction: failed separation -> aneuploidy (trisomy 21), risk rises with maternal age, see genetics
+=Mitosis <> meiosis
+Purpose: growth + repair + asexual <> gametes
+Divisions: one <> two
+Daughter cells: 2 identical diploid <> 4 different haploid
+Pairing + crossing over: no <> prophase I
+Where: somatic cells <> germ cells (testis, ovary, plant sporangia)
+
+#Cell death
+Apoptosis: programmed, orderly, cell shrinks + blebs + fragments, eaten by phagocytes, no inflammation, see development
+- extrinsic: FAS ligand -> FAS receptor -> DISC (FADD) -> caspase-8 -> executioner caspases
+- intrinsic: stress -> BCL2 family (BAX/BAK) pores in mitochondria (MOMP) -> cytochrome c -> + APAF1 = apoptosome -> caspase-9 -> executioner caspases
+- BCL2: anti-apoptotic, overexpressed in lymphoma
+Necrosis: accidental, swelling + bursting, inflammation (ischemia, burns, toxins)
+Autophagy: self-eating of organelles + proteins via lysosome, survival in starvation, inhibited by mTOR
+Parthanatos: massive DNA damage -> PARP overactivation -> AIF + endonuclease G from mitochondria -> DNA fragmentation
+Senescence: permanent arrest without death (telomere shortening), see development
+=Protein turnover
+Ubiquitin-proteasome system: E1 activates ubiquitin -> E2 carries -> E3 ligase picks target -> chain of ≥4 ubiquitins -> proteasome degrades
+Ubiquitin: also changes location + activity of proteins (not only degradation)
+
+#Cell signaling: receptors + messengers
+=Modes: by distance
+Juxtacrine: direct contact (Notch)
+Autocrine: cell signals itself (T cell IL-2)
+Paracrine: neighbors (growth factors, neurotransmitters at synapse)
+Endocrine: via blood, distant (hormones), see hormones
+Quorum sensing: bacteria, genes switched by population density (bioluminescence, biofilms)
+=Messengers
+First messengers: extracellular signals (hormones, neurotransmitters, cytokines, growth factors)
+Second messengers: intracellular relays (cAMP, cGMP, IP3, DAG, Ca2+, NO)
+Cytokines: small proteins, cell-surface receptors (interleukins, interferons, chemokines, TNF), see immune
+=Receptors: by location
+Ion channel-linked: ligand opens pore, fast (ms)
+- nicotinic acetylcholine (muscle), GABA-A + glycine (Cl-, inhibitory), 5-HT3, glutamate (NMDA Ca2+, AMPA + kainate Na+), TRPV1 (capsaicin, heat + pain)
+G-protein coupled (GPCR): 7 transmembrane helices, largest family, ~1/3 of drug targets, GTP bound = on, GDP = off
+- opsins (rhodopsin + 3 cone opsins), odorant receptors, adrenergic, muscarinic, dopamine, opioid, histamine H1-H4, most 5-HT, melatonin, GABA-B: see nervous, drugs
+Enzyme-linked: receptor tyrosine kinases (insulin, growth factors, Trk), cytokine receptors (JAK)
+Intracellular / nuclear: lipid-soluble ligands pass membrane, receptor = transcription factor (steroids, thyroid hormone, vitamin D, PPAR fat + glucose metabolism)
+Pathways as chains: see metabolism
+
+#Tissues + cell types
+=Tissues: four basic types
+Epithelial: covers surfaces + lines cavities, glands, tightly packed, polar, no blood vessels, sits on basement membrane
+Connective: few cells in extracellular matrix (fibers + ground substance), bone, cartilage, blood, fat, tendon
+Muscle: contractile, actin + myosin, see anatomy
+- striated: skeletal (voluntary) + cardiac (involuntary), sarcomere as unit
+- smooth: involuntary, walls of hollow organs + vessels
+Nervous: neurons + glia, see nervous
+=Human cells: ~30T (+ ~38T bacteria), ~200 cell types, by number
+Erythrocytes: ~84%, no nucleus, ~120 days, made in bone marrow (EPO from kidney on low O2, needs iron + B9 + B12)
+Platelets: ~5%, cell fragments from megakaryocytes
+Bone marrow cells: ~2.5%
+Vascular endothelium: ~2%
+Lymphocytes: ~1.5%
+Hepatocytes: ~1%
+Airway epithelium ?: ~0.5%
+Epidermis: ~0.5%
+Neurons: ~0.3% (~86B), glia similar number
+By mass: muscle + fat cells dominate (few, large)
+=Cell types (examples): blood -> epithelial -> endocrine
+Megakaryocyte: see organs
+Goblet cell: secretes mucus (mucins), airways + gut
+Parietal cell: stomach, HCl + intrinsic factor (B12 uptake)
+M cell (microfold): gut lining over Peyer's patches, samples antigens for immune cells
+Skin cells: keratinocyte (barrier), melanocyte (pigment), Langerhans cell (resident dendritic cell), Merkel cell (touch), see organs
+Osteoblast <> osteoclast: bone building <> resorbing, see anatomy
+Neuroendocrine cells: dense-core granules, hormones into blood, see hormones
+Stem cells + iPSC: see development

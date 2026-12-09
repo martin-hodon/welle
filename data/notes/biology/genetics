@@ -1,0 +1,553 @@
+Phylogenetics: evolutionary history of life
+Hologenome theory of evolution: holobiont instead of individual as evolutionary unit
+Metagenomics: study of all genetic material in particular environment
+
+=Evolution: change in heritable characteristics over generation
+Genetic drift: change in gene variants frequency due to random chance
+Natural selection: change in gene variants frequency due to impact on survival and reproduction
+Adaptive radiation: rapid diversification in altered environment
+Sensory exploitation: evolving signal triggering sensory bias (e.g. mimicry)
+- Sensory trap hypothesis: mimicking high-value stimulus in mating behaviour
+Convergent evolution: independent evolution of similar features
+- swimmers: shark / dolphin / ichthyosaur
+- wings: pterosaur / bird / bat
+- saber-toothed: Barbourofelis / Smilodon / Thylacosmilus
+- spines: echidna / hedgehog / porcupine
+- armor: armadillo / pangolin
+- long neck: giraffe / sauropods
+
+Homeotic genes: regulate development of anatomical structures (Hox genes)
+- Homeosis: body part replaced by another body part
+
+=Sequencing
+Shotgun sequencing: small overlapping pieces, assembled together
+Massively parallel sequencing (MPS): second generation, short reads, problem with repetitive regions (Illumina)
+Long-read sequencing: third generation, 10kb-1Mb long reads
+
+DNA damage
+- DNA damage theory of aging: accumulated unrepaired DNA damage, particularly slow-replicating cells (brain, cardiac muscle)
+- Cancer: uncontrolled cell division, particularly fast-replicating cells
+
+Mendelian inheritance:
+- Law of dominance and uniformity: dominant allele takes effect over recessive allele (sometimes intermediate effect)
+- Law of segregation: gametes carry only one allele (recurrence of grandparent characteristics)
+- Law of independent assortment: alleles in gametes are passed independently (not when close to each other on chromosome)
+Lamarckian inheritance: passing characteristics acquired during lifetime (epigenetics)
+Punnett square: square diagram, visualizes genotype probabilities
+
+Uniparental disomy (UPD): two copies of chromosome from one parent, causes imprinting disorders
+
+#Human dominant traits
+Hair
+- Widow's peak
+- Baldness
+- Dark hair (vs blond)
+- Curly hair (vs straight)
+Face
+- Brown iris (vs blue)
+- Broad lips
+- Broad nose
+- Dimples
+- Freckles
+- Free earlobes (vs attached)
+- Tongue rolling
+Hand
+- Left thumb over right when crossed
+- Right handed
+- Hitchhiker's thumb
+- Six fingers
+- Webbed fingers
+
+Horizontal gene transfer: between organisms (bacteria)
+Bateson-Dobzhansky–Muller model: speciation by incompatibility of two distinct mutation
+Atavism: reappearance of lost phenotypic trait after mutation
+
+#Cnidaria
+life cycle with sessile polyp and motile medusa
+Strobilation: polyp splits horizontally into juvenile medusas
+
+#
+Gene/Cistron: region of DNA encoding function
+- Exon: part of gene used in final RNA
+- Intron: part of gene removed by splicing
+Allele: variation of nucleotides at same position
+Locus: chromosomal position of gene
+Codon: sequence of three bases encoding single amino acid
+Transgene: gene transferred between organisms
+Phenotype: observable characteristics of organism
+Polymorphism: multiple alternative phenotypes in population
+Mutation: alteration of genome, caused by copying error or damage
+- Transversion: substitution between purine and pyrimidine
+- Transition: substitution within purines or pyrimidines (most common)
+- Indel mutation: insertion or deletion
+- Point mutation: change/insertion/deletion of single base
+- Frameshift: insertion or deletion of length not divisible by three
+Copy number variation (CNV): difference in number of copies between individuals
+Lactase persistence: mutation allowing lactose digestion in adulthood, lactase enzyme activity (mainly Europeans)
+Intercalation: insertion of molecule between planar bases of DNA
+- planar polycyclic aromatic (eg Berberine, Proflavine)
+- used in chemotherapy
+Retrotransposon: DNA sequence multiplying in genome by converting their mRNA into DNA, viral origin
+- LTR: long terminal repeats, autonomous
+- SINE: short interspersed nuclear element, non-autonomous
+- LINE: long interspersed nuclear element, autonomous
+
+#Gene expression
+Transcription: DNA copied to mRNA
+RNA splicing: removed introns and produced mRNA
+- Alternative splicing: exons joined in different combinations, single gene codes multiple proteins
+Translation: mRNA translated to protein
+
+#
+Protein dynamics: transition between protein states
+Intrinsically disordered proteins: lacking fixed 3D structure
+
+#Connective tissue
+Elastic fibers = Fibrillin (FBN1) + Elastin (ELN)
+Collagen fibers = Collagen (COL1)
+
+#Muscle tissue
+Striated: cardiac and skeletal
+- Sarcomere: smallest functional unit
+Cardiac: involuntary, wall of heart
+Skeletal: voluntary, attached to skeleton
+Smooth: walls of hollow organs
+Actin + Myosin: muscle contraction
+
+#Nervous tissue
+Central + Peripheral nervous system
+Neuron cells (receive/transmit impulses) + Glial cells (provide nutrients)
+Neurons = Soma + Dendrites (receive signal) + Axon (single, send signal)
+- Sensory
+- Motor
+- Interneuron
+Myelin sheath (covers some axons, speeds up electric impulse)
+
+
+#Epithelial tissue
+
+
+##Cell
+
+
+##Immune system : innate + adaptive
+
+Pathogen-associated molecular pattern (PAMP): molecule from microbe recognized by receptor, initiate immune response
+Damage-associated molecular pattern (DAMP): molecule from damaged cells, initiate inflammation
+
+#MHC (Major histocompatibility complex): adaptive immunity, polymorphic genes, cell surface
+determine compatibility for organ transplant
+sexual selection prefers diversity
+Class I: all cells except erythrocytes, present to killer T cells
+- immunity against intracellular pathogens (viruses)
+Class II: APC cells, present to T cells
+- immunity against extracellular pathogens (bacteria)
+APC (antigen presenting cell): bind antigen by MHC proteins on surface
+- B cells, macrophages, dendritic cells
+
+#Lymphatic system: open, complementary to circulatory system
+Lymph: similar composition as blood plasma
+Lymph vessel: carry lymph, drain extracellular fluid and return it to bloodstream
+Lymph node: kidney-shaped, adaptive immune system (B and T cells)
+- swell during infection
+Spleen: blood filter, recycles iron, holds blood cells reserve
+Tonsils: defense against inhaled or ingested pathogens, B and T cells
+- Adenoid/Pharyngeal: back of nasopharynx
+- Tubal: pair, near Eustachian tube opening
+- Palatine: pair, sides at back of throat, can obstruct respiration
+- Lingual: root of tongue
+Thymus: behind sternum, two lobes, decreases in adolescence, adaptive immune system, T cells
+- positive (functional) and negative (dont attack body proteins) selection of T cells, apoptosis on failure
+
+#Complement system
+small proteins synthesized in liver, inactive circulating in blood
+on stimulation, protease cleaves protein to releases cytokines, initiates cascade
+opsonizes and kills pathogens
+stimulates phagocytes, inflammation, activates membrane attack complex
+classical pathway:
+- activation of C1 complex by IgM or IgG complexed with antigens
+- C1 complex: C1q + 2 C1r + 2 C1s (C1qr2s2)
+- C1 complex splits C4 and C2
+- C4b + C2b bind and cleave C3
+- C4b2b bind C3 and cleave C5
+alternative pathway:
+- C3 -> C3a + C3b
+- C3b binds microbe or is inactivated by factors H and I
+- C3b acts as opsonin, induces phagocytosis
+- bound C3b binds factor B, factor D cleaves Ba and leaves C3bBb
+- C3bBb binds factor P and cleaves C3
+- C3bBbC3bP cleaves C5 to C5a + C5b (initiates MAC)
+lectin pathway
+- opsonin MBL binds pathogen and splits C4 to C4a+C4b, C2 to C2a+C2b
+- C4b + C2b bind and cleave C3
+- C4b2b bind C3 and cleave C5
+membrane attack complex (MAC)
+- pores disrupting cell membrane
+- complements C5b + C6 + C7 + C8 with C9 ring
+- CD59 protein on cells inhibits complex
+
+#Inflammation: body response to harmful stimuli (pathogen, burn, insect bite, allergy)
+- clears necrotic cells, initiates tissue repair
+- increases blood flow
+- increases permeability of vessels: movement of plasma and leukocytes to tissue
+- signs: heat, pain, redness, swelling
+Acute: lasts few days, cytokines promote migration of macrophages and neutrophils
+Chronic: long lasting, macrophages and lymphocytes predominate
+Granuloma: cluster of macrophages, response to chronic inflammation
+
+Cytokine storm: uncontrolled release of cytokines, often caused by viruses
+
+#Leukocytes
+Phagocyte: ingest harmful particles
+Granulocyte: innate, specific granules in cytoplasm
+
+Macrophage: phagocyte, digest pathogens
+- Monocyte: bone marrow and blood
+- Kupffer cell: liver
+- Microglia: CNS
+- Langerhans cell: skin
+- Hofbauer cell: placenta
+- Osteoclast: bone
+Dendritic cell (DC): messenger, process antigen and present it to T cell
+- migrate to lymph nodes when activated
+- initiate adaptive immune response
+- T cell must match antigen to activate
+Plasmacytoid dendritic cell: produce large amount of interferons in response to viral infection
+
+Neutrophil: 50-60%, phagocyte+granulocyte
+- most abundant, short-lived, highly mobile
+- amplify inflammatory reaction
+- ingest pathogens coated in opsonins
+- release three types of antimicrobial granules
+- release weblike structures of DNA with serine proteases
+Eosinophil: granulocyte, parasite defense, cause allergy
+Basophil: granulocyte, least common, largest, parasite defense, cause allergy, lobated nucleus
+- contain histamine and heparin granules
+- bind IgE antibodies, release granules on contact with antigens
+Mast cell: granulocyte, cause allergy, round nucleus, similar to basophil
+- contain histamine and heparin granules
+- bind IgE antibodies, release granules on contact with antigens
+
+Lymphocyte: 20-40%
+- T cells: adaptive immune response
+- B cells: humoral immunity, produce antibodies
+- NK cells (natural killer)
+
+#NK cells: innate immunity
+fight virus infections and tumors
+recognize cell stress and absence of MHC class I
+release cytotoxic granules inducing apoptosis or cell lysis
+
+#T cells: mature in thymus, divide rapidly after activation by dendritic cell
+- recognize small antigens presented by APCs
+helper CD4+: release cytokines to aid other immune cells
+- activated by MHC class II
+- activate cytotoxic T cells, macrophages and B cells
+- deactivate immune response and undergo apoptosis when antigen is cleared
+- some change to memory cells to provide rapid response in future
+memory: long lasting, repeated antigen encounters
+regulatory CD4+: immunosuppressive, prevent autoimmune diseases
+cytotoxic CD8+: killer T cell, kill cancerous cells and cells infected by pathogens
+- activated by MHC class I
+- two step activation, first by dendritic cell and second by T helper cell
+
+#B cells: mature in bone marrow, when activated rapidly produce antibodies to antigen
+- recognize antigens directly, wider range of antigens than T cells
+- recognition is easier when antigens are coated by complement system
+- absorbed antigen is broken down to various small pieces that are presented to T cells
+- two step activation, first by antigen and second by T helper cell
+Somatic hypermutation (SHM): affects variable regions of immunoglobulin genes to produce better antibodies
+plasma cell:
+- generated early in infection, short-lived type, during infection
+- generated later in infection, long-lived type, in bone marrow
+memory: long lasting, repeated antigen encounter
+regulatory
+
+Perforin (PRF1), cytolytic protein in granules of cytotoxic lymphocytes
+
+#Proteins
+
+Melatonin: controls sleep-wake cycle, synthesized from serotonin
+Serotonin: neurotransmitter, derives from tryptophan
+- role in learning, memory, mood, aging
+- can trigger vomiting
+Niacin = Vitamin B3: synthesized from tryptophan via Kynurenine
+
+#Stress hormones
+Cortisol: increased in stress, increases respiration and blood sugar, suppresses immune system, reduces bone formation
+Norepinephrine/Noradrenaline: precursor is phenylalanine, increases alertness and heart rate / blood pressure
+Epinephrine/Adrenaline: precursor is phenylalanine, increases blood flow to muscles and blood sugar level
+
+Melanin: precursor is tyrosine, pigment, protection against UV radiation
+Dopamine (DA): precursor is phenylalanine, neurotransmitter, part of reward system, dysfunction causes Parkinson's disease
+- can trigger vomiting
+
+###Endocrine system
+operates via feedback loops
+##Hormones
+##Intestines
+Incretins: released after eating, enhance insulin secretion
+- Gastric inhibitory polypeptide (GIP): produced by K cells in small intestine
+- Glucagon-like peptide-1 (GLP1): produced by L cells in ileum and colon
+##Pancreas
+Insulin (INS), produced by beta cells in pancreatic islets, lowers glucose level
+Glucagon (GCG), produced by alpha cells in pancreatic islets, raises glucose level
+C-peptide: released in equal amount as insulin, assists in correct insulin folding
+##Gastrointestinal tract
+Ghrelin (GHRL): increases drive to eat, stimulates secretion of gastric acid
+Somatostatin (SST): peptide hormone, produced by delta cells, inhibits INS, GCG, TSH, GH, PRL
+##Hypothalamus
+links nervous and endocrine systems via hypophysis
+controls body temperature, hunger, thirst, fatigue, circadian rhythm
+Oxytocin (OXT)
+- CYIQNCPLG
+- role in childbirth, social bonding
+Vasopressin (AVP)
+- CYFQNCPRG
+- released in response to hypertonicity
+- increases amount of water reabsorbed into circulation in kidneys
+- constricts arterioles -> raises blood pressure
+- role in sexual motivation and pair bonding
+Releasing hormones - stimulate/inhibit hormone secretion in hypophysis
+Dopamine
+##Hypophysis / Pituitary gland
+controls growth, blood pressure, sex organs, temperature regulation, metabolism, pain relief
+releases oxytocin, vasopressin
+Somatotropin/Growth hormone (GHRH)
+Thyroid-stimulating hormone (TSH)
+Prolactin (PRL)
+Adrenocorticotropic hormone (ACTH) - produced in biological stress, stimulates production of melanin
+Gonadotropins - glycoprotein hormones
+- Follicle-stimulating hormone (FSH): stimulates maturation of germ cells
+- Luteinizing hormone (LH): triggers ovulations, stimulates production of androgens
+##Epiphysis / Pineal gland
+produces melatonin, stimulated by darkness and inhibited by light
+has profuse blood flow
+##Thyroid
+- butterfly shaped, two connected lobes
+Triiodothyronine (T3) + Thyroxine (T4), tyrosine-based, regulate metabolism, contain iodine
+Levothyroxine = manufactured form of Thyroxine
+Calcitonin (CALC): secreted by parafollicular cells (C cells), reduces blood calcium, inhibits osteoclasts
+#Parathyroid glands
+Parathyrin (PTH): increases blood calcium, stimulates osteoclasts to release calcium from bones
+#Adrenal glands - above kidneys
+Adrenaline
+Noradrenaline
+Cortisol - glucocorticoid
+#Kidneys
+Erythropoietin (EPO): stimulates red blood cell production
+
+#Huntington's chorea
+type: neurodegenerative disease
+symptoms: uncoordinated hyperkinetic movements, dementia
+cause: inherited, excessive CAG repeats in Huntingtin gene (HTT)
+mechanism: damage in basal ganglia, degeneration of indirect pathway
+
+#Tourette syndrome
+type: neurodevelopmental
+symptoms: movement and vocal tics
+Coprolalia: involuntary swearing
+
+#Fragile X syndrome
+symptoms: intellectual disability
+cause: inherited, excessive CGG repeats in FMR1 gene on X chromosome
+
+#Swyer syndrome
+type: XY hypogonadism
+symptoms: female phenotype, no progesterone, no eggs, 
+cause: mutation in SRY and other genes
+
+#Phenylketonuria
+type: metabolism disorder
+symptoms: intellectual disability, mental disorders
+mechanism: decreased metabolism of phenylalanine
+cause: recessive inherited, mutation in PAH gene
+
+#Adenosine deaminase deficiency
+type: metabolic disorder
+symptoms: immunodeficiency, underdeveloped thymus
+mechanism: accumulation of deoxyadenosine, buildup of dATP in cells
+cause: recessive inherited, mutation in ADA gene
+
+#Wilson's disease: copper buildup, liver damage
+symptoms: vomiting, edema, jaundice, tremors, psychosis
+cause: recessive inherited, mutation in WND gene
+Kayser–Fleischer ring: dark ring around cornea
+
+Rett syndrome: as new MECP2 gene mutation, only in females (lethal in males), language + coordination impairment
+Kabuki syndrome: as new mutation, distinctive facial features, skeletal abnormalities, heart defects, growth deficiency
+Achondroplasia: dominant inherited, dwarfism, short arms + legs
+
+=imprinting disorders
+Prader–Willi syndrome (PWS): defective paternal chromosome 15
+- symptoms: constant hunger, obesity, learning disability, infertility
+Angelman syndrome (AS): defective maternal chromosome 15
+- symptoms: unusually happy, intellectual disability, speech impairment, movement issues, hyperactivity, small head, wide mouth
+Beckwith–Wiedemann syndrome (BWS): defective maternal, overgrowth, large tongue
+Silver–Russell syndrome (SRS): defective paternal, primordial dwarfism
+
+Li–Fraumeni syndrome: cancer predisposition
+- cause: dominant inherited, TP53 gene mutation
+Cowden syndrome: cancer predisposition, hamartomas
+- cause: dominant inherited, PTEN gene mutation
+Von Hippel–Lindau disease (VHL): benign angiogenic tumors
+Peutz–Jeghers syndrome (PJS): benign hamartomatous polyps in gastrointestinal tract, hyperpigmented macules on lips and in mouth
+- cause: dominant inherited, STK11 gene mutation
+Bloom syndrome: cancer predisposition, small stature
+- cause: recessive inherited, BLM gene mutation
+Xeroderma pigmentosum (XP): decreased ability to repair DNA damage, high risk of skin cancer
+- symptoms: sunburn after few minutes, freckling
+- cause: recessive inherited
+Fanconi anemia (FA): DNA repair genes, cancer predisposition
+- symptoms: aplastic anemia, birth defects
+- cause: recessive inherited
+Progeria: faster aging, short lifespan (10-20y), very rare
+- cause: dominant inherited, LMNA gene
+Werner syndrome (WS): adult progeria
+- cause: recessive inherited, WRN gene
+Sickle cell anaemia: abnormal erythrocyte shape, carriers protected against malaria
+- cause: recessive inherited, HBB gene
+Adermatoglyphia: dominant, missing fingerprints
+Rubinstein–Taybi syndrome (RTS): broad thumbs, intellectual disability, short stature
+- cause: dominant inherited, CREBBP gene mutation
+DiGeorge syndrome: congenital heart problems, cleft palate
+- cause: microdeletion/microduplication on chromosome 22
+
+#Aneuploidy: abnormal number of chromosomes, usually results in miscarriage
+Down syndrome: common, trisomy of chromosome 21, moderate intellectual disability
+- symptoms: flat nose and face, slanted eyes, short neck, single palmar crease, short fingers, separated first and second toe
+Edwards syndrome: trisomy of chromosome 18, usually die within first year
+- symptoms: small head, small jaw
+Patau syndrome: trisomy of chromosome 13, usually die within first year
+- symptoms: small head, cleft palate, eye defects, polydactyly
+
+##Amino acids
+R-CH-NH2-COOH
+
+#non-essential
+Asparagine [-CH2-C=O-NH2]:
+Glutamine [-CH2-CH2-C=O-NH2]:
+Serine [-CH2-OH]:
+Glycine [-H]: can be synthetized from Serine or Threonine
+Alanine [-CH3]:
+Proline [COOH-<C4N>]:
+Tyrosine [-CH2-{C6}-OH]: can be synthetized from Phenylalanine
+Cysteine [-CH2-SH]: can be synthetized from Methionine
+Arginine [-CH2-CH2-CH2-NH-C-NH2-NH2]: can be synthetized from Glutamine
+Glutamic acid / Glutamate (Glu/E): excitatory neurotransmitter, neuroplasticity, protein synthesis, NMDA + AMPA receptors
+Citrulline: [-CH2-CH2-CH2-NH-C=O-NH2]: intermediate in urea cycle, byproduct of NO production
+
+#essential
+Tryptophan [-CH2-{C4N}|{C6}]:
+Phenylalanine [-CH2-{C6}]:
+Methionine [-CH2-CH2-S-CH3]:
+Threonine [-CH-OH-CH3]:
+Valine [-CH-CH3-CH3]:
+Leucine [-CH2-CH-CH3-CH3]:
+Isoleucine [-CH-CH3-CH2-CH3]:
+Histidine [-CH2-{CCNCN}]:
+Lysine [-CH2-CH2-CH2-CH2-NH3]:
+
+#synthetic
+N-methyl-D-aspartic acid (NMDA): NMDA receptor agonist
+
+#Ascorbic acid / Vitamin C
+{C4O}(=O)(-OH)(-OH)-CH(OH)-CH2OH
+
+#Steroids
+Gonane: C6|C6\C6/C5
+Sterol: OH-<C6>|<C6>\<C6>/<C5>
+Cholesterol: integrity of cell membrane
+- primarily produced in liver
+- in brain produced in astrocytes, myelin component
+- precursor of bile acid (liver), steroid hormones (adrenal glands + gonads), vitamin D (epidermis)
+Testosterone: male sex hormone
+Vitamin D: secosteroid (broken ring)
+
+#Human DNA
+~10% of genome is remnants of viral DNA
+
+Histone code: hypothesis, transcription of genes is regulated by histone modification
+
+Genome: full genetic information of organism, split into chromosomes
+Chromosome: single DNA molecule
+Telomere: end of linear chromosome, repetitive TTAGGG sequence ending with G sequence
+Nucleosome: DNA segment wound around 8 histones, ~146 base pairs
+Nucleic acid: carries genetic information
+- DNA (Deoxyribonucleic acid): two polynucleotide chains in double helix, more stable, longer
+- RNA (Ribonucleic acid): single polynucleotide chain, less stable, shorter
+- mRNA (Messenger RNA): transcription
+- tRNA (Transfer RNA): translation
+- ncRNA (Non-coding RNA):
+- rRNA (Ribosomal RNA): non-coding, ribozyme (catalyze peptide bond)
+- snRNA (Small nuclear RNA): non-coding, splicing
+- snoRNA (Small nucleolar RNA): non-coding, from gene introns, rRNA modification
+- scaRNA (Small Cajal body RNA): non-coding, snRNA modification
+- piRNA (Piwi-interacting RNA): non-coding, transposon silencing
+- miRNA (Micro RNA): non-coding, ~20 nucleotides, mRNA silencing, post-transcriptional gene expression regulation
+- siRNA (Small Interfering RNA): non-coding, ~20 nucleotides, mRNA silencing, double-stranded
+- lncRNA (Long non-coding RNA): imprinting, gene silencing (guide promoter methylation), bind miRNA (deactivate)
+- XIST (X-inactive specific transcript): non-coding, inactivate one X chromosome in females
+Nucleotide: monomer of nucleic acid, nitrogenous base + pentose + phosphate
+Nitrogenous bases:
+- Cytosine (C): pairs with G, pyrimidine
+- Guanine (G): pairs with C, purine
+- Adenine (A): pairs with T, purine
+- Thymine (T): only in DNA, pairs with A, pyrimidine
+- Uracil (U): only in RNA, T equivalent
+- Amidoadenine (Z): in some bacteria, A equivalent
+- Inosine (I): converted from Adenine, pairs with A/C/U, common in tRNA
+Watson–Crick base pair: G with C, A with T/U
+Wobble base pair: pairing in RNA not following Watson–Crick base pairs
+
+=RNA interference (RNAi): sequence-specific suppression of gene expression by RNA
+RNA-Induced Silencing Complex (RISC): post-transcription silencing
+- Argonaute proteins: bind small ncRNA, inhibit translation by targeting complementary mRNA
+PIWI proteins: RNA-binding, in germline cells, use piRNA to silence transposons, trigger repressive histone methylation
+
+=snoRNA
+C/D box snoRNA: rRNA methylation, targets ribose
+H/ACA box snoRNA: rRNA pseudouridylation, targets uridine
+
+=miRNA
+often hypermethylated in cancers
+pri-miRNA: long primary transcript, often regulated by DNA methylation (promoter in CpG island)
+Drosha: ribonuclease III, cleave pri-miRNA to pre-miRNA
+pre-miRNA: ~100 nucleotides
+XPO5: exports pre-miRNA from nucleus
+Dicer: in cytoplasm, cleaves pre-miRNA to miRNA, activates RISC
+
+=siRNA
+exogenous source (viral infection), cleaved by Dicer, forms RISC
+highly specific, match perfectly complementary sequence
+
+#DNA repairs
+DNA adduct: DNA segment bound to carcinogens, can cause carcinogenesis
+Ligation: joining of two DNA fragments
+Non-homologous end joining (NHEJ): broken ends directly ligated
+Homology directed repair (HDR): uses homologous DNA piece
+Microhomology-mediated end joining (MMEJ): 
+Homologous recombination (HR): repairs DNA breaks on both strands using similar DNA as template, used in horizontal gene transfer
+- in mitosis uses sister chromatid, in meiosis uses homologous chromosome (crossover)
+Base excision repair (BER): removes small lesions
+Nucleotide excision repair (NER): removes DNA damage induced by UV light, XP* proteins
+DNA mismatch repair (MMR): repairs errors during DNA replication, newly synthesized DNA strand identified by nicks
+
+D-loop / Displacement loop: double-stranded DNA separated by third DNA strand
+Nick: discontinuity in double-stranded DNA, missing phosphodiester bond between adjacent nucleotides
+Primer: short single-stranded DNA (100-10k bases)
+Polymerase chain reaction (PCR): produces high amount of DNA copies
+- DNA strands are separated at high temperature (denaturation)
+- DNA polymerase assembles new strand from free nucleotides at lower temperature
+- steps repeated in 10s of cycles
+Reverse transcription PCR: RNA converted to DNA by reverse transcription and multiplied by PCR
+Quantitative PCR: monitors DNA quantities after each cycle by fluorescent dyes
+
+CRISPR: short repeated palindromic sequences interspaced with spacers, provide antiviral immunity in bacteria
+- Spacer: bacteriophage DNA fragment, genetic memory
+- Cas9: enzyme, cuts spacer-matching sequence from DNA
+- Guide RNA (gRNA): guides Cas9, ~20 nucleotides
+
+Photocarcinogen: causes cancer when exposure is followed by illumination
+- UVA: creates reactive oxygen species (ROS) causing strand breaks
+- UVB: fuses pyrimidine bases forming cyclobutane pyrimidine dimers (CPDs) distorting helix

@@ -1,0 +1,714 @@
+#Properties
+Intrinsic: exists within subject (mass)
+Extrinsic: depends on external factor (weight)
+Intensive: magnitude independent of system size (temperature, velocity)
+Extensive: magnitude additive for subsystems (volume, mass)
+
+#Atoms
+Element: defined by number of protons
+Isotope: atomic variant (number of neutrons)
+- odd number of both protons and neutrons is usually unstable (exceptions: H2, Li6, B10, N14)
+Isobar: atoms of different element with same mass number
+- Mattauch isobar rule: one of two isotopes with same mass number in adjacent elements is radioactive
+Ion: electrically charged atom (number of electrons)
+Cation: ion with more protons than electrons
+Anion: ion with more electrons than protons
+Isoelectronic: same number of electron but different element
+
+Semi-empirical mass formula: nucleus mass based on number of protons and neutrons, liquid drop model
+- Volume term: energy increased with mass number, strong nuclear force
+- Surface term: energy decreased with surface volume, volume term correction
+- Coulomb term: energy decreased with atomic number, electrostatic repulsion
+- Asymmetry term: energy decreased with uneven proton/neutron ratio, Pauli exclusion principle
+- Pairing term: energy decreased with odd proton or neutron count, spin coupling
+
+#Particles
+Spin: amount of angular momentum
+Atomic number (Z): number of protons
+Mass number (A): number of protons and neutrons
+=Fermions: odd half-integer spin, quarks and leptons
+Quarks: up/down, top/bottom, strange/charm
+Leptons: not affected by strong force
+- Electron: negative charge, orbit nucleus
+- Muon: decay into electron + electron antineutrino + muon neutrino
+- Tau: decay into (pions | electron + electron antineutrino | muon + muon antineutrino) + tau neutrino
+- Neutrinos: neutral leptons
+=Bosons: integer spin, force carriers
+Photon: quantum of electromagnetic field, massless, chargeless
+
+#Composite particles
+=Hadrons: made of quarks
+Baryons: made of odd number of quarks (usually 3)
+- Proton: positive charge, in nucleus, 1836 times mass of electron
+- Neutron: neutral, in nucleus
+- Delta baryons: made of up and down quarks, decay into nucleon + pion
+Mesons: made of even number of quarks (usually quark and anti-quark)
+- Pion: made of up and down quarks, decay into photons or muon + muon neutrino
+
+#Radiation
+Alpha: helium nucleus
+Beta: high speed electron or positron
+- caused by weak interaction
+- emitted by atomic nucleus
+- atom obtains more stable ratio of protons and neutrons
+- change of atomic number
+- continuous spectrum
+Beta minus decay: neutron -> proton + electron + antineutrino
+Beta plus decay: proton -> neutron + positron + neutrino
+Gamma: high energy ray
+Bremsstrahlung: produced by electron deceleration, continuous spectrum
+
+#Electron capture
+radioactive decay caused by weak interaction
+electron from inner orbital is captured by nucleus
+proton and electron fuse into neutron and emit electron neutrino
+emitted neutrino has characteristic energy
+missing electron is afterwards replaced by outer electron
+- either one or more characteristic X-rays are emitted or Auger effect occurs
+Auger effect: electron is ejected from shell, atom becomes positive ion
+
+#Basic
+Orthogonal: perpendicular, mutually independent
+Isotropic: independent of direction
+Homogeneous: independent of location
+
+#Mechanics: motion, forces, energy
+Energetics: energy
+Kinematics: motion
+Statics: forces
+Dynamics: motion and forces
+Motion: action of change in location
+Trajectory: path of motion
+Projectile: object with horizontal velocity and accelerated by gravity only
+Orbit: curved trajectory around central mass
+Satellite: projectile whose trajectory is orbit
+Force: cause of change in motion or energy
+Work: action of change in energy
+
+#Energy
+hydrogen bond: 10 µfJ
+1 eV: 150 µfJ
+visible photon: 500 µfJ
+electron mass-energy: 80 fJ
+proton mass-energy: 150 pJ
+1 Erg: 100 nJ
+1g at 10m/s: 50 mJ
+1g ice melt: 300 J
+1g water evaporate: 2 kJ
+1 Calorie: 4 kJ
+1g at 10km/s: 50 kJ
+1g TNT: 4 kJ
+1g oil: 40 kJ
+daily energy man: 10 MJ
+lightning bolt: 1 GJ
+1g nuclear fission: 80 GJ
+1g matter+antimatter: 100 TJ
+Sun to Earth 1s: 100 PJ
+annual energy consumption: 500 kPJ
+Sun to Earth 1y: 5 GPJ
+Sun output 1s: 300 GPJ
+Sun output 1y: 10 kPPJ
+Earth mass-energy: 500 GPPJ
+Foe (supernova): 1 PPPJ
+Sun mass-energy: 100 PPPJ
+Milky way mass-energy: 100 kEEEJ
+
+=object sliding along curve without friction
+Tautochrone curve: same time to reach end regardless of starting point, cycloid
+Brachistochrone curve: shortest time between start and end points, cycloid
+
+#Newton's laws of motion
+1: object remains at rest or in motion at constant speed, unless acted upon by force
+2: change of momentum is equal to force acting upon object
+3: to every action there is equal reaction, forces are opposite in direction and acting on different objects 
+
+#Kinematics
+Displacement (s): vector of interval between locations (shortest path)
+Distance: scalar of interval between locations (actual path)
+Chirality: asymmetry of reflection
+Speed: scalar of change of distance in time
+Velocity (v): vector of change of displacement in time (v = s/t)
+Mach number: ratio of velocity to speed of sound
+Acceleration (a): change of velocity in time (a = v/t)
+- change of speed or direction
+Jerk (j): change of acceleration in time (j = a/t)
+Instantaneous velocity: first derivative of position in time
+Instantaneous acceleration: second derivative of position in time
+Free fall: acceleration by gravity
+
+Momentum (p): measure of motion, p = m*v
+Impulse (J): change in momentum
+
+Delta-v: necessary acceleration (change in speed), used for spacecrafts, ~10 km/s for earth orbit
+Escape velocity: minimal velocity to escape from gravitation pull, v = √( 2GM/r )
+
+#Equations of motion (constant acceleration)
+First: v = v0 + a*t
+Second: s = v0*t + (a*t^2)/2 = (v0+v)*t/2
+Third: v^2 = v0^2 + 2*a*s
+
+#Equations of motion (constant jerk)
+First: v = v0 + a*t + (j*t^2)/2
+Second: s = v0*t + (a*t^2)/2 + (j*t^3)/6
+
+#Acceleration
+Gravitational on earth (g): 9.8 m/s^2
+Gravitational on sun: 270 m/s^2
+
+#Motion
+oscillatory: repetitive between locations
+random: chaotic
+rotational: spin around axis
+translational: change in location
+
+#Oscillation: one cycle in motion
+Amplitude: maximum distance from center
+Frequency: number of cycles per second
+Period: time of one oscillation
+Wavelength (λ): displacement of one oscillation
+Bandwidth: range of frequencies
+
+Harmonic oscillator: object displaced from equilibrium experiences restoring force proportional to displacement (F = -kx)
+- Simple harmonic oscillator: sinusoidal oscillations with constant amplitude and frequency
+- Damped oscillator: frictional force proportional to velocity (F = -cv)
+Wave equation: linear partial differential, describes wave in spacetime
+
+Diffraction: bending of wave due to obstacle
+- X-ray diffraction: measurements under different angles determine crystal structure
+Interference: combination of two waves
+- constructive: greater amplitude
+- destructive: lower amplitude
+Superposition principle: in linear system result of multiple stimuli is sum of individual stimuli (waves)
+Huygens–Fresnel principle: every wavefront point can be considered source of secondary spherical wavelets
+Wavefront: points in wave with same phase
+Bragg's law: interference of waves interacting with atoms in crystal depends on angle
+
+#Speed
+Raindrop: ~10 m/s
+Nerve impulse: ~50 m/s
+Sound in air: ~300 m/s (depends on altitude, temperature)
+Sound in water: ~1500 m/s
+Light in vacuum: 300 Mm/s
+Light in water: 225 Mm/s
+Light in diamond: 125 Mm/s
+Escape velocity: 11 km/s
+Earth around sun: 30 km/s
+Sun around galaxy: 230 km/s
+Milky Way: 600 km/s
+
+#Distance
+Angstrom (A): 100 pm
+Astronomical unit (AU): Sun to Earth = 150 Gm
+Light year (ly): distance light travels in year = 9.5 Pm
+Parsec (pc): distance at which 1AU takes angle of one second = 30 Pm
+Earth radius: 6.4 Mm
+Earth circumference: 40 Mm
+Jupiter radius: 70 Mm
+Earth to Moon: 360-400 Mm
+Sun radius: 700 Mm
+Betelgeuse radius: 600 Gm
+Sun to Jupiter: 740 Gm
+Sun to Sirius: 8.6 ly
+Sun to Betelgeuse: 650 ly
+Andromeda Galaxy: 2.5 Mly
+
+#Dynamics
+Force: acceleration on mass (F = m*a), must come from outside (N = kg*m / s^2) 
+
+#Forces
+Weight: force of gravity
+Normal: between solids in contact, perpendicular
+Friction: between solids in contact, resists sliding
+Tension: object pulled from opposite ends
+Compression: object pushed from opposite sides
+Shear force: parallel forces applied in opposite directions (scissors)
+Elasticity: object returning to original shape
+Buoyancy: upward force by fluid on submerged object
+- Archimedes' principle: F = (fluid density) * g * (volume of displaced fluid)
+Drag: resists motion through fluid
+Lift: fluid flowing around object
+Thrust: expelled fluid
+Electric: between charged particles
+Magnetic: between charged particles in motion
+Gravity: caused by mass
+
+#Fictitious forces
+Centrifugal: in rotating system, pulling from center of rotation
+Coriolis: moving objects in rotating system, deflecting
+G Force: in accelerating system, gravitating
+
+#Center of mass
+point at which applied force causes linear acceleration, without angular
+point at which entire mass can be assumed to be concentrated
+may be located outside of object's body (e.g. horseshoe)
+
+#Energy: ability to do work
+Pressure: force per area (P = F/A), Pa = N/m^2
+Work: force per displacement (W = F*s)
+Kinetic energy: energy caused by movement, 1/2 * m * v^2
+Potential energy: energy caused by position, m * a * s
+Thermal energy: energy caused by heat
+Joule (J): unit of energy [kg * m^2 / s^2]
+Calorie (cal): unit of energy, 4.18J
+
+#Pressure
+- max 10m column of water at 1atm
+Atmospheric pressure: ~101kPa = 1atm
+torr: mm of Hg, 1atm = 760mm
+
+Diffusion: gradual mixing of particles due to motion, depends on particle speed
+- fast in gases, slow in solids
+- Vacancy diffusion: in crystals, atoms jump into vacant lattice sites, slow
+- Interstitial diffusion: in crystals, small atoms move between lattice, fast
+- Diffusion flux (J): amount of substance moved through area in time, J = M / (A*t)
+- Diffusion coefficient (D): specific for substance combination, increases with temperature
+- Concentration profile: concentration versus depth
+- Concentration gradient: concentration profile slope at given depth
+- Steady-state diffusion: concentration profile fixed over time, constant diffusion flux
+- Fick's first law: diffusion flux is proportional to concentration gradient, J = D*C
+- Fick's second law: diffusion depth is proportional to square root of time, x = √(Dt)
+
+#Gases
+- at constant temperature all gas particles have same average kinetic energy
+- at constant temperature gas particles speed depends on their weight (lighter=faster)
+Boyle's law: at constant temperature volume of gas is inversely proportional to pressure
+Charles's law: at constant pressure volume of gas is proportional to temperature
+Avogadro's law: at constant pressure and temperature volume of gas is proportional to mass
+Dalton's law: pressure of gas mixture equals to sum of gas pressures
+Boltzmann distribution: probability of gas particles kinetic energy 
+Effusion: escape of gas particles through microscopic holes, depends on particle speed
+Graham's law: effusion rate is inversely proportional to square root of particle mass
+Mean free path: average distance travelled by particle between collisions, depends on density
+Ideal gas: ignores gas molecule volume and intermolecular interactions
+- at high pressure gas molecule volume increase volume
+- at low temperature intermolecular interactions decrease pressure
+Ideal gas law: p*V = n*T*R where R is gas-specific constant
+Van der Waals equation: considers also gas molecule volume and intermolecular interactions
+
+#Liquids
+- adjust to shape of container
+- slower diffusion than in gases
+- fixed volume, small thermal expansion
+Mpemba effect: hot liquid can freeze faster than cold (due to evaporation etc)
+
+#forces between particles
+Adhesion: forces between different particles
+Cohesion: forces between same particles
+Surface tension: energy required to increase surface area, depends on intermolecular forces
+- liquid shrinking into minimum surface area
+- Meniscus: surface curve caused by tension
+Capillary action: adhesive forces between liquid and container are smaller/greater than cohesive forces in liquid
+- liquid flowing in narrow space (against gravity)
+Viscosity: resistance to flow, depends on intermolecular forces
+Volatility: speed of vaporization
+
+#Fluid dynamics
+tea leaf paradox
+- stirring causes centrifugal force
+- near bottom water is slowed down by friction
+- secondary flow goes down on edges and up in center
+
+#Solids
+- crystalline or amorphous
+- some are amorphous only when cooled down fast
+- Crystal: repetitive ordered pattern, atoms in lattice
+- Polycrystal: microscopic crystals fused together
+- Crystallite/Grain: microscopic crystal
+Crystal structure: arrangement of atoms in crystal
+- Unit cell: smallest repeating unit of lattice
+- Coordination number: number of neighbours of central atom
+- Atomic packing factor: fraction of volume occupied by atoms
+- Polymorphism: compound existing in multiple crystal structures
+- Bravais lattice: discrete points describing atom arrangement, 14 unique
+- Miller index: integer triplet defining plane within lattice, eg (010)
+
+#Crystals
+Slip: large displacement
+- occur on close-packed planes in close-packed direction (linear+planar density)
+Critical resolved shear stress (CRSS): stress required to initiate slip
+
+=Crystallographic defect: lattice irregularity, atomic-level imperfection, impact material properties
+Perfect crystal: no point / line / planar defects
+Point defect: not extended in any dimension
+- Vacancy defect: missing atom, inevitable (entropy)
+- Interstitial defect: extra atom in normally empty space
+Line defect: extended in one dimension
+- Dislocation line: defect boundary
+- Burgers vector: represents direction and magnitude of distortion
+- Edge dislocation: termination of plane of atoms in middle, dislocation line perpendicular to Burgers vector
+- Screw dislocation: distortion causing lattice shift, dislocation line parallel to Burgers vector
+- Mixed dislocation: combination of edge and screw dislocation
+Planar defect: extended in two dimensions, decrease conductivity, disrupt dislocation motion (increase strength)
+- Grain boundary: defects between grains
+- Phase boundary: between different phases in material
+- Twin boundary: grain boundary with mirror symmetry
+Surface defect: contribute to adsorption
+- Terrace: flat surface, least reactive
+- Ledge: horizontal edge of layer
+- Step: vertical edge between layers
+- Kink: corner of step, highly reactive
+- Vacancy: atom missing from terrace, highly reactive
+- Adatom: extra atom on terrace, highly reactive
+Bulk defect: pores, cracks
+- Atomic vibration: high frequency oscillation (thermal energy)
+
+=Solid solution: homogenous mixture of two solid state compounds
+Hume-Rothery rules: conditions of forming solid solution
+- substitutional: small atomic radius difference (<15%), similar crystal structure, similar electronegativity
+- interstitial: smaller solute atoms (<60% of solvent), similar electronegativity
+Substitutional solid solution: solute atoms replace solvent atoms, high maximal concentration (e.g. Co + Ni)
+Interstitial solid solution: solute atoms fill empty space in solvent, low maximal concentration (e.g. C in Fe)
+
+Atomic percentage: number of component moles relative to total
+Weight percentage: weight of component relative to total
+
+#Solid types
+Ionic: ionic bond between atoms
+Molecular: inter-molecular forces
+Metallic: continuous metallic bonds, lustrous, good conductors
+Network: continuous covalent bond, e.g. graphite / diamond / quartz
+
+#Crystal systems: crystal structure classification
+Cubic/Isometric: 2 right angles, 3 same sides (common in binary ionic compounds)
+Tetragonal: 2 right angles, 2 same sides
+Orthorhombic: 2 right angles, all sides different
+Monoclinic: 1 right angle, all sides different
+Triclinic: no right angles, all sides different
+Hexagonal: 6 sided, 120 degrees angle
+Rhombohedral: no right angles, 3 same sides
+
+#Single component crystals (common in metals)
+Hexagonal close-packed: coordination 12, 74% space occupied, A-B layers
+Face-centered cubic: coordination 12, 74% space occupied, 8 corners + 6 face centers, A-B-C layers
+Body-centered cubic: coordination 8, 68% space occupied, 8 corners + 1 cube center
+
+#Van der Waals force
+London dispersion force: short-lived
+- dipoles, even between nonpolar molecules
+- caused by temporary fluctuations in electron distribution
+- stronger in bigger molecules
+- depends on shape of molecule (surface area)
+- causes higher boiling point
+Casimir effect
+- physical force caused by quantum fluctuations
+- e.g. between plates nanometers apart in vacuum
+
+#Hydrogen bond
+strong intermolecular force in polar molecule
+between H and C/O/F
+causes higher boiling point
+e.g. in H2O and proteins
+causes ice to be less dense than water, ice has four bonds per molecule which increase space between molecules
+
+#Laws of thermodynamics
+First: Total energy of isolated system is constant (conservation of energy)
+Second: Heat moves from hotter object to colder object (increase of entropy)
+Third: Entropy is lowest when temperature is absolute zero
+Hess's law: heat change in reaction is independent of sequence of steps in reaction
+
+#Heat capacity [J/K]
+amount of energy needed to change temperature
+specific = 1g of substance by 1K
+molar = 1mol of substance by 1K
+volumetric =  1m^3 of substance by 1K
+high capacity: hydrogen, helium, ammonia, water, lithium
+low capacity: lead, mercury, gold, platinum, tungsten
+
+#Gravity
+mutual attraction between all things
+F = G * m1 * m2 / r^2
+
+#Mass
+Dalton: atomic mass unit, 1/12 of C12
+
+#Mass
+Betelgeuse: 30 PEg
+Sun: 2 PEg
+Jupiter: 2 TEg
+Earth: 6 GEg
+Moon: 70 MEg
+Ceres: 900 kEg
+Halley's comet: 200 Pg
+Great Pyramid: 6 Tg
+VLCC tanker: 300 Gg
+Boeing 747: 400 Mg
+truck: 40 Mg
+elephant: ~4 Mg
+human: ~80 kg
+mouse: ~20 g
+bee: ~100 mg
+rice seed: ~20 mg
+sesame seed: ~2 mg
+human cell: ~1 ng
+human DNA: ~6 pg
+hemoglobin: 250 png
+glucose: 300 ppg
+H2O: 30 ppg
+proton: 1675 pfg
+electron: 0.91 pfg
+
+#Electromagnetic spectrum: range of wavelengths
+Ionizing: sufficient energy to detach electron from atom (Gamma rays, X rays, Extreme ultraviolet)
+Gamma rays: under 10 pm, radioactive decay
+X rays: 10 pm - 10 nm, radiology
+Extreme ultraviolet: 10-100 nm, lithography, solar corona
+Ultraviolet: 100-400 nm, fluorescence, disinfection, sunburn, vitamin D
+Visible: 380-750 nm, colors, rainbow (violet/blue/cyan/green/yellow/orange/red)
+Infrared: 700 nm - 1 mm, heat, night vision
+Far infrared: 1 mm - 15 mm
+Microwaves: 10 mm - 1 m, microwave oven, wireless network
+Radio waves: over 10mm, radar, broadcasting
+
+#Spectral line: narrow frequency of light affected by photon emission/absorption in chemical substance
+photon energy is equivalent to energy difference of electron energy levels
+atom-specific - can be used to identify substances (fingerprint)
+depend on temperature (energy levels) and density of substance (intensity)
+absorption line - when photons pass through cooler substance
+emission line - when photons pass through hotter substance
+Lyman series - hydrogen lines to n=1, ultraviolet emission
+Balmer series - hydrogen lines to n=2, visible emission
+Paschen series - hydrogen lines to n=3, infrared emission
+Ritz combination principle - describes relationship of spectral lines
+
+#Photoelectric effect
+emission of electrons by electromagnetic radiation
+photons need to have sufficient frequency (=energy)
+excess energy becomes electron's kinetic energy
+
+#Piezoelectricity: reversible
+electric charge accumulation in response to mechanical stress
+crystalline materials without centrosymmetry
+#Pyroelectricity
+electric charge generation in response to temperature change
+all materials are also piezoelectric (but not vice versa)
+#Ferroelectricity
+all materials are also pyroelectric (but not vice versa)
+#Ferromagnetism
+
+#Stimulated emission
+- photon of specific frequency interacts with excited electron, dropping it to lower energy level
+- released energy creates photon with identical direction, frequency and polarization
+Population inversion: rate of stimulated emission exceeds absorption, enables optical amplification
+
+#Spontaneous emission
+transition from excited to lower energy level, emits energy as photon
+=Incandescence: visible glow upon heating
+=Luminescence: not caused by heat
+Radioluminescence: absorbed from ionizing radiation
+Thermoluminescence: absorbed from radiation, released when heated (minerals)
+Photoluminescence: absorbed from radiation
+- Fluorescence: released immediately
+- Phosphorescence: released gradually
+Electroluminescence: absorbed from electric current
+Piezoluminescence: absorbed from pressure
+Triboluminescence: absorbed from mechanical stress
+
+#Pair production
+high energy photon near nucleus producing particle-antiparticle pair
+
+#Wave-particle duality
+matter wave: λ = h / (m*v)
+
+Planck relation: photon energy is proportional to frequency (E = h*f = h*c / λ)
+Planck constant: 663 aaJ/Hz
+Mass-energy equivalence: E = m * c^2
+
+Galilean transformation: Newtonian physics, between coordinates differing by constant relative motion
+- x2 = x1 - v*t; t2 = t1
+Lorentz transformation: between coordinates differing by constant relative motion
+- Lorentz factor (γ): 1 / √(1 - v^2/c^2)
+- x2 = γ * (x - v*t); t2 = γ * (t1 - v*x1/c^2)
+
+#Special relativity
+time dilation: time slows down with greater velocity
+relativistic mass: mass increases with greater velocity
+Lorentz contraction: length decreases with greater velocity, only in direction of movement
+relativity of simultaneity: two spatially separated events do not occur at same time for every observer
+inertial frame of reference: not undergoing acceleration, objects in same constant linear motion
+
+#General relativity
+gravity is curvature of spacetime
+gravitational lens: path of light follows curvature of spacetime
+gravitational time dilation: light moves slower when gravity increases
+gravitational waves: propagate at speed of light
+
+#Electron
+- has specific allowed energy states in atom
+- lower energy states are more stable 
+- can change state by absorbing/emitting radiant energy
+- has both particle and wave properties
+Ground state: lowest energy
+Excited state: higher energy
+
+#Antimatter
+particles with reversed charge, parity and time
+antiparticles and particles have same mass
+collision of antiparticle and particle causes annihilation producing gamma rays and neutrinos
+present in cosmic rays, produced in high energy collisions
+
+#Electrical conductivity
+- slightly decreases with temperature in conductors
+- greatly increases with temperature in semiconductors
+
+#Band theory
+- overlap of high number of orbitals in solids creates continuous range of energy levels
+Band: energy range with valid electron states
+Band gap: energy range between bands, without valid electron states
+Valence band: highest range of energy levels with electrons
+Conduction band: lowest range of energy levels without electrons
+Conductors: valence and conduction band overlap
+Semiconductors: gap between valence and conduction band is small
+- n-type: doping with electron donor, new band under conduction band 
+- p-type: doping with electron acceptor, new band over valence band
+Insulators: gap between valence and conduction band is big
+
+#Superconductivity
+properties in materials where electrical resistance vanishes
+resistance drops to zero at critical temperature
+Meissner effect: expulsion of magnetic field below critical temperature
+- exterior magnetic field around superconductor is increased
+- breaks when strength of magnetic field rises above critical value
+Type I: aluminium, mercury, lead
+Type II: niobium, YBCO (YBaCuO), BSCCO (BiSrCaCuO)
+
+#Semiconductors
+- very pure material needed
+elements: Si, Ge
+n-type doping: P, As, Sb
+p-type doping: B, Al, Ga
+compounds: GaAs, GaN, SiC
+
+Feynman diagram: graphical representation of particles interaction in time, antiparticles represented as moving back in time
+Virtual particles: describe interactions between ordinary particles, spontaneously emerge from vacuum at short spacetime intervals
+Lamb shift: anomalous difference in orbital energy of hydrogen electrons, caused by quantum fluctuation
+Quantum fluctuation: random changes in amount of energy in space
+- virtual particles created in particle-antiparticle pairs
+Quantum tunnelling: object passing barrier due to wave nature of matter
+- probability decreases with object's mass and barrier size
+Double-slit experiment: behavior of both particles and waves
+- wave split in two separate and later combined, create interference pattern, probabilistic results
+Quantum vacuum state: state with lowest possible energy
+- Zero-point energy: lowest possible energy of system
+
+#Quantum dot
+few nanometer sized semiconductor particle
+artificial atoms, properties between semiconductors and atoms
+optical and electronic properties change with size and shape
+electron excited when illuminated by UV light and releases energy as light
+
+#Electromagnetism
+Gauss's law: electric field points from positive charge to negative charge, outflow is proportional to charge
+Gauss's law for magnetism: magnetic field forms loops, outflow is zero
+
+Diamagnetism: weak repellence from magnetic field
+Paramagnetism: magnetic moments aligned in same direction, weak attraction, only in magnetic field
+Ferromagnetism: magnetic moments aligned in same direction, strong attraction, permanent
+- Curie temperature: material becomes paramagnetic above it
+Antiferromagnetism: magnetic moments aligned in opposite directions, same magnitude
+- Néel temperature: material becomes paramagnetic above it
+Ferrimagnetism: magnetic moments aligned in opposite directions, different magnitude
+
+Doppler effect: change of wave frequency in movement
+- increased frequency when moving towards
+- decreased frequency when moving away
+
+Thermoelectric effect: conversion between temperature difference and voltage
+- Thermocouple: two electrical conductors with different thermal conductivity
+- Seebeck effect: electric current between thermocouple proportional to temperature difference
+- Peltier effect: heat transfer between thermocouple proportional to electric current
+- Thomson effect: heat transfer by electric current within single material
+
+Aristotle's wheel paradox: all points of wheel travel same distance during wheel revolution
+- points travel same distance only horizontally but not vertically
+- points follow cycloid path, center travels 2πR (circumference) and all other points more
+
+Block-stacking problem (Leaning tower of Lire): overhang of blocks over edge
+- maximum is sum(1/2i) for i stacked blocks, diverges to infinity
+
+Birthday paradox: probability of same birthday between people, 50% for 23, 99.9% for 70
+
+Newton's cradle: set of swinging spheres, show conservation of energy and momentum
+Newton beads / Chain fountain: chain pulled from jar falling under gravity, chain raises above jar
+- raises higher with higher speed
+- caused by chain stiffness
+
+Leidenfrost effect (water droplets on hot pan)
+- liquid close to surface with temperature high above liquid's boiling point
+- steam has lower thermal conductivity
+- liquid produces vapor layer keeping it from direct contact
+- liquid droplet hovers above surface, evaporating slower
+
+#optics
+Beam splitter: splits light beam
+
+=Refraction: redirection of wave when passing between mediums
+Snell's law: ratio of sines of incidence/refraction angles equals ratio of refraction indices
+- n1 * sin(θ1) = n2 * sin(θ2)
+Refractive index (n): ratio of speed of light in vacuum to speed of light in medium
+- n = c / v
+Angle of incidence (θ): angle between ray and normal of surface
+
+Mach–Zehnder interferometer: measures phase shift between beams
+
+#Quantum mechanics
+Correspondence principle: quantum mechanics at large scale reproduces classical physics
+Copenhagen interpretation: probabilistic wave function, superposition, complementarity, indeterminism
+- Schrödinger's cat: thought experiment, critique of superposition applied universally
+Wave function (ψ): mathematical description of quantum state, probability amplitude
+- normalized wave function has total integral equal to 1
+Superposition: linear combination of multiple basis states
+- Wave function collapse: superposition reduced to simple state by observation (measurement)
+Schrödinger equation: partial differential, evolution of wave function over time, i * ℏ * ∂ψ/∂t
+- normalized wave function remains normalized after time evolution
+Born rule: probability of particle at given position, square law analogy, P(x) = ψ(x)^2
+Ehrenfest theorem: expectation values of momentum follow Newton's second law, d⟨p⟩/dt = ⟨F⟩
+Heisenberg's uncertainty principle: sum of uncertainties in position and momentum of particle is at least ℏ/2
+Matter wave / de Broglie wave: matter behaves like wave, λ = h/p
+Dirac equation: relativistic wave equation, describes spin 1/2 particles, predicted antimatter
+Dirac sea: vacuum is filled with electrons occupying all available negative energy states (Pauli exclusion principle), holes are positrons
+Dirac delta function: zero everywhere except zero, integral equal to 1 (continuous Kronecker delta)
+Quantum field theory (QFT): combines quantum mechanics and relativity, fields instead of particles, virtual particles as temporary ripples
+Free particle: particle in region of uniform potential, not bound by external force, continuous energy levels
+Bound state: particle trapped in region of potential well, discrete energy levels
+--
+Supersymmetry: theoretical symmetry between bosons (force) and fermions (matter)
+Neutrino oscillation: neutrinos change flavor as they travel, superposition of 3 states
+Baryon asymmetry: more matter than anti-matter in universe, reason unknown
+Quantum entanglement: multiple particles sharing combined quantum state regardless of distance (spooky action at distance)
+Quantum decoherence: quantum system converting to classical after interaction with environment
+Einstein–Podolsky–Rosen paradox (EPR): quantum mechanics conflicts with local realism
+- locality: information does not propagate faster than light
+- realism: physical properties are definite before measurement
+- Bell's theorem: quantum mechanics conflicts with local hidden-variable theory
+- Bell inequality: theoretical boundary on correlations in local realism
+- CHSH inequality: measurable boundary on correlations in local realism
+- Superdeterminism: everything is predetermined
+- Many-worlds: no wave function collapse, all possible outcomes are realized (parallel non-interacting worlds)
+
+
+#Quantum electrodynamics
+Compton scattering: high-frequency photon hitting electron transfers part of its energy to electron
+- both electron and photon move from impact at new angle
+- more energy lost with larger angle
+- photon behaves as particle
+
+Cymatics: patterns in coating of vibrated surface showing displacement
+
+Fine structure: splitting of spectral lines due to relativistic and spin effects
+Fine-structure constant / Sommerfeld constant: dimensionless, quantifies electromagnetic force, e^2 / 2*h*c*ε0 (ε0 = vacuum permittivity)
+- if too big no nuclear fusion, if too small no proteins (weak chemical bonds)
+Zeeman effect: spectral line splits in magnetic field
+Stark effect: spectral line splits in electric field
+
+#Isotope fractionation: change of relative abundance of isotopes due to mass difference
+- heavier isotopes move and react more slowly, more pronounced at low temperatures
+Equilibrium fractionation: slow reversible reactions, gradual exchange of isotopes (heavier = more stable)
+Kinetic fractionation: fast irreversible reactions, different reaction rate (lighter = more reactive)
+Mass-independent fractionation: multiple distinct mechanisms
+- asymmetric molecules more stable
+- UV light affects rarer isotopes deeper (most abundant absorb higher)
+
+Fermi gas: packed fermions, degeneracy pressure enforces Pauli exclusion principle (electrons in white dwarf, neutrons in neutron star)
+Bose gas: trapped bosons, any number can share same state, without Pauli exclusion principle
+- Bose–Einstein condensate (BEC): gas of bosons near absolute zero, superfluid, atoms overlap to single wave (paired fermionic atoms act like bosons)
+

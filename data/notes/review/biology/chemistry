@@ -1,0 +1,197 @@
+#Biomolecules
+Macromolecules: carbohydrates, lipids, proteins, nucleic acids
+Polymers: built by condensation (-H2O), split by hydrolysis (+H2O)
+Chirality: life uses L-amino acids + D-sugars, mirror forms rare
+
+#Elements of life
+Bulk elements: C, H, O, N, P, S (CHONPS), ~97% of body mass (~99% with Ca)
+Human body by mass: O ~65%, C ~18%, H ~10%, N ~3%, Ca ~1.5%, P ~1%
+=Essential elements (animals)
+Organic: O, C, H, N, S (amino acids), P (nucleic acids, ATP, bone)
+Macrominerals: Ca, P, K, Na, Cl, Mg
+Trace: Fe, Zn, Cu, I, Se, Mn, Mo, Co (in B12), Cr ?, F ?
+- functions + sources + deficits: see nutrition
+=Essential elements (plants)
+Air macro: O, C, H
+Primary macro: N, P, K (NPK fertilizer)
+Secondary macro: Ca, Mg, S
+Micro: Fe, Zn, Cu, Mn, Mo, B, Cl, Ni
+=Toxic
+Elements: As, Pb, Tl, Hg, Cd, Be, see nutrition
+Compounds: chloroform, cyanide, DDT, see toxins
+
+#Bonds: strong -> weak
+Covalent: shared electrons, backbone of organic molecules
+- Disulfide bridge: S-S between cysteines, stabilizes proteins (keratin, antibodies)
+Ionic: charge attraction (Na+ Cl-), salt bridges in proteins
+Hydrogen bond: H between O/N atoms, water, DNA base pairs, protein helix + sheet
+Van der Waals: weak, close contact (gecko feet)
+Hydrophobic effect: nonpolar parts cluster away from water, membranes, protein core
+
+#Water: ~60% of body mass, solvent of life
+Polarity: bent molecule, hydrogen bonds -> cohesion, surface tension (water strider)
+High heat capacity + heat of evaporation: temperature buffer, sweating cools
+Density maximum at 4 °C: ice floats, lakes freeze from top
+Universal solvent: ions + polar molecules dissolve (hydrophilic), fats not (hydrophobic)
+pH: -log of H+ concentration, neutral 7, blood 7.35-7.45, stomach ~1.5-3.5
+Buffer: weak acid + conjugate base resists pH change (bicarbonate in blood, phosphate in cells)
+Osmosis: water across membrane toward higher solute concentration, see cell
+
+#Carbohydrates / Saccharides: (CH2O)n, energy + structure
+=Monosaccharides
+Glucose: C6H12O6, <C5O>(-OH)4-CH2OH ring, main fuel, circulates in blood
+Galactose: <C5O>(-OH)4-CH2OH ring, glucose epimer, converted to glucose
+Fructose: <C4O>(-OH)3(-CH2OH)2 ring, fruit sugar, converted to glucose in liver
+Ribose / Deoxyribose: C5, RNA / DNA backbone
+=Disaccharides: glycosidic bond, split by -ase enzymes
+Sucrose: glucose + fructose, table sugar
+Lactose: galactose + glucose, milk sugar, lactase, see evolution
+Maltose: glucose + glucose (α-1,4), malt, starch breakdown
+Trehalose: glucose + glucose (α-1,1), insects, fungi, desiccation protection (brine shrimp cysts, resurrection plants, nematodes)
+=Polysaccharides
+Starch: plant storage, amylose (linear) + amylopectin (branched)
+Glycogen: animal storage, highly branched, liver + muscle
+Cellulose: plant cell wall, β-1,4 glucose, most abundant organic polymer, indigestible without microbes
+Chitin: N-acetylglucosamine polymer, arthropod exoskeleton, fungal wall
+=Other
+Glycoside: sugar + other molecule (aglycone)
+- Amygdalin + Prunasin: cyanogenic, seeds of apple, apricot, almond, cherry, peach, plum, see toxins
+FODMAP (fermentable oligo-, di-, monosaccharides + polyols): short-chain, poorly absorbed in small intestine, fermented in colon
+
+#Lipids: hydrophobic, energy store, membranes, signals
+=Fatty acids: carboxylic acid + hydrocarbon chain
+Saturated: no double bonds, solid at room temperature (butter, palm)
+Unsaturated: double bonds (kinks), liquid (oils), mono (olive) <> poly (sunflower, fish)
+Cis <> trans: trans fats from industrial hydrogenation, raise LDL
+Essential fatty acids: α-linolenic (omega-3) + linoleic (omega-6), EPA + DHA (fish) partly made from α-linolenic
+- Linoleic acid: COOH(CH2)7CH=CHCH2CH=CH(CH2)4CH3
+Triglyceride: glycerol + 3 fatty acids, fat storage (adipocytes), 9 kcal/g <> 4 kcal/g carbohydrate + protein
+=Phospholipids: glycerol + 2 fatty acids + phosphate head, amphipathic, bilayer
+Phosphatidylcholine (PC): outer membrane leaflet, pulmonary surfactant
+Phosphatidylglycerol (PG): pulmonary surfactant
+Phosphatidylethanolamine (PE): inner leaflet, membrane curvature, neural tissue
+Phosphatidylserine (PS): inner leaflet, flipped outside = apoptosis signal, neural tissue (synaptogenesis, neurite growth)
+Plasmalogens: inner leaflet, neural + heart tissue, sacrificial antioxidants
+Platelet-activating factor (PAF): phospholipid signal, see immune
+=Steroids: four fused rings (gonane C6|C6\C6/C5)
+Sterol: steroid + OH (OH-<C6>|<C6>\<C6>/<C5>)
+Cholesterol: membrane fluidity + integrity, made mainly in liver (in brain by astrocytes, myelin component)
+- precursor of bile acids (liver), steroid hormones (adrenals + gonads), vitamin D (skin)
+Steroid hormones: cortisol, aldosterone, testosterone, estradiol, progesterone, see hormones
+Vitamin D: secosteroid (one ring broken), see nutrition
+=Other lipids
+Lipoproteins: fat transport in blood (chylomicron, VLDL, LDL, HDL), see nutrition
+Terpenoids / Isoprenoids: built from isoprene (C5) units, mevalonate pathway, see metabolism
+- plants: menthol, artemisinin, zingiberene (ginger), betulin (white birch bark, hydrophobic, antimicrobial), rubber
+- Geosmin: earthy after-rain smell (petrichor), from soil bacteria (Streptomyces), see nervous
+Carotenoids: yellow-orange pigments, light harvesting + photoprotection
+- β-carotene: provitamin A (carrot)
+- Lutein: green vegetables, egg yolk, protects macula
+Eicosanoids: from arachidonic acid (C20), local signals (prostaglandins, thromboxane, leukotrienes), see immune
+Waxes: fatty acid + long alcohol, waterproofing (leaf cuticle, beeswax)
+
+#Amino acids: R-CH(NH2)-COOH, 20 standard, L-form in proteins
+Peptide bond: -CO-NH- between amino acids, condensation (water released)
+Selenocysteine + pyrrolysine: 21st + 22nd, coded by stop codons
+=Essential (9): body cannot synthesize, side chain as R
+Histidine (R = -CH2-imidazole): precursor of histamine
+Isoleucine (R = -CH(CH3)-CH2-CH3): branched-chain
+Leucine (R = -CH2-CH(CH3)2): branched-chain, mTOR activator
+Lysine (R = -(CH2)4-NH2): low in cereals
+Methionine (R = -CH2-CH2-S-CH3): start codon AUG, sulfur
+Phenylalanine (R = -CH2-C6H5): aromatic, phenylketonuria, see diseases
+Threonine (R = -CH(OH)-CH3): phosphorylation site
+Tryptophan (R = -CH2-indole): aromatic, largest, precursor of serotonin
+Valine (R = -CH(CH3)2): branched-chain
+=Non-essential (11)
+Alanine (R = -CH3): glucose-alanine cycle muscle -> liver
+Arginine (R = -(CH2)3-NH-C(=NH)-NH2): from glutamine, NO precursor, conditionally essential
+Asparagine (R = -CH2-CO-NH2): first amino acid isolated (asparagus [1806]), N-glycosylation site
+Aspartic acid / Aspartate (R = -CH2-COOH): excitatory neurotransmitter (minor)
+Cysteine (R = -CH2-SH): from methionine, disulfide bridges
+Glutamic acid / Glutamate (R = -(CH2)2-COOH): main excitatory neurotransmitter, umami (MSG)
+Glutamine (R = -(CH2)2-CO-NH2): most abundant in blood, nitrogen carrier
+Glycine (R = -H): smallest, from serine or threonine, inhibitory neurotransmitter, every 3rd in collagen
+Proline (R = ring to backbone N): helix breaker, hydroxyproline in collagen
+Serine (R = -CH2-OH): phosphorylation site, phosphatidylserine head
+Tyrosine (R = -CH2-C6H4-OH): from phenylalanine
+=Non-standard + synthetic
+Citrulline (R = -(CH2)3-NH-CO-NH2): urea cycle intermediate, byproduct of NO production
+Ornithine: urea cycle carrier
+GABA (γ-aminobutyric acid): from glutamate, main inhibitory neurotransmitter, see nervous
+NMDA (N-methyl-D-aspartic acid): synthetic, NMDA receptor agonist
+=Derivatives: precursor -> product
+Tryptophan -> serotonin -> melatonin (pineal, sleep-wake cycle)
+Tryptophan -> kynurenine -> niacin (B3)
+Phenylalanine -> tyrosine -> L-DOPA -> dopamine -> noradrenaline -> adrenaline (catecholamines)
+Tyrosine -> melanin: tyrosinase (copper) in melanosomes, UV protection, defect -> albinism
+Tyrosine + iodine -> thyroid hormones T3 + T4
+Histidine -> histamine (allergy, stomach acid)
+Glutamate -> GABA
+Arginine -> NO + citrulline (NO synthase)
+
+#Proteins: amino acid chains, function depends on 3D shape
+=Structure levels
+Primary: amino acid sequence
+Secondary: hydrogen bonds between backbone NH + C=O
+- α helix: right-handed, 3.6 residues per turn
+- β sheet: β strands side by side, parallel or antiparallel
+Tertiary: 3D fold of one chain, side chain interactions (hydrophobic core, disulfides)
+Quaternary: several chains (hemoglobin 2α + 2β)
+=Motifs: small recurring shapes
+β hairpin: 2 antiparallel strands
+Greek key: 4 antiparallel strands, 4th adjacent to 1st
+Zinc finger: 2 β strands + α helix holding zinc ion, DNA binding
+Helix-turn-helix / Forkhead / Winged helix: DNA binding (transcription factors)
+Leucine zipper: dimerization of DNA-binding proteins (CREB, FOS-JUN)
+Coiled coil: several α helices wound together (keratin, myosin tail)
+=Folds: tertiary families
+Mostly α or β: all α (coiled coil, solenoid, death fold), all β (β barrel in porins + GFP, β helix, β propeller)
+Mixed α + β: TIM barrel (8 parallel strands + 8 helices, most common enzyme fold), Rossmann (NAD binding), thioredoxin, flavodoxin, ferredoxin, DNA clamp
+=Folding + dynamics
+Chaperones: help folding (heat shock proteins, HSP70)
+Denaturation: loss of shape by heat, pH, salt (egg white cooking)
+Intrinsically disordered proteins: no fixed 3D structure, flexible binding
+Prion: misfolded protein converting normal copies, transmissible, see virus
+Post-translational modifications: phosphorylation (switch), glycosylation, ubiquitination (degradation tag), acetylation, methylation, prenylation (lipid anchor to membrane)
+=Proteins by role
+Enzymes: see metabolism
+Receptors + channels + transporters: see cell
+Antibodies: see immune
+Peptide hormones: insulin, oxytocin, growth hormone, see hormones
+Structural: extracellular, long-lived
+- Collagen: triple helix, Gly-Pro-Hyp repeats, hydroxylation needs vitamin C, see anatomy
+- Elastin: rubbery recoil, arteries, lung, bladder, skin, fibrillin as scaffold (Marfan syndrome)
+- Keratin: α-keratin = intermediate filament (hair, nail, hoof, horn, skin) <> β-keratin (feather, beak, reptile scales), see cell #Cytoskeleton
+- Mucins: large glycoproteins, mucus gels, epithelial defense
+Motor: actin + myosin (muscle contraction), titin (largest protein, spring in sarcomere), troponin + tropomyosin (Ca2+ switch), see anatomy
+Transport: carriers in blood + cells
+- Hemoglobin: O2 in erythrocytes, heme iron, heme -> bilirubin
+- Myoglobin: O2 store in muscle, red meat color
+- Serum albumin: most abundant plasma protein, oncotic pressure, carries fatty acids, hormones, drugs
+- Alpha-fetoprotein (AFP): fetal albumin, tumor marker in adults
+Iron proteins: transferrin (transport), ferritin (storage), hepcidin (regulator), see nutrition
+Antifreeze proteins: bind ice crystals, lower freezing point (polar fish, insects like spruce budworm, overwintering plants like winter rye)
+
+#Nucleotides: base + pentose + phosphate
+Nucleoside: base + sugar, no phosphate (adenosine)
+Purines: two rings, adenine (A), guanine (G)
+Pyrimidines: one ring, cytosine (C), thymine (T, DNA), uracil (U, RNA)
+Polymers: DNA + RNA, see genetics
+Energy + signal roles: ATP, GTP (energy), cAMP + cGMP (second messengers), see metabolism, cell
+Coenzymes from vitamins: NAD (B3), FAD (B2), coenzyme A (B5), see metabolism
+
+#Key small molecules
+Urea: (NH2)2C=O, made in liver, nitrogen waste by animal group, see animal-body
+Uric acid: purine breakdown, high in apes (no urate oxidase) -> gout, see evolution
+Ammonia: NH3, toxic, diffuses into water
+Nitric oxide (NO): gas signal, vasodilator (smooth muscle relaxation, lowers blood pressure)
+Adenosine: nucleoside, sleep pressure, see nervous
+Heme: porphyrin ring + Fe (hemoglobin, myoglobin, cytochromes)
+Chlorophyll: porphyrin ring + Mg, green, light absorption (red + blue)
+Ascorbic acid / Vitamin C: {C4O}(=O)(-OH)(-OH)-CH(OH)-CH2OH, antioxidant, collagen synthesis, not made by humans, see evolution
+=Plant + fungal compounds (secondary metabolites)
+Alkaloids: nitrogen bases, bitter, often toxic or drugs (caffeine, nicotine, morphine, quinine), see toxins, drugs
+Phenolics: antioxidants (phenolic acids, flavonoids), tannins (astringent, plant defense, leach into blackwater rivers)
+Usnic acid: lichens, dibenzofuran, bitter, hepatotoxic
+Juglone: naphthoquinone, black walnut, brown pigment, allelopathic herbicide + insecticide

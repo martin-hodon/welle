@@ -1,0 +1,32 @@
+# welle/languages/russkiy words still not in apps/deutsch/ru after the 2026-10-19 sync (languages-app-sync.md)
+# by kind; line: source:line  slovak, foreign  [app note]
+
+=idioms + phrases (no app type yet) (2)
+russkiy/basic:4  ak ... tak, е́сли ... то
+russkiy/phrases:1  začiatky sú ťažké, первый блин — комом
+
+=spelling variant of an app word (no action; a few welle typos) (2)
+russkiy/economy/agriculture:47  priesek, просек  [просека = priesek]
+russkiy/life/_animalia/tetrapoda:8  plaz, пресмыкающиеся  [пресмыкающееся = plaz]
+
+=concept exists, word left out (rejected as wrong/rare, or notation differs) (14)
+russkiy/abstract/shape:28  hrana, e Kante/n
+russkiy/abstract/shape:38  lichobežník, s Trapez/e
+russkiy/abstract/shape:39  kosoštvorec, r Rhombus/Rhomben
+russkiy/economy/finance:15  špekulácia, ажиота́ж
+russkiy/life/body:58  plutva, ласт
+russkiy/life/_animalia/arthropoda:22  svrček, крикет
+russkiy/life/_animalia/arthropoda:33  lykožrút, ликофаг
+russkiy/life/_animalia/arthropoda:34  chrúst, хруст
+russkiy/life/_animalia/ichthyes:9  sardela, сарделька
+russkiy/life/_animalia/ichthyes:14  mrena, мерна
+russkiy/life/_animalia/mammalia:41  svišť, s Murmeltier
+russkiy/life/_animalia/passeri:2  havran, грач
+russkiy/life/_animalia/ungulata:14  ťava, s Kamel
+russkiy/nature/movement:20  kolísať, колеба́ть
+
+=left out (rejected, idiom-like, or notation differs) (4)
+russkiy/abstract/shape:27  špička, e Spitze/n
+russkiy/economy/cloth:26  palcové rukavice, ва́режки
+russkiy/life/movement:15  jazdievať, езжа́ть
+russkiy/life/sound:2  zavrčať, проворча́ть

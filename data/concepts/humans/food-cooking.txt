@@ -1,0 +1,509 @@
+# food-general
+N jedlo
+N obed
+N večera
+AN jedlý
+AN nejedlý
+N hostina
+N pokrm : of jedlo @ formálne
+N hlavné jedlo
+N predjedlo
+N dezert
+N jedálny lístok
+N potravina
+N raňajky
+V raňajkovať
+N zákusok
+N snack
+N občerstvenie
+N príloha (jedla)
+N piknik
+V piknikovať
+AN sýty
+N čašník
+N čašníčka
+N kuchyňa
+N vegetarián
+N vegetariánka
+AN vegetariánsky
+AN vegánsky
+N banket
+N bufet
+N štipka
+N nátierka
+N poleva
+N vegán
+N koláčik
+N kola
+N slnečnicový olej
+N bylinky
+N jedlá sóda
+N kysnuté cesto
+N plnka
+N bravčová masť -- vyškvarený bravčový tuk, sadlo
+N suchár
+N loj -- živočíšny tuk
+N olovrant -- menšie jedlo popoludní
+N zvyšky jedla
+N rôsol -- huspenina z mäsa
+N mliekáreň -- podnik na spracovanie mlieka
+N dresing -- zálievka na šalát
+N sústo
+
+# bread-and-pasta
+N chlieb
+N žemľa
+N chlieb s maslom
+N celozrnný chlieb
+N múka
+N cesto
+N kvások
+N lístkové cesto
+N pečivo
+N ryža
+N cestoviny
+N hrianka
+V hriankovať
+N hriankovač
+N knedľa
+N droždie
+N kôrka
+N omrvinka
+N pohánka
+N rožok
+N bochník
+N vianočka -- pletené sladké pečivo
+N obložený chlieb
+N šúľance
+N kolienka -- cestoviny v tvare ohnutej rúrky
+N halušky
+N rezance
+
+# dairy-and-sweet-basics
+N müsli
+N syr
+N čerstvý syr
+N tvaroh
+N maslo
+N smotana
+N mlieko
+N mliečny kokteil
+N cmar
+N jogurt
+N vajce
+N žĺtok
+N bielok
+N volské oko
+N praženica
+N olej
+N olivový olej
+N soľ
+V soliť
+AN slaný
+N cukor
+N med
+N marmeláda
+N džem
+N sirup
+N pretlak -- pretlačené ovocie alebo zelenina
+
+# sauces-and-spices
+N ocot
+N omáčka
+N paradajková omáčka
+N šťava z pečene
+N korenie
+V ochutiť
+AN korenistý
+N klinček
+N čierne korenie
+N horčica
+N kečup
+N majonéza
+N škorica
+N bazalka
+N mäta
+N rozmarín
+N tymian
+N šalvia
+N čili
+N kari
+N paprika
+N sezam
+N pesto
+
+# dishes-and-meals
+N polievka
+N vývar
+N kaša
+N zemiaková kaša
+N sendvič
+N burger
+N pizza
+N omeleta
+N šošovica
+N tofu
+N taco
+N pyré
+N gnocchi -- talianske zemiakové halušky
+
+# meat-fish-food
+N hovädzie mäso
+N bravčové mäso
+N jahňacie mäso
+N teľacie mäso
+N kurča
+N klobása
+N pečená klobása
+N párok
+N klobása s kari omáčkou
+N šunka
+N slanina
+V schudnúť
+V pribrať
+N steak
+N rezeň
+N kreveta
+N morské plody
+N filé
+N kaviár
+N saláma
+N mäsová guľka
+N fašírka
+N kebab
+N döner kebab
+N suši
+N jaternica
+N údené mäso
+N držky
+N solené mäso
+N rybí tuk
+N tlačenka
+
+# fruits
+N ovocie
+N jablko
+N jablkový džús
+N jablkové pyré
+N granátové jablko
+N hruška
+N slivka
+N čerešňa (plod)
+N hrozno
+N pomaranč
+N pomarančový džús
+N citrón
+N citrónová šťava
+N banán
+N broskyňa
+N marhuľa
+N bobuľa
+N jahoda
+N malina
+N čučoriedka
+N černica
+N egreš
+N brusnica
+N ríbezľa
+N kanadská brusnica
+N dyňa
+N melón
+N cukrová dyňa
+N ananás
+N mango
+N kivi
+N orech
+N vlašský orech
+N lieskový orech
+N arašid
+N kokosový orech
+N muškátový orech
+N avokádo
+N figa
+N datľa
+N hrozienko
+N limetka
+N grapefruit
+N mandarínka
+N kaki
+N višňa
+N moruša
+N pistácia
+N pekanový orech
+N kešu orech
+N para orech
+N mandľa -- jadro mandľovníka
+
+# vegetables
+N zelenina
+N zemiak
+N sladký zemiak
+N hranolky
+N paradajka
+N uhorka
+N nakladaná uhorka
+N mrkva
+N cesnak
+N kapusta
+N karfiol
+N ružičkový kel
+N červená kapusta
+N kyslá kapusta
+N brokolica
+N cvikla
+N reďkovka
+N fazuľa
+N kávové zrno
+N sójový bôb
+N hrach
+N kukurica
+N tekvica
+N baklažán
+N šalát
+N hlávkový šalát
+N zemiakový šalát
+N ovocný šalát
+N špenát
+N zeler
+N petržlen
+N kôpor
+N oliva
+N zázvor
+N cuketa
+N pór (zelenina)
+N špargľa
+N šampiňón
+N rebarbora
+N artičok
+N kučeravá kapusta -- kel s kučeravými listami
+N kaleráb
+N medvedí cesnak
+N strukovina
+N cícer
+N chren
+N pažítka
+
+# sweets-and-pastry
+N koláč
+N palacinka
+N tvarohový koláč
+N perník
+N torta
+N paštéta
+N sušienka
+N čokoláda
+N cukrík
+N sladkosť
+N puding
+N vanilka
+N muffin
+N oblátka
+N croissant
+N donut
+N popcorn
+N krekr
+N praclík
+N čipsy
+N karamel
+N želé
+N kompót
+N cukráreň
+N bábovka
+N trdelník -- točené sladké pečivo
+N lízanka
+N venček -- kruhové pečivo
+
+# drinks-and-alcohol
+N nápoj
+N nealkoholický nápoj
+N čaj
+N čajník
+N káva
+N kávovar
+N espresso
+N limonáda
+N kakao
+N minerálka
+N pivo
+N víno
+N červené víno
+N biele víno
+N jablkové víno
+N šumivé víno
+N šampanské
+N vodka
+N whisky
+N rum
+N pálenka
+N likér
+N alkohol
+AN alkoholický
+AN nealkoholický
+N kokteil
+N prípitok
+N žbrnda -- zlý alebo zmiešaný nápoj
+N medovina
+N liehovina
+N pendrek (sladkosť) -- lakrica
+
+# cooking
+V variť
+N kuchár
+N kuchárka
+N kuchárska kniha
+N rýchlovarná kanvica
+V priviesť do varu
+V pomaly variť
+V vrieť
+V piecť
+N prášok do pečiva
+AN okoralý
+V smažiť
+N pečienka
+V opražiť
+V fritovať
+V variť do mäkka
+V pražiť
+V grilovať
+N gril
+V dusiť
+V miešať
+N zmes
+V miešať sa do
+V zamiešať
+V premiešať
+V rozmiešať
+V liať
+V naliať
+V poliať
+N krhla
+V sypať
+V rozliať
+V rozrezať
+N krájané mäso
+V sekať
+N mleté mäso
+V lúpať
+V miesiť
+V tĺcť
+V ochutnať
+V vyskúšať
+V pripraviť (jedlo)
+N príprava (jedla)
+V servírovať
+N recept
+N ingrediencia
+V stolovať
+V skonzumovať
+V garnírovať
+V zraziť sa (mlieko)
+N nálev -- tekutina na nakladanie alebo lúhovanie
+V zapiecť -- upiecť do zlatista v rúre
+V pripáliť -- nechať jedlo trochu zhorieť
+V roztopiť -- premeniť na tekutinu teplom, napr. maslo
+V odšťaviť -- vytlačiť šťavu
+V kvasiť -- podliehať kvaseniu
+V cediť -- oddeliť tekutinu od pevnej časti
+V presoliť -- dať do jedla priveľa soli
+N kvasenie -- proces, pri ktorom sa kvasí
+V zasýtiť -- nasýtiť do sýtosti
+V strúhať
+V vyvrhnúť -- vybrať vnútornosti zvieraťu
+V odliať -- vyliať časť tekutiny
+V vyliať
+V doliať -- pridať tekutinu
+
+# tableware
+N nôž
+N vreckový nôž
+N vidlička
+N príbor
+N lyžica
+N polievková lyžica
+N čajová lyžička
+N tanier
+N misa
+N šálka
+N tanierik pod šálku
+N hrnček
+N sklenica
+N zavárací pohár
+AN jasný ako krištáľ
+N podnos
+N obrúsok
+N obrus
+N slamka
+N varecha
+N kuchynský nôž
+N menu
+N pohostinstvo
+N luskáčik -- nástroj na rozlúskanie orechov
+N čaša -- vysoký pohár na nohe
+N odmerka -- nádobka na meranie objemu
+
+# appliances-and-utensils
+N panvica
+N panvica na vyprážanie
+N obracačka
+N pec
+N rúra na pečenie
+N sporák
+N mikrovlnka
+N chladnička
+N mraznička
+N metlička
+N naberačka
+N strúhadlo
+N cedidlo
+N sito
+N umývačka riadu
+N mixér
+N doska na krájanie -- podložka na krájanie jedla
+N zberačka -- cedidlová naberačka na penu
+N ražeň -- tyč na pečenie mäsa
+N odšťavovač -- prístroj na šťavu
+
+# containers
+N hrniec
+N chňapka
+N kvetináč
+N krčah
+N fľaša
+N otvárač na fľaše
+N plechovka
+N otvárač konzerv
+N konzerva
+N pokrievka
+N korok
+N vývrtka
+N kelímok -- malá nádobka
+N kastról -- hlboký hrniec s rúčkou
+N škrabka -- na lúpanie zeleniny
+N valček na cesto -- na rozvaľkanie cesta
+N kanvica -- nádoba s uchom a hubicou na nápoje
+
+# taste-quality
+N chuť (na jazyku)
+AN nechutný : adverb nechutne
+AN vkusný : adverb vkusne
+AN nevkusný
+AN sladký : adverb sladko
+AN kyslý
+N kyselina
+AN horký
+AN zatrpknutý
+AN čerstvý : adverb čerstvo
+N sviežosť
+V osviežiť
+AN surový
+AN varený
+AN chutný : adverb chutne
+N maškrta
+AN šťavnatý
+AN mastný
+AN krémový
+N dóza
+V polievať
+AN predvarený -- čiastočne uvarený vopred
+AN expirovaný -- po dátume spotreby
+AN trpký

@@ -1,0 +1,422 @@
+# vocab-01: verbs and adjectives from the news-corpus candidate list, part 01 (freq ranks ~124-209)
+
+# ---------- adjectives with a root word ----------
+@ abstract/quality-property.txt < ausreichen
+- 3 AN un|zu|reichend [ˈʊntsuːʁaɪçənt] = nedostatočný
+@ abstract/quality-property.txt < extrem
+- 3 AN rechts|extrem [ˈʁɛçtsɛkstʁeːm] = pravicovo extrémny, krajne pravicový
+@ abstract/quality-property.txt < laut
+- 3 AN laut|stark [ˈlaʊtʃtaʁk] = hlasný, hlučný
+@ abstract/quality-property.txt < lang
+- 3 AN lebens|lang [ˈleːbənslaŋ] = doživotný
+@ abstract/quality-property.txt < groß
+- 3 AN groß|flächig [ˈɡʁoːsflɛçɪç] = rozsiahly, plošný
+@ abstract/quality-property.txt < Qualität
+- 3 AN qualitativ [kvalitaˈtiːf] = kvalitatívny
+@ abstract/quality-property.txt < Chaos
+- 3 AN chaotisch [kaˈoːtɪʃ] = chaotický
+@ abstract/quantity-number.txt < zwei
+- 3 AN zwei|fach [ˈtsvaɪfax] = dvojitý, dvojnásobný
+@ abstract/quantity-number.txt < Durchschnitt
+- 3 AN über|durch|schnitt|lich [ˈyːbɐdʊʁçʃnɪtlɪç] = nadpriemerný
+@ abstract/space-position.txt < Seite
+- 3 AN ein|seitig [ˈaɪnzaɪtɪç] = jednostranný
+- 3 AN viel|seitig [ˈfiːlzaɪtɪç] = všestranný
+@ abstract/time.txt < Alltag
+- 3 AN all|täglich [ˈaltɛːklɪç] = každodenný, obyčajný
+@ abstract/time.txt < Woche
+- 3 AN wochen|lang [ˈvɔxənlaŋ] = týždne trvajúci, celé týždne
+@ abstract/time.txt < Jahr
+- 3 AN jahr|zehnte|lang [ˈjaːɐtseːntəlaŋ] = desaťročia trvajúci
+@ abstract/time.txt < Zeit
+- 3 AN zeit|gemäß [ˈtsaɪtɡəmɛːs] = súčasný, moderný
+@ abstract/relation-change.txt < Katastrophe
+- 3 AN katastrophal [katastʁoˈfaːl] = katastrofálny
+@ abstract/relation-change.txt < Anfang
+- 3 AN an|fänglich [ˈanfɛŋlɪç] = pôvodný, počiatočný
+@ abstract/relation-change.txt < Mühe
+- 3 AN müh|sam [ˈmyːzaːm] = namáhavý, ťažkopádny
+@ abstract/relation-change.txt < wechseln
+- 3 AN wechselnd [ˈvɛksəlnt] = meniaci sa, striedavý
+@ abstract/relation-change.txt < bestimmen
+- 3 AN un|bestimmt [ˈʊnbəʃtɪmt] = neurčitý
+@ abstract/relation-change.txt < benutzen
+- 3 AN nutz|bar [ˈnʊtsbaːɐ] = použiteľný, využiteľný
+@ abstract/relation-change.txt < Last
+- 3 AN über|lastet [yːbɐˈlastət] = preťažený
+@ abstract/relation-change.txt < verzichten
+- 3 AN un|verzicht|bar [ʊnfɛɐˈtsɪçtbaːɐ] = nevyhnutný, nenahraditeľný
+@ cognitive/will-character.txt < Autorität
+- 3 AN autoritär [aʊtoʁiˈtɛːɐ] = autoritársky
+@ cognitive/will-character.txt < Vorsatz
+- 3 AN vor|sätz|lich [ˈfoːɐzɛtslɪç] = úmyselný
+@ cognitive/will-character.txt < Pracht
+- 3 AN prächtig [ˈpʁɛçtɪç] = nádherný, veľkolepý
+@ cognitive/emotion.txt < Furcht
+- 3 AN furcht|bar [ˈfʊʁçtbaːɐ] = strašný, hrozný
+@ cognitive/emotion.txt < Sorge
+- 3 AN sorg|fältig [ˈzɔʁkfɛltɪç] = starostlivý, dôkladný
+@ cognitive/mind-thought.txt < schließen
+- 3 AN ver|schlossen [fɛɐˈʃlɔsən] = zatvorený, uzavretý
+@ humans/society-law-politics.txt < Politik
+- 3 AN geo|politisch [ɡeopoˈliːtɪʃ] = geopolitický
+@ humans/society-law-politics.txt < Recht
+- 3 AN rechts|kräftig [ˈʁɛçtskʁɛftɪç] = právoplatný
+@ humans/society-law-politics.txt < Gewalt
+- 3 AN gewalt|tätig [ɡəˈvaltˌtɛːtɪç] = násilný
+@ humans/society-law-politics.txt < Amt
+- 3 AN amt|lich [ˈamtlɪç] = úradný
+@ humans/society-law-politics.txt < Kanton
+- 3 AN kantonal [kantoˈnaːl] = kantonálny
+@ humans/society-law-politics.txt < Organisation
+- 3 AN organisatorisch [ɔʁɡanizaˈtoːʁɪʃ] = organizačný
+- 3 AN organisch [ɔʁˈɡaːnɪʃ] = organický
+@ humans/society-law-politics.txt < Rang
+- 3 AN hoch|rangig [ˈhoːxʁaŋɪç] = vysokopostavený
+- 3 AN vor|rangig [ˈfoːɐʁaŋɪç] = prednostný
+@ humans/society-law-politics.txt < erlauben
+- 3 AN un|erlaubt [ˈʊnɛɐlaʊpt] = nepovolený, nedovolený
+@ humans/religion-custom.txt < Christ
+- 3 AN christ|lich [ˈkʁɪstlɪç] = kresťanský
+@ humans/religion-custom.txt < Weihnachten
+- 3 AN weihnacht|lich [ˈvaɪnaxtlɪç] = vianočný
+@ humans/home-dwelling.txt < Haus
+- 3 AN häus|lich [ˈhɔʏslɪç] = domáci
+@ humans/food-cooking.txt < Alkohol
+- 3 AN alkohol|isiert [alkoholiˈziːɐt] = opitý, pod vplyvom alkoholu
+@ humans/technology.txt < Konstruktion
+- 3 AN konstruktiv [kɔnstʁʊkˈtiːf] = konštruktívny
+@ humans/trade-money.txt < zahlen
+- 3 AN be|zahl|bar [bəˈtsaːlbaːɐ] = dostupný, finančne prístupný
+@ humans/trade-money.txt < Steuer
+- 3 AN steuer|lich [ˈʃtɔʏɐlɪç] = daňový
+@ humans/settlement-city.txt < Bau
+- 3 AN bau|lich [ˈbaʊlɪç] = stavebný
+@ humans/family-social.txt < Herr
+- 3 AN herr|lich [ˈhɛʁlɪç] = nádherný, skvelý
+@ humans/language-communication.txt < Medien
+- 3 AN medial [meˈdjaːl] = mediálny
+@ humans/language-communication.txt < Name
+- 3 AN namentlich [ˈnaːməntlɪç] = menovitý, menný
+@ humans/language-communication.txt < Verb
+- 3 AN verbal [vɛʁˈbaːl] = verbálny, slovný
+@ humans/knowledge-education.txt < Fakt
+- 3 AN faktisch [ˈfaktɪʃ] = skutočný, faktický
+@ natural-world/weather-climate.txt < Klima
+- 3 AN klima|freundlich [ˈkliːmaˌfʁɔʏntlɪç] = šetrný ku klíme
+@ natural-world/land-terrain.txt < Welt
+- 3 AN umwelt|freundlich [ˈʊmvɛltfʁɔʏntlɪç] = ekologický, šetrný k životnému prostrediu
+@ natural-world/weather-climate.txt < kalt
+- 3 AN eis|kalt [ˈaɪsˌkalt] = ľadovo studený, chladnokrvný
+@ natural-world/matter-energy.txt < Reibung
+- 3 AN reibungs|los [ˈʁaɪbʊŋsloːs] = bezproblémový, hladký
+
+# ---------- adjectives without a root ----------
+@ abstract/quality-property.txt # evaluation
+3 AN moderat [modeˈʁaːt] = umiernený
+3 AN fatal [faˈtaːl] = osudný, fatálny
+3 AN explizit [ɛksplɪˈtsiːt] = explicitný, výslovný
+3 AN dies|bezüglich [ˈdiːsbətsyːklɪç] = týkajúci sa tejto veci, v tomto smere
+3 AN über|schau|bar [yːbɐˈʃaʊbaːɐ] = prehľadný, zvládnuteľný
+3 AN durch|gehend [ˈdʊʁçɡeːənt] = nepretržitý, súvislý
+3 AN außer|ordentlich [ˈaʊsɐɔʁdəntlɪç] = mimoriadny
+3 AN neuer|lich [ˈnɔʏɐlɪç] = opätovný, nový
+3 AN fahr|lässig [ˈfaːɐlɛsɪç] = nedbanlivý
+3 AN rück|läufig [ˈʁʏklɔʏfɪç] = klesajúci, ustupujúci
+3 AN kulinarisch [kuliˈnaːʁɪʃ] = kulinársky
+3 AN frontal [fʁɔnˈtaːl] = čelný, frontálny
+3 AN kurios [kuˈʁjoːs] = zvláštny, kuriózny
+3 AN harm|los [ˈhaʁmloːs] = neškodný, nevinný
+3 AN primär [pʁiˈmɛːɐ] = primárny, prvotný
+3 AN un|fass|bar [ʊnˈfasbaːɐ] = nepochopiteľný, neuveriteľný
+3 AN heraus|fordernd [hɛˈʁaʊsfɔʁdɐnt] = náročný, výzvu predstavujúci
+3 AN populär [popuˈlɛːɐ] = populárny, obľúbený
+3 AN repräsentativ [ʁepʁezɛntaˈtiːf] = reprezentatívny
+3 AN schwul [ʃvuːl] = homosexuálny, gejský
+3 AN barriere|frei [baˈʁjeːʁəfʁaɪ] = bezbariérový
+3 AN kollektiv [kɔlɛkˈtiːf] = kolektívny
+3 AN kommerziell [kɔmɛʁˈtsjɛl] = komerčný
+3 AN peinlich [ˈpaɪnlɪç] = trápny
+3 AN ein|dringlich [ˈaɪndʁɪŋlɪç] = naliehavý, dôrazný
+3 AN viel|versprechend [ˈfiːlfɛɐʃpʁɛçənt] = sľubný
+3 AN krass [kʁas] = výrazný, drsný, extrémny
+3 AN autonom [aʊtoˈnoːm] = autonómny, samostatný
+3 AN ab|wechslungs|reich [ˈapvɛkslʊŋsʁaɪç] = pestrý, rôznorodý
+3 AN separat [zepaˈʁaːt] = oddelený, samostatný
+3 AN markant [maʁˈkant] = výrazný, nápadný
+3 AN turbulent [tʊʁbuˈlɛnt] = búrlivý, turbulentný
+3 AN konventionell [kɔnvɛntsjoˈnɛl] = konvenčný
+3 AN brisant [bʁiˈzant] = výbušný, explozívny
+3 AN nach|träglich [ˈnaːxtʁɛːklɪç] = dodatočný, spätný
+3 AN frag|würdig [ˈfʁaːkvʏʁdɪç] = pochybný, sporný
+3 AN be|acht|lich [bəˈaxtlɪç] = pozoruhodný, značný
+3 AN pauschal [paʊˈʃaːl] = paušálny
+3 AN nach|folgend [ˈnaːxfɔlɡənt] = nasledujúci
+3 AN energetisch [enɛʁˈɡeːtɪʃ] = energetický
+3 AN analog [anaˈloːk] = analógový, analogický
+3 AN sensationell [zɛnzatsjoˈnɛl] = senzačný
+3 AN spezifisch [ʃpeˈtsiːfɪʃ] = špecifický
+3 AN heim|lich [ˈhaɪmlɪç] = tajný, skrytý
+3 AN heiter [ˈhaɪtɐ] = veselý, jasný
+3 AN vehement [veheˈmɛnt] = vehementný, prudký
+3 AN legitim [leɡiˈtiːm] = legitímny, oprávnený
+3 AN faszinierend [fastsiˈniːʁənt] = fascinujúci
+3 AN hübsch [hʏpʃ] = pekný, pôvabný
+3 AN smart [smaːɐt] = šikovný, múdry
+3 AN lukrativ [lukʁaˈtiːf] = lukratívny, výnosný
+3 AN dominant [domiˈnant] = dominantný, prevládajúci
+3 AN be|rüchtigt [bəˈʁʏçtɪçt] = neslávne známy, obávaný
+3 AN üppig [ˈʏpɪç] = bujný, bohatý
+3 AN prekär [pʁeˈkɛːɐ] = neistý, ťažký
+3 AN länger|fristig [ˈlɛŋɐfʁɪstɪç] = dlhodobejší, dlhodobý
+3 AN seriös [zeˈʁjøːs] = seriózny, vážny
+3 AN lebens|bedrohlich [ˈleːbənsbədʁoːlɪç] = ohrozujúci život
+3 AN ideologisch [ideoˈloːɡɪʃ] = ideologický
+3 AN grandios [ɡʁanˈdjoːs] = veľkolepý, grandiózny
+3 AN ambitioniert [ambitsjoˈniːɐt] = ctižiadostivý, ambiciózny
+
+# ---------- verbs with a root word ----------
+@ humans/art-entertainment.txt < Probe
+- 3 V er|proben [ɛɐˈpʁoːbən], hat (A) = vyskúšať, otestovať
+@ humans/art-entertainment.txt < Spiel
+- 3 V be|spielen [bəˈʃpiːlən], hat (A) = hrať na (scéne, v priestore), uvádzať predstavenia
+- 3 V mit_spielen [ˈmɪtʃpiːlən], hat (bei D) = hrať s, spoluúčinkovať, zahrať si
+- 3 V ein_spielen [ˈaɪnʃpiːlən], hat (A, sich A) = nahrať, zarobiť (tržby), zohrať sa
+@ humans/art-entertainment.txt < malen
+- 3 V be|malen [bəˈmaːlən], hat (A) = pomaľovať, vymaľovať
+@ abstract/shape-form.txt < Form
+- 3 V formieren [fɔʁˈmiːʁən], hat (A, sich A) = formovať, zoskupiť (sa)
+@ abstract/shape-form.txt < winden
+- 3 V über|winden [yːbɐˈvɪndən], überwindet/überwand/überwunden [yːbɐˈvɪndət/yːbɐˈvant/yːbɐˈvʊndən], hat (A, sich A) = prekonať, premôcť
+@ abstract/space-position.txt < treiben
+- 3 V voran_treiben [foˈʁantʁaɪbən], treibt voran/trieb voran/vorangetrieben [tʁaɪpt foˈʁan/tʁiːp foˈʁan/foˈʁanɡətʁiːbən], hat (A) = posúvať dopredu, urýchliť
+- 3 V ver|treiben [fɛɐˈtʁaɪbən], vertreibt/vertrieb/vertrieben [fɛɐˈtʁaɪpt/fɛɐˈtʁiːp/fɛɐˈtʁiːbən], hat (A) = vyhnať, odohnať, predávať
+- 3 V über|treiben [yːbɐˈtʁaɪbən], übertreibt/übertrieb/übertrieben [yːbɐˈtʁaɪpt/yːbɐˈtʁiːp/yːbɐˈtʁiːbən], hat (A) = preháňať
+@ abstract/space-position.txt < fallen
+- 3 V ent|fallen [ɛntˈfalən], entfällt/entfiel/entfallen [ɛntˈfɛlt/ɛntˈfiːl/ɛntˈfalən], ist (D, auf A) = vypadnúť, pripadnúť, odpadnúť
+@ abstract/space-position.txt < kommen
+- 3 V auf_kommen [ˈaʊfkɔmən], kommt auf/kam auf/aufgekommen [kɔmt aʊf/kaːm aʊf/ˈaʊfɡəkɔmən], ist (für A) = vzniknúť, objaviť sa, uhradiť
+- 3 V hinzu_kommen [hɪnˈtsuːkɔmən], kommt hinzu/kam hinzu/hinzugekommen [kɔmt hɪnˈtsuː/kaːm hɪnˈtsuː/hɪnˈtsuːɡəkɔmən], ist = pristúpiť, pribudnúť
+- 3 V aus_kommen [ˈaʊskɔmən], kommt aus/kam aus/ausgekommen [kɔmt aʊs/kaːm aʊs/ˈaʊsɡəkɔmən], ist (mit D) = vyjsť, zaobísť sa
+@ abstract/space-position.txt < gehen
+- 3 V ent|gehen [ɛntˈɡeːən], entgeht/entging/entgangen [ɛntˈɡeːt/ɛntˈɡɪŋ/ɛntˈɡaŋən], ist (D) = uniknúť, ujsť
+- 3 V ver|gehen [fɛɐˈɡeːən], vergeht/verging/vergangen [fɛɐˈɡeːt/fɛɐˈɡɪŋ/fɛɐˈɡaŋən], ist = plynúť, ubehnúť, pominúť
+- 3 V voran_gehen [foˈʁanɡeːən], geht voran/ging voran/vorangegangen [ɡeːt foˈʁan/ɡɪŋ foˈʁan/foˈʁanɡəɡaŋən], ist (D) = ísť vpredu, predchádzať, napredovať
+- 3 V los_gehen [ˈloːsɡeːən], geht los/ging los/losgegangen [ɡeːt loːs/ɡɪŋ loːs/ˈloːsɡəɡaŋən], ist = vyraziť, začať sa
+@ abstract/space-position.txt < Lage
+- 3 V ver|lagern [fɛɐˈlaːɡɐn], hat (A, sich A) = presunúť, premiestniť
+@ abstract/space-position.txt < Stelle
+- 3 V heraus_stellen [hɛˈʁaʊsʃtɛlən], hat (A, sich A) = zdôrazniť, ukázať sa
+- 3 V unter|stellen [ʊntɐˈʃtɛlən], hat (D A) = pripisovať, podsúvať
+@ abstract/relation-change.txt < holen
+- 3 V nach_holen [ˈnaːxhoːlən], hat (A) = dohnať, nahradiť (zameškané)
+- 3 V ab_holen [ˈapˌhoːlən], hat (A) = vyzdvihnúť, prísť po (A)
+@ abstract/relation-change.txt < legen
+- 3 V auf_legen [ˈaʊfleːɡən], hat (A) = položiť navrch, vydať, zavesiť (slúchadlo)
+- 3 V hinter|legen [hɪntɐˈleːɡən], hat (A) = uložiť, zložiť (do úschovy)
+@ abstract/relation-change.txt < Sorte
+- 3 V sortieren [zɔʁˈtiːʁən], hat (A) = triediť, zoraďovať
+@ abstract/relation-change.txt < sperren
+- 3 V ver|sperren [fɛɐˈʃpɛʁən], hat (A) = zatarasiť, zablokovať
+@ abstract/relation-change.txt < prägen
+- 3 V aus_prägen [ˈaʊsʃpʁɛːɡən], hat (A, sich A) = vyformovať, vyvinúť (sa)
+@ abstract/relation-change.txt < geben
+- 3 V vor_geben [ˈfoːɐɡeːbən], gibt vor/gab vor/vorgegeben [ɡiːpt foːɐ/ɡaːp foːɐ/ˈfoːɐɡəɡeːbən], hat (A) = určiť, predpísať, predstierať
+@ abstract/relation-change.txt < bekommen
+- 3 V mit_bekommen [ˈmɪtbəkɔmən], bekommt mit/bekam mit/mitbekommen [bəˈkɔmt mɪt/bəˈkaːm mɪt/ˈmɪtbəkɔmən], hat (A) = zaregistrovať, dostať na cestu
+@ abstract/relation-change.txt < liefern
+- 3 V be|liefern [bəˈliːfɐn], hat (A, mit D) = zásobovať, dodávať
+@ abstract/relation-change.txt < lassen
+- 3 V aus_lassen [ˈaʊslasən], lässt aus/ließ aus/ausgelassen [lɛst aʊs/liːs aʊs/ˈaʊsɡəlasən], hat (A) = vynechať, vypustiť
+@ abstract/relation-change.txt < Wirklichkeit
+- 3 V ver|wirklichen [fɛɐˈvɪʁklɪçən], hat (A, sich A) = uskutočniť, zrealizovať
+@ abstract/relation-change.txt < regeln
+- 3 V regulieren [ʁeɡuˈliːʁən], hat (A) = regulovať, upraviť
+@ abstract/quality-property.txt < sicher
+- 3 V ab_sichern [ˈapzɪçɐn], hat (A, sich A) = zabezpečiť, istiť
+@ abstract/time.txt < dauern
+- 3 V an_dauern [ˈandaʊɐn], hat = trvať, pokračovať
+@ abstract/time.txt < Pause
+- 3 V pausieren [paʊˈziːʁən], hat = robiť prestávku, prerušiť
+@ life/body-actions.txt < liegen
+- 3 V unter|liegen [ʊntɐˈliːɡən], unterliegt/unterlag/unterlegen [ʊntɐˈliːkt/ʊntɐˈlaːk/ʊntɐˈleːɡən], hat/ist (D) = podľahnúť, podliehať
+@ life/body-actions.txt < ziehen
+- 3 V ent|ziehen [ɛntˈtsiːən], entzieht/entzog/entzogen [ɛntˈtsiːt/ɛntˈtsoːk/ɛntˈtsoːɡən], hat (D A, sich D) = odňať, uniknúť
+@ life/body-actions.txt < heben
+- 3 V be|heben [bəˈheːbən], behebt/behob/behoben [bəˈheːpt/bəˈhoːp/bəˈhoːbən], hat (A) = odstrániť (poruchu), napraviť
+@ life/body-actions.txt < binden
+- 3 V ein_binden [ˈaɪnbɪndən], bindet ein/band ein/eingebunden [ˈbɪndət aɪn/bant aɪn/ˈaɪnɡəbʊndən], hat (A, in A) = zapojiť, zviazať (knihu)
+@ life/body-actions.txt < greifen
+- 3 V zurück_greifen [tsuˈʁʏkɡʁaɪfən], greift zurück/griff zurück/zurückgegriffen [ɡʁaɪft tsuˈʁʏk/ɡʁɪf tsuˈʁʏk/tsuˈʁʏkɡəɡʁɪfən], hat (auf A) = siahnuť (po), použiť, využiť
+- 3 V auf_greifen [ˈaʊfɡʁaɪfən], greift auf/griff auf/aufgegriffen [ɡʁaɪft aʊf/ɡʁɪf aʊf/ˈaʊfɡəɡʁɪfən], hat (A) = podchytiť, zadržať, prevziať (tému)
+@ life/body-actions.txt < schleppen
+- 3 V ver|schleppen [fɛɐˈʃlɛpən], hat (A) = odvliecť, zdržiavať
+@ life/body-actions.txt < strecken
+- 3 V sich er|strecken [zɪç ɛɐˈʃtʁɛkən], hat (über A) = rozprestierať sa, siahať
+@ life/body-actions.txt < wickeln
+- 3 V ver|wickeln [fɛɐˈvɪkəln], hat (A, in A) = zapliesť, zaplietať
+@ life/body-actions.txt < zeigen
+- 3 V auf_zeigen [ˈaʊftsaɪɡən], hat (A) = poukázať, ukázať
+@ life/body-actions.txt < stehen
+- 3 V über|stehen [yːbɐˈʃteːən], übersteht/überstand/überstanden [yːbɐˈʃteːt/yːbɐˈʃtant/yːbɐˈʃtandən], hat (A) = prestať, prekonať, zvládnuť
+@ life/body.txt < Körper
+- 3 V ver|körpern [fɛɐˈkœʁpɐn], hat (A) = stelesňovať, zosobňovať
+@ life/animals.txt < Beute
+- 3 V er|beuten [ɛɐˈbɔʏtən], hat (A) = ukoristiť
+@ humans/language-communication.txt < Name
+- 3 V be|nennen [bəˈnɛnən], benennt/benannte/benannt [bəˈnɛnt/bəˈnantə/bəˈnant], hat (A) = pomenovať, určiť
+@ humans/language-communication.txt < schreiben
+- 3 V aus_schreiben [ˈaʊsʃʁaɪbən], schreibt aus/schrieb aus/ausgeschrieben [ʃʁaɪpt aʊs/ʃʁiːp aʊs/ˈaʊsɡəʃʁiːbən], hat (A) = vypísať, napísať celým slovom
+@ humans/language-communication.txt < fragen
+- 3 V hinter|fragen [hɪntɐˈfʁaːɡən], hat (A) = spochybniť, prehodnotiť
+@ humans/language-communication.txt < sagen
+- 3 V ver|sagen [fɛɐˈzaːɡən], hat (D A) = zlyhať, odoprieť
+@ humans/language-communication.txt < fordern
+- 3 V an_fordern [ˈanfɔʁdɐn], hat (A) = vyžiadať si
+@ humans/work-industry.txt < machen
+- 3 V weiter_machen [ˈvaɪtɐmaxən], hat (mit D) = pokračovať
+@ humans/knowledge-education.txt < üben
+- 3 V ver|üben [fɛɐˈyːbən], hat (A) = spáchať, vykonať
+@ humans/knowledge-education.txt < Schule
+- 3 V schulen [ˈʃuːlən], hat (A) = školiť, vyškoliť
+@ humans/knowledge-education.txt < Differenz
+- 3 V differenzieren [dɪfəʁɛnˈtsiːʁən], hat (A, zwischen D) = rozlišovať, diferencovať
+@ abstract/quantity-number.txt < steigern
+- 3 V ver|steigern [fɛɐˈʃtaɪɡɐn], hat (A) = dražiť, vydražiť
+@ humans/family-social.txt < Geschenk
+- 3 V ver|schenken [fɛɐˈʃɛŋkən], hat (A) = darovať, rozdať
+@ humans/family-social.txt < Gast
+- 3 V gastieren [ɡasˈtiːʁən], hat (in D) = hosťovať
+@ humans/transport-travel.txt < Einreise
+- 3 V ein_reisen [ˈaɪnʁaɪzən], ist (in A) = vstúpiť do krajiny, prísť do krajiny
+@ humans/transport-travel.txt < fahren
+- 3 V an_fahren [ˈanfaːʁən], fährt an/fuhr an/angefahren [fɛːɐt an/fuːɐ an/ˈanɡəfaːʁən], hat/ist (A) = zraziť, rozbehnúť sa, privážať
+- 3 V ein_fahren [ˈaɪnfaːʁən], fährt ein/fuhr ein/eingefahren [fɛːɐt aɪn/fuːɐ aɪn/ˈaɪnɡəfaːʁən], hat/ist = vojsť, vchádzať (do stanice), zvoziť úrodu
+@ humans/technology.txt < laden
+- 3 V be|laden [bəˈlaːdən], belädt/belud/beladen [bəˈlɛːt/bəˈluːt/bəˈlaːdən], hat (mit D) = naložiť
+@ humans/technology.txt < digital
+- 3 V digitalisieren [diɡitaliˈziːʁən], hat (A) = digitalizovať
+@ humans/technology.txt < Konstruktion
+- 3 V konstruieren [kɔnstʁuˈiːʁən], hat (A) = zostrojiť, konštruovať
+@ humans/home-dwelling.txt < heizen
+- 3 V be|heizen [bəˈhaɪtsən], hat (A) = vykurovať, ohrievať
+@ humans/society-law-politics.txt < Sanktion
+- 3 V sanktionieren [zaŋktsjoˈniːʁən], hat (A) = sankcionovať, schváliť
+@ humans/society-law-politics.txt < Kooperation
+- 3 V kooperieren [koopeˈʁiːʁən], hat (mit D) = spolupracovať
+@ humans/society-law-politics.txt < Diskriminierung
+- 3 V diskriminieren [dɪskʁimiˈniːʁən], hat (A) = diskriminovať
+@ humans/society-law-politics.txt < Revision
+- 3 V revidieren [ʁeviˈdiːʁən], hat (A) = revidovať, prehodnotiť
+@ humans/health-medicine.txt < Praxis
+- 3 V praktizieren [pʁaktiˈtsiːʁən], hat (A) = praktizovať, vykonávať
+@ natural-world/matter-energy.txt < Feuer
+- 3 V feuern [ˈfɔʏɐn], hat (A, auf A) = strieľať, vyhodiť (z práce), kúriť
+@ cognitive/perception.txt < sehen
+- 3 V sichten [ˈzɪçtən], hat (A) = zazrieť, preskúmať, prezrieť
+@ cognitive/emotion.txt < Empörung
+- 3 V empören [ɛmˈpøːʁən], hat (A, sich A, über A) = pobúriť, rozhorčiť, pobúriť sa
+@ cognitive/emotion.txt < Frustration
+- 3 V frustrieren [fʁʊsˈtʁiːʁən], hat (A) = frustrovať
+@ cognitive/emotion.txt < ärgern
+- 3 V ver|ärgern [fɛɐˈɛʁɡɐn], hat (A) = nahnevať, popudiť
+@ cognitive/mind-thought.txt < schließen
+- 3 V an_schließen [ˈanʃliːsən], schließt an/schloss an/angeschlossen [ʃliːst an/ʃlɔs an/ˈanɡəʃlɔsən], hat (A, sich D) = pripojiť, pripojiť sa
+@ humans/clothing.txt < passen
+- 3 V auf_passen [ˈaʊfpasən], hat (auf A) = dávať pozor, strážiť
+@ cognitive/mind-thought.txt < wissen
+- 3 V be|kennen [bəˈkɛnən], bekennt/bekannte/bekannt [bəˈkɛnt/bəˈkantə/bəˈkant], hat (A, sich zu D) = priznať, hlásiť sa (k D)
+
+# ---------- verbs without a root: main lines ----------
+@ abstract/relation-change.txt # change-events
+3 V kompensieren [kɔmpɛnˈziːʁən], hat (A) = kompenzovať, vyrovnať
+3 V ver|tiefen [fɛɐˈtiːfən], hat (A, sich A) = prehĺbiť, ponoriť sa
+3 V ver|langsamen [fɛɐˈlaŋzaːmən], hat (A, sich A) = spomaliť
+3 V wandeln [ˈvandəln], hat (A, sich A) = meniť, premeniť, kráčať
+3 V festigen [ˈfɛstɪɡən], hat (A, sich A) = upevniť, posilniť
+3 V minimieren [miniˈmiːʁən], hat (A) = minimalizovať, znížiť na minimum
+3 V variieren [vaʁiˈiːʁən], hat (A) = obmieňať, líšiť sa
+3 V an_regen [ˈanʁeːɡən], hat (A) = podnietiť, povzbudiť
+3 V schüren [ˈʃyːʁən], hat (A) = podnecovať, rozdúchavať
+3 V be|feuern [bəˈfɔʏɐn], hat (A) = podnecovať, rozdúchavať
+3 V kappen [ˈkapən], hat (A) = odseknúť, skrátiť, prerušiť
+3 V aus_scheiden [ˈaʊsʃaɪdən], scheidet aus/schied aus/ausgeschieden [ˈʃaɪdət aʊs/ʃiːt aʊs/ˈaʊsɡəʃiːdən], ist (aus D) = vypadnúť, vystúpiť, odísť
+3 V voll|ziehen [fɔlˈtsiːən], vollzieht/vollzog/vollzogen [fɔlˈtsiːt/fɔlˈtsoːk/fɔlˈtsoːɡən], hat (A, sich A) = vykonať, uskutočniť, odohrať sa
+3 V resultieren [ʁezʊlˈtiːʁən], hat (aus D) = vyplývať, vyústiť
+@ abstract/relation-change.txt # action-and-use
+3 V ver|decken [fɛɐˈdɛkən], hat (A) = zakrývať, zastierať
+3 V be|stücken [bəˈʃtʏkən], hat (A, mit D) = vybaviť, osadiť
+3 V ein_klemmen [ˈaɪnklɛmən], hat (A) = zovrieť, zakliniť
+3 V be|tätigen [bəˈtɛːtɪɡən], hat (A, sich A) = ovládať, uviesť do činnosti, venovať sa
+3 V fest_setzen [ˈfɛstzɛtsən], hat (A, sich A) = stanoviť, usadiť sa
+3 V schöpfen [ˈʃœpfən], hat (A) = naberať, čerpať
+3 V knüpfen [ˈknʏpfən], hat (A, an A) = viazať, nadviazať
+3 V ver|drängen [fɛɐˈdʁɛŋən], hat (A) = vytlačiť, potlačiť
+3 V missen [ˈmɪsən], hat (A) = postrádať
+3 V be|günstigen [bəˈɡʏnstɪɡən], hat (A) = zvýhodniť, napomáhať
+3 V be|anspruchen [bəˈanʃpʁʊxən], hat (A) = nárokovať si, vyžadovať
+3 V ver|wehren [fɛɐˈveːʁən], hat (D A) = odoprieť, zabrániť
+3 V plagen [ˈplaːɡən], hat (A, sich A) = trápiť, sužovať
+3 V hindern [ˈhɪndɐn], hat (A, an D) = brániť, prekážať
+3 V widmen [ˈvɪtmən], hat (D A, sich D) = venovať, venovať sa
+3 V ver|schonen [fɛɐˈʃoːnən], hat (A, von D) = ušetriť
+@ humans/work-industry.txt # making-doing
+3 V an_fertigen [ˈanfɛʁtɪɡən], hat (A) = zhotoviť, vyrobiť
+3 V basteln [ˈbastəln], hat (A) = vyrábať, kutiť
+3 V kreieren [kʁeˈiːʁən], hat (A) = vytvoriť, vymyslieť
+@ humans/technology.txt # computing-communication-devices
+3 V simulieren [zimuˈliːʁən], hat (A) = simulovať
+3 V deaktivieren [deaktiˈviːʁən], hat (A) = deaktivovať, vypnúť
+3 V personalisieren [pɛʁzonaliˈziːʁən], hat (A) = personalizovať
+@ humans/language-communication.txt # speaking
+3 V ver|deutlichen [fɛɐˈdɔʏtlɪçən], hat (A) = objasniť, znázorniť
+3 V beteuern [bəˈtɔʏɐn], hat (A) = ubezpečovať, zaprisahať sa
+3 V be|mängeln [bəˈmɛŋəln], hat (A) = kritizovať, vytýkať
+3 V monieren [moˈniːʁən], hat (A) = vytknúť, reklamovať
+3 V kontern [ˈkɔntɐn], hat (A) = oponovať, odvetiť
+3 V pochen [ˈpɔxən], hat (auf A) = trvať (na), klopať
+3 V dementieren [demɛnˈtiːʁən], hat (A) = poprieť, dementovať
+3 V schweigen [ˈʃvaɪɡən], schweigt/schwieg/geschwiegen [ʃvaɪkt/ʃviːk/ɡəˈʃviːɡən], hat (zu D) = mlčať
+@ humans/language-communication.txt # media-news
+3 V lancieren [lanˈsiːʁən], hat (A) = uviesť na trh, spustiť, nenápadne podsunúť
+3 V kursieren [kʊʁˈziːʁən], hat/ist = kolovať, cirkulovať
+3 V er|weisen [ɛɐˈvaɪzən], erweist/erwies/erwiesen [ɛɐˈvaɪst/ɛɐˈviːs/ɛɐˈviːzən], hat (A, sich A) = preukázať, ukázať sa
+3 V vor_weisen [ˈfoːɐvaɪzən], weist vor/wies vor/vorgewiesen [vaɪst foːɐ/viːs foːɐ/ˈfoːɐɡəviːzən], hat (A) = predložiť, preukázať
+@ humans/society-law-politics.txt # law-justice
+3 V in|haftieren [ɪnhafˈtiːʁən], hat (A) = uväzniť, zadržať
+3 V ver|gewaltigen [fɛɐɡəˈvaltɪɡən], hat (A) = znásilniť
+3 V ver|tagen [fɛɐˈtaːɡən], hat (A) = odložiť, preložiť
+3 V suspendieren [zʊspɛnˈdiːʁən], hat (A) = suspendovať, pozastaviť
+@ humans/society-law-politics.txt # state-politics
+3 V mobilisieren [mobiliˈziːʁən], hat (A) = mobilizovať
+3 V subventionieren [zʊpvɛntsjoˈniːʁən], hat (A) = dotovať, subvencovať
+@ humans/trade-money.txt # economy-finance
+3 V be|reichern [bəˈʁaɪçɐn], hat (A, sich A) = obohatiť, obohacovať sa
+@ humans/war-military.txt # weapons-fortification
+3 V rammen [ˈʁamən], hat (A) = vraziť do, narážať
+3 V parieren [paˈʁiːʁən], hat (A) = odraziť, odvrátiť, poslúchať
+3 V aus_rücken [ˈaʊsʁʏkən], ist = vyraziť, vyrážať (hasiči), ujsť
+@ abstract/space-position.txt # motion
+3 V dringen [ˈdʁɪŋən], dringt/drang/gedrungen [dʁɪŋt/dʁaŋ/ɡəˈdʁʊŋən], ist (in A, auf A) = preniknúť, naliehať
+3 V auf_brechen [ˈaʊfbʁɛçən], bricht auf/brach auf/aufgebrochen [bʁɪçt aʊf/bʁaːx aʊf/ˈaʊfɡəbʁɔxən], hat/ist = vyraziť, rozbiť, otvoriť násilím
+@ cognitive/emotion.txt # basic-feelings
+3 V bangen [ˈbaŋən], hat (um A) = obávať sa, báť sa (o)
+3 V staunen [ˈʃtaʊnən], hat (über A) = čudovať sa, žasnúť
+3 V er|staunen [ɛɐˈʃtaʊnən], hat (A) = udivovať, prekvapiť
+3 V faszinieren [fastsiˈniːʁən], hat (A) = fascinovať
+3 V ver|unsichern [fɛɐˈʊnzɪçɐn], hat (A) = zneistiť
+3 V ver|wöhnen [fɛɐˈvøːnən], hat (A) = rozmaznávať, hýčkať
+3 V gönnen [ˈɡœnən], hat (D A, sich D) = doprajať
+3 V er|regen [ɛɐˈʁeːɡən], hat (A) = vzrušiť, vyvolať
+3 V toben [ˈtoːbən], hat/ist = zúriť, vyvádzať
+3 V scheuen [ˈʃɔʏən], hat (A) = vyhýbať sa, báť sa
+3 V be|herbergen [bəˈhɛʁbɛʁɡən], hat (A) = ubytovať, poskytnúť prístrešie
+@ cognitive/mind-thought.txt # thinking
+3 V reflektieren [ʁeflɛkˈtiːʁən], hat (A, über A) = reflektovať, odrážať, uvažovať
+3 V interpretieren [ɪntɐpʁeˈtiːʁən], hat (A) = interpretovať, vykladať
+3 V verifizieren [veʁifiˈtsiːʁən], hat (A) = overiť, verifikovať
+3 V involvieren [ɪnvɔlˈviːʁən], hat (A) = zapojiť, zaangažovať
+@ cognitive/mind-thought.txt # problems
+3 V sich irren [zɪç ˈɪʁən], hat (in D) = mýliť sa
+@ life/life-processes.txt # life-death
+3 V ersticken [ɛɐˈʃtɪkən], hat/ist (A) = udusiť, dusiť sa

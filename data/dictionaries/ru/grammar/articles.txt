@@ -1,0 +1,14 @@
+# definite-article
+1 ART этот [ˈɛtət] = ten (určitý člen mužského rodu)
+1 P тот же [tot ʐɨ] = ten istý
+1 P тот [tot] = ten (kto)
+1 ART эта [ˈɛtə] = tá (určitý člen ženského rodu a množného čísla)
+1 ART эти [ˈɛtʲɪ] = tá (určitý člen ženského rodu a množného čísla)
+1 ART это [ˈɛtə] = to (určitý člen stredného rodu)
+2 P тот же самый [tot ʐɨ ˈsamɨj] = ten istý
+
+# indefinite-article
+1 ART один [ɐˈdʲin] = jeden
+1 ART никакой [nʲɪkɐˈkoj] = žiadny
+2 ART какой-то [kɐˈkojtə] = nejaký
+2 ART какой-нибудь [kɐˈkojnʲɪbutʲ] = nejaký

@@ -1,0 +1,298 @@
+# welle/languages/chinese words still not in apps/deutsch/zh after the 2026-10-19 sync (languages-app-sync.md)
+# by kind; line: source:line  slovak, foreign  [app note]
+
+=idioms + phrases (no app type yet) (73)
+chinese/basic:12  suffix, zmena na sloveso, 化 [huà]
+chinese/basic:13  suffix, zmena na podstatné meno, 性 [xìng]
+chinese/basic:14  suffix, zmena na príslovku, 地 [de]
+chinese/basic:17  strašne/veľmi nejaký, adjective + 得很
+chinese/basic:18  strašne/veľmi nejaký, adjective + 死了
+chinese/basic:20  absolútne, adjective + 透了
+chinese/basic:96  je / nie je ?, verb 不 verb
+chinese/basic:104  ak ... tak, 如果 [rú guǒ] ... 就 [jiù]
+chinese/basic:105  iba ak ... tak, 只有 [zhǐ yǒu] ... 才 [cái]
+chinese/basic:106  pokiaľ ... tak, 只要 [zhǐ yào] ... 就 [jiù]
+chinese/basic:107  keďže ... tak, 因为 [yīn wèi] ... 所以 [suǒ yǐ]
+chinese/basic:108  keďže ... tak, 既然 [jì rán] ... 就 [jiù]
+chinese/basic:110  hoci ... ale, 虽然 [suī rán] ... 但是 [dàn shì]
+chinese/basic:111  až keď ... tak, 等到 [děng dào] ... 再 [zài]
+chinese/basic:112  aj ... aj, 既 [jì] ... 又 [yòu]
+chinese/basic:113  ani ... ani, 既不 [jì bù] ... 也不 [yě bù]
+chinese/basic:162  vo všeobecnosti, 总的来说
+chinese/basic:164  v porovnaní s, 相对来说
+chinese/basic:165  striktne vzato, 严格来说
+chinese/phrases:11  byť v panike, 惊恐万状
+chinese/phrases:12  prekomplikovať, 画蛇添足
+chinese/phrases:13  zradiť, 过河拆桥
+chinese/phrases:14  byť nerozhodnutý, 三心二意
+chinese/phrases:16  ísť k veci, 开门见山
+chinese/phrases:18  byť vážny, 一本正经
+chinese/phrases:20  jedinečný, 绝无仅有
+chinese/phrases:21  perfektný, 十全十美
+chinese/phrases:22  preháňať, 夸大其词
+chinese/phrases:23  prekrásna, 沉鱼落雁
+chinese/phrases:24  prekrásna, 闭月羞花
+chinese/phrases:25  očarujúca, 千娇百媚
+chinese/phrases:26  vhodné podmienky, 风调雨顺
+chinese/phrases:27  prevziať iniciatívu, 先发制人
+chinese/phrases:32  všetkými možnými spôsobmi, 千方百计
+chinese/phrases:34  nezávislý, 独立自主
+chinese/phrases:35  v skratke, 总而言之
+chinese/phrases:37  byť zrejmé, 不言而喻
+chinese/phrases:38  horieť netrpezlivosťou, 心急如焚
+chinese/phrases:39  živý a čulý, 活蹦乱跳
+chinese/phrases:40  dostať nápad, 灵机一动
+chinese/phrases:41  byť roztrieštený, 四分五裂
+chinese/phrases:42  superinteligentný, 冰雪聪明
+chinese/phrases:45  prekonávať prekážky, 破关斩将
+chinese/phrases:46  koniec sveta, 天崩地裂
+chinese/phrases:47  vziať všetko naraz, 一网打尽
+chinese/phrases:49  veľmi ťažko, 好不容易
+chinese/phrases:53  hlava na hlave (dav), 人山人海
+chinese/phrases:54  veľmi rýchlo, 流星赶月
+chinese/phrases:55  déjà vu, 似曾相识
+chinese/phrases:56  zmiznúť bez stopy, 不翼而飞
+chinese/phrases:57  získať krídla, 如虎添翼
+chinese/phrases:58  veľmi opatrne, 小心翼翼
+chinese/phrases:59  urobiť všetko možné, 不遗余力
+chinese/phrases:60  pretrvávajúce obavy, 心有余悸
+chinese/phrases:61  podľa predstáv, 称心如意
+chinese/phrases:62  podlizovať sa, 卑躬屈膝
+chinese/phrases:63  vynaložiť všetko úsilie, 鞠躬尽瘁
+chinese/phrases:64  ani trošku, 一丝一毫
+chinese/phrases:65  jeden za druhým, 接二连三
+chinese/phrases:66  na pokraji kolapsu, 摇摇欲坠
+chinese/phrases:67  neustále sa meniť, 千变万化
+chinese/phrases:68  sme na jednej lodi, 兔死狐悲
+chinese/phrases:69  ani neceknúť, 一声不吭
+chinese/abstract/time:20  deň a noc (nonstop), 昼夜 [zhòu yè]
+chinese/culture/politics:54  totalita, 极权主义 [jíquán zhǔyì]
+chinese/culture/politics:57  nacizmus, 纳粹主义 [nàcuì zhǔyì]
+chinese/culture/politics:58  nacionalizmus, 民族主义 [mínzú zhǔyì]
+chinese/culture/politics:59  separatizmus, 分离主义 [fēnlí zhǔyì]
+chinese/culture/politics:60  demokracia, 民主主义 [mínzhǔ zhǔyì]
+chinese/culture/politics:63  liberalizmus, 自由主义 [zìyóu zhǔyì]
+chinese/human/family:43  priatelia a príbuzní, 亲朋好友 [qīnpéng hǎoyǒu]
+chinese/nature/weather:32  zore (červené oblaky pri západe slnka), 霞 [xiá]
+chinese/science/medicína:3  DNA, 脱氧核糖核酸 [tuōyǎng hétáng hésuān]
+
+=proper names (27)
+chinese/economy/religion:41  Halloween, 万圣节 [wànshèngjié]
+chinese/human/štáty:4  Južná Kórea, 韩国 [hánguó]
+chinese/human/štáty:8  Indonézia, 印度尼西亚 [yìndùníxīyà]
+chinese/human/štáty:9  Malajzia, 马来西亚 [mǎláixīyà]
+chinese/human/štáty:10  Filipíny, 菲律宾 [fēilǜbīn]
+chinese/human/štáty:11  Thajsko, 泰国 [tàiguó]
+chinese/human/štáty:12  Vietnam, 越南 [yuènán]
+chinese/human/štáty:17  Mongolsko, 蒙古 [měnggǔ]
+chinese/human/štáty:38  Bielorusko, 白俄罗斯 [báièluósī]
+chinese/human/štáty:52  Alžírsko, 阿尔及利亚 [āěrjílìyà]
+chinese/human/štáty:53  Maroko, 摩洛哥 [móluògē]
+chinese/human/štáty:54  Tunisko, 突尼斯 [túnísī]
+chinese/human/štáty:55  Líbya, 利比亚 [lìbǐyà]
+chinese/human/štáty:56  Sudán, 苏丹 [sūdān]
+chinese/human/štáty:57  Etiópia, 埃塞俄比亚 [āisàiébǐyà]
+chinese/human/štáty:58  Somálsko, 索马里 [suǒmǎlǐ]
+chinese/human/štáty:59  Keňa, 肯尼亚 [kěnníyà]
+chinese/human/štáty:60  Tanzánia, 坦桑尼亚 [tǎnsāngníyà]
+chinese/human/štáty:61  Nigéria, 尼日利亚 [nírìlìyà]
+chinese/human/štáty:65  Grónsko, 格陵兰 [gélínglán]
+chinese/human/štáty:69  Čile, 智利 [zhìlì]
+chinese/human/štáty:70  Peru, 秘鲁 [bìlǔ]
+chinese/human/štáty:71  Bolívia, 玻利维亚 [bōlìwéiyà]
+chinese/human/štáty:72  Kolumbia, 哥伦比亚 [gēlúnbǐyà]
+chinese/human/štáty:73  Venezuela, 委内瑞拉 [wěinèiruìlā]
+chinese/human/štáty:74  Ekvádor, 厄瓜多尔 [èguāduōěr]
+chinese/human/štáty:77  Nový Zéland, 新西兰 [xīnxīlán]
+
+=app has only a more specific word (1)
+chinese/nature/_animals/cicavce:25  hlodavec, 啮齿 [nièchǐ]  [啮齿动物 = hlodavec]
+
+=concept exists, word left out (rejected as wrong/rare, or notation differs) (63)
+chinese/abstract/action:55  zlikvidovať, 灭 [miè]
+chinese/abstract/importance:11  bežný, 俗 [sú]
+chinese/abstract/importance:12  obyčajný, 凡 [fán]
+chinese/abstract/size:2  obrovský, 巨 [jù]
+chinese/abstract/size:38  čo najviac, 尽 [jǐn]
+chinese/abstract/time:3  začiatok, 初 [chū]
+chinese/abstract/time:4  koniec, 末 [mò]
+chinese/abstract/time:47  večný, 永 [yǒng]
+chinese/culture/activity:20  víťazný, 凯 [kǎi]
+chinese/culture/ethics:2  dobrý, 善 [shàn]
+chinese/culture/law:39  nemorálny, 奸 [jiān]
+chinese/culture/politics:25  vládnuť, 治 [zhì]
+chinese/culture/politics:28  politický, 政 [zhèng]
+chinese/culture/politics:34  moc, 权 [quán]
+chinese/culture/politics:53  ideológia, 主义 [zhǔyì]
+chinese/culture/food/animal:4  hydina, 禽肉 [qínròu]
+chinese/culture/food/animal:14  párok, 肠仔 [chángzǐ]
+chinese/culture/food/fruit:12  kaki, 柿 [shì]
+chinese/culture/food/vegetable:10  paprika, 椒 [jiāo]
+chinese/economy/cloth:19  dekolt, 乳沟 [rǔ gōu]
+chinese/economy/construction:19  salón, 休息室 [xiū xi shì]
+chinese/economy/education:4  vedec, 学家 [xué jiā]
+chinese/economy/finance:21  poplatok, 费 [fèi]
+chinese/economy/finance:35  majetok, 财 [cái]
+chinese/economy/finance:39  chudobný, 贫 [pín]
+chinese/economy/health:6  vyšetriť, 诊 [zhěn]
+chinese/economy/health:57  špinavý, 污 [wū]
+chinese/economy/industry:4  hadica, 水龙 [shuǐ lóng]
+chinese/economy/religion:8  démon, 恶煞 [è shà]
+chinese/economy/retail:10  predať, 售 [shòu]
+chinese/economy/work:4  drina, 劳 [láo]
+chinese/economy/work:22  povinnosť, 责 [zé]
+chinese/economy/work:63  otrok, 奴 [nú]
+chinese/human/communication:1  jazyk, 语 [yǔ]
+chinese/human/communication:29  komentovať, 评 [píng]
+chinese/human/communication:35  diskutovať, 辩 [biàn]
+chinese/human/communication:38  navrhnúť, 议 [yì]
+chinese/human/communication:77  chváliť, 赞 [zàn]
+chinese/human/communication:131  skrytý, 隐 [yǐn]
+chinese/human/family:5  žena, 女 [nǚ]
+chinese/human/family:10  spoločník, 伴 [bàn]
+chinese/human/society:14  navštíviť, 访 [fǎng]
+chinese/human/society:15  hosť, 客 [kè]
+chinese/life/feeling:1  pocit, 情 [qíng]
+chinese/life/feeling:78  túžiť, 欲 [yù]
+chinese/life/feeling:116  úctivý, 恭 [gōng]
+chinese/life/senses:31  hlučný, 闹 [nào]
+chinese/life/senses:33  nemý, 哑巴 [yǎba]
+chinese/life/spravanie:5  zmrzačiť, 残害 [cán hài]
+chinese/life/spravanie:8  za celý život, 辈子 [bèi zi]
+chinese/life/spravanie:10  samica, 母 [mǔ]
+chinese/life/stromy:21  datľovník, 枣树 [zǎoshù]
+chinese/life/thinking:11  jednoduchý, 简 [jiǎn]
+chinese/life/thinking:22  myšlienka, 意 [yì]
+chinese/life/thinking:27  myslieť, 思 [sī]
+chinese/life/thinking:78  fantázia, 想像 [xiǎng xiàng]
+chinese/life/vision:1  farba, 色 [sè]
+chinese/nature/stromy:19  datľovník, 枣树 [zǎoshù]
+chinese/nature/terrain:34  drevo, 木 [mù]
+chinese/nature/_animals/cicavce:43  orangutan, 红猩猩 [hóng xīngxīng]
+chinese/nature/_animals/cicavce-mäsožravce:14  tchor, 臭猫 [chòumāo]
+chinese/nature/_animals/hmyz:31  voš, 虱 [shī]
+chinese/nature/_animals/tetrapoda:21  užovka, 水游蛇 [shuǐyóushé]
+
+=left out (rejected, idiom-like, or notation differs) (19)
+chinese/abstract/action:38  prísť o, 失 [shī]
+chinese/abstract/information:1  rozlíšiť, 辨 [biàn]
+chinese/abstract/information:10  odlišný, 异 [yì]
+chinese/abstract/number:7  poradové číslo, 第_ [dì]
+chinese/abstract/number:8  _razy, _次 [cì]
+chinese/abstract/number:9  _krát, _倍 [bèi]
+chinese/abstract/number:30  nano-, 纳 [nà]
+chinese/abstract/number:31  mikro-, 微 [wēi]
+chinese/abstract/number:32  mili-, 毫 [háo]
+chinese/abstract/number:33  centi-, 厘 [lí]
+chinese/abstract/number:34  mega-, 兆 [zhào]
+chinese/culture/food/vegetable:37  pažitka, 韭菜 [jiǔcài]
+chinese/economy/cloth:39  povraz, 绳 [shéng]
+chinese/economy/manufacture:5  lep, 胶 [jiāo]
+chinese/economy/war:51  byť umiestnený (vojsko), 驻 [zhù]
+chinese/economy/work:46  produkovať, 产 [chǎn]
+chinese/human/communication:110  prikázať, 令 [lìng]
+chinese/life/senses:22  hrmenie, 轰隆 [hōng lōng]
+chinese/nature/_animals/hmyz:14  garnát, 毛虾 [máoxiā]
+
+=Chinese-only names -> apps/deutsch/zh/names.txt, not concepts (owner 2026-10-19: needed only for how Chinese writes them) (101)
+chinese/culture/_people:1  Hatšepsut, 哈特谢普苏特
+chinese/culture/_people:2  Nefertiti, 娜芙蒂蒂
+chinese/culture/_people:3  Tutanchamón, 图坦卡蒙
+chinese/culture/_people:5  Konfucius, 孔子
+chinese/culture/_people:6  Sun-c, 孙武
+chinese/culture/_people:8  Archimedes, 阿基米德
+chinese/culture/_people:9  Aristoteles, 亚里士多德
+chinese/culture/_people:10  Pytagoras, 毕达哥拉斯
+chinese/culture/_people:11  Sokrates, 苏格拉底
+chinese/culture/_people:13  Alexander Veľký, 亚历山大大帝
+chinese/culture/_people:14  Cicero, 西塞罗
+chinese/culture/_people:15  Július Cézar, 儒略.恺撒
+chinese/culture/_people:16  Kleopatra, 埃及艳后
+chinese/culture/_people:17  Marcus Aurelius, 马可.奥勒留
+chinese/culture/_people:18  Spartakus, 斯巴达克斯
+chinese/culture/_people:20  Albert Einstein, 阿尔伯特.爱因斯坦
+chinese/culture/_people:21  Charles Darwin, 查尔斯.达尔文
+chinese/culture/_people:22  Dmitrij Mendelejev, 德米特里.门捷列夫
+chinese/culture/_people:23  Galileo Galilei, 伽利略.伽利莱
+chinese/culture/_people:24  Isaac Newton, 艾萨克.牛顿
+chinese/culture/_people:26  Jules Verne, 儒勒.凡尔纳
+chinese/culture/_people:27  Leonardo da Vinci, 列奥纳多.达.芬奇
+chinese/culture/_people:28  Tolkien, 托尔金
+chinese/culture/_people:29  William Shakespeare, 威廉.莎士比亚
+chinese/culture/_people:31  Beethoven, 贝多芬
+chinese/culture/_people:33  Jurij Gagarin, 尤里.加加林
+chinese/culture/_people:34  Krištof Kolumbus, 克里斯托弗.哥伦布
+chinese/culture/_people:36  Abraham Lincoln, 亚伯拉罕.林肯
+chinese/culture/_people:37  Adolf Hitler, 阿道夫.希特勒
+chinese/culture/_people:38  Džingischán, 成吉思汗
+chinese/culture/_people:39  Napoleon Bonaparte, 拿破仑.波拿巴
+chinese/economy/religion:36  Ježiš, 耶稣 [yē sū]
+chinese/economy/religion:37  Eva, 夏娃 [xià wá]
+chinese/human/mestá:1  Londýn, 伦敦 [lúndūn]
+chinese/human/mestá:2  Paríž, 巴黎 [bālí]
+chinese/human/mestá:3  Rím, 罗马 [luómǎ]
+chinese/human/mestá:5  Atény, 雅典 [yǎdiǎn]
+chinese/human/mestá:6  Madrid, 马德里 [mǎdélǐ]
+chinese/human/mestá:7  Barcelona, 巴塞罗那 [bāsàiluónà]
+chinese/human/mestá:8  Lisabon, 里斯本 [lǐsīběn]
+chinese/human/mestá:9  Miláno, 米兰 [mǐlán]
+chinese/human/mestá:10  Benátky, 威尼斯 [wēinísī]
+chinese/human/mestá:11  Florencia, 佛罗伦萨 [fóluólúnsà]
+chinese/human/mestá:12  Janov, 热那亚 [rènàyà]
+chinese/human/mestá:13  Neapol, 拿波利 [nábōlì]
+chinese/human/mestá:15  Viedeň, 维也纳 [wéiyěnà]
+chinese/human/mestá:16  Berlín, 柏林 [bólín]
+chinese/human/mestá:17  Mníchov, 慕尼黑 [mùníhēi]
+chinese/human/mestá:18  Kolín, 科隆 [kēlóng]
+chinese/human/mestá:19  Praha, 布拉格 [bùlāgé]
+chinese/human/mestá:20  Varšava, 华沙 [huáshā]
+chinese/human/mestá:21  Budapešť, 布达佩斯 [bùdápèisī]
+chinese/human/mestá:22  Kodaň, 哥本哈根 [gēběnhāgēn]
+chinese/human/mestá:23  Štokholm, 斯德哥尔摩 [sīdégēěrmó]
+chinese/human/mestá:24  Brusel, 布鲁塞尔 [bùlǔsàiěr]
+chinese/human/mestá:25  Amsterdam, 阿姆斯特丹 [āmǔsītèdān]
+chinese/human/mestá:26  Zürich, 苏黎世 [sūlíshì]
+chinese/human/mestá:27  Ženeva, 日内瓦 [rìnèiwǎ]
+chinese/human/mestá:29  Káhira, 开罗 [kāi luó]
+chinese/human/mestá:30  Tokio, 东京 [dōng jīng]
+chinese/human/mestá:31  Peking, 北京 [běi jīng]
+chinese/human/mestá:32  Bangkok, 曼谷 [màn gǔ]
+chinese/human/mestá:34  Moskva, 莫斯科 [mò sī kē]
+chinese/human/mestá:35  Kyjev, 基辅 [jī fǔ]
+chinese/human/mestá:36  Bukurešť, 布加勒斯特 [bù jiā lè sī tè]
+chinese/nature/_animals/dinosaury:3  triceratops, 三角龙 [sānjiǎo lóng]
+chinese/nature/_animals/dinosaury:4  styracosaurus, 戟龙 [jǐ lóng]
+chinese/nature/_animals/dinosaury:5  pachycephalosaurus, 厚头龙 [hòutóu lóng]
+chinese/nature/_animals/dinosaury:7  stegosaurus, 剑龙 [jiàn lóng]
+chinese/nature/_animals/dinosaury:8  ankylosaurus, 甲龙 [jiǎ lóng]
+chinese/nature/_animals/dinosaury:10  iguanodon, 禽龙 [qín lóng]
+chinese/nature/_animals/dinosaury:11  parasaurolophus, 副栉龙 [fùzhì lóng]
+chinese/nature/_animals/dinosaury:12  corythosaurus, 冠龙 [guān lóng]
+chinese/nature/_animals/dinosaury:14  allosaurus, 异特龙 [yìtè lóng]
+chinese/nature/_animals/dinosaury:15  carnotaurus, 食肉牛龙 [shíròuniú lóng]
+chinese/nature/_animals/dinosaury:16  spinosaurus, 棘龙 [jí lóng]
+chinese/nature/_animals/dinosaury:17  carcharodontosaurus, 鲨齿龙 [shāchǐ lóng]
+chinese/nature/_animals/dinosaury:18  dilophosaurus, 双脊龙 [shuāngjí lóng]
+chinese/nature/_animals/dinosaury:20  spinosaurus, 脊背龙 [jǐbèi lóng]
+chinese/nature/_animals/dinosaury:21  tyrannosaurus, 霸王龙 [bàwáng lóng]
+chinese/nature/_animals/dinosaury:23  deinonychus, 恐爪龙 [kǒngzhǎo lóng]
+chinese/nature/_animals/dinosaury:24  oviraptor, 偷蛋龙 [tōudàn lóng]
+chinese/nature/_animals/dinosaury:25  troodon, 伤齿龙 [shāngchǐ lóng]
+chinese/nature/_animals/dinosaury:26  dromaeosaurus, 驰龙 [chí lóng]
+chinese/nature/_animals/dinosaury:27  therizinosaurus, 镰刀龙 [liándāo lóng]
+chinese/nature/_animals/dinosaury:29  diplodocus, 梁龙 [liáng lóng]
+chinese/nature/_animals/dinosaury:30  apatosaurus, 雷龙 [léi lóng]
+chinese/nature/_animals/dinosaury:31  brachiosaurus, 腕龙 [wàn lóng]
+chinese/nature/vesmir:17  Plejády, 昴宿星团 [mǎoxiù xīngtuán]
+chinese/nature/vesmir:33  Paleozoik, 古生代
+chinese/nature/vesmir:34  Kambrium, 寒武纪
+chinese/nature/vesmir:35  Ordovik, 奥陶纪
+chinese/nature/vesmir:36  Silúr, 志留纪
+chinese/nature/vesmir:37  Devón, 泥盆纪
+chinese/nature/vesmir:38  Karbón, 石炭纪
+chinese/nature/vesmir:39  Perm, 二叠纪
+chinese/nature/vesmir:40  Mezozoik, 中生代
+chinese/nature/vesmir:41  Trias, 三叠纪
+chinese/nature/vesmir:42  Jura, 侏罗纪
+chinese/nature/vesmir:43  Krieda, 白垩纪
+chinese/nature/vesmir:44  Kenozoik, 新生代

@@ -1,0 +1,27 @@
+# welle/languages/francais words still not in apps/deutsch/fr after the 2026-10-19 sync (languages-app-sync.md)
+# by kind; line: source:line  slovak, foreign  [app note]
+
+=proper names (2)
+francais/human-social:45  Vianoce, Noël [noel]
+francais/human-social:46  Veľká noc, Pâques [pak]
+
+=grammar notes (4)
+francais/abstract-grammar:3  môj, mien [mjẽ]
+francais/abstract-grammar:6  tvoj, tien [tjẽ]
+francais/abstract-grammar:19  tento, ce ... -ci
+francais/abstract-grammar:20  tamten, ce ... -là
+
+=spelling variant of an app word (no action; a few welle typos) (5)
+francais/human-food:103  arašid, cacahouète  [cacahuète = arašid]
+francais/human-travel:57  batožina, bagage [bagaʒ]  [bagages = batožina]
+francais/life-move:25  zadok, fesse [fes]  [fesses = zadok]
+francais/life-plant:80  pomaranč, oranger [orãʒe]  [orange = oranžový/pomaranč]
+francais/life-plant:100  arašid, cacahouète [kakawet]  [cacahuète = arašid]
+
+=concept exists, word left out (rejected as wrong/rare, or notation differs) (2)
+francais/abstract-logic:5  vyplývať, découler de [dekule]
+francais/world-energy:30  horenie, ignition [iɲisjõ]
+
+=left out (rejected, idiom-like, or notation differs) (2)
+francais/human-food:53  okoreniť, poivrer [pwavre]
+francais/human-story:32  vymyslený, imaginé [imaʒine]

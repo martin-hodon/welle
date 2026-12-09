@@ -1,0 +1,148 @@
+#Basic
+Edge: line joining two vertices
+Vertex: point shared by lines
+
+Congruent: with same shape and size (can be mirror image)
+
+#angles
+size
+- Acute: <90
+- Right: 90
+- Obtuse: <180
+- Straight: 180
+- Reflex: >180
+units
+- Degree: 360
+- Turn: 1
+- Radian: 2π
+- Gradian (gon): 400
+
+#Intersection
+Perpendicular: intersection is right angle
+Parallel: no intersection
+
+#Conic section: quadratic curve
+Focus: point defining curve
+Directrix: line defining curve
+Latus rectum: parallel to directrix, through focus
+Eccentricity: characterizes shape, infinity for straight line
+Dandelin spheres: tangent to both cone and curve plane
+--
+Circle
+- special type of ellipse (single focus point)
+- eccentricity 0
+Ellipse
+- locus of points with constant distance from two focus points
+- eccentricity 0 to 1
+Parabola
+- locus of points equidistant from focus and straight directrix
+- special type of hyperbola (directrix with infinite radius)
+- eccentricity 1
+Hyperbola
+- locus of points with constant difference of distances from two focus points
+- locus of points equidistant from focus and circular directrix
+- eccentricity over 1
+
+#Circle
+- x*x + y*y = r*r
+- x = a + cos t, y = b + sin t
+- Area: π*r*r
+- Perimeter: 2*π*r (circumference)
+Arc: part of circle
+Secant: straight line sharing two points with circle
+Tangent: straight line sharing one point with circle
+Radius (r): distance to center
+Diameter (d): 2x radius
+
+#Semicircles
+Arbelos: 3 semicircles, centers on straight line
+Crescent: symmetric, 2 semicircles
+Salinon: symmetric, 4 semicircles, centers on straight line
+
+#Triangle
+- area: 1/2 * base * height
+- sum of angles is 180
+Circumcircle: passing all vertices
+- Circumcenter: center of circumcircle, intersection of perpendicular bisectors
+Incircle: tangent to all edges
+- Incenter: center of incircle, intersection of angle bisectors
+Hypotenuse: edge opposite to right angle
+Trigonometric function
+- relate angle of right-angle triangle to ratio of two sides
+- Sine: opposite to hypotenuse
+- Cosine: adjacent to hypotenuse
+- Tangent: opposite to adjacent
+- Cosecant: sine reciprocal
+- Secant: cosine reciprocal
+- Cotangent: tangent reciprocal
+Right-angle triangle
+- Pythagorean theorem: a^2 + b^2 = c^2 (where c is hypotenuse)
+- Pythagorean triple: side lengths of right-angle triangle
+- Inverse Pythagorean theorem: 1/a^2 + 1/b^2 = 1/h^2 (where h is perpendicular to hypotenuse)
+Primitive Pythagorean triple: a/b/c are coprime
+- smallest triple is 3,4,5
+- exactly one of a/b/c is divisible by each of 3/4/5
+- 60 is largest divisor of a*b*c
+Napoleon's theorem: if equilateral triangles are formed on sides then their centers form equilateral triangle, proof by symmetry
+
+#Polygon: 2D shape, closed lines connecting points
+- n-polygon can be split into n-2 triangles
+=Triangle: 3 vertices
+Isosceles triangle: 2 sides same length
+Equilateral triangle: all sides same length
+Right triangle: 90 degrees angle
+Acute triangle: all angles under 90 degrees
+Obtuse triangle: angle over 90 degrees
+=Pentagon: 5 vertices
+=Hexagon: 6 vertices
+=Quadrilateral: 4 vertices
+Kite: reflection symmetry, made of 2 congruent triangles
+Trapezoid: 1 pair of parallel sides
+Parallelogram: 2 pairs of parallel sides
+- Rectangle: all right angles
+- Square: all right angles, all sides same size
+- Rhombus: all sides same length (diamond)
+- Rhomboid: no right angles, adjacent sides different length
+- Parallelogram law: sum of squares of sides equals sum of squares of diagonals
+
+Euclidean geometry: flat plane
+Elliptic geometry: surface of sphere
+- all lines intersect (no parallel lines)
+Hyperbolic geometry: parallel lines only share one point
+- infinitely many parallel lines through one point
+- infinitely many non-parallel non-intersecting lines
+Poincaré disk model: 2D hyperbolic geometry
+- straight lines are arcs within disc orthogonal to disc boundary
+Klein disk model: 2D hyperbolic geometry
+- straight lines are chords within disc
+
+Cartesian coordinate system: uniquely specifies each point in plane as ordered pair of real numbers
+- Origin: fixed reference point, intersection of axes
+- Axes: perpendicular lines, measure signed distance from origin
+
+#curve
+Cusp: point where direction reverses
+=parametric
+- Bézier curve: defined by paths moving along straight lines between control points
+- B-spline: defined by blending control points with basis function
+- Polynomial curve: defined by polynomial
+=Roulette: point on curve rolling along another curve
+- Cycloid: point on circle rolling along straight line
+- Trochoid: point inside/outside circle rolling along straight line
+- Cardioid: point on circle rolling around same-size circle
+- Limaçon: point inside/outside circle rolling around same-sized circle
+- Epicycloid: point on circle rolling around circle
+- Epitrochoid: point inside/outside circle rolling around circle
+- Hypocycloid: point on circle rolling inside circle
+- Hypotrochoid: point inside/outside circle rolling inside circle
+
+#3D by revolving 2D
+Sphere: circle around its axis
+- Great circle: intersection of sphere and plane passing through its center
+Torus: circle around external axis (doughnut)
+Spheroid: ellipse around its axis
+Lemon: circular arc of angle under 180 degrees
+- Fusiform: elongated
+Apple: circular arc of angle over 180 degrees
+Cone: right triangle around its leg
+Cylinder: rectangle around its side

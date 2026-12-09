@@ -1,0 +1,255 @@
+# metals-and-stones
+N minerál
+N kov
+N železo
+AN železný
+N zlato
+AN zlatý
+N striebro
+AN strieborný
+N meď
+N olovo
+N zinok
+N ortuť
+N bronz
+N mosadz
+N hrdza
+AN hrdzavý
+V hrdzavieť
+N uhlie
+N uhlík
+N oxid uhličitý
+N drevené uhlie
+N ropa
+N kryštál
+N diamant
+N mramor
+N žula
+N kremeň
+N ruda
+N decht
+N vosk
+N črepina -- kúsok rozbitého skla alebo keramiky
+N úlomok -- malý odlomený kúsok
+N prášok -- jemne rozdrvená látka
+N platina -- chemický prvok
+N urán -- chemický prvok
+N lítium -- chemický prvok
+N sodík -- chemický prvok
+N horčík -- chemický prvok
+N draslík -- chemický prvok
+N titán -- chemický prvok
+N chróm -- chemický prvok
+N mangán -- chemický prvok
+N kobalt -- chemický prvok
+N nikel -- chemický prvok
+
+# gases-and-elements
+N hmota
+AN materiálny
+N substancia
+N vzduch
+V vetrať
+AN vzdušný
+N plyn
+AN plynný
+N zemný plyn
+N kyslík
+N vodík
+N dusík
+N atóm
+AN atómový
+N atómová bomba
+N jadrová elektráreň
+N molekula
+N častica
+N dym
+V dymiť
+N sadze
+N popol
+N popolník
+N síra
+N masa
+AN masový
+N fosfor -- chemický prvok P
+N kremík -- chemický prvok Si
+N arzén -- chemický prvok
+N hélium -- chemický prvok
+N fluór -- chemický prvok
+N chlór -- chemický prvok
+
+# changes-of-state
+AN tekutý
+AN tuhý
+N tekutina
+N pevná látka
+AN roztopený
+V vypariť sa
+V rozpustiť
+N rozpustenie
+N rozpúšťadlo
+V absorbovať
+V kontaminovať
+V vyschnúť
+V zvlhnúť
+V leptať -- leptaním zničiť
+V lepiť sa -- priliepať sa
+V stuhnúť -- stať sa tuhým
+N lúh -- zásaditá látka, roztok
+V nafúknuť -- naplniť vzduchom
+N topenie -- prechod látky z tuhého skupenstva do kvapalného
+N odparovanie
+
+# material-properties
+N hustota
+AN mazľavý -- mastný, špinavý a lepkavý
+AN slizký -- pokrytý slizom
+N šmuha -- pruh rozmazanej farby
+N krehkosť
+N plasticita
+AN ťažný -- o kove, dá sa ťahať do drôtu
+N ťažnosť
+AN kujný
+N kujnosť
+N pružnosť
+N tuhosť
+N pevnosť materiálu -- odolnosť materiálu
+N húževnatosť
+N jemnosť
+AN drobivý
+
+# fire-light
+V horieť
+V hasiť
+AN horľavý
+N požiar
+V spáliť
+N palivo
+V vyhorieť
+V zhorieť
+N oheň
+N táborák
+N zapaľovač
+V vystreliť
+V zapáliť
+N plameň
+N iskra
+V žeraviť sa
+N žeravé uhlie
+AN žeravý
+N žiarovka
+N svetlo
+V svietiť
+AN svietivý
+V osvetliť
+N osvetlenie
+N tieň
+AN tienistý
+AN tmavý : adverb tmavo
+N tma
+V zatemniť
+AN svetlý : adverb svetlo
+N jas
+N odraz
+V zrkadliť sa
+N záblesk
+AN spálený -- popálený slnkom alebo ohňom
+N zápalná šnúra
+N knôt
+V tlieť
+N petarda
+N horenie
+
+# energy-forces
+N energia
+AN energeticky náročný
+AN energeticky účinný
+N sila
+N elektráreň
+N gravitácia
+AN úderný
+AN vyčerpávajúci : adverb vyčerpávajúco
+N magnet
+AN magnetický
+N tlak
+AN razantný : adverb razantne
+N trenie
+N žiarenie
+V žiariť
+V vyžarovať
+N impulz
+V vyslať
+V riadiť
+N prúd
+V prúdiť
+N výpadok prúdu
+N energetický obrat
+N efekt
+N emisia
+V odpudzovať -- tlačiť od seba
+V pružiť -- poddávať sa a vracať sa späť
+N odstredivá sila -- odstredivá sila
+N zotrvačnosť
+N náboj (elektrický) -- elektrický náboj
+N nabitie
+N vybitie
+
+# noise-and-silence
+N šum
+N zvuk
+V znieť
+N hluk
+V hlučať
+N tresk
+AN tichý (pokojný) : adverb ticho
+N ticho
+N ozvena
+N vibrácia
+V vibrovať
+N šuchot
+AN zvukotesný
+AN zvučný
+AN ohlušujúci
+N revanie
+
+# rustling-and-creaking
+V šuchotať
+V praskať
+V vŕzgať
+V škrípať
+V klepotať
+V plesknúť
+V čľapotať sa
+V brnkať
+V štrngať
+V žblnkať
+V zurčať
+V čľupnúť
+V drnčať
+V hrkotať
+V hrkať
+V prašťať
+
+# shrieks-and-hoots
+N rachot
+V vykríknuť
+V pišťať
+V chrčať
+V hučať
+V pípať
+V škriekať
+V hulákať
+V jačať
+V trúbiť
+V vrešťať
+V fučať
+V nôtiť si
+
+# corpus-verbs
+V filtrovať
+V rafinovať
+V elektrifikovať
+V vypaľovať
+
+# more
+N spektrum

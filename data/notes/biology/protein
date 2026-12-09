@@ -1,0 +1,654 @@
+#Protein: activity depends on 3D structure
+Prion: misfolded protein, misfolding is propagated, causes fatal diseases
+Structural motif: common 3D structure
+- Beta hairpin: 2 antiparallel strands
+- Greek key: 4 antiparallel strands, 4th adjacent to 1st
+- Zinc finger: 2 beta strands + alpha helix binding zinc ion
+- Forkhead / Winged helix: binding DNA
+
+=Secondary structure: hydrogen bonds between NH and C=O group
+Alpha helix: right-handed helix
+Beta sheet: connected beta strands
+=Tertiary structure
+All α
+- Alpha solenoid: antiparallel alpha helices form superhelix
+- Coiled coil: multiple alpha helices coiled together
+- Death fold: 6-7 alpha helices, apoptotic signaling
+All β
+- Beta barrel: antiparallel beta strands form closed toroid
+- Beta helix: parallel beta sheets form helix
+- Beta propeller: 4-8 beta sheets (of 4 antiparallel strands) form toroid around center
+α+β
+- Ferredoxin fold: βαββαβ, 4 antiparallel beta sheets between 2 alpha helices
+- DNA clamp: multimeric 6-domain ring, encircles double helix, domains made by two βαβββ repeats
+Alternating α/β
+- Thioredoxin fold: 4 beta sheets between 3 alpha helices
+- Flavodoxin fold: 5 parallel beta sheets between two alpha helix layers
+- TIM barrel: 8 parallel beta sheets and 8 alpha helices
+
+OCA1 / Tyrosinase: contains copper, converts tyrosine into melanin
+OCA2 / P protein: chloride channel, increases pH to activate tyrosinase in melanosome
+
+#Signaling - Receptor: change cell behaviour when activated
+LDL receptor (LDLR): endocytosis of LDL
+Aquaporins (AQP*): water channel, 6 transmembrane + 2 short helices, form tetramers
+==Transmembrane: cell surface
+Ion channel linked: controlled by neurotransmitters (Na+, K+, Ca+)
+- Nicotinic acetylcholine receptor: muscle contraction
+- GABA-A receptor: Cl- selective, ligand GABA, CNS inhibitory neurotransmitter
+- Glycine receptor: Cl- selective, ligand glycine, CNS inhibitory neurotransmitter
+- 5-HT3 serotonin receptors: excitatory neurotransmitter
+- Kainate receptors (KARs): glutamate, Na+ and K+
+- Capsaicin/Vanilloid receptor: body temperature regulation
+- NMDA receptor: glutamate, Ca2+, neurons, synaptic plasticity
+- AMPA receptor: glutamate, Na+, neurons, synaptic plasticity
+Enzyme linked: catalytic, growth factors and insulin
+=G-protein coupled (GPCR): 7 helices, molecular switch, GTP bound = on, GDP bound = off
+Opsins: ligand retinal (vitamin A), activation by photon, retina, vision
+- Rhodopsin: rod, no color
+- L-cone: red color
+- M-cone: green color
+- S-cone: blue color
+--
+- Histamine receptors
+- H1 receptor: smooth muscle contraction, sensory nerves stimulation
+- H2 receptor: stomach, HCl secretion
+- H3 receptor: modulates neurotransmitter release
+- H4 receptor: immune response, allergic reaction
+--
+- Opioid receptors: neurons
+- Dopamine receptors: neurons, motor control + motivation
+- Melatonin receptor: circadian rhythm, sleep promotion
+- Muscarinic acetylcholine receptors: parasympathetic NS
+- GABA-B receptor: opens K+ channel, closes Ca2+ channel, inhibitory neurotransmitter
+- 5-HT1 serotonin receptors: inhibitory neurotransmitter
+- 5-HT2C serotonin receptors: excitatory neurotransmitter, mood regulation, choroid plexus + limbic system
+- 5-HT4 serotonin receptors: excitatory neurotransmitter
+- 5-HT5 serotonin receptors: inhibitory neurotransmitter
+- 5-HT6 serotonin receptors: excitatory neurotransmitter, cortex + hippocampus, cognitive processes
+- 5-HT7 serotonin receptors: excitatory neurotransmitter, hypothalamus + thalamus, circadian rhythm
+==Intracellular / nuclear
+Transcription factors: control transcription from DNA to mRNA
+Peroxisome proliferator-activated receptor (PPAR): cellular differentiation and metabolism
+- PPAR-α (PPARA): liver, lipid metabolism and ketogenesis
+- PPAR-γ (PPARG): adipose tissue, fatty acid storage and glucose metabolism
+
+#Transcription factors: ~10% of proteins
+Autoimmune regulator (AIRE): eliminates self-reactive T cells
+T-box transcription factor T (TBXT): defines anterior-posterior axis, spine development
+Hypoxia-inducible factors (HIF): responds to hypoxia, labeled by ubiquitin for degradation if oxygen present
+Activator protein 1 (AP-1): FOS+JUN, cell proliferation/differentiation/apoptosis
+- FOSB: joins with JUN, activated by intense stimuli, neuroplasticity
+- ΔFOSB: splice variant, more stable, accumulates, triggers addiction through reward system (dendritic growth in nucleus accumbens)
+- JUN: joins with FOS*
+MYC: induces stem-like state, blocks differentiation, stimulates cell proliferation
+KLF4: induces stem-like state, slows cell cycle
+SOX2: maintains stem-like state
+OCT4: maintains stem-like state
+PRDM1 / BLIMP1: repressor, immune cells differentiation, demethylation in embryo (by DNMT repression + TET promotion)
+FOX proteins: embryonic development, forkhead box motif
+- FOXP2: role in speech / echolocation / birdsong
+
+LIN28: RNA-binding, binds and destroys miRNA precursor let7, delays aging, oncogene
+
+CREB: cellular transcription factor, recruits CBP, neuroplasticity and memory, regulates BDNF+FOS+TH genes
+- magnesium ion and leucine zipper motif facilitate DNA binding
+CREB-binding protein (CBP): transcription enzyme, acetyltransferase, neutralize histone charge to open up DNA
+- two TAZ zinc finger domains
+
+#Ubiquitin Proteasome System (UPS):
+Ubiquitin (UB*): attached to substrate proteins, marks for proteolysis, alters cellular location, affects activity
+Ubiquitin-activating enzymes (E1): activate ubiquitin and pass it to E2
+Ubiquitin-conjugating enzymes (E2): carry ubiquitin and bind with E3
+Ubiquitin ligases (E3): recognize target protein, transfer ubiquitin from E2
+Proteasomes: protein complex, degrade proteins tagged by ubiquitin using proteases, at least 4 ubiquitin monomers needed
+
+#Receptors
+Trk receptors: tyrosine kinases, regulate synaptic strength and plasticity
+
+=constitutive heterochromatin
+KAP1 / TRIM28: binds HP1, recruits SUV39, creates heterochromatin
+HP1: transient binding to methylated H3, recruits DNMT, dimerizes to collapse chromatin
+=facultative heterochromatin:
+Polycomb-group proteins (PcG): persistent gene silencing (differentiation)
+PRC1:
+PRC2: 
+- SUZ12:
+- EED:
+- RBBP4:
+- EZH1:
+- EZH2: enzyme, histone 3 methylation, overexpressed in cancers
+
+#homologous recombination
+MRN complex: find double-strand break, create two 3' single-strand overhangs
+- MRE11: chews away 5' ends
+- RAD50: binds to broken end and pairs together through zinc hook
+- NBS1 / NBN / Nibrin: recruits ATM kinase
+KAT5 / TIP60: acetylates histones to open DNA for MRN complex, activates ATM and P53 by acetylation
+ATM phosphorylates KAP1 to open chromatin
+ATM phosphorylates NBS1 to create binding sites for BRCT domain
+ATM phosphorylates CHK2 + P53 to inhibit mitosis
+RPA binds single-strand to keep it straight
+MDC1: BRCT domain, binds phosphorylated histone, recruits BRCA1
+BRCA1: promotes homologous recombination instead of non-homologous end joining, recruits BRCA2
+BRCA2: replaces RPA with RAD51
+RAD51: enzyme, search for homology, create D-loop
+ATM signal stops, P53 level drops
+
+#mitosis
+=prophase
+Haspin: histone H3 threonine phosphorylation
+Chromosomal passenger complex (CPC): 
+- Survivin: binds phosphorylated histone H3 threonine
+- Aurora B: histone H3 serine phosphorylation
+- INCENP: scaffold, activates Aurora B, binds microtubule
+- Borealin: transfer from chromosome to microtubule
+CDK1: activates Condensin by phosphorylation
+Condensin: chromosome condensation, forms DNA loops, clusters to form scaffold
+
+#meiosis
+=Prophase I: longest, homologous chromosomes pair and form crossovers
+Leptotene: duplicated chromosomes condense into long thin strands
+- SPO11: enzyme, creates double-strand breaks
+- Recombination hotspot: significantly higher frequency of crossover
+- PRDM9: determines recombination hotspots, recruits SPO11, fast evolving, can cause speciation
+Zygotene: homologous chromosomes pair
+- Synapsis: pairing of chromosomes
+- Synaptonemal complex (SC): structure between homologous chromosomes
+- Tetrad: paired up homologous chromosomes
+Pachytene: crossovers completed, typically 1-3 crossovers per chromosome
+- Chiasma: link between chromatids of homologous chromosomes, absence results in aneuploidy
+- ZMM proteins: space out crossovers evenly
+- Obligate crossover: each chromosome pair with at least one crossover
+Diplotene: synaptonemal complex disassembles, homologous chromosomes remain bound at chiasmata
+Diakinesis: chromosomes further condense, tetrads become visible
+=Metaphase I:
+=Anaphase I: homologous chromosomes split but sister chromatids remain together
+Shugoshin (SGO1): protects cohesin at centromere
+=Telophase I:
+
+#Ossification/Osteogenesis: bone tissue formation
+BMPs (Bone morphogenetic proteins): growth factors, morphogens, bone + cartilage formation
+Calcitonin: peptide hormone, reduces blood Ca+, secreted by C cells
+RANKL: apoptosis regulator
+- RANK: RANKL receptor, regulation of osteoclasts
+- Osteoprotegerin (OPG): cytokine receptor, decoy receptor, expressed by osteoblasts
+
+#Signaling - Transmitter
+#Neurotransmitter: neuron synapse
+Amino acid
+- glutamate: most abundant
+- aspartate
+- D-serine
+- GABA (gamma aminobutyric acid): inhibitory, chloride
+- glycine: inhibitory, chloride
+Gas: NO, CO, H2S
+Indolamine
+- Serotonin
+- Melatonin
+Catecholamine
+- Dopamine
+- Adrenaline
+- Noradrenaline
+Peptide
+- Oxytocin
+- Somatostatin
+- Substance P: pain information, mood regulation
+- CART (cocaine amphetamine regulated transcript)
+- Opioids: like endorphins
+- Endorphins: inhibit pain, block substance P and GABA
+
+#Signaling
+Defensin: antimicrobial and immune signaling
+Cytokine: small, do not cross cell membrane, interact with receptors on cell surface
+- Chemokine: guide direction of cell movement by change in concentration
+- Interferon: released by host cells in response to virus presence, inhibit protein synthesis, increase MHC expression
+- Interleukin: produced by leukocytes
+- Lymphokine: produced by lymphocytes
+- Pyrogene: interleukins, induce fever, migrate to brain (hypothalamus)
+- Erythropoietin (EPO): produced by kidney, stimulates red blood cell production
+
+#Antibody / Immunoglobulin (Ig)
+immune system
+large, Y-shaped, two antigen binding sites
+identifies and neutralizes foreign objects
+identifies antigen (unique molecule of pathogen)
+paratope of protein binds to epitope of antigen
+neutralize pathogen by blocking parts of its surface
+clump pathogens together (two binding sites)
+encourage complement system and attract phagocytosis
+
+IgA: mucous membranes, most numerous, 2 units, do not activate complement system, in maternal milk
+IgD: B cells membrane, activate other lymphocytes
+IgE: plasma cells, against parasitic worms, cause allergy
+IgG: plasma cells, most common, cross to fetus and protect newborn
+IgM: plasma cells, first response, 5 units, activate complement system
+
+#Muscle contraction
+Actin
+Actinin (ACTN): attachment of actin myofilaments to Z-lines
+Myosin (MYO*)
+Titin (TTN): large size, functions as spring, contraction of striated muscle tissue
+Troponin + Tropomyosin: regulate muscle contraction
+- Troponin only in skeletal/cardiac muscles
+
+#Enzyme: -ase suffix, biological catalyst
+Substrate presentation: activation of enzyme by exposure to substrate
+
+Alcohol dehydrogenases (ADH*): break down toxic alcohols into aldehydes/ketones, two zinc sites, in liver and stomach
+Thyroid peroxidase: oxidizes I- ion into I atom
+Aromatase: aromatization of androgens into estrogens by elimination of methyl group
+GULO: produces vitamin C, nonfunctional in primates + guinea pigs
+
+Hephaestin (HEPH): oxidizes iron exported by ferroportin
+Cyclooxygenase (COX): synthesis of thromboxane and prostaglandins from arachidonic acid
+Carbonic anhydrase: reversible hydration of carbon dioxide, contain zinc, regulate pH
+
+=Kinase
+Tyrosine kinase: functional on/off switch in cell
+Serine/threonine kinases: cell differentiation, apoptosis
+- Cyclin-dependent kinases (CDKs): regulation of cell cycle, activation by cyclins
+
+Protein serine/threonine phosphatase
+- Calcineurin: activates T cells
+
+=tyrosine kinase
+SRC: proto-oncogene, survival + proliferation + motility + angiogenesis
+ABL1: 
+
+=Enzyme activity
+Oxidoreductase (EC1): oxidation/reduction
+Transferase (EC2): transferring functional group
+- Kinase: transfer of phosphate from ATP to substrate
+- Polymerase: synthesis of long chains
+- Phosphorylase: addition of inorganic phosphate group (-PO4)
+- Transaminase: exchange between amino and keto acids (=O and -NH2 groups)
+- Methyltransferase: methylation of substrate (-CH3 group)
+- Acetyltransferase: acetylation of substrate (-CO-CH3 group)
+Hydrolase (EC3): hydrolysis
+- Protease / Peptidase: breaking down proteins
+- Lipase: breaking down fats
+- Amylase: breaking down starch into sugars
+- Phosphatase: removing phosphate group (-PO4)
+- Nuclease: cleave phosphodiester bond (C-O-PO2-O-C)
+- GTPase: GTP -> GDP + inorganic phosphate
+- Helicase: move along and separate two strands
+Lyase (EC4): other breaking of bond
+- Dehydratase: double/triple bond by removal of water
+Isomerase (EC5): isomerization within molecule
+- Epimerase / Racemase: inversion of stereochemistry
+- Topoisomerase: break and rejoin DNA strands to change topology
+Ligase (EC6): joining with covalent bond
+Translocase (EC7): movement across membrane
+
+=isomerase
+PIN1: flips proline preceded by phosphorylated serine/threonine
+
+=methyltransferase: transfer of methyl group from SAM
+PRMTs: arginine methylation, histone H3 or H4
+NSD1: lysine methylation, histone H3
+ASH1: lysine dimethylation, histone H3, targets HOX genes
+SETD2: lysine trimethylation, histone H3, during transcription
+SUV39: lysine methylation, histone H3, creates heterochromatin
+
+=metabolism
+Sirtuins (SIRT): deacetylase from lysine using NAD, triggered by exercise/fasting, promote DNA repair + autophagy + anti-inflammation + fat burning
+
+Telomerase: reverse transcriptase, adds repeat sequences to telomere end, in gametes
+- inactive in somatic cells, active in cancer cells
+Shelterin: protein complex protecting telomeres from DNA repairs
+
+=Transcription
+RNA polymerase:
+DSIF: pauses RNA polymerase after short distance before phosphorylation, assists afterwards
+NELF: pauses RNA polymerase after short distance before phosphorylation, leaves afterwards
+P-TEFb: CDK9 + Cyclin T, phosphorylates DSIF and NELF, promotes mRNA synthesis
+
+#Signal transduction
+WNT pathway: regulates gene expression
+- WNT protein binds Frizzled receptor and activates Dishevelled protein (DVL)
+- DVL binds Axin (DIX domain) and inhibits β-catenin destruction complex
+- β-catenin initiates transcription in kernel (cell proliferation and differentiation genes)
+MAPK/ERK pathway: regulates cell proliferation
+- mitogen binds RTK and activates RAS
+- RAS activates RAF
+- RAF activates MEK
+- MEK activates MAPK/ERK
+JAK-STAT pathway: regulates immune response
+- cytokine binds receptor and activates JAK
+- JAK activates STAT
+Hedgehog pathway: embryonic cell differentiation
+- HH protein binds and suppresses Patched receptor
+- uninhibited Smoothened receptor activates
+PI3K/AKT/mTOR pathway: regulates cell cycle
+- growth factor or insulin binds RTK and activates PI3K
+- PI3K activates AKT
+- AKT activates mTOR
+- mTOR: kinase, protein synthesis, autophagy inhibition
+- PTEN: phosphatase, inhibits AKT activation
+Hippo signaling pathway: controls organ size, regulates cell proliferation and apoptosis
+- Merlin (NF2): nervous tissue cytoskeleton, links actin to cell membrane, contact-mediated growth inhibitor
+- Serine/threonine-protein kinase (STK/MST): activates LATS
+- Large tumor suppressor kinase (LATS): inactivates YAP and TAZ by phosphorylation
+- YAP: transcription coregulator, promotes cell proliferation, suppresses apoptosis
+- TAZ/WWTR: transcription coregulator, promotes cell growth, suppresses apoptosis
+=Extrinsic apoptosis pathway
+Death-inducing signaling complex (DISC): trimerization of FASL binding FAS receptor, recruitment of FADD and caspases
+=Intrinsic apoptosis pathway
+Mitochondrial Outer Membrane Permeabilization (MOMP): BCL2 proteins insert into membrane to form pores
+Cytochrome c (CYCS): released by MOMP, binds APAF1
+Apoptosome: CYCS + APAF1, heptameric wheel structure, activates caspases
+=Parthanatos: cell death triggered by excessive PARP activation in response to massive DNA damage
+Apoptosis inducing factor (AIF): chromatin condensation + DNA fragmentation, travels from mitochondria to nucleus, triggered by PAR chains
+Endonuclease G (ENDOG): DNA fragmentation, travels from mitochondria to nucleus, triggered by AIF or MOMP
+
+β-catenin destruction complex: keeps β-catenin levels low
+- Axin: oligomerizes through DIX domain, adjacently binds GSK3 enzyme and β-catenin, recruits APC through RGS domain
+- APC (Adenomatous polyposis coli): multiple β-catenin and Axin binding motifs
+- CK1 (Casein kinase) and then GSK3 (Glycogen synthase kinase) phosphorylate β-catenin
+
+#Metabolism: chemical reactions in organism
+Poison: harmful chemical substance
+Nutrition: beneficial chemical substance
+Xenobiotic: unnatural chemical substance (pollutants, drugs)
+Anabolism: construct macromolecules from smaller units, require energy
+Catabolism: break down molecules to smaller units, release energy
+AMPK: kinase
+- ketogenesis, glycolysis, autophagy activation
+- activation by energy stress (AMP vs ATP)
+- inhibits lipogenesis and cholesterol synthesis
+
+=metabolism types
+Autotroph: carbon from abiotic sources such as CO2 (algae, plant)
+Heterotroph: carbon from organic matter (animal, fungi)
+Phototroph: energy from light (algae, plant)
+Chemotroph: energy from oxidation (bacteria, animal, fungi)
+Lithotroph: reductants from inorganic matter (algae, plant)
+Organotroph: reductants from organic matter (bacteria, animal, fungi)
+Chemosynthesis: conversion of CO2 or CH4 into organic matter
+
+=GTPase
+RAS: small GTPase, signal transduction, proto-oncogene
+
+=Protease
+Plasmin (PLG): serine protease, degrades fibrin (fibrinolysis)
+Urokinase (PLAU): serine protease, activates plasminogen to plasmin
+Serine protease
+- Elastase: breaks down elastin
+- Thrombin (F2): converts fibrinogen to fibrin
+- Trypsin: digestion, cuts protein into smaller pieces
+
+#Regulatory
+Serpins: serine protease inhibitors
+Cyclins: control of cell cycle by activating CDKs
+- Cyclin D: drives G1/S transition in presence of growth factors and mitogens
+Retinoblastoma protein (RB): cell cycle inhibitor, tumor suppressor
+TP53: tumor suppressor, most frequently mutated in cancer
+- low stress: activated P21 to stops cell cycle, initiates DNA repair
+- high stress: initiates apoptosis
+CDK inhibitor (CKI) : tumor suppressor, stops cell cycle
+- P21: response to DNA damage
+- P27: response to growth factors
+Maturation promoting factor (MPF): CDK1 + cyclin, promotes M phase, activated at G2 phase end
+- CDC25: phosphatase, dephosphorylates CDK1 to activate it
+- WEE1: kinase, phosphorylates CDK1 to inhibit it
+
+#Hormones
+Human chorionic gonadotropin (hCG): maternal recognition of pregnancy, made by syncytiotrophoblast in placenta
+Hepcidin (HAMP): regulates ferroportin, produced in liver
+Leptin: made by adipocytes, regulates energy balance
+Adiponectin: made by adipocytes, regulates glucose level and fatty acid breakdown
+Vasopressin
+=Renin-angiotensin-aldosterone system (RAAS)
+Renin (REN): secreted by kidneys, increases vasopressin secretion, stimulates thirst
+Angiotensin: made by liver, causes vasoconstriction and thirst, increases blood pressure, stimulates aldosterone secretion
+Angiotensin-converting enzyme (ACE): activates angiotensin
+Aldosterone - mineralocorticoid, stimulates Na+ and water reabsorption, K+ and H+ secretion
+
+#Autacoids: brief duration, metabolized locally
+=Kininogen: cleaved into Kinin by Kallikrein
+Bradykinin: promote inflammation, cause vasodilation and hyperalgesia, B1+B2 receptors
+Tachykinin (TAC): promote inflammation, cause vasodilation and hyperalgesia, smooth muscle contraction, NK receptors
+=Eicosanoid: by oxidation of arachidonic acid
+Prostaglandins (PG): local vasodilators
+- Prostacyclin: PGI2, inhibit platelet aggregation
+- Dinoprostone: PGE2, labor induction
+- Misoprostol: PGE1, treat gastric ulcers, labor induction
+- Alprostadil: PGE1, treat erectile dysfunction
+Thromboxane: vasoconstrictor, platelet aggregation
+Leukotrienes: inflammation mediators
+
+#Structural - Extracellular
+Mucins (MUC)
+- high molecular weight proteins
+- produced by epithelial tissues
+- form gels, control mineralization
+- defense against infections
+
+Collagen (COL): long lived
+- connective tissues: skin, bones, tendons
+- most abundant in body (~30%)
+- triple helix form, 30% is Glycine, 20% is Hydroxyproline+Proline
+Elastin (ELN): amorphous, long lived
+- pressure wave propagation in arteries
+- lung, bladder and skin flexibility
+Fibrillin (FBN1): scaffold for elastin
+Biglycan (BGN)
+Decorin (DCN)
+
+
+=Contact inhibition
+Contact inhibition of locomotion (CIL): fibroblasts, embryogenesis and wound healing
+Contact inhibition of proliferation (CIP): epithelium, single layer of cells, maintain organ size
+
+#Structural - Cytoskeleton
+
+=Microfilament, double helix structure
+- Actin
+
+=Intermediate filament: eight bundled tetramers (pair of coiled coils), tough, flexible, durable
+Type I + II
+- Keratin (KRT*): in hair, nail, beak, claw, horn, hoof, feather
+Type III
+- Vimentin (VIM): mesenchymal cells, positioning organelles
+- Desmin (DES): in muscle (sarcomeres)
+- Peripherin (PRPH): in neurons
+- Glial fibrillary acidic protein (GFAP): in CNS (astrocytes)
+Type IV
+- Syncoilin (SYNC): in muscle
+- Synemin (SYNM): in muscle
+- Neurofilaments (NF): in neurons
+Type V
+- Lamin (LMN*): in cell nucleus, structural support
+
+=Microtubule
+Tubulin (TUB*): structural support, DNA segregation
+
+#Structural
+Spectrin (SPT*)
+
+#Transport
+Hemoglobin (HBA/HBB): in erythrocytes, carries oxygen
+- highly soluble in water
+- heme degrades into bilirubin
+Cytoglobin (CYGB): oxygen transfer to brain
+Ferroportin: transports iron out of cell
+Transferrin (TF): transports iron (Fe3+) through plasma, produced in liver
+Sodium–potassium pump: exports Na+ and imports K+, controls cell volume, maintains ion concentrations
+Albumins: globular
+- Serum albumin: bind hormones, fatty acids and drugs
+- Alpha-fetoprotein (AFP): in fetus, bind bilirubin and fatty acids
+- D-binding (DBP): bind vitamin D
+Serotonin transporter (SERT): serotonin reuptake, repeat length gene polymorphism
+Na–K–Cl cotransporter (NKCC): membrane transport, reabsorption in kidney, Na + K + 2 Cl (electroneutral)
+Na-Cl cotransporter (NCC): membrane transport, reabsorption in kidney
+Sodium-glucose cotransporter (SGLT): glucose reabsorption in kidney
+
+#Storage
+Ferritin (FTL/FTH): intracellular, stores iron as Fe3+ (takes and releases as Fe2+)
+Hemosiderin: intracellular, stores excess iron
+Myoglobin (MB), in muscle tissue, binds iron and oxygen, stores oxygen
+
+Opsonin: extracellular, induce phagocytosis (label)
+
+Antifreeze proteins (AFPs): lower freezing point, bind to small ice crystals (fish, spruce)
+
+
+=Mevalonate pathway: converts acetyl-CoA into terpenoids
+HMG-CoA reductase (HMGCR): enzyme of rate limiting step in cholesterol synthesis
+
+=Terpenoids / Isoprenoids
+- in plants: artemisinin, beta carotene, menthol, zingiberene
+Cantharidin: secreted by male blister beetles, poisonous, wart treatment
+
+#Coagulation / Clotting
+Factor IV (Calcium): binding to phospholipid surfaces
+Von Willebrand factor (VWF): glycoprotein, binds inactive factor VIII, platelet adhesion
+Vitamin K: carboxylation of Factors II + VII + IX + X and Proteins C + S + Z
+=Extrinsic pathway: primary, faster, damaged tissue, glycoproteins
+Factor III (Tissue factor): cell surface glycoprotein
+Factor VII (Proconvertin): protease, produced in liver, binds Factor III, cleaves Factor X
+=Intrinsic pathway: slower, damaged blood vessel, glycoproteins, produced in liver
+Factor XII (Hageman factor): protease, activated by negatively charged surfaces, cleaves Factor XI and Prekallikrein
+Prekallikrein (PK, Fletcher factor): protease, cleaved into Kallikrein, activates Factor XII
+High-molecular-weight kininogen (HMWK, Fitzgerald factor): binds Factor XII and Prekallikrein
+Factor XI: protease, cleaves Factor IX
+Factor IX (Christmas factor): protease, cleaves Factor X
+Factor VIII: binds factor IX
+=Common pathway: both intrinsic and extrinsic, glycoproteins, produced in liver
+Factor X: protease, cleaves Factor II
+Factor V (Proaccelerin): binds factor X
+Factor II (Prothrombin): protease, cleaved into Thrombin, activates platelets, cleaves Factors I + V + VIII + XIII
+Factor I (Fibrinogen): glycoprotein, cleaved into Fibrin, polymerizes into long strands
+Factor XIII: crosslinks Fibrin
+=Anticoagulation pathway: glycoproteins
+Protein C: protease, inactivates Factors V + VIII
+Protein S: produced in liver, binds Protein C
+Protein Z: degrades Factor X
+Antithrombin: serpin, inhibits Factors II + IX + X + XI + XII
+Fibrin degradation product (FDP): protein fragments after blood clot dissolution by plasmin
+- D-dimer:
+
+Procalcitonin (PCT): calcitonin precursor, produced by C cells
+- marker, level rises during bacterial infection (but not calcitonin)
+
+#Cell adhesion: binding cells
+Cadherin: crosses cell membrane, extracellular homophilic binding requires calcium ions
+- β-catenin: binds Cadherin and α-catenin
+- α-catenin: binds Actin directly or with Vinculin
+Integrin: crosses cell membrane, binding to extracellular matrix
+- Talin: binds Integrin and Actin directly or with Vinculin
+Vinculin: binds Talin/α-catenin and actin cytoskeleton, reinforcement
+
+#Cell migration: movement to specific location
+Amoeboid movement: fast, free from extracellular matrix
+- Bleb-driven: protrusion created by increased hydrostatic pressure
+- Actin-driven: protrusion created by actin polymerization, formation of pseudopodia
+- Pseudopodia: temporary arm-like projections, actin filaments
+Mesenchymal movement: slow, bound to extracellular matrix
+- Crawling: leading edge adhesion -> translocation (contraction) -> end detachment (de-adhesion)
+- Actin-driven: protrusion created by actin polymerization, formation of lamellipodia
+- Lamellipodium: thin sheet-like projection, actin mesh
+- Filopodia: microspikes (actin ribs) beyond lamellipodium, adhesion with substratum
+Gliding: push/pull to slide, little deformation
+Swimming: flagella or cilia, no deformation
+
+Prenylation: addition of hydrophobic molecule to protein
+
+=Epigenetics: changes in gene expression persisting through cell division (eg cell differentiation, neuroplasticity)
+Fetal origins hypothesis (FOH): conditions during gestation cause long-term changes (non-communicable diseases)
+Epigenetic code: specific epigenetic modifications in each cell
+Differentially methylated regions (DMR): different DNA methylation across cells/tissues
+Genomic imprinting: parent-of-origin effect, gene expression from one parent only, other is silenced
+- Imprinting control regions (ICR): DMRs regulating imprinting, methylation established during gametogenesis and preserved in embryo, sequence motif TGCCGC
+X-inactivation / Lyonization: one copy of X chromosome inactivated in females
+- X-inactive specific transcript (XIST): non-coding RNA, coats inactive X chromosome
+Heterochromatin: tightly packed DNA, only in eukaryotes
+- Constitutive heterochromatin: same in every cell, repetitive, in centromeres and telomeres
+- Facultative heterochromatin: different between cells (differentiation), genes silenced by deacetylation or methylation
+Euchromatin: unpacked DNA, accessible for transcription
+DNA methylation: transfer of methyl group to nucleobase, represses gene transcription
+- gene silencing when in promoter, transcription regulation when in gene body
+- repetitive sequences, transposons, centromeres and telomeres are heavily methylated
+- De novo methylation: mainly in early development
+- Maintenance methylation: preserves methylation after DNA replication
+- CpG site: C followed by G, complement also methylated, preserved during cell division
+- CpG island: region with high CpG frequency, in gene promoters
+- DNA methyltransferases (DNMT): transfer of methyl group from SAM to cytosine base, decreases gene expression, overexpressed in cancers
+- DNMT1: maintenance methylation, CpG only
+- DNMT3: de novo methylation, CpG / CHG / CHH
+- UHRF1: maintenance methylation, recruits DNMT1
+histone modifications
+- Proline isomerization: histone H3 shape change
+- Citrullination: replacing imine group in arginine by carbonyl, opens chromatin
+- PAD: enzyme, catalyzes citrullination
+- Ubiquitination: histone H2, both silencing and activating, precondition for H3 methylation
+- Sumoylation: transcription repression, HDAC recruitment
+- MARylation: mono-ADP-ribosylation, triggered by viruses, closes chromatin
+- PARylation: poly-ADP-ribosylation, triggered by DNA damage, opens chromatin
+- PARP: enzymes, PARylation with NAD substrate, DNA single-strand break repair
+- Phosphorylation: on serine/threonine/tyrosine, fast-acting, opens chromatin, promotes acetylation
+- Methylation: silencing or activating transcription (depends on position)
+- Acetylation: transcription regulation
+Histone methyltransferases (HMT): methylate lysine or arginine on histones
+Histone demethylases (HDM): remove methyl group from histones
+Histone acetyltransferases (HAT): acetylate lysine on histones, increases gene expression
+Histone deacetylases (HDAC): remove acetyl group from lysine on histones, decreases gene expression
+LSD1 / KDM1A: oxidase, remove methyl group from lysine on histone 3, overexpressed in cancers
+DNA demethylation: methylation removal, after fertilization (excluding ICR), during gamete production (including ICR)
+- after fertilization demethylation is paternally active and maternally passive
+- Active demethylation: methylated cytosine modified to become damaged and be replaced via base excision repair, neuroplasticity
+- Passive demethylation: gradually throughout divisions, omission of maintenance methylation
+- TET enzymes: methylcytosine dioxygenases, active demethylation
+- ZFP57: binds methylated ICR, recruits KAP1
+- KAP1 / TRIM28: preserves imprinting by blocking TET enzymes
+MECP2: binds methylated DNA, recruits HDAC, blocks transcription
+
+GDNF: promotes neuron survival
+
+=Signal transducing adaptor protein (STAP): 
+GRB10: adaptor protein, imprinted, paternal in brain (social dominance), maternal in body (growth suppression, insulin receptor inhibition)
+GRB2: 
+MYD88:
+SHC1:
+
+Bromodomain-containing protein (BRD): remain attached to DNA during mitosis, recruit P-TEFb
+Bromodomain: binds acetylated lysine on histones
+
+First messengers: extracellular signaling (hormones, neurotransmitters)
+Second messengers: intracellular signaling, released in response to first messengers (cAMP, cGMP, IP3, Ca2+, NO)
+
+Urate oxidase (UO): enzyme, converts uric acid to allantoin, not expressed in primates (pseudogene)
+Nitric oxide synthase (NOS): enzyme, converts arginine to citrulline and NO by oxidation
+Guanylate cyclase (GC): lyase enzyme, converts GTP to cGMP, activated by NO
+cGMP: cyclic nucleotide, second messenger, activates PKG
+PKG: protein kinase, promotes opening calcium-activated potassium channels (smooth muscle relaxation)
+PDE5: phosphodiesterase enzyme, catalyzes cGMP hydrolysis
+Adenylyl cyclase (AC): lyase enzyme, converts ATP to cAMP
+cAMP: cyclic nucleotide, second messenger
+
+Opiorphin: QRFSR polypeptide, painkiller in saliva
+Ptyalin: amylase in saliva
+USAG1: BMP antagonist, inhibition could stimulate tooth regeneration
+
+Cytochrome P450: monooxygenases, contain heme, detoxification of xenobiotics, mainly in liver
+- CYP3A4: metabolizes ~1/3 of drugs, blocked by grapefruit juice
+- CYP2D6: metabolizes ~1/4 of drugs, genetically variable
+- CYP2C9: metabolizes ibuprofen and warfarin, genetically variable
+
+#viruses
+=enzyme
+Reverse transcriptase: convert RNA to DNA, retroviruses
+
+#plants
+RuBisCO: enzyme in photosynthesis, most abundant leaf protein, contains magnesium ion
+=carotenoids
+Lutein: green vegetables, egg yolk, protects macula
+=terpenes
+Betulin: birch bark, white, hydrophobic, antimicrobial
+Geosmin: after-rain scent (petrichor), extreme sensitivity in humans
+Juglone: black walnut, brown pigment, herbicide + insecticide
+
+#bacteria
+=enzyme
+Nitrogenase: reduces N2 to NH3, FeMo cofactor (Fe7MoS9C), nitrogen fixation (cyanobacteria, rhizobacteria)

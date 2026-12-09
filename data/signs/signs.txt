@@ -1,0 +1,336 @@
+# ROAD SIGNS OF EUROPE, written in the language of signs.js (described in signs.html, which shows them all, any country's).
+# `CODE Name: definition`, one per line; a line that starts with a space continues the one before; # a comment.
+# Codes are the Vienna Convention's groups (1968, as amended) with our own numbers: A danger warning, B priority, C
+# prohibitory and restrictive, D mandatory, E special regulation, F information and services, G direction and position,
+# H additional panels (the Convention's own numbering is being replaced, 2026: ours stays put). Lower-case codes are
+# PARTS (the pictograms the signs share). `CODE.CC` is country CC's own version of a sign or part; a `country` line gives
+# a country's roles (the colours by what they are for), its blanks and its font. A country is here only where its signs
+# differ markedly from the model: a colour, a shape, a pictogram, a scheme of direction signs.
+
+# ---- the countries: only where they differ from the model -------------------------------------------------------
+# (roles: warn the danger sign's field, prohib a prohibition's, motorway / primary / local the direction signs' fields and
+#  their text, town the place-name sign's, eroad / amotor / nroad the route numbers'; blanks: warning, yield... as signs.js)
+country GB United Kingdom: font transport, primary green, primarytext white, primaryborder white, local white, localtext black,
+  town white, towntext black, townborder black, nroad green, nroadtext lemon, amotor blue, amotortext white,
+  note "Drives on the left: the roundabout's arrows go clockwise, the oncoming-traffic signs' arrows change sides. Speed limits are in mph (the sign is the same); primary routes are green with yellow numbers, motorways blue (Transport, its own lettering), others white. No priority-road diamond: give way and stop at the minor road."
+country IE Ireland: warning diamond yellow black, warn yellow, warnborder black, font transport, primary green, primarytext white,
+  primaryborder white, nroad green, nroadtext white, amotor blue, amotortext white,
+  note "Warning signs are yellow diamonds with black borders, not triangles; speed limits say km/h; direction signs are bilingual, green on national roads, blue on motorways. Drives on the left."
+country SE Sweden: warn yellow, prohib yellow, font tratex, town blue, towntext white, townborder white,
+  note "Danger and prohibitory signs have yellow fields (they show up against snow); lettered in Tratex."
+country FI Finland: warn yellow, prohib yellow, motorway green, primary blue, primarytext white, primaryborder white, town blue, towntext white, townborder white,
+  note "Yellow fields on danger and prohibitory signs, as in Sweden; motorway signs green, main roads blue."
+country NO Norway: warn yellow, primary blue, primarytext white, primaryborder white, town blue, towntext white, townborder white,
+  note "Danger signs have yellow fields; prohibitory signs stay white."
+country IS Iceland: warn yellow,
+  note "Danger signs have yellow fields."
+country PL Poland: warn yellow, town white, towntext black, townborder black,
+  note "Danger signs (the A series) have yellow fields."
+country DE Germany: primary yellow, primarytext black, primaryborder black, town yellow, towntext black, townborder black,
+  nroad yellow, nroadtext black, amotor blue, amotortext white,
+  note "Direction signs are yellow off the motorway, blue on it; the place-name sign is yellow (it also sets the 50 km/h limit); the Autobahn's numbers are white on blue, a Bundesstraße's black on yellow."
+country FR France: font caracteres, primary green, primarytext white, primaryborder white, town white, towntext black, townborder red,
+  amotor red, amotortext white, nroad red, nroadtext white,
+  note "Main destinations are green, motorways blue, local ones white; route numbers on red cartouches (A, N), yellow for a département's (D); the town sign is white with a red border."
+country IT Italy: motorway green, primary blue, primarytext white, primaryborder white, town white, towntext black, townborder black,
+  amotor green, amotortext white, nroad blue, nroadtext white,
+  note "Motorways (autostrade) are green and other roads outside towns blue, the reverse of most of Europe."
+country CH Switzerland: font frutiger, motorway green, primary blue, primarytext white, primaryborder white, town blue, towntext white, townborder white,
+  amotor red, amotortext white, nroad blue, nroadtext white,
+  note "Motorways green, main roads blue, other roads white; motorway numbers white on red."
+country NL Netherlands: primary blue, primarytext white, primaryborder white, town blue, towntext white, townborder white,
+  amotor red, amotortext white, nroad yellow, nroadtext black,
+  note "Direction signs are blue on all main roads; motorway numbers white on red (A2), other roads' black on yellow (N201)."
+country GR Greece: motorway green, primary blue, primarytext white, primaryborder white,
+  note "Motorway signs are green, others blue; place names in Greek and Latin letters."
+country HR Croatia: motorway green, primary blue, primarytext white, primaryborder white, amotor green, amotortext white,
+  note "Motorway signs are green, others blue."
+country SI Slovenia: motorway green, primary blue, primarytext white, primaryborder white, amotor green, amotortext white,
+  note "Motorway signs are green, others blue."
+
+## Pictograms
+# vehicles, side on, facing left (as the Convention draws them); each in its own 1 x 1, in the colour it is drawn in
+car Car: + poly smooth 0.03,0.68! 0.02,0.57 0.05,0.51! 0.2,0.48! 0.29,0.33 0.36,0.29! 0.65,0.29! 0.73,0.33 0.82,0.48! 0.95,0.51! 0.98,0.56 0.98,0.68!
+  + field poly 0.31,0.46 0.36,0.35 0.49,0.35 0.49,0.46 + field poly 0.52,0.35 0.64,0.35 0.71,0.46 0.52,0.46
+  + field disc at 0.25,0.68 size 0.27 + field disc at 0.76,0.68 size 0.27 + disc at 0.25,0.68 size 0.2 + disc at 0.76,0.68 size 0.2
+car-front Car (from behind): + poly smooth 0.1,0.82! 0.1,0.55 0.16,0.48! 0.25,0.25 0.3,0.22! 0.7,0.22! 0.75,0.25 0.84,0.48! 0.9,0.55 0.9,0.82!
+  + field poly 0.28,0.46 0.33,0.29 0.67,0.29 0.72,0.46 + field rect at 0.22,0.59 size 0.1,0.06 + field rect at 0.78,0.59 size 0.1,0.06
+  + rect at 0.21,0.86 size 0.13,0.14 r 0.02 + rect at 0.79,0.86 size 0.13,0.14 r 0.02
+truck Lorry: + poly 0.03,0.71 0.03,0.47 0.07,0.33 0.12,0.29 0.27,0.29 0.27,0.71 + field poly 0.07,0.46 0.1,0.36 0.23,0.36 0.23,0.46
+  + rect at 0.635,0.44 size 0.67,0.5 + rect at 0.5,0.7 size 0.94,0.05
+  + field disc at 0.17,0.73 size 0.24 + field disc at 0.7,0.73 size 0.24 + field disc at 0.86,0.73 size 0.24
+  + disc at 0.17,0.73 size 0.18 + disc at 0.7,0.73 size 0.18 + disc at 0.86,0.73 size 0.18
+bus Bus: + rect at 0.5,0.49 size 0.96,0.42 r 0.05 + field rect at 0.11,0.42 size 0.1,0.15 + field rect at 0.27,0.42 size 0.15,0.15
+  + field rect at 0.46,0.42 size 0.15,0.15 + field rect at 0.65,0.42 size 0.15,0.15 + field rect at 0.84,0.42 size 0.15,0.15
+  + field disc at 0.2,0.7 size 0.25 + field disc at 0.78,0.7 size 0.25 + disc at 0.2,0.7 size 0.19 + disc at 0.78,0.7 size 0.19
+motorcycle Motorcycle: + ring at 0.18,0.68 size 0.3 w 0.055 + ring at 0.82,0.68 size 0.3 w 0.055
+  + poly smooth 0.3,0.52! 0.42,0.42 0.58,0.4! 0.68,0.45! 0.72,0.58! 0.5,0.6! + poly 0.6,0.4 0.62,0.32 0.75,0.32 0.75,0.4
+  + line 0.18,0.68 0.36,0.5 w 0.06 + line 0.82,0.68 0.72,0.42 0.68,0.3 w 0.06 + line 0.64,0.28 0.72,0.28 w 0.05
+  + poly smooth 0.24,0.47! 0.4,0.44 0.48,0.48! 0.3,0.53!
+bicycle Bicycle: + ring at 0.21,0.64 size 0.38 w 0.05 + ring at 0.79,0.64 size 0.38 w 0.05
+  + line 0.21,0.64 0.46,0.64 0.38,0.36 0.21,0.64 w 0.05 + line 0.46,0.64 0.69,0.38 0.38,0.36 w 0.05 + line 0.79,0.64 0.69,0.38 0.66,0.27 w 0.05
+  + line 0.31,0.33 0.44,0.33 w 0.06 + line 0.61,0.28 0.7,0.25 w 0.05 + disc at 0.46,0.64 size 0.09
+cyclist Cyclist: + @bicycle at 0.5,0.62 size 0.84 + disc at 0.56,0.1 size 0.15
+  + line 0.52,0.22 0.42,0.45 w 0.11 + line 0.42,0.45 0.53,0.55 0.48,0.73 w 0.08 + line 0.5,0.26 0.64,0.38 0.66,0.4 w 0.07
+tram Tram: + rect at 0.5,0.5 size 0.94,0.42 r 0.06 + line 0.5,0.29 0.4,0.12 0.6,0.04 w 0.04 light
+  + field rect at 0.14,0.42 size 0.12,0.14 + field rect at 0.33,0.42 size 0.17,0.14 + field rect at 0.53,0.42 size 0.17,0.14 + field rect at 0.73,0.42 size 0.17,0.14 + field rect at 0.89,0.42 size 0.08,0.14
+  + disc at 0.2,0.74 size 0.12 + disc at 0.34,0.74 size 0.12 + disc at 0.66,0.74 size 0.12 + disc at 0.8,0.74 size 0.12 + rect at 0.5,0.82 size 1,0.03
+tractor Tractor: + disc at 0.72,0.62 size 0.46 + field disc at 0.72,0.62 size 0.2 + disc at 0.17,0.72 size 0.26 + field disc at 0.17,0.72 size 0.1
+  + poly 0.06,0.55 0.06,0.42 0.48,0.42 0.5,0.2 0.8,0.2 0.8,0.3 0.56,0.3 0.56,0.42 0.56,0.55 + line 0.2,0.42 0.2,0.24 w 0.05 + line 0.58,0.2 0.58,0.42 w 0.04
+horse-rider Horse rider: + poly smooth 0.08,0.36! 0.15,0.3 0.22,0.32 0.28,0.44 0.4,0.47 0.7,0.46 0.82,0.5 0.86,0.6 0.88,0.75 0.92,0.92! 0.86,0.92! 0.8,0.7 0.74,0.66 0.65,0.66 0.62,0.8 0.64,0.92! 0.58,0.92! 0.54,0.7 0.36,0.68 0.32,0.8 0.33,0.92! 0.27,0.92! 0.26,0.7 0.26,0.58 0.2,0.48 0.12,0.45 0.06,0.42!
+  + disc at 0.56,0.07 size 0.12 + line 0.55,0.16 0.56,0.38 w 0.1 + line 0.56,0.38 0.48,0.52 0.5,0.6 w 0.07 + line 0.55,0.2 0.42,0.32 w 0.06
+plane Aeroplane: + poly mirror 0.5,0.02 0.54,0.06 0.55,0.36 0.95,0.56 0.95,0.63 0.55,0.53 0.54,0.8 0.66,0.88 0.66,0.94 0.5,0.91
+pedestrian Pedestrian: + disc at 0.52,0.09 size 0.15 + line 0.5,0.22 0.5,0.52 w 0.15 + line 0.5,0.52 0.42,0.72 0.36,0.93 w 0.11
+  + line 0.52,0.52 0.6,0.72 0.66,0.94 w 0.11 + line 0.48,0.26 0.38,0.42 0.34,0.55 w 0.09 + line 0.53,0.26 0.62,0.4 0.67,0.52 w 0.09
+  + line 0.36,0.93 0.3,0.94 w 0.08 + line 0.66,0.94 0.6,0.95 w 0.08
+child Child: + disc at 0.5,0.12 size 0.2 + line 0.5,0.28 0.5,0.55 w 0.18 + line 0.5,0.55 0.4,0.75 0.33,0.94 w 0.13 + line 0.52,0.55 0.62,0.75 0.68,0.94 w 0.13
+  + line 0.47,0.32 0.36,0.46 0.3,0.56 w 0.1 + line 0.54,0.32 0.64,0.44 0.7,0.54 w 0.1
+children Children: + @pedestrian at 0.34,0.5 size 0.95 + @child at 0.7,0.62 size 0.72
+  + field line 0.62,0.42 0.56,0.53 w 0.035
+worker Road works: + disc at 0.42,0.12 size 0.15 + line 0.42,0.24 0.5,0.52 w 0.15 + line 0.5,0.52 0.42,0.72 0.32,0.9 w 0.11 + line 0.52,0.52 0.66,0.68 0.68,0.9 w 0.11
+  + line 0.43,0.28 0.6,0.4 0.72,0.42 w 0.08 + line 0.92,0.88 0.6,0.36 w 0.05 + poly 0.04,0.92 0.22,0.6 0.3,0.66 0.4,0.92 + rect at 0.5,0.93 size 1,0.05
+deer Deer: + poly smooth 0.06,0.27! 0.1,0.2 0.16,0.14 0.22,0.14 0.26,0.2 0.33,0.3 0.42,0.38 0.58,0.38 0.7,0.4 0.8,0.43 0.85,0.4! 0.86,0.47 0.9,0.6 0.95,0.75 1,0.9! 0.95,0.92! 0.88,0.76 0.8,0.64 0.73,0.6 0.6,0.62 0.46,0.6 0.4,0.62 0.3,0.66 0.22,0.68 0.12,0.6! 0.14,0.57! 0.22,0.62 0.3,0.56 0.34,0.48 0.26,0.4 0.2,0.32 0.12,0.32!
+  + line 0.2,0.15 0.22,0.07 0.3,0.01 w 0.035 + line 0.22,0.07 0.17,0.02 w 0.035 + line 0.25,0.04 0.27,-0.02 w 0.035 + line 0.16,0.15 0.11,0.08 0.13,0.02 w 0.035
+cow Cow: + poly smooth 0.05,0.42! 0.06,0.32 0.12,0.26 0.2,0.27 0.26,0.32 0.5,0.31 0.78,0.3 0.9,0.33 0.94,0.42 0.96,0.6! 0.93,0.56 0.92,0.48 0.9,0.62 0.9,0.88! 0.84,0.88! 0.82,0.66 0.74,0.66 0.72,0.88! 0.66,0.88! 0.64,0.66 0.4,0.66 0.36,0.88! 0.3,0.88! 0.28,0.68 0.24,0.88! 0.18,0.88! 0.18,0.6 0.16,0.5 0.1,0.52 0.06,0.48!
+  + line 0.14,0.27 0.1,0.18 0.04,0.16 w 0.035 + line 0.18,0.27 0.22,0.18 w 0.035 + poly smooth 0.56,0.66 0.62,0.7 0.58,0.74 0.52,0.72
+exclamation Exclamation mark: + poly 0.42,0.04 0.58,0.04 0.54,0.68 0.46,0.68 + disc at 0.5,0.86 size 0.17
+lights Traffic lights: + black rect at 0.5,0.5 size 0.4,1 r 0.1 + red disc at 0.5,0.18 size 0.28 + yellow disc at 0.5,0.5 size 0.28 + green disc at 0.5,0.82 size 0.28
+rocks Falling rocks: + poly 0.02,0.02 0.02,0.98 0.56,0.98 + poly 0.6,0.3 0.68,0.24 0.76,0.3 0.74,0.4 0.64,0.42 + poly 0.72,0.54 0.8,0.5 0.86,0.58 0.78,0.64
+  + poly 0.66,0.76 0.76,0.7 0.84,0.78 0.78,0.88 0.68,0.86 + poly 0.86,0.88 0.94,0.86 0.97,0.94 0.9,0.98
+slippery Slippery road: + @car-front at 0.5,0.32 size 0.62 + line 0.32,0.66 0.24,0.74 0.34,0.84 0.26,0.96 w 0.06 smooth + line 0.68,0.66 0.6,0.74 0.7,0.84 0.62,0.96 w 0.06 smooth
+snow Snowflake: + line 0.5,0.04 0.5,0.96 / 0.1,0.27 0.9,0.73 / 0.1,0.73 0.9,0.27 w 0.06
+  + line 0.4,0.12 0.5,0.22 0.6,0.12 / 0.4,0.88 0.5,0.78 0.6,0.88 w 0.05 + line 0.13,0.4 0.26,0.36 0.22,0.22 / 0.87,0.6 0.74,0.64 0.78,0.78 w 0.05
+  + line 0.13,0.6 0.26,0.64 0.22,0.78 / 0.87,0.4 0.74,0.36 0.78,0.22 w 0.05
+wind Side wind: + line 0.06,0.98 0.06,0.1 w 0.07 + poly 0.08,0.12 0.9,0.24 0.9,0.42 0.08,0.5 + field poly 0.34,0.17 0.48,0.18 0.48,0.44 0.34,0.45 + field poly 0.62,0.21 0.74,0.22 0.74,0.4 0.62,0.41
+train Steam locomotive: + rect at 0.36,0.52 size 0.6,0.3 + rect at 0.78,0.4 size 0.3,0.54 + field rect at 0.78,0.32 size 0.14,0.16
+  + rect at 0.16,0.28 size 0.1,0.2 + rect at 0.06,0.62 size 0.06,0.26 + rect at 0.5,0.72 size 0.96,0.06
+  + disc at 0.22,0.83 size 0.2 + disc at 0.48,0.83 size 0.2 + disc at 0.76,0.83 size 0.2
+fence Barrier: + rect at 0.5,0.5 size 0.96,0.6 + field rect at 0.5,0.35 size 0.88,0.12 + field rect at 0.5,0.65 size 0.88,0.12
+  + rect at 0.12,0.5 size 0.1,0.98 + rect at 0.88,0.5 size 0.1,0.98
+hump Uneven road: + poly smooth 0.02,0.9! 0.2,0.9 0.35,0.62 0.5,0.55 0.65,0.62 0.8,0.9 0.98,0.9! 0.98,0.98! 0.02,0.98!
+water Quay: + @car at 0.6,0.3 size 0.55 rot 30 + poly smooth 0.02,0.7! 0.12,0.64 0.22,0.7 0.32,0.64 0.42,0.7 0.52,0.64 0.62,0.7 0.72,0.64 0.82,0.7 0.92,0.64 0.98,0.68! 0.98,0.8! 0.02,0.8!
+  + poly 0.02,0.6 0.02,0.98 0.18,0.98 0.18,0.6
+chippings Loose chippings: + @car-front at 0.5,0.38 size 0.66 + disc at 0.12,0.86 size 0.08 + disc at 0.28,0.94 size 0.07 + disc at 0.22,0.8 size 0.06 + disc at 0.8,0.84 size 0.08 + disc at 0.9,0.94 size 0.06 + disc at 0.7,0.94 size 0.07
+queue Queues: + @car-front at 0.5,0.26 size 0.5 + @car-front at 0.5,0.7 size 0.62
+tunnel-pic Tunnel: + poly smooth 0.02,0.98! 0.02,0.45 0.18,0.18 0.5,0.06 0.82,0.18 0.98,0.45 0.98,0.98! / 0.18,0.98! 0.18,0.5 0.3,0.3 0.5,0.22 0.7,0.3 0.82,0.5 0.82,0.98!
+horn Horn: + poly 0.04,0.38 0.3,0.38 0.9,0.08 0.9,0.92 0.3,0.62 0.04,0.62 + rect at 0.1,0.5 size 0.12,0.4
+bed Bed: + rect at 0.5,0.66 size 0.92,0.12 + rect at 0.07,0.6 size 0.08,0.56 + rect at 0.93,0.72 size 0.08,0.32 + disc at 0.24,0.48 size 0.18 + rect at 0.6,0.5 size 0.6,0.14 r 0.05
+cup Coffee cup: + poly smooth 0.1,0.36! 0.72,0.36! 0.7,0.66 0.58,0.8 0.4,0.82 0.24,0.8 0.14,0.66 + ring at 0.78,0.5 size 0.24 w 0.06 + rect at 0.44,0.9 size 0.84,0.05 r 0.02
+  + line 0.3,0.06 0.26,0.16 0.32,0.26 / 0.48,0.06 0.44,0.16 0.5,0.26 w 0.04 smooth
+fork Knife and fork: + line 0.34,0.06 0.34,0.94 w 0.07 + line 0.24,0.06 0.24,0.3 0.34,0.42 / 0.44,0.06 0.44,0.3 0.34,0.42 w 0.05 + poly smooth 0.62,0.94! 0.62,0.06! 0.72,0.12 0.76,0.36 0.7,0.5 0.68,0.94!
+pump Fuel pump: + rect at 0.36,0.54 size 0.44,0.8 r 0.04 + field rect at 0.36,0.3 size 0.28,0.2 + rect at 0.36,0.95 size 0.6,0.06
+  + line 0.58,0.36 0.72,0.36 0.8,0.46 0.8,0.82 0.72,0.88 0.66,0.8 w 0.05 + line 0.66,0.16 0.82,0.32 w 0.05
+phone Telephone: + poly smooth 0.08,0.34! 0.14,0.18 0.3,0.1 0.5,0.08 0.7,0.1 0.86,0.18 0.92,0.34! 0.74,0.4! 0.7,0.3 0.5,0.26 0.3,0.3 0.26,0.4!
+  + poly smooth 0.2,0.92! 0.22,0.6 0.36,0.42! 0.64,0.42! 0.78,0.6 0.8,0.92! + field disc at 0.5,0.66 size 0.22
+tent Tent: + poly 0.5,0.08 0.96,0.9 0.04,0.9 / 0.5,0.4 0.7,0.9 0.3,0.9 + line 0.42,0.02 0.5,0.1 / 0.58,0.02 0.5,0.1 w 0.04
+first-aid First aid: + red rect at 0.5,0.5 size 0.3,0.9 + red rect at 0.5,0.5 size 0.9,0.3
+info-i Information: + text "i" size 0.8 font frutiger bold at 0.5,0.46
+person-wheelchair Wheelchair user: + disc at 0.44,0.08 size 0.15 + line 0.42,0.2 0.42,0.5 0.66,0.5 0.74,0.82 0.84,0.8 w 0.1 + line 0.42,0.32 0.62,0.32 w 0.08 + ring at 0.42,0.68 size 0.5 w 0.07
+house House: + poly 0.5,0.04 0.96,0.42 0.86,0.42 0.86,0.94 0.14,0.94 0.14,0.42 0.04,0.42 + field rect at 0.5,0.74 size 0.2,0.4
+parking-p Parking: + text "P" size 0.84 font frutiger bold at 0.5,0.5
+
+# (in a country driving on the right, round a roundabout anticlockwise; on the left, clockwise)
+roundabout-arrows Roundabout: + @roundabout-cw flip
+roundabout-arrows.GB Roundabout: + @roundabout-cw
+roundabout-arrows.IE Roundabout: + @roundabout-cw
+# (a speed limit's unit: none in most countries; Ireland's limits say km/h, as its older ones said mph)
+kmh Unit of a speed limit: + field disc at 0.5,0.5 size 0
+kmh.IE Unit of a speed limit: + text "km/h" at 0.5,0.95 size 0.13 bold
+# arrows and road shapes, in black on white (they are drawn white on blue by naming the colour: + white @ahead)
+ahead Arrow ahead: + arrow 0.5,0.95 0.5,0.05 w 0.2 head 2.4
+turn-right Arrow turning right: + arrow 0.42,0.95 0.42,0.55 0.48,0.4 0.62,0.34 0.92,0.34 w 0.19 head 2.4 smooth
+keep-right Keep right: + arrow 0.25,0.1 0.75,0.82 w 0.19 head 2.4
+curve Curve: + arrow 0.42,0.98 0.42,0.6 0.5,0.38 0.66,0.22 0.75,0.12 w 0.14 head 2.6 smooth
+double-curve Double curve: + arrow 0.36,0.98 0.36,0.78 0.44,0.62 0.6,0.48 0.66,0.36 0.6,0.2 0.48,0.06 w 0.13 head 2.6 smooth
+narrowing Road narrows: + line 0.3,0.98 0.3,0.66 0.4,0.38 0.4,0.04 / 0.7,0.98 0.7,0.66 0.6,0.38 0.6,0.04 w 0.1 light
+narrowing-right Road narrows on the right: + line 0.3,0.98 0.3,0.04 / 0.74,0.98 0.74,0.66 0.56,0.38 0.56,0.04 w 0.1 light
+crossroads Crossroads: + rect at 0.5,0.5 size 0.17,0.96 + rect at 0.5,0.5 size 0.96,0.17
+crossroads-minor Junction with a minor road: + rect at 0.5,0.5 size 0.18,0.96 + rect at 0.5,0.5 size 0.86,0.08
+roundabout-cw Roundabout (clockwise): + arrow 0.5,0.08 0.79,0.26 0.84,0.5 w 0.11 smooth head 2.6 + arrow 0.84,0.66 0.68,0.86 0.37,0.88 w 0.11 smooth head 2.6 + arrow 0.24,0.8 0.12,0.52 0.27,0.21 w 0.11 smooth head 2.6
+two-way Two-way traffic: + arrow 0.3,0.98 0.3,0.04 w 0.13 head 2.6 + arrow 0.7,0.02 0.7,0.96 w 0.13 head 2.6
+descent Steep descent: + poly 0.04,0.22 0.96,0.86 0.04,0.86
+motorway-pic Motorway: + poly smooth 0.04,0.98! 0.18,0.62 0.34,0.36 0.44,0.04! 0.48,0.04! 0.42,0.36 0.3,0.66 0.22,0.98! + poly smooth 0.96,0.98! 0.82,0.62 0.66,0.36 0.56,0.04! 0.52,0.04! 0.58,0.36 0.7,0.66 0.78,0.98!
+  + rect at 0.5,0.5 size 0.98,0.13 + field rect at 0.5,0.79 size 0.02,0.15 + field rect at 0.5,0.31 size 0.02,0.1
+expressway-pic Expressway: + @car at 0.5,0.5 size 0.95
+
+## A · Danger warning
+A1 Other danger: [warning] + @exclamation size 0.92
+A2 Bend to the right: [warning] + @curve size 0.95
+A3 Bend to the left: [warning] + @curve size 0.95 flip
+A4 Double bend, first to the right: [warning] + @double-curve size 0.95
+A5 Double bend, first to the left: [warning] + @double-curve size 0.95 flip
+A6 Steep descent: [warning] + @descent at 0.42,0.6 size 0.9,0.8 + text "10%" at 0.7,0.3 size 0.26 bold
+A7 Steep ascent: [warning] + @descent at 0.58,0.6 size 0.9,0.8 flip + text "10%" at 0.3,0.3 size 0.26 bold
+A8 Road narrows: [warning] + @narrowing size 0.92
+A9 Road narrows on the right: [warning] + @narrowing-right size 0.92
+A10 Road narrows on the left: [warning] + @narrowing-right size 0.92 flip
+A11 Quay or river bank: [warning] + @water size 0.95
+A12 Uneven road: [warning] + @hump at 0.5,0.55 size 0.95
+A13 Slippery road: [warning] + @slippery size 0.92
+A14 Loose chippings: [warning] + @chippings size 0.92
+A15 Falling rocks: [warning] + @rocks size 0.9
+A16 Pedestrian crossing: [warning] + rect at 0.2,0.93 size 0.1,0.1 + rect at 0.4,0.93 size 0.1,0.1 + rect at 0.6,0.93 size 0.1,0.1 + rect at 0.8,0.93 size 0.1,0.1
+  + @pedestrian at 0.5,0.44 size 0.82
+A17 Children: [warning] + @children size 0.95
+A18 Cyclists: [warning] + @bicycle at 0.5,0.55 size 0.95
+A19 Cattle: [warning] + @cow at 0.5,0.55 size 0.92
+A20 Wild animals: [warning] + @deer at 0.5,0.55 size 0.9
+A21 Road works: [warning] + @worker size 0.92
+A22 Traffic signals: [warning] + @lights at 0.5,0.5 size 0.95
+A23 Low-flying aircraft: [warning] + @plane size 0.88
+A24 Side wind: [warning] + @wind size 0.9
+A25 Two-way traffic: [warning] + @two-way size 0.9
+A26 Level crossing with barriers: [warning] + @fence at 0.5,0.55 size 0.88
+A27 Level crossing without barriers: [warning] + @train at 0.5,0.55 size 0.9
+A28 Tram: [warning] + @tram at 0.5,0.55 size 0.92
+A29 Crossroads (priority to the right): [warning] + @crossroads size 0.9
+A30 Junction with a minor road: [warning] + @crossroads-minor size 0.9
+A31 Roundabout: [warning] + @roundabout-arrows size 0.9
+A32 Queues likely: [warning] + @queue size 0.92
+A33 Snow or ice: [warning] + @snow size 0.86
+A34 Tunnel: [warning] + @tunnel-pic size 0.86
+A35 Level crossing (St Andrew's cross): [none] + red rect size 1.1,0.2 rot 45 r 0.03 + red rect size 1.1,0.2 rot -45 r 0.03
+  + white rect size 1.03,0.13 rot 45 + white rect size 1.03,0.13 rot -45
+
+## B · Priority
+B1 Give way: [yield]
+B2 Stop: [stop] + white text "STOP" size 0.3 bold
+B3 Priority road: [priority]
+B4 End of priority road: [priority] + hatch n 5 gap 5.5 w 2.2 bw 1
+B5 Give way to oncoming traffic: [prohibit] + red arrow 0.7,0.98 0.7,0.06 w 0.1 head 2.6 + arrow 0.3,0.02 0.3,0.94 w 0.1 head 2.6
+B6 Priority over oncoming traffic: [square $blue] + white arrow 0.68,0.94 0.68,0.08 w 0.12 head 2.6 + red arrow 0.32,0.06 0.32,0.94 w 0.12 head 2.6
+# (driving on the left: the arrows on the other sides)
+B5.GB Give way to oncoming vehicles: [prohibit] + red arrow 0.3,0.98 0.3,0.06 w 0.1 head 2.6 + arrow 0.7,0.02 0.7,0.94 w 0.1 head 2.6
+B6.GB Priority over oncoming vehicles: [square $blue] + white arrow 0.32,0.94 0.32,0.08 w 0.12 head 2.6 + red arrow 0.68,0.06 0.68,0.94 w 0.12 head 2.6
+B1.GB Give way: [yield] + text "GIVE" at 0.5,0.36 size 0.2 bold + text "WAY" at 0.5,0.66 size 0.2 bold
+B1.IE Yield: [yield] + text "GÉILL SLÍ" at 0.5,0.38 size 0.14 bold fit 1.15 + text "YIELD" at 0.5,0.62 size 0.15 bold
+
+## C · Prohibitory and restrictive
+C1 Closed to all vehicles: [prohibit]
+C2 No entry: [noentry] + white rect size 1.17,0.27
+C3 No cars: [prohibit] + @car size 0.95
+C4 No motorcycles: [prohibit] + @motorcycle size 0.92
+C5 No bicycles: [prohibit] + @bicycle size 0.92
+C6 No lorries: [prohibit] + @truck size 0.95
+C7 No buses: [prohibit] + @bus size 0.95
+C8 No tractors: [prohibit] + @tractor size 0.9
+C9 No pedestrians: [prohibit] + @pedestrian size 0.9
+C10 No horse riders: [prohibit] + @horse-rider size 0.9
+C11 No motor vehicles: [prohibit] + @motorcycle at 0.5,0.28 size 0.6 + @car at 0.5,0.7 size 0.7
+C12 Weight limit: [prohibit] + text "5,5t" size 0.4 bold fit 1.0
+C13 Width limit: [prohibit] + text "2m" at 0.5,0.5 size 0.32 bold + arrow 0.02,0.18 0.3,0.18 w 0.06 + arrow 0.98,0.18 0.7,0.18 w 0.06
+  + arrow 0.02,0.82 0.3,0.82 w 0.06 + arrow 0.98,0.82 0.7,0.82 w 0.06
+C14 Height limit: [prohibit] + text "3,5m" at 0.5,0.5 size 0.3 bold fit 0.95 + arrow 0.5,-0.04 0.5,0.24 w 0.06 + arrow 0.5,1.04 0.5,0.76 w 0.06
+C15 Length limit: [prohibit] + @truck at 0.5,0.32 size 0.6 + text "10m" at 0.5,0.74 size 0.24 bold + line 0.18,0.58 0.82,0.58 w 0.03
+C16 No left turn: [prohibit] + @turn-right size 0.75 flip + bar
+C17 No right turn: [prohibit] + @turn-right size 0.75 + bar
+C18 No U-turn: [prohibit] + arrow 0.66,0.98 0.66,0.4 0.6,0.22 0.46,0.16 0.34,0.24 0.3,0.4 0.3,0.62 w 0.13 head 2.6 smooth + bar
+C19 No overtaking: [prohibit] + red @car-front at 0.27,0.5 size 0.5 + @car-front at 0.73,0.5 size 0.5
+C20 No overtaking by lorries: [prohibit] + red @truck at 0.27,0.52 size 0.5 + @car-front at 0.73,0.5 size 0.5
+C21 Speed limit 30: [prohibit] + text "30" size 0.62 bold + @kmh
+C22 Speed limit 50: [prohibit] + text "50" size 0.62 bold + @kmh
+C23 Speed limit 80: [prohibit] + text "80" size 0.62 bold + @kmh
+C24 Speed limit 100: [prohibit] + text "100" size 0.62 bold fit 1.12 + @kmh
+C25 Sound horn forbidden: [prohibit] + @horn size 0.7 + bar
+C26 Customs: [prohibit] + red rect size 1.32,0.08 + text "DOUANE" at 0.5,0.24 size 0.16 bold fit 0.95 + text "ZOLL" at 0.5,0.76 size 0.16 bold
+C27 End of speed limit: [end] + $endtext text "50" size 0.62 bold + hatch n 5 gap 4.4 w 1.5
+C28 End of all restrictions: [end] + hatch n 5 gap 4.4 w 1.5
+C29 End of no overtaking: [end] + $endtext @car-front at 0.27,0.5 size 0.5 + $endtext @car-front at 0.73,0.5 size 0.5 + hatch n 5 gap 4.4 w 1.5
+C30 No parking: [nostop] + bar
+C31 No stopping: [nostop] + bar + bar flip
+
+## D · Mandatory
+D1 Ahead only: [mandatory] + white @ahead size 0.82
+D2 Turn right: [mandatory] + white @turn-right size 0.78
+D3 Turn left: [mandatory] + white @turn-right size 0.78 flip
+D4 Keep right: [mandatory] + white @keep-right size 0.78
+D5 Keep left: [mandatory] + white @keep-right size 0.78 flip
+D6 Pass either side: [mandatory] + white arrow 0.5,0.15 0.5,0.4 0.18,0.82 w 0.12 head 2.6 + white arrow 0.5,0.4 0.82,0.82 w 0.12 head 2.6
+D7 Roundabout: [mandatory] + white @roundabout-arrows size 0.86
+D8 Cycle path: [mandatory] + white @bicycle size 0.86
+D9 Footpath: [mandatory] + white @pedestrian at 0.42,0.5 size 0.8 + white @child at 0.68,0.6 size 0.55
+D10 Shared path: [mandatory] + white @bicycle at 0.5,0.3 size 0.6 + white rect at 0.5,0.52 size 1.1,0.04 + white @pedestrian at 0.4,0.76 size 0.42 + white @child at 0.6,0.8 size 0.32
+D11 Segregated path: [mandatory] + white rect at 0.5,0.5 size 0.04,1.1 + white @pedestrian at 0.24,0.5 size 0.5 + white @bicycle at 0.76,0.5 size 0.42
+D12 Horse riders: [mandatory] + white @horse-rider size 0.8
+D13 Minimum speed: [mandatory] + white text "30" size 0.55 bold
+D14 Snow chains: [mandatory] + white ring at 0.5,0.5 size 0.8 w 0.12 + white line 0.24,0.24 0.36,0.36 / 0.76,0.24 0.64,0.36 / 0.24,0.76 0.36,0.64 / 0.76,0.76 0.64,0.64 / 0.5,0.12 0.5,0.26 / 0.5,0.88 0.5,0.74 / 0.12,0.5 0.26,0.5 / 0.88,0.5 0.74,0.5 w 0.05
+D15 End of minimum speed: [mandatory] + white text "30" size 0.55 bold + red line 0.12,0.88 0.88,0.12 w 0.07 light
+
+## E · Special regulation
+E1 Motorway: [square $motorway white] + white @motorway-pic size 0.92
+E2 End of motorway: [square $motorway white] + white @motorway-pic size 0.92 + red line 0.02,0.98 0.98,0.02 w 0.07 light
+E3 Road for motor vehicles: [square $motorway white] + white @car size 0.95
+E4 End of road for motor vehicles: [square $motorway white] + white @car size 0.95 + red line 0.02,0.98 0.98,0.02 w 0.07 light
+E5 One-way traffic: [square $blue white] + white @ahead size 0.85
+E6 Dead end: [square $blue white] + white rect at 0.5,0.6 size 0.24,0.78 + red rect at 0.5,0.17 size 0.74,0.2
+E7 Pedestrian crossing: [square $blue white] + white poly 0.5,0.0 1.04,0.94 -0.04,0.94 + @pedestrian at 0.5,0.6 size 0.6
+  + rect at 0.18,0.84 size 0.08,0.05 + rect at 0.32,0.84 size 0.08,0.05 + rect at 0.68,0.84 size 0.08,0.05 + rect at 0.82,0.84 size 0.08,0.05
+E8 Parking: [square $blue white] + white @parking-p
+E9 Bus lane: [square $blue white] + white @bus at 0.5,0.4 size 0.85 + white text "BUS" at 0.5,0.8 size 0.2 bold
+E10 Tunnel: [square $blue white] + white @tunnel-pic at 0.5,0.52 size 0.85 + yellow rect at 0.32,0.82 size 0.06,0.12 + yellow rect at 0.68,0.82 size 0.06,0.12
+E11 Built-up area (town): [rect 1:2 $town $townborder] + $towntext text "Townsville" size 0.3 bold fit 1.85
+E12 End of built-up area: [rect 1:2 $town $townborder] + $towntext text "Townsville" size 0.3 bold fit 1.85 + red line 0.02,0.98 1.98,0.02 w 0.07 light
+E13 Residential zone: [rect 2:3 $blue white] + white @house at 0.3,0.55 size 0.62 + white @child at 0.78,0.62 size 0.5 + white @car at 1.12,0.82 size 0.36
+E14 Zone 30: [rect 4:3 white black bw 2] + sign(@C21) at 0.5,0.45 size 0.78 + text "ZONE" at 0.5,1.04 size 0.15 bold
+E15 End of zone 30: [rect 4:3 white black bw 2] + sign(@C21) at 0.5,0.45 size 0.78 + text "ZONE" at 0.5,1.04 size 0.15 bold + grey line -0.04,1.24 1.04,-0.04 w 0.05 light
+E16 Pedestrian zone: [rect 4:3 white black bw 2] + sign(@D9) at 0.5,0.45 size 0.78 + text "ZONE" at 0.5,1.04 size 0.15 bold
+
+## F · Information and services
+F1 Hospital: [square $info white] + white text "H" size 0.7 bold font frutiger
+F2 First aid: [square $info white] + white rect size 0.8 r 0.03 + @first-aid size 0.62
+F3 Filling station: [rect 6:5 $info white] + white rect at 0.5,0.42 size 0.82 r 0.03 + @pump at 0.5,0.42 size 0.62
+F4 Restaurant: [rect 6:5 $info white] + white rect at 0.5,0.42 size 0.82 r 0.03 + @fork at 0.5,0.42 size 0.62
+F5 Café: [rect 6:5 $info white] + white rect at 0.5,0.42 size 0.82 r 0.03 + @cup at 0.5,0.42 size 0.62
+F6 Hotel: [rect 6:5 $info white] + white rect at 0.5,0.42 size 0.82 r 0.03 + @bed at 0.5,0.42 size 0.66
+F7 Telephone: [rect 6:5 $info white] + white rect at 0.5,0.42 size 0.82 r 0.03 + @phone at 0.5,0.42 size 0.6
+F8 Camp site: [rect 6:5 $info white] + white rect at 0.5,0.42 size 0.82 r 0.03 + @tent at 0.5,0.42 size 0.62
+F9 Information: [square $info white] + white @info-i
+F10 Airport: [square $info white] + white @plane size 0.78
+F11 Disabled persons: [square $info white] + white @person-wheelchair size 0.8
+
+## G · Direction and position
+G1 Motorway direction: [rect 3:5 $motorway white] + sign(@G5) at 0.3,0.2 size 0.5 + $motorwaytext text "Northport" at 0.66,0.2 size 0.2 left fit 1.0
+  + $motorwaytext text "Eastfield" at 0.66,0.52 size 0.2 left fit 1.0 + $motorwaytext arrow 1.6,1.0 1.6,0.72 w 0.07 head 2.6
+G2 Main road direction: [rect 3:5 $primary $primaryborder] + sign(@G6) at 0.3,0.2 size 0.5 + $primarytext text "Westbury" at 0.66,0.2 size 0.2 left fit 1.0
+  + $primarytext text "Hillside" at 0.66,0.52 size 0.2 left fit 1.0 + $primarytext arrow 1.48,1.0 1.74,0.74 w 0.07 head 2.6
+G3 Local direction: [pointer 1:4 $local $localtext] + $localtext text "Town centre" at 0.08,0.5 size 0.55 left fit 3.0
+G4 European route: [shield 3:5 $eroad white bw 3] + $eroadtext text "E 45" size 0.46 bold fit 0.88
+G5 Motorway number: [shield 3:5 $amotor white bw 3] + $amotortext text "A 7" size 0.46 bold fit 0.88
+G6 Main road number: [shield 3:5 $nroad $nroadtext bw 3] + $nroadtext text "N 12" size 0.46 bold fit 0.88
+
+## H · Additional panels
+H1 Distance: [plate] + text "200 m" size 0.5 bold
+H2 Length: [plate] + arrow 0.45,0.5 0.45,0.04 w 0.08 + arrow 0.45,0.5 0.45,0.96 w 0.08 + text "800 m" at 1.7,0.5 size 0.5 bold
+H3 Time: [plate] + text "8–18 h" size 0.5 bold
+H4 Except buses: [plate] + text "except" at 1.05,0.5 size 0.36 + @bus at 2.2,0.5 size 0.68
+H5 Direction: [plate] + arrow 2.05,0.5 0.25,0.5 w 0.12 head 2.6
+H6 Weight: [plate] + text "7,5 t" size 0.5 bold
+
+## Signs with their panels
+S1 Road works for 800 m: @A21 / @H2
+S2 Slippery when wet in 200 m: @A13 / @H1
+S3 No parking, except buses: @C30 / @H4
+
+# ---- each country's own signs (where a colour will not do) -------------------------------------------------------
+E11.DE Place-name sign: [rect 1:2 $town $townborder] + $towntext text "Musterstadt" size 0.3 bold fit 1.85 + $towntext text "Landkreis" at 1.12,0.82 size 0.1
+E11.FR Town entry: [rect 1:2 $town $townborder bw 5] + $towntext text "VILLENEUVE" size 0.28 bold fit 1.8
+E11.IT Town entry: [rect 1:2 $town $townborder] + $towntext text "Villanova" size 0.3 bold fit 1.85
+E11.NL Place-name sign: [rect 1:2 $town $townborder] + $towntext text "Nieuwdorp" size 0.3 bold fit 1.85 + $towntext text "Gem. Westland" at 1.12,0.82 size 0.1
+G5.DE Autobahn number: [shield 3:5 $amotor white bw 3 r 22] + $amotortext text "7" size 0.5 bold
+G6.DE Bundesstraße number: [rect 3:5 $nroad black bw 3] + $nroadtext text "27" size 0.5 bold
+G5.FR Autoroute number: [rect 3:5 $amotor white bw 3] + $amotortext text "A 6" size 0.46 bold fit 0.88
+G6.FR Route nationale number: [rect 3:5 $nroad white bw 3] + $nroadtext text "N 7" size 0.46 bold fit 0.88
+G5.GB Motorway number: [rect 3:5 $amotor white bw 3] + $amotortext text "M6" size 0.5 bold
+G6.GB Primary route number: [rect 3:5 $nroad white bw 3] + $nroadtext text "A34" size 0.5 bold fit 0.9
+G5.IT Autostrada number: [shield 3:5 $amotor white bw 3] + $amotortext text "A1" size 0.5 bold
+G6.IT Strada statale number: [rect 3:5 $nroad white bw 3] + $nroadtext text "SS1" size 0.46 bold fit 0.9
+G5.CH Motorway number: [rect 3:5 $amotor white bw 3] + $amotortext text "1" size 0.5 bold
+G5.NL Motorway number: [rect 3:5 $amotor white bw 3] + $amotortext text "A2" size 0.5 bold
+G6.NL Provincial road number: [rect 3:5 $nroad black bw 3] + $nroadtext text "N201" size 0.46 bold fit 0.9
+# (Ireland's speed limits name the unit; the United Kingdom has a sign of its own for the national limit, a black bar on white)
+C28.GB National speed limit: [circle white black bw 2.5] + line 0.02,0.98 0.98,0.02 w 0.2 light rot 0
+C26.GB Customs: [prohibit] + red rect size 1.32,0.08 + text "CUSTOMS" at 0.5,0.24 size 0.15 bold fit 0.95 + text "DOUANE" at 0.5,0.76 size 0.15 bold fit 0.95
+C26.DE Customs: [prohibit] + red rect size 1.32,0.08 + text "ZOLL" at 0.5,0.24 size 0.17 bold + text "DOUANE" at 0.5,0.76 size 0.15 bold fit 0.95
+C26.IT Customs: [prohibit] + red rect size 1.32,0.08 + text "DOGANA" at 0.5,0.24 size 0.16 bold fit 0.95 + text "DOUANE" at 0.5,0.76 size 0.15 bold fit 0.95
+A1.IE Other danger: [warning] + text "DANGER" size 0.24 bold fit 1.2
+B2.IE Stop: [stop] + white text "STOP" at 0.5,0.4 size 0.3 bold + white text "STAD" at 0.5,0.74 size 0.16 bold

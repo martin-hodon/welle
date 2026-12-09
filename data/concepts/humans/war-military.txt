@@ -1,0 +1,227 @@
+# war-peace
+N vojna
+N občianska vojna
+N vojnová loď
+N mier
+AN mierumilovný : adverb mierumilovne
+N mierová zmluva
+N bitka (vojenská)
+N bojisko
+N boj
+V bojovať
+N bojovník
+V bojovať proti
+N bojová morálka
+AN bojovný : adverb bojovne
+N konflikt
+N nepriateľ
+AN nepriateľský : adverb nepriateľsky
+AN nepriateľský voči ženám
+AN znepriatelený
+N spojenectvo
+N spojenec
+V spojiť sa
+N hrozba
+V ohrozovať
+V zaútočiť
+N útok
+N útočník (agresor)
+V brániť
+N obrana
+N obranca
+N invázia
+V dobyť
+N dobytie
+N dobyvateľ
+V znovu dobyť
+V obsadiť
+N obsadenie
+AN obsadený
+N víťazstvo
+V zvíťaziť
+N víťaz
+AN víťazný : adverb víťazne
+V poraziť
+AN bez víťazstva
+N porážka
+V kapitulovať
+N kapitulácia
+N ústup
+N hrdina
+N hrdinka
+AN hrdinský : adverb hrdinsky
+N rukojemník
+N braní rukojemníkov
+N blokáda
+V blokovať
+N embargo
+N sabotáž
+V sabotovať
+N strata
+N výkupné
+N útočná vojna
+N ofenzíva
+N front
+N vpád
+N eskalácia
+N deeskalácia
+N potieranie
+N paľba
+N atentát
+N vojnový zločin
+N mučenie
+V zdiskreditovať
+V podmaniť si
+
+# ranks-and-soldiers
+N vojak
+N vojačka
+N dôstojník
+N povel
+N veliteľ
+V veliť
+N oddiel
+N špión
+V špehovať
+N špionáž
+N prieskumník
+N rytier
+N veterán
+N generál
+N admirál
+N plukovník
+N poručík
+N seržant
+N regrút
+V verbovať
+N žoldnier
+N pluk
+V salutovať
+N križiak
+N podporučík
+N ochranca -- ten, kto chráni
+N panoš -- služobník rytiera
+
+# forces-and-actions
+N armáda
+N námorníctvo
+AN vojenský
+N stráž
+N strážca
+V strážiť
+V hliadkovať
+N pochod
+V pochodovať
+N kasárne
+N veliteľstvo
+N kavaléria
+N pechota
+N loďstvo
+N Bundeswehr
+N ozbrojené sily
+N zásahové jednotky
+N revír
+V kamuflovať
+V zamerať
+V lemovať
+V zaskočiť
+V katapultovať
+N letka (útvar) -- skupina lodí alebo lietadiel
+
+# firearms-and-explosives
+N zbraň
+N strelná zbraň
+V odzbrojiť
+V ozbrojiť
+AN ozbrojený
+AN neozbrojený
+N prímerie
+N puška
+N pištoľ
+N kanón
+V strieľať
+N výstrel
+N strelec
+N ostrostrelec
+N zákop
+N strelný prach
+V zastreliť
+V zostreliť
+V ostreľovať
+V minúť (strelu)
+N granát
+N bomba
+V bombardovať
+N bombardovanie
+N munícia
+N výbuch
+V explodovať
+N mína
+N torpédo
+N jadrová zbraň
+N guľka (strela) -- strela z pušky alebo pištole
+N hlaveň
+N samopal
+N guľomet
+N plameňomet
+N raketomet
+N húfnica
+N vzduchovka -- puška na stlačený vzduch
+N brokovnica -- zbraň na broky
+N stíhačka -- bojové lietadlo
+N náboj (do zbrane) -- strelivo
+
+# blades-and-armour
+N meč
+N dýka
+N štít
+N oštep
+N šíp
+PHR luk a šípy
+N prilba
+N tank
+N mieridlo
+N kopija -- dlhá bojová zbraň
+N kord
+N kyjak
+N tulec -- puzdro na šípy
+N kuša
+N halapartňa
+V obrniť
+N pošva (na zbraň) -- puzdro na čepeľ
+
+# siege-and-combat
+N brnenie
+N tábor
+N obliehanie
+V obliehať
+N zálusk
+N predsunuté stanovište
+N bunker
+N barikáda
+N delostrelectvo
+N arzenál
+N prepad
+V prepadnúť
+V vraziť do
+V odraziť
+V zbrojiť
+N cimbúrie -- zubatý okraj hradby
+N baranidlo
+N výzbroj
+
+# war
+V plieniť
+V obkľúčiť
+N sklad
+N tuha
+N zajatec
+V vystrieľať -- vystreliť všetku muníciu
+V postreliť -- zraniť strelou
+N šarvátka -- malá potýčka
+N krviprelievanie -- masaker
+N vzbura -- odboj proti veleniu alebo vrchnosti
+N prevaha -- väčšia sila
+N obkľúčenie
+V abordovať -- dobyť loď útokom
+N votrelec -- kto vnikne neoprávnene

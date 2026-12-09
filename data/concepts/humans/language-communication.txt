@@ -1,0 +1,484 @@
+# speaking-and-asking
+V hovoriť
+N jazyk (reč)
+N rozhovor
+N hovorca
+N výrok
+V sľúbiť
+N sľub
+V vysloviť
+N výslovnosť
+V prebrať
+V protirečiť
+N materinský jazyk
+N cudzí jazyk
+AN dvojjazyčný
+AN bez slov
+N hovorkyňa
+V osloviť
+V povedať
+V odrecitovať
+N prísľub
+V zlyhať
+V vypovedať
+V rozprávať
+N rozprávač
+V rozprávať sa
+N reč
+N rečník
+V prehovoriť
+V vyhovoriť
+N rčenie
+AN výrečný : adverb výrečne
+N dialóg
+N monológ
+N hlas
+V byť správny
+V súhlasiť
+N súhlas
+N nesúhlas
+N nálada
+V hlasovať
+V naladiť sa
+N prízvuk
+V kričať
+N výkrik
+V kričať na
+V volať
+V zavolať
+N telefonát
+N apel
+N zvolanie
+V vyzvať (k vystúpeniu)
+V privolať
+V pýtať sa
+N otázka
+N dotaz
+V spýtať sa
+V vypytovať sa
+N otáznik
+AN pochybný
+N odpoveď
+V odpovedať
+V odpovedať na
+N debata
+V debatovať
+N vysvetlenie
+AN nevysvetliteľný : adverb nevysvetliteľne
+V opakovať
+N informácia
+V komunikovať
+N komunikácia
+N kontakt
+V kontaktovať
+AN bezkontaktný
+N téma
+AN tematický
+N anekdota
+AN plynulý : adverb plynulo
+V diskutovať
+N diskusia
+N prieskum
+N príhovor
+N dorozumenie
+V upovedomiť
+AN komunikatívny
+AN nemý
+AN zhovorčivý
+AN zdieľny
+
+# mumble-and-babble
+N šepot
+V šepkať
+V koktať
+V mlčať
+V zamlčať
+N táranie
+AN strohý -- slovne skúpy, stručný
+N bľabotanie
+V bľabotať
+V prerieknuť sa -- nechtiac niečo prezradiť
+V šušlať
+V skomoliť
+
+# stating-and-explaining
+N tvrdenie
+N priznanie
+V vysvetliť
+V spomenúť
+N zmienka
+N výraz
+AN výslovný : adverb výslovne
+V avizovať
+N ohlásenie
+N komentár
+V komentovať
+V pozostávať
+V prerušiť
+N prerušenie
+V citovať
+N citát
+V potvrdiť
+N potvrdenie
+V tvrdiť
+V zdôrazniť
+N dôraz
+AN výstižný : adverb výstižne
+V vyjadriť
+V odkázať
+N stanovisko
+V požiadať o
+N vyjadrenie
+N zobrazenie
+V vylíčiť
+V argumentovať
+V moderovať
+V signalizovať
+V vyčísliť
+V publikovať
+V skúmať
+V vytknúť
+V oponovať
+V konštatovať
+V prediskutovať
+V ilustrovať
+V adresovať
+V diktovať
+
+# praise-and-blame
+N rozpor
+N sťažnosť
+N klebety
+N vtip
+AN vtipný : adverb vtipne
+V uraziť
+N urážka
+AN urazený
+V chváliť
+N chvála
+V obviniť
+V kritizovať
+N kritika
+N kritik
+AN kritický : adverb kriticky
+N poznámka
+V nadávať
+V urážať
+N nadávka
+V chváliť sa
+N kompliment
+N somarina
+N výtržnosť
+N odôvodnenie
+N nezhoda
+N obvinenie
+N poslucháč
+V vytýkať
+V verejne odsúdiť
+V frflať
+V tárať -- hovoriť naprázdno
+V prihovoriť sa za
+V neschvaľovať
+V ohovárať -- hovoriť zle o niekom
+V očierniť -- ohovárať, hanobiť
+AN oplzlý
+V žalovať (donášať) -- donášať na niekoho
+N oplzlý vtip
+N lichôtka
+V klebetiť -- rozširovať klebety
+
+# lies-and-secrets
+V spochybniť
+V popierať
+N popretie
+V vyhlásiť
+V prisahať
+V naladiť na
+V klamať
+N klamstvo
+N luhár
+N chýr
+V ubezpečovať
+V dementovať
+V kolportovať
+V zľahčovať
+V zahladiť
+V vylákať
+V vyhovárať sa
+V prisahať vernosť -- sľúbiť vernosť panovníkovi
+N bluf
+V tajiť -- nehovoriť o niečom, držať v tajnosti
+V blufovať
+V zasvätiť (do tajomstva)
+N sarkazmus
+
+# requests-and-refusals
+V hádať sa
+AN nesporný : adverb nesporne
+V varovať
+N varovanie
+V navrhnúť (ponúknuť)
+N návrh
+V presvedčiť
+V obhajovať
+V prosiť
+N prosba
+V požadovať
+N požiadavka (žiadanie)
+N požiadavka (kritérium)
+V vyzvať (požiadať)
+N výzva (požiadanie)
+V vyprovokovať
+N výzva (problém)
+V vyžadovať
+V preťažovať
+V vyžiadať si
+V vymáhať
+V vyhrážať sa
+AN hrozivý : adverb hrozivo
+N rada
+N poradenstvo
+N poradca
+V úpenlivo prosiť
+N gesto
+V odporučiť
+N záležitosť
+V konfrontovať
+N odporúčanie
+V apelovať
+V napomínať
+V zasadzovať sa
+V predpovedať
+V odoprieť
+V odmietať
+V dištancovať sa
+V brániť sa
+V trvať (na niečom)
+AN mlčanlivý
+N okolky -- zbytočné reči pred jadrom veci
+V pritakať
+V namietať
+V naliehať
+V radiť -- dávať radu
+V rozkázať -- nariadiť niečo podriadenému
+
+# grammar-linguistics
+N sloveso
+AN verbálny : adverb verbálne
+N podstatné meno
+N prídavné meno
+N množné číslo
+N jednotné číslo
+N predpona
+N prípona
+N synonymum
+N antonymum
+N nárečie
+N slang
+N abeceda
+AN abecedný : adverb abecedne
+N slabika
+N samohláska
+N spoluhláska
+N gramatika
+N nemčina
+N hláska -- zvuk reči
+N zámeno
+N príslovka
+N predložka
+N spojka (slovný druh)
+N azbuka
+
+# punctuation-marks
+N znak
+V označiť
+N označenie
+N interpunkčné znamienko
+N symbol
+AN symbolický : adverb symbolicky
+N čiarka
+N interpunkcia
+N spojovník
+N zátvorka
+V podčiarknuť
+N značenie
+N tučné písmo
+N hranatá zátvorka
+N bodkočiarka
+N dvojbodka
+N výkričník
+N podčiarkovník
+N pomlčka
+N apostrof
+N úvodzovky
+N lomítko
+
+# words-texts
+N slovo
+N slovná zásoba
+N príslovie
+N fráza
+N meno
+V nazvať
+N krstné meno
+N priezvisko
+N prezývka
+AN menovitý
+V pomenovať
+V znamenať
+N význam
+V naznačiť
+N náznak
+V preložiť
+N preklad
+N prekladateľ
+V písať
+N písmo
+V zapísať
+V odpísať
+V opísať
+N opis
+V podpísať
+N podpis
+N nadpis
+N rukopis (písmo)
+N typ písma
+N pravopis
+N guľôčkové pero
+V predpísať
+V vypísať
+V predpisovať
+V osloviť písomne
+V čítať
+N čitateľ (osoba)
+N autorské čítanie
+V čítať nahlas
+N lektúra
+AN nečitateľný : adverb nečitateľne
+AN čitateľný : adverb čitateľne
+N text
+N odsek
+N kapitola
+N názov
+N podtitul
+N slohová práca
+V zhrnúť
+N zhrnutie
+N kniha
+N písmeno
+V hláskovať
+N slovník
+N denník (zápisky)
+N zápisník
+N kníhkupectvo
+N skratka
+N kaligrafia
+N register
+N koncept
+V prepracovať
+N prepracovanie
+N rukopis (text)
+V tlmočiť
+N tlmočník
+AN písomný : adverb písomne
+AN jazykový
+N prirovnanie -- obrazné porovnanie
+N číslovka
+N pisár
+N kníhkupec -- predavač kníh
+N slovná hračka -- slovný vtip
+
+# writing-tools-mail
+V poznamenať si
+N zoznam
+N list (písomnosť)
+N poštová známka
+N obálka
+N pošta
+N pohľadnica
+N poštový úrad
+N poštár
+N PSČ
+N pero (písacie)
+N ceruzka
+N pastelka
+N atrament
+N krieda
+N papier
+N zošit
+N dokument
+V zdokumentovať
+N dokumentácia
+N štítok
+N kópia
+V kopírovať
+N telegram
+N venovanie -- napísané slová pre niekoho
+N šifra
+V prezývať
+
+# media-and-press
+N správa (oznam)
+N správy
+N noviny
+N článok
+V informovať
+N správa (o udalosti)
+N spravodajstvo
+N médiá
+AN mediálny
+AN multimediálny
+N tlač
+N tlačová konferencia
+N interview
+V robiť rozhovor
+N kanál
+V zverejniť
+N zverejnenie
+N redaktor
+N redakcia
+N novinár
+N žurnalistika
+N novinárka
+N slogan
+N titulok : of nadpis @ noviny
+N spravodajská agentúra
+N časopis
+N moderátor
+N moderátorka
+N štúdio
+N reportáž
+N rozhlas
+N reklamný spot
+N vydavateľstvo
+N rozhlasová stanica
+N denník (noviny)
+N výsledok volieb
+N vydanie
+AN novinársky
+V streamovať
+N brak -- nekvalitná kniha
+N trhák -- veľmi úspešné dielo
+
+# messages-and-records
+N plagát
+N motto
+N memorandum
+N leták
+N brožúra
+N katalóg
+V oznámiť
+N oznámenie
+N údaj
+N tlačová správa
+AN prehľadný : adverb prehľadne
+AN neprehľadný : adverb neprehľadne
+N záznam
+N úradné rozhodnutie
+N škatuľka
+V uviesť na trh
+V kolovať
+V preukázať
+V postnúť
+V ladiť
+N záložka -- na označenie strany v knihe
