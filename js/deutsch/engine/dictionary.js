@@ -627,7 +627,7 @@ function printSheet(items, k) {
 
 // ---- CATEGORIES (data/world/categories.txt, engine/meaning.js): the tree a noun's concept is in ------------------------------
 const meanings = {};
-const meaningOf = async (l) => (meanings[l] ??= await loadMeaning("data/world/categories.txt", "data/world/meaning.tsv", await loadLang(l)));
+const meaningOf = async (l) => (meanings[l] ??= await loadMeaning("data/world/categories.txt", "generated/world/meaning.tsv", await loadLang(l)));
 const catHash = (c) => `${lang}/cat/${encodeURIComponent(c)}`;
 // a category is shown by the word of the concept naming it (categories.txt `= POS id`) when the language has one, else by its name
 const catWord = (m, c) => { const n = m.conceptOf(c); return n ? (dict.byConcept.get(`${n.pos}|${n.concept}`) ?? [])[0] ?? null : null; };
@@ -798,7 +798,7 @@ function componentIndex(view) {
 }
 
 // the microphone: a word said is matched against every word of the language by its IPA (engine/listen.js: the network
-// that judges the sounds, data/listen/net.json, the measured profiles, data/listen/profiles.json, and the language's words
+// that judges the sounds, generated/listen/net.json, the measured profiles, generated/listen/profiles.json, and the language's words
 // as chains of sounds -- made on the first 🎤 of a language);
 // the nearest words are listed as results, the best first -- click to open, or say it again. The word OPENED after a 🎤
 // (clicked among the results, or searched for when it was not among them) is taken for the word said: a sample of the
@@ -822,7 +822,7 @@ async function listen() {
   btn.classList.add("on"); btn.textContent = "…";
   try {
     const d = dict, P = voice.prosody;
-    const profiles = Promise.all([loadProfiles("data/listen/profiles.json"), loadNet("data/listen/net.json")]), rec = await record({ maxMs: 3500, silenceMs: 600 });   // (the words' chains made after: not while the microphone records)
+    const profiles = Promise.all([loadProfiles("generated/listen/profiles.json"), loadNet("generated/listen/net.json")]), rec = await record({ maxMs: 3500, silenceMs: 600 });   // (the words' chains made after: not while the microphone records)
     if (!rec) { $("no-results").hidden = false; return; }
     await profiles;
     if (!voiceLoaded) { voiceLoaded = true; adaptVoice(voiceSamples()); }

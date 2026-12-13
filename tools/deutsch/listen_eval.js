@@ -53,7 +53,7 @@ function microphone(x, rate) {
   return y;
 }
 
-const rows = text(`${TOP}/data/dictionaries/de/dict.tsv`).trim().split("\n"), cols = rows[0].split("\t"), entries = rows.slice(1).map((r) => Object.fromEntries(r.split("\t").map((v, i) => [cols[i], v])));
+const rows = text(`${TOP}/generated/dictionaries/de/dict.tsv`).trim().split("\n"), cols = rows[0].split("\t"), entries = rows.slice(1).map((r) => Object.fromEntries(r.split("\t").map((v, i) => [cols[i], v])));
 const ipaOf = new Map(); for (const e of entries) if (e.ipa && !ipaOf.has(e.word)) ipaOf.set(e.word, e.ipa);
 const lex = L.lexicon(entries, await loadProsody("data/rules/de/speech.txt"));
 const want = speakers.split(","), stat = {}, t0 = Date.now();

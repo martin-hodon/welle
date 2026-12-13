@@ -16,7 +16,7 @@ flags ("x" extinct)]], ...} -- in order, parents before children, siblings as th
 import json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DATA = os.path.join(HERE, "..", "..", "data", "welle")
+DATA = os.path.join(HERE, "..", "..", "generated", "welle")
 
 # (the files, first placing first; and what a file's top-level taxa are under)
 FILES = [

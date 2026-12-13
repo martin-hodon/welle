@@ -15,6 +15,7 @@ import * as groups from "./groups.js";
 import * as game from "./game.js";
 import * as ui from "./ui.js";
 import * as ranks from "./ranks.js";
+import "./water.js";   // (moving water over the map, layer 23)
 
 style.init();
 state.init();

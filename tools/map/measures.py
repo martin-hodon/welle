@@ -2,9 +2,9 @@
 km, where the map traces its 50-m-wide part) and the area of a sea, a gulf, a desert, a range... (P2046: a sea's own,
 where the map's has no holes for its islands) -- for the rankings (index.html's side view: js/map/ranks.js).
 
-    local/venv/bin/python tools/map/measures.py        # QLever -> data/map/measures.json
+    local/venv/bin/python tools/map/measures.py        # QLever -> generated/map/measures.json
 
-data/map/measures.json: {"length_km": {wikidata: km}, "area_km2": {wikidata: km²}}, the rivers' (local/map/full/rivers.topo.json) and
+generated/map/measures.json: {"length_km": {wikidata: km}, "area_km2": {wikidata: km²}}, the rivers' (local/map/full/rivers.topo.json) and
 the areas' (local/map/full/world.topo.json `areas`, the named islands among them, the lakes) by their Wikidata ids; each the item's
 preferred value (else its first), normalised to SI by Wikidata, rounded to three significant figures.
 """
@@ -13,7 +13,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import fetch_points as fp
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
-OUT = os.path.join(ROOT, "data/map/measures.json")
+OUT = os.path.join(ROOT, "generated/map/measures.json")
 
 
 def ids(path, obj):

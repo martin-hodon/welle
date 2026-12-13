@@ -4,14 +4,14 @@ shapes of its own for it: the sea is cut into the hours' slices of longitude, an
 states' own shapes, each in its zone's colour (js/map/zones.js).
 
     local/venv/bin/python tools/map/timezones.py      # local/map/raw/timezones/timezones-with-oceans.geojson.zip + local/map/full/world.topo.json
-                                             #   -> data/map/timezones.csv
+                                             #   -> generated/map/timezones.csv
 
 A UNIT'S ZONE: the IANA zone (timezone-boundary-builder, E. Siroky and contributors, ODbL) that holds most of it -- its
 area sampled on a grid of points inside it (SAMPLES of them, at least one: an islet's own point), weighed by the
 cosine of their latitude; zones of the same offsets counted together (America/New_York with America/Detroit), the one
 of them most of it is in named. A state is written only where its zone's offsets differ from its country's.
 
-data/map/timezones.csv:
+generated/map/timezones.csv:
     # ...                     a comment
     code,name,tzid,utc,dst,abbr,dst_abbr
     US,United States,America/New_York,-5,-4,EST,EDT     a country (ISO 3166-1): its zone, the offset without daylight
@@ -26,7 +26,7 @@ import numpy as np, ijson, shapely
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 SRC = os.path.join(ROOT, "local/map/raw/timezones/timezones-with-oceans.geojson.zip")   # (release 2026f: github.com/evansiroky/timezone-boundary-builder)
 WORLD = os.path.join(ROOT, "local/map/full/world.topo.json")
-OUT = os.path.join(ROOT, "data/map/timezones.csv")
+OUT = os.path.join(ROOT, "generated/map/timezones.csv")
 SIMPLIFY_DEG = 0.01        # (the zones' outlines for the test: 1 km)
 SAMPLES = 400              # points inside a unit
 YEAR = 2026
@@ -190,7 +190,7 @@ def main():
                 rows.append((code, name, *z)); n_states += 1
     rows.sort(key=lambda r: r[0])
     with open(OUT, "w", newline="", encoding="utf-8") as f:
-        f.write("# data/map/timezones.csv -- the time zone of each country, and of each state that keeps another than its country\n"
+        f.write("# generated/map/timezones.csv -- the time zone of each country, and of each state that keeps another than its country\n"
                 "# (tools/map/timezones.py: timezone-boundary-builder's zones, tzdata's offsets for 2026; utc: without daylight saving, dst: with it)\n")
         w = csv.writer(f, lineterminator="\n")
         w.writerow(["code", "name", "tzid", "utc", "dst", "abbr", "dst_abbr"])

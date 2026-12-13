@@ -1,11 +1,11 @@
-"""THE WAYS OF THE WARS' MOVES (2026-11-28): each move of data/map/campaigns.json (from one battle to the next its army is
+"""THE WAYS OF THE WARS' MOVES (2026-11-28): each move of generated/map/campaigns.json (from one battle to the next its army is
 taken to have fought, tools/map/campaigns.py) given a way over the ground instead of a straight line across half a
 continent -- the cheapest way over a grid of the world (GRID_DEG), where the main roads (local/map/full/roads.topo.json, most
 of them on the old ways: the valleys, the passes, the towns) are cheapest, the river valleys (local/map/full/rivers.topo.json)
 cheap, open land dearer, and the sea dearest but crossable (an army shipped over a strait, from island to island).
 It is the likely shape of a march, not a record of it: no stop is made on the way.
 
-    local/venv/bin/python tools/map/warways.py     # -> "ways" in each group of data/map/campaigns.json (local/map/work/warcost.npy kept)
+    local/venv/bin/python tools/map/warways.py     # -> "ways" in each group of generated/map/campaigns.json (local/map/work/warcost.npy kept)
 
 A group's "ways" lie beside its "moves": for each move the points between its two battles ([] for a straight one).
 """
@@ -19,8 +19,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from voyages import land
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
-OUT = os.path.join(ROOT, "data/map/campaigns.json")
-EVENTS = os.path.join(ROOT, "data/map/events.csv")
+OUT = os.path.join(ROOT, "generated/map/campaigns.json")
+EVENTS = "events"                                # (the list: data/map/events.main.csv + events.more.csv, tools/map/lists.py)
 CACHE = os.path.join(ROOT, "local/map/work/warcost.npy")
 GRID_DEG = 0.1
 COST = {"road1": 0.45, "road": 0.55, "river": 0.7, "land": 1.0, "sea": 2.2}   # (a km over each)
@@ -130,8 +130,9 @@ def way(grid, a, b):
 def main():
     import csv
     grid = cost_grid()
-    rows = list(csv.DictReader(open(EVENTS)))
-    pt = lambda i: (float(rows[i]["lon"]), float(rows[i]["lat"]))
+    import lists
+    at = {r["wikidata"]: (float(r["lon"]), float(r["lat"])) for r in lists.rows(EVENTS)}
+    pt = lambda q: at[q]                                  # (a move's ends: events by their items)
     G = json.load(open(OUT))["groups"]
     n = bent = 0
     for g in G:

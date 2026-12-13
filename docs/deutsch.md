@@ -376,11 +376,10 @@ flood, a puddle, a pot) is painted by pictkit waterFace (a gradient, ripples lai
 foreshortens them, streaks; seeded, so a moving scene's water holds still); under water (a fish's, the whale's: a `bg`
 made by pictkit deep()) the picture gets shafts of light and the waving surface (underwater()). The plane SHAPES are a board too (`shapes star`, `shapes plane`, `shapes lines`: 32 figures,
 patterns and lines drawn flat, not lying on a 3-D floor); only the solids (cube, sphere, cone) stay 3-D. PLAIN PICTURES (2026-12-04, pictplain.js): what reads as well flat as in depth is drawn in 2-D on the 340 x 200 sheet, no camera -- count (the numeral over balls in fives, tens as rods, hundreds as squares of a hundred), nth, share, piles, sum, frac, times, percent, bars, and the COLOURS: every colour a glossy ball on one sheet (`colour pink`: its ball big and ringed; `colour all`/`many`: all alike) and the SPECTRUM flat (white light through a prism into six bands, the one meant in colour). colour and spectrum are one scene each (pictures.js WHOLE). EVERY FIGURE has a face (pictkit figure: two eyes, a mouth, tagged `plain`; withHead swaps it for a person's). An ANIMAL's shapes are drawn in one flat colour each (pictkit `even`, no per-shape gradient) and near shades of one body merged (pictbeasts evenColours: within 60 summed channels of a commoner one), so trunk, neck and head read as one body; only a part clearly on the far side is darker. THE SCENES VIEW points into its picture (pictures.js hitMap: each word's picture drawn small and still, a pixel the word whose picture there differs most from the per-pixel median and is the more colourful; the ground the scene's own word -- `fruit all` Obst, the plain `beast fox` -- else the whole scene unlit), and an entry's picture clicked opens its scene there, that word lit. MORE BOARDS (2026-12-04, pictboardmore.js), each thing plain geometric parts (a body an ellipse, a leg a rounded bar, a rope a curve): `minerals` (a shelf of 28 samples -- ingots stamped with their symbol, ores, gems, rocks, clay, peat, wax, tar), `riding` (stable, horse and tack, the rider with spur and whip), `fishing` (angler on a jetty with rod, reel, float, hook, bait; a fishing boat with fisherman and net) and `landforms` (35 small framed views, the coasts seen from above as on a map); pictboardwork's `worker` is shared for their people. The COUNTRIES (pictflags.js): a flag waving on a
-pole (`flag DE`), its man or woman holding it up (`nation SK f`) -- the MAP's flags (../map: flags.js, data/flags/*.txt), copied
-by tools/deutsch/syncflags.py (js/deutsch/engine/flaglib.js, data/concepts/flags.txt: only the flags used and the parts they name), drawn once onto a
+pole (`flag DE`), its man or woman holding it up (`nation SK f`) -- the MAP's flags, used as they are (js/flags/flags.js, data/flags/*.txt: one app, no copy), drawn once onto a
 canvas and laid on the cloth's strips as a texture (pictkit's face `tex`). The ANIMALS (pictbeasts.js, `beast tiger`):
 the GAME's own species (../multiverse: assets/creatures, sculpted bodies), baked by tools/deutsch/syncbeasts.mjs (its creatures.js
-+ bodyspec.js sculptOf, run in node) to ellipsoids, tapered pills and flat faces in the rest pose, data/concepts/beasts.json
++ bodyspec.js sculptOf, run in node) to ellipsoids, tapered pills and flat faces in the rest pose, generated/concepts/beasts.json
 (only the species used); their COATS (stripes, bands, giraffe patches, rosettes, tabby) are the game's shader patterns
 ported to JS (js/deutsch/engine/coatpat.js) and painted per pixel, once, into the shapes they cover (pictkit coat()); sea animals
 float in open water (a shape the game carves from below -- a turtle's shell over its plastron -- is baked as the dome
@@ -474,7 +473,7 @@ meaning lines of its component view, the search's component row.
 
 Below the made sentences a dictionary entry shows sentences of PUBLIC-DOMAIN NOVELS with the word (2026-12-06, de en es
 fr it ru): `LANG/books/STEM.txt`, a plain text file a book (the user's wish, 2026-12-08: single files, no gzip), one
-sentence a line, opened by `#<TAB>title<TAB>author`; `LANG/books/list.txt` names them in order (the page loads a
+sentence a line, opened by `#<TAB>title<TAB>author`; `data/books/LANG/list.txt`, picked by hand, names them in order (and where each story starts) (the page loads a
 language's all the first time a word asks and joins them). NO INDEX: one regular
 expression of every form of the word (the paradigm's, plurals, `forms`; a German noun by its capital, a split verb not)
 over the whole text, 5-40 ms. Of the sentences found (a common word's: an even sample of 800) those of 4-28 words whose
@@ -503,7 +502,7 @@ and the realizers' own closed-word data (`pron`, `det`, `wh` lines of `<lang>/ru
 mon,ma,mes, este/esta/estos). Not made yet: German ordinals' forms, Polish and Russian possessives where the base
 pronoun is missing, English contractions (don't, it's).
 
-## Listening (js/deutsch/engine/listen.js, data/listen/profiles.json, data/listen/net.json)
+## Listening (js/deutsch/engine/listen.js, generated/listen/profiles.json, generated/listen/net.json)
 
 A spoken word recognised among a language's dictionary words from their IPA alone: no templates, no speech service.
 The recording is described a 10 ms frame in RELATIVE terms a voice keeps whoever speaks: its loudness against the word's
@@ -518,7 +517,7 @@ the recording (the peaks of the voiced loudness, 3 dB over the dip between, 70 m
 83 % of words) against the word's -- each one too many or too few costs --, and a commoner word (its FREQ) a little
 likelier. The nearest words are listed with their share of the score, the best first.
 
-The classes' PROFILES (data/listen/profiles.json, 300 KB, in the offline copy) are measured on real voices:
+The classes' PROFILES (generated/listen/profiles.json, 300 KB, in the offline copy) are measured on real voices:
 `tools/deutsch/listen_fit.js` on the Berlin emotional speech database (emodb.bilderbar.info, free: 10 speakers, 5 men and 5
 women, 535 acted sentences, phone labels), each recording also heard through a random cheap microphone (a bass cut, a
 tilt, noise) -- a class is a mixture of up to three Gaussians over the features. `tools/deutsch/listen_eval.js` cuts the words of
@@ -535,7 +534,7 @@ before the word; a click in the room did the same. So a 60 Hz high pass, the fir
 chunks (85 ms) in a row 20 dB above the room. The sound comes to 16 kHz through a windowed-sinc low pass. The shares shown are
 fitted (with the network e^-Δcost / 1.4: a word shown 40-60 % was right 50 % of the time, 80-100 % 96 %).
 
-THE NETWORK (data/listen/net.json, 500 KB, in the offline copy). One frame alone does not show a glide into a vowel,
+THE NETWORK (generated/listen/net.json, 500 KB, in the offline copy). One frame alone does not show a glide into a vowel,
 lips closing, a burst; a small network trained here from scratch judges each frame from 21 frames around it (0.2 s): 21 x
 37 features -> 320 -> 320 (ReLU) -> the 38 classes, 363,000 weights kept as int8 (a scale a unit), its cost a class's
 -(log posterior - log prior) x 0.2. Data: the corpus, and VoxForge's German (voxforge.org, GPL: 345 speakers reading
@@ -621,15 +620,15 @@ cycle, hiss in 5 ms grains with a little jitter (stretched noise never repeats);
 up to 15 ms each side; the speaker's own small pitch movements kept at a third (micro-prosody). Woman and child: the
 grains also resampled (VOICES.scale: a shorter throat's resonances) at their pitch. A silence the corpus has no unit
 for (its clips are cut close) takes the sound's own half of another unit (a voiceless stop's closure next to it first).
-data/voices/de/stimme.ogg (Opus, 16 kHz) + stimme.json (1639 units, 1127 pairs, the marks): 0.9 MB, loaded and decoded in the background when
-the language is set (speech.txt `natural = data/voices/de/stimme`); until then, or with the setting "synthetic", the formant
+generated/voices/de/stimme.ogg (Opus, 16 kHz) + stimme.json (1639 units, 1127 pairs, the marks): 0.9 MB, loaded and decoded in the background when
+the language is set (speech.txt `natural = generated/voices/de/stimme`); until then, or with the setting "synthetic", the formant
 voice speaks. 1.3 ms a word (the formant voice 7-8 ms), ~15 MB in memory.
 Measured (Whisper base, 10 sentences + 10 words; listen.js among all 13757 German words, 150 random words): Whisper
 word match .57 against the formant voice's .15 (woman .76/.36, child .80/.33 on the sentences; nearly every sentence
 word-perfect); the ear's top 1 56 % / top 5 80 % against 45 / 66 %. A word ALONE is hard for Whisper whoever says it:
 40 words cut from the speaker's own sentences (real speech) 13/40 exact, the natural voice 9/40, the formant voice 2/40.
 Rebuilding: `python3 -I tools/deutsch/stimme_list.py CORPUS LIST.tsv`, `gjs -m tools/deutsch/stimme_align.js LIST.tsv ALIGNED.tsv
-data/listen/net.json` (~20 min), `python3 -I tools/deutsch/stimme_build.py ALIGNED.tsv local/language/stimme_raw/de` (numpy; ~20 min),
+generated/listen/net.json` (~20 min), `python3 -I tools/deutsch/stimme_build.py ALIGNED.tsv local/language/stimme_raw/de` (numpy; ~20 min),
 `python3 -I tools/deutsch/stimme_pack.py local/language/stimme_raw/de de/voice` (seconds).
 PACKED (2026-12-06, user: "16kHz + Opus"): the build writes raw 16-bit samples (stimme.bin, 3-14 MB a language; kept,
 not shipped, in local/language/stimme_raw/LANG); tools/deutsch/stimme_pack.py resamples them to 16 kHz (speech has 0.02 % of its
@@ -660,7 +659,7 @@ alone .74, realigned .85, the formant voice .70; on 12 of the dictionary's phras
 (phrases .30 / .08); Italian .65 against .37 on sentences, .75 against .38 on phrases (3500 recordings, after the lister stopped losing
 those starting with a dash); Spanish .73 against .46, phrases .65 against .17 (1591 recordings). French .54 against .23,
 phrases .42 against .23 (1573 recordings). Chinese .53 against .13, phrases .31 against .07 (1551 recordings, a woman;
-the characters read by the longest word data/dictionaries/zh/dict.tsv or HSK knows, tools/deutsch/pinyin.py; Whisper scored by characters). Russian .37 against .24,
+the characters read by the longest word generated/dictionaries/zh/dict.tsv or HSK knows, tools/deutsch/pinyin.py; Whisper scored by characters). Russian .37 against .24,
 phrases .17 against .10 (1591 recordings; its soft consonants -- tʲ, lʲ ... -- units of their own: stimme_align.js writes the ʲ,
 stimme.js asks for tʲ and takes t where the corpus has none; espeak's ч tʃʲ and щ ɕ written as the dictionary's tɕ, ɕː).
 
@@ -669,7 +668,7 @@ stimme.js asks for tʲ and takes t where the corpus has none; espeak's ч tʃʲ 
 - `python3 tools/deutsch/words.py LANG [--compile]` reads a language's topic files against the index, reports what it leaves
   unsaid, writes dict.tsv (derived adverbs included); `python3 tools/deutsch/compile.py` the same for German (tools/deutsch/check.py
   the reader); `python3 tools/deutsch/concepts.py` checks the index (every sense glossed, the German coverage).
-- `python3 tools/deutsch/offline.py` writes data/offline/deutsch.json (the file list of the offline copy); `tools/deutsch/order.py` ranks a
+- `python3 tools/deutsch/offline.py` writes generated/offline/deutsch.json (the file list of the offline copy); `tools/deutsch/order.py` ranks a
   language's words by its Leipzig corpus (`local/language/<lang>/`, not in the repository) into order.tsv.
 - `gjs -m tools/deutsch/listen_fit.js CORPUS [SPEAKERS-LEFT-OUT OUT.json]`, `gjs -m tools/deutsch/listen_eval.js CORPUS SPEAKERS
   PROFILES.json [mic]` -- the listening profiles and their evaluation (gjs runs the engine's ES modules without node).

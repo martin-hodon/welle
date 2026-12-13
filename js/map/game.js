@@ -112,11 +112,11 @@ export function openGame(open) {
 }
 export function gameStyle() {                                              // (what the chosen game asks for)
   const s = pickedStyle();
-  $("g-kmbox").hidden = s !== "outside" && s !== "inside"; $("g-roundsbox").hidden = s !== "place" && !ASK.has(s);
+  $("g-kmbox").hidden = s !== "outside" && s !== "inside"; $("g-roundsbox").hidden = s !== "place" && s !== "spot" && !ASK.has(s);
   if (RANKED.has(s)) $("g-roundsbox").hidden = false;
   $("g-allbox").hidden = s !== "top"; $("g-rounds").disabled = s === "top" && $("g-all").checked;   // ("top": all of the list)
   if (!RANKED.has(s)) $("g-rounds").max = 1000;
-  $("g-roundsof").textContent = s === "place" ? "cities to find" : s === "higher" ? "pairs" : s === "top" ? "the first so many" : "to name";
+  $("g-roundsof").textContent = s === "place" ? "cities to find" : s === "spot" ? "cities to name" : s === "higher" ? "pairs" : s === "top" ? "the first so many" : "to name";
   const ranked = RANKED.has(s), wasRanked = !$("g-rank").hidden;       // (the rankings' games: the list's choices, not where)
   $("g-rank").hidden = !ranked; $("g-scope").hidden = ranked;
   if (ranked) { rankSetup(); $("g-where").hidden = true; if (!wasRanked) previewGame(); else draw(); return; }
@@ -138,7 +138,7 @@ export function startGame() {
   $("g-give").hidden = true;
   if (RANKED.has(game.style)) return startRank();
   if (SHAPES.has(game.style)) return startUnits();
-  const ids = C.map((_, i) => i).filter(game.where.has);
+  const ids = C.map((_, i) => i).filter(game.where.has).filter(game.style === "spot" ? alone() : () => true);
   // (to find: the biggest cities there -- the file is biggest first -- in a random order; of the world or a continent,
   // one a country: China's many big cities would fill the game)
   game.pool = d3.shuffle(ids.slice(0, game.where.kind === "world" ? 300 : game.where.kind === "continent" ? 150 : Math.max(20, game.rounds * 2)));
@@ -149,8 +149,9 @@ export function startGame() {
   game.rounds = Math.min(game.rounds, game.pool.length);
   $("g-list").innerHTML = ""; say("");
   $("g-name").hidden = game.style === "place"; $("g-name").value = ""; $("g-name").placeholder = "a city, then Enter";
-  if (game.style === "place") nextFind(); else { $("g-ask").textContent = ""; $("g-name").focus(); }
+  if (game.style === "spot") { $("g-give").textContent = "Show"; $("g-give").hidden = false; }
   gameScore(); flyWhere();
+  if (game.style === "place") nextFind(); else if (game.style === "spot") nextSpot(); else { $("g-ask").textContent = ""; $("g-name").focus(); }
 }
 export const say = (text, no = false) => { $("g-msg").textContent = text; $("g-msg").className = no ? "no" : ""; };
 export const kmApart = (i, j) => d3.geoDistance(S.src.cities.features[i].geometry.coordinates, S.src.cities.features[j].geometry.coordinates) * R_KM;
@@ -165,6 +166,7 @@ export function sameName(is, text) {
   return only.sort((a, b) => a[1] - b[1]).map((x) => x[2]);   // (any spelled exactly: only those -- "Nanning" named already is not Nanjing, the same key)
 }
 export function guess(text) {                                              // a city named: taken, or why not
+  if (game.style === "spot") return spotGuess(text);
   const d = gameIndex(), k = d.key(text);
   if (!k || !game.where) return;
   const all = sameName(d.byName.get(k) || [], text), here = all.filter(game.where.has), fresh = here.filter((i) => !game.named.includes(i));
@@ -183,6 +185,37 @@ export function guess(text) {                                              // a 
   const li = document.createElement("li"); li.append(p.name + " ", make("span", { textContent: fmtPop(p.population) }));
   $("g-list").prepend(li);
   gameScore(); drawGameOver();
+}
+// "spot" (2026-12-12, the user's): a blind map, one city marked -- its name asked. Only a city with no bigger one of its
+// country within ALONE_KM (Omdurman, under Khartoum's wing, is not asked; Khartoum is): the point says which city alone
+export const ALONE_KM = 50;
+function alone() {
+  const C = S.src.cities.features, by = d3.group(C.map((_, i) => i), (i) => C[i].properties.country);
+  const ok = new Set();
+  for (const is of by.values()) for (const i of is) {
+    const p = C[i].properties, c = C[i].geometry.coordinates;
+    if (!is.some((j) => C[j].properties.population > p.population && d3.geoDistance(c, C[j].geometry.coordinates) * R_KM < ALONE_KM)) ok.add(i);
+  }
+  return (i) => ok.has(i);
+}
+export function nextSpot() {
+  game.ask = game.finds.length < game.rounds ? game.pool[game.finds.length] : null;
+  if (game.ask == null) { $("g-give").hidden = true; $("g-ask").textContent = "All named. Again for more."; return draw(); }
+  const p = S.src.cities.features[game.ask].properties;
+  $("g-ask").textContent = game.where.kind === "country" ? "Which city is this?" : `Which city of ${gameIndex().names.get(p.country) || p.country} is this?`;
+  $("g-name").focus();
+  if (game.where.kind === "country") return draw();
+  const f = Map0.countries[idOf.countries.get(p.country)];   // (of the world or a continent: its country shown, the point in it)
+  fly(f ? { cat: "area", geom: f, at: f.properties.label } : { cat: "point", at: S.src.cities.features[game.ask].geometry.coordinates });
+}
+function spotGuess(text) {                                                 // a city typed: the one marked, or not
+  const a = game.ask; if (a == null || !nameKey(text)) return;
+  const C = S.src.cities.features, hits = gameIndex().byName.get(nameKey(text)) || [], ok = hits.includes(a), name = C[a].properties.name;
+  $("g-name").value = "";
+  game.finds.push({ i: a, ok });
+  say(ok ? `✓ ${name} · ${fmtPop(C[a].properties.population)}` : `✗ That is ${name}, not ${text}.`, !ok);
+  const li = document.createElement("li"); li.append(name + " ", make("span", { textContent: ok ? "✓" : `✗ ${text}` })); $("g-list").prepend(li);
+  gameScore(); nextSpot();
 }
 export function nextFind() {
   game.ask = game.finds.length < game.rounds ? game.pool[game.finds.length] : null;
@@ -206,6 +239,10 @@ export function gameScore() {
   if (!w) return;
   if (RANKED.has(game.style)) return rankScore();
   if (SHAPES.has(game.style)) return unitScore();
+  if (game.style === "spot") {
+    $("g-score").textContent = `${game.finds.length} of ${game.rounds} · ${game.finds.filter((f) => f.ok).length} right`;
+    return;
+  }
   if (game.style === "place") {
     const n = game.finds.length, km = d3.sum(game.finds, (f) => f.km);
     $("g-score").textContent = `${n} of ${game.rounds} · ${fmt(km)} km off in all` + (n ? ` · ${fmt(km / n)} km a city` : "");
@@ -391,6 +428,9 @@ function capitalGuess(text) {                                              // a 
 }
 export function giveUp() {                                                 // (Show / Give up / End / Show a way)
   if (RANKED.has(game.style)) return rankGiveUp();
+  if (game.style === "spot") { const a = game.ask; if (a == null) return; const name = S.src.cities.features[a].properties.name;
+    game.finds.push({ i: a, ok: false }); say(`That is ${name}.`); const li = document.createElement("li"); li.append(name + " ", make("span", { textContent: "shown" })); $("g-list").prepend(li);
+    gameScore(); return nextSpot(); }
   const U = game.units;
   if (!U || game.over) return;
   if (game.style === "capital") { const a = game.ask; game.finds.push({ u: a, ok: false }); say(`${capitalsOf(a)}.`); gameLi(U.units[a].name, `shown: ${capNames(a)}`); unitScore(); return nextUnit(); }
@@ -489,6 +529,13 @@ export function drawGame(fast) {
     if (visible(f.at)) { const [x, y] = S.proj(f.at); ctx.beginPath(); ctx.moveTo(x - 4, y - 4); ctx.lineTo(x + 4, y + 4); ctx.moveTo(x + 4, y - 4); ctx.lineTo(x - 4, y + 4); ctx.lineWidth = 2; ctx.stroke(); }
     ctx.globalAlpha = 1;
   });
+  if (game.style === "spot") {                                      // (those asked: right green, missed violet; the one asked ringed)
+    for (const f of game.finds) { const c = C[f.i].geometry.coordinates; if (!visible(c)) continue;
+      const [x, y] = S.proj(c); ctx.beginPath(); ctx.arc(x, y, 5, 0, 7); ctx.fillStyle = css(f.ok ? "--ok-fill" : "--miss-fill"); ctx.fill(); ctx.strokeStyle = css("--ink"); ctx.lineWidth = 1; ctx.stroke(); }
+    if (game.ask != null) { const c = C[game.ask].geometry.coordinates;
+      if (visible(c)) { const [x, y] = S.proj(c); ctx.beginPath(); ctx.arc(x, y, 6, 0, 7); ctx.fillStyle = hi; ctx.fill(); ctx.beginPath(); ctx.arc(x, y, 12, 0, 7); ctx.strokeStyle = hi; ctx.lineWidth = 2.5; ctx.stroke(); } }
+    return;
+  }
   cityDots(game.shown());
   if (!fast && game.style !== "place" && game.named.length) {          // (the last one named: ringed and filled in the latest guess's colour)
     const c = C[game.named[game.named.length - 1]].geometry.coordinates;

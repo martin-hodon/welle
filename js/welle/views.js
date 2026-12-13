@@ -200,7 +200,7 @@ export function showGallery() {
   const grid = el("div", "gallery");
   for (const [k, src] of ps.sort((a, b) => a[1].localeCompare(b[1]))) {
     const [fi, li] = k.split(":").map(Number), a = el("a", "shot"); a.href = fileHash(fi, li); a.dataset.line = k;
-    const img = el("img"); img.src = "data/welle/" + src; img.loading = "lazy"; img.alt = label(fi, li);
+    const img = el("img"); img.src = "generated/welle/" + src; img.loading = "lazy"; img.alt = label(fi, li);
     a.append(img, el("span", "shot-name", label(fi, li, 40)), el("span", "shot-where", where(fi, li)));
     a.querySelector(".shot-where").style.color = colour(D.files[fi].folder);
     grid.append(a);

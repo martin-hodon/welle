@@ -1,4 +1,4 @@
-"""CITIES BY AIRPORTS AND PORTS (2026-11-30) -> data/map/hubs.csv: for the rankings' cities (js/map/ranks.js, "by air
+"""CITIES BY AIRPORTS AND PORTS (2026-11-30) -> generated/map/hubs.csv: for the rankings' cities (js/map/ranks.js, "by air
 passengers" / "by container port"), each city of data/map/cities.csv with its airports' passengers a year and its container
 port's TEU a year -- only the map's cities: an airport or port with none of them is left out.
 
@@ -21,7 +21,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import citiescsv
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
-OUT = os.path.join(ROOT, "data/map", "hubs.csv")
+OUT = os.path.join(ROOT, "generated/map", "hubs.csv")
 NAME_KM, NEAR_KM = 80, 60
 PORT_YEAR = 2024
 # the port (as Wikipedia's table names it), the map's city it is (name, or name [CC] / [CC-SS] where alike), its TEU
@@ -101,7 +101,7 @@ def main():
         h = put(c); h["teu"] += teu * 1000; h["ports"].append(port)
     out = sorted(hub.values(), key=lambda h: -(h["pax"] + h["teu"]))
     with open(OUT, "w", encoding="utf-8", newline="") as f:
-        f.write("# data/map/hubs.csv -- the map's cities by their airports and container ports (tools/map/hubs.py writes it): passengers a year\n"
+        f.write("# generated/map/hubs.csv -- the map's cities by their airports and container ports (tools/map/hubs.py writes it): passengers a year\n"
                 "# (data/map/airports.csv summed), TEU a year (busiest container ports, %d)\n" % PORT_YEAR)
         w = csv.writer(f, lineterminator="\n")
         w.writerow(["wikidata", "city", "country", "passengers", "airports", "teu", "ports"])

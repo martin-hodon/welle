@@ -1,0 +1,265 @@
+# data/map/islands.more.csv -- the islands: the landmasses Wikidata or Natural Earth names, and Natural Earth's island areas (tools/map/lite.py, from local/map/full/world.topo.json): a row an item, the largest first;
+# area_km2 as the map draws it; countries: its ISO codes, most of it first; lon/lat: where its name goes;
+# shapes: its rows in generated/map/world.txt ("areas 12": @areas, row 12)
+# every row: kind island, mask land
+name,area_km2,countries,lon,lat,name_en,name_local,wikidata,wikipedias,rank,src,shapes
+Greenland,2.1M,GL,-41.882,73.866,,,Q223,,1,,areas 829
+New Guinea,780k,PG|ID,141.504,-5.619,,,Q40285,,2,,areas 774
+Borneo,730k,ID|MY,114.173,0.451,,,Q36117,,2,,areas 775
+Madagascar,590k,MG,46.682,-18.377,,,Q7463928,,1,,areas 830
+Baffin Island,520k,CA,-70.798,65.678,,,Q81178,,3,,areas 657
+Sumatra,430k,ID,102.751,-2.167,,,Q3492,,2,,areas 776
+Honshu,230k,JP,139.521,36.759,,,Q13989,,2,,areas 777
+Great Britain,220k,GB,-1.216,52.414,,,Q23666,,2,,areas 779
+Victoria Island,220k,CA,-109.738,70.572,,,Q158129,,3,,areas 654
+Ellesmere Island,200k,CA,-74.586,81.398,,,Q146841,,3,,areas 656
+Sulawesi,170k,ID,120.146,-2.011,,,Q3812,,3,,areas 659
+South Island,150k,NZ,169.129,-45.267,,,Q120755,,2,,islands 10130
+Java,130k,ID,111.474,-7.506,,,Q3757,,3,,areas 660
+Cuba,110k,CU,-76.484,20.616,,,Q586657,,4,,areas 533
+Luzon,110k,PH,121.397,16.95,,,Q125384,,3,,areas 661
+Newfoundland,110k,CA,-57.043,48.61,,,Q48335,,3,,areas 658
+North Island,110k,NZ,175.789,-38.974,,,Q118863,,2,,areas 946
+Iceland,100k,IS,-18.803,64.668,,,Q3740828,,1,,areas 780
+Mindanao,94k,PH,125.458,8.082,,,Q124873,,3,,islands 9820
+Ireland,84k,IE|GB,-7.565,53.401,,,Q22890,,2,,areas 778
+Hokkaidō,78k,JP,142.713,43.431,,,Q35581,,3,,islands 10660
+Sakhalin,75k,RU,142.972,50.216,,,Q7792,,3,,areas 665
+Hispaniola,74k,DO|HT,-71.563,18.901,,,Q25277,,4,,areas 532
+Banks Island,71k,CA,-122.477,72.878,,,Q200226,,4,,islands 19628
+Sri Lanka,66k,LK,80.838,7.142,,,Q4526612,,2,,areas 773
+Mainland Tasmania,64k,AU,146.509,-42.16,,,Q3593416,,2,,islands 14370
+Tierra del Fuego,60k,CL|AR,-68.408,-54.127,,,Q82601,,3,,areas 651
+Devon Island,56k,CA,-91.369,75.416,,,Q186841,,5,,areas 346
+Axel Heiberg I.,43k,CA,-89.85,79.548,Axel Heiberg Island,,Q207666,,5,,areas 345
+Melville Island,43k,CA,-112.962,75.664,,,Q134116,,5,,areas 344
+Southampton I.,43k,CA,-84.96,64.314,Southampton Island,,Q207751,,5,,islands 19553
+Kyushu,37k,JP,131.193,32.824,,,Q13987,,3,,areas 663
+Spitsbergen,37k,SJ,18.036,78.67,,,Q21162,,5,,areas 341
+Taiwan,36k,TW,120.811,23.516,,,Q22502,,3,,areas 662
+Hainan Island,34k,CN,109.741,19.187,,,Q1081204,,4,,islands 15841
+Prince of Wales I.,33k,CA,-99.222,72.523,Prince of Wales Island,,Q207925,,5,,islands 18465
+Vancouver Island,32k,CA,-125.678,49.808,,,Q170479,,3,,areas 653
+Timor,29k,TL|ID,124.234,-9.73,,,Q83067,,4,,areas 527
+Sicilia,25k,IT,14.554,37.511,Sicily,,Q4951156,,3,,islands 10146
+Somerset I.,25k,CA,-93.477,73.485,Somerset Island,,Q212219,,7,,areas 296
+Sardegna,24k,IT,9.057,40.404,Sardinia,,Q1462,,3,,areas 666
+Kotel’nyy I.,23k,RU,138.804,75.445,Kotelny,,Q648391,,5,,areas 328
+Halmahera,18k,ID,128.456,1.239,Halmahera Island,,Q201398,,4,,islands 16939
+Shikoku,18k,JP,134.046,33.908,,,Q13991,,3,,areas 664
+Ceram,17k,ID,130.26,-3.269,Seram Island,,Q185532,,4,,islands 15064
+Bathurst I.,16k,CA,-98.542,75.901,Bathurst Island,,Q217369,,7,,areas 294
+Prince Patrick I.,16k,CA,-120.197,76.374,Prince Patrick Island,,Q213146,,7,,islands 18271
+Flores,14k,ID,120.413,-8.533,,,Q148440,,5,,areas 332|islands 13131
+Nordaustlandet,14k,SJ,23.945,79.7,,,Q207374,,5,,islands 7307
+October Revolution I.,14k,RU,97.017,79.546,October Revolution Island,,Q217372,,4,,areas 525
+Sumbawa,14k,ID,117.206,-8.719,,,Q186367,,5,,islands 6310
+King William I.,13k,CA,-97.267,69.089,King William Island,,Q143246,,7,,areas 295
+Negros,13k,PH,122.821,9.694,,,Q212777,,4,,islands 9783
+Bangka,12k,ID,106.167,-2.611,Bangka Island,,Q188428,,5,,areas 333
+Panay,12k,PH,122.445,11.16,,,Q332359,,4,,areas 529
+Samar,12k,PH,124.992,12.198,,,Q219737,,4,,areas 528
+Yos Sudarso I.,12k,ID,138.372,-7.864,Kolepom,,Q329452,,5,,islands 15829
+Bol’shevik I.,11k,RU,101.783,78.753,Bolshevik Island,,Q650720,,4,,islands 13055
+Bylot Island,11k,CA,-79.486,73.206,,,Q645180,,7,,islands 18855
+Cape Breton Island,11k,CA,-60.787,46.41,,,Q188489,,4,,areas 531
+Jamaica,11k,JM,-77.59,18.166,,,Q27508031,,4,,islands 7582
+Palawan,11k,PH,119.488,10.543,Palawan Island,,Q1061269,,4,,islands 9775
+Sumba,11k,ID,120.368,-9.962,,,Q206368,,5,,islands 6764
+Mindoro,9.8k,PH,121.123,12.971,,,Q211800,,4,,islands 634
+Kodiak Island,9.7k,US,-153.317,57.504,,,Q204387,,5,,areas 347
+Prince Charles I.,9.6k,CA,-75.966,67.792,Prince Charles Island,,Q837267,,6,,islands 19180
+Cyprus,9.3k,CY,33.199,35.028,,,Q644636,,4,,islands 10176
+Komsomolets I.,8.9k,RU,95.416,80.719,Komsomolets Island,,Q248654,,4,,areas 524
+Corse,8.7k,FR,9.099,42.242,Corsica,,Q14112,,3,,islands 9964
+Puerto Rico,8.7k,PR,-66.896,18.236,,,Q2076337,,4,,islands 12102
+Buru,8.5k,ID,126.701,-3.435,,,Q271030,,5,,islands 7038
+Qeqertarsuaq,8.5k,GL,-53.326,69.75,Disko Island,,Q1228827,,5,,islands 17168
+Isla de Chiloé,8.4k,CL,-73.911,-42.906,Chiloé Island,,Q504449,,4,,areas 526
+Crete,8.3k,GR,24.94,35.171,,,Q34374,,5,,areas 338
+î. d’Anticosti,7.9k,CA,-62.996,49.48,Anticosti Island,,Q575033,,6,,islands 11295
+Wrangel I.,7.8k,RU,-179.087,71.273,Wrangel Island,,Q106594,,5,,areas 327
+Cornwallis I.,7.1k,CA,-94.731,75.141,Cornwallis Island,,Q674504,,7,,islands 18896
+Zealand,7.1k,DK,11.494,55.501,,,Q25535,,5,,islands 14885
+Leyte,7k,PH,124.818,11.119,,,Q211377,,4,,islands 13752
+Isla Wellington,6.8k,CL,-74.753,-49.152,Wellington Island,,Q1048284,,6,,areas 298
+East Falkland,6.5k,FK,-58.76,-51.647,,,Q642226,,5,,areas 325
+Novaya Sibir’ I.,6.2k,RU,148.139,75.122,New Siberia,,Q860726,,5,,islands 5755
+Melville I.,5.8k,AU,130.871,-11.599,Melville Island,,Q504763,,5,,islands 9943
+Coats I.,5.7k,CA,-83.122,62.548,Coats Island,,Q338670,,7,,islands 17416
+Prince Edward I.,5.7k,CA,-62.731,46.233,Prince Edward Island,,Q15120268,,4,,islands 17309
+Bali,5.4k,ID,115.221,-8.361,,,Q4648,,5,,islands 8926
+Edgeøya,5k,SJ,22.04,77.855,,,Q695120,,5,,areas 340
+Kolguyev I.,4.9k,RU,48.96,69.131,Kolguyev Island,,Q216161,,5,,areas 342
+St. Lawrence I.,4.8k,US,-169.65,63.216,St. Lawrence Island,,Q638407,,6,,islands 16901
+Trinidad,4.8k,TT,-61.236,10.329,,,Q128323,,4,,areas 530
+Andros,4.6k,BS,-78.029,24.689,,,Q514070,,6,,areas 297
+Belitung,4.6k,ID,107.876,-2.816,Billiton,,Q334771,,5,,islands 14834
+Lombok,4.5k,ID,116.357,-8.545,,,Q7564,,5,,islands 9144
+Madura I.,4.5k,ID,113.312,-7.049,Madura Island,,Q208134,,5,,islands 6283
+Kangaroo I.,4.4k,AU,137.375,-35.802,Kangaroo Island,,Q210371,,5,,islands 12604
+West Falkland,4.4k,FK,-59.963,-51.676,,,Q733338,,5,,areas 324
+Nunivak I.,4.2k,US,-166.287,60.109,Nunivak Island,,Q530454,,6,,areas 299
+Nias,4.1k,ID,97.673,1.006,,,Q505707,,5,,islands 15929
+Unimak I.,4.1k,US,-163.773,54.836,Unimak Island,,Q375615,,7,,islands 12949
+Adelaide Island,3.9k,AQ,-68.506,-67.313,,,Q353920,,5,,areas 896
+Bohol,3.8k,PH,124.272,9.886,,,Q6497558,,4,,islands 9738
+Siberut,3.8k,ID,98.835,-1.234,,,Q826041,,5,,islands 14974
+Malaita,3.7k,SB,160.989,-9.039,,,Q641568,,5,,areas 322
+Mallorca,3.6k,ES,2.971,39.614,,,Q8828,,5,,islands 9498
+Socotra,3.6k,YE,53.675,12.494,,,Q82859,,5,,islands 844
+Vesterålen,3.6k,NO,15.577,68.527,,,Q935795,,5,,areas 337
+South Georgia,3.5k,GS,-36.269,-54.513,,,Q1137202,,5,,areas 918
+Long I.,3.4k,US,-73.519,40.788,Long Island,,Q18438,,5,,islands 17579
+Vaygach I.,3.3k,RU,59.081,70.174,Vaygach Island,,Q207677,,5,,islands 13576
+Mansel I.,3.2k,CA,-79.837,62.025,Mansel Island,,Q1322393,,7,,islands 14202
+Choiseul,3.1k,SB,156.977,-7.04,Choiseul Island,,Q867864,,5,,islands 9387
+Akimiski I.,3k,CA,-81.353,53.035,Akimiski Island,,Q418485,,7,,islands 17377
+Gotland,3k,SE,18.443,57.441,,,Q1027830,,5,,islands 532
+Saaremaa,2.9k,EE,22.549,58.434,,,Q951302,,5,,islands 9223
+Taliabu,2.9k,ID,124.523,-1.829,,,Q27868248,,5,,islands 13792
+Zemlya Georga I.,2.7k,RU,49.881,80.697,Zemlya Georga,,Q540373,,5,,islands 12798
+Wetar,2.6k,ID,126.41,-7.802,,,Q615657,,5,,islands 14503
+Biak,2.5k,ID,135.98,-1.019,,,Q855314,,5,,areas 330
+Reunion,2.5k,RE,55.512,-21.093,Réunion,,Q17070,,7,,islands 11906
+James Ross Island,2.4k,AQ,-57.608,-64.157,,,Q1022143,,5,,areas 893
+Groote Eylandt,2.3k,AU,136.572,-13.976,,,Q21891506,,5,,islands 11421
+Morotai,2.3k,ID,128.444,2.29,,,Q19146,,5,,islands 9036
+Alor,2.1k,ID,124.726,-8.284,,,Q1130641,,5,,areas 331
+Anvers Island,2.1k,AQ,-63.481,-64.509,,,Q612965,,5,,islands 12491
+Ayon I.,2k,RU,168.72,69.787,Ayon Island,,Q1166036,,5,,islands 5725
+Charcot Island,2k,AQ,-74.991,-69.937,,,Q1063104,,5,,islands 12574
+Tenerife,2k,ES,-16.604,28.212,,,Q40846,,5,,islands 10181
+Bioko,1.9k,GQ,8.769,3.615,,,Q205022,,5,,islands 4747
+Karaginskiy I.,1.9k,RU,164.483,59.037,Karaginsky Island,,Q1146381,,5,,islands 15036
+Manus,1.9k,PG,146.952,-2.072,Manus Island,,Q602106,,5,,islands 8486
+Mauritius,1.9k,MU,57.547,-20.325,Mauritius Island,,Q2656389,,6,,islands 12976
+Belyy I.,1.8k,RU,70.361,73.262,Bely Island,,Q548594,,5,,areas 323
+Bol’shoy Begichev I.,1.8k,RU,112.711,74.3,Bolshoy Begichev Island,,Q891593,,3,,islands 18507
+Cheju I.,1.8k,KR,126.638,33.395,Chuk-to,,Q27296123,,5,,islands 5044
+Middle Andaman,1.8k,IN,92.859,12.58,,,Q222853,,3,,areas 649
+Fraser I.,1.7k,AU,153.172,-25.217,Fraser Island,,Q134905,,5,,islands 11870
+Fuerteventura,1.7k,ES,-14.025,28.363,,,Q192534,,7,,islands 10226
+Greem Bell I.,1.7k,RU,64.543,80.977,Graham Bell Island,,Q1465918,,5,,islands 12026
+Simeulue,1.7k,ID,95.88,2.75,,,Q3809449,,5,,islands 10004
+Stewart I.,1.7k,NZ,167.865,-47.048,Stewart Island / Rakiura,,Q41684,,5,,islands 17636
+Gran Canaria,1.6k,ES,-15.576,27.947,,,Q178925,,5,,islands 8708
+Lesbos,1.6k,GR,26.344,39.09,,,Q128087,,5,,islands 509
+Natuna Basar,1.6k,ID,108.188,3.984,Natuna Besar,,Q267725,,5,,islands 15825
+Zanzibar I.,1.6k,TZ,39.322,-6.125,Zanzibar Archipelago,,Q706541,,5,,islands 2368
+Joinville Island,1.5k,AQ,-56.127,-63.284,,,Q887590,,5,,islands 12413
+Kunashir,1.5k,XU,146.171,44.381,Kunashir Island,,Q847285,,6,,islands 11716
+Rhodes,1.4k,GR,27.945,36.191,,,Q43048,,5,,islands 12883
+Flinders I.,1.3k,AU,148.119,-40.051,Flinders Island,,Q21943427,,5,,areas 329
+King George Island,1.3k,AQ,-58.587,-62.112,,,Q859440,,5,,areas 894
+N. Andaman,1.3k,IN,92.957,13.208,North Andaman Island,,Q2000510,,3,,areas 650
+S. Andaman,1.3k,IN,92.673,11.847,South Andaman Island,,Q1473243,,3,,areas 648
+Bering I.,1.2k,RU,166.123,55.226,Bering Island,,Q193962,,6,,islands 13423
+Labrador,1.2k,CA,-64.312,57.145,,,Q380307,,3,,areas 655
+Lofoten,1.2k,NO,14.59,68.294,,,Q186822,,5,,areas 336
+Great Nicobar,1.1k,IN,93.774,7.096,Great Nicobar Island,,Q219774,,3,,areas 647
+King I.,1.1k,AU,143.981,-39.876,King Island,,Q794502,,5,,islands 9806
+Upolu,1.1k,WS,-171.878,-13.908,,,Q274569,,5,,islands 17253
+Atka,1k,US,-174.182,52.305,Atka Island,,Q756016,,7,,islands 15657
+Grande Comore,1k,KM,43.338,-11.74,,,Q244978,,6,,islands 12403
+Mornington I.,1k,AU,139.298,-16.607,Mornington Island,,Q1586110,,5,,areas 326
+Santiago,1k,CV,-23.608,15.039,,,Q108448,,6,,islands 14013
+Pemba I.,950,TZ,39.767,-5.034,Pemba Island,,Q208664,,7,,islands 3369
+Brabant Island,920,AQ,-62.319,-64.231,,,Q896462,,5,,areas 895
+Erromango,890,VU,169.097,-18.785,,,Q859646,,6,,islands 4454
+Éfaté,890,VU,168.405,-17.681,Efate,,Q266594,,5,,islands 4406
+Grand Bahama,870,BS,-78.517,26.663,,,Q866345,,5,,areas 343
+South Pagai,860,ID,100.311,-2.983,,,Q1578047,,5,,areas 334
+São Tomé,860,ST,6.592,0.231,São Tomé Island,,Q233124,,5,,islands 13621
+Rennell,820,SB,160.432,-11.75,Rennell Island,,Q59580,,6,,islands 16025
+Lanzarote,810,ES,-13.621,29.035,,,Q182432,,7,,areas 292
+Livingston Island,810,AQ,-60.22,-62.646,,,Q856906,,5,,islands 12457
+Santo Antão,790,CV,-25.223,17.032,,,Q112232,,7,,islands 11619
+Madeira,750,PT,-16.937,32.746,Madeira Island,,Q30188,,5,,islands 19649
+São Miguel,750,PT,-25.4,37.782,São Miguel Island,,Q209036,,6,,islands 10317
+Adak,720,US,-176.66,51.772,Adak Island,,Q176381,,7,,areas 291
+La Palma,710,ES,-17.852,28.723,,,Q201689,,7,,islands 17682
+Menorca,690,ES,4.176,39.955,,,Q52636,,5,,islands 10244
+Åland,690,AX,19.869,60.157,Fasta Åland,,Q23038,,5,,areas 335
+Moloka‘i,680,US,-157.2,21.161,Molokaʻi,,Q193253,,5,,islands 16690
+Ambrym,670,VU,168.142,-16.243,,,Q459948,,6,,islands 11707
+Boa Vista,630,CV,-22.808,16.107,,,Q110440,,7,,islands 1173
+Ibiza,570,ES,1.411,39.002,,,Q52631,,5,,islands 1324
+Tanna,560,VU,169.39,-19.562,,,Q378281,,5,,islands 13620
+Nendö,520,SB,165.912,-10.74,Nendo Island,,Q1267157,,6,,islands 5414
+Phuket I.,520,TH,98.336,7.91,Phuket,,Q1777775,,6,,islands 17458
+Pentecost,490,VU,168.211,-15.86,Pentecost Island,,Q960808,,7,,islands 4434
+Fogo,470,CV,-24.4,14.921,,,Q426555,,7,,islands 13353
+Elephant Island,460,AQ,-55.262,-61.163,,,Q988689,,5,,islands 12429
+Pico,450,PT,-28.443,38.484,Pico Island,,Q210811,,7,,islands 15217
+Kadavu,440,FJ,178.385,-18.989,Kadavu Island,,Q1048944,,5,,islands 4457
+Anjouan,430,KM,44.455,-12.228,,,Q231324,,7,,islands 4925
+Mafia I.,430,TZ,39.786,-7.858,Mafia Island,,Q713391,,7,,islands 3046
+Onekotan,430,RU,154.726,49.38,,,Q1043134,,6,,islands 5351
+Karkar,400,PG,145.969,-4.648,,,Q720720,,6,,islands 3878
+Terceira,400,PT,-27.144,38.713,Terceira Island,,Q215074,,7,,islands 14895
+Enggano,390,ID,102.3,-5.408,Enggano Island,,Q1342338,,5,,islands 15926
+Shmidta I.,390,RU,91.144,81.132,Schmidt Island,,Q944346,,4,,islands 12980
+Jan Mayen,380,XJ,-8.307,71.062,,,Q14056,,5,,islands 15815
+Heard Island,370,HM,73.495,-53.098,,,Q1592377,,6,,islands 11791
+Läna‘i,370,US,-156.911,20.826,Lanai,,Q187063,,5,,islands 1331
+Mayotte,360,YT,45.148,-12.772,,,Q17063,,7,,islands 14783
+Simushir,350,RU,151.792,46.826,,,Q1423489,,6,,islands 5360
+Burke Island,340,AQ,-104.982,-73.048,,,Q4998950,,6,,islands 12389
+Mussau,340,PG,149.648,-1.464,Mussau Island,,Q1589522,,6,,islands 6381
+Pohnpei,340,FM,158.238,6.891,,,Q319836,,5,,islands 13458
+São Nicolau,340,CV,-24.324,16.603,,,Q492509,,7,,islands 1168
+Vanua Lava,330,VU,167.466,-13.794,,,Q1509208,,6,,islands 4437
+Gaua,310,VU,167.507,-14.233,,,Q583383,,7,,islands 4394
+Malta,310,MT,14.412,35.906,,,Q193896,,5,,areas 339
+St. Matthew I.,310,US,-172.944,60.521,St. Matthew Island,,Q1655937,,7,,areas 293
+Arctic Institute I.,300,RU,82.014,75.421,Arkticheskiy Institut Islands,,Q779867,,4,,islands 14190
+Taveuni,290,FJ,-179.933,-16.813,,,,,5,,islands 6562
+Hierro,270,ES,-18.003,27.727,El Hierro,,Q1036287,,7,,islands 10216
+Niue,260,NU,-169.866,-19.046,,,Q34020,,5,,islands 10231
+Tongatapu,260,TO,-175.163,-21.206,,,Q620452,,5,,islands 13484
+Vize I.,250,RU,76.748,79.553,Vize Island,,Q387757,,5,,islands 17167
+I. Guadalupe,240,MX,-118.304,29.063,Guadalupe Island,,Q853909,,6,,islands 10123
+Sal,220,CV,-22.943,16.788,,,Q111989,,7,,islands 1171
+Mohéli,210,KM,43.699,-12.304,,,Q27222296,,7,,islands 16040
+Ni‘ihau,190,US,-160.119,21.933,Niʻihau,,Q239743,,5,,islands 13591
+Bjørnøya,180,SJ,19.107,74.439,Bear Island,,Q194364,,5,,islands 4933
+Anatom,160,VU,169.817,-20.193,Aneityum,,Q528884,,7,,islands 4377
+Mahé I.,160,SC,55.444,-4.623,Mahé,,Q219642,,7,,islands 17714
+Príncipe,140,ST,7.387,1.596,,,Q210636,,5,,islands 2636
+Tutuila,140,AS,-170.742,-14.324,,,Q269205,,5,,islands 16745
+Île de Pins,140,NC,167.473,-22.605,Isle of Pines,,Q292500,,6,,islands 8890
+Moorea,130,PF,-149.85,-17.519,,,Q673400,,5,,islands 16060
+Saipan,120,MP,145.738,15.191,,,Q51679,,5,,islands 16699
+Pribilof Islands,110,US,-170.267,57.173,,,Q1144173,,7,,islands 3626
+Ua Pou,100,PF,-140.095,-9.379,Ua Pu,,Q614645,,5,,islands 16088
+Santa Maria,98,PT,-25.097,36.988,Santa Maria Island,,Q217262,,7,,islands 6761
+Rota,84,MP,145.209,14.151,,,Q949090,,5,,islands 12771
+Fatu Hiva,83,PF,-138.657,-10.482,,,Q632061,,6,,islands 16083
+Niau,50,PF,-146.371,-16.138,,,Q1984650,,6,,islands 4267
+Mangaia,49,CK,-157.942,-21.91,,,Q1359323,,6,,islands 13978
+Niuafo‘ou,48,TO,-175.651,-15.587,Niuafoʻou,,Q966941,,6,,islands 13566
+Île Futuna,47,WF,-178.149,-14.273,Futuna,,Q664321,,6,,islands 4110
+Tubuaï,41,PF,-149.492,-23.376,Tubuai,,Q514626,,6,,islands 4183
+Eiao,37,PF,-140.708,-8.002,,,Q1301066,,6,,islands 14985
+Anatahan,36,MP,145.675,16.356,,,,,6,,islands 5633
+Iwo Jima,29,JP,141.314,24.77,,,Q201633,,6,,islands 15572
+Huahine,28,PF,-151.009,-16.794,,,Q521020,,6,,islands 16062
+I. Clarión,19,MX,-114.764,18.342,Clarion Island,,Q1095657,,6,,islands 4667
+Aitutaki,16,CK,-159.79,-18.86,,,Q223379,,6,,islands 13077
+Rowley Shoals,8.8,AU,119.011,-17.524,,,Q1240906,,5,,areas 952
+Nova Scotia,5.7,,-65.104,44.391,,,Q1952,,3,,areas 652
+Banaba,4.7,KI,169.539,-0.861,Banaba Island,,Q271901,,6,,islands 10271
+Pitcairn I.,3.6,PN,-130.105,-25.07,Pitcairn Island,,Q1779748,,6,,islands 10165
+Tatakoto,3.2,PF,-138.445,-17.336,,,Q953358,,6,,islands 4135
+Tematagi,2.9,PF,-140.651,-21.684,Tematangi,,Q1531438,,6,,islands 4256
+Nukufetau,2.7,TV,178.38,-8.054,,,Q745924,,6,,islands 9438
+Manihiki,2.3,CK,-160.981,-10.381,,,Q967796,,6,,islands 4205
+I. San Félix,2,CL,-80.098,-26.27,San Félix Island,,Q1891390,,6,,islands 1576
+Utirik,1.9,MH,169.851,11.242,,,Q700015,,6,,islands 10229
+Johnston Atoll,1.8,UM,-169.531,16.758,,,Q131008,,6,,islands 8902
+Pukapuka,1.4,CK,-165.816,-10.882,,,Q1130629,,6,,areas 951
+Anaa,1.1,PF,-145.413,-17.44,,,Q483126,,6,,islands 10761
+Baker I.,1.1,UM,-176.48,0.196,Baker Island,,Q46879,,6,,islands 5695
+Lisianski,0.87,US,-173.963,26.063,Lisianski Island,,Q661708,,6,,islands 8906
+Penrhyn,0.72,CK,-157.975,-8.966,,,Q950725,,6,,islands 4127

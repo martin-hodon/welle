@@ -1,5 +1,5 @@
 // CHINESE SAYS A CLAUSE PLAN (data/world/CLAUSES.md) in standard Mandarin (simplified characters): the words, closed words and
-// frames of engine/lexicon.js (data/dictionaries/zh/dict.tsv, data/rules/zh/{neutral,roles,frames,prefer}.txt), the measure words and particles
+// frames of engine/lexicon.js (generated/dictionaries/zh/dict.tsv, data/rules/zh/{neutral,roles,frames,prefer}.txt), the measure words and particles
 // of zh/morph.js. No inflection: the grammar here is ORDER and PARTICLES -- the noun phrase (这本书: demonstrative +
 // measure word + noun; 漂亮的房子: a two-syllable adjective takes 的; 我的书: the possessive 的), the clause (subject, the
 // time words, the adverbs and coverb phrases BEFORE the verb -- 在家, 跟朋友, 给他, 从北京 --, the verb with its aspect 了

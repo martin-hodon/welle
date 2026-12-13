@@ -1,5 +1,5 @@
 // FRENCH SAYS A CLAUSE PLAN (data/world/CLAUSES.md) in France's French: the words, closed words and frames of
-// engine/lexicon.js (data/dictionaries/fr/dict.tsv, data/rules/fr/{neutral,roles,frames,prefer}.txt), the verbs' forms of fr/morph.js
+// engine/lexicon.js (generated/dictionaries/fr/dict.tsv, data/rules/fr/{neutral,roles,frames,prefer}.txt), the verbs' forms of fr/morph.js
 // (data/rules/fr/irregular.txt), the tense rules shared with English and Spanish (engine/tense.js). The grammar here, in
 // order: the noun phrase (gender, number, the partitive), the clitics, the verb chain (avoir / être, the participle's
 // agreement, the modals, the moods), the clause (ne ... pas, the question's inversion), the sentence (elision: j', l',

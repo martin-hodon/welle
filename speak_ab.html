@@ -42,7 +42,7 @@ const RANGE = { oq: [.3, .7, .01], close: [.06, .3, .01], emph: [.5, .95, .01], 
 let lang = "de", word = 0, voice = "man", last = "N", ctx = null, playing = null;
 const X = { ...TUNE };
 const P = {}; for (const l of Object.keys(WORDS)) P[l] = await loadProsody(`data/rules/${l}/speech.txt`);
-const STIMME = await loadStimme("data/voices/de/stimme").catch(() => null);
+const STIMME = await loadStimme("generated/voices/de/stimme").catch(() => null);
 const tune = (v) => (v === "X" ? X : { ...TUNE, ...VARIANTS[v] });
 function play(v) {
   last = v; mark();

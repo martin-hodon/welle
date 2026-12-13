@@ -2,7 +2,7 @@
 // handed to the module too, rows are traced into canvas commands there (d3's projection pipeline ported: rotate, clip,
 // resample, the Mercator extent) and the R-trees live there. Loaded unless ?wasm=0 or the file is missing: then the page
 // runs in JS as before (geom.js trace, view.js tree) -- one interface either way, the same pixels (rust/mapgeo/check compares).
-import { ctx, canvas } from "./state.js";
+import { ctx, canvas, S } from "./state.js";
 import { Painter } from "./paint.js";
 
 export let W = null;                                                // (the module's exports, when it runs)
@@ -66,12 +66,15 @@ export function setProj(proj, kind) {
   W.proj_set(...projParams);
 }
 // ---- rows traced into the canvas path ------------------------------------------------------------------------------
+// (S.curved, the map at rest: the nodes marked by the module and the lines replayed a little curved -- curves.js; the JS
+//  geometry, ?wasm=0, draws them straight)
 function replay(n) {
   const o = new Float32Array(W.memory.buffer, W.out_ptr(), n);
-  for (let k = 0; k < n; k += 3) { const c = o[k]; if (c === 1) ctx.lineTo(o[k + 1], o[k + 2]); else if (c === 0) ctx.moveTo(o[k + 1], o[k + 2]); else ctx.closePath(); }
+  self.MapCurves.replay(o, n, S.pathTo || ctx, !!S.curved);        // (S.pathTo: a Path2D being built instead -- water.js)
 }
-export function traceRows(g, ids) { const a = ids instanceof Int32Array ? ids : Int32Array.from(ids); replay(W.trace_rows(g.wid, scratchFor(a), a.length)); }
-export function traceArcsOf(T, arcs) { const a = Int32Array.from(arcs); replay(W.trace_arcs(T.wid, scratchFor(a), a.length)); }
+const marks = () => W.set_marks?.(S.curved ? 1 : 0);
+export function traceRows(g, ids) { const a = ids instanceof Int32Array ? ids : Int32Array.from(ids); marks(); replay(W.trace_rows(g.wid, scratchFor(a), a.length)); }
+export function traceArcsOf(T, arcs) { const a = Int32Array.from(arcs); marks(); replay(W.trace_arcs(T.wid, scratchFor(a), a.length)); }
 // ---- the R-trees ---------------------------------------------------------------------------------------------------
 export const treeOfRows = (g, n) => ({ wid: W.tree_new(g.wid, n) });
 export function treeOfPoints(xy) { const a = Float64Array.from(xy), ptr = scratchFor(a), t = { wid: W.ptree_new(ptr, a.length / 2) }; return t; }

@@ -31,8 +31,8 @@ mining states whose mines are not reported keeps its total, unshared. So a state
 figure is an estimate, its country's a count. "how" says for each country and material which it is: "mines 62%"
 (that much of it reported by its mines), "mines wikidata 30%", "wikidata", "country", "country (mines 13%)".
 
-    local/venv/bin/python tools/map/stats.py          # -> data/map/stats.json (local/map/raw/spam/prod2010.csv.zip, local/map/raw/mineprod/ read)
-    local/venv/bin/python tools/map/stats.py --mining # (the crops kept from data/map/stats.json: the mining only, in a minute)
+    local/venv/bin/python tools/map/stats.py          # -> generated/map/stats.json (local/map/raw/spam/prod2010.csv.zip, local/map/raw/mineprod/ read)
+    local/venv/bin/python tools/map/stats.py --mining # (the crops kept from generated/map/stats.json: the mining only, in a minute)
     local/venv/bin/python tools/map/stats.py --fao    # (the mining kept: the crops anew -- SPAM read again for its maps of bananas, plantains, sesame)
 """
 import os, sys, csv, io, json, math, time, zipfile, struct, collections
@@ -43,8 +43,8 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 WORLD = os.path.join(ROOT, "local/map/full/world.topo.json")
 SPAM = os.path.join(ROOT, "local/map/raw/spam/prod2010.csv.zip")
 MP = os.path.join(ROOT, "local/map/raw/mineprod")
-MINES = os.path.join(ROOT, "data/map/mines.csv")
-OUT = os.path.join(ROOT, "data/map/stats.json")
+MINES = "mines"                                  # (the list: data/map/mines.main.csv + mines.more.csv, tools/map/lists.py)
+OUT = os.path.join(ROOT, "generated/map/stats.json")
 T0 = time.time()
 say = lambda *a: print(f"[{time.time() - T0:6.1f}s]", *a, flush=True)
 
@@ -381,7 +381,8 @@ def national():
 def wikidata_mines():
     """data/map/mines.csv -> [(lon, lat, [what it yields])]"""
     out = []
-    for line in open(MINES, encoding="utf-8"):
+    import lists
+    for line in lists.text(MINES).split("\n"):
         if line.startswith(("#", "[", "{", "<", "name,")) or not line.strip(): continue   # ({District}: tools/map/mines.py DISTRICTS)
         r = next(csv.reader([line]))
         if not r[-1].startswith("Q"): continue   # (Wikidata's alone: the rest came from the mine database and the surveys, counted there)

@@ -33,21 +33,31 @@ The pages read their files by `fetch`, so they are opened through a server, not 
     rust/mapgeo/    the map's geometry core in Rust (build.sh -> js/map/mapgeo.wasm)
     tools/          the build and check scripts, a folder per app (tools/map/, tools/sky/, tools/deutsch/, tools/welle/),
                     and tools/pagecheck.py
-    data/           what the pages load, and what the tools build it from when that is small and ours:
+    data/           WHAT A PERSON CHECKS: written or pruned by hand, and what decides what is in the apps -- a tool reads it,
+                    and changes a list's facts, never its rows (lists: tools/map/lists.py)
       notes/          the notes themselves (plain-text outlines, a topic a file; pics/ their pictures)
-      welle/          the notes' index the viewer loads (tools/welle/index.py writes it from data/notes/)
-      map/            the map's layers (world.txt, rivers.txt ...; small/, xsmall/: lighter copies; city/: city maps), its point layers (*.csv)
-      flags/          the flag definitions (countries.txt, states.txt, arms.txt, crowns.txt ...; colors.txt; groups.json)
+      map/            the map's lists, each as <list>.main.csv + .more.csv (cities, rivers, lakes, seas ...); currents, voyages, unions
+      flags/          the flag definitions (countries.txt, states.txt, arms.txt, crowns.txt ...; colors.txt)
       signs/          the road-sign definitions
-      sky/            stars, constellations, boundaries, planets, places
-      dictionaries/   a folder per language: dict.tsv (what the trainer reads), order.tsv, the topic files it is compiled from
+      dictionaries/   a folder per language: the topic files the dictionary is compiled from
       rules/          a folder per language: its grammar and sound rules (speech.txt, sounds.txt, irregular.txt ...)
       ui/             the trainer's words in each language (de.txt, en.txt ...)
+      world/          the language-free world model the sentences are generated from (categories, scenes, stories)
+      concepts/       the concept index, the pictures' list
+      books/          a folder per language: list.txt, the books picked for it (their texts: generated/books/)
+    generated/      WHAT THE TOOLS MAKE from data/ and the sources: committed (the pages load it), but never edited by hand --
+                    made again by its tool; the same places as in data/
+      map/            the map's lines (world.txt, rivers.txt ...; small/, xsmall/: lighter copies; city/: city maps), its tables
+                      (stats.json, measures.json, plates.json, campaigns.json, hubs.csv, timezones.csv)
+      flags/          groups.json (tools/map/flaggroups.py)
+      welle/          the notes' index the viewer loads (tools/welle/index.py writes it from data/notes/)
+      sky/            stars, constellations, boundaries, planets, places (tools/sky/sky.py)
+      dictionaries/   a folder per language: dict.tsv (what the trainer reads), order.tsv
+      world/          meaning.tsv, scenes.tsv (tools/deutsch/compile.py)
+      concepts/       the animals the pictures use (beasts.json: syncbeasts.mjs; their flags are the map's data/flags/)
       books/          a folder per language: public-domain novels, a sentence a line (the dictionary's examples)
       voices/         a folder per language: the natural voice (stimme.json + stimme.ogg)
       listen/         the listening profiles (profiles.json, net.json)
-      world/          the language-free world model the sentences are generated from (categories, scenes, stories)
-      concepts/       the concept index, the pictures' list, the flags and animals they use
       offline/        map.json, deutsch.json: the files of each offline copy and its version (tools/*/offline.py)
     docs/           each app's documentation
     licenses/       every source, its licence and where it is used (README.md); the libraries' licence texts
@@ -61,8 +71,9 @@ The pages read their files by `fetch`, so they are opened through a server, not 
       venv/           the Python environment the map's tools run in (shapely, duckdb, geopandas ...)
     temp/           NOT COMMITTED -- scratch, backups, screenshots, anything temporary
 
-The rule: code (`js/`, `css/`, `tools/`, `rust/`) apart from data (`data/`); data by kind first, then by language or
-app (`data/books/de`, `data/voices/de`, `data/dictionaries/de`); what is big or only a source in `local/`; nothing
+The rule: code (`js/`, `css/`, `tools/`, `rust/`) apart from data; what a person checks (`data/`) apart from what a tool
+makes again (`generated/`); data by kind first, then by language or
+app (`generated/books/de`, `generated/voices/de`, `data/dictionaries/de`); what is big or only a source in `local/`; nothing
 temporary outside `temp/`.
 
 ## Building
@@ -70,11 +81,11 @@ temporary outside `temp/`.
 Each app's docs say how its data is built; in short:
 
     local/venv/bin/python tools/map/lite.py ...         # the map's layers from local/map/full (docs/map.md: the whole chain)
-    python3 tools/map/offline.py                        # data/offline/map.json, after the map's files changed
-    python3 -I tools/sky/sky.py                         # data/sky/ from local/sky/raw
+    python3 tools/map/offline.py                        # generated/offline/map.json, after the map's files changed
+    python3 -I tools/sky/sky.py                         # generated/sky/ from local/sky/raw
     python3 tools/deutsch/compile.py                    # the German dictionary; tools/deutsch/words.py LANG --compile the others
-    python3 tools/deutsch/offline.py                    # data/offline/deutsch.json, after the trainer's files changed
-    python3 tools/welle/index.py                        # data/welle/ from data/notes/
+    python3 tools/deutsch/offline.py                    # generated/offline/deutsch.json, after the trainer's files changed
+    python3 tools/welle/index.py                        # generated/welle/ from data/notes/
     rust/mapgeo/build.sh                                # js/map/mapgeo.wasm
 
 The other apps beside this folder (`../multiverse`, `../atlas`, `../mathphys`) are linked to, not merged.

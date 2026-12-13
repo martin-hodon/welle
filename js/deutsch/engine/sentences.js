@@ -36,7 +36,7 @@ const cap = (t) => ({ ...t, w: t.w.charAt(0).toUpperCase() + t.w.slice(1) });
 
 export async function loadSentences({ dict, base = "", level = 2, complexity = 2, stage = null, scenes: useScenes = true, rnd = Math.random, lang = "de" } = {}) {
   await M.loadMorphology(base + "data/rules/de/morphology.txt");
-  const meaning = await loadMeaning(base + "data/world/categories.txt", base + "data/world/meaning.tsv", dict);
+  const meaning = await loadMeaning(base + "data/world/categories.txt", base + "generated/world/meaning.tsv", dict);
   // (the German grammar, and the world's lists -- of concepts: the everyday verbs, the states ... data/world/lists.txt)
   const syllabus = await (await fetch(base + "data/world/syllabus.txt")).text();   // (the shared syllabus: what a stage has learnt)
   const grammar = parseGrammar((await (await fetch(base + "data/rules/de/grammar.txt")).text()) + "\n" + (await (await fetch(base + "data/world/lists.txt")).text()) + "\n" + syllabus);
@@ -54,14 +54,14 @@ export async function loadSentences({ dict, base = "", level = 2, complexity = 2
   };
   // (the scenes, when there are any: one situation a sentence)
   let scenes = null;
-  if (useScenes) { const r = await fetch(base + "data/world/scenes.tsv").catch(() => null); if (r?.ok) scenes = parseScenes(await r.text(), dict); }
+  if (useScenes) { const r = await fetch(base + "generated/world/scenes.tsv").catch(() => null); if (r?.ok) scenes = parseScenes(await r.text(), dict); }
   // (German's word for a concept where it is not the commonest: data/rules/de/prefer.txt -- kaputt, not defekt)
   const prefer = new Map();
   for (const s of (await (await fetch(base + "data/rules/de/prefer.txt")).text()).split("\n")) { const m = s.match(/^(\S+) (.+?) = (.+)$/); if (m) prefer.set(`${m[1]}|${m[2]}`, m[3]); }
   // (the sentence's shapes: the world's -- data/world/shapes.txt --, gated by the target language's syllabus)
   const shapes = parseGrammar((await (await fetch(base + "data/world/shapes.txt")).text()) + "\n" + syllabus);
   // (the TARGET language -- whose learner the sentences are for: its words' level, which of its verbs need a feature first)
-  const target = lang === "de" ? null : await loadDictionary(`${base}data/dictionaries/${lang}/dict.tsv`, `${base}data/dictionaries/${lang}/order.tsv`, lang);
+  const target = lang === "de" ? null : await loadDictionary(`${base}generated/dictionaries/${lang}/dict.tsv`, `${base}generated/dictionaries/${lang}/order.tsv`, lang);
   const adjOrder = await loadAdjOrder(base, "de", meaning);   // (German's order of adjectives: data/rules/de/adjectives.txt)
   const gen = createGenerator(dict, meaning, grammar, { level, complexity, stage, scenes, rnd, prefer, shapes, target, adjOrder });
   gen.frames = german;

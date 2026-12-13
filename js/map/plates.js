@@ -1,4 +1,4 @@
-// plates.js -- THE TECTONIC PLATES (layer 16): Peter Bird's PB2002 model (data/map/plates.json, tools/map/plates.py) -- the
+// plates.js -- THE TECTONIC PLATES (layer 16): Peter Bird's PB2002 model (generated/map/plates.json, tools/map/plates.py) -- the
 // boundaries coloured by what the plates do there (pulled apart, sliding past, pushed together, one going under the
 // other: teeth on the upper plate's side), the plates' names, a click's plate and nearby boundary, the plates found by
 // name. One small file (350 kB), read once, after the rest; drawn on the main thread (6,000 points: a millisecond or two),
@@ -23,7 +23,7 @@ export const P = { plates: null, bounds: null, byCode: new Map() };
 let loading = null;
 // (read once, whatever the layer: the plates are found by name with it off; drawn when it comes, if it is on)
 export function loadPlates(redraw) {
-  return loading ??= fetch("data/map/plates.json").then((r) => r.ok ? r.json() : null).catch(() => null).then((d) => {
+  return loading ??= fetch("generated/map/plates.json").then((r) => r.ok ? r.json() : null).catch(() => null).then((d) => {
     if (!d) return null;
     P.plates = d.plates.map(([code, name, km2, label, geometry]) => ({ type: "Feature", properties: { code, name, km2, label }, geometry }));
     for (const f of P.plates) P.byCode.set(f.properties.code, f);

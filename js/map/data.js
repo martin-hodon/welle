@@ -22,15 +22,50 @@ import { loadVoyages } from "./voyages.js";
 import { loadCurrents } from "./currents.js";
 import { PARK_ZOOM } from "./parks.js";
 
-// THE DATA: the light files of the line layers (data/map/*.txt, tools/map/lite.py) and the point layers' CSV -- the only data
+// THE DATA: the light files of the line layers (generated/map/*.txt, tools/map/lite.py) and the point layers' CSV -- the only data
 // the map loads (the full-detail layers, local/map/full/*.topo.json, are what the light files are made from: not served)
 // THE ORDER: the world first (land, countries, states, lakes, areas) -- the map is drawn as soon as it is read -- and the
 // rest as each comes (rivers, the main lines, the points: asked for at once, read after the world, each drawn when
 // ready); the biogeographic and the historical map, and the pipelines, only when wanted (wanted(): their mode, a group
 // of theirs, their layer switched on, a link)
 export const fetched = {};
-export const fetchText = (f) => fetched[f] ??= fetch((f.startsWith("flags/") ? "data/" : "data/map/") + f).then((r) => r.ok ? r.text() : null).catch(() => null);
-export const getData = async (f, base) => { const t = await fetchText(f); delete fetched[f]; return t == null ? null : f === "cities.csv" ? citiesOf(t) : f === "mines.csv" ? minesOf(t) : f === "dams.csv" ? pointsOf(minesRows(t)) : f === "airports.csv" ? pointsOf(airportsRows(t)) : f.endsWith(".csv") ? pointsOf(d3.csvParse(t)) : parseLite(t, base); };
+// WHERE A FILE IS (2026-12-10): what a person checks and keeps -- the lists (<list>.main.csv, .more.csv), the hand-written
+// currents, voyages, unions, the flags -- under data/; what the tools make again from them and the sources -- the lines
+// (*.txt and their small copies), the tables of numbers -- under generated/, in the same places
+const MADE = /\.txt$|^(stats|measures|campaigns|plates)\.json$|^(hubs|timezones)\.csv$/;
+export const pathOf = (f) => f.startsWith("flags/") ? (f === "flags/groups.json" ? "generated/" : "data/") + f : (MADE.test(f) ? "generated/map/" : "data/map/") + f;
+export const fetchText = (f) => fetched[f] ??= fetch(pathOf(f)).then((r) => r.ok ? r.text() : null).catch(() => null);
+export const getData = async (f, base) => { const t = await fetchText(f); delete fetched[f]; return t == null ? null : parseLite(t, base); };
+// THE LISTS IN TWO FILES (2026-12-10, tools/map/lists.py): data/map/<list>.main.csv -- the rows the user moved there by hand,
+// the most important -- and <list>.more.csv, of one format. main is read and drawn first; the two are then read as one:
+// main's text, more's rows after it (its comments and header left out; a group line may come again: each reader takes
+// a group as it comes). Search, the lists and the games use the whole.
+export const listText = (name, part) => fetchText(`${name}.${part}.csv`);
+export function mergeList(main, more) {
+  const body = (t) => { const out = []; let head = false; for (const l of (t || "").split("\n")) { if (!head) { if (!l || l[0] === "#") continue; head = true; continue; } out.push(l); } return out; };
+  if (!main || !body(main).some((l) => l && l[0] !== "#")) return more;
+  return main.replace(/\n+$/, "") + "\n" + body(more).join("\n");
+}
+// a list's text as points, by its own reader
+export const LIST_READ = { cities: (t) => citiesOf(t), mines: (t) => minesOf(t), dams: (t) => pointsOf(minesRows(t)), nuclear: (t) => pointsOf(minesRows(t)), caves: (t) => pointsOf(minesRows(t)), ports: (t) => pointsOf(minesRows(t)), bridges: (t) => pointsOf(minesRows(t)), airports: (t) => pointsOf(airportsRows(t)) };
+export const csvRows = (t) => d3.csvParse(t.split("\n").filter((l) => l[0] !== "#").join("\n"));   // (a flat list: its comments left out)
+export const readList = (name, t) => t == null ? null : (LIST_READ[name] ?? ((t) => pointsOf(csvRows(t))))(t);
+// both files of a list: (main) once it comes, if it has rows -- then (all) the two as one
+export async function getList(name, main) {
+  const [a, b] = [listText(name, "main"), listText(name, "more")];
+  const ta = await a;
+  if (main && ta && csvRows(ta).length) main(readList(name, ta));
+  const tb = await b;
+  delete fetched[`${name}.main.csv`]; delete fetched[`${name}.more.csv`];
+  if (tb == null && ta == null) return null;
+  const all = readList(name, mergeList(ta, tb));
+  // (FOCUS, 2026-12-12: each point its file -- `main` true for a row of <name>.main.csv; a list whose main has no rows:
+  //  `mainless`, all of it shown in focus too)
+  const mains = ta && csvRows(ta).length ? readList(name, ta)?.features || [] : [];
+  const k = (f) => f.properties.wikidata || `${f.properties.name}|${f.geometry.coordinates}`, inMain = new Set(mains.map(k));
+  if (all) { for (const f of all.features) f.properties.main = inMain.has(k(f)); all.mainless = !inMain.size; }
+  return all;
+}
 // data/map/cities.csv, grouped (tools/map/citiescsv.py, 2026-11-27): "# " comments, the header, "[CZ] Czechia" a country, "[US-CA]
 // California" a state (GB, US, DE, IN, CN: its rows' `region` empty), then its cities -- the counts short, 1.4M, 65k, 4.2k.
 // Read back to the rows as they were, `country` and `region` filled, the biggest first (the labels' order: labels.js).
@@ -38,17 +73,18 @@ export const getData = async (f, base) => { const t = await fetchText(f); delete
 // (mines, 2026-12-04: "<gold>" sections first, by what they yield, the countries in each; the rows then by rank, so each
 // country's best known of each kind come first)
 export function minesRows(t) {
-  const out = [], sets = []; let cols = null, country = "", rank = 0, typed = false;
+  const out = [], sets = [], ranks = new Map(); let cols = null, country = "", type = "", typed = false;
   for (const line of t.split("\n")) {
     if (!line || line[0] === "#") continue;
     if (!cols) { cols = d3.csvParseRows(line)[0]; continue; }
-    if (line[0] === "<") { typed = true; continue; }
-    if (line[0] === "[") { country = line.slice(1, line.indexOf("]")); rank = 0; continue; }
+    if (line[0] === "<") { typed = true; type = line; continue; }
+    if (line[0] === "[") { country = line.slice(1, line.indexOf("]")); continue; }   // (a group may come again -- main's, then more's: its ranks go on)
     if (line[0] === "{") { sets.push({ name: line.slice(1, line.indexOf("}")), aka: "", country, region: "",   // (a mining district: its mines' names, ";" between)
       members: line.slice(line.indexOf("}") + 1).split(";").map((m) => m.trim()).filter(Boolean) }); continue; }
     const v = d3.csvParseRows(line)[0], r = {};
     cols.forEach((k, i) => { r[k] = v[i] ?? ""; });
-    r.country = country; r.rank = String(++rank); out.push(r);
+    const g = type + country, rank = (ranks.get(g) || 0) + 1; ranks.set(g, rank);
+    r.country = country; r.rank = String(rank); out.push(r);
   }
   if (typed) out.sort((a, b) => a.rank - b.rank);                   // (stable: of one rank, the file's order)
   out.columns = [...cols, "country", "rank"];
@@ -63,7 +99,7 @@ export function airportsRows(t) {
   out.columns = out.columns.filter((c) => c !== "rank");
   return out;
 }
-const long = (v) => { const m = { M: 1e6, k: 1e3 }[v.slice(-1)]; return m ? String(Math.round(parseFloat(v) * m)) : v; };   // ("1.4M" -> "1400000")
+export const long = (v) => { const m = { M: 1e6, k: 1e3 }[v.slice(-1)]; return m ? String(Math.round(parseFloat(v) * m)) : v; };   // ("1.4M" -> "1400000"; two digits, k or M: tools/map/lists.py short)
 export function citiesRows(t) {
   const out = [], sets = [];
   let cols = null, country = "", state = "";
@@ -76,7 +112,7 @@ export function citiesRows(t) {
     const v = d3.csvParseRows(line)[0], r = {};
     cols.forEach((k, i) => { r[k] = v[i] ?? ""; });
     r.country = country; if (state) r.region = state; r.population = long(r.population);
-    const [name, ...aka] = r.name.split("/"); r.name = name; r.aka = aka.join(" / ");   // (Al Ahsa/Hofuf: its other names)
+    const [name, ...aka] = r.name.replace(/^-\s+/, "").replace(/\s*\[[^\]]*\]\s*$/, "").split("/"); r.name = name; r.aka = aka.join(" / ");   // (Al Ahsa/Hofuf: its other names; "Omdurman [Khartoum]", "- Omdurman": the bigger city by it, for the file's reader only -- tools/map/citiescsv.py near)
     out.push(r);
   }
   out.sort((a, b) => b.population - a.population);   // (stable: of one count, the file's order)
@@ -130,7 +166,7 @@ export function minesOf(t) {
   d.sets = setsOf(rows.sets, d.features, () => 1);
   return d;
 }
-export const POINT_FILES = { cities: "cities.csv", monuments: "monuments.csv", nature: "natural_points.csv", airports: "airports.csv", events: "events.csv", mines: "mines.csv", dams: "dams.csv" };
+export const POINT_FILES = { cities: "cities", monuments: "monuments", nature: "natural_points", airports: "airports", events: "events", mines: "mines", dams: "dams", nuclear: "nuclear", caves: "caves", bridges: "bridges", ports: "ports" };   // (lists: <name>.main.csv + .more.csv)
 S.redrawing = false;
 export const redraw = () => { if (S.redrawing) return; S.redrawing = true;                // (a layer come: drawn once, not while the map is moved)
   requestAnimationFrame(() => { S.redrawing = false; if (!S.drag && !S.moving) draw(); }); };
@@ -139,14 +175,14 @@ export function showStats() {
   let t = `${Map0.countries.length} countries · ${Map0.regions.length} states · ${Map0.lakes.length} lakes · ${Map0.areas.length} areas · ` +
     `${(S.src.world.xy.length / 2).toLocaleString("en")} points` +
     (Map0.rivers.length ? ` · ${new Set(Map0.rivers.map((f) => f.properties.river)).size} rivers` : "") +
-    n("cities", "cities") + n("monuments", "monuments") + n("nature", "peaks, capes…") + n("airports", "airports") + n("mines", "mines") + n("dams", "dams") + n("events", "historical events");
+    n("cities", "cities") + n("monuments", "monuments") + n("nature", "peaks, capes…") + n("airports", "airports") + n("mines", "mines") + n("dams", "dams") + n("nuclear", "nuclear plants") + n("caves", "caves") + n("bridges", "bridges") + n("ports", "ports") + n("events", "historical events");
   if (B0.realms.length) t += ` · ${B0.ecoregions.length} ecoregions in ${B0.biomes.length} biomes, ${B0.realms.length} realms`;
   if (S.H0) t += ` · ${S.H0.periods.length} country-periods ${showYear(Math.min(...S.H0.periods.map((p) => yearOf(p.from))))}–2019 in ${S.H0.regions.length} regions`;
   $("stats").textContent = t;
 }
 // a copy of a line layer, read when asked for: `objectsOf[name]`, what its Things point at, gets the copy's numbers. Stays
 // when the layer is let go (RELEASE), as its names stay to be found: read again, it only gets the numbers again.
-export const BASE = { bio: "world", history: "world" }, lineFiles = {}, objectsOf = {};
+export const BASE = { bio: "world", history: "world", rivers: "world" }, lineFiles = {}, objectsOf = {};
 export function readCopy(name, lv) {
   const c = lineFiles[name] ??= [];
   return c[lv] ??= (async () => {
@@ -155,11 +191,31 @@ export function readCopy(name, lv) {
     const full = lv ? await readCopy(name, 0) : true, base = BASE[name] ? await readCopy(BASE[name], lv) : null;
     if (t == null || !full || lineFiles[name] !== c || (BASE[name] && !base)) return null;   // (let go meanwhile: not wanted any more)
     const T = parseLite(t, base, objectsOf[name]), O = objectsOf[name] ??= {};
+    if (name === "rivers" && !lv && T.tables.rivers) await riverFacts(T.tables.rivers);
     for (const k in T.objects) { const o = O[k] ??= { kind: T.objects[k].kind, n: T.objects[k].n, rows: T.objects[k].rows, geos: [] }; o.geos[lv] = T.objects[k].g; attachRows(T, o.geos[lv], o.kind); }
     delete T.objects; delete T.tables;
     if (lv) redraw();
     return T;
   })();
+}
+// THE RIVERS' FACTS (2026-12-10): rivers.txt has each river's id and its lines; its names, lengths, level, width, mouth and
+// the lakes it flows through are rivers.main.csv and .more.csv (tools/map/lite.py river_list) -- put on the river's row,
+// which its pieces take theirs from
+const LISTED = (v) => v ? v.split("|") : undefined;
+async function riverFacts(heads) {
+  const t = mergeList(await listText("rivers", "main"), await listText("rivers", "more"));
+  if (t == null) return;
+  const by = new Map();
+  for (const r of csvRows(t)) {
+    const p = {};
+    for (const k in r) {
+      const v = r[k];
+      if (v === "" || v == null) continue;
+      p[k] = k === "names_local" || k === "lakes" ? LISTED(v) : /^(river_km|drawn_km|show_km|lvl|width_m|width_max_m|wikipedias|mouth_lon|mouth_lat)$/.test(k) ? +long(v) : v;
+    }
+    by.set(p.river, p);
+  }
+  for (const h of heads) Object.assign(h, by.get(h.river));
 }
 // a layer of its own file: its full copy, its rows (and, the first time, their names in the index), its trees; the coarser copies after it
 // (`used`: what keeps it from being let go: RELEASE)
@@ -241,29 +297,38 @@ function startHere() {
 // THE NAMED AREAS' FILES (2026-12-03, tools/map/lite.py named_files): data/map/islands.csv, ranges.csv, deserts.csv, peninsulas.csv, areas.csv --
 // a row an item, its `shapes` its rows of world.txt's @areas and @islands (which hold only their shapes): the names put
 // back on those rows (an item in parts: the same names on each). A world.txt of the old kind, its names its own, is kept.
-const NAMED = ["islands", "ranges", "deserts", "peninsulas", "areas"];
+const NAMED = ["islands", "ranges", "deserts", "peninsulas", "seas", "areas"];
 async function namesOn(O) {
-  const texts = await Promise.all(NAMED.map((n) => fetchText(n + ".csv")));
+  const texts = await Promise.all(NAMED.map((n) => Promise.all([listText(n, "main"), listText(n, "more")]).then(([a, b]) => mergeList(a, b))));
   if (texts.some((t) => t == null) || O.areas?.rows || O.islands?.rows) return;
-  const rows = { areas: Array.from({ length: O.areas?.n || 0 }, () => ({})), islands: Array.from({ length: O.islands?.n || 0 }, () => ({})) };
-  const num = (v) => v === "" ? undefined : +v, str = (v) => v || undefined, list = (v) => v ? v.split("|") : undefined;
+  const rows = { areas: Array.from({ length: O.areas?.n || 0 }, () => ({})), islands: Array.from({ length: O.islands?.n || 0 }, () => ({})), lakes: Array.from({ length: O.lakes?.n || 0 }, () => ({})) };
+  const num = (v) => v === "" ? undefined : +long(v), str = (v) => v || undefined, list = (v) => v ? v.split("|") : undefined;
   for (const t of texts) {
    const every = Object.fromEntries((/^# every row: (.*)$/m.exec(t)?.[1] || "").split(", ").filter(Boolean).map((kv) => [kv.slice(0, kv.indexOf(" ")), kv.slice(kv.indexOf(" ") + 1)]));   // (said once: "kind desert, mask land")
    for (const r0 of d3.csvParse(t.replace(/^#.*\n/gm, ""))) {
     const r = new Proxy(r0, { get: (o, k) => o[k] ?? every[k] ?? "" });
     const p = { name: r.name, kind: r.kind, mask: r.mask, rank: num(r.rank), wikidata: str(r.wikidata), wikipedias: num(r.wikipedias), label: [+r.lon, +r.lat],
-                name_en: str(r.name_en), name_local: list(r.name_local), part_of: str(r.part_of), src: str(r.src), area_km2: num(r.area_km2), countries: list(r.countries) || [] };
+                name_en: str(r.name_en), name_local: list(r.name_local), part_of: str(r.part_of), src: str(r.src), area_km2: num(r.area_km2), area_all_km2: num(r.area_all_km2), countries: list(r.countries) || [] };
     for (const sh of r.shapes.split("|")) { const [o, i] = sh.split(" "); if (rows[o]?.[+i]) rows[o][+i] = p; }
    }
   }
   if (O.areas) O.areas.rows = rows.areas;
   if (O.islands) O.islands.rows = rows.islands;
+  const lakes = mergeList(await listText("lakes", "main"), await listText("lakes", "more"));   // (the lakes: world.txt's rows their shapes only)
+  if (lakes != null && O.lakes) {
+    for (const r of csvRows(lakes)) {
+      const p = { name: r.name || undefined, type: r.kind || "lake", area_km2: num(r.area_km2), countries: list(r.countries) || [], label: [+r.lon, +r.lat],
+                  name_local: str(r.name_local), wikidata: str(r.wikidata) };
+      for (const sh of r.shapes.split("|")) { const [o, i] = sh.split(" "); if (rows[o]?.[+i]) rows[o][+i] = p; }
+    }
+    O.lakes.rows = rows.lakes;
+  }
 }
 export async function load() {
   const kept = await startOffline();
   await loadWasm();
   showVersion(kept);
-  for (const f of ["rivers.txt", "transport.txt", ...Object.values(POINT_FILES), ...Flags.FILES.map((f) => `flags/${f}.txt`), ...NAMED.map((n) => n + ".csv")]) fetchText(f);
+  for (const f of ["rivers.txt", "transport.txt", ...[...Object.values(POINT_FILES), ...NAMED, "rivers", "lakes"].flatMap((n) => [`${n}.main.csv`, `${n}.more.csv`]), ...Flags.FILES.map((f) => `flags/${f}.txt`)]) fetchText(f);
   const world = await readCopy("world", 0);
   if (!world) { $("stats").textContent = "no data/world.txt yet (README.md)"; return; }
   S.src = { world };
@@ -291,7 +356,12 @@ export async function load() {
   if (h.get("mode") && $("mode").querySelector(`[value="${h.get("mode")}"]`)) { $("mode").value = h.get("mode"); modeChanged(false); }
   renderGroups();
   setup(); draw();
-  if (h.get("at") && !h.get("find")) {                          // (#at=lat,lon[,zoom]: what is at that spot)
+  let view = null; try { view = h.get("view") && JSON.parse(h.get("view")); } catch (e) { }   // (#view=: a view copied with Shift+D -- ui.js copyView)
+  if (view) {
+    if (view.proj && PROJ[view.proj]) $("proj").value = view.proj;
+    if (view.mode && $("mode").querySelector(`[value="${view.mode}"]`) && view.mode !== $("mode").value) { $("mode").value = view.mode; modeChanged(false); }
+    S.rotate = view.rotate; S.zoom = view.zoom; setup(); draw();
+  } else if (h.get("at") && !h.get("find")) {                          // (#at=lat,lon[,zoom]: what is at that spot)
     const [lat, lon, z] = h.get("at").split(",").map(Number);
     S.rotate = [-lon, -lat, 0]; S.zoom = Math.min(MAX_ZOOM, z || 4); setup();
     if (z > MAX_ZOOM) { S.zoom = Math.min(zoomCap([lon, lat]), z); setup(); }   // (closer only in a city with a detail map: city.js)
@@ -300,7 +370,8 @@ export async function load() {
   readCopy("world", 1); readCopy("world", 2);                     // (not waited for: the full file draws till then)
   await Promise.all([
     layerLoad("rivers"), layerLoad("transport"),
-    ...Object.entries(POINT_FILES).map(([k, f]) => getData(f).then((d) => { if (!d) return; S.src[k] = d; points[k] = pointTree(d); indexPoints(k); showStats(); redraw();
+    ...Object.entries(POINT_FILES).map(([k, f]) => getList(f, (d) => { if (S.src[k]) return; S.src[k] = d; points[k] = pointTree(d); redraw(); })   // (main's rows: drawn at once)
+      .then((d) => { if (!d) return; S.src[k] = d; points[k] = pointTree(d); indexPoints(k); showStats(); redraw();     // (all: drawn, found)
       if (k === "events") return loadWars(); })),                // (the wars: groups of the events, found by name)
     fetchText("unions.csv").then((t) => { if (t) { indexUnions(t); showResults(); } }),   // (the EU, ASEAN...: search.js)
     Promise.all(Flags.FILES.map((f) => fetchText(`flags/${f}.txt`))).then((ts) => { if (ts.some((t) => t == null)) return;   // (data/flags/*.txt, joined)
@@ -318,14 +389,14 @@ export async function load() {
 // a table of points (data/map/cities.csv, monuments.csv, natural_points.csv, airports.csv, events.csv: a header line, one a line,
 // `lon` and `lat` its place) read into one shape, so all of them are drawn, found and named alike
 export function pointsOf(rows) {
-  const NUM = new Set(["population", "visitors", "visitors_year", "wikipedias", "level", "passengers", "passengers_year", "elevation_m", "rank"]);
+  const NUM = new Set(["population", "visitors", "visitors_year", "wikipedias", "level", "passengers", "passengers_year", "elevation_m", "rank", "reactors", "capacity", "length", "depth", "span", "lon1", "lat1", "lon2", "lat2"]);
   return { features: rows.map((r) => {
     const p = {};
     for (const k of rows.columns) if (k !== "lon" && k !== "lat" && r[k] !== "") p[k] = NUM.has(k) ? +r[k] : r[k];
     return { geometry: { coordinates: [+r.lon, +r.lat] }, properties: p };
   }) };
 }
-// the biogeographic layer (data/map/bio.txt): only when wanted (its map, a group of its, a link), as it is only for its
+// the biogeographic layer (generated/map/bio.txt): only when wanted (its map, a group of its, a link), as it is only for its
 // own map, its names and the ecoregion under a click
 S.pendingFind = null;
 export const bioLayerOf = (id) => /^E\d+$/.test(id) ? "ecoregions" : /^B\d+$/.test(id) ? "biomes" : "realms";
@@ -351,7 +422,7 @@ export async function loadBio() {
   legend(); renderGroups();
   if (mode() === "bio" || S.groups.length) draw();
 }
-// the historical map (data/map/history.txt): only when wanted (its map, a link), as it is only for its own map; each country-period
+// the historical map (generated/map/history.txt): only when wanted (its map, a link), as it is only for its own map; each country-period
 // is found by name (chosen, the map shows a day in its span), a region under a click
 S.historyIndexed = false;
 export async function loadHistory() {

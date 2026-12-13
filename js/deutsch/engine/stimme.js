@@ -7,9 +7,9 @@
 // voice: the grains also shortened (their resonances raised as a shorter throat's, VOICES.scale) and the pitch theirs.
 // No sound is made up -- what is heard is a person's voice, only re-timed and re-tuned.
 //
-//   const S = await loadStimme("data/voices/de/stimme")        (stimme.json + stimme.ogg: about 1 MB, decoded once)
+//   const S = await loadStimme("generated/voices/de/stimme")        (stimme.json + stimme.ogg: about 1 MB, decoded once)
 //   stimmeRender(ipa, S, { kind, prosody, question, tempo }) -> Float32Array at S.rate (16000)
-//   speak.js createVoice uses it by itself where a language's speech.txt names one (`natural = data/voices/de/stimme`)
+//   speak.js createVoice uses it by itself where a language's speech.txt names one (`natural = generated/voices/de/stimme`)
 import { parse, timing, SOUNDS, VOICES, PROSODY, TONE, level } from "./speak.js";
 
 // The samples: Opus at 16 kHz (tools/deutsch/stimme_pack.py; codec "opus", the marks in the json), decoded once by the

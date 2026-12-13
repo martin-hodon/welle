@@ -78,12 +78,13 @@ export const GEO = {   // (the bases: as strong as the countries', the scheme ma
 export const geographical = () => $("mode").value === "geographical";
 export const mode = () => $("mode").value;
 // LANGUAGES: each country and state by its (first official) language -- the widest-spoken ones (by the people of
-// the places that have them) in distinct colours, the rest in one grey. DENSITY: people per km2, a sequential scale.
+// the places that have them) in distinct colours, the rest in one soft sand (OTHER_LANG). DENSITY: people per km2, a sequential scale.
 export const LANG_COLOURS = ["#e8a06a", "#8fc27a", "#7fb0e6", "#f2d264", "#c69be0", "#6fcfc0", "#f0919c", "#c9b96f", "#a4d47a", "#d9a8d0",
                       "#8ed3e8", "#f5b98a", "#b4b4e8", "#e0c89a", "#9ad6a8", "#e6a5b8", "#c7d47a", "#a8c8e0"];
+export const OTHER_LANG = "#ddd3b4";   // (the other languages: a soft sand, the land's own, not grey -- 2026-12-11)
 export const DENSITY = [[1, "#f5f1e6"], [5, "#f0e3c0"], [20, "#ecd19c"], [50, "#e6b87c"], [100, "#dd9a62"], [250, "#cf7a4e"], [500, "#b95a3f"], [1000, "#963f34"], [Infinity, "#6b2a2a"]];
 export const densityColour = (d) => (DENSITY.find(([lim]) => d < lim) || DENSITY[DENSITY.length - 1])[1];
-// BIOGEOGRAPHICAL: the land by realm, biome or ecoregion (data/map/bio.txt, tools/map/bio.py: RESOLVE Ecoregions 2017) --
+// BIOGEOGRAPHICAL: the land by realm, biome or ecoregion (generated/map/bio.txt, tools/map/bio.py: RESOLVE Ecoregions 2017) --
 // a biome and an ecoregion in RESOLVE's own colours, a realm in one of these
 export const REALM_COLOURS = { PA: "#e9c77b", NA: "#9cc5a1", NT: "#8fd18a", AT: "#f2a65e", IM: "#e58f8f", AA: "#d8a0d6", OC: "#7fc4e0", AN: "#d9e2ea" };
 export const bioLayer = () => $("biolevel").value;
@@ -93,7 +94,7 @@ export function rankLanguages() {                                         // (th
   for (const f of Map0.countries) { const p = f.properties; if (p.language) people[p.language] = (people[p.language] || 0) + (p.population || 1e5); }
   const order = Object.keys(people).sort((a, b) => people[b] - people[a]);
   S.langColour = {};
-  order.forEach((l, i) => { S.langColour[l] = i < LANG_COLOURS.length ? LANG_COLOURS[i] : "#d8d8d8"; });   // (the bases: tone() when drawn)
+  order.forEach((l, i) => { S.langColour[l] = i < LANG_COLOURS.length ? LANG_COLOURS[i] : OTHER_LANG; });   // (the bases: tone() when drawn)
   return order;
 }
 export function legend() {
@@ -103,7 +104,7 @@ export function legend() {
   if (m === "language") {
     const order = rankLanguages();
     for (const l of order.slice(0, LANG_COLOURS.length)) el.append(make("span", { innerHTML: `<i style="background:${tone(S.langColour[l])}"></i>${l}` }));
-    el.append(make("span", { innerHTML: `<i style="background:${tone("#d8d8d8")}"></i>other` }));
+    el.append(make("span", { innerHTML: `<i style="background:${tone(OTHER_LANG)}"></i>other` }));
   } else if (m === "density") {
     let lo = 0;
     for (const [lim, c] of DENSITY) { el.append(make("span", { innerHTML: `<i style="background:${tone(c, true)}"></i>${lim === Infinity ? lo + "+" : lo + "–" + lim}` })); lo = lim; }
@@ -118,7 +119,7 @@ export function legend() {
 }
 export const bioColour = (p) => tone(REALM_COLOURS[p.id] || p.color || "#d8d8d8");
 // the panel rolled up or down (up at every start: the buttons only)
-export const roll = (up) => { $("panel").classList.toggle("rolled", up); $("roll").textContent = up ? "▾" : "▴"; $("roll").setAttribute("aria-expanded", String(!up)); };
+export const roll = (up) => { $("panel").classList.toggle("rolled", up); document.body.classList.toggle("rolledup", up); $("roll").textContent = up ? "▾" : "▴"; $("roll").setAttribute("aria-expanded", String(!up)); };
 
 // the wiring that ran at the script's top level, in its order (main.js calls the modules' inits in section order)
 export function init() {

@@ -2,9 +2,9 @@
 step classed by what the plates do there -- for the map's plates layer (js/map/plates.js).
 
     tools/map/fetch_plates.sh                     # local/map/raw/plates/: the plates' outlines and Bird's boundary steps
-    local/venv/bin/python tools/map/plates.py          # -> data/map/plates.json (~200 kB)
+    local/venv/bin/python tools/map/plates.py          # -> generated/map/plates.json (~200 kB)
 
-data/map/plates.json:
+generated/map/plates.json:
   plates: [code, name, area_km2, label [lon, lat], geometry]   (a GeoJSON Polygon or MultiPolygon, the outer rings
           clockwise as d3 wants them: one plate split at the 180th meridian is one MultiPolygon)
   bounds: [id, a, b, cls, over, speed, open, slide, km, [lon, lat, lon, lat ...]]   one RUN each: Bird's steps of one
@@ -31,7 +31,7 @@ from shapely.ops import polylabel
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 RAW = os.path.join(ROOT, "local/map/raw/plates")
-OUT = os.path.join(ROOT, "data/map/plates.json")
+OUT = os.path.join(ROOT, "generated/map/plates.json")
 Q = 2                                   # (decimals kept)
 
 # the plates' names as said in English: "the African Plate", not "the Africa Plate"

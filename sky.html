@@ -844,7 +844,7 @@ function run() {
 
 try {
     const [stars, cons, bounds, planets, places] = await Promise.all(["stars", "constellations", "boundaries", "planets", "places"]
-        .map((n) => fetch(`data/sky/${n}.csv`).then((r) => { if (!r.ok) throw new Error(`data/sky/${n}.csv: ${r.status}`); return r.text(); })));
+        .map((n) => fetch(`generated/sky/${n}.csv`).then((r) => { if (!r.ok) throw new Error(`generated/sky/${n}.csv: ${r.status}`); return r.text(); })));
     loadStars(parseCSV(stars));
     loadConstellations(parseCSV(cons), parseCSV(bounds));
     ELS = A.elements(parseCSV(planets));

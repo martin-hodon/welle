@@ -41,6 +41,16 @@ class FlagError extends Error { constructor(msg, at) { super(at == null ? msg : 
 //             | aim x,y (the charge turned to face that point: a star's top point, a crescent's opening; rot adds to it)
 //             | out d (its middle d from `at` toward the aim) | back d (its middle d short of the aim point)
 //             | hole s (a crescent's inner disc, s wide; with aim, out / back place the hole's middle, not the crescent's)
+//             | skew deg (a motif sheared in its own frame, before rot and flip: y moved by tan(deg) times x from its
+//                       middle -- the one leaf drawn fuller toward its base or its tip; 2026-12-12)
+//             | pins A B C (a motif placed by three points: its box's top-left corner on A, bottom-left on B, bottom-right
+//                       on C -- moved, turned, stretched, sheared, mirrored as they fall; a half-leaf by its tip and the
+//                       two points where it leaves the stalk; 2026-12-12)
+//             | from BASE to TIP (a motif -- a leaf -- by two points: its box's bottom middle on BASE, its top middle on
+//                       TIP; w: its width, of its length; skew k: lopsided, its left side moved toward the tip; flip:
+//                       its mirror image; edge e: its fills outlined e wide in the second colour; 2026-12-13)
+//             | within x,y x,y … (drawn only inside that outline, in its box's shares: what falls outside is left out --
+//                       a leaf kept to its side of a stalk; 2026-12-12)
 //   {unit U} after the [shape]: its numbers in a drawing's own units, the field U high (a construction sheet's: Pakistan
 //             {unit 20}) -- at x,y from its part's top left corner, size, w, aim, out, back, hole in them too
 //             | smooth (a poly's or line's points joined by a curve through them; x,y! a corner in it)
@@ -69,6 +79,8 @@ class FlagError extends Error { constructor(msg, at) { super(at == null ? msg : 
 //                                             thickness (of the half-width, 0.3), span deg (180); edge e: a rim in c1
 //   crancelin                                 a crown of rue -- Saxony's: a band corner to corner of its box (top left to foot
 //                                             right; flip: the other bend), n leaves on curled stalks above it; colours: green, its lines
+//   hatch                                     n even lines across its box (size w,h; 20), w wide: an engraving's
+//                                             hatching (with within: kept inside a shape; rot: slanted)
 //   volute                                    a scroll: a spiral n turns (2.25) in from size wide, a line w wide (flip: the other way)
 //                                             inner k: it ends k of its starting radius from the middle (0.1); rot: where it starts
 //   ribbon "WORDS"                            a band size length,width (of the field's width, height), its ends forked, r bent as
@@ -79,7 +91,7 @@ const SHAPES = ["rect", "shield", "iberian", "french", "heart", "pennant", "roun
 const ARMS = new Set(["shield", "iberian", "french", "heart"]);    // (the shields: a coat of arms' shapes)
 const DIVISIONS = new Set(["quarterly", "up", "down", "x", "stripes", "pales", "checky", "lozengy"]);
 const BOXES = new Set(["canton", "box", "shield", "circle", "iberian", "french", "heart"]);   // (iberian(...), french(...): a shield of that shape as a charge -- Croatia's round-footed one)
-const MODS_NUM = new Set(["bold", "chamfer", "mid", "drop", "lift", "notch", "rope", "out", "size", "w", "n", "rot", "points", "r", "span", "t", "inner", "leaf", "k", "d", "turn", "tilt", "repeat", "cross", "edge", "big", "small", "space", "out", "back", "hole", "fruit", "slide", "arch"]);
+const MODS_NUM = new Set(["bold", "chamfer", "mid", "drop", "lift", "notch", "rope", "out", "size", "w", "n", "rot", "points", "r", "span", "t", "inner", "leaf", "k", "d", "turn", "tilt", "repeat", "cross", "edge", "big", "small", "space", "out", "back", "hole", "fruit", "slide", "arch", "skew"]);
 const MODS_PAIR = new Set(["at", "from", "to", "grid", "by", "aim"]);
 const WORDS = new Set(["text", "path", "ribbon", "scroll", "figure", "beast", "bird", "crown", "crux", "tree", "ship", "wreath", "eagle", "lion", "castle", "helm", "anchor", "vine", "spray", "cog"]);   // (the charges that take "words"; a figure or beast its pose)
 const OPTIONAL_WORDS = new Set(["anchor", "helm", "vine", "spray", "cog"]);                     // (these take words if given: a plain anchor)
@@ -215,6 +227,12 @@ function parse(text) {
       if (m.v === "places") { next(); const L = [];                       // (places x,y x,y,rot ...: stars at each point, each turned rot degrees if given -- one colour and size for them all)
         while (peek().t === "num") { const x = num(); want(","); const y = num(); let r = 0; if (peek().t === "," && peek(1).t === "num") { next(); r = num(); } L.push([x, y, r]); }
         if (!L.length) throw new FlagError(`places wants points x,y (x,y,rot)`, m.at); ch.mods.places = L; continue; }
+      if (m.v === "pins") { next(); const L = [];                        // (pins A B C: a motif's box's top-left, bottom-left and bottom-right corners put on those points)
+        while (L.length < 3 && peek().t === "num") { const x = num(); want(","); L.push([x, num()]); }
+        if (L.length < 3) throw new FlagError(`pins wants three points x,y: where its box's top-left, bottom-left, bottom-right go`, m.at); ch.mods.pins = L; continue; }
+      if (m.v === "within") { next(); const L = [];                     // (within x,y x,y ...: the charge drawn only inside that outline -- in its box's shares, as a poly's -- what falls outside left out)
+        while (peek().t === "num") { const x = num(); want(","); L.push([x, num()]); }
+        if (L.length < 3) throw new FlagError(`within wants three points x,y or more`, m.at); ch.mods.within = L; continue; }
       if (m.v === "style") { next(); const q = next(); if (q.t !== "word") throw new FlagError(`style wants a name`, q.at); ch.mods.style = q.v; continue; }
       if (MODS_FLAG.has(m.v)) { next(); ch.mods[m.v] = true; continue; }
       if (MODS_NUM.has(m.v) || MODS_PAIR.has(m.v)) {
@@ -236,6 +254,33 @@ const darker = (c, k = 0.6) => { if (/^#[0-9a-f]{3}$/i.test(c)) c = "#" + [...c.
   return "#" + [0, 2, 4].map((i) => Math.round(parseInt(m[1].slice(i, i + 2), 16) * k).toString(16).padStart(2, "0")).join(""); };
 const rectD = (x, y, w, h) => `M${f2(x)} ${f2(y)}H${f2(x + w)}V${f2(y + h)}H${f2(x)}Z`;
 const polyD = (pts) => "M" + pts.map((q) => `${f2(q[0])} ${f2(q[1])}`).join("L") + "Z";
+// path data (absolute M L H V C Q Z) with every point moved by f -- an affine f keeps curves exact; null if it has arcs
+function mapD(d, f) {
+  const t = d.match(/[A-Za-z]|-?\d*\.?\d+(?:e-?\d+)?/g) || []; let i = 0, cmd = "", cx = 0, cy = 0, o = "";
+  const num = () => +t[i++], pt = (x, y) => { cx = x; cy = y; const [a, b] = f([x, y]); return `${f2(a)} ${f2(b)}`; };
+  while (i < t.length) {
+    if (/[A-Za-z]/.test(t[i])) { cmd = t[i++]; if (cmd === "Z" || cmd === "z") { o += "Z"; continue; } }
+    if (cmd === "M" || cmd === "L") o += cmd + pt(num(), num());
+    else if (cmd === "H") o += "L" + pt(num(), cy);
+    else if (cmd === "V") o += "L" + pt(cx, num());
+    else if (cmd === "C") o += "C" + [0, 1, 2].map(() => pt(num(), num())).join(" ");
+    else if (cmd === "Q") o += "Q" + [0, 1].map(() => pt(num(), num())).join(" ");
+    else return null;
+  }
+  return o;
+}
+function edged(ops, w, col) {                                      // (each fill also drawn as an outline w wide)
+  return ops.flatMap((q) => q.ops ? [{ ...q, ops: edged(q.ops, w, col) }] : q.fill ? [q, { stroke: col, width: w, d: q.d, join: "round" }] : [q]);
+}
+function mapOps(ops, f) {                                           // (ops with their points moved; null if any can't be: a turn, an arc)
+  const out = [];
+  for (const q of ops) {
+    if (q.turn) return null;
+    if (q.ops) { const c = q.clip != null ? mapD(q.clip, f) : null, o = mapOps(q.ops, f); if (o == null || (q.clip != null && c == null)) return null; out.push({ ...q, ...(q.clip != null ? { clip: c } : {}), ops: o }); continue; }
+    const d = mapD(q.d, f); if (d == null) return null; out.push({ ...q, d });
+  }
+  return out;
+}
 const lineD = (pts) => "M" + pts.map((q) => `${f2(q[0])} ${f2(q[1])}`).join("L");
 // a curve through the points, each one's tangent along the way from the point before it to the one after; at a corner
 // (q[2]) or an open end none, so the curve comes straight at it
@@ -364,7 +409,7 @@ const CHARGES = {
   // shapes at a place (at: their middle) of a size
   disc: { size: 0.5 }, pie: { size: 0.5, span: 45 }, ring: { size: 0.5 }, star: { size: 0.3 }, stars: { size: 0.12 }, crescent: { size: 0.5 }, plus: { size: 0.6 },
   square: { size: 0.5 }, diamond: { size: [0.86, 0.8] }, sun: { size: 0.5 }, wheel: { size: 0.5 }, chakra: { size: 0.5 }, taegeuk: { size: 0.5 },
-  triangle: { size: 0.5 }, poly: {}, path: { w: 0.02 }, line: { w: 0.02 }, quills: { w: 0.03 }, branch: { size: 0.08, w: 0.012 }, steps: {}, text: { size: 0.1 }, ribbon: { size: [0.6, 0.08] }, scroll: { size: [0.6, 0.08] }, script: { size: [0.55, 0.22] }, triskele: { size: 0.7 }, trigram: { size: 0.25 }, figure: { size: 0.8 }, beast: { size: 0.6 }, bird: { size: 0.6 }, crown: { size: 0.3 }, tree: { size: 0.6 }, ship: { size: 0.6 }, wreath: { size: 0.6 }, eagle: { size: 0.6 }, lion: { size: 0.6 }, castle: { size: 0.6 }, helm: { size: 0.6 }, anchor: { size: 0.3 }, vine: { size: 0.3 }, spray: { size: 0.15 }, crux: { size: 0.6667 }, strings: { w: 0.01 }, arch: { size: [0.8, 0.4] }, volute: { size: 0.1, w: 0.008 }, crancelin: { size: 1, w: 0.004 },
+  triangle: { size: 0.5 }, poly: {}, path: { w: 0.02 }, line: { w: 0.02 }, hatch: { size: [1, 1], w: 0.004 }, quills: { w: 0.03 }, branch: { size: 0.08, w: 0.012 }, steps: {}, text: { size: 0.1 }, ribbon: { size: [0.6, 0.08] }, scroll: { size: [0.6, 0.08] }, script: { size: [0.55, 0.22] }, triskele: { size: 0.7 }, trigram: { size: 0.25 }, figure: { size: 0.8 }, beast: { size: 0.6 }, bird: { size: 0.6 }, crown: { size: 0.3 }, tree: { size: 0.6 }, ship: { size: 0.6 }, wreath: { size: 0.6 }, eagle: { size: 0.6 }, lion: { size: 0.6 }, castle: { size: 0.6 }, helm: { size: 0.6 }, anchor: { size: 0.3 }, vine: { size: 0.3 }, spray: { size: 0.15 }, crux: { size: 0.6667 }, strings: { w: 0.01 }, arch: { size: [0.8, 0.4] }, volute: { size: 0.1, w: 0.008 }, crancelin: { size: 1, w: 0.004 },
   // a field within the field: canton (from the top left: size its width and height), box, shield, circle (at their middle)
   canton: { size: [0.5, 0.5] }, box: { size: [0.5, 0.5] }, shield: { size: 0.5 }, cog: { size: 0.5 }, iberian: { size: 0.5 }, french: { size: 0.5 }, heart: { size: 0.5 }, circle: { size: 0.5 }, ref: { size: 0.5 },
 };
@@ -465,6 +510,11 @@ function compile(def, lib, x, y, w, h) {
 
   function charge(ch, R) {                                       // (outline: the shape's fills drawn as lines instead)
     ch = construct(ch, R);
+    if (ch.mods.within) {                                              // (within: clipped to that outline -- one side of a stalk, an area)
+      const clip = "M" + ch.mods.within.map(([x, y]) => `${f2(R.x + x * R.w)},${f2(R.y + y * R.h)}`).join("L") + "Z";
+      const { within, ...rest } = ch.mods;
+      return [{ clip, ops: charge({ ...ch, mods: rest }, R) }];
+    }
     if (ch.mods.repeat > 1 && !ch.rings && ch.mods.by) {               // (any charge n times, each shifted by dx,dy of the box: a chain's links)
       const { repeat, by, ...rest } = ch.mods, at = rest.at || (CHARGES[ch.shape] || {}).at || [0.5, 0.5], o = [];
       for (let i = 0; i < Math.round(repeat); i++) o.push(...charge({ ...ch, mods: { ...rest, at: [at[0] + by[0] * i, at[1] + by[1] * i] } }, R));
@@ -536,8 +586,25 @@ function compile(def, lib, x, y, w, h) {
         if (!d.motif) break;
         const z = m.size ?? 1, [w, h] = Array.isArray(z) ? [z[0] * R.w, z[1] * R.h] : [z * R.h / d.ratio, z * R.h];
         const was = given; given = { colors: ch.colors.length ? ch.colors : given.colors, points: m.points || given.points, styles: { ...(d.styles || {}), ...given.styles }, unit: d.unit ? h / d.unit : 0 };
+        let pins = m.pins;
+        if (m.from && m.to && !pins) {                               // (from BASE to TIP: its box's bottom middle on the base, its top middle on the tip, w times as wide as long; skew k: its left side moved tan k of half its width toward the tip)
+          const P = (q) => [R.x + q[0] * R.w, R.y + q[1] * R.h], A = P(m.from), B = P(m.to), L = Math.hypot(B[0] - A[0], B[1] - A[1]) || 1;
+          const dh = [(B[0] - A[0]) / L, (B[1] - A[1]) / L], r = [-dh[1], dh[0]], half = (m.w ?? 1 / d.ratio) * L / 2, k = Math.tan((m.skew || 0) * Math.PI / 180) * half;
+          const fl = m.flip ? -1 : 1, q = (o, sr, sk) => [o[0] + r[0] * sr * fl * half + dh[0] * sk * k, o[1] + r[1] * sr * fl * half + dh[1] * sk * k];   // (flip: its mirror image)
+          pins = [q(B, -1, 1), q(A, -1, 1), q(A, 1, -1)].map(([x, y]) => [(x - R.x) / R.w, (y - R.y) / R.h]);
+        }
+        if (pins) {                                                    // (pins: the box mapped onto three points -- moved, turned, stretched, sheared, mirrored as they fall)
+          const [A, B, C] = pins.map(([x, y]) => [R.x + x * R.w, R.y + y * R.h]);
+          const H0 = Math.hypot(B[0] - A[0], B[1] - A[1]) || R.h, W0 = Math.hypot(C[0] - B[0], C[1] - B[1]) || H0 / d.ratio;   // (its box its own size: widths in it as at any size)
+          const was = given; given = { colors: ch.colors.length ? ch.colors : given.colors, points: m.points || given.points, styles: { ...(d.styles || {}), ...given.styles }, unit: d.unit ? H0 / d.unit : 0 };
+          try { const M = [(C[0] - B[0]) / W0, (C[1] - B[1]) / W0, (B[0] - A[0]) / H0, (B[1] - A[1]) / H0, A[0], A[1]];
+            let o = node(ch.sub, { x: 0, y: 0, w: W0, h: H0, outline: rectD(-3 * W0, -3 * H0, 7 * W0, 7 * H0) });
+            const moved = mapOps(o, ([x, y]) => [M[0] * x + M[2] * y + M[4], M[1] * x + M[3] * y + M[5]]);   // (its points moved: lines keep their widths)
+            const out = moved || [{ turn: true, matrix: M, ops: o }], ecol = ch.colors[1] || was.colors?.[1] || "#000";
+            return m.edge ? edged(out, m.edge * R.h, ecol) : out; } finally { given = was; }   // (edge e: its fills outlined e wide -- of the box it's set in -- in the second colour)   // (not clipped to its box: a leaf bows out past the line from its tip to its base)
+        }
         try { const o = node(ch.sub, sub(R, cx - w / 2, cy - h / 2, w, h));
-          return m.rot || m.flip || m.flipv ? [{ turn: true, rot: m.rot || 0, sx: m.flip ? -1 : 1, sy: m.flipv ? -1 : 1, cx, cy, ops: o }] : o; } finally { given = was; }
+          return m.rot || m.flip || m.flipv || m.skew ? [{ turn: true, rot: m.rot || 0, sx: m.flip ? -1 : 1, sy: m.flipv ? -1 : 1, skew: m.skew || 0, cx, cy, ops: o }] : o; } finally { given = was; }
       }
     }
     switch (ch.shape) {
@@ -602,6 +669,11 @@ function compile(def, lib, x, y, w, h) {
         const n = m.n ?? 2.25, N = Math.round(n * 48), pts = [];
         for (let i = 0; i <= N; i++) { const f = i / N, th = f * n * 2 * Math.PI, r = 0.5 * (1 - (1 - (m.inner ?? 0.1)) * f); pts.push([r * Math.cos(th), r * Math.sin(th)]); }
         return [{ stroke: c0, width: lw, d: lineD(place(pts)), join: "round", cap: "round" }];
+      }
+      case "hatch": {                                               // (hatching: n even lines across its box, w wide -- the engraver's sky; with within: kept inside a shape)
+        const n = Math.max(1, Math.round(m.n ?? 20)), q = [];
+        for (let i = 0; i < n; i++) { const v = -0.5 + (i + 0.5) / n; q.push(lineD(place([[-0.5, v], [0.5, v]]))); }
+        return [{ stroke: c0, width: lw, d: q.join(""), cap: "butt" }];
       }
       case "square": return [fillP([place([[-0.5, -0.5], [0.5, -0.5], [0.5, 0.5], [-0.5, 0.5]])])];
       case "diamond": return [fillP([place([[0, -0.5], [0.5, 0], [0, 0.5], [-0.5, 0]])])];
@@ -882,7 +954,7 @@ function compile(def, lib, x, y, w, h) {
       case "anchor": return anchor(ch.text, place, c0);
       case "vine": return vine(ch.text, place, c0, ch.colors[1] || "#8e1f8e", ch.colors[2] || "#7a2a1a", ch.colors[3]);
       case "spray": return spray(ch.text, place, c0, ch.colors[1] || "#f2c230", ch.colors[2]);
-      case "castle": return castle(ch.text, place, c0, ch.colors[1] || "#1a1a1a", ch.colors[2]);
+      case "castle": return castle(ch.text, place, c0, ch.colors[1] || "#1a1a1a", ch.colors[2], ch.colors[3]);
       case "eagle": return eagle(ch.text, place, c0, ch.colors[1] || "#f2c230", ch.colors[2], ch.colors[3] || "#3a7d2c", ch.colors[4] || ch.colors[1] || "#f2c230", ch.colors[5] || "#c8102e");
       case "lion": { const red = (c) => { const h = /^#([0-9a-f]{3}|[0-9a-f]{6})$/i.exec(c || ""); if (!h) return false; const x = h[1].length === 3 ? [...h[1]].map((k) => parseInt(k + k, 16)) : [0, 2, 4].map((i) => parseInt(h[1].slice(i, i + 2), 16)); return x[0] > 140 && x[0] > 1.8 * x[1] && x[0] > 1.8 * x[2]; };
         const cs = ch.colors.length ? ch.colors : given.colors;      // (a lion of a motif given none: the motif's colours, all of them -- its claws, tongue, crown, lines)
@@ -941,6 +1013,8 @@ const ORN = (() => {                                                // (each orn
     crosses: [[-.12, 0], [.12, 0], [.07, -.36], [.32, -.26], [.32, -.74], [.07, -.62], [.16, -1], [-.16, -1], [-.07, -.62], [-.32, -.74], [-.32, -.26], [-.07, -.36]],
     leaves: [[-.1, 0], [.1, 0], [.08, -.3], [.4, -.24], [.5, -.42], [.36, -.6], [.2, -.56], [.26, -.82], [0, -1], [-.26, -.82], [-.2, -.56], [-.36, -.6], [-.5, -.42], [-.4, -.24], [-.08, -.3]],
     points: [[-.26, 0], [.26, 0], [0, -.82]],
+    acanthus: (() => { const h = [[.2, 0], [.24, -.16], [.5, -.3], [.3, -.34], [.44, -.6], [.2, -.5], [.24, -.8], [.08, -.62], [0, -1]];   // (a spiky leaf: three pointed lobes a side, a tall tip)
+      return [...h, ...h.slice(0, -1).reverse().map(([x, y]) => [-x, y])]; })(),
     pearls: [[-.05, 0], [.05, 0], [.03, -.7], [-.03, -.7]],
     arcs: [[-.32, 0], [.32, 0], ...Array.from({ length: 13 }, (_, i) => [.32 * Math.cos(Math.PI * i / 12), -.64 - .34 * Math.sin(Math.PI * i / 12)])],   // (a round-topped plate)
     gables: [[-.36, 0], [.36, 0], [.36, -.42], [0, -1], [-.36, -.42]],                                                            // (a gabled plate)
@@ -1201,6 +1275,7 @@ const CROWN_WORDS = [
   ["ermine", "fleurs ermine", "the ermine lining below the band (the third colour)"],
   ["beads", "fleurs beads", "pearls along the band's edges"],
   ["panels", "fleurs jewels panels", "enamels on the band between the jewels"],
+  ["acanthus", "acanthus n 9 line", "spiky acanthus leaves standing on the band (San Marino's)"],
   ["splay K", "leaves n 5 orn 2 splay 0.6", "each ornament leaning out, K times its bearing: a fanned crown (Mari El's)"],
   ["gems", "leaves orn 2.2 ornw 1.5 gems", "a coloured stone set in each ornament, red and green by turns (Ivanovo's)"],
   ["stones", "arcs stones", "a gem on a stalk over each ornament"],
@@ -1208,6 +1283,9 @@ const CROWN_WORDS = [
   ["pendants", "fleurs arches 3 orb pendants", "chains hanging at the sides"],
   ["bent", "arches 3 cap orb bent", "the cross on top leaning (Hungary's); bent N: N degrees, + to the right"],
   ["budded", "arches 3 cap orb budded", "the cross's arms ending in knobs"],
+  ["studded", "arches 5 acanthus n 9 studded line", "pearls along the arches, none standing on the band (pearls does both)"],
+  ["pearl", "arches 5 studded orb pearl line", "the orb a pearl (white), on a heart of the metal"],
+  ["cabochons", "acanthus n 9 cabochons line", "the band's stones square-cut, of the metal, with rosettes of four pearls between"],
   ["mitre", "mitre arches 1 jewels fleurs", "the cap in two halves, an arch between (Austria's, Russia's)"],
   ["tiara", "tiara", "the papal tiara: a hive, three crowns round it, orb and cross, lappets"],
   ["hat", "hat", "the princely hat (Liechtenstein's): a lobed ermine brim, loops, an arch of pearls"],
@@ -1232,6 +1310,7 @@ function crown(pose, place, metal, capc, lining, lineCol, archCol) {
   if (P.royal) { P.arches ??= 3; P.cap ??= true; P.orb ??= true; P.jewels ??= true; P.ermine ??= true; P.pearls ??= true; }
   let kinds = toks.filter((t) => ORN[t]); if (!kinds.length && P.royal) kinds = ["crosses", "fleurs"];
   if (P.plain) { P.cap = P.jewels = P.ermine = false; }
+  if (P.studded) P.pearls = true;                                    // (studded: pearls along the arches, no pearl ornaments on the band)
   const o = [], ink = "#161111", dark = darker(metal, 0.45);          // (parts gathered, then the whole fitted to size high)
   const lc = lineCol || ink;                                        // (line: the edges in the fourth colour, else black)
   const fill = (pts, col) => { o.push({ pts, col, w: 0 }); if (P.line) o.push({ pts, col: lc, w: 0.014, ring: true }); };
@@ -1246,7 +1325,8 @@ function crown(pose, place, metal, capc, lining, lineCol, archCol) {
     return [R * 0.97 * Math.cos(f) * Math.sin(th) * (1 + ((P.wide ?? 1) - 1) * Math.sin(2 * f)), rimY + e * Math.cos(th) * Math.cos(f) - h]; });
   const bearings = A >= 5 ? [-90, -45, 0, 45, 90] : A >= 3 ? [-90, 0, 90] : A >= 2 ? [-90, 90] : A ? [0] : [];
   function orbCross(oy, r) {                                        // (the orb at oy, r round, and its cross; banded: a band round it and up over it)
-    ball(0, oy, r, P.globe ? capc : metal);                         // (globe: the orb in the cap's colour, banded in the metal)
+    if (P.pearl) fill([[0, oy + r * 2.1], [r * 0.9, oy + r * 1.1], [r * 1.05, oy + r * 0.55], [r * 0.5, oy + r * 0.7], [0, oy + r * 0.9], [-r * 0.5, oy + r * 0.7], [-r * 1.05, oy + r * 0.55], [-r * 0.9, oy + r * 1.1]], metal);   // (pearl: a heart under it)
+    ball(0, oy, r, P.pearl ? "#f4f1ea" : P.globe ? capc : metal);   // (globe: the orb in the cap's colour, banded in the metal)
     if (P.banded || P.globe) { pen([[-r * 0.96, oy], [r * 0.96, oy]], r * 0.16, metal); pen([[0, oy], [0, oy - r * 0.96]], r * 0.16, metal); }
     const k = r / 0.065, cy = oy - r;
     const bt = P.bent === true ? -0.45 : (P.bent || 0) * Math.PI / 180, cb = Math.cos(bt), sb = Math.sin(bt);   // (bent: the cross leaning left, Hungary's; bent N: N degrees, + to the right)
@@ -1340,6 +1420,11 @@ function crown(pose, place, metal, capc, lining, lineCol, archCol) {
     const r = 0.0105 * Math.max(0.5, Math.sqrt(Math.abs(Math.cos(-Math.PI / 2 + Math.PI * i / 32)))); o.push({ pts: arc(x, y + y0, r, r, 0, 2 * Math.PI, 12), col: P.plain ? metal : "#f4f1ea", w: 0 }); }   // (beads: pearls along the band's edges)
   if (P.jewels) ths.forEach((th, i) => { const [x, y] = top(th), c = P.gilt ? metal : ["#2040a0", "#1a7a4a", "#c8102e"][Math.abs(Math.round(i - (n - 1) / 2)) % 3], w = 0.038 * Math.max(0.4, Math.cos(th));
     fill(arc(x, y + bandH / 2, w, 0.03, 0, 2 * Math.PI, 16), c); });
+  if (P.cabochons) ths.forEach((th, i) => { const [x, y] = top(th), c = Math.max(0.4, Math.cos(th)), yc = y + bandH / 2;   // (cabochons: square-cut stones of the metal, a facet inside, by turns with rosettes of four pearls)
+    if (Math.abs(Math.round(i - (n - 1) / 2)) % 2 === 0) { const w = 0.05 * c, h = bandH * 0.24;
+      fill([[x - w, yc - h], [x + w, yc - h], [x + w, yc + h], [x - w, yc + h]], metal);
+      fill([[x - w * 0.55, yc - h * 0.45], [x + w * 0.55, yc - h * 0.45], [x + w * 0.55, yc + h * 0.45], [x - w * 0.55, yc + h * 0.45]], metal); }
+    else { const r = 0.012 * c, d = 0.02; ball(x, yc, r, metal); for (const [u, v] of [[-1, 0], [1, 0], [0, -1], [0, 1]]) ball(x + u * d * c * 1.3, yc + v * d, r, metal); } });
   if (P.ermine) { const lo = edge(bandH).map(([x, y]) => [x * 0.96, y]); fill([...lo, ...lo.slice().reverse().map(([x, y]) => [x, y + 0.12])], lining);
     for (const th of ths) { const [x, y] = top(th), yy = y + bandH + 0.06;
       fill([[x, yy - 0.02], [x + 0.014, yy + 0.03], [x - 0.014, yy + 0.03]], ink); for (const dx of [-0.016, 0, 0.016]) ball(x + dx, yy - 0.03 + Math.abs(dx) * 0.6, 0.006, ink); } }
@@ -1821,28 +1906,42 @@ function ship(pose, place, hullc, trim, sailc, ink, flagc) {
 // the wall's foot spread out), shut: the gate shut, its doors drawn; gatew, gateh: its width, height. turret: a smaller tower on the middle one (turrets:
 // on each), dome: the middle one domed (cross: a cross on it). gate: an arched gate in the wall's middle (gates: one
 // in each tower), windows: an arched window in each tower (slits: narrow ones), bricks: masonry drawn in, line: every
-// part edged. Colours: the stone, the openings, the lines.
-function castle(pose, place, stone, ink, lineCol) {
+// part edged. corner: each tower seen on its corner -- its left face shaded (the fourth colour), a line down the corner,
+// its slit on the right face; foot K: each tower's foot flaring out, K of its width a side (San Marino's); top K: the
+// crenellated top K times as big; corbel: its overhang sloped out from the wall.
+// Colours: the stone, the openings, the lines, the shade.
+function castle(pose, place, stone, ink, lineCol, shadeCol) {
   const P = poseWords(pose), o = [], lc = lineCol || darker(stone, 0.55), lw = P.line ? 0.006 * (P.line === true ? 1 : P.line) : 0;
-  const fill = (pts, col) => { o.push({ pts, col, w: 0 }); if (lw && col === stone) o.push({ pts, col: lc, w: lw, ring: true }); };
+  const shade = shadeCol || darker(stone, 0.8), clipX = (pts, xm) => {   // (a shape's part left of xm: its shaded face)
+    const out = []; for (let i = 0; i < pts.length; i++) { const a = pts[i], b = pts[(i + 1) % pts.length], ia = a[0] <= xm, ib = b[0] <= xm;
+      if (ia) out.push(a); if (ia !== ib) { const t = (xm - a[0]) / (b[0] - a[0]); out.push([xm, a[1] + (b[1] - a[1]) * t]); } } return out; };
+  let xsC = [];
+  const fill = (pts, col) => { o.push({ pts, col, w: 0 });
+    if (P.corner && col === stone && xsC.length) { const cx = pts.reduce((s, p) => s + p[0], 0) / pts.length, xm = xsC.reduce((b, x) => Math.abs(x - cx) < Math.abs(b - cx) ? x : b);
+      const L = clipX(pts, xm); if (L.length > 2) o.push({ pts: L, col: shade, w: 0 }); }
+    if (lw && col === stone) o.push({ pts, col: lc, w: lw, ring: true }); };
   const rect = (x0, y0, x1, y1, col) => fill([[x0, y0], [x1, y0], [x1, y1], [x0, y1]], col);
   const archD = (cx, y, w, h) => [[cx - w / 2, y], ...arc(cx, y - h + w / 2, w / 2, w / 2, Math.PI, 2 * Math.PI, 10), [cx + w / 2, y]];
   const n = Math.max(1, Math.round(P.n ?? 3)), mid = (n - 1) / 2, tw = P.wide ?? Math.min(0.26, 0.8 / n), T = P.tall ?? 0.62;
   const sp = P.span ?? 1, xs = Array.from({ length: n }, (_, i) => n === 1 ? 0 : (-0.5 + tw / 2 + (1 - tw) * i / (n - 1)) * sp);
   const hs = xs.map((_, i) => { const k = mid ? 1 - Math.abs(i - mid) / mid : 1; return T + (P.step ?? 0) * k * mid + (i === Math.round(mid) && n % 2 ? (P.high ?? 0) : 0); });
   const crown = (x0, x1, y, m, col) => {                            // (a crenellated top: merlons on a corbelled band)
-    const cap = P.flat ? 0 : (x1 - x0) * 0.08, a = x0 - cap, b = x1 + cap, ch = 0.05, mw = (b - a) / (2 * m - 1);
+    const K = P.top ?? 1, cap = P.flat ? 0 : (x1 - x0) * 0.08 * K, a = x0 - cap, b = x1 + cap, ch = 0.05 * K, mh = 0.055 * K, mw = (b - a) / (2 * m - 1);   // (top K: the band and merlons K times as big)
+    if (cap && P.corbel) fill([[x0, y + ch * 0.9], [x1, y + ch * 0.9], [b, y], [a, y]], col);   // (corbel: the band's overhang sloped out from the wall)
     rect(a, y, b, y - ch, col);
-    for (let j = 0; j < m; j++) rect(a + 2 * j * mw, y - ch + 0.002, a + (2 * j + 1) * mw, y - ch - 0.055, col);
-    return y - ch - 0.055; };
+    for (let j = 0; j < m; j++) rect(a + 2 * j * mw, y - ch + 0.002, a + (2 * j + 1) * mw, y - ch - mh, col);
+    return y - ch - mh; };
   const wh = P.wall ?? 0.4, wm = Math.round(P.merlons ?? 3);
   const up = P.raised ? -wh : 0;                                    // (raised: the towers stand on the wall, behind its top)
   if (wh > 0 && n > 1 && !P.raised) for (let i = 0; i < n - 1; i++) { const a = xs[i] + tw / 2, b = xs[i + 1] - tw / 2; if (b <= a) continue;
     rect(a, 0, b, -wh, stone); crown(a + 0.01, b - 0.01, -wh, Math.max(1, Math.round(wm * (b - a) / tw)), stone); }
   if (wh > 0 && n === 1 && !P.raised) { rect(-0.5, 0, 0.5, -wh, stone); }
-  const tops = [], holes = [];
+  const tops = [], holes = []; if (P.corner) xsC = xs;
   for (let i = 0; i < n; i++) { const isMid = i === Math.round(mid) && n % 2, w = isMid ? tw * (P.keep ?? 1) : tw, x0 = xs[i] - w / 2, x1 = xs[i] + w / 2, h = hs[i];
-    rect(x0, up + 0.02, x1, up - h, stone); let top = up - h;
+    if (P.foot) { const f = w * P.foot, side = (sx, xe) => quad([xe, up - h * 0.32], [xe, up - h * 0.06], [xe + sx * f, up + 0.02], 8);
+      fill([[x0, up - h], ...side(-1, x0), ...side(1, x1).reverse(), [x1, up - h]], stone); }
+    else rect(x0, up + 0.02, x1, up - h, stone);
+    let top = up - h;
     if (P.dome && isMid) { fill(arc(xs[i], up - h, tw / 2 + 0.01, tw * 0.55, Math.PI, 2 * Math.PI, 16), stone); top = up - h - tw * 0.55;
       if (P.cross) { rect(xs[i] - 0.008, top, xs[i] + 0.008, top - 0.09, stone); rect(xs[i] - 0.03, top - 0.05, xs[i] + 0.03, top - 0.066, stone); } }
     else top = crown(x0, x1, up - h, Math.round(P.m ?? 3), stone);
@@ -1851,7 +1950,7 @@ function castle(pose, place, stone, ink, lineCol) {
       if (P.windows || P.slits) holes.push(archD(xs[i], top - th * 0.25, tw * 0.16, th * 0.5)); }
     tops.push(top);
     if (P.windows) holes.push(archD(xs[i], up - h * 0.45, w * 0.34, h * 0.28));
-    if (P.slits) holes.push(archD(xs[i], up - h * 0.45, tw * 0.14, h * 0.3));
+    if (P.slits) holes.push(archD(xs[i] + (P.corner ? w / 4 : 0), up - h * (P.corner ? 0.3 : 0.45), tw * 0.14, h * 0.3));
     if (P.gates) holes.push(archD(xs[i], 0, w * 0.5, Math.min(h * 0.35, 0.2))); }
   if (P.raised) {                                                   // (the wall in front, its foot flared out: flare n)
     const f = (P.flare ?? 0) * 0.12, side = (sx) => quad([sx * 0.5, -wh], [sx * 0.5, -wh * 0.2], [sx * (0.5 + f), 0], 8);
@@ -1866,6 +1965,7 @@ function castle(pose, place, stone, ink, lineCol) {
       for (let r = 0; r < rows; r++) for (let k = (r % 2 ? 0.25 : 0.5); k < 1; k += 0.5) o.push({ pts: [[x0 + (x1 - x0) * k, -r * dy], [x0 + (x1 - x0) * k, -(r + 1) * dy]], col: lc, w: bw }); }
     if (wh > 0 && n > 1) for (let i = 0; i < n - 1; i++) { const a = xs[i] + tw / 2, b = xs[i + 1] - tw / 2, rr = Math.max(2, Math.round(rows * wh / T)), dy = wh / rr;
       for (let r = 1; r < rr; r++) o.push({ pts: [[a, -r * dy], [b, -r * dy]], col: lc, w: bw }); } }
+  if (P.corner) for (let i = 0; i < n; i++) o.push({ pts: [[xs[i], up + 0.02], [xs[i], tops[i] + 0.055]], col: lc, w: lw || 0.006 });   // (the corner's line)
   for (const h of holes) o.push({ pts: h, col: ink, w: 0 });
   return fitArt(o, place);
 }
@@ -3458,7 +3558,8 @@ function toSvg(ops, W, H, opts = {}) {
   const defs = [], body = [];
   const walk = (list) => list.map((o) => {
     if (o.clip) { const id = `fc${++clipN}`; defs.push(`<clipPath id="${id}"><path d="${o.clip}"/></clipPath>`); return `<g clip-path="url(#${id})">${walk(o.ops)}</g>`; }
-    if (o.turn) return `<g transform="translate(${f2(o.cx)} ${f2(o.cy)}) rotate(${f2(o.rot)}) scale(${o.sx} ${o.sy}) translate(${f2(-o.cx)} ${f2(-o.cy)})">${walk(o.ops)}</g>`;
+    if (o.matrix) return `<g transform="matrix(${o.matrix.map((v) => Math.round(v * 1e5) / 1e5).join(" ")})">${walk(o.ops)}</g>`;
+    if (o.turn) return `<g transform="translate(${f2(o.cx)} ${f2(o.cy)}) rotate(${f2(o.rot)}) scale(${o.sx} ${o.sy})${o.skew ? ` skewY(${f2(o.skew)})` : ""} translate(${f2(-o.cx)} ${f2(-o.cy)})">${walk(o.ops)}</g>`;
     if (o.fill) return `<path d="${o.d}" fill="${o.fill}"${o.eo ? ' fill-rule="evenodd"' : ""}/>`;
     return `<path d="${o.d}" fill="none" stroke="${o.stroke}" stroke-width="${f2(o.width)}"${o.join ? ` stroke-linejoin="${o.join}"` : ""}${o.cap ? ` stroke-linecap="${o.cap}"` : ""}/>`;
   }).join("");
@@ -3470,7 +3571,8 @@ function toSvg(ops, W, H, opts = {}) {
 function toCanvas(ctx, ops) {
   for (const o of ops) {
     if (o.clip) { ctx.save(); ctx.clip(new Path2D(o.clip)); toCanvas(ctx, o.ops); ctx.restore(); }
-    else if (o.turn) { ctx.save(); ctx.translate(o.cx, o.cy); ctx.rotate(o.rot * Math.PI / 180); ctx.scale(o.sx, o.sy); ctx.translate(-o.cx, -o.cy); toCanvas(ctx, o.ops); ctx.restore(); }
+    else if (o.matrix) { ctx.save(); ctx.transform(...o.matrix); toCanvas(ctx, o.ops); ctx.restore(); }
+    else if (o.turn) { ctx.save(); ctx.translate(o.cx, o.cy); ctx.rotate(o.rot * Math.PI / 180); ctx.scale(o.sx, o.sy); if (o.skew) ctx.transform(1, Math.tan(o.skew * Math.PI / 180), 0, 1, 0, 0); ctx.translate(-o.cx, -o.cy); toCanvas(ctx, o.ops); ctx.restore(); }
     else if (o.fill) { ctx.fillStyle = o.fill; ctx.fill(new Path2D(o.d), o.eo ? "evenodd" : "nonzero"); }
     else { ctx.strokeStyle = o.stroke; ctx.lineWidth = o.width; ctx.lineJoin = o.join || "miter"; ctx.lineCap = o.cap || "butt"; ctx.stroke(new Path2D(o.d)); }
   }
@@ -3492,7 +3594,7 @@ function library(text = "") {
   lines.forEach((l, i) => {
     const s = l.replace(/^\s*#.*$|\s#(\s.*)?$/, "").trimEnd();      // (# and a space: a comment; #ff0000 a colour)
     if (!s.trim()) return;
-    if (/^\s/.test(s) && rows.length) rows[rows.length - 1].text += " " + s.trim();
+    if (/^\s/.test(s) && rows.length) rows[rows.length - 1].text += "\n    " + s.trim();   // (its lines kept: the viewer shows the definition as written)
     else rows.push({ text: s, line: i + 1 });
   });
   const colours = new Set();                                      // (the colour lines first: the definitions name them)
@@ -3501,7 +3603,7 @@ function library(text = "") {
     colours.add(c[1]); COLORS[c[1].toLowerCase()] = c[2].toLowerCase(); }
   for (const r of rows) {
     if (r.colour) continue;
-    const m = /^\s*([\w.-]+)(?:\s+([^:]*?))?\s*:\s*(.*)$/.exec(r.text);
+    const m = /^\s*([\w.-]+)(?:\s+([^:\n]*?))?\s*:\s*([\s\S]*)$/.exec(r.text);
     if (!m) { errors.push({ line: r.line, msg: "not `CODE Name: definition`" }); continue; }
     if (defs.has(m[1]) || src.has(m[1])) errors.push({ line: r.line, code: m[1], msg: "defined twice (the last counts)" });
     if (m[2]) names.set(m[1], m[2]);
@@ -3557,4 +3659,4 @@ const Flags = {
 };
 root.Flags = Flags;
 if (typeof module === "object" && module.exports) module.exports = Flags;
-})(typeof self !== "undefined" ? self : this);
+})(typeof self !== "undefined" ? self : typeof globalThis !== "undefined" ? globalThis : this);   // (globalThis: imported as a module in node -- the trainer's checks)

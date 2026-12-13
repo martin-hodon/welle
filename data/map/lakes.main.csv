@@ -1,0 +1,4 @@
+# data/map/lakes.main.csv -- the lakes and reservoirs (tools/map/lite.py, from local/map/full/world.topo.json): a row a lake, the largest first;
+# area_km2 in two digits, k / M; countries: the one its label point is in; shapes: its row in generated/map/world.txt ("lakes 12")
+# main: the rows moved here by hand from the .more.csv beside it -- the most important; the page reads this file first
+name,kind,area_km2,countries,lon,lat,name_local,wikidata,shapes

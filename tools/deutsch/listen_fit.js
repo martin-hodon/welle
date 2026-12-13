@@ -1,4 +1,4 @@
-// THE LISTENING PROFILES (data/listen/profiles.json): each speech-sound class of engine/listen.js measured on a labelled corpus
+// THE LISTENING PROFILES (generated/listen/profiles.json): each speech-sound class of engine/listen.js measured on a labelled corpus
 // of real voices -- the Berlin emotional speech database (emodb.bilderbar.info, free: 10 speakers, 535 sentences, phone
 // labels in lablaut/ with START times). Every recording is heard twice: as it is, and through a random cheap microphone (a
 // bass cut 80-400 Hz, a tilt, noise 20-40 dB under the peak). A class is a mixture of up to three full-covariance
@@ -7,12 +7,12 @@
 //
 //   gjs -m tools/deutsch/listen_fit.js CORPUS                  (CORPUS: the unpacked database, with wav/ and lablaut/)
 //   gjs -m tools/deutsch/listen_fit.js CORPUS 03,16 OUT.json   (speakers 03 and 16 left out, the frame accuracy on them printed;
-//                                                       OUT.json for tools/deutsch/listen_eval.js -- data/listen/profiles.json untouched)
+//                                                       OUT.json for tools/deutsch/listen_eval.js -- generated/listen/profiles.json untouched)
 import Gio from "gi://Gio";
 import GLib from "gi://GLib";
 const TOP = GLib.path_get_dirname(GLib.path_get_dirname(GLib.path_get_dirname(import.meta.url.replace(/^file:\/\//, ""))));
 const L = await import("../../js/deutsch/engine/listen.js");
-const [corpus, leave = "", out = `${TOP}/data/listen/profiles.json`] = ARGV;
+const [corpus, leave = "", out = `${TOP}/generated/listen/profiles.json`] = ARGV;
 if (!corpus) { print("usage: gjs -m tools/listen_fit.js CORPUS [SPEAKERS-LEFT-OUT OUT.json]"); throw new Error("no corpus"); }
 const left = leave ? leave.split(",") : [];
 

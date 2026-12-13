@@ -49,7 +49,7 @@ export class Painter {
     clearTimeout(this.timer); this.timer = setTimeout(() => this.lost(`frame ${frame.id} not painted in ${WATCH / 1000} s`), WATCH);
     Object.assign(frame, partition(frame.ops, this.n));
     frame.waiting = frame.chunks.length;
-    frame.chunks.forEach((c, k) => this.workers[k % this.n].postMessage({ t: "paint", frame: frame.id, chunk: k, proj: frame.proj, W: frame.W, H: frame.H, dpr: frame.dpr,
+    frame.chunks.forEach((c, k) => this.workers[k % this.n].postMessage({ t: "paint", frame: frame.id, chunk: k, proj: frame.proj, W: frame.W, H: frame.H, dpr: frame.dpr, tex: frame.tex, curved: !!frame.curved,
       ops: c.ops.map((o) => ({ pid: o.pid, lid: o.lid, [o.lid ? "arcs" : "rows"]: o.items, fill: o.fill, color: o.color, width: o.width, alpha: o.alpha, dash: o.dash })) }));
     if (!frame.waiting) this.finish(frame);
   }

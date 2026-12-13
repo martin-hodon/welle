@@ -1,6 +1,7 @@
 // worker.js -- a painter (paint.js starts a few): its own copy of the geometry core (mapgeo.wasm) and of the lines the
 // main thread has, painting the chunk of a frame's operations it is given onto an OffscreenCanvas, the bitmap sent back.
-let W, scratch = { ptr: 0, bytes: 0 }, canvas, ctx, ready, projKey = "";
+importScripts("textures.js", "curves.js");                       // (the land's textures: MapTextures; the curved lines: MapCurves -- the page's own)
+let W, scratch = { ptr: 0, bytes: 0 }, canvas, ctx, ready, projKey = "", texAt = null;
 const lines = new Map(), rows = new Map();                          // (the main thread's ids -> the module's)
 const taken = (ptr, bytes) => { if (!ptr && bytes) throw new Error(`out of memory: ${bytes} bytes`); return ptr; };   // (the allocator gives 0 when the memory cannot grow -- a phone)
 const give = (arr) => { const bytes = arr.byteLength, ptr = taken(W.alloc(bytes), bytes); new Uint8Array(W.memory.buffer, ptr, bytes).set(new Uint8Array(arr.buffer, arr.byteOffset, bytes)); return [ptr, bytes]; };
@@ -13,6 +14,7 @@ const scratchFor = (arr) => {
 // made once for each pair (the same in worker.js)
 const stripes = new Map();
 function fillOf(c, color) {
+  if (color.startsWith("tex:")) return self.MapTextures.fill(c, color, texAt);   // (a land kind's texture: textures.js)
   if (!color.startsWith("stripes:")) return color;
   let p = stripes.get(color);
   if (!p) {
@@ -24,16 +26,15 @@ function fillOf(c, color) {
   }
   return p;
 }
-function replay(n) {
-  const o = new Float32Array(W.memory.buffer, W.out_ptr(), n);
-  for (let k = 0; k < n; k += 3) { const c = o[k]; if (c === 1) ctx.lineTo(o[k + 1], o[k + 2]); else if (c === 0) ctx.moveTo(o[k + 1], o[k + 2]); else ctx.closePath(); }
-}
+let curved = false;
+function replay(n) { self.MapCurves.replay(new Float32Array(W.memory.buffer, W.out_ptr(), n), n, ctx, curved); }
 function paint(m) {
   const t0 = performance.now();
   const cw = Math.round(m.W * m.dpr), ch = Math.round(m.H * m.dpr);
   if (canvas.width !== cw || canvas.height !== ch) { canvas.width = cw; canvas.height = ch; }
   ctx.setTransform(m.dpr, 0, 0, m.dpr, 0, 0); ctx.clearRect(0, 0, m.W, m.H); ctx.lineJoin = "miter";
   const key = m.proj.join(","); if (key !== projKey) { W.proj_set(...m.proj); projKey = key; }
+  texAt = m.tex; curved = !!m.curved; W.set_marks?.(curved ? 1 : 0);
   for (const op of m.ops) {
     ctx.beginPath();
     if (op.arcs) replay(W.trace_arcs(lines.get(op.lid), scratchFor(op.arcs), op.arcs.length));

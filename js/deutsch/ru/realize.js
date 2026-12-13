@@ -1,4 +1,4 @@
-// RUSSIAN SAYS A CLAUSE PLAN (data/world/CLAUSES.md): the words, closed words and frames of engine/lexicon.js (data/dictionaries/ru/dict.tsv,
+// RUSSIAN SAYS A CLAUSE PLAN (data/world/CLAUSES.md): the words, closed words and frames of engine/lexicon.js (generated/dictionaries/ru/dict.tsv,
 // data/rules/ru/{neutral,roles,frames,prefer}.txt), the forms of ru/morph.js (data/rules/ru/irregular.txt). The grammar here, in
 // order: the noun phrase (the CASE a role or preposition asks for, gender and number agreement of adjectives and
 // possessives, animacy, the numbers' genitives), the verb (ASPECT: the imperfective for the present, states and habits,

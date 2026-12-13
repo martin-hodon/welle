@@ -2,7 +2,7 @@
 // (split out of index.html's one script, 2026-11-09: split.js in the session's scratchpad; the names are the script's own)
 import { S } from "./state.js";
 import { bioLayer } from "./style.js";
-import { ctx, css, on, dark } from "./state.js";
+import { ctx, css, on, dark, R_KM } from "./state.js";
 import { shape, Map0, B0 } from "./geom.js";
 import { histOn } from "./history.js";
 
@@ -89,24 +89,48 @@ export function areaLabels(boxes, land = true) {
   }
 }
 // the cities' dots: the bigger, the larger
-// (a country's CAPITAL in a colour of its own -- blue, ringed, a little bigger -- drawn after the others, on top; with
-//  `states` (the political map) a state's capital too, teal and more thinly ringed, between the two)
-export function cityDots(ids, states = false) {
-  const dk = dark(), city = dk ? "#e8c46a" : "#b03a2e", cap = dk ? "#8ab4ff" : "#1d4fb8", scap = dk ? "#5fd3b5" : "#0f8a6c", ring = dk ? "#11131a" : "#ffffff", caps = [], scaps = [];
-  ctx.fillStyle = city;
+// (a city yellow; a country's CAPITAL red, drawn after the others, on top; with `states` (the political map) a state's
+//  capital orange, between the two: CITY_INK)
+// A CITY'S CIRCLE (2026-12-11, the user's: "based on population, 1 million roughly 5 km, 10 million 15 km" -- the radius,
+// as dense cities are): its area by its people, the radius 5 km times the square root of its millions (10 million: 15.8 km), on the ground
+// -- so it grows as the map zooms in -- and never under the dot it was (1 px and 0.75 more a square root of a million:
+// Tokyo's 6 px at the world's zoom). One solid circle (2026-12-11, the user: "keep the outer circle only, drawn as the
+// inner, full solid colour"), under the lines and icons (view.js); `r` the dot's size up to SOLID px -- where its name
+// goes beside --, `disc` the circle drawn.
+const KM_PER_MILLION = 5, SOLID = 9;
+export function cityRadius(pop, sym = 1) {                       // (px: { r, ground, disc })
+  const m = Math.sqrt(pop / 1e6), ground = KM_PER_MILLION * m / (R_KM / S.proj.scale()), dot = Math.max(sym + m * 0.75, ground);
+  return { r: Math.min(SOLID, dot), ground, disc: dot };
+}
+// THE CITIES' COLOURS (2026-12-11, the user, after a try with a capital's thick border: "the same colour inside -- yellow
+// for a normal city, orange for a state capital and red for a country capital"): each filled in its colour, a thin
+// darker edge round it: [light, dark]. (2026-12-12, the user: "make orange and red more distinctive": the orange a light,
+// clear one, the red deep crimson -- apart in lightness as well as in hue)
+export const CITY_INK = { city: ["#f6c945", "#e8c46a"], state: ["#ff8f1f", "#ffa23a"], country: ["#b3122e", "#e8263f"],
+  cityEdge: ["#8a5a0b", "#6e4c10"], stateEdge: ["#a34f00", "#8a4a10"], countryEdge: ["#4f0612", "#4a0812"] };
+const ink = (k) => CITY_INK[k][dark() ? 1 : 0];
+const CLIP_FROM = 3;                                             // (a circle this many px or more: clipped to its land)
+export function cityDots(ids, states = false, land = null) {
+  const groups = new Map();                                        // (a state's or country's circles, clipped to it -- `land`, view.js cityLand; a small dot as it is)
   for (const i of ids) {
     const f = S.src.cities.features[i];
     if (!visible(f.geometry.coordinates)) continue;
-    const [x, y] = S.proj(f.geometry.coordinates), r = 1 + Math.sqrt(f.properties.population / 1e6) * 0.75;   // (Tokyo's 6 px, a city of 1 million 1.75)
-    if (f.properties.capital === "country") { caps.push([x, y, r + 0.8]); continue; }
-    if (states && f.properties.capital === "state") { scaps.push([x, y, r + 0.5]); continue; }
-    ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill();
+    const [x, y] = S.proj(f.geometry.coordinates), r = cityRadius(f.properties.population).disc;
+    const kind = f.properties.capital === "country" ? 2 : states && f.properties.capital === "state" ? 1 : 0;
+    const unit = land && r >= CLIP_FROM ? land.of(f.properties) : null;
+    let g = groups.get(unit); if (!g) groups.set(unit, g = [[], [], []]);
+    g[kind].push([x, y, r]);
   }
-  ctx.strokeStyle = ring;
-  ctx.fillStyle = scap; ctx.lineWidth = 0.9;
-  for (const [x, y, r] of scaps) { ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); ctx.stroke(); }
-  ctx.fillStyle = cap; ctx.lineWidth = 1.2;
-  for (const [x, y, r] of caps) { ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); ctx.stroke(); }
+  for (const [unit, g] of [...groups].sort((a, b) => !a[0] - !b[0])) {   // (the clipped first, the small dots over them)
+    if (unit) { ctx.save(); land.clip(unit); }
+    ctx.lineWidth = 1;
+    for (const [k, c] of [[0, "city"], [1, "state"], [2, "country"]]) {   // (the capitals after the others, on top)
+      const list = g[k].sort((a, b) => b[2] - a[2]);                  // (the larger first: a town's circle on a big city's)
+      ctx.fillStyle = ink(c); ctx.strokeStyle = ink(c + "Edge");
+      for (const [x, y, r] of list) { ctx.beginPath(); ctx.arc(x, y, r + 0.5, 0, 7); ctx.fill(); ctx.stroke(); }   // (the edge just outside the fill)
+    }
+    if (unit) { land.lakes(); ctx.restore(); }
+  }
 }
 // CONURBATIONS (data/map/cities.csv "{Ruhr} ...", data.js citiesOf): a super-city shown as one -- from the zoom its people
 // would show a city from, until the first of its members shows on its own (then they do, and it is gone); a city's dot,
@@ -115,16 +139,18 @@ export function setsShown() {
   const sets = S.src.cities?.sets || [];
   for (const s of sets) if (s.from == null) {
     const t = TIERS.cities; s.from = t.tiers.find(([min]) => s.population >= min)?.[1] ?? Infinity;
-    s.to = Math.min(...s.members.map((i) => shownFrom("cities", i)));
   }
-  return sets.filter((s) => S.zoom >= s.from && S.zoom < s.to && visible(s.at));
+  // (until the first member shows -- in focus, of its members in main: none, the set not shown at all)
+  return sets.filter((s) => S.zoom >= s.from && setOn(s) && S.zoom < Math.min(...s.members.map((i) => shownFrom("cities", i))) && visible(s.at));
 }
+// (FOCUS: a conurbation of none of the main file's cities hidden, its area too)
+const setOn = (s) => !S.focus || S.src.cities.mainless || s.members.some((i) => S.src.cities.features[i].properties.main);
 // ...its area (data.js setArea), from the zoom it shows from on, also once its cities show: a light wash in the city's
 // colour, its edge dashed
 export function setAreas() {
-  const dk = dark(), city = dk ? "#e8c46a" : "#b03a2e";
+  const dk = dark(), city = ink("cityEdge");
   for (const s of S.src.cities?.sets || []) {
-    if (s.from == null || S.zoom < s.from || !s.area || !visible(s.at)) continue;
+    if (s.from == null || S.zoom < s.from || !s.area || !setOn(s) || !visible(s.at)) continue;
     ctx.beginPath(); S.path(s.area);
     ctx.globalAlpha = dk ? 0.22 : 0.16; ctx.fillStyle = city; ctx.fill();
     ctx.globalAlpha = 0.9; ctx.strokeStyle = city; ctx.lineWidth = 1.8; ctx.setLineDash([6, 3]); ctx.stroke();
@@ -132,20 +158,20 @@ export function setAreas() {
   }
 }
 export function setDots(sets) {
-  const dk = dark(), city = dk ? "#e8c46a" : "#b03a2e", ring = dk ? "#11131a" : "#ffffff";
-  for (const s of sets) {
-    const [x, y] = S.proj(s.at), r = 1.5 + Math.sqrt(s.population / 1e6) * 0.75;
-    ctx.beginPath(); ctx.arc(x, y, r + 2.2, 0, 7); ctx.strokeStyle = city; ctx.lineWidth = 1.2; ctx.stroke();
-    ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fillStyle = city; ctx.fill(); ctx.strokeStyle = ring; ctx.lineWidth = 0.8; ctx.stroke();
+  const edge = ink("cityEdge");
+  for (const s of sets) {                                          // (a city's circle, a second ring round it)
+    const [x, y] = S.proj(s.at), r = cityRadius(s.population, 1.5).disc;
+    ctx.beginPath(); ctx.arc(x, y, r + 3, 0, 7); ctx.strokeStyle = edge; ctx.lineWidth = 1.2; ctx.stroke();
+    ctx.beginPath(); ctx.arc(x, y, r + 0.5, 0, 7); ctx.fillStyle = ink("city"); ctx.fill(); ctx.lineWidth = 1; ctx.stroke();
   }
 }
 export function setLabels(boxes, sets) {
   ctx.font = "600 11px system-ui, sans-serif"; ctx.textAlign = "left"; ctx.textBaseline = "middle";
   ctx.lineWidth = 3; ctx.strokeStyle = css("--land"); ctx.fillStyle = css("--ink");
   for (const s of sets) {
-    const [x, y] = S.proj(s.at), w = ctx.measureText(s.name).width;
-    if (!place(boxes, x + 8 + w / 2, y, w, 11)) continue;
-    ctx.strokeText(s.name, x + 8, y); ctx.fillText(s.name, x + 8, y);
+    const [x, y] = S.proj(s.at), w = ctx.measureText(s.name).width, dx = cityRadius(s.population, 1.5).r + 5;
+    if (!place(boxes, x + dx + w / 2, y, w, 11)) continue;
+    ctx.strokeText(s.name, x + dx, y); ctx.fillText(s.name, x + dx, y);
   }
 }
 // ...and its name in its area while its cities show on their own (after theirs: where there is room left), in the
@@ -153,11 +179,11 @@ export function setLabels(boxes, sets) {
 export function setAreaNames(boxes) {
   const dk = dark(); ctx.font = "italic 600 11px system-ui, sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
   for (const s of S.src.cities?.sets || []) {
-    if (s.from == null || S.zoom < s.to || !visible(s.at)) continue;
+    if (s.from == null || !setOn(s) || S.zoom < Math.min(...s.members.map((i) => shownFrom("cities", i))) || !visible(s.at)) continue;
     const t = s.name.toUpperCase().split("").join("\u2009"), [x, y] = S.proj(s.at), w = ctx.measureText(t).width;
     if (!place(boxes, x, y, w, 11)) continue;
     ctx.lineWidth = 3; ctx.strokeStyle = css("--land"); ctx.strokeText(t, x, y);
-    ctx.fillStyle = dk ? "#e8c46a" : "#b03a2e"; ctx.fillText(t, x, y);
+    ctx.fillStyle = ink("cityEdge"); ctx.fillText(t, x, y);
   }
 }
 // the cities' names: of those given, where one does not overlap another
@@ -167,9 +193,9 @@ export function cityLabels(boxes, ids) {
   for (const i of ids) {                                          // (the cities are sorted biggest first)
     const f = S.src.cities.features[i], p = f.properties;
     if (!visible(f.geometry.coordinates)) continue;
-    const [x, y] = S.proj(f.geometry.coordinates), t = p.name, w = ctx.measureText(t).width;
-    if (!place(boxes, x + 5 + w / 2, y, w, 11)) continue;
-    ctx.strokeText(t, x + 5, y); ctx.fillText(t, x + 5, y);
+    const [x, y] = S.proj(f.geometry.coordinates), t = p.name, w = ctx.measureText(t).width, dx = cityRadius(p.population).r + 3.5;   // (beside its dot)
+    if (!place(boxes, x + dx + w / 2, y, w, 11)) continue;
+    ctx.strokeText(t, x + dx, y); ctx.fillText(t, x + dx, y);
   }
 }
 // the monuments', the peaks' (capes', waterfalls') and the airports' names: from LABEL_ZOOM times the zoom a point
@@ -184,7 +210,7 @@ export function pointLabels(boxes, layer, ids, ink) {
   ctx.lineWidth = 3; ctx.strokeStyle = css("--land");
   for (const i of ok) {
     const [x, y] = S.proj(F[i].geometry.coordinates), t = pointName(layer, F[i].properties), w = ctx.measureText(t).width;
-    const dx = 4 + 3 * (SIZE[F[i].properties.level] ?? 1);
+    const dx = 11;                                                   // (beside the icon: 16 px, view.js ICON)
     if (!place(boxes, x + dx + w / 2, y, w, 10)) continue;
     ctx.fillStyle = typeof ink === "function" ? ink(i) : ink;
     ctx.strokeText(t, x + dx, y); ctx.fillText(t, x + dx, y);
@@ -254,16 +280,20 @@ export const TIERS = {
   airports:  { by: (p) => -(p.level ?? 3), tiers: [[-1, 4], [-2, 7], [-Infinity, 11]] },
   mines:     { by: (p) => -(p.rank ?? 99), tiers: [[-2, 4], [-6, 7], [-20, 10], [-Infinity, 13]] },   // (a country's best known first)
   dams:      { by: (p) => -(p.rank ?? 99), tiers: [[-1, 4], [-4, 7], [-15, 10], [-Infinity, 13]] },   // (as the mines: a country's best known first)
+  caves:     { by: (p) => p.wikipedias || 0, tiers: [[40, 3], [20, 5], [10, 7], [-Infinity, 9]] },   // (the best known first: Postojna, Lascaux, Mammoth Cave)
+  bridges:   { by: (p) => Math.max(p.wikipedias || 0, (p.length || 0) / 250, (p.span || 0) / 25), tiers: [[40, 3], [20, 5], [12, 6.5], [-Infinity, 8]] },   // (the best known, the longest, the widest spans first)
+  ports:     { by: (p) => p.wikipedias || 0, tiers: [[30, 3], [15, 5], [8, 7], [-Infinity, 9]] },   // (2026-12-12: the best known first: Rotterdam, Hamburg, Shanghai, Singapore)
+  nuclear:   { by: (p) => (p.capacity || 0) * (p.status === "active" ? 1 : 0.5), tiers: [[3500, 2.5], [1500, 4], [500, 6], [-Infinity, 8]] },   // (the largest first; one shut down as half its size)
   events:    { by: (p, i) => -histOn().events.get(i), tiers: [[-15, 4], [-60, 6], [-250, 10], [-Infinity, 18]] },   // (not of the day: NaN, none)
 };
 export function shownFrom(layer, i) {
-  const t = TIERS[layer], v = t.by(S.src[layer].features[i].properties, i);
+  const t = TIERS[layer], p = S.src[layer].features[i].properties;
+  if (S.focus && !p.main && !S.src[layer].mainless) return Infinity;   // (FOCUS, the F key: only the rows of the lists' main files)
+  const v = t.by(p, i);
   for (const [min, z] of t.tiers) if (v >= min) return z;
   return Infinity;
 }
 export const shown = (layer, i) => S.zoom >= shownFrom(layer, i);
-// ...and a monument's or an airport's symbol drawn by its level: the first the largest
-export const SIZE = { 1: 1.35, 2: 1.1, 3: 0.85 };
 export const NATURAL = new Set(["national park", "protected area", "waterfall", "cave", "landform", "garden"]);
 export const natural = (p) => NATURAL.has(p.kind);
 // ...and the main lines in three tiers (tools/map/roadnet.py: a road or railway by the length of its way on through the

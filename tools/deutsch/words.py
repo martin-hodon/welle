@@ -217,7 +217,7 @@ def main(lang):
     for k in missing[:30]: print(f"no {lang} word for {k[0]} {k[1]} (concepts/{idx[k]['file']})")
     print(f"{n} {lang} lines; {len(said)} of {len(idx)} concepts said; {len(missing)} without; {bad} problems")
     if "--compile" in sys.argv and not bad:
-        open(os.path.join(root, "dict.tsv"), "w", encoding="utf-8").write("\t".join(COLS) + "\n" + "".join("\t".join(str(r.get(c, "")) for c in COLS) + "\n" for r in rows))
+        open(check.made(os.path.join(check.gen_dict_dir(lang), "dict.tsv")), "w", encoding="utf-8").write("\t".join(COLS) + "\n" + "".join("\t".join(str(r.get(c, "")) for c in COLS) + "\n" for r in rows))
         print(f"{lang}/dict.tsv written")
     sys.exit(1 if bad else 0)
 

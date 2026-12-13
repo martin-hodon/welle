@@ -138,8 +138,8 @@ export function shape(f, lv = 0) {                                         // (G
 // what the canvas gets from the projection (d3.geoPath's own, for a canvas)
 export const sink = { ring: false, first: false,
   polygonStart() { this.ring = true; }, polygonEnd() { this.ring = false; }, lineStart() { this.first = true; },
-  lineEnd() { if (this.ring) ctx.closePath(); },
-  point(x, y) { if (this.first) { ctx.moveTo(x, y); this.first = false; } else ctx.lineTo(x, y); } };
+  lineEnd() { if (this.ring) (S.pathTo || ctx).closePath(); },   // (S.pathTo: a Path2D being built instead -- water.js)
+  point(x, y) { const p = S.pathTo || ctx; if (this.first) { p.moveTo(x, y); this.first = false; } else p.lineTo(x, y); } };
 // an arc's points through the stream, but its last (the next arc's first; a ring's first again)
 export function arcInto(s, T, a) {
   const xy = T.xy;

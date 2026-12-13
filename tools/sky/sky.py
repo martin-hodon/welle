@@ -22,7 +22,7 @@ Run it with python3 -I (it reads downloads only, standard library only).
 import csv, html, json, os, re, sys
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
-RAW, DATA = os.path.join(ROOT, "local", "sky", "raw"), os.path.join(ROOT, "data", "sky")
+RAW, DATA = os.path.join(ROOT, "local", "sky", "raw"), os.path.join(ROOT, "generated", "sky")
 MAG_MAX = 8.0           # the dimmest star kept: a perfectly dark sky's naked-eye limit is about 7.5-8
 GREEK = dict(Alp="α", Bet="β", Gam="γ", Del="δ", Eps="ε", Zet="ζ", Eta="η", The="θ", Iot="ι", Kap="κ", Lam="λ",
              Mu="μ", Nu="ν", Xi="ξ", Omi="ο", Pi="π", Rho="ρ", Sig="σ", Tau="τ", Ups="υ", Phi="φ", Chi="χ", Psi="ψ",

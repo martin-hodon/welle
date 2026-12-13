@@ -1,5 +1,5 @@
 // ENGLISH SAYS A CLAUSE PLAN (data/world/CLAUSES.md): the language-free clause format -- concepts, roles, relations,
-// links, pronoun codes -- in British English. Its words: data/dictionaries/en/dict.tsv (tools/deutsch/en.py; a concept's commonest word, or
+// links, pronoun codes -- in British English. Its words: generated/dictionaries/en/dict.tsv (tools/deutsch/en.py; a concept's commonest word, or
 // data/rules/en/prefer.txt's); its closed words and word lists: data/rules/en/neutral.txt; how a verb says its roles, and which
 // of a concept's words says a plan's roles: data/rules/en/frames.txt, else data/rules/en/roles.txt. The grammar is here, in
 // order: the morphology, the noun phrase, the word and its frame, the verb chain (tense, aspect, mood, voice, modal,

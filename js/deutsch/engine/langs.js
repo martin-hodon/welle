@@ -5,13 +5,13 @@
 // `irregular`: its verbs' forms (the irregular-verb drill); `ui`: the trainer's words in the language (engine/text.js),
 // shown when it is the learner's own; `flag`: the language in every page's title.
 export const LANGS = {
-  de: { name: "Deutsch", flag: "🇩🇪", dict: "data/dictionaries/de/dict.tsv", order: "data/dictionaries/de/order.tsv", speech: "data/rules/de/speech.txt", ui: "data/ui/de.txt" },
-  en: { name: "English", flag: "🇬🇧", dict: "data/dictionaries/en/dict.tsv", order: "data/dictionaries/en/order.tsv", speech: "data/rules/en/speech.txt", ui: "data/ui/en.txt" },
-  es: { name: "Español", flag: "🇪🇸", dict: "data/dictionaries/es/dict.tsv", order: "data/dictionaries/es/order.tsv", speech: "data/rules/es/speech.txt", ui: "data/ui/es.txt", morph: "es/morph.js", irregular: "data/rules/es/irregular.txt" },
-  fr: { name: "Français", flag: "🇫🇷", dict: "data/dictionaries/fr/dict.tsv", order: "data/dictionaries/fr/order.tsv", speech: "data/rules/fr/speech.txt", ui: "data/ui/fr.txt", morph: "fr/morph.js", irregular: "data/rules/fr/irregular.txt" },
-  it: { name: "Italiano", flag: "🇮🇹", dict: "data/dictionaries/it/dict.tsv", order: "data/dictionaries/it/order.tsv", speech: "data/rules/it/speech.txt", ui: "data/ui/it.txt", morph: "it/morph.js", irregular: "data/rules/it/irregular.txt" },
-  pl: { name: "Polski", flag: "🇵🇱", dict: "data/dictionaries/pl/dict.tsv", order: "data/dictionaries/pl/order.tsv", speech: "data/rules/pl/speech.txt", ui: "data/ui/pl.txt", morph: "pl/morph.js", irregular: "data/rules/pl/irregular.txt" },
-  ru: { name: "Русский", flag: "🇷🇺", dict: "data/dictionaries/ru/dict.tsv", order: "data/dictionaries/ru/order.tsv", speech: "data/rules/ru/speech.txt", ui: "data/ui/ru.txt", morph: "ru/morph.js", irregular: "data/rules/ru/irregular.txt" },
-  zh: { name: "中文", flag: "🇨🇳", dict: "data/dictionaries/zh/dict.tsv", order: "data/dictionaries/zh/order.tsv", speech: "data/rules/zh/speech.txt", ui: "data/ui/zh.txt", morph: "zh/morph.js", irregular: "data/rules/zh/classifiers.txt" },
+  de: { name: "Deutsch", flag: "🇩🇪", dict: "generated/dictionaries/de/dict.tsv", order: "generated/dictionaries/de/order.tsv", speech: "data/rules/de/speech.txt", ui: "data/ui/de.txt" },
+  en: { name: "English", flag: "🇬🇧", dict: "generated/dictionaries/en/dict.tsv", order: "generated/dictionaries/en/order.tsv", speech: "data/rules/en/speech.txt", ui: "data/ui/en.txt" },
+  es: { name: "Español", flag: "🇪🇸", dict: "generated/dictionaries/es/dict.tsv", order: "generated/dictionaries/es/order.tsv", speech: "data/rules/es/speech.txt", ui: "data/ui/es.txt", morph: "es/morph.js", irregular: "data/rules/es/irregular.txt" },
+  fr: { name: "Français", flag: "🇫🇷", dict: "generated/dictionaries/fr/dict.tsv", order: "generated/dictionaries/fr/order.tsv", speech: "data/rules/fr/speech.txt", ui: "data/ui/fr.txt", morph: "fr/morph.js", irregular: "data/rules/fr/irregular.txt" },
+  it: { name: "Italiano", flag: "🇮🇹", dict: "generated/dictionaries/it/dict.tsv", order: "generated/dictionaries/it/order.tsv", speech: "data/rules/it/speech.txt", ui: "data/ui/it.txt", morph: "it/morph.js", irregular: "data/rules/it/irregular.txt" },
+  pl: { name: "Polski", flag: "🇵🇱", dict: "generated/dictionaries/pl/dict.tsv", order: "generated/dictionaries/pl/order.tsv", speech: "data/rules/pl/speech.txt", ui: "data/ui/pl.txt", morph: "pl/morph.js", irregular: "data/rules/pl/irregular.txt" },
+  ru: { name: "Русский", flag: "🇷🇺", dict: "generated/dictionaries/ru/dict.tsv", order: "generated/dictionaries/ru/order.tsv", speech: "data/rules/ru/speech.txt", ui: "data/ui/ru.txt", morph: "ru/morph.js", irregular: "data/rules/ru/irregular.txt" },
+  zh: { name: "中文", flag: "🇨🇳", dict: "generated/dictionaries/zh/dict.tsv", order: "generated/dictionaries/zh/order.tsv", speech: "data/rules/zh/speech.txt", ui: "data/ui/zh.txt", morph: "zh/morph.js", irregular: "data/rules/zh/classifiers.txt" },
   sk: { name: "Slovensky", ui: "data/ui/sk.txt" },
 };

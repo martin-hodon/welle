@@ -3,7 +3,7 @@
 import { D, el, label, fileHash } from "../data.js";
 import { onLine, caption, fillArea } from "./util.js";
 
-const picAt = (fi, li) => { const src = D.pics[fi + ":" + li]; return src ? { src: "data/welle/" + src, name: label(fi, li), fi, li } : null; };
+const picAt = (fi, li) => { const src = D.pics[fi + ":" + li]; return src ? { src: "generated/welle/" + src, name: label(fi, li), fi, li } : null; };
 
 export default {
   id: "picture", label: "picture", icon: "▣",

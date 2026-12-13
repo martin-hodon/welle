@@ -139,3 +139,10 @@ Randomization
 Exponential backoff: waiting after failure grows exponentially
 Additive increase/multiplicative decrease (AIMD): slowing down quickly
 Backchannel: feedback provided to control flow, prevents buffer overflow
+
+#Cartographic generalisation: reduce polyline to similar curve with fewer points, least important removed
+#Curve fitting: construct curve with best fit to data points
+Ramer-Douglas-Peucker algorithm: recursively adds points until all remaining points between are close enough to line segment
+Visvalingam-Whyatt algorithm: importance based on triangular area added by point
+Zhou–Jones algorithm: importance based on weighted triangular area added by point (convexity, flatness)
+Discrete curve evolution (DCE): importance based on angle and segment length

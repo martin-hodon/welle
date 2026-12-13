@@ -1,0 +1,4 @@
+# data/map/airports.main.csv -- the international airports (tools/map/points.py): [XX] Name a country, its airports under it, the
+# busiest first; passengers a year, each airport's latest known (Wikidata P3872), to two digits (k, M); level 1-3 by them
+# main: the rows moved here by hand from the .more.csv beside it -- the most important; the page reads this file first
+name,lon,lat,iata,icao,city,level,passengers,region

@@ -11,7 +11,7 @@ const { loadProsody, parse } = await import("../../js/deutsch/engine/speak.js");
 const TOP = import.meta.url.replace(/^file:\/\//, "").replace(/\/tools\/deutsch\/[^/]*$/, "");
 const read = (p) => Gio.File.new_for_path(p).load_contents(null)[1];
 globalThis.fetch ??= async (url) => { const b = read(TOP + "/" + url.replace(/^\.?\//, "")); return { text: async () => new TextDecoder().decode(b), json: async () => JSON.parse(new TextDecoder().decode(b)) }; };
-await L.loadProfiles("data/listen/profiles.json");
+await L.loadProfiles("generated/listen/profiles.json");
 const [input, out, net, lang = "de"] = ARGV;
 if (net && net !== "-") L.setNet(JSON.parse(new TextDecoder().decode(read(net))));
 const P = await loadProsody(`data/rules/${lang}/speech.txt`);

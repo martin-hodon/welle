@@ -261,7 +261,7 @@ def main():
     rows += [f"C\tV\t{c}\t{nd}\t{gv}\t{fl}" for c, nd, gv, fl in cond]
     rows += [f"VAL\t{p}\t{w}\t{v}" for p, w, v in val]
     rows += ["\t".join(r) for r in sits]
-    if not errs: open(os.path.join(check.WORLD, "scenes.tsv"), "w", encoding="utf-8").write("\n".join(rows) + "\n")
+    if not errs: open(check.made(os.path.join(check.WORLD_GEN, "scenes.tsv")), "w", encoding="utf-8").write("\n".join(rows) + "\n")
     # coverage: the content words (nouns, verbs) of each FREQ that some setting claims
     claimed = {(p, c) for _, p, c, _ in mem}
     by = {}

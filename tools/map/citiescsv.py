@@ -1,4 +1,4 @@
-"""data/map/cities.csv, ITS LAYOUT (2026-11-27): the cities grouped by country -- and in the five big federations or
+"""data/map/cities.main.csv + cities.more.csv (one list in two files: tools/map/lists.py), ITS LAYOUT (2026-11-27): the cities grouped by country -- and in the five big federations or
 unions, GB, US, DE, IN, CN, by state too --, the biggest first in each group, the counts short (1.2M, 65k). Written by
 tools/map/points.py; read by tools/map/popcheck.py, tools/map/citymaps.py, tools/sky/sky.py, tools/welle/links.py, and the
 page (js/map/data.js citiesRows, the same rules).
@@ -7,9 +7,18 @@ page (js/map/data.js citiesRows, the same rules).
     name,lon,lat,...            the header: the columns of a city -- without `country` (its group says it)
     [CZ] Czechia                a country: its ISO code in brackets, then its name (only for the reader's eyes)
     [US-CA] California          a state of GB, US, DE, IN, CN: its code has the country's before a dash; the rows under
-                                it leave `region` empty (the header says it)
+                                it have `region` too (2026-12-12, the user's: a row says its state, whatever the grouping
+                                -- the split by state is optional, and one file may use it, the other not)
+    (an empty line)             before each country (2026-12-12; tools/map/lists.py save)
     Prague,14.42,50.088,1.4M,…  a city: population 1.4M = 1,400,000, 65k = 65,000, 4.2k = 4,200, 950 = 950
     Al Ahsa/Hofuf,…             its other names after a slash (2026-11-28): the first one is its name
+    Omdurman [Khartoum],…       (2026-12-12, the user's) a city right by a bigger one of its country -- its capital, or
+                                one of twice its people or more, whose circle (5 km × √millions, as the map draws it) comes
+                                within NEAR_GAP_KM of its own (and on: that one's own, Ajman [Dubai]) -- that city's name
+                                after it in brackets: for the reader's eyes only, written by write() (near()), left out by
+                                every reader
+    - Omdurman [Khartoum],…     ...the same, when its big city is of its group and file: right under it, "- " before it
+                                (the big city's line, then its own, the biggest first) -- for the eyes only too
     {Ruhr} Moers; Duisburg; …   a CONURBATION (2026-11-30): a super-city of the cities of its group named after it (";"
                                 between them), its other names after a slash as a city's ({Ruhr/Ruhrgebiet}). Right
                                 under a country's line ("[CN] China", before its states) it is the country's: its names
@@ -21,16 +30,54 @@ page (js/map/data.js citiesRows, the same rules).
 
 read() gives every city as before the layout (the conurbations left out: sets() gives them) -- a dict of all of COLUMNS, strings, the population in digits -- the
 biggest first (of the same count, as the file has them: by country and state) -- and `aka`, its other names (" / ")."""
-import collections, csv, io, json, os
+import collections, csv, io, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import lists
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
-PATH = os.path.join(ROOT, "data/map", "cities.csv")
+PATH = "cities"                                  # (a list: data/map/cities.main.csv + cities.more.csv, tools/map/lists.py)
 COLUMNS = ["name", "lon", "lat", "population", "place", "capital", "country", "region", "name_local", "wikidata", "osm"]
+NEAR_GAP_KM = 10                                 # (a city's circle this near a bigger city's: "Omdurman [Khartoum]" -- near())
+BRACKET = re.compile(r"\s*\[[^\]]*\]\s*$")
+
+
+def plain(name):
+    """a name as the file writes it, without its "- " and its bigger neighbour: "- Omdurman [Khartoum]" -> Omdurman"""
+    return lists.core(name)
+
+
+def near(rows):
+    """{index of a row: index of the bigger city it belongs to} -- of its country; its capital (of more people) or a city
+    of twice its people or more (not for a capital itself), whose circle comes within NEAR_GAP_KM of its own; of several
+    the biggest; and on to that one's own (2026-12-12, the user's: Ajman [Sharjah], Sharjah [Dubai] -> Ajman [Dubai])"""
+    import numpy as np
+    pop = np.array([float(long(str(r["population"])) or 0) for r in rows])
+    lon, lat = np.radians([float(r["lon"]) for r in rows]), np.radians([float(r["lat"]) for r in rows])
+    rad = 5 * np.sqrt(pop / 1e6)
+    cap, cc = np.array([r.get("capital") == "country" for r in rows]), np.array([r.get("country") or "" for r in rows])
+    up = {}
+    for i, r in enumerate(rows):
+        if cap[i]:
+            continue
+        d = 2 * 6371 * np.arcsin(np.sqrt(np.sin((lat - lat[i]) / 2) ** 2 + np.cos(lat[i]) * np.cos(lat) * np.sin((lon - lon[i]) / 2) ** 2))
+        ok = (d - rad - rad[i] <= NEAR_GAP_KM) & (pop > pop[i]) & (cap | (pop >= 2 * pop[i])) & (cc == cc[i])
+        ok[i] = False
+        if ok.any():
+            up[i] = int(np.argmax(np.where(ok, pop, -1)))   # (of several, the biggest: Kawasaki [Tokyo], not [Yokohama])
+    out = {}
+    for i in up:                                          # (each step to more people: no loop)
+        j = up[i]
+        while j in up:
+            j = up[j]
+        out[i] = j
+    return out
 STATES = ("GB", "US", "DE", "IN", "CN")          # (grouped by state too)
 HEAD = """# data/map/cities.csv -- the map's cities: 100,000 people or more (70,000 in Europe), every capital, and the exceptions
 # (tools/map/points.py writes it; tools/map/citiescsv.py says how it reads)
 # [XX] Name: a country, its cities under it, the biggest first; in GB, US, DE, IN and CN [XX-YY] Name: a state of it
-# population: 1.4M = 1,400,000; 65k = 65,000; 4.2k = 4,200; name: Al Ahsa/Hofuf -- its other names after a slash
+# population: 1.4M = 1,400,000; 65k = 65,000; 4.2k = 4,200; name: Al Ahsa/Hofuf -- its other names after a slash;
+#   Omdurman [Khartoum] -- the bigger city right by it, for your eyes only (written by the tool, not part of the name);
+#   "- Omdurman [Khartoum]" -- the same, right under that city's line (of its group and file); rows the biggest first
 # {Ruhr} Moers; Duisburg; ...: a conurbation, written by hand -- a super-city of those cities of its group, one from afar;
 #   under a country's line, of the whole country's cities, another's with its code after it: Hong Kong [HK]
 """
@@ -52,7 +99,7 @@ def long(s):
     return round(float(s[:-1] if mult > 1 else s) * mult) if s else 0
 
 
-AIRPORTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "data", "map", "airports.csv")
+AIRPORTS = "airports"
 AIRPORT_COLUMNS = ["name", "lon", "lat", "iata", "icao", "city", "level", "passengers", "region"]
 
 
@@ -69,7 +116,7 @@ def write_airports(rows, path=AIRPORTS):
     nm, by = names(), collections.defaultdict(list)
     for r in rows:
         by[r["country"]].append(r)
-    with open(path + ".new", "w", newline="", encoding="utf-8") as f:
+    with io.StringIO() as f:
         f.write("# data/map/airports.csv -- the international airports (tools/map/points.py): [XX] Name a country, its airports under it, the\n"
                 "# busiest first; passengers a year, each airport's latest known (Wikidata P3872), to two digits (k, M); level 1-3 by them\n")
         w = csv.writer(f, lineterminator="\n")
@@ -78,14 +125,13 @@ def write_airports(rows, path=AIRPORTS):
             f.write(f"[{cc}] {nm.get(cc, cc)}\n")
             for r in sorted(by[cc], key=lambda r: -(int(r["passengers"] or 0))):
                 w.writerow(["" if r.get(c) in (None, "") else two(r[c]) if c == "passengers" else r[c] for c in AIRPORT_COLUMNS])
-    os.replace(path + ".new", path)
+        lists.save(path, f.getvalue())
 
 
 def read_airports(path=AIRPORTS):
     """back: dicts, country filled, passengers an int (0: none known)"""
     out, cols, cc = [], None, ""
-    for line in open(path, encoding="utf-8"):
-        line = line.rstrip("\n")
+    for line in lists.text(path).split("\n"):
         if not line or line[0] == "#": continue
         if cols is None: cols = next(csv.reader([line])); continue
         if line[0] == "[": cc = line[1:line.index("]")]; continue
@@ -103,10 +149,21 @@ def write(rows, path=PATH, coord=lambda v: v):
     """rows: dicts of COLUMNS (population an int); coord rounds lon and lat. The file's conurbations are kept, each
     after its group's cities (a member no longer among them is left out, and said)"""
     N, cols = names(), [c for c in COLUMNS if c != "country"]
-    kept = sets(path) if os.path.exists(path) else []
+    kept = sets(path) if lists.exists(path) else []
+    root = {id(rows[i]): rows[j] for i, j in near(rows).items()}   # (the bigger city it belongs to)
+    main_keys = lists._keys(lists.texts(path)[0])[0] if lists.exists(path) else set()
+    def values(r, name):
+        return [name if k == "name" else short(r[k]) if k == "population" else   # (`region` always written, a state's group or not: 2026-12-12)
+                "" if r.get(k) is None else coord(r[k]) if k in ("lon", "lat") else r[k] for k in cols]
+    part = {id(r): lists.key(cols, values(r, plain(r["name"]))) in main_keys for r in rows}   # (in main: the file it goes to)
+    by_state = {}                                         # (each file its own way: main may have a country of STATES
+    for p, t in zip((True, False), lists.texts(path) if lists.exists(path) else ("", "")):   # without its states' lines)
+        has = {l[1:3] for l in t.split("\n") if l[:1] == "[" and "]" in l}
+        split = {l[1:3] for l in t.split("\n") if l[:1] == "[" and "-" in l[:l.find("]")]}
+        by_state[p] = lambda c, has=has, split=split: c in STATES and (c in split or c not in has)
     groups = {}
-    for r in rows:   # (in the order given: the biggest first)
-        key = (r["country"], r["region"] if r["country"] in STATES else None)
+    for r in sorted(rows, key=lambda r: -int(r["population"] or 0)):   # (the biggest first in each group of each file, always:
+        key = (r["country"], r["region"] if by_state[part[id(r)]](r["country"]) else None)   # 2026-12-12)
         groups.setdefault(key, []).append(r)
     order = sorted(groups, key=lambda k: (N.get(k[0], k[0]).lower(), k[0], "" if k[1] is None else N.get(k[1], k[1]).lower()))
     out = io.StringIO()
@@ -132,22 +189,36 @@ def write(rows, path=PATH, coord=lambda v: v):
                     put(t)
         if g is not None:
             out.write(f"[{g}] {N.get(g, g)}\n")
+        here = {id(r) for r in groups[(c, g)]}
+        under = collections.defaultdict(list)             # (a city whose big one is of its group and file: under it, "- Omdurman")
         for r in groups[(c, g)]:
-            w.writerow(["" if g is not None and k == "region" else short(r[k]) if k == "population" else
-                        "" if r.get(k) is None else coord(r[k]) if k in ("lon", "lat") else r[k] for k in cols])
+            b = root.get(id(r))
+            if b is not None and id(b) in here and part[id(b)] == part[id(r)]:
+                under[id(b)].append(r)
+        for r in groups[(c, g)]:
+            b = root.get(id(r))
+            if b is not None and id(b) in here and part[id(b)] == part[id(r)]:
+                continue
+            w.writerow(values(r, plain(r["name"]) + (f" [{plain(b['name']).split('/')[0]}]" if b is not None else "")))
+            for u in under[id(r)]:
+                w.writerow(values(u, "- " + plain(u["name"]) + f" [{plain(r['name']).split('/')[0]}]"))   # (its bracket too: the user's, 2026-12-12)
         for t in kept:
             if g is not None and (t["country"], t["region"]) == (c, g):
                 put(t)
     for t in kept:
         if not t.get("done"):
             print(f"conurbation {t['name']}: its group {t['region'] or t['country']} is gone, the line dropped")
-    with open(path, "w", encoding="utf-8", newline="") as f:
-        f.write(out.getvalue())
+    lists.save(path, out.getvalue())
+
+
+def relay(path=PATH):
+    """the files written anew from themselves: sorted, the brackets and "- " worked out again (python3 tools/map/citiescsv.py)"""
+    write([{**r, "name": "/".join([r["name"]] + (r["aka"].split(" / ") if r["aka"] else []))} for r in read(path)], path)
 
 
 def read(path=PATH):
     rows, cols, country, state = [], None, None, None
-    with open(path, encoding="utf-8") as f:
+    with io.StringIO(lists.text(path)) as f:
         for line in f:
             line = line.rstrip("\n")
             if not line or line.startswith("#"):
@@ -165,7 +236,7 @@ def read(path=PATH):
             r["country"] = country
             if state: r["region"] = state
             r["population"] = str(long(r["population"]))
-            r["name"], *aka = r["name"].split("/")
+            r["name"], *aka = plain(r["name"]).split("/")
             rows.append({**{k: r.get(k, "") for k in COLUMNS}, "aka": " / ".join(aka)})
     rows.sort(key=lambda r: -int(r["population"]))
     return rows
@@ -174,7 +245,7 @@ def read(path=PATH):
 def sets(path=PATH):
     """the conurbations: [{name, aka, country, region, members: [their cities' names]}], in the file's order"""
     out, country, state = [], None, None
-    with open(path, encoding="utf-8") as f:
+    with io.StringIO(lists.text(path)) as f:
         for line in f:
             line = line.rstrip("\n")
             if line.startswith("["):
@@ -197,3 +268,7 @@ def member(rows, t, m, every=False):
     found = [r for r in rows if r["name"].split("/")[0] == name and r["country"] == country
              and (region is None or r.get("region") == region)]
     return found if every else found[0] if found else None
+
+
+if __name__ == "__main__":
+    relay()

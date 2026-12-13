@@ -1,37 +1,28 @@
 # THE BOOKS (2026-12-06): public-domain novels in each language, a source of example sentences for the dictionary
 # (engine/books.js). Reads local/language/books/LANG/*.txt (README.md there: where each comes from) and writes
-# data/books/LANG/STEM.txt, a plain text file a book (its volumes joined) -- cleaned, ONE SENTENCE A LINE, a blank line
-# between paragraphs, opened by a line "#<TAB>title<TAB>author" -- and data/books/LANG/list.txt, the books in order, a line
-# each: stem<TAB>title<TAB>author<TAB>sentences (the reading view's library lists them from it). No index: the page
+# generated/books/LANG/STEM.txt, a plain text file a book (its volumes joined) -- cleaned, ONE SENTENCE A LINE, a blank line
+# between paragraphs, opened by a line "#<TAB>title<TAB>author". WHICH books, in what order, and where each story starts:
+# data/books/LANG/list.txt, picked by hand (2026-12-10) -- a line each, stem<TAB>title<TAB>author<TAB>sentences<TAB>start;
+# the tool writes back only the sentences (the reading view's library lists them from it). No index: the page
 # searches the text for a word's forms.
 #
-#   python3 -I tools/deutsch/books.py [LANG ...]          (all of BOOKS by default; then tools/deutsch/offline.py)
+#   python3 -I tools/deutsch/books.py [LANG ...]          (every language with a list by default; then tools/deutsch/offline.py)
 import glob, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOP = os.path.join(HERE, "..", "..")
 SRC = os.path.join(TOP, "local", "language", "books")
-# per language, the files in order: file stem (volumes: stem-1, stem-2 ...) -> title, author
-BOOKS = {
-    "de": [("grimm-maerchen", "Kinder- und Hausmärchen", "Brüder Grimm"), ("winnetou-1", "Winnetou I", "Karl May")],
-    "en": [("treasure-island", "Treasure Island", "R. L. Stevenson"), ("jungle-book", "The Jungle Book", "Rudyard Kipling"),
-           ("wizard-of-oz", "The Wonderful Wizard of Oz", "L. Frank Baum"), ("peter-pan", "Peter Pan", "J. M. Barrie"),
-           ("time-machine", "The Time Machine", "H. G. Wells"), ("lost-world", "The Lost World", "Arthur Conan Doyle"),
-           ("king-solomons-mines", "King Solomon's Mines", "H. Rider Haggard"), ("dracula", "Dracula", "Bram Stoker")],
-    "fr": [("tour-du-monde", "Le tour du monde en quatre-vingts jours", "Jules Verne"),
-           ("trois-mousquetaires", "Les trois mousquetaires", "Alexandre Dumas"), ("monte-cristo", "Le comte de Monte-Cristo", "Alexandre Dumas")],
-    "es": [("don-quijote", "Don Quijote de la Mancha", "Miguel de Cervantes")],
-    "it": [("pinocchio", "Le avventure di Pinocchio", "Carlo Collodi")],
-    "ru": [("prestuplenie-i-nakazanie", "Преступление и наказание", "Ф. М. Достоевский"), ("bratya-karamazovy", "Братья Карамазовы", "Ф. М. Достоевский"),
-           ("evgeniy-onegin", "Евгений Онегин", "А. С. Пушкин")],
-}
-# where each book's story begins (its first words): what comes before -- contents pages, copyright notes, a
-# transcriber's note, a dedication, the cast of a verse prologue -- is left out, so a book read from its start opens on it
-START = {"grimm-maerchen": "Vor einem großen Walde lebte ein Holzhacker", "dracula": "3 May.", "jungle-book": "It was seven o",
-         "king-solomons-mines": "Now that this book is printed", "lost-world": "Mr. Hungerton, her father", "peter-pan": "All children, except one",
-         "time-machine": "The Time Traveller (for so", "treasure-island": "Squire Trelawney, Dr. Livesey", "wizard-of-oz": "Dorothy lived in the midst",
-         "don-quijote": "En un lugar de la Mancha", "monte-cristo": "Le 24 février 1815", "tour-du-monde": "En l'année 1872",
-         "trois-mousquetaires": "Le premier lundi du mois", "pinocchio": "C'era una volta", "winnetou-1": "Immer fällt mir"}
+LIST = os.path.join(TOP, "data", "books")   # (data/books/LANG/list.txt: the books picked by hand -- the tool never adds or drops one)
+
+
+def listed(lang):
+    """data/books/LANG/list.txt -> (its comment lines, [[stem, title, author, sentences, start]])"""
+    path = os.path.join(LIST, lang, "list.txt")
+    lines = open(path, encoding="utf-8").read().split("\n")
+    rows = [(l.split("\t") + [""] * 5)[:5] for l in lines if l and l[0] != "#"]
+    return [l for l in lines if l.startswith("#")], rows
+
+
 # words before a full stop that end no sentence (lower-cased, the stop left off)
 ABBR = {"mr", "mrs", "dr", "st", "mt", "messrs", "capt", "col", "gen", "lieut", "sr", "jr", "vs", "etc", "no", "m", "mm", "mme", "mlle",
         "z", "b", "bzw", "usw", "vgl", "ca", "hr", "fr", "nr", "s", "d", "h", "u", "sra", "sres", "ud", "uds", "vd", "dña", "sig", "sigg", "ecc",
@@ -113,12 +104,14 @@ def write(path, text):
 
 
 def build(lang):
-    out = os.path.join(TOP, "data", "books", lang)
+    out = os.path.join(TOP, "generated", "books", lang)
     os.makedirs(out, exist_ok=True)
+    comments, rows = listed(lang)
     stems, total, size = [], 0, 0
-    for stem, title, author in BOOKS[lang]:
+    for row in rows:
+        stem, title, author, _, start = row
         files = sorted(glob.glob(os.path.join(SRC, lang, f"{stem}.txt")) + glob.glob(os.path.join(SRC, lang, f"{stem}-[0-9].txt")))
-        if not files: print(f"{lang}: {stem} missing"); continue
+        if not files: print(f"{lang}: {stem} missing (its row kept, its count as it was)"); continue
         lines, n = [f"#\t{title}\t{author}"], 0
         for f in files:
             for p in paragraphs(open(f, encoding="utf-8").read()):
@@ -126,17 +119,17 @@ def build(lang):
                 if not p or heading(p): continue
                 ss = [s.replace("\t", " ") for s in sentences(p) if re.search(r"\w", s) and not foreign(lang, s)]
                 if ss: lines += ss + [""]; n += len(ss)   # (a blank line: the paragraph's end)
-        if stem in START:   # (the front matter before the story: out)
-            at = next((i for i, s in enumerate(lines) if i and s.startswith(START[stem])), None)
-            if at is None: print(f"  {lang}/{stem}: its start {START[stem]!r} not found -- all kept")
+        if start:   # (the front matter before the story: out)
+            at = next((i for i, s in enumerate(lines) if i and s.startswith(start)), None)
+            if at is None: print(f"  {lang}/{stem}: its start {start!r} not found -- all kept")
             else: n -= sum(1 for s in lines[1:at] if s); lines = lines[:1] + lines[at:]
         write(os.path.join(out, f"{stem}.txt"), "\n".join(lines).rstrip("\n") + "\n")
-        stems.append(f"{stem}\t{title}\t{author}\t{n}"); total += n; size += os.path.getsize(os.path.join(out, f"{stem}.txt"))
+        row[3] = str(n); stems.append(stem); total += n; size += os.path.getsize(os.path.join(out, f"{stem}.txt"))
         print(f"  {lang}/books/{stem}.txt: {n:,} sentences")
-    for f in glob.glob(os.path.join(out, "*.txt")):   # (a book no longer in BOOKS: gone)
-        if os.path.basename(f)[:-4] not in [s.split("\t")[0] for s in stems] + ["list"]: os.remove(f)
-    write(os.path.join(out, "list.txt"), "".join(s + "\n" for s in stems))
+    for f in glob.glob(os.path.join(out, "*.txt")):   # (a book no longer in the list: its text gone)
+        if os.path.basename(f)[:-4] not in stems: os.remove(f)
+    write(os.path.join(LIST, lang, "list.txt"), "".join(c + "\n" for c in comments) + "".join("\t".join(r) + "\n" for r in rows))   # (the counts only)
     print(f"{lang}/books: {len(stems)} books, {total:,} sentences, {size / 1e6:.1f} MB")
 
-for lang in sys.argv[1:] or BOOKS:
+for lang in sys.argv[1:] or sorted(d for d in os.listdir(LIST) if os.path.exists(os.path.join(LIST, d, "list.txt"))):
     build(lang)

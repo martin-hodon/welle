@@ -880,7 +880,7 @@ def main():
     con = duckdb.connect()
     con.execute(f"""LOAD spatial; SET memory_limit='900MB'; SET threads=1; SET preserve_insertion_order=false;
                     SET temp_directory='{os.path.join(ROOT, "local/map/work", "duck.tmp")}'""")
-    os.makedirs(os.path.join(ROOT, "local/map/full"), exist_ok=True)   # (the full-detail layers: not committed -- the map loads data/map/*.txt)
+    os.makedirs(os.path.join(ROOT, "local/map/full"), exist_ok=True)   # (the full-detail layers: not committed -- the map loads generated/map/*.txt)
     if "lagoons" in sys.argv[1:]:
         return lagoons(con)
     if "rivers" not in sys.argv[1:]:

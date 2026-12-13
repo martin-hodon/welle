@@ -5,11 +5,11 @@ The notes in `data/notes/` (copied from /home/martin/store/welle) (plain-text ou
 learned from as cards. The notes are only read, never written: `tools/welle/index.py` makes `data/` from them, the page
 shows `data/`.
 
-    python3 tools/welle/index.py            # /home/martin/store/welle -> data/notes.json, data/welle/index.json, data/welle/pics/ (~4 s)
-    (tools/welle/index.py also writes data/welle/tree.json: tools/welle/tree.py, the tree of life -- and data/welle/links.json, data/welle/geo.json:
+    python3 tools/welle/index.py            # /home/martin/store/welle -> data/notes.json, generated/welle/index.json, generated/welle/pics/ (~4 s)
+    (tools/welle/index.py also writes generated/welle/tree.json: tools/welle/tree.py, the tree of life -- and generated/welle/links.json, generated/welle/geo.json:
      tools/welle/links.py, the lines matched to ../map, ../multiverse's models, ../mathphys, ../atlas; in ../map/.venv's Python;
-     and data/welle/back.json, the same the other way: the map, the atlas and the asset viewer list the lines naming a thing)
-    python3 tools/welle/elements.py         # Wikidata (QLever) -> data/welle/elements.json: masses, isotopes in nature (once)
+     and generated/welle/back.json, the same the other way: the map, the atlas and the asset viewer list the lines naming a thing)
+    python3 tools/welle/elements.py         # Wikidata (QLever) -> generated/welle/elements.json: masses, isotopes in nature (once)
     python3 -m http.server -d ..      # then http://localhost:8000/welle/
 
 Run the build again after the notes change. Left out: `languages/` (the dictionary, `../deutsch`, has it), `apps/`,
@@ -33,17 +33,17 @@ before its `#` sections (an era file: `=Early modern period` over its states). Y
 `(since 1996)`, `(66 My)`, `(APOC, 1909-1954)`; a falling range with no era (`Sargon (2334-2279)`) is BC; a number
 under 100 alone is no year (`(46)`).
 
-`data/welle/index.json` is what is looked up: `entries` (25,571 names: every header, term and the term's other names:
+`generated/welle/index.json` is what is looked up: `entries` (25,571 names: every header, term and the term's other names:
 `Ornithorhynchidae [Platypus]`, `Sogdia (Marakanda=Samarkand)`), `mentions` (for 7,168 of them, the other lines
 that write the name as whole words -- names written in 40 lines or more are left out), `dates` (3,312 dated lines),
-`places` (`[lat/lon]` in the notes) and `pics` (a line -> its picture, 640 px WebP in `data/welle/pics/`, the folders of the
+`places` (`[lat/lon]` in the notes) and `pics` (a line -> its picture, 640 px WebP in `generated/welle/pics/`, the folders of the
 picture's kind looked in first: Kilimanjaro the mountain, not the trachyte) and `chem` (the 646 formulas written,
 each with what its line calls it: `Hydrogen cyanide (HCN)`, `Halite = NaCl`, a formula alone on its line named by the
 line above). A formula is believed where every symbol is an element's and its counts are a formula's: never a 1, a
 metal before the non-metals, a lone element only as a molecule (O2, S8); acronyms (CNS, HIV, H1N1, B12, CYP2C9) and
 isotopes (K40, U-235) left out; a formula without a count or bond (HCN, NaCl, CO) only in the chemistry files.
 
-`data/welle/tree.json` (`tools/welle/tree.py`): the TREE OF LIFE of the biology files (`review/biology` life, bacteria, protista,
+`generated/welle/tree.json` (`tools/welle/tree.py`): the TREE OF LIFE of the biology files (`review/biology` life, bacteria, protista,
 fungi, plants, invertebrates, vertebrates, reptilia, aves, mammalia, then the original `biology` ones), 2,132 taxa. A
 taxon is a header, term or item named scientifically (`=Marsupialia`, `- Casuarius [Cassowary]`, `Mammut/Mastodon`) or
 an informal group (`Rosids`, `Gymnosperms`), and a fact's `Latin [Common]` (`Carcharodon [Great white]`); an English
@@ -53,7 +53,7 @@ Animalia -- or its file's (aves: Aves); one name in several files is one taxon, 
 it. Where the notes write a ladder ("order basal -> derived": Chordata, Vertebrata, Gnathostomata... as siblings) or
 put clades side by side as headers (`#Placentalia`, `#Euarchontoglires`), `SPINE` in tree.py nests them.
 
-`data/welle/elements.json` (`tools/welle/elements.py`): each element's atomic mass and its isotopes found in nature (share,
+`generated/welle/elements.json` (`tools/welle/elements.py`): each element's atomic mass and its isotopes found in nature (share,
 half-life) from Wikidata, for the 83 that have any; the notes' own (`science/elements`: `- Rb87: 28%, radioactive,
 half-life 50 Gy`) are shown before them.
 

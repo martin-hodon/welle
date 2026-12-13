@@ -1,7 +1,7 @@
 """LINKS: the notes' lines matched by name against what the other apps already have -- so a line can SHOW its thing
 (DESIGN.md, "Data: what is reused"). Nothing is added by hand; whatever does not match is simply not linked.
 
-    local/venv/bin/python tools/welle/links.py     # data/welle/notes.json, tree.json -> data/welle/links.json, geo.json
+    local/venv/bin/python tools/welle/links.py     # generated/welle/notes.json, tree.json -> generated/welle/links.json, geo.json
     (index.py runs it after the tree, with the map's python: it needs shapely to simplify the outlines)
 
 What a line can be linked to, and where from:
@@ -28,7 +28,7 @@ import json, os, re, sys, csv, glob, math, statistics
 from collections import defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
-DATA = os.path.join(ROOT, "data", "welle")
+DATA = os.path.join(ROOT, "generated", "welle")
 APPS = os.path.dirname(ROOT)
 MAP_TOOLS, MAP_DATA, MAP_FULL = os.path.join(ROOT, "tools", "map"), os.path.join(ROOT, "data", "map"), os.path.join(ROOT, "local", "map", "full")
 GAME, MATHPHYS, ATLAS = (os.path.join(APPS, a) for a in ("multiverse", "mathphys", "atlas"))   # (the other apps, beside welle)
@@ -132,7 +132,8 @@ def read_csv(name):
     if name == "cities.csv":                               # (grouped by country, the counts short: the map's own reader)
         sys.path.insert(0, MAP_TOOLS); import citiescsv
         return citiescsv.read()
-    return list(csv.DictReader(open(os.path.join(MAP_DATA, name), encoding="utf-8")))
+    sys.path.insert(0, MAP_TOOLS); import lists                 # (a list in two files: data/map/NAME.main.csv + .more.csv)
+    return lists.rows(name.removesuffix(".csv")) if lists.exists(name.removesuffix(".csv")) else list(csv.DictReader(open(os.path.join(MAP_DATA, name), encoding="utf-8")))
 
 # (how sure a kind is, before the file says more: a country before a sea of its name before a city...)
 # (a name WITHOUT its `River` or `Mount` stands for the river or peak only in a file whose hint names that kind: in

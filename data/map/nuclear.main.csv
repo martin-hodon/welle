@@ -1,0 +1,5 @@
+# data/map/nuclear.main.csv -- the world's nuclear power plants that have made power (tools/map/nuclear.py, from GeoNuclearData: IAEA PRIS, WNA; ODbL)
+# [XX] Name: a country, its plants under it, the largest first; status: active (a reactor running, or stopped for a while) or off (shut down for good);
+# reactors: the units that made power (an active plant's: those still in it); capacity: their MW together; opened: the first's year; closed: an off plant's last
+# main: the rows moved here by hand from the .more.csv beside it -- the most important; the page reads this file first
+name,lon,lat,status,reactors,capacity,opened,closed,wikidata

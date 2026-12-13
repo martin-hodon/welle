@@ -1,15 +1,15 @@
-// offline.js -- the offline copy (sw.js, data/offline/map.json): registering, checking for a newer version, updating
+// offline.js -- the offline copy (sw.js, generated/offline/map.json): registering, checking for a newer version, updating
 // (split out of index.html's one script, 2026-11-09: split.js in the session's scratchpad; the names are the script's own)
 import { $ } from "./state.js";
 
 // ---- loading, and the index of names -------------------------------------------------------------------------------
 // ---- the offline copy -------------------------------------------------------------------------------------
-// THE OFFLINE COPY (sw.js, shared by every page; data/offline/map.json -- tools/map/offline.py -- lists the files and their version): on a real site the
+// THE OFFLINE COPY (sw.js, shared by every page; generated/offline/map.json -- tools/map/offline.py -- lists the files and their version): on a real site the
 // service worker keeps every file the map loads, so it opens with no network and downloads nothing again. It does not
 // update on its own: once a visit the page asks for the version online, and a newer one shows a line at the top with
 // its Update -- the version kept and a check are also at the panel's foot. Updating replaces only the kept files; the
 // groups, the mode and the other settings stay.
-export const OFFLINE = "map-", MANIFEST = "data/offline/map.json";
+export const OFFLINE = "map-", MANIFEST = "generated/offline/map.json";
 export async function startOffline() {   // -> the version kept ("" while the first copy is being made, null with no worker)
   if (!/^https?:$/.test(location.protocol) || !("serviceWorker" in navigator) || !("caches" in self)) return null;
   try { await navigator.serviceWorker.register("sw.js"); } catch (e) { console.warn("map: no offline copy --", e); return null; }

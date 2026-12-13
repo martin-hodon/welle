@@ -1,4 +1,4 @@
-// parks.js -- THE PARKS' AREAS: the national parks and protected areas of layer 5 as their OSM outlines (data/map/parks.txt,
+// parks.js -- THE PARKS' AREAS: the national parks and protected areas of layer 5 as their OSM outlines (generated/map/parks.txt,
 // tools/map/parks.py), drawn with the monuments, green, outlined, where a park is more than a few pixels across; smaller it
 // is the monument's point alone. Drawn big, the park's tree icon goes and its name stays (written at its point when its
 // tier would not show it yet). Read once the map is close enough to draw one (PARK_ZOOM), at rest.

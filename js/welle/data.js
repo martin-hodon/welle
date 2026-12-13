@@ -25,7 +25,7 @@ const COLOURS = { history: "#c2410c", science: "#2563eb", biology: "#15803d", na
 export const colour = (folder) => COLOURS[folder] ?? "#64748b";
 
 export async function load() {
-  const [notes, index, tree, links] = await Promise.all(["data/welle/notes.json", "data/welle/index.json", "data/welle/tree.json", "data/welle/links.json"].map((u) => fetch(u).then((r) => r.json()).catch(() => ({}))));
+  const [notes, index, tree, links] = await Promise.all(["generated/welle/notes.json", "generated/welle/index.json", "generated/welle/tree.json", "generated/welle/links.json"].map((u) => fetch(u).then((r) => r.json()).catch(() => ({}))));
   // (the lines' places, models, topics, body parts: tools/welle/links.py -- the lenses' lookups)
   D.links = { lines: {}, taxa: {}, places: {}, models: {}, topics: {}, ...links };
   D.tree = tree.nodes || [];                                          // (the tree of life: [name, parent, also, fact, at, flags])

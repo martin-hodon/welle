@@ -1,0 +1,2 @@
+# main: the rows moved here by hand from the .more.csv beside it -- the most important; the page reads this file first
+name,lon,lat,date,precision,calendar,kind,part_of,wikipedias,place,wikidata

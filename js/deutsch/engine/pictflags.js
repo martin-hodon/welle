@@ -1,21 +1,29 @@
 // pictflags.js -- the COUNTRIES and their people for the dictionary's pictures (engine/pictscenes.js takes them into its
 // registry): a country is its FLAG waving on a pole (`flag DE`), its man or woman a figure holding that flag up (`nation
-// DE`, `nation DE f`). The flags are the MAP's (../map: flags.js and its language, data/flags/*.txt) -- copied here by
-// tools/deutsch/syncflags.py as engine/flaglib.js and data/concepts/flags.txt, only those the pictures wave -- drawn once onto a canvas
+// DE`, `nation DE f`). The flags are the MAP's, used as they are (2026-12-10: one app -- js/flags/flags.js and its
+// language, data/flags/*.txt; no copy) -- drawn once onto a canvas
 // and laid on a wavy cloth: a strip of faces across, bent by a travelling wave, the flag's image on each (pictkit's `tex`).
-// The codes are the map's: ISO 3166 (DE, GB-SCT), EU.
+// The codes are the map's: ISO 3166 (DE, GB-SCT); EU is the map's ORG-EU.
 //
-//   useFlags(text)          the definitions (data/concepts/flags.txt; pictures.js loads them, the checks read the file)
+//   loadFlags(base)         data/flags/*.txt fetched (Flags.FILES, joined as the map joins them) -> useFlags
+//   useFlags(text)          the definitions (the checks read the files and give them here)
 //   FLAGS                   family name -> builder (`flag DE`, `nation FR f`)
 //   FLAG_SPECS              family name -> its arguments' words (filled by useFlags)
 import { add, sub, cross, unit, TAU, floor, limb } from "./pictkit.js";
 import { moving, man, woman, TOWARD } from "./pictworld.js";
-import Flags from "./flaglib.js";
+import "../../flags/flags.js";
+const Flags = globalThis.Flags;
 
 let LIB = null;
+const ALIAS = { EU: "ORG-EU" };                                // (the pictures say EU; the map ORG-EU)
+export const loadFlags = (base = "") => Promise.all(Flags.FILES.map((f) => fetch(`${base}data/flags/${f}.txt`).then((r) => r.ok ? r.text() : "")))
+  .then((ts) => useFlags(ts.join("\n")));
 const CODES = [], PEOPLE = [], IMG = new Map();
 export function useFlags(text) {
-  LIB = Flags.library(text); IMG.clear();
+  const lib = Flags.library(text), id = (c) => lib.has(c) ? c : ALIAS[c] ?? c;
+  LIB = { codes: [...lib.codes, ...Object.keys(ALIAS).filter((a) => !lib.has(a) && lib.has(ALIAS[a]))],
+    has: (c) => lib.has(id(c)), ratio: (c) => lib.ratio(id(c)), image: (c, ...a) => lib.image(id(c), ...a) };
+  IMG.clear();
   CODES.length = PEOPLE.length = 0;                            // (filled in place: pictscenes' SPECS holds these very lists)
   for (const c of LIB.codes) if (/^([A-Z]{2}(-[A-Z]{3})?|EU)$/.test(c)) { CODES.push(c); PEOPLE.push(c, `${c} f`); }
 }

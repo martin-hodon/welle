@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""THE MAP'S OFFLINE PACKAGE: data/offline/map.json -- every file the map needs, and a version (a hash of their
+"""THE MAP'S OFFLINE PACKAGE: generated/offline/map.json -- every file the map needs, and a version (a hash of their
 contents). The page keeps exactly these in the browser (js/map/offline.js; sw.js, shared by all pages, answers from
 them); it compares this version with its own copy's and offers the update.
 
@@ -8,16 +8,16 @@ them); it compares this version with its own copy's and offers the update.
 import glob, hashlib, json, os, subprocess, time
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
-OUT = "data/offline/map.json"
+OUT = "generated/offline/map.json"
 # what the page loads: itself, its libraries (js/lib/: kept here so the map opens offline), the light line layers
-# (data/map/*.txt; their small copies data/map/*/*.txt) and the point layers, the flags (js/flags/flags.js, data/flags/,
+# (generated/map/*.txt; their small copies generated/map/*/*.txt) and the point layers, the flags (js/flags/flags.js, data/flags/,
 # their gallery flags.html) (sw.js itself is the browser's to keep -- but it is hashed, so a change to it is a new version)
-PATTERNS = ["map.html", "js/nav.js", "js/map/*.js", "js/map/*.wasm", "js/lib/*.js", "data/map/*.txt", "data/map/*/*.txt", "data/map/*.csv", "data/map/*.json",
-            "js/flags/flags.js", "flags.html", "data/flags/*.txt", "data/flags/groups.json", "data/map/city/index.csv", "data/welle/back.json"]
-# ...but not the city detail maps (data/map/city/<wikidata>.txt, tools/map/citymaps.py): a city's is read only when the map is
+PATTERNS = ["map.html", "js/nav.js", "js/map/*.js", "js/map/*.wasm", "js/lib/*.js", "generated/map/*.txt", "generated/map/*/*.txt", "data/map/*.csv", "generated/map/*.csv", "generated/map/*.json",
+            "js/flags/flags.js", "flags.html", "data/flags/*.txt", "generated/flags/groups.json", "data/map/city/index.csv", "generated/welle/back.json"]
+# ...but not the city detail maps (generated/map/city/<wikidata>.txt, tools/map/citymaps.py): a city's is read only when the map is
 # zoomed in on it, and all of them would be tens of MB for the few a visitor looks at -- the service worker keeps each
 # one the first time it is read (sw.js), in the copy of the version it came with; only their index is in the package
-LAZY = ["data/map/city/*.txt"]
+LAZY = ["generated/map/city/*.txt"]
 
 
 def main():

@@ -149,6 +149,51 @@ def onto(ll, j, p):
     return best[1], best[2], lonlat(best[3])[0]
 
 
+DOWN_SOURCES = 60    # (down_path: at most this many sources tried -- those with the longest ways out first)
+
+
+def down_path(adj, nodes, lines):
+    """(2026-12-12, the user's: "the Ob is still split into disconnected parts") A TRUNK FOLLOWS THE FLOW: OSM draws a
+    waterway the way it flows, so a river's trunk is the longest of the shortest DOWNSTREAM paths from a source (a node
+    no piece flows into) to a sink (one no piece flows out of). The undirected diameter went down the Ob to 66.25 N and
+    670 km back up the Malaya Ob to a braid's dangling head -- unloop then cut the real lower Ob out as a "loop".
+    -> [(piece, forward)], or None (no downstream path, or one under half the diameter's length: directions muddled)"""
+    out_e, indeg = collections.defaultdict(list), collections.Counter()
+    for u in nodes:
+        for v, k, fw, L in adj[u]:
+            if fw:
+                out_e[u].append((v, k, L)); indeg[v] += 1
+    sources = [u for u in nodes if out_e[u] and not indeg[u]]
+    sinks = {u for u in nodes if indeg[u] and not out_e[u]}
+    if not sources or not sinks:
+        return None
+    if len(sources) > DOWN_SOURCES:
+        sources = sorted(sources, key=lambda u: -sum(L for _, _, L in out_e[u]))[:DOWN_SOURCES]
+    best = None
+    for s in sources:
+        dist, back, h = {s: 0.0}, {}, [(0.0, s)]
+        while h:
+            d, u = heapq.heappop(h)
+            if d > dist[u]:
+                continue
+            for v, k, L in out_e[u]:
+                if d + L < dist.get(v, np.inf):
+                    dist[v] = d + L; back[v] = (u, k); heapq.heappush(h, (d + L, v))
+        for t in sinks:
+            if t in dist and (best is None or dist[t] > best[0]):
+                best = (dist[t], s, t, back)
+    if best is None:
+        return None
+    total = sum(L for u in nodes for _, _, fw, L in adj[u] if fw)
+    if best[0] < 0.25 * total and total > 50:                # (a downstream path far shorter than the river: ways reversed)
+        return None
+    _, s, t, back = best
+    steps, v = [], t
+    while v != s:
+        u, k = back[v]; steps.append((k, True)); v = u
+    return steps[::-1]
+
+
 def trunks(lines):
     """each river's pieces as a graph: of each connected part, the way between its two ends farthest apart, as one line
     following the flow -> [(river, trunk line, its pieces, [the other pieces])]"""
@@ -178,14 +223,16 @@ def trunks(lines):
                 return max(dist, key=dist.get), back, dist
             a, _, dist = far(start)
             seen |= set(dist)
-            b, back, _ = far(a)
-            steps, v = [], b
-            while v != a:
-                u, k, fw = back[v]; steps.append((k, fw)); v = u
-            steps.reverse()                                  # a -> b
-            with_flow = sum(km(lines[k][0]) * (1 if fw else -1) for k, fw in steps)
-            if with_flow < 0:                                # (the flow is b -> a)
-                steps = [(k, not fw) for k, fw in reversed(steps)]
+            steps = down_path(adj, set(dist), lines)
+            if steps is None:                                # (no downstream path -- the ways' directions muddled: the diameter)
+                b, back, _ = far(a)
+                steps, v = [], b
+                while v != a:
+                    u, k, fw = back[v]; steps.append((k, fw)); v = u
+                steps.reverse()                              # a -> b
+                with_flow = sum(km(lines[k][0]) * (1 if fw else -1) for k, fw in steps)
+                if with_flow < 0:                            # (the flow is b -> a)
+                    steps = [(k, not fw) for k, fw in reversed(steps)]
             parts = [lines[k][0] if fw else lines[k][0][::-1] for k, fw in steps]
             c = np.vstack([parts[0]] + [q[1:] for q in parts[1:]]) if parts else None
             used = {k for k, _ in steps}
@@ -330,10 +377,25 @@ def free_ends(kept, attached):
     return lambda q: n[pkey(q)] == 1 and pkey(q) not in attached
 
 
+def tributary(kept, props, M, L, q, mouth):
+    """is line M a tributary of line L's river, where L ends at q? -- Wikidata says M's river flows into L's; or M's own
+    downstream end is within JOIN_KM of q (it flows in here) and its river is the shorter (2026-12-10: the Kazym by the
+    Ob's end, no item of its own on the map)"""
+    wl, wm = props.get(kept[L][1], {}).get("wikidata"), props.get(kept[M][1], {}).get("wikidata")
+    if wl and wm and mouth.get(wm) == wl:
+        return True
+    if kept[M][1] == kept[L][1] or km(np.array([kept[M][0][-1], q])) > JOIN_KM:
+        return False
+    size = lambda r: props.get(r, {}).get("river_km") or 0
+    return size(kept[M][1]) < size(kept[L][1])
+
+
 def joins(kept, inserts, idx, attached, props):
     """free ends onto the line they are at: an end within TOUCH_KM, a downstream end (or a side arm's) within JOIN_KM -> {line: (point
     before its start, point after its end)} (kept apart: the points put into a line are counted on it as it was)"""
     free, ext, n = free_ends(kept, attached), {}, 0
+    mouth = mouths_of({props[rid].get("wikidata") for _, rid, _ in kept} - {None})
+    own_tributary = 0
     for L, (c, rid, trunk) in enumerate(kept):
         for last in (False, True):
             q = c[-1] if last else c[0]
@@ -346,12 +408,15 @@ def joins(kept, inserts, idx, attached, props):
             M = int(idx.line[i[0]]); s, t, r = onto(kept[M][0], int(idx.seg[i[0]]), p[0])
             if km(np.array([q, r])) >= most:
                 continue
+            if last and trunk and tributary(kept, props, M, L, q, mouth):                         # (2026-12-10, the user's: "even the Ob is non-continuous" -- a
+                own_tributary += 1                               #  river's end is not carried onto its own tributary: the Ob's
+                continue                                     #  where its channels change name, onto the Kazym. Left free, onward
+                                                             #  takes it on along its channels to its own line further down)
             inserts[M].append((s, t, r)); attached.add(pkey(r))
             h, e = ext.get(L, (None, None)); ext[L] = (h, r) if last else (r, e); n += 1
-    log(f"{n:,} free ends carried onto the line they are at")
+    log(f"{n:,} free ends carried onto the line they are at ({own_tributary:,} not: a river's end onto its own tributary)")
     # INTO THE RIVER IT FLOWS INTO: a trunk's downstream end still free, within MOUTH_JOIN_KM of a line of the river
     # Wikidata gives as its mouth (P403: the Illinois into the Mississippi, the Havel into the Elbe), carried onto it
-    mouth = mouths_of({props[rid].get("wikidata") for _, rid, _ in kept} - {None})
     lines_of = collections.defaultdict(list)
     for M, (c, rid, _) in enumerate(kept):
         if props[rid].get("wikidata"): lines_of[props[rid]["wikidata"]].append(M)
@@ -373,6 +438,101 @@ def joins(kept, inserts, idx, attached, props):
             h, _ = ext.get(L, (None, None)); ext[L] = (h, r); m += 1
     log(f"{m:,} free mouths carried onto the river Wikidata says they flow into (within {MOUTH_JOIN_KM:.0f} km)")
     return ext
+
+
+ARM_MIN_KM = 5.0     # (arms: an arm this long at least)
+ARM_END_KM = 2.0     # ...both its ends this near its river's line (or one of them this near the coast: a delta's arm)
+ARM_APART_KM = 0.5   # ...and its middle this far from it (not the river's own channel again)
+# (2026-12-12) A DELTA'S BRANCHES NAMED FOR THEMSELVES, not for their river: OSM's names of a river's (Wikidata item's)
+# branches, drawn as that river like the arms named for it -- the Nile's Rosetta and Damietta branches
+DELTA_ARMS = {"Q3392": ["فرع رشيد", "فرع دمياط", "Rosetta Branch", "Damietta Branch", "Rosetta branch", "Damietta branch"]}
+
+
+def arms(kept, water, props):
+    """(2026-12-10, the user's: "we should trace following other names as well when river splits and it's fine to follow
+    both paths as in case of Ob") A RIVER'S ARMS: an OSM way named for its river with a word more -- Малая Обь, протока
+    Юганская Обь, Mosoni-Duna, Szentendrei-Duna, Alte Donau -- and without an item of its own, is a channel of that
+    river: its ways joined by name, an arm that leaves the river and comes back to it (both its ends within ARM_END_KM
+    of the river's line, or one of them at the coast: a delta's arm) is drawn as the river. A way so named that meets
+    the river at one end only is a tributary (Little Big Creek beside Big Creek) and is left; one named as a river drawn
+    of its own (the Malý Dunaj) is that river."""
+    import re
+    from water import read_tile, TILE, TILES
+    words = lambda n: tuple(re.findall(r"\w+", (n or "").lower()))
+    lines_of = collections.defaultdict(list)
+    for L, (c, rid, _) in enumerate(kept):
+        lines_of[rid].append(L)
+    drawn = set()                                            # (every name a drawn river bears: an arm so named is that river)
+    for p in props.values():
+        for n in [p.get("name"), p.get("name_local")] + list(p.get("names_local") or []):
+            if n: drawn.add(words(n))
+    want = {}                                                # (a river's own name, as words -> its id; the longest river of that name)
+    for rid, Ls in lines_of.items():
+        p = props.get(rid, {})
+        total = sum(km(kept[L][0]) for L in Ls)
+        if total < 100:
+            continue
+        for n in {p.get("name"), p.get("name_local")} - {None}:
+            w = words(n)
+            if w and len("".join(w)) >= 3 and (w not in want or want[w][1] < total):
+                want[w] = (rid, total)
+    arm_of = {}                                              # (a delta branch's name -> its river: DELTA_ARMS)
+    for rid, p in props.items():
+        for n in DELTA_ARMS.get(p.get("wikidata"), ()):
+            if rid in lines_of:
+                arm_of[n] = rid
+                want.setdefault(words(p.get("name")), (rid, 0))
+    tiles = set()
+    for rid, _ in want.values():
+        for L in lines_of[rid]:
+            for x, y in kept[L][0][::20]:
+                tiles.add((int(np.floor(x / TILE)), int(np.floor(y / TILE))))
+    found = collections.defaultdict(list)                    # ((river, the arm's name) -> its ways)
+    for i, j in sorted(tiles):
+        if not os.path.exists(os.path.join(TILES, f"{i}_{j}.pkl")):
+            continue
+        for s_, g, oid, name, wd, w in read_tile(i, j):
+            if g == "line" and name in arm_of:
+                found[(arm_of[name], name)].append((oid, shapely.from_wkb(w))); continue
+            if g != "line" or not name or wd:
+                continue
+            ws = words(name)
+            if ws in drawn or ws in want:
+                continue
+            hit = None
+            for k in range(len(ws)):                         # (the river's name within it, as whole words)
+                for m in range(k + 1, min(len(ws), k + 4) + 1):
+                    if ws[k:m] in want and (hit is None or m - k > len(hit)):
+                        hit = ws[k:m]
+            if hit:
+                found[(want[hit][0], name)].append((oid, shapely.from_wkb(w)))
+    added, why = 0, collections.Counter()
+    for (rid, name), ways in found.items():
+        seen, parts = set(), []
+        for oid, g in ways:
+            if oid in seen: continue
+            seen.add(oid); parts.append(g)
+        merged = shapely.line_merge(shapely.union_all(parts))
+        own = shapely.MultiLineString([kept[L][0] for L in lines_of[rid] if len(kept[L][0]) > 1])
+        for g in shapely.get_parts(merged):
+            c = shapely.get_coordinates(g)
+            if len(c) < 2 or km(c) < ARM_MIN_KM:
+                why["short"] += 1; continue
+            near = lambda q, k: own.distance(shapely.Point(q)) < deg_at(k, q[1])
+            at_coast = lambda q: len(water.coast_tree.query(shapely.Point(q), predicate="dwithin", distance=deg_at(ARM_END_KM, q[1]))) > 0
+            a, b = near(c[0], ARM_END_KM), near(c[-1], ARM_END_KM)
+            if not ((a and b) or (a and at_coast(c[-1])) or (b and at_coast(c[0]))):
+                why["meets its river at one end only"] += 1; continue
+            mid = c[len(c) // 2]
+            if near(mid, ARM_APART_KM):
+                why["along the river itself"] += 1; continue
+            if b and not a:                                  # (drawn from the river: the end on it first)
+                c = c[::-1]
+            kept.append((c, rid, False)); added += 1
+            why[props.get(rid, {}).get("name") or rid] += 0
+    log(f"arms: {added:,} channels named for their river drawn as it ({len(found):,} names looked at; not: "
+        f"{ {k: v for k, v in why.items() if v} })")
+    return kept
 
 
 def mouths_of(qids):
@@ -413,9 +573,11 @@ def water_of(world):
     """the map's own water, as drawn: its land (the rest is sea), its lakes, its coast"""
     arcs = decode(world)
     geoms = [g for k in ("continents", "islands", "land") for g in world["objects"].get(k, {"geometries": []})["geometries"]]   # (land: a file of before the split)
-    land = [shapely.Polygon(ring(arcs, g["arcs"][0]), [ring(arcs, h) for h in g["arcs"][1:]]) for g in geoms if g["type"] == "Polygon"]
-    land += [shapely.Polygon(ring(arcs, p[0]), [ring(arcs, h) for h in p[1:]]) for g in geoms if g["type"] == "MultiPolygon" for p in g["arcs"]]
-    lg = [(g, a) for g in world["objects"]["lakes"]["geometries"] for a in ([g["arcs"]] if g["type"] == "Polygon" else g["arcs"])]
+    ok = lambda r: len(r) >= 4                                # (a ring the grid shrank under 4 points: none)
+    poly = lambda p: shapely.Polygon(ring(arcs, p[0]), [h for h in (ring(arcs, h) for h in p[1:]) if ok(h)])
+    land = [poly(g["arcs"]) for g in geoms if g["type"] == "Polygon" and ok(ring(arcs, g["arcs"][0]))]
+    land += [poly(p) for g in geoms if g["type"] == "MultiPolygon" for p in g["arcs"] if ok(ring(arcs, p[0]))]
+    lg = [(g, a) for g in world["objects"]["lakes"]["geometries"] for a in ([g["arcs"]] if g["type"] == "Polygon" else g["arcs"]) if ok(ring(arcs, a[0]))]
     lakes = [shapely.Polygon(ring(arcs, a[0])) for g, a in lg]
     dammed = np.array([g.get("properties", {}).get("type") == "reservoir" for g, a in lg])
     coast_ids = sorted({i if i >= 0 else ~i for line in world["objects"]["coastline"]["geometries"][0]["arcs"] for i in line})
@@ -529,9 +691,11 @@ def onward(kept, water, idx, props, attached):
         P = shapely.Point(q)
         if len(water.lake_tree.query(P, predicate="dwithin", distance=deg_at(LAKE_KM, q[1]))) or len(water.coast_tree.query(P, predicate="dwithin", distance=deg_at(TOUCH_KM, q[1]))):
             continue
-        d, _ = idx.near(xyz(q[None]), reach=int(np.ceil((JOIN_KM + STEP_KM) / SEP_KM)), skip=L)
-        if d[0] < JOIN_KM + STEP_KM:                         # (joins carries it onto that line)
-            continue
+        d, ii = idx.near(xyz(q[None]), reach=int(np.ceil((JOIN_KM + STEP_KM) / SEP_KM)), skip=L)
+        if d[0] < JOIN_KM + STEP_KM:                         # (joins carries it onto that line -- unless that line is its own
+            M = int(idx.line[ii[0]])                         #  tributary: the Ob's end by the Kazym, where its channels change
+            if not (trunk and tributary(kept, props, M, L, q, mouth)):   #  name -- 2026-12-10)
+                continue
         todo.append((int(np.floor(q[0] / TILE)), int(np.floor(q[1] / TILE)), L))
     log(f"onward: {len(todo):,} free ends short of the water")
     for i, j, L in sorted(todo):
@@ -603,7 +767,15 @@ def onward(kept, water, idx, props, attached):
         segs, cur = [], (rid, [c])
         for k, st in zip(path, steps):
             nm = row(k)[1]
-            lab = rid if same or own(k) and nm is not None else (f"w:{nm}@{round(st[0][0] / 5)}_{round(st[0][1] / 5)}" if nm else cur[0])
+            # (2026-12-12, the user's: "we cannot stop a river like that -- that rule is higher priority": a long river
+            #  carried seaward to its own water is that river all the way -- the Nile through its delta, the Rosetta
+            #  branch's name (فرع رشيد) kept among its other names)
+            if seaward and nm is not None and not own(k):
+                nl = props[rid].get("names_local") or []
+                nl = nl.split("|") if isinstance(nl, str) else nl
+                if nm not in nl:
+                    props[rid]["names_local"] = list(nl) + [nm]
+            lab = rid if same or seaward or own(k) and nm is not None else (f"w:{nm}@{round(st[0][0] / 5)}_{round(st[0][1] / 5)}" if nm else cur[0])
             if lab != cur[0]:
                 segs.append(cur); start = cur[1][-1][-1]
                 cur = (lab, [start[None], st])
@@ -758,10 +930,24 @@ def ne_fill(kept, attached, water, props):
     ends_of = collections.Counter((same(rid), pkey(q)) for c, rid, _ in kept for q in (c[0], c[-1]))   #  Brahmaputra's: by its item)
     mouth = mouths_of({p.get("wikidata") for p in props.values()} - {None})   # (and on into the river it flows into, as
     onto = lambda r: [same(r)] + ([mouth[props[r]["wikidata"]]] if props.get(r, {}).get("wikidata") in mouth else [])   #  Wikidata has it: the Yarlung Tsangpo's end, the Brahmaputra's start)
+    by_river = collections.defaultdict(list)
+    for M, (c, rid, _) in enumerate(kept):
+        if len(c) > 1:
+            by_river[same(rid)].append(M)
+    river_geom = {}
+    def geom_of(r_, skip=None):                              # (a river's lines, one but `skip`)
+        ls = [kept[M][0] for M in by_river.get(r_, ()) if M != skip]
+        return shapely.MultiLineString(ls) if ls else None
     starts = collections.defaultdict(list)                   # (a start no line of its own river meets: a tributary
     for M, (c, rid, _) in enumerate(kept):                   #  joining there does not make it less a restart)
         if ends_of[(same(rid), pkey(c[0]))] == 1:
+            # (2026-12-12: and no line of its river passes it -- the Po's delta branch at 12.05 E starts ON the Po, and
+            #  the Adda had been filled 170 km along Natural Earth's Po to it)
+            G = geom_of(same(rid), skip=M)
+            if G is not None and G.distance(shapely.Point(c[0])) < deg_at(TOUCH_KM, c[0][1]):
+                continue
             starts[same(rid)].append(M)
+    alltree = shapely.STRtree([shapely.LineString(c) if len(c) > 1 else shapely.Point(c[0]) for c, _, _ in kept])
     used, n, why = set(), 0, collections.Counter()
     for L, (c, rid, trunk) in enumerate(kept):
         q = c[-1]
@@ -773,6 +959,9 @@ def ne_fill(kept, attached, water, props):
         near = tree.query(P, predicate="dwithin", distance=deg_at(NE_NEAR_KM, q[1])).tolist()
         if not near:
             why["no centerline at the end"] += 1; continue
+        into_r = [r_ for r_ in onto(rid)[1:]]                # (the river it flows into within JOIN_KM already: joined there, not filled on)
+        if any((G := geom_of(r_)) is not None and G.distance(P) < deg_at(JOIN_KM + 1, q[1]) for r_ in into_r):
+            why["at the river it flows into"] += 1; continue
         best = None
         for M in [M for r_ in onto(rid) for M in starts.get(r_, ())]:
             if M == L or M in used:
@@ -795,11 +984,32 @@ def ne_fill(kept, attached, water, props):
                     best = (dkm, M, sub)
         if not best:
             why["no restart near the centerline"] += 1
+        if best and shadows(best[2], alltree, kept, {L, best[1]}, rid):
+            why["along another river"] += 1; best = None
         if best:
             dkm, M, sub = best; used.add(M)
             kept[L] = (np.vstack((c, sub, kept[M][0][:1])), rid, trunk); n += 1
     log(f"ne_fill: {n:,} gaps in a river filled along Natural Earth's centerlines (up to {NE_FILL_KM:.0f} km); not: {dict(why)}")
     return kept
+
+
+SHADOW_KM = 20.0     # (a fill or a way onward that runs this long within SEP_KM of another river's line: that river, not this one)
+
+
+def shadows(sub, tree, kept, skip, rid):
+    """does the stretch run along another river's line -- SHADOW_KM of it within SEP_KM (the Adda along the Po)?"""
+    S, _, _, along = samples(np.asarray(sub))
+    if len(S) < 2 or along[-1] < SHADOW_KM:
+        return False
+    ll = lonlat(S)
+    pts = shapely.points(ll)
+    near = np.zeros(len(S), bool)
+    for k in tree.query(shapely.buffer(shapely.LineString(sub), SEP_KM / 111.0)).tolist():
+        if k in skip or kept[k][1] == rid:
+            continue
+        near |= shapely.distance(pts, tree.geometries[k]) * 111.0 < SEP_KM
+    step = np.diff(along, prepend=0.0)
+    return float(step[near].sum()) >= SHADOW_KM
 
 
 class WatchCounter:
@@ -1058,6 +1268,111 @@ def mouth_fill(kept, attached, water, props):
     return kept
 
 
+OUTLET_KM, OUTLET_UP = 60.0, 20.0   # (outlets: a free downstream end this near water followed down the ground to it; the water no higher than this over it)
+
+
+def outlets(kept, attached, water, props):
+    """(2026-12-11, the user's: "no river ending without any continuation in another river or lake") A RIVER INTO THE
+    NEAREST WATER: a downstream end still free after every fill above (not by the coast, MOUTH_KM, nor at a lake, LAKE_KM)
+    is carried down the ground to the nearest water within OUTLET_KM -- the cheapest way over the heights
+    (local/map/raw/dem) to any cell of another river's line, a lake's shore or the coast, reached no higher than
+    OUTLET_UP m over the end (not up onto a river above it, nor back to its own tributary). Not over a ridge
+    (DEM_RIDGE), not winding (MOUTH_WIND), not across a plain the heights show no valley in for over 30 km (a river
+    that ends inland -- the Finke, the Tarim, a wadi -- stays as it is: its water does end there). The way ends on a
+    point of that water's line: a river's is made a junction by joins(), the coast's and a shore's by mouths() and
+    tools/map/borders.py."""
+    import ground
+    D = ground.heights()
+    if D is None:
+        log("outlets: no heights -- skipped"); return kept
+    free = free_ends(kept, attached)
+    all_tree = shapely.STRtree([shapely.LineString(c) if len(c) > 1 else shapely.Point(c[0]) for c, _, _ in kept])
+    heads = collections.defaultdict(set)
+    for c, rid, _ in kept:
+        heads[pkey(c[0])].add(one_river(rid, props))
+    n, why, far = 0, collections.Counter(), []
+    for L, (c, rid, trunk) in enumerate(kept):
+        q = c[-1]
+        if not free(q) or len(c) < 2:
+            continue
+        P = shapely.Point(q)
+        if len(water.coast_tree.query(P, predicate="dwithin", distance=deg_at(MOUTH_KM, q[1]))) or \
+                len(water.lake_tree.query(P, predicate="dwithin", distance=deg_at(LAKE_KM, q[1]))):
+            continue
+        if heads[pkey(q)] - {one_river(rid, props)}:          # (it goes on as another river from here)
+            continue
+        me = one_river(rid, props)
+        reach = deg_at(OUTLET_KM, q[1])
+        geoms = [kept[K][0] for K in all_tree.query(P, predicate="dwithin", distance=reach).tolist()
+                 if K != L and one_river(kept[K][1], props) != me and len(kept[K][0]) > 1]
+        geoms += [np.asarray(water.lakes[k].exterior.coords) for k in water.lake_tree.query(P, predicate="dwithin", distance=reach).tolist()]
+        geoms += [np.asarray(water.coast[k].coords) for k in water.coast_tree.query(P, predicate="dwithin", distance=reach).tolist()]
+        if not geoms:
+            why["nothing within reach"] += 1; far.append(props.get(rid, {}).get("name")); continue
+        box = (q[0] - reach, q[1] - OUTLET_KM / 111.2, q[0] + reach, q[1] + OUTLET_KM / 111.2)
+        w = ground.window(D, box, 0.05, max_cells=6e5)
+        if w is None:
+            continue
+        E, X, Y, st = w
+        cell = lambda p_: (int(np.clip(round((Y[0, 0] - p_[1]) * 60 / st), 0, E.shape[0] - 1)), int(np.clip(round((p_[0] - X[0, 0]) * 60 / st), 0, E.shape[1] - 1)))
+        inside = lambda p_: box[0] <= p_[0] <= box[2] and box[1] <= p_[1] <= box[3]
+        goal = {}
+        for C in geoms:                                      # (the water's cells, densified: a point every half cell)
+            for a_, b_ in zip(C[:-1], C[1:]):
+                if not (inside(a_) or inside(b_)): continue
+                k = max(1, int(np.ceil(np.abs(b_ - a_).max() * 120 / st)))
+                for f in np.linspace(0, 1, k + 1):
+                    pt = a_ + (b_ - a_) * f; u = cell(pt)
+                    if 0 < u[0] < E.shape[0] - 1 and 0 < u[1] < E.shape[1] - 1:
+                        goal.setdefault(u, pt)
+        a = cell(q)
+        goal.pop(a, None)
+        if not goal:
+            why["nothing within reach"] += 1; far.append(props.get(rid, {}).get("name")); continue
+        ea = float(E[a]) if E[a] >= 0 else 0.0
+        cost = 1.0 + np.maximum(0.0, E - ea) / 10.0
+        dist = np.full(E.shape, np.inf); dist[a] = 0.0; prev = {}; heap = [(0.0, a)]; hit = None
+        while heap:
+            d0, u = heapq.heappop(heap)
+            if d0 > dist[u]:
+                continue
+            if u in goal and float(E[u]) <= ea + OUTLET_UP:
+                hit = u; break
+            for dr in (-1, 0, 1):
+                for dc in (-1, 0, 1):
+                    if dr or dc:
+                        v = (u[0] + dr, u[1] + dc)
+                        if 0 <= v[0] < E.shape[0] and 0 <= v[1] < E.shape[1]:
+                            nd = d0 + cost[v] * (1.4142 if dr and dc else 1.0)
+                            if nd < dist[v]:
+                                dist[v] = nd; prev[v] = u; heapq.heappush(heap, (nd, v))
+        if hit is None:
+            why["no way down"] += 1; far.append(props.get(rid, {}).get("name")); continue
+        path, u = [], hit
+        while u != a:
+            path.append(u); u = prev[u]
+        path = path[::-1][:-1]
+        if max((float(E[v]) for v in path), default=ea) > ea + DEM_RIDGE:
+            why["over a ridge"] += 1; continue
+        end = goal[hit]
+        straight = km(np.array([q, end]))
+        if straight > OUTLET_KM * 1.2:
+            why["too far"] += 1; far.append(props.get(rid, {}).get("name")); continue
+        way = np.vstack(([q], np.array([[X[v], Y[v]] for v in path]).reshape(-1, 2), [end]))
+        for _ in range(3):                                   # (smoothed: Chaikin's, the ends kept)
+            Q = 0.75 * way[:-1] + 0.25 * way[1:]; R_ = 0.25 * way[:-1] + 0.75 * way[1:]
+            way = np.vstack(([way[0]], np.column_stack((Q, R_)).reshape(-1, 2), [way[-1]]))
+        hs = [float(E[v]) for v in path] + [ea]
+        if straight > 30 and max(hs) - min(hs) < DEM_RELIEF:
+            why["flat"] += 1; far.append(props.get(rid, {}).get("name")); continue
+        if km(way) > MOUTH_WIND * straight + 5:
+            why["winding"] += 1; continue
+        kept[L] = (np.vstack((c, way[1:])), rid, trunk); n += 1
+    log(f"outlets: {n:,} rivers carried down the ground into the nearest water; not: {dict(why)}"
+        + (f"; ending inland: {', '.join(sorted({str(x) for x in far})[:40])}" if far else ""))
+    return kept
+
+
 def mouths(kept, world, attached, water):
     """the free downstream ends: cut at the coast if in the sea, carried on to it if near -> (kept, the points into the coast)"""
     land_tree, lakes, lake_tree = water.land_tree, water.lakes, water.lake_tree
@@ -1146,6 +1461,71 @@ def shore(a, b, lakes):
     return x[np.argmin(np.linalg.norm(x - b, axis=1))][None] if len(x) else a[None]
 
 
+LAST_KM = 5.0        # (last_ends) a downstream end still free this near a shore or another line: carried onto it
+ON_KM = 0.05         # ...one this near a shore's line is on it already
+
+
+def last_ends(kept, water, props):
+    """(2026-12-11, the user's: "not have a river ending without any continuation in another river or lake") THE LAST
+    LOOK AT THE ENDS: the stages after joins -- the mouths, the stretches across lakes cut out, the loops cut out -- leave
+    some downstream ends free again a little short of what they flow into (the Reuss 0.6 km short of the Aare). Each
+    still touching nothing, not on a shore's line, is carried the straight way onto the nearest within LAST_KM: a point
+    of the coast's or a lake's line (its own point, so the end is one of the shore's), or another river's line (the point
+    put into it, so it is cut there: a junction) -- never onto its own tributary (joins' rule)."""
+    q = config.QUANT_DEG
+    key = lambda p: (int(round((p[0] + 180) / q)), int(round((p[1] + 90) / q)))
+    count = collections.Counter()
+    on_line = collections.defaultdict(set)
+    for L, (c, _, _) in enumerate(kept):
+        if len(c) < 2: continue
+        count[key(c[0])] += 1; count[key(c[-1])] += 1
+        for p in c: on_line[key(p)].add(L)
+    shore = [np.asarray(g.exterior.coords) for g in water.lakes] + [np.asarray(g.coords) for g in water.coast]
+    sp = np.vstack(shore); stree = cKDTree(xyz(sp))
+    lines = [shapely.LineString(c) if len(c) >= 2 else None for c, _, _ in kept]
+    ltree = shapely.STRtree([l if l is not None else shapely.Point(0, 0) for l in lines])
+    mouth = mouths_of({props[rid].get("wikidata") for _, rid, _ in kept} - {None})
+    n, why, add = collections.Counter(), collections.Counter(), collections.defaultdict(list)
+    for L, (c, rid, trunk) in enumerate(kept):
+        if len(c) < 2: continue
+        e = c[-1]; k = key(e)
+        if count[k] > 1 or len(on_line[k]) > 1: continue          # (meets another line)
+        P = shapely.Point(e); reach = deg_at(LAST_KM, e[1])
+        sd = min([water.lakes[i].exterior.distance(P) for i in water.lake_tree.query(P, predicate="dwithin", distance=reach).tolist()] +
+                 [water.coast[i].distance(P) for i in water.coast_tree.query(P, predicate="dwithin", distance=reach).tolist()], default=np.inf)
+        if sd <= deg_at(ON_KM, e[1]):
+            continue                                              # (on the shore already)
+        best = None
+        d, i = stree.query(xyz(np.array([e]))[0], distance_upper_bound=LAST_KM / R)
+        if np.isfinite(d):
+            best = (d * R, "water", sp[i])
+        for M in ltree.query(P, predicate="dwithin", distance=reach).tolist():
+            if M == L or lines[M] is None: continue
+            r = shapely.ops.nearest_points(lines[M], P)[0]
+            dk = km(np.array([e, [r.x, r.y]]))
+            if dk >= LAST_KM or (best and dk >= best[0]): continue
+            if tributary(kept, props, M, L, e, mouth):
+                why["own tributary"] += 1; continue
+            best = (dk, M, np.array([r.x, r.y]))
+        if best is None:
+            why["nothing within reach"] += 1; continue
+        dk, to, r = best
+        kept[L] = (np.vstack((c, r[None])), rid, trunk)
+        if to == "water": n["onto a shore"] += 1
+        else: add[to].append(r); n["into another line"] += 1
+    for M, rs in add.items():                                     # (the points put into the lines they meet: at their nearest segment)
+        c, rid, trunk = kept[M]
+        for r in rs:
+            A, B = c[:-1], c[1:]; AB = B - A; LL = (AB * AB).sum(1)
+            t = np.clip(((r - A) * AB).sum(1) / np.where(LL > 0, LL, 1), 0, 1)
+            j = int(np.argmin(np.hypot(*(A + AB * t[:, None] - r).T)))   # (the segment it lies on)
+            if not (np.allclose(r, c[j]) or np.allclose(r, c[j + 1])):
+                c = np.vstack((c[:j + 1], r[None], c[j + 1:]))
+        kept[M] = (c, rid, trunk)
+    log(f"last_ends: {dict(n)} carried onto what they were short of (within {LAST_KM:g} km); not: {dict(why)}")
+    return kept
+
+
 def through_lakes(kept, water):
     """(2026-12-03) A RIVER THROUGH A LAKE stops at its shore and goes on from the shore where it leaves: its line
     across the lake (OSM's centerline over the water, or water.py's bridge over a gap) is cut out where it runs
@@ -1226,6 +1606,67 @@ def crossings(c):
     return None
 
 
+
+DUP_SHARE = 0.6       # (a river with no Wikidata item lying this much along a larger river's line: that river again)
+TAIL_KM = 5.0         # (a river's last stretch this long or more along a larger river: it has met it -- it ends there)
+
+
+def unshadow(kept, props):
+    """(2026-12-12: mapcheck's RIVERS -- Tel and Ong both drawn on to the Mahanadi side by side, Caine and San Pedro
+    into the Grande, the Mitta Mitta along the Murray; "Iguaçu" a second line along the Iguazu) ONE LINE A VALLEY:
+    a river of no Wikidata item whose line lies DUP_SHARE or more within SEP_KM of a larger river's is dropped (the
+    same water under another spelling); a river whose last TAIL_KM or more runs within SEP_KM of a larger river's line
+    ends where that begins, on the larger river's nearest point (so the two meet)."""
+    size = lambda rid: (float(props.get(rid, {}).get("river_km") or 0), props.get(rid, {}).get("wikipedias") or 0)
+    geoms = [shapely.LineString(c) if len(c) > 1 else None for c, _, _ in kept]
+    ok = [k for k, g in enumerate(geoms) if g is not None]
+    tree = shapely.STRtree([geoms[k] for k in ok])
+    sep = SEP_KM / 111.2
+    def near_larger(k, pts):                                 # (per point: the larger river's piece it lies by, or -1)
+        rid = kept[k][1]
+        P = shapely.points(pts)
+        out = np.full(len(pts), -1)
+        pi, gi = tree.query(P, predicate="dwithin", distance=sep)
+        for a, b in zip(pi.tolist(), gi.tolist()):
+            j = ok[b]
+            if kept[j][1] != rid and size(kept[j][1]) > size(rid):
+                out[a] = j
+        return out
+    # the duplicates
+    by = collections.defaultdict(list)
+    for k in ok:
+        by[kept[k][1]].append(k)
+    drop = set()
+    for rid, ks in by.items():
+        if props.get(rid, {}).get("wikidata"):
+            continue
+        n = m = 0
+        for k in ks:
+            pts = shapely.get_coordinates(shapely.segmentize(geoms[k], 0.01))
+            nl = near_larger(k, pts); n += len(pts); m += int((nl >= 0).sum())
+        if n and m >= DUP_SHARE * n:
+            drop.add(rid)
+    # the tails
+    out, cut = [], 0
+    for k, (c, rid, trunk) in enumerate(kept):
+        if rid in drop:
+            continue
+        if geoms[k] is not None and len(c) > 2:
+            nl = near_larger(k, c[:, :2])
+            if nl[-1] >= 0:
+                s = len(c) - 1
+                while s > 0 and nl[s - 1] >= 0:
+                    s -= 1
+                if km(c[s:]) >= TAIL_KM and s >= 1:
+                    B = kept[nl[-1]][0]
+                    v = c[s].copy(); v[:2] = B[np.argmin(((B[:, :2] - c[s, :2]) ** 2).sum(axis=1)), :2]   # (its end on the larger river's nearest point)
+                    c = np.vstack([c[:s + 1], v[None]])
+                    cut += 1
+        out.append((c, rid, trunk))
+    log(f"unshadow: {len(drop)} rivers dropped as a larger river's line again ({sorted(props.get(r, {}).get('name') or r for r in drop)[:30]}); "
+        f"{cut} lines ended where they meet the larger river they ran along")
+    return out
+
 def unloop(kept):
     """(2026-12-09, the user's: "a river crosses itself, which shouldn't happen") A LINE CROSSING ITS OWN COURSE: joins,
     fills and the ways onward can lead a line round and back over itself (a channel joined at both its ends, a fill
@@ -1268,13 +1709,17 @@ def main():
         kept = dem_fill(kept, attached, water, props)
     if os.environ.get("RIVERNET_DUMP"):                     # (the network after the gap fills, for re-running the stages after them)
         import pickle; pickle.dump((kept, inserts, idx, props, attached), open(os.environ["RIVERNET_DUMP"], "wb"))
+    kept = arms(kept, water, props)
     kept = mouth_fill(kept, attached, water, props)
+    kept = outlets(kept, attached, water, props)
     ext = joins(kept, inserts, idx, attached, props)
     kept = apply_inserts(kept, inserts, ext)
     kept, into = mouths(kept, world, attached, water)
     coast_points(world, into)
     kept = through_lakes(kept, water)
     kept = unloop(kept)
+    kept = unshadow(kept, props)
+    kept = last_ends(kept, water, props)
     # the arcs: every line cut at every junction (an end of another line on it), so a join is an arc's end
     q = config.QUANT_DEG
     grid = [np.column_stack((np.round((c[:, 0] + 180) / q), np.round((c[:, 1] + 90) / q))).astype(np.int64) for c, _, _ in kept]

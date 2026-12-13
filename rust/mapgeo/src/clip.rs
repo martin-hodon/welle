@@ -410,7 +410,10 @@ impl ClipLine for CircleLine {
                 }
             }
         }
-        if v && (self.point0.is_none() || !point_equal([self.point0.unwrap()[0], self.point0.unwrap()[1]], [point1[0], point1[1]])) {
+        // (a point equal to the last left out, as d3 does -- but not a node written twice on purpose, trace.rs MARK_NODES:
+        //  the page's curves read the pair as a corner; 2026-12-11, it was lost here on the globe and close up)
+        let twice = crate::trace::marking() && self.point0.is_some_and(|p| p[0] == point1[0] && p[1] == point1[1]);
+        if v && (self.point0.is_none() || twice || !point_equal([self.point0.unwrap()[0], self.point0.unwrap()[1]], [point1[0], point1[1]])) {
             out.point(point1[0], point1[1], 0.0);
         }
         self.point0 = Some(point1); self.v0 = v; self.c0 = code;

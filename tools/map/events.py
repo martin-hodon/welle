@@ -20,7 +20,7 @@ from dates import days, julian, year_text
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 RAW = os.path.join(ROOT, "local/map/raw/wd_events.json")
-OUT = os.path.join(ROOT, "data/map/events.csv")
+OUT = "events"                                   # (the list: data/map/events.main.csv + events.more.csv, tools/map/lists.py)
 # (kind, Wikidata class -- with every class under it --, the Wikipedias that must write about one): the more specific first
 KINDS = [("siege", "Q188055", 10), ("battle", "Q178561", 10), ("peace treaty", "Q625298", 8), ("treaty", "Q131569", 12),
          ("assassination", "Q3882219", 10), ("massacre", "Q3199915", 15), ("coup", "Q45382", 12), ("revolution", "Q10931", 15),

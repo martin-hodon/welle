@@ -129,7 +129,8 @@ def rings_of(g):
 
 def main():
     os.makedirs(RAW, exist_ok=True)
-    rows = [r for r in csv.DictReader(open(os.path.join(ROOT, "data/map/monuments.csv"), encoding="utf-8")) if r["kind"] in KINDS]
+    import lists
+    rows = [r for r in lists.rows("monuments") if r["kind"] in KINDS]
     ids = lookup([r["wikidata"] for r in rows if not r["osm"].startswith(("relation/", "way/")) and r["wikidata"]])
     obj = {r["wikidata"]: r["osm"] if r["osm"].startswith(("relation/", "way/")) else ids.get(r["wikidata"]) for r in rows}
     wkt = shapes([o for o in obj.values() if o])

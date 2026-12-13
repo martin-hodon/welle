@@ -8,7 +8,7 @@ let back = null;                                                    // (a promis
 // first few lines (12), and how many there are in all. (key: one, or a list of them tried in turn -- the first found)
 export function welleLines(kind, key) {
   // (a failed read -- offline, no welle -- is not kept: the next thing asked for tries again)
-  back ??= fetch("data/welle/back.json").then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+  back ??= fetch("generated/welle/back.json").then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
     .catch(() => { back = null; return {}; });
   return back.then((b) => {
     const found = [key].flat().map((k) => b[kind]?.[k]).find(Boolean);

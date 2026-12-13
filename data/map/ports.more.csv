@@ -1,0 +1,814 @@
+# data/map/ports.more.csv -- the world's ports: Wikidata's in 5 Wikipedias or more (tools/map/ports.py)
+# [XX] Name: a country, its ports under it, the best known first; kind: sea, river, lake, container, fishing, naval, port;
+# wikipedias: how many write about it
+name,lon,lat,kind,wikipedias,wikidata
+
+[AL] Albania
+Port of Durrës,19.454,41.308,sea,15,Q3303198
+Port of Vlores,19.483,40.45,port,8,Q7231302
+Port of Sarandë,20.003,39.871,sea,6,Q7231260
+Port of Shëngjin,19.593,41.806,port,6,Q2532208
+
+[DZ] Algeria
+Port of Oran,-0.65,35.717,port,9,Q7231303
+Port of Skikda,6.917,36.883,port,5,Q23846114
+
+[AO] Angola
+Port of Luanda,13.242,-8.802,port,8,Q21420616
+Port of Lobito,13.547,-12.345,port,5,Q59537856
+Port of Namibe,12.133,-15.195,port,5,Q21411123
+
+[AG] Antigua and Barbuda
+Nelson's Dockyard,-61.764,17.008,port,24,Q1435206
+
+[AR] Argentina
+Grytviken,-36.508,-54.281,port,59,Q185672
+Puerto Madero,-58.365,-34.612,port,27,Q781553
+Port of Buenos Aires,-58.362,-34.585,port,11,Q7231100
+Port of Rosario,-60.618,-32.971,port,6,Q5307927
+
+[AW] Aruba
+Barcadera,-69.992,12.482,sea,6,Q88067928
+
+[AU] Australia
+IMO 9648714,123.32,-13.789,port,16,Q7240065
+Port of Melbourne,144.932,-37.842,port,11,Q2038062
+Flinders Bay,115.333,-34.35,port,8,Q3746612
+Port of Brisbane,153.168,-27.383,port,8,Q1064859
+Abbot Point,148.079,-19.883,sea,7,Q4664205
+HMAS Cerberus,145.187,-38.367,port,6,Q3124910
+Port Giles,137.767,-35.033,port,6,Q14159543
+Port of Port Hedland,118.575,-20.317,port,6,Q14935899
+Port Darwin,130.848,-12.471,port,5,Q22330172
+
+[AZ] Azerbaijan
+Port of Baku,49.526,40.234,port,21,Q4075924
+
+[BS] Bahamas
+Krishnapatnam Port,80.116,14.256,port,9,Q6437585
+
+[BH] Bahrain
+Mina Salman,50.607,26.201,port,12,Q4285320
+
+[BD] Bangladesh
+Port of Chittagong,91.8,22.313,sea,17,Q3348944
+Port of Mongla,89.583,22.483,port,16,Q1025642
+
+[BB] Barbados
+Port of Bridgetown,-59.632,13.106,port,5,Q7231089
+
+[BE] Belgium
+Port of Antwerp,4.337,51.27,sea,24,Q662529
+Port of Zeebrugge,3.206,51.334,sea,12,Q1477819
+Port of Ghent,3.74,51.106,port,10,Q657718
+Port of Ostend,2.93,51.232,port,9,Q1567884
+
+[BZ] Belize
+Big Creek,-88.404,16.514,sea,9,Q858692
+
+[BR] Brazil
+Port of Santos,-46.311,-23.957,sea,14,Q16460
+Port of Rio de Janeiro,-43.167,-22.9,port,10,Q525922
+Port of Suape,-34.962,-8.399,port,10,Q917499
+Ponta da Madeira,-44.383,-2.567,port,9,Q3397669
+Port of Tubarão,-40.244,-20.286,port,9,Q917425
+Port of Paranaguá,-48.511,-25.505,port,8,Q10351931
+Port of São Francisco do Sul,-48.636,-26.237,port,8,Q10351947
+Port of Itajaí,-48.633,-26.917,port,7,Q10351922
+Port of Manaus,-60.017,-3.143,port,7,Q7231187
+Port of Pecem,-38.815,-3.549,port,7,Q2066114
+Port of Rio Grande,-52.1,-32.1,port,7,Q10351938
+Port of Salvador,-38.508,-12.959,port,7,Q7231258
+Porto of Açu,-40.998,-21.847,port,5,Q10375074
+
+[BN] Brunei
+Muara Port,115.073,5.025,port,5,Q67089675
+
+[BG] Bulgaria
+Port of Varna,27.907,43.192,sea,9,Q1567857
+Port of Burgas,27.472,42.483,sea,6,Q1567774
+
+[CA] Canada
+Kekerten Island,-65.817,65.7,port,11,Q3593112
+Ogden Point,-123.39,48.415,port,11,Q2901611
+Old Port of Montreal,-73.552,45.505,port,11,Q437955
+Port of Montreal,-73.526,45.553,port,7,Q1567876
+Port of Quebec,-71.204,46.821,port,6,Q3398555
+Red Bay National Historic Site,-56.43,51.727,port,6,Q3238270
+Île aux Basques,-69.249,48.142,port,6,Q3593263
+Port of Halifax,-63.568,44.637,port,5,Q1567789
+
+[CV] Cape Verde
+Porto da Praia,-23.505,14.911,port,8,Q23007049
+Vale de Cavaleiros,-24.504,14.92,port,5,Q30621712
+
+[CL] Chile
+"Cobija, Chile",-70.266,-22.551,port,9,Q1104686
+Pisagua,-70.213,-19.597,fishing,9,Q990472
+
+[CN] China
+Port of Shanghai,122.065,30.626,port,35,Q1186077
+Port of Ningbo-Zhoushan,121.833,29.933,port,22,Q1703245
+Yangshan Port,122.067,30.583,port,20,Q263356
+Port of Tianjin,117.772,38.98,port,19,Q1523501
+Port of Guangzhou,113.438,23.094,port,16,Q1572975
+Port of Hong Kong,114.117,22.333,port,15,Q1572723
+Port of Qingdao,120.317,36.083,port,15,Q1068325
+Port Lüshun,121.25,38.783,port,14,Q11085373
+Port of Shenzhen,113.883,22.5,port,14,Q1116518
+Port of Dalian,121.683,38.917,port,13,Q1703582
+Port of Xiamen,118.085,24.502,port,9,Q3398592
+Qinhuangdao Port,119.619,39.922,port,8,Q978403
+Hengqin Port,113.548,22.139,port,7,Q10989720
+Kwai Tsing Container Terminals,114.125,22.341,container,7,Q3531754
+Dongfang Spaceport,121.238,36.672,port,6,Q102302830
+Port of Suzhou,120.859,31.799,port,6,Q2024795
+Port of Tangshan,119.017,39.2,port,6,Q16898716
+Port of Zhuhai,113.583,22.233,port,6,Q65046391
+Port of Dandong,124.122,39.84,port,5,Q16898717
+Port of Rizhao,119.558,35.383,port,5,Q16898718
+Port of Wuhan,114.346,30.644,port,5,Q11124701
+Port of Yantai,121.383,37.533,port,5,Q7231300
+Port of Yingkou,122.095,40.279,port,5,Q2152162
+Shenjiamen,122.298,29.958,port,5,Q11138177
+Shuangyu,122.1,29.73,port,5,Q10911959
+
+[HR] Croatia
+Port of Rijeka,14.439,45.326,port,14,Q1567835
+Port of Split,16.442,43.505,port,13,Q7231268
+Port of Ploče,17.433,43.05,port,9,Q7231229
+
+[CY] Cyprus
+Port of Limassol,33.017,34.65,port,9,Q7231174
+
+[DK] Denmark
+Viking Ship Museum,12.079,55.65,port,19,Q1458032
+Port of Copenhagen,12.582,55.672,port,11,Q1252907
+Port of Skagen,10.587,57.718,port,9,Q1320787
+Port of Aarhus,10.226,56.155,sea,7,Q301442
+Port of Esbjerg,8.441,55.461,port,7,Q12310581
+Nordhavnen,12.606,55.716,port,5,Q3374807
+Rønne Harbour,14.692,55.096,port,5,Q1922980
+
+[DJ] Djibouti
+Port of Djibouti,43.139,11.605,port,15,Q7231129
+Port of Doraleh,43.095,11.59,port,9,Q3398478
+
+[DO] Dominican Republic
+Port of Puerto Plata,-70.7,19.803,port,6,Q7231241
+Port of Santo Domingo,-69.88,18.472,port,5,Q7231259
+
+[TL] East Timor
+Port of Dili,125.574,-8.553,sea,5,Q77318660
+
+[EG] Egypt
+Berenice Troglodytica,35.489,23.943,port,29,Q819050
+Alexandria Port,29.882,31.185,port,18,Q1344739
+Clysma,32.574,29.955,port,12,Q3775676
+Suez Port,32.55,29.95,port,12,Q6349617
+Damietta Port,31.768,31.467,port,7,Q5212542
+Al-Adabiya,32.473,29.873,port,5,Q12246904
+
+[EE] Estonia
+Muuga Harbour,24.967,59.5,port,26,Q999776
+Old City Harbour,24.767,59.444,port,19,Q11133776
+Seaplane Harbour,24.737,59.455,port,18,Q646974
+Bekker Port,24.668,59.454,port,8,Q3743981
+Paldiski North Harbour,24.047,59.35,port,8,Q12371883
+Paldiski South Harbour,24.083,59.333,port,8,Q12371881
+Paljassaare Harbour,24.706,59.459,port,8,Q17513931
+Noblessner Port,24.735,59.455,port,7,Q16412348
+Saaremaa Harbour,22.235,58.536,port,7,Q15622074
+Port of Pärnu,24.48,58.383,port,6,Q25517824
+Port of Sillamäe,27.739,59.421,port,6,Q42328160
+Kalasadam,24.75,59.447,port,5,Q18624874
+Port of Aegna,24.758,59.572,port,5,Q74200070
+Port of Meeruse,24.671,59.45,port,5,Q12370086
+Roomassaare harbour,22.51,58.213,port,5,Q12374221
+Sõru harbour,22.522,58.692,port,5,Q23887550
+
+[FI] Finland
+Port of Turku,22.22,60.435,sea,12,Q2073103
+Långnäs,20.298,60.117,port,11,Q1879364
+Liuskasaari,24.948,60.151,port,9,Q385597
+Port of Helsinki,24.967,60.167,sea,8,Q4357584
+Port of Pori,21.488,61.596,sea,8,Q7231231
+South Harbour,24.958,60.162,port,8,Q3059225
+Vuosaari Harbour,25.188,60.213,port,8,Q7943692
+Port of Oulu,25.412,64.999,port,6,Q3560973
+Upinniemi,24.358,60.029,port,6,Q6305111
+Västerhamn,19.928,60.092,port,6,Q11880050
+Port of Hanko,22.955,59.822,sea,5,Q10517222
+Port of Kemi,24.519,65.668,port,5,Q11870876
+Port of Kokkola,23.022,63.844,sea,5,Q10543787
+Port of Rauma,21.428,61.126,port,5,Q18661881
+Port of Vaasa,21.556,63.087,port,5,Q9489244
+Sörnäinen Harbour,24.971,60.178,port,5,Q11895812
+
+[FR] France
+Saint-Tropez,6.639,43.27,port,86,Q1813
+Port de la Lune,-0.572,44.839,port,25,Q2249113
+Old Port of Marseille,5.371,43.295,sea,17,Q437959
+Port of Le Havre,0.157,49.471,sea,13,Q1129891
+Port of Marseille-Fos,5.336,43.342,sea,12,Q1902682
+Itius Portus,1.771,49.12,port,9,Q2611105
+La Pallice,-1.228,46.158,port,9,Q263764
+Florence Arthaud municipal nautical stadium,5.371,43.267,port,8,Q121068983
+Les Issambres,6.704,43.345,port,8,Q3101088
+Calanque de Port-Miou,5.515,43.206,port,7,Q2933610
+Dégrad des Cannes,-52.275,4.855,port,7,Q3043256
+Port of Calais,1.856,50.968,sea,7,Q3398465
+Port of Gennevilliers,2.281,48.945,port,7,Q3398481
+port du Louvre,2.335,48.859,port,7,Q3043553
+Port Jeanne d'Arc,69.823,-49.554,port,6,Q3398280
+Port of Caen,-0.29,49.23,port,6,Q3398468
+Port-Camargue,4.126,43.52,port,6,Q2104644
+Port Racine,-1.897,49.712,port,5,Q49388527
+Port Saint-Sauveur,1.456,43.595,port,5,Q3058084
+Port de l'Embouchure,1.419,43.611,port,5,Q3112708
+Vallon des Auffes,5.351,43.285,fishing,5,Q2467550
+
+[GE] Georgia
+Poti Sea Port,41.658,42.159,port,28,Q2917500
+Batumi seaport,41.657,41.647,sea,11,Q30968284
+
+[DE] Germany
+Port of Hamburg,9.983,53.54,sea,35,Q3964
+Ports of Bremen,8.544,53.57,sea,8,Q850424
+Westhafen,13.335,52.54,port,8,Q1525783
+Port of Emden,7.2,53.344,sea,7,Q883613
+Duisburg Inner Harbour,6.766,51.441,port,6,Q896022
+Port of Rostock,12.115,54.148,sea,6,Q1090823
+Port of Sassnitz,13.589,54.486,port,6,Q1478785
+Teufelsbrück,9.866,53.547,port,6,Q317901
+Museumshafen Oevelgönne,9.914,53.544,port,5,Q1794664
+Port of Kiel,10.173,54.336,sea,5,Q32064908
+
+[GR] Greece
+Port of Piraeus,23.636,37.942,sea,24,Q82310
+Zea harbor,23.649,37.938,port,18,Q1133291
+Port of Thessaloniki,22.922,40.636,container,17,Q7231282
+Siphae,23.052,38.19,port,9,Q3561270
+Cenchreae,22.992,37.882,port,6,Q111565756
+
+[GL] Greenland
+Port of Nuuk,-51.721,64.171,port,10,Q3398532
+
+[GT] Guatemala
+Puerto San José,-90.817,13.933,port,16,Q1266746
+Saint Thomas of Castilla,-88.617,15.7,port,16,Q588048
+Puerto Quetzal,-90.788,13.921,port,10,Q14474061
+
+[XX] Gue-Kaurik disputed area
+Port of Berbera,44.997,10.438,port,9,Q17069411
+
+[GN] Guinea
+Port de Conakry,-13.719,9.514,sea,5,Q17332858
+
+[GW] Guinea-Bissau
+Port of Bissau,-15.583,11.85,port,7,Q20646352
+
+[HT] Haiti
+Labadee,-72.246,19.786,port,15,Q1246231
+Port international de Port-au-Prince,-72.348,18.56,sea,8,Q7231072
+Port international du Cap-Haïtien,-72.195,19.759,sea,5,Q7231070
+
+[HU] Hungary
+Freeport of Budapest,19.064,47.446,port,6,Q3398668
+
+[IN] India
+Nhava Sheva,72.95,18.95,sea,19,Q1984452
+Port of Kolkata,88.301,22.548,port,14,Q7231171
+Chennai Port,80.29,13.084,port,13,Q3524002
+Mundra Port,69.683,22.775,port,11,Q20650238
+Paradip Port,86.676,20.265,port,11,Q7134171
+Visakhapatnam Port,83.279,17.698,port,10,Q7935583
+Cochin Port,76.268,9.968,port,9,Q5139316
+V.O. Chidambaranar Port Authority,78.121,8.473,port,8,Q12988613
+Port Pipavav,71.53,20.94,port,7,Q7230862
+Vizhinjam International Seaport,76.991,8.379,sea,7,Q7938012
+Kakinada Port,82.279,16.975,port,6,Q6349454
+Kollam Port,76.582,8.878,port,6,Q17067699
+Mumbai Port,72.842,18.939,port,6,Q15260223
+Ennore Port,80.327,13.252,port,5,Q10986919
+Karaikal port,79.867,10.833,port,5,Q6367985
+Port Cornwallis,93.083,13.283,port,5,Q7230566
+
+[ID] Indonesia
+Sunda Kelapa,106.809,-6.124,port,14,Q1286686
+Port of Tanjung Priok,106.886,-6.104,port,13,Q7231165
+Port of Bakauheni,105.753,-5.869,port,10,Q804267
+Teluk Bayur,100.376,-0.998,port,10,Q2667200
+Surabaya,112.733,-7.2,port,8,Q111387429
+Muara Angke Fishing Port,106.774,-6.11,fishing,7,Q137463062
+Port of Belawan,98.691,3.783,port,7,Q66813922
+Port of Cirebon,108.573,-6.71,port,7,Q7231116
+Port of Merak,105.996,-5.929,port,7,Q83640685
+Port of Gilimanuk,114.436,-8.162,port,6,Q19730550
+Patimban Deep Sea Port,107.904,-6.244,port,5,Q28563777
+Port of Ketapang,114.401,-8.142,port,5,Q12504172
+Port of Tanjung Emas,110.424,-6.947,port,5,Q12504181
+
+[IR] Iran
+Shahid Rajai Port,56.061,27.114,port,15,Q16049128
+Old Siraf Port,52.319,27.666,port,14,Q1790789
+Chabahar Port,60.601,25.302,port,12,Q7231108
+Abaskun,54.0,37.017,port,10,Q2748983
+Amirabad Port,53.365,36.85,port,9,Q4373210
+
+[IQ] Iraq
+Al-Maqal Port,47.8,30.367,port,7,Q4702835
+Grand Faw Port,48.468,29.89,sea,7,Q4702392
+Umm Qasr Port,47.938,30.053,port,7,Q7881645
+Port of Khur Al Zubair,47.885,30.197,port,5,Q11000695
+
+[IE] Ireland
+Dublin Port,-6.208,53.346,sea,20,Q2182478
+Rosslare Europort,-6.334,52.256,port,18,Q2281650
+Port of Cork,-8.267,51.85,port,8,Q7231122
+Scraggane,-10.039,52.309,fishing,6,Q4422480
+
+[IM] Isle of Man
+Douglas Port,-4.473,54.148,port,5,Q5301569
+
+[IL] Israel
+Port of Eilat,34.94,29.532,port,23,Q2915417
+Port of Haifa,35.004,32.82,port,22,Q1376739
+Tel Aviv Port,34.773,32.098,port,22,Q2889387
+Port of Ashdod,34.639,31.826,port,20,Q2914934
+Acre Port,35.07,32.919,port,8,Q2985605
+
+[IT] Italy
+Port of Genoa,8.904,44.404,sea,22,Q1515803
+Port of Naples,14.267,40.833,port,15,Q3398528
+Port of Trieste,13.774,45.636,port,14,Q1567848
+Port of Civitavecchia,11.787,42.093,port,11,Q3909229
+Porto Flavia,8.408,39.336,port,10,Q3909152
+Port of Bari,16.85,41.13,port,9,Q3909209
+Port of Gioia Tauro,15.911,38.461,sea,9,Q3909236
+Port of Livorno,10.295,43.562,port,8,Q3909242
+Port of Venice,12.312,45.438,port,8,Q610148
+Port of Palermo,13.369,38.128,port,7,Q3909260
+Port of Ravenna,12.244,44.446,sea,7,Q1567833
+Civitas Classis,12.217,44.396,port,6,Q1398802
+Lakes of Sibari,16.515,39.724,port,6,Q3825607
+Port of Ancona,13.504,43.621,port,6,Q583707
+Port of Cagliari,9.103,39.211,port,6,Q3909215
+Port of Messina,15.562,38.192,port,6,Q3909251
+Port of Taranto,17.22,40.48,port,6,Q3909293
+Port of La Spezia,9.842,44.108,sea,5,Q3909203
+Rome Harbour,12.246,41.738,port,5,Q30888866
+porto antico,8.924,44.41,sea,5,Q2105217
+
+[CI] Ivory Coast
+Autonomous Port of Abidjan,-4.018,5.284,port,9,Q3398423
+
+[JM] Jamaica
+Kingston Harbour,-76.804,17.954,port,9,Q3197133
+
+[JP] Japan
+Port of Kobe,135.227,34.678,port,20,Q1336906
+Port of Yokohama,139.646,35.45,port,20,Q1190021
+Port of Nagoya,136.85,35.033,port,19,Q1189542
+Port of Tokyo,139.796,35.617,port,18,Q1139888
+Huis Ten Bosch,129.787,33.087,port,13,Q1191845
+Port of Osaka,135.402,34.512,port,11,Q5354480
+Tomonoura,133.38,34.381,port,11,Q8194022
+Port of Chiba,140.104,35.601,port,7,Q7231111
+Port of Hakodate,140.711,41.807,port,7,Q10896698
+Port of Yokosuka,139.682,35.29,port,7,Q7231304
+Yokohama Port Museum,139.633,35.454,port,7,Q11542838
+Port of Ibaraki,140.608,36.428,port,6,Q7231157
+Port of Kitakyushu,130.989,33.881,port,6,Q11401054
+Port of Nagasaki,129.867,32.745,port,6,Q11652608
+Port of Shimizu,138.496,35.009,port,6,Q11561045
+Port of Wakkanai,141.681,45.412,port,6,Q11596341
+Port of Hiroshima,132.455,34.352,port,5,Q11064584
+Port of Kanazawa,136.588,36.612,port,5,Q5659260
+Port of Tomakomai,141.627,42.628,port,5,Q11616831
+Tosaminato,140.329,41.029,sea,5,Q11404767
+Wakayama Marina City,135.177,34.154,port,5,Q11417294
+
+[JE] Jersey
+Bonne Nuit,-2.119,49.252,fishing,6,Q2910224
+
+[JO] Jordan
+Port of Aqaba,34.992,29.508,port,11,Q13217686
+
+[KZ] Kazakhstan
+Zhalanash,61.137,46.657,port,10,Q16650868
+Aktau port,51.164,43.647,port,6,Q12532201
+
+[KE] Kenya
+Kilindini Harbour,39.667,-4.081,port,13,Q2270735
+
+[KW] Kuwait
+Mubarak Al Kabeer Port,48.318,29.862,port,7,Q6930829
+
+[LV] Latvia
+Port of Ventspils,21.562,57.396,port,20,Q1454249
+Freeport of Riga,24.104,56.957,port,19,Q3018073
+Port of Liepāja,20.994,56.528,port,14,Q1532886
+Karosta,21.017,56.55,port,12,Q1023768
+
+[LB] Lebanon
+Port of Beirut,35.518,33.903,port,25,Q2975999
+
+[LR] Liberia
+Freeport of Monrovia,-10.794,6.343,port,12,Q1453602
+
+[LY] Libya
+Port of Benghazi,20.048,32.114,port,11,Q58196
+Port of Tripoli,13.193,32.905,port,7,Q58230
+Port of Tobruk,23.983,32.078,port,6,Q3648102
+
+[LT] Lithuania
+Port of Klaipėda,21.145,55.661,port,18,Q1567799
+Port of Nida,21.009,55.303,port,8,Q7231218
+Port of Šventoji,21.075,56.029,port,6,Q1567893
+
+[MG] Madagascar
+Port d'Ehola,46.964,-25.067,port,8,Q3398447
+Toamasina Autonomous Port,49.427,-18.155,port,7,Q7811385
+
+[MY] Malaysia
+Port of Tanjung Pelepas,103.548,1.366,port,15,Q821014
+Johor Port,103.906,1.439,port,8,Q4209004
+Kuantan Port,103.428,3.976,port,8,Q4209714
+Port of Penang,100.366,5.416,port,6,Q46349553
+
+[MT] Malta
+Malta Freeport,14.54,35.818,port,11,Q3284627
+
+[MR] Mauritania
+Port of Nouakchott,-16.022,17.992,port,6,Q16965304
+
+[MX] Mexico
+Port of Lázaro Cárdenas,-102.179,17.924,port,8,Q5405712
+Puerto Chiapas,-92.421,14.716,port,7,Q7231113
+Costa Maya,-87.709,18.714,port,5,Q14207176
+
+[MD] Moldova
+Port of Giurgiulești,28.21,45.47,port,21,Q7231147
+
+[MC] Monaco
+Port Hercules,7.427,43.735,port,14,Q7230673
+
+[ME] Montenegro
+Port of Bar,19.084,42.094,port,5,Q7231081
+
+[MA] Morocco
+Tanger-Med,-5.501,35.89,port,16,Q518888
+Port of Casablanca,-7.614,33.601,port,15,Q2020229
+Jorf Lasfar,-8.617,33.117,port,11,Q3183776
+Nador Port,-2.924,35.267,port,9,Q6957952
+Nador West Med,-3.17,35.241,port,7,Q3334990
+Port of Essaouira,-9.774,31.509,port,6,Q15921409
+
+[MZ] Mozambique
+Port Maputo,32.546,-25.96,port,10,Q5494243
+Port of Nacala,40.666,-14.542,port,10,Q7231208
+Port of Beira,34.835,-19.818,port,7,Q10351869
+
+[MM] Myanmar
+Sittwe Port,92.901,20.139,port,8,Q7532118
+Thilawa Port,96.257,16.661,port,6,Q7784170
+
+[NR] Nauru
+Aiwo Harbour,166.909,-0.534,port,6,Q3398436
+Port of Anibare,166.95,-0.537,sea,6,Q1413788
+
+[NL] Netherlands
+Port of Rotterdam,4.287,51.885,sea,40,Q1027807
+Europoort,4.143,51.943,port,19,Q1336552
+埃姆斯哈文,6.831,53.448,port,19,Q1295378
+Port of Amsterdam,4.808,52.412,port,18,Q1397383
+Maasvlakte,4.046,51.953,port,8,Q238672
+Fort Bay,-63.251,17.616,port,6,Q5470779
+Houthaven,4.882,52.397,port,6,Q1886567
+Rijkswerf Willemsoord,4.772,52.961,port,5,Q18768756
+Waalhaven,4.443,51.888,port,5,Q2570560
+
+[NZ] New Zealand
+Port of Auckland,174.777,-36.844,port,5,Q1641895
+Port of Tauranga,176.173,-37.661,port,5,Q785661
+
+[NI] Nicaragua
+El Bluff,-83.69,11.995,port,6,Q5350824
+
+[NG] Nigeria
+"Lekki Port, Lagos",4.009,6.427,sea,7,Q7231050
+Apapa Port Complex,3.393,6.437,port,5,Q60768955
+
+[NO] Norway
+Olavsvern,19.012,69.531,port,10,Q4353067
+Karljohansvern,10.486,59.427,port,9,Q1733873
+Bergen Port,5.315,60.398,port,7,Q373191
+Fredriksvern,10.039,58.997,port,5,Q5499579
+Vågen,5.729,58.971,port,5,Q12010172
+
+[OM] Oman
+Port Sultan Qaboos,58.568,23.628,port,11,Q2327342
+Port of Salalah,54.012,16.944,port,5,Q2190920
+Port of Sohar,56.61,24.504,port,5,Q4808608
+
+[PK] Pakistan
+Gwadar Port,62.34,25.111,port,22,Q4122132
+Port Qasim,67.336,24.782,port,16,Q2977064
+Port of Karachi,66.98,24.84,port,16,Q1842361
+
+[PG] Papua New Guinea
+Simpson Harbour,152.167,-4.217,port,5,Q7521102
+
+[PE] Peru
+Callao,-77.139,-12.052,sea,77,Q105037
+Port of Chancay,-77.276,-11.59,port,12,Q26863968
+Port of Callao,-77.143,-12.047,port,6,Q6092504
+Port of Bayóvar,-81.035,-5.824,port,5,Q7231083
+
+[PH] Philippines
+Port of Manila,120.956,14.608,sea,11,Q3398522
+Port of Cebu,123.926,10.306,port,6,Q23048156
+Port of Batangas,121.043,13.754,port,5,Q15831585
+
+[PL] Poland
+Świnoujście,14.247,53.91,port,90,Q41599
+Port of Gdańsk,18.665,54.383,sea,17,Q1567868
+Port of Gdynia,18.573,54.534,port,14,Q4352784
+Port of Szczecin,14.576,53.426,port,14,Q4350543
+Nowy Port,18.663,54.401,port,12,Q1837513
+Port of Świnoujście,14.251,53.903,port,6,Q7231308
+
+[PT] Portugal
+Leixões Port,-8.7,41.183,port,11,Q1547306
+Port of Lisbon,-9.169,38.699,port,8,Q3398511
+Port of Funchal,-16.909,32.642,port,7,Q10351973
+Port of Sines,-8.867,37.95,port,7,Q7231266
+Port of Póvoa de Varzim,-8.765,41.374,port,5,Q7231252
+
+[PS] PS
+Port of Gaza,34.431,31.525,port,15,Q7231144
+
+[QA] Qatar
+Ras Laffan Industrial City,51.553,25.909,port,23,Q2131826
+
+[RO] Romania
+Port of Constanța,28.638,44.173,port,16,Q822981
+Port of Mangalia,28.583,43.817,port,6,Q741020
+
+[RU] Russia
+Port Kavkaz,36.667,45.333,port,15,Q2104749
+Sabetta,72.073,71.273,port,13,Q21644283
+Vostochny Port,133.069,42.734,port,13,Q761354
+Port of Novorossiysk,37.789,44.726,port,11,Q4325167
+Port of Murmansk,33.056,68.98,port,10,Q4308105
+Port of Vladivostok,131.922,43.105,port,10,Q4112964
+Ust-Luga Multimodal Complex,28.262,59.653,port,10,Q4478482
+Big port Saint Petersburg,30.199,59.881,port,9,Q2035634
+Port of Kaliningrad,20.474,54.703,port,9,Q4209549
+Port of Sochi,39.715,43.581,port,9,Q4430373
+"Taman, seaport",36.683,45.125,port,9,Q4450802
+Free port of Vladivostok,131.884,43.113,port,8,Q21042733
+Port Yeysk,38.274,46.728,port,7,Q4174251
+Port of Primorsk,28.717,60.333,port,7,Q4378682
+Prigorodnoye,142.903,46.627,port,7,Q1111050
+Vitino,32.334,67.076,port,7,Q1996267
+New Sea Passenger port,30.192,59.947,port,6,Q4303387
+Port of Arkhangelsk,40.523,64.703,port,6,Q4070560
+Port of Nakhodka,132.867,42.783,port,6,Q963389
+Port of  Petropavlovsk-Kamchatsky,158.647,53.014,port,5,Q19788900
+Port of Rostov-on-Don,39.688,47.199,port,5,Q18399312
+Port of Vyborg,28.729,60.712,port,5,Q4373211
+Port of Zarubino,131.082,42.642,port,5,Q15729688
+
+[SA] Saudi Arabia
+Jeddah Islamic Port,39.161,21.469,port,12,Q2267106
+Leuke Kome,35.2,28.094,port,7,Q3237114
+King Fahad Industrial Port Yanbu,38.222,23.951,port,6,Q12246916
+King Abdulaziz Port Dammam,50.201,26.489,port,5,Q24950861
+King Fahad Industrial Port Jubail,49.7,27.091,port,5,Q12246915
+
+[SN] Senegal
+Carabane,-16.699,12.559,port,15,Q948468
+Autonomous Port of Dakar,-17.428,14.681,port,8,Q3398424
+
+[SL] Sierra Leone
+Port of Freetown,-13.21,8.494,sea,5,Q7270368
+
+[SG] Singapore
+Port of Singapore,103.835,1.266,port,35,Q1421994
+Jurong Port,103.722,1.319,port,5,Q6315376
+
+[SI] Slovenia
+Port of Koper,13.733,45.55,port,18,Q478048
+
+[SO] Somalia
+Port of Mogadishu,45.334,2.025,port,10,Q17069440
+Port of Bosaso,49.18,11.291,port,5,Q17069415
+
+[ZA] South Africa
+Port of Durban,31.023,-29.874,port,13,Q7231133
+Port of Cape Town,18.42,-33.904,port,10,Q12066211
+Port of Richards Bay,32.047,-28.785,port,5,Q138839485
+
+[KR] South Korea
+Port of Busan,129.079,35.104,sea,22,Q12438381
+Port of Incheon,126.625,37.46,port,6,Q16099490
+Port of Jeju,126.541,33.522,port,5,Q12616503
+Port of Mokpo,126.358,34.796,port,5,Q16096487
+
+[ES] Spain
+Port of Barcelona,2.167,41.35,sea,27,Q1349796
+Port of Valencia,-0.32,39.446,sea,18,Q2069059
+Port of Melilla,-2.932,35.292,port,16,Q5679845
+Port of Algeciras,-5.441,36.13,sea,15,Q2516978
+Port Vell de Barcelona,2.185,41.377,port,14,Q1114612
+Puerto de Mogán,-15.765,27.817,port,14,Q1013333
+Port of Málaga,-4.417,36.717,port,12,Q3179524
+Port of Santa Cruz de Tenerife,-16.246,28.46,port,12,Q668057
+Port of Vigo,-8.733,42.237,port,12,Q947819
+Ceuta Port,-5.321,35.894,port,11,Q6092244
+Port of A Coruña,-8.394,43.364,port,11,Q956068
+Pontevedra Marina,-8.65,42.435,port,9,Q3393980
+Port of Bilbao,-3.049,43.352,port,9,Q2156122
+Port of Los Cristianos,-16.719,28.049,port,9,Q9064592
+Port of Palma de Mallorca,2.629,39.554,port,9,Q260556
+Port of Tarragona,1.223,41.098,sea,9,Q3324718
+El Musel,-5.683,43.563,port,8,Q3751181
+Port of Almeria,-2.467,36.834,port,8,Q3199756
+Port of Cartagena,-0.981,37.593,sea,8,Q6092240
+Port of Las Palmas,-15.417,28.15,port,8,Q3925443
+Port of the Bay of Cadiz,-6.289,36.531,port,8,Q3398628
+Port of Marín,-8.692,42.401,fishing,7,Q96484531
+Port of Tarifa,-5.606,36.01,port,7,Q2837502
+Puerto de La Estaca,-17.902,27.785,port,7,Q6092312
+Port Fòrum Sant Adrià,2.228,41.414,port,6,Q9061839
+Port of Alicante,-0.489,38.337,port,6,Q4891396
+Port of Avilés,-5.933,43.583,port,6,Q5438836
+Port of Ferrol,-8.24,43.477,port,6,Q3394104
+Port of Ibiza Town,1.435,38.913,port,6,Q4779578
+Port of Maó-Mahón,4.267,39.892,port,6,Q9064595
+Port of Pasajes,-1.916,43.321,port,6,Q3398535
+Port of Santander,-3.807,43.458,sea,6,Q9064614
+Arrecife Port,-13.53,28.971,port,5,Q24021183
+Port de Badalona,2.242,41.435,port,5,Q18005906
+Port de Ciutadella,3.833,40.0,port,5,Q15647517
+Port of Granadilla,-16.492,28.074,port,5,Q43387884
+Port of Huelva,-6.961,37.259,sea,5,Q5936697
+Port of Motril,-3.522,36.723,port,5,Q5391265
+Port of Roses,3.179,42.256,fishing,5,Q15125080
+Portopí,2.621,39.55,port,5,Q11206033
+
+[LK] Sri Lanka
+Magampura Mahinda Rajapaksa Port,81.108,6.119,port,18,Q6729657
+Colombo Harbour,79.845,6.953,port,10,Q763007
+
+[SU] SU
+Yalta port,34.172,44.496,port,9,Q4537471
+
+[SE] Sweden
+Malmö,13.0,55.583,sea,149,Q2211
+Hargshamn,18.467,60.17,port,12,Q1952590
+Kapellskär,19.065,59.721,port,12,Q1975317
+Port of Gothenburg,11.93,57.7,sea,11,Q1796227
+Port of Halmstad,12.858,56.655,sea,8,Q113571957
+Port of Luleå,22.251,65.548,port,6,Q1184873
+Port of Oskarshamn,16.468,57.267,port,6,Q7231222
+Port of Trelleborg,13.15,55.37,port,6,Q10351953
+Lilla Bommen,11.965,57.712,port,5,Q1825162
+Port of Helsingborg,12.694,56.038,sea,5,Q1185055
+Port of Malmö,13.0,55.617,port,5,Q1185198
+
+[CH] Switzerland
+Quaianlagen,8.536,47.364,port,5,Q18689574
+
+[SY] Syria
+Port of Latakia,35.771,35.513,port,9,Q7231180
+
+[TW] Taiwan
+Port of Kaohsiung,120.279,22.613,port,24,Q713449
+Port of Keelung,121.743,25.131,port,10,Q699334
+Port of Taichung,120.491,24.295,port,9,Q7231281
+Port of Taipei,121.392,25.166,port,9,Q7231276
+Port of Hualien,121.626,23.986,port,6,Q3847201
+Anping Port,120.151,22.991,fishing,5,Q10946672
+
+[TZ] Tanzania
+Port of Dar es Salaam,39.294,-6.835,port,11,Q15940655
+Port of Tanga,39.106,-5.066,port,8,Q15940775
+
+[TH] Thailand
+Bangkok Port,100.575,13.704,port,8,Q6578896
+
+[TN] Tunisia
+Punic ports of Carthage,10.325,36.845,port,10,Q2743152
+
+[TR] Turkey
+Port of Mersin,34.639,36.8,sea,16,Q6820607
+Port of İzmir,27.152,38.442,container,14,Q5998368
+Port of Haydarpaşa,29.014,41.003,sea,13,Q7231152
+Harbour of Eleutherios,28.952,41.005,port,12,Q3288771
+Kontoskalion,28.971,41.001,port,12,Q12907220
+Port of Istanbul,28.978,41.023,port,11,Q7231163
+
+[TM] Turkmenistan
+Turkmenbashi international seaport,53.033,40.0,port,10,Q4466116
+
+[UA] Ukraine
+Port of Odesa,30.74,46.5,port,24,Q4331470
+Port of Mariupol,37.511,47.056,port,17,Q4281590
+Port of Mykolaiv,32.004,46.948,port,11,Q4320484
+Port Krym,36.628,45.364,port,10,Q4242882
+Port of Berdiansk,36.779,46.751,port,9,Q4084163
+Port of Kherson,32.618,46.626,port,9,Q4497358
+Izmail Sea Commercial Port,28.797,45.339,port,8,Q16689886
+Port of Sevastopol,33.526,44.616,port,8,Q4411928
+Pivdenny Port,31.026,46.617,port,7,Q4373220
+Port of Chornomorsk,30.659,46.329,port,7,Q4514057
+Port of Feodosia,35.392,45.026,port,7,Q4482815
+Reni Commercial Seaport,28.289,45.418,port,7,Q16714262
+Port of Kerch,36.484,45.359,port,6,Q4219713
+Kerch Fishing Port,36.46,45.338,port,5,Q14812992
+Nova Kakhovka River Port,33.383,46.767,port,5,Q55609007
+Port of Kiliya,29.257,45.442,port,5,Q18086757
+Port of Skadovsk,32.911,46.107,port,5,Q30966441
+Ports of Henichesk,34.809,46.163,port,5,Q55663150
+
+[AE] United Arab Emirates
+Port of Jebel Ali,55.061,25.011,port,21,Q509588
+Port Zayed,54.386,24.525,port,16,Q3180182
+Khalifa Port,54.667,24.833,port,5,Q15236040
+Musaffah Port,54.469,24.382,port,5,Q15260334
+
+[GB] United Kingdom
+Ayr,-4.628,55.464,sea,61,Q654216
+King's Lynn,0.398,52.754,sea,47,Q157341
+Chatham,0.523,51.382,port,41,Q729006
+Newquay,-5.076,50.412,fishing,41,Q943517
+Shoreham-by-Sea,-0.268,50.833,port,29,Q770599
+Sheerness,0.761,51.441,port,27,Q1003196
+Southwold,1.68,52.327,fishing,26,Q1854554
+Boscastle,-4.693,50.684,fishing,25,Q848212
+Port of London,0.05,51.5,sea,25,Q1545354
+Porthleven,-5.316,50.068,fishing,25,Q2930793
+Port Glasgow,-4.69,55.94,port,21,Q1786145
+Avonmouth,-2.699,51.501,port,13,Q1792885
+Barrow upon Humber,-0.382,53.675,port,13,Q1787722
+Port of Dover,1.329,51.119,sea,13,Q739207
+Baltasound,-0.86,60.76,sea,12,Q805562
+Port of Belfast,-5.891,54.629,port,11,Q7231086
+Port of Felixstowe,1.31,51.954,sea,11,Q3398484
+Port of Liverpool,-2.996,53.406,port,10,Q3398514
+Portland Harbour,-2.445,50.585,port,10,Q1585169
+Husvik,-36.7,-54.167,port,9,Q121964
+Port of Tilbury,0.345,51.46,port,9,Q1419586
+Foyle Port,-7.263,55.042,port,8,Q5294662
+Port of Holyhead,-4.629,53.309,port,8,Q7231154
+Port of Southampton,-1.397,50.897,sea,7,Q7231265
+Teesport,-1.158,54.604,sea,7,Q7694565
+Harwich International Port,1.255,51.948,sea,6,Q5677860
+Cardiff Docks,-3.154,51.465,port,5,Q5038407
+Port of Gibraltar,-5.365,36.148,port,5,Q248897
+Port of Hull,-0.332,53.738,port,5,Q2082135
+
+[US] United States
+New Suffolk,-72.475,40.993,port,24,Q3461077
+Port of Los Angeles,-118.262,33.729,sea,20,Q1308991
+Port of Houston,-95.022,29.611,port,17,Q1921365
+Port of New York and New Jersey,-74.046,40.668,sea,17,Q1995529
+Port of Long Beach,-118.216,33.754,port,16,Q2244441
+PortMiami,-80.171,25.774,sea,15,Q75646
+Apra Harbor,144.667,13.433,sea,14,Q621760
+Port Everglades,-80.12,26.091,sea,12,Q2104689
+Oakland Seaport,-122.285,37.796,sea,11,Q1450747
+Port Canaveral,-80.61,28.41,port,11,Q1233873
+Port of Baltimore,-76.585,39.275,port,11,Q377595
+Port of Seattle,-122.337,47.546,port,11,Q7231262
+Port of South Louisiana,-90.5,30.051,port,11,Q2316930
+Port of San Francisco,-122.395,37.797,port,9,Q3398575
+Port of Boston,-71.056,42.373,port,8,Q1567768
+Mystic Seaport,-71.965,41.362,port,7,Q1890082
+Honolulu Harbor,-157.869,21.306,sea,6,Q5896680
+Port of New Orleans,-90.062,29.937,port,6,Q773908
+Port of Tacoma,-122.408,47.26,port,6,Q266022
+Louisiana Offshore Oil Port,-90.025,28.885,port,5,Q15242994
+Port of Beaumont,-94.084,30.068,port,5,Q7231085
+Port of Galveston,-94.909,29.222,port,5,Q7231142
+
+[UY] Uruguay
+Port of Montevideo,-56.21,-34.901,port,14,Q1313631
+
+[VE] Venezuela
+Puerto Cumarebo,-69.35,11.486,port,12,Q1007242
+La Vela de Coro,-69.568,11.459,port,10,Q3213480
+
+[VN] Vietnam
+Vinh Cam Ranh,109.167,11.883,port,18,Q11072051
+Saigon Port,106.745,10.648,port,14,Q1076388
+Da Nang Port,108.233,16.067,port,11,Q2636675
+Bach Dang Quay,106.707,10.775,port,6,Q32226383
+Port of Thi Nai,109.247,13.779,port,6,Q4460627
+
+[YE] Yemen
+Port of Al Hudaydah,42.936,14.836,port,6,Q20423427
+port of Aden,44.993,12.811,port,5,Q12246934

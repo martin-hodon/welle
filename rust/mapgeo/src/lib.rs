@@ -26,7 +26,7 @@ impl Buf {
 }
 impl Drop for Buf { fn drop(&mut self) { if self.bytes > 0 { unsafe { sys_dealloc(self.ptr, Layout::from_size_align_unchecked(self.bytes, 8)) } } } }
 
-struct LinesBuf { xy: Buf, at: Buf }
+struct LinesBuf { xy: Buf, at: Buf, nodes: Vec<u64> }
 struct RowsBuf { lines: i32, start: Buf, refs: Buf, polygon: bool }
 
 #[derive(Default)]
@@ -47,7 +47,9 @@ fn fresh(st: &mut State) -> i32 { st.next += 1; st.next }
 /// the lines of a file: xy (f32 pairs), at (i32): both buffers from `alloc`, owned from here on
 #[no_mangle]
 pub extern "C" fn lines_new(xy: *mut u8, xy_bytes: usize, at: *mut u8, at_bytes: usize) -> i32 {
-    ST.with(|s| { let mut st = s.borrow_mut(); let id = fresh(&mut st); st.lines.insert(id, LinesBuf { xy: Buf { ptr: xy, bytes: xy_bytes }, at: Buf { ptr: at, bytes: at_bytes } }); id })
+    let (xy, at) = (Buf { ptr: xy, bytes: xy_bytes }, Buf { ptr: at, bytes: at_bytes });
+    let nodes = trace::inner_nodes(xy.slice(), at.slice());
+    ST.with(|s| { let mut st = s.borrow_mut(); let id = fresh(&mut st); st.lines.insert(id, LinesBuf { xy, at, nodes }); id })
 }
 #[no_mangle]
 pub extern "C" fn lines_free(id: i32) { ST.with(|s| { s.borrow_mut().lines.remove(&id); }) }
@@ -73,7 +75,7 @@ pub extern "C" fn proj_set(kind: i32, lambda: f64, phi: f64, gamma: f64, k: f64,
 
 fn with_rows<R>(st: &State, rows: i32, f: impl FnOnce(&Lines, &Rows) -> R) -> Option<R> {
     let g = st.rows.get(&rows)?; let l = st.lines.get(&g.lines)?;
-    Some(f(&Lines { xy: l.xy.slice(), at: l.at.slice() }, &Rows { start: g.start.slice(), refs: g.refs.slice(), polygon: g.polygon }))
+    Some(f(&Lines { xy: l.xy.slice(), at: l.at.slice(), nodes: &l.nodes }, &Rows { start: g.start.slice(), refs: g.refs.slice(), polygon: g.polygon }))
 }
 
 /// the rows `ids` (i32, n of them) of `rows` traced: the number of floats written -- (cmd, x, y) triples at `out_ptr()`
@@ -97,11 +99,14 @@ pub extern "C" fn trace_arcs(lines: i32, arcs: *const i32, n: usize) -> usize {
         let mut st = s.borrow_mut();
         let Some(mut proj) = st.proj.take() else { return 0 };
         proj.clear();
-        if let Some(l) = st.lines.get(&lines) { proj.trace_arcs(&Lines { xy: l.xy.slice(), at: l.at.slice() }, arcs); }
+        if let Some(l) = st.lines.get(&lines) { proj.trace_arcs(&Lines { xy: l.xy.slice(), at: l.at.slice(), nodes: &l.nodes }, arcs); }
         let n = proj.out.borrow().len();
         st.proj = Some(proj); n
     })
 }
+/// (2026-12-11) the nodes written twice, for the page's curves (trace.rs MARK_NODES): on != 0
+#[no_mangle]
+pub extern "C" fn set_marks(on: i32) { trace::MARK_NODES.store(on != 0, std::sync::atomic::Ordering::Relaxed); }
 #[no_mangle]
 pub extern "C" fn out_ptr() -> *const f32 { ST.with(|s| s.borrow().proj.as_ref().map_or(std::ptr::null(), |p| p.out.borrow().as_ptr())) }
 

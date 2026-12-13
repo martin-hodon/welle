@@ -17,7 +17,7 @@ const { loadProsody } = await import("../../js/deutsch/engine/speak.js");
 const TOP = import.meta.url.replace(/^file:\/\//, "").replace(/\/tools\/deutsch\/[^/]*$/, "");
 const read = (p) => Gio.File.new_for_path(p).load_contents(null)[1];
 globalThis.fetch ??= async (url) => { const b = read(TOP + "/" + url.replace(/^\.?\//, "")); return { text: async () => new TextDecoder().decode(b), json: async () => JSON.parse(new TextDecoder().decode(b)) }; };
-await L.loadProfiles("data/listen/profiles.json");
+await L.loadProfiles("generated/listen/profiles.json");
 const [source, input, out, ...extra] = ARGV, mic = extra.includes("mic"), net = extra.find((a) => a.endsWith(".json"));
 if (!out) { print("usage: gjs -m tools/listen_data.js emodb CORPUS OUT [mic] | align LIST.tsv OUT [NET.json] [mic] | again PACK OUT [CORPUS]"); throw new Error("arguments"); }
 

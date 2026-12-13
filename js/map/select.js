@@ -11,7 +11,7 @@ import { LAYERS, FILE_OF, layerLoad, inSpan, wanted } from "./data.js";
 import { norm, collect, entriesAt } from "./search.js";
 import { flagCode, flagSvg } from "./flags.js";
 import { game, bareGame, GROUP_COLOURS, saveGroups } from "./groups.js";
-import { showResults, modeChanged, levelShown, togglesShown } from "./ui.js";
+import { showResults, modeChanged, levelShown, togglesShown, pointsNear } from "./ui.js";
 import { warInfo, eventWars, warList } from "./wars.js";
 import { welleLines } from "./welle.js";
 import { platesAt } from "./plates.js";
@@ -38,7 +38,14 @@ export function select(e, { fly: flyTo = true } = {}) {
     if (!inSpan(e)) setDay(e.span[0]);
     if (e.period != null) { e.feats = histFeature(e.period); if (!e.feats.length) e.feats = [{ type: "Feature", geometry: { type: "Point", coordinates: e.at } }]; }
   }
-  S.sel = { ...e, geom: collect(e.feats), at: e.at || d3.geoCentroid(collect(e.feats)) };
+  const kids = e.cat === "area" && e.mask === "water" ? waterParts(e.feats) : [];   // (2026-12-12: a sea with its parts -- the Indian Ocean with the Arabian Sea -- data/map/seas.csv part_of)
+  const all = kids.length ? [...e.feats, ...kids] : e.feats;
+  S.sel = { ...e, feats: all, geom: collect(all), at: e.at || d3.geoCentroid(collect(e.feats)) };
+  if (e.cat === "river") {                                          // (2026-12-10: the lakes it flows through -- its children -- selected with it)
+    const p = e.feats[0].properties, want = new Set(p.lakes || []);
+    const lakes = want.size ? Map0.lakes.filter((f) => want.has(f.properties.wikidata) || want.has(f.properties.name)) : [];
+    if (lakes.length) { S.sel.lakeGeom = collect(lakes); S.sel.lakeFeats = lakes; }
+  }
   const info = openInfo("Clear the selection");
   const h = make("h2", { textContent: e.name });
   const k = make("div", { className: "kind", textContent: [e.kind, ...(e.info || [])].filter(Boolean).join(" · ") });
@@ -48,6 +55,7 @@ export function select(e, { fly: flyTo = true } = {}) {
   if (e.war != null) warInfo(e.war, info, chooseWar, chooseEvent);
   else if (e.layer === "events" || (e.cat === "point" && e.span)) S.war = eventWars(S.src.events.features.indexOf(e.feats[0]), info, chooseWar);
   if (e.alt && norm(e.alt) !== norm(e.name)) info.append(make("div", { className: "kind", textContent: e.alt }));
+  if (e.cat === "area" && e.mask === "water") seaFamily(e, kids, info);
   if (e.union) unionInfo(e, info);
   else if (e.cat === "country") memberOf(e.feats[0].properties.iso, info);
   const fc = flagCode(e);
@@ -154,7 +162,10 @@ export function identify(e) {
   if (!ll || !isFinite(ll[0]) || !visible(ll)) return;
   identifyAt(ll, [e.clientX, e.clientY], { cycle: true });
 }
-export function identifyAt(ll, px, { cycle = false } = {}) {
+// WHAT IS HERE, at ll (px on the screen): the country, its state, a lake, the sea's areas, rivers near, the points drawn
+// under it..., the smallest and nearest first -- only what the map shows (its layers on, its map chosen). A click
+// chooses among them (identifyAt), the pointer resting names them (ui.js under)
+export function hitsAt(ll, px) {
   const at = [[ll[0], ll[1], ll[0], ll[1]]];
   const byLayer = (layer) => entriesAt(layer, query(trees[layer], at));
   const inside = (x) => x.feats.some((f) => f.has() && d3.geoContains(f, ll));
@@ -200,10 +211,17 @@ export function identifyAt(ll, px, { cycle = false } = {}) {
   const zone = mode() === "timezones" && zoneHit(hits);             // (the time zones' map: the zone of the state or the country here, first)
   if (zone) hits.unshift(zone);
   hits.push(...platesAt(ll, px));                                   // (the plate under it and a boundary near: their layer on)
+  // (2026-12-12) the points drawn here -- a city's circle, a monument's or a port's icon --, first: what the tip names, a
+  // click chooses
+  const pts = pointsNear(px).map(([, , , f]) => index.find((x) => x.cat === "point" && x.feats?.[0] === f)).filter(Boolean);
+  hits.unshift(...new Set(pts));
+  return { hits: hits.filter(isShown), onLand };
+}
+export function identifyAt(ll, px, { cycle = false } = {}) {
+  const { hits, onLand } = hitsAt(ll, px);
   // A CLICK CHOOSES (`cycle`): the first thing here, or, the chosen one among them, the next -- after the last, nothing
   // (a country, again its state, its sea, a river near...: click on till it is the one); the list of all of them under
   // it. A link to a place (#at=) only lists them.
-  hits.splice(0, hits.length, ...hits.filter(isShown));             // (only what the map shows: its layers on, its map chosen)
   if (cycle && hits.length) {
     const at = S.sel ? hits.findIndex((x) => sameThing(x, S.sel)) : -1, next = hits[at + 1];
     if (!next) return clearSel();
@@ -233,4 +251,20 @@ function hereList(hits, on, ll) {
   }
   box.append(ul);
   return box;
+}
+// THE SEAS' FAMILY (2026-12-12, the user's: "when the Indian Ocean is selected it includes the Arabian Sea ... kinda like
+// states in a country"): a water area's parts -- those whose part_of leads up to it (data/map/seas.csv, the parents
+// areas.py proposes and the user corrects) -- chosen with it; its parent and its own parts named in its panel
+function waterParts(feats) {
+  const names = new Set(feats.map((f) => f.properties.name)), parent = new Map();
+  for (const f of Map0.areas) if (f.properties.mask === "water" && f.properties.part_of) parent.set(f.properties.name, f.properties.part_of);
+  const within = (n) => { for (let k = 0; n && k < 12; k++) { n = parent.get(n); if (names.has(n)) return true; } return false; };
+  return Map0.areas.filter((f) => !feats.includes(f) && f.has() && f.properties.mask === "water" && within(f.properties.name));
+}
+function seaFamily(e, kids, info) {
+  const p = e.feats[0].properties, area = (n) => index.find((x) => x.cat === "area" && x.name === n && x.mask === "water");
+  if (p.part_of && area(p.part_of)) info.append(links([{ name: p.part_of }], "part of: ", (m) => chooseEntry(area(m.name))));
+  const own = [...new Set(kids.filter((f) => f.properties.part_of === p.name).map((f) => f.properties.name))].sort();
+  if (own.length) info.append(links(own.map((name) => ({ name })), "parts: ", (m) => chooseEntry(area(m.name))));
+  if (p.area_all_km2 && p.area_all_km2 !== p.area_km2) info.append(make("div", { className: "kind", textContent: `${fmt(Math.round(p.area_all_km2))} km² with its parts` }));
 }

@@ -8,10 +8,10 @@ import { useFlags } from "../../js/deutsch/engine/pictflags.js";
 import { useBeasts } from "../../js/deutsch/engine/pictbeasts.js";
 
 const root = new URL("../..", import.meta.url).pathname, concepts = new Set();
-useFlags(readFileSync(`${root}data/concepts/flags.txt`, "utf8"));   // (the flags the countries wave: tools/deutsch/syncflags.py)
-useBeasts(readFileSync(`${root}data/concepts/beasts.json`, "utf8"));   // (the game's animals: tools/deutsch/syncbeasts.mjs)
+useFlags(globalThis.Flags.FILES.map((f) => readFileSync(`${root}data/flags/${f}.txt`, "utf8")).join("\n"));   // (the flags the countries wave: the map's, js/flags/flags.js -- loaded by pictflags.js)
+useBeasts(readFileSync(`${root}generated/concepts/beasts.json`, "utf8"));   // (the game's animals: tools/deutsch/syncbeasts.mjs)
 for (const d of readdirSync(`${root}data/dictionaries`)) {
-  const f = `${root}data/dictionaries/${d}/dict.tsv`; if (!existsSync(f)) continue;
+  const f = `${root}generated/dictionaries/${d}/dict.tsv`; if (!existsSync(f)) continue;
   const [head, ...rows] = readFileSync(f, "utf8").split("\n"), H = head.split("\t"), P = H.indexOf("pos"), K = H.indexOf("sk");
   for (const r of rows) { const c = r.split("\t"); if (c[K]) concepts.add(`${c[P]}|${c[K].split(" | ")[0]}`); }
 }

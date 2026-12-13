@@ -98,10 +98,10 @@ SOVEREIGN = {
     "MO": "CN", "HK": "CN",
 }
 
-# THE SMALL COPIES (tools/map/small.py): data/map/<size>/*.txt -- every line layer for small maps, from data/map/*.txt:
+# THE SMALL COPIES (tools/map/small.py): generated/map/<size>/*.txt -- every line layer for small maps, from generated/map/*.txt:
 #   decimals -- the coordinates kept to so many decimals of a degree (the grid: 2 -> 0.01 degree, 1.1 km of latitude);
-#   grid_km  -- the detail: a point closer than this to the line between its neighbours, in a triangle with them
-#               under grid_km squared, is left out (tools/map/lite.py's Visvalingam-Whyatt);
+#   grid_km  -- the detail: the points ranked under it left out (tools/map/thin.py rank(): discrete curve evolution, the
+#               same ranking as the light files' -- nothing left out more than grid_km off the line);
 #   min_km2  -- a ring smaller than this (an island, a lake, a hole, an enclave) is left out, and its coast with it.
 SIZES = {
     "small":  {"decimals": 2, "grid_km": 5.0, "min_km2": 25.0},

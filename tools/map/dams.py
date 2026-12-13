@@ -20,7 +20,7 @@ import citiescsv
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 RAW = os.path.join(ROOT, "local/map/raw/dams.json")
-OUT = os.path.join(ROOT, "data/map/dams.csv")
+OUT = "dams"                                     # (the list: data/map/dams.main.csv + dams.more.csv, tools/map/lists.py)
 MIN_SITELINKS = 4          # (a dam written about in four Wikipedias -- or one this tall:)
 TALL_M = 100
 SAME_KM = 2                # (one dam twice -- the dam and its power station as one item each: the better known kept)
@@ -110,9 +110,10 @@ def main():
             q = next(k for k, y in D.items() if y is x)
             w.writerow([x["name"], round(x["lon"], 3), round(x["lat"], 3), "" if x["h"] is None else round(x["h"]), x["river"], x["res"],
                         "" if x["year"] is None else x["year"], q]); n += 1
-    open(OUT, "w", encoding="utf-8").write(out.getvalue())
+    import lists
+    lists.save(OUT, out.getvalue())
     top = collections.Counter({cc: len(g) for cc, g in groups.items()})
-    print(f"{OUT}: {n} dams in {len(groups)} countries, {os.path.getsize(OUT) / 1024:.0f} kB;", ", ".join(f"{k} {v}" for k, v in top.most_common(15)))
+    print(f"{OUT}: {n} dams in {len(groups)} countries;", ", ".join(f"{k} {v}" for k, v in top.most_common(15)))
 
 
 if __name__ == "__main__":

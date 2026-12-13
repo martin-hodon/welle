@@ -1,6 +1,6 @@
 """THE FIRST-CLASS ROADS: what is one class below a motorway (OSM's trunk: local/map/raw/roads/, tools/map/fetch_roads.py) as
 single lines, as tools/map/roadnet.py makes the motorways -> local/map/full/roads.topo.json (object: roads). tools/map/lite.py and
-tools/map/small.py then make data/map/roads.txt and its copies.
+tools/map/small.py then make generated/map/roads.txt and its copies.
 
     local/venv/bin/python tools/map/roads.py
 

@@ -4,8 +4,8 @@ its main streets (motorway, trunk, primary, secondary; their bridges) with names
 its parks and large green areas, its water, its monuments' grounds, its train and metro lines (S-Bahn, U-Bahn, main
 rail; coloured by line where OSM gives `colour`) and stations, and its airport. From OpenStreetMap via Overpass.
 
-    local/venv/bin/python tools/map/citymaps.py              # every city of CITIES -> data/map/city/<wikidata>.txt, data/map/city/index.csv
-    local/venv/bin/python tools/map/citymaps.py Q64          # only these (the index is written anew from all files there)
+    local/venv/bin/python tools/map/citymaps.py              # every city of CITIES -> generated/map/city/<wikidata>.txt, data/map/city/index.csv
+    local/venv/bin/python tools/map/citymaps.py Q64          # only these (their rows of the index: windows, bytes)
 
 A CITY is one entry of CITIES, keyed by its Wikidata id in data/map/cities.csv; nothing else is needed (its name and place
 come from there, its outline from OSM's boundary relation of that id). Optional: `levels`, the admin_levels of its
@@ -16,7 +16,7 @@ THE CITY: its boundary relation's area, and nothing round it -- everything is cu
 airport (data/map/airports.csv: the busiest within AIRPORT_KM; BER, MUC), drawn whole wherever it is, and the metro's and
 S-Bahn's lines, drawn on to their ends out of the city with their stations (Q_ROUTES). The page cuts the map's own
 rivers, roads and railways out of the outline and the airport (@clip), and draws the map as it was round them. The
-index (`data/map/city/index.csv`: wikidata, name, w, s, e, n, bytes) gives the box of the outline and the airport: where
+index (`data/map/city/index.csv`, its rows kept by hand: wikidata, name, w, s, e, n, bytes) gives the box of the outline and the airport: where
 a city's file applies, known without reading it. (The data is asked for in the outline's box and PAD_KM more.)
 
 THE DETAIL: lines simplified to SIMPLIFY_M (Douglas-Peucker in metres about the city's centre), points on a grid of
@@ -58,7 +58,8 @@ from lite import table, column_type                       # (the light files' ta
 
 ROOT = os.path.join(HERE, "..", "..")
 RAW = os.path.join(ROOT, "local/map/raw", "city")
-OUT = os.path.join(ROOT, "data/map", "city")
+OUT = os.path.join(ROOT, "generated/map", "city")        # (the maps, a file a city)
+INDEX = os.path.join(ROOT, "data/map/city/index.csv")    # (which cities have one, and where: kept by hand, the tool only its facts)
 
 # THE ORDER the cities are built in (one at a time, each looked at before the next): Europe first, the most visited by
 # international tourists first (Euromonitor's Top 100 City Destinations, 2023/24, and Mastercard's Global Destination
@@ -1334,7 +1335,7 @@ def cached(path, f):
 
 
 def build(spec, f=1):
-    """one city -> data/map/city/<wikidata>.txt; `f` the coarseness (COARSER): the simplify tolerances times f, the least
+    """one city -> generated/map/city/<wikidata>.txt; `f` the coarseness (COARSER): the simplify tolerances times f, the least
     areas times f squared"""
     import numpy as np
     global SIMPLIFY_M, MIN_HA
@@ -1384,8 +1385,9 @@ def from_pbf(spec, bq, lon0, lat0, raw):
     import citypbf
     kx, ky = 111.32 * math.cos(math.radians(lat0)), 110.574
     mons = set()
-    with open(os.path.join(ROOT, "data/map", "monuments.csv"), encoding="utf-8") as f:
-        for r in csv.DictReader(f):
+    import lists
+    if True:
+        for r in lists.rows("monuments"):
             if r["wikidata"] and math.hypot((float(r["lon"]) - lon0) * kx, (float(r["lat"]) - lat0) * ky) < OUT_KM:
                 mons.add(r["wikidata"])
     a = city_airport(lon0, lat0, spec)
@@ -1671,8 +1673,9 @@ def _build(spec, f, np):
     # its grounds, a square, a memorial's field) of MONUMENT_M across or more (its area's square
     # root; a closed way with an area's tag, a multipolygon); a statue, a column, a gate, a church stays a point
     mons = {}
-    with open(os.path.join(ROOT, "data/map", "monuments.csv"), encoding="utf-8") as f:
-        for r in csv.DictReader(f):
+    import lists
+    if True:
+        for r in lists.rows("monuments"):
             if r["wikidata"] and outline.contains(Point(L.xy([(float(r["lon"]), float(r["lat"]))])[0])):
                 mons[r["wikidata"]] = r
     rows = []
@@ -1846,31 +1849,41 @@ def _build(spec, f, np):
     with open(path, "w", encoding="utf-8") as f:
         f.write(text)
     raw_b, gz_b = len(text.encode()), len(gzip.compress(text.encode(), 9))
-    print(f"  -> data/map/city/{qid}.txt: {raw_b / 1e3:.0f} KB, {gz_b / 1e3:.0f} KB gzipped; {len(W.arcs)} arcs, {n_streets} street lines, {n_lanes} lanes, "
+    print(f"  -> generated/map/city/{qid}.txt: {raw_b / 1e3:.0f} KB, {gz_b / 1e3:.0f} KB gzipped; {len(W.arcs)} arcs, {n_streets} street lines, {n_lanes} lanes, "
           f"{n_rail} rail lines, {len(places)} district names, {len(joined)} stations, {n_mons} monument areas, "
           f"airport {airport[1].get('iata') if airport else 'none'}; levels {use}")
     return {"wikidata": qid, "name": c["name"], "w": window[0], "s": window[1], "e": window[2], "n": window[3], "bytes": raw_b, "gz": gz_b}
 
 
-def write_index():
-    """data/map/city/index.csv: every city file there, its window -- what the page reads to know where a city map applies"""
-    rows = []
-    for spec in CITIES:
-        qid = spec["wikidata"]; path = os.path.join(OUT, qid + ".txt")
-        if not os.path.exists(path):
-            continue
-        c = city_row(qid, spec)
-        win = json.load(open(os.path.join(RAW, f"{qid}_window.json")))
-        rows.append([qid, c["name"], *win, os.path.getsize(path)])
-    with open(os.path.join(OUT, "index.csv"), "w", encoding="utf-8", newline="") as f:
+def write_index(built=()):
+    """data/map/city/index.csv: the cities with a detail map and their windows -- what the page reads to know where a city
+    map applies. THE INDEX IS THE SCOPE (2026-12-10, the user): its rows, their order and names are kept as they are --
+    only a row's window and bytes are written again (from its file); a city gets a row only when it is built here by
+    name or in a whole run (`built`), and a row whose file is missing is kept, and reported"""
+    head, rows = ["wikidata", "name", "w", "s", "e", "n", "bytes"], []
+    if os.path.exists(INDEX):
+        rows = [r for r in csv.reader(open(INDEX, encoding="utf-8")) if r and r[0] != "wikidata"]
+    have, specs = {r[0] for r in rows}, {s["wikidata"]: s for s in CITIES}
+    rows += [[q, "", "", "", "", "", ""] for q in built if q not in have]   # (a city built on purpose: its row, after the others)
+    missing = []
+    for r in rows:
+        qid = r[0]; path = os.path.join(OUT, qid + ".txt"); wp = os.path.join(RAW, f"{qid}_window.json")
+        if not os.path.exists(path) or not os.path.exists(wp):
+            missing.append(qid); continue
+        r[1] = r[1] or city_row(qid, specs.get(qid))["name"]
+        r[2:7] = [*json.load(open(wp)), os.path.getsize(path)]
+    with open(INDEX + ".new", "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
-        w.writerow(["wikidata", "name", "w", "s", "e", "n", "bytes"])
+        w.writerow(head)
         w.writerows(rows)
+    os.replace(INDEX + ".new", INDEX)
+    if missing:
+        print(f"data/map/city/index.csv: {len(missing)} rows with no map file, kept as they were:", ", ".join(missing[:12]))
     print(f"data/map/city/index.csv: {len(rows)} cities")
 
 
 def main():
-    only = set(sys.argv[1:])
+    only, built = set(sys.argv[1:]), []
     for spec in CITIES:
         if only and spec["wikidata"] not in only:
             continue
@@ -1891,7 +1904,8 @@ def main():
             json.dump(f, fh)
         with open(os.path.join(RAW, f"{spec['wikidata']}_window.json"), "w") as fh:
             json.dump([r["w"], r["s"], r["e"], r["n"]], fh)
-    write_index()
+        built.append(spec["wikidata"])
+    write_index(built)
 
 
 if __name__ == "__main__":

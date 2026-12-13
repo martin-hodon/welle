@@ -1,8 +1,8 @@
-"""THE SMALL COPIES: data/map/small/*.txt, data/map/xsmall/*.txt -- every line layer again with less detail, for the map's small
+"""THE SMALL COPIES: generated/map/small/*.txt, generated/map/xsmall/*.txt -- every line layer again with less detail, for the map's small
 scales (index.html draws from the coarsest copy still as fine as a pixel). Only the lines: a row is its place in the full
 file (`row`) and its arcs -- what it is called and all the rest is read from the full file.
 
-    local/venv/bin/python tools/map/small.py [SIZE ...]       # data/map/*.txt -> data/map/SIZE/*.txt (default: every one of SIZES)
+    local/venv/bin/python tools/map/small.py [SIZE ...]       # generated/map/*.txt -> generated/map/SIZE/*.txt (default: every one of SIZES)
 
 Each size is a row of tools/map/config.py SIZES:
   * NO SPECKS: a ring of less than `min_km2` (an island, a lake, an enclave, a hole) goes -- a polygon with its outer
@@ -11,9 +11,11 @@ Each size is a row of tools/map/config.py SIZES:
   * FEWER ROWS: of a layer of lines, what the map shows from further in than the copy is used (ROW_LIMITS).
   * LONGER ARCS: where only two arcs meet and every line and ring that takes one goes on into the other (the island
     or the border whose line ended there gone), they are made one, so the point between them can go too.
-  * FEWER POINTS: each arc simplified again as tools/map/lite.py does (Visvalingam-Whyatt), a point left out when it
-    stands less than `grid_km` off the line between its neighbours and makes a triangle under `grid_km` squared with
-    them. An arc's ends stay, so a border still meets the coast.
+  * FEWER POINTS: each arc cut again from the same ranking as tools/map/lite.py's (discrete curve evolution,
+    tools/map/thin.py rank()): the points ranked under `grid_km` left out -- none of them more than `grid_km` off the
+    line. An arc's ends stay, so a border still meets the coast; so do every ring's and line's four extremes, the
+    border point nearest a city, a river's mouth and its crossings of borders and lake shores, and no point goes whose
+    going would put a city on the other side of the line.
   * A COARSER GRID: the points put on a grid of `decimals` decimals of a degree (`grid 0.01 -180 -90`), and a point
     that falls on the one before it, or steps back to the one before that, left out. An arc that is all on one point
     goes -- and a ring then under `min_km2` on its new points, as above, or turned the other way round (simplified
@@ -42,11 +44,13 @@ import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from config import SIZES, ROW_LIMITS
-from lite import keep_points, KM_LAT, ROOT
+from thin import uncross
+from lite import keep_points, KM_LAT, ROOT, GUARD_KM, CITY_NEAR_KM
+from thin import snap   # (2026-12-10: onto the grid keeping each point's turn -- a strip under a cell wide keeps its width)
 
 ALL = ["world", "bio", "history", "rivers", "transport", "roads", "pipelines", "parks"]   # (the world first: the others go by its copy)
-ON_WORLD = {"bio", "history"}                           # (run along the world's lines: only their own lines simplified)
-ENDS_ON_WORLD = {"rivers"}
+ON_WORLD = {"bio", "history", "rivers"}                 # (run along the world's lines: only their own lines simplified; the rivers
+ENDS_ON_WORLD = set()                                   #  since 2026-12-10, the borders that follow them their lines, tools/map/borders.py)
 ALONE = {"roads", "parks"}                 # (on no other file's lines: `small.py parks` makes their copies alone)                              # (only meet them, at their ends)
 csv.field_size_limit(sys.maxsize)                       # (a continent's arcs are one long field)
 ix = lambda a: a if a >= 0 else ~a                      # (an arc's index, whichever way it is followed)
@@ -512,6 +516,10 @@ def too_far_in(sections, limits):
         if name in things:
             T = things[name]; c = T[0].index(column) if column in T[0] else None
             by = {r[0]: (r[c] if c is not None else "") for r in T[1:]}
+            if c is None and name == "rivers":           # (2026-12-10: a river's facts in data/map/rivers.*.csv -- its length, or the
+                import lists                             #  longer one it carries on, show_km: drawn as far out as that)
+                L = {r["river"]: max(lists.long(r.get("river_km")) or 0, lists.long(r.get("show_km")) or 0) for r in lists.rows("rivers")}
+                by = {k: L.get(k, 0) for k in by}
         for ri, r in enumerate(rows[1:]):
             v = r[at] if at is not None else ""
             if not v and by:
@@ -553,7 +561,7 @@ class Stretches:
 
 
 class Followed(Stretches):
-    """what the world's copy kept: for a point of data/map/world.txt's, where it is in the copy"""
+    """what the world's copy kept: for a point of generated/map/world.txt's, where it is in the copy"""
     def __init__(self, full, arcs, step):
         super().__init__(arcs)
         self.step = step
@@ -574,8 +582,9 @@ class Followed(Stretches):
                     j = min(near, key=lambda j: (q[j, 0] - q[i, 0]) ** 2 + (q[j, 1] - q[i, 1]) ** 2)
                     self.moved.setdefault(P[i], self.kept[P[j]])
 
-    def line(self, q, t0, scale, grid_km, ends_only):
-        """an arc of a layer on the world's lines, on the copy's grid: the world's points where it runs on them"""
+    def line(self, q, t0, scale, grid_km, ends_only, own_fixed=None):
+        """an arc of a layer on the world's lines, on the copy's grid: the world's points where it runs on them (own_fixed:
+        a mask of q's points that stay -- its extremes)"""
         P, ll, fixed = list(map(tuple, q.tolist())), [], []
         n = len(P)
         for i, p in enumerate(P):
@@ -585,10 +594,10 @@ class Followed(Stretches):
             if at is None and not ends_only and p in self.moved:
                 continue                                    # (the world's copy left it out)
             ll.append(np.array(at if at is not None else p) * (self.step if at is not None else scale) + t0)
-            fixed.append(at is not None)
+            fixed.append(at is not None or (own_fixed is not None and bool(own_fixed[i])))
         ll = np.array(ll)
         k = keep_points(ll, grid_km, grid_km ** 2, np.array(fixed))
-        return clean(np.round((ll[k] - t0) / self.step).astype(np.int64))
+        return clean(snap(ll[k], self.step, t0, np.array(fixed)[k]))
 
 
 def untangle(shapes, kinds, arcs):
@@ -627,13 +636,212 @@ def untangle(shapes, kinds, arcs):
     return n
 
 
+def city_guard(shapes, sections, arcs, scale, t0, grid_km, base=None):
+    """-> (mask, guard): mask, an arc's points (degrees) -> which of them stay (the border point nearest each city
+    CITY_NEAR_KM or less from a border -- the user's, 2026-12-10 --, the rivers' mouths, where a river crosses a lake's
+    shore or a border: local/map/work/river_crossings.json, tools/map/lite.py), or None; guard, an arc's points -> the
+    cities within max(GUARD_KM, grid_km) of it (none of them may change sides as it is thinned: thin.rank), or None"""
+    import lists, json
+    from scipy.spatial import cKDTree
+    bs = sorted({ix(a) for (si, ri), sh in shapes.items() if sections[si][0][0] in ("country_borders", "region_borders") for line in sh for a in line})
+    xyz = lambda ll: np.column_stack((np.cos(np.radians(ll[:, 1])) * np.cos(np.radians(ll[:, 0])),
+                                      np.cos(np.radians(ll[:, 1])) * np.sin(np.radians(ll[:, 0])), np.sin(np.radians(ll[:, 1]))))
+    cs = np.array([[float(r["lon"]), float(r["lat"])] for r in lists.rows("cities") if r.get("lon")])
+    fixed = []
+    if bs:
+        bp = np.vstack([arcs[i][:, :2] * scale + t0 for i in bs])
+        d, k = cKDTree(xyz(bp)).query(xyz(cs), distance_upper_bound=CITY_NEAR_KM / 6371)
+        fixed = bp[k[np.isfinite(d)]]
+    cp = os.path.join(ROOT, "local/map/work/river_crossings.json")
+    rx = np.array(json.load(open(cp))) if os.path.exists(cp) else np.zeros((0, 2))
+    rp = os.path.join(ROOT, "generated/map/rivers.txt")   # (where a border joins or leaves a river: tools/map/lite.py departures)
+    if bs and base is not None and os.path.exists(rp):   # (base: the light world's own arcs, which rivers.txt's stretches are of)
+        from lite import departures
+        rarcs = read(rp, base)[1]
+        dep = departures([arcs[i][:, :2] for i in bs], [q[:, :2] for q in rarcs])
+        dp = [arcs[bs[k]][places, :2] * scale + t0 for k, places in dep.items()]
+        if dp: rx = np.vstack([rx.reshape(-1, 2)] + dp)
+    ftree = cKDTree(xyz(np.vstack([np.asarray(fixed, float).reshape(-1, 2), rx.reshape(-1, 2)]))) if len(fixed) or len(rx) else None
+    ctree, r = cKDTree(xyz(cs)), max(GUARD_KM, grid_km) / 6371
+    mo = np.array([[float(x["mouth_lon"]), float(x["mouth_lat"])] for x in lists.rows("rivers")
+                   if x.get("mouth_lon") and x.get("mouth_kind") not in ("river", "inland")]) if lists.exists("rivers") else np.zeros((0, 2))
+    mtree = cKDTree(xyz(mo)) if len(mo) else None          # (and the rivers' mouths: the coast's or the shore's point there kept,
+    print(f"  world: {len(fixed):,} border points nearest a city fixed, {len(rx):,} river crossings, {len(mo):,} mouths; "   #  so the river still ends on it)
+          f"cities within {max(GUARD_KM, grid_km):g} km of a line guard it", flush=True)
+    def mask(ll):
+        if ll is None or not len(ll): return None
+        P = xyz(np.asarray(ll, float))
+        m = np.zeros(len(P), bool)
+        if ftree is not None:
+            m |= ftree.query(P, distance_upper_bound=0.01 / 6371)[0] <= 0.01 / 6371
+        if mtree is not None:
+            m |= mtree.query(P, distance_upper_bound=0.2 / 6371)[0] <= 0.2 / 6371
+        return m if m.any() else None
+    def guard(ll):
+        if ll is None or len(ll) < 3: return None
+        hits = set()
+        for h in ctree.query_ball_point(xyz(np.asarray(ll, float)), r): hits.update(h)
+        return cs[sorted(hits)] if hits else None
+    return mask, guard
+
+
+def extreme_masks(shapes, kinds, pts):
+    """{arc: mask} of the westmost, eastmost, southmost and northmost points of every ring and line (pts: each arc's points,
+    degrees, None for one gone) -- they stay (the user's, 2026-12-10)"""
+    out = {}
+    for key, s in shapes.items():
+        runs = [r for poly in s for r in poly] if kinds.get(key) == "polygon" else s
+        for run in runs:
+            if not isinstance(run, list): continue
+            best = [None] * 4
+            for a in run:
+                q = pts[ix(a)]
+                if q is None or not len(q): continue
+                for c, (col, f) in enumerate(((0, np.argmin), (0, np.argmax), (1, np.argmin), (1, np.argmax))):
+                    k = int(f(q[:, col])); v = float(q[k, col])
+                    if best[c] is None or (v < best[c][0] if c in (0, 2) else v > best[c][0]):
+                        best[c] = (v, ix(a), k)
+            for b in best:
+                if b is None: continue
+                _, i, k = b
+                out.setdefault(i, np.zeros(len(pts[i]), bool))[k] = True
+    return out
+
+
+def country_polys(shapes, sections, deg):
+    """{iso: polygon} of a copy's countries (deg: an arc's index -> its points in degrees) -> (polys, {iso: [rows' shapes]})"""
+    import shapely
+    si = next((k for k, (h, rows) in enumerate(sections) if h[0] == "countries"), None)
+    if si is None or "iso" not in sections[si][1][0]:
+        return {}, {}
+    col = sections[si][1][0].index("iso")
+    rows_of_iso = collections.defaultdict(list)
+    for (s_, ri), sh in shapes.items():
+        if s_ == si and sh:
+            rows_of_iso[sections[si][1][ri + 1][col]].append(sh)
+    def poly(iso):
+        ps = []
+        for sh in rows_of_iso.get(iso, ()):
+            for p in sh:
+                rings = []
+                for ring in p:
+                    pts = [(deg(ix(a)) if a >= 0 else deg(ix(a))[::-1])[(1 if k else 0):] for k, a in enumerate(ring)]
+                    r = np.vstack(pts)
+                    if len(r) >= 4: rings.append(r)
+                if rings: ps.append(shapely.make_valid(shapely.Polygon(rings[0], rings[1:])))
+        G = shapely.union_all(ps) if ps else None
+        return G if G is not None and not G.is_empty else None
+    return poly, rows_of_iso
+
+
+def city_sides(shapes, sections, arcs, scale, t0):
+    """where the light file puts each city: [(lon, lat, iso)] -- what the copies must keep"""
+    import shapely, lists
+    poly, rows_of_iso = country_polys(shapes, sections, lambda i: arcs[i][:, :2] * scale + t0)
+    if not rows_of_iso:
+        return []
+    isos = [k for k in rows_of_iso]
+    P = [poly(k) for k in isos]
+    keep = [k for k, g in enumerate(P) if g is not None]
+    tree = shapely.STRtree([P[k] for k in keep])
+    cs = [(float(r["lon"]), float(r["lat"])) for r in lists.rows("cities") if r.get("lon")]
+    pi, gi = tree.query(shapely.points(cs), predicate="intersects")
+    at = {}
+    for p_, g in zip(pi.tolist(), gi.tolist()):
+        at.setdefault(p_, isos[keep[g]])
+    return [(cs[i][0], cs[i][1], iso) for i, iso in at.items()]
+
+
+def keep_sides(shapes, sections, new, step, t0, truth):
+    """CITIES ON THEIR SIDE (2026-12-10): a city near a border that the copy puts in the neighbouring country (its
+    border's points on the coarse grid passing the wrong side of it) -- the border nearest it, of the two countries,
+    takes a point one or two cells past the city, the nearest that puts it back without crossing a line. (A city whose
+    country the copy leaves out -- Vatican City, under min_km2 -- is let be.) And (2026-12-11) a city by the coast the copy
+    puts at sea: its country's line nearest it, the coast, takes the point. New arcs changed in place."""
+    import shapely
+    deg = lambda i: new[i][:, :2] * step + t0
+    poly, rows_of_iso = country_polys(shapes, sections, deg)
+    if not rows_of_iso:
+        return
+    P = {iso: poly(iso) for iso in rows_of_iso}
+    P = {k: v for k, v in P.items() if v is not None and not v.is_empty}
+    tree_isos = list(P); tree = shapely.STRtree([P[k] for k in tree_isos])
+    arcs_of = {iso: {ix(a) for sh in rows_of_iso[iso] for p in sh for ring in p for a in ring} for iso in rows_of_iso}
+    segs, own = [], []
+    for i, q in enumerate(new):
+        if q is not None and len(q) > 1:
+            d = deg(i); segs += list(shapely.linestrings(np.stack((d[:-1], d[1:]), axis=1))); own += [(i, j) for j in range(len(q) - 1)]
+    stree = shapely.STRtree(segs)
+    fixed = moved_wrong = at_sea = ashore = 0
+    for lon, lat, iso in truth:
+        if iso not in P:
+            continue
+        pt = shapely.Point(lon, lat)
+        if P[iso].contains(pt):
+            continue
+        hit = [tree_isos[k] for k in tree.query(pt, predicate="intersects")]
+        if P[iso].distance(pt) > 4 * step:
+            continue
+        other = hit[0] if hit else None                   # (2026-12-11: none -- the city at sea, the coast's points on the coarse
+        if other: moved_wrong += 1                        #  grid passing inland of it: its country's own coast takes the point)
+        else: at_sea += 1
+        shared = sorted(arcs_of[iso] & arcs_of.get(other, set())) if other else sorted(arcs_of[iso])
+        near = []                                         # (the three border segments nearest it, of the two countries)
+        for i in shared:
+            d = deg(i)
+            for j in range(len(d) - 1):
+                near.append((shapely.LineString(d[j:j + 2]).distance(pt), i, j))
+        near.sort()
+        g = np.round((np.array([lon, lat]) - t0) / step).astype(np.int64)
+        cands = sorted(((g[0] + dx, g[1] + dy) for dx in range(-3, 4) for dy in range(-3, 4)),
+                       key=lambda c: (c[0] - (lon - t0[0]) / step) ** 2 + (c[1] - (lat - t0[1]) / step) ** 2)
+
+        def tries(q0, j):                                 # (a point put in between j and j+1; or j's, or j+1's, moved there)
+            for c in cands:
+                cg = np.array(c, dtype=np.int64)
+                if (cg == q0[j, :2]).all() or (cg == q0[j + 1, :2]).all():
+                    continue
+                row = np.concatenate((cg, q0[j, 2:])) if q0.shape[1] > 2 else cg
+                yield np.insert(q0, j + 1, row, axis=0), j + 1
+                for m in (j, j + 1):
+                    if 0 < m < len(q0) - 1:               # (an arc's ends are its joins: not moved)
+                        q1 = q0.copy(); q1[m, :2] = cg
+                        yield q1, m
+
+        done = False
+        for _, i, j in near[:3]:
+            q0 = new[i]
+            for q1, m in tries(q0, j):
+                if any(back(tuple(q1[k, :2]), tuple(q1[k + 1, :2]), tuple(q1[k + 2, :2])) for k in range(max(0, m - 2), min(len(q1) - 2, m + 1))):
+                    continue                              # (no step back made: a spike)
+                pts_ = [q1[k, :2] * step + t0 for k in range(max(0, m - 1), min(len(q1), m + 2))]
+                news = [shapely.LineString([pts_[k], pts_[k + 1]]) for k in range(len(pts_) - 1)]
+                if any(own[h][0] != i or abs(own[h][1] - j) > 1 for L in news for h in stree.query(L, predicate="crosses").tolist()):
+                    continue                              # (crosses no other line: its own neighbours are being replaced)
+                if any(L.crosses(M) for L in news for M in (shapely.LineString(new[i][k:k + 2, :2] * step + t0) for k in range(len(new[i]) - 1) if abs(k - j) > 1)):
+                    continue
+                new[i] = q1
+                Pi, Po = poly(iso), poly(other) if other else None
+                if Pi is not None and Pi.contains(pt) and Pi.is_valid and (other is None or (Po is not None and Po.is_valid and not Po.is_empty)):
+                    P[iso] = Pi
+                    if other: P[other] = Po; fixed += 1
+                    else: ashore += 1
+                    done = True
+                    break
+                new[i] = q0
+            if done:
+                break
+    print(f"  world: {moved_wrong:,} cities by a border on the other side -- {fixed:,} put back; {at_sea:,} at sea by the coast -- {ashore:,} put ashore", flush=True)
+
+
 def shrink(name, size, decimals, grid_km, min_km2, world_full=None, follow=None):
-    src = os.path.join(ROOT, "data/map", name + ".txt")
+    src = os.path.join(ROOT, "generated/map", name + ".txt")
     if not os.path.exists(src):
         return None
     (scale, x0, y0), arcs, sections = read(src, world_full)
     t0, step = np.array([x0, y0]), 10.0 ** -decimals
     shapes, kinds = rows_of(sections)
+    sides = city_sides(shapes, sections, arcs, scale, t0) if name == "world" else []
     for key in too_far_in(sections, ROW_LIMITS.get(size, {})):
         shapes[key] = []
     n0 = sum(len(q) for q in arcs)
@@ -645,26 +853,103 @@ def shrink(name, size, decimals, grid_km, min_km2, world_full=None, follow=None)
     full = [q[:, :2] for q in arcs] if name == "world" else None
     shapes, arcs = merge(shapes, kinds, arcs)
     on = name in ON_WORLD or name in ENDS_ON_WORLD
-    new = []
-    for q in arcs:
+    fixmask, guard = city_guard(shapes, sections, arcs, scale, t0, grid_km, world_full) if name == "world" else ((lambda ll: None), (lambda ll: None))
+    ext = extreme_masks(shapes, kinds, deg(arcs, scale))
+    held = collections.defaultdict(list)                # (2026-12-11: a segment crossing another in the light copy itself -- a border
+    if name == "world":                                 #  over a lake, 4,300 -- keeps its two points: thinned, it is that segment
+        from thin import crossings                      #  still, and uncross, below, does not give back every point round it in
+        for x in crossings([None if q is None else q[:, :2] for q in arcs], [None if q is None else np.arange(len(q)) for q in arcs]):
+            for i, p in x: held[i] += [p, p + 1]        #  vain: 110,000 points in the small copy)
+        print(f"  {name}: {sum(len(v) for v in held.values()) // 4:,} crossings in the light copy itself -- their segments kept", flush=True)
+    flagged = not (follow and on)                       # (its points carry a last column: 1, a point that stays -- through the
+    new, picks = [], {}                                 #  snapping and merging, to the second thinning and the unsnapping)
+    for i, q in enumerate(arcs):
         ll = q[:, :2] * scale + t0
+        fm = fixmask(ll)
+        if i in ext: fm = ext[i] if fm is None else fm | ext[i]
+        if i in held:
+            fm = np.zeros(len(q), bool) if fm is None else fm.copy()
+            fm[held[i]] = True
         if follow and on:
-            new.append(follow.line(q[:, :2], t0, scale, grid_km, name in ENDS_ON_WORLD))
+            new.append(follow.line(q[:, :2], t0, scale, grid_km, name in ENDS_ON_WORLD, fm))
         else:
-            k = keep_points(ll, grid_km, grid_km ** 2)
-            new.append(clean(np.column_stack((np.round((ll[k] - t0) / step).astype(np.int64), q[k][:, 2:]))))
+            picks[i] = (ll, keep_points(ll, grid_km, fixed=fm, guard=guard(ll)), fm)
+            new.append(None)
+    if name == "world":                                 # (2026-12-11: no two lines crossing that the light ones do not -- a thinned
+        ids = sorted(picks)                             #  segment crossing another gets its points back, thin.uncross, as lite.py
+        kk = [picks[i][1] for i in ids]                 #  does; what the grid's rounding crosses after is unsnap's, below)
+        rounds, given, left = uncross([picks[i][0] for i in ids], kk)
+        for i, k in zip(ids, kk): picks[i] = (picks[i][0], k, picks[i][2])
+        print(f"  {name}: {given:,} points given back where thinned lines crossed ({rounds} rounds); {len(left):,} crossings left", flush=True)
+    for i, (ll, k, fm) in picks.items():
+        q = arcs[i]
+        f = np.zeros(len(q), np.int64) if fm is None else fm.astype(np.int64)
+        new[i] = clean(np.column_stack((snap(ll[k], step, t0, None if fm is None else fm[k]), q[k][:, 2:], f[k])))
+    del picks
     shapes, way = prune(shapes, kinds, deg(new, step), min_km2, way)
     shapes, new = merge(shapes, kinds, new)             # (once more: where an arc all on one point went, or a speck's line)
-    if not (follow and name in ON_WORLD):               # (the world's points stay what the world's copy made them)
-        new = [clean(q[keep_points(q[:, :2] * step + t0, grid_km, grid_km ** 2)]) for q in new]
+    if flagged:                                         # (the world's points stay what the world's copy made them)
+        kk = [None if q is None else keep_points(q[:, :2] * step + t0, grid_km, fixed=q[:, -1] > 0, guard=guard(q[:, :2] * step + t0)) for q in new]
+        if name == "world":                             # (the second thinning given the same care)
+            ids = [i for i, q in enumerate(new) if q is not None and len(q) >= 2]
+            k2 = [kk[i] for i in ids]
+            rounds, given, left = uncross([new[i][:, :2].astype(float) for i in ids], k2)
+            for i, k in zip(ids, k2): kk[i] = k
+            print(f"  {name}: {given:,} points given back where the second thinning crossed ({rounds} rounds); {len(left):,} crossings left", flush=True)
+        new = [None if q is None else clean(q[k]) for q, k in zip(new, kk)]
     shapes, way = prune(shapes, kinds, deg(new, step), min_km2, way)
     shapes, new = merge(shapes, kinds, new) if name in ON_WORLD else (shapes, new)
     if any(k == "polygon" for k in kinds.values()):
         shapes, new = mend(shapes, kinds, new, step, t0, min_km2)
+    if name == "world":                                 # (2026-12-10: no two lines crossing -- each point at a crossing to another
+        from thin import unsnap                         #  grid point beside it, or left out: tools/map/thin.py unsnap)
+        idx = [i for i, q in enumerate(new) if q is not None and len(q) >= 2]
+        P = [new[i][:, :2].copy() for i in idx]
+        alive = []
+        keep = {k: new[i][:, -1] > 0 for k, i in enumerate(idx) if (new[i][:, -1] > 0).any()}   # (mouths, border points by cities, extremes: stay)
+        nx, mv, dr, left = unsnap([p.astype(float) for p in P], P, keep=keep, alive_out=alive)
+        for k, i in enumerate(idx):
+            q = new[i][alive[k]]
+            q[:, :2] = P[k]
+            c = clean(q) if not alive[k].all() or (q[:, :2] != new[i][alive[k]][:, :2]).any() else q   # (no step back left by it)
+            new[i] = c if c is not None else q
+        print(f"  {name}: {nx:,} crossings -- {mv:,} points moved a cell, {dr:,} left out; {len(left):,} left", flush=True)
+        keep_sides(shapes, sections, new, step, t0, sides)
+        for i, q in enumerate(new):                     # (a closed arc of three points or fewer -- A B A -- no line: gone from
+            if q is not None and len(q) <= 3 and (q[0, :2] == q[-1, :2]).all():   #  the rings and the lines, the coast's too)
+                new[i] = None
+        shapes, _ = prune(shapes, kinds, deg(new, step), min_km2)   # (2026-12-11: a ring unsnap left two points of -- A B A, 139 in
+                                                        #  the xsmall copy -- gone with its rows' rings)
     if name == "rivers":
         cut = untangle(shapes, kinds, new)
         if cut: print(f"  {name}: {cut} loops of a line over itself cut short", flush=True)
+        if follow is not None:                          # (2026-12-10: a river ending near the world's line but not on it -- its mouth
+            from scipy.spatial import cKDTree           #  point moved or left out there: the end onto the nearest point of it, for
+            wp = np.unique(np.vstack([q[:, :2] for q in follow.arcs if q is not None and len(q)]), axis=0)   #  every arc ending there)
+            on = {tuple(p) for p in wp.tolist()}
+            tree = cKDTree(wp)
+            import lists                                # (only at a mouth: a source or a bend by a border stays where it is)
+            mo = np.array([[float(r["mouth_lon"]), float(r["mouth_lat"])] for r in lists.rows("rivers")
+                           if r.get("mouth_lon") and r.get("mouth_kind") not in ("river", "inland")])
+            mtree = cKDTree((mo - t0) / step) if len(mo) else None
+            moved = {}
+            for q in new:
+                if q is None or not len(q): continue
+                for e in (0, -1):
+                    p = tuple(q[e, :2].tolist())
+                    if p in on or p in moved or mtree is None or mtree.query(p)[0] > 3: continue
+                    d, k = tree.query(p)
+                    if d <= 2.5:
+                        moved[p] = wp[k]
+            for q in new:
+                if q is None or not len(q): continue
+                for e in (0, -1):
+                    p = tuple(q[e, :2].tolist())
+                    if p in moved: q[e, :2] = moved[p]
+            if moved: print(f"  {name}: {len(moved):,} ends put onto the world's line beside them", flush=True)
 
+    if flagged:                                         # (the flags done with)
+        new = [q if q is None else q[:, :-1] for q in new]
     used = sorted({ix(a) for s in shapes.values() for x in s for y in x for a in (y if isinstance(y, list) else [y])})
     to = {a: i for i, a in enumerate(used)}
     re_ = lambda a: to[a] if a >= 0 else ~to[~a]
@@ -690,10 +975,10 @@ def shrink(name, size, decimals, grid_km, min_km2, world_full=None, follow=None)
         else:
             d = np.vstack((new[a][:1, :2], np.diff(new[a][:, :2], axis=0)))
             arc_lines.append(" ".join(str(int(v)) for v in d.ravel()))
-    head = [f"# {name}: a {size} copy of data/map/{name}.txt (points on a grid of {decimals} decimals, those off by less than "
-            f"{grid_km:g} km and in triangles under {grid_km ** 2:g} km2 left out, rings under {min_km2:g} km2 too; tools/map/small.py)",
+    head = [f"# {name}: a {size} copy of generated/map/{name}.txt (points on a grid of {decimals} decimals, those ranked under "
+            f"{grid_km:g} km left out -- discrete curve evolution --, rings under {min_km2:g} km2 too; tools/map/small.py)",
             f"grid {step:g} {x0:g} {y0:g}", *(["uses world"] if follow and name in ON_WORLD else []), "@arcs"]
-    dest = os.path.join(ROOT, "data/map", size, name + ".txt")
+    dest = os.path.join(ROOT, "generated/map", size, name + ".txt")
     os.makedirs(os.path.dirname(dest), exist_ok=True)
     open(dest, "w", encoding="utf-8").write("\n".join(head + arc_lines) + "\n" + out.getvalue())
     print(f"{os.path.relpath(dest, ROOT)}: {len(used):,} arcs, {n0:,} -> {sum(len(new[a]) for a in used):,} points, {written:,} rows, "
@@ -703,15 +988,35 @@ def shrink(name, size, decimals, grid_km, min_km2, world_full=None, follow=None)
 
 
 def mend_full(name, old_world, world=None):
-    """data/map/NAME.txt with its rings mended; old_world: the world's arcs its stretches were written of, world: (Stretches)
+    """generated/map/NAME.txt with its rings mended; old_world: the world's arcs its stretches were written of, world: (Stretches)
     those they are now of -> its arcs"""
-    path = os.path.join(ROOT, "data/map", name + ".txt")
+    path = os.path.join(ROOT, "generated/map", name + ".txt")
     if not os.path.exists(path):
         return None
     (scale, x0, y0), arcs, sections = read(path, old_world)
     shapes, kinds = rows_of(sections)
     if any(k == "polygon" for k in kinds.values()):
         shapes, arcs = mend(shapes, kinds, arcs, scale, np.array([x0, y0]))
+    if name == "world":                                  # (2026-12-10: what mending cut left crossing -- 74 in the light world.txt --
+        from thin import unsnap                          #  a point there moved a grid step, or left out)
+        idx = [i for i, q in enumerate(arcs) if q is not None and len(q) >= 2]
+        P = [arcs[i][:, :2].copy() for i in idx]
+        alive = []
+        nx, mv, dr, left = unsnap([p.astype(float) for p in P], P, alive_out=alive)
+        for k, i in enumerate(idx):
+            if not alive[k].all() or (P[k] != arcs[i][alive[k]][:, :2]).any():
+                c = clean(P[k]); arcs[i] = c if c is not None else P[k]
+        print(f"generated/map/{name}.txt: {nx:,} crossings after mending -- {mv:,} points moved a step, {dr:,} left out; {len(left):,} left", flush=True)
+    if any(k == "polygon" for k in kinds.values()):         # (2026-12-12: a speck a point moved by unsnap turned inside out -- d3
+        t0_ = np.array([x0, y0]); flipped = 0                 #  took it for the globe round it: the Gulf of Mexico's, North America's,
+        ring_of = lambda ring: np.vstack([arcs[ix(a)] if a >= 0 else arcs[ix(a)][::-1] for a in ring])[:, :2] * scale + t0_   # the Bird's Head's -- dropped again)
+        for key in list(shapes):
+            if kinds[key] != "polygon":
+                continue
+            keep = [poly for poly in shapes[key] if not poly or ring_area([ring_of(r) for r in poly if r]) <= 2 * math.pi]
+            flipped += len(shapes[key]) - len(keep)
+            shapes[key] = keep
+        print(f"generated/map/{name}.txt: {flipped:,} polygons inside out after mending, dropped", flush=True)
     used = sorted({ix(a) for s in shapes.values() for x in s for y in x for a in (y if isinstance(y, list) else [y])})
     to = {a: i for i, a in enumerate(used)}
     re_ = lambda a: to[a] if a >= 0 else ~to[~a]
@@ -738,7 +1043,7 @@ def mend_full(name, old_world, world=None):
                 r = list(r); r[col] = cells(kinds[si, ri], shapes[si, ri])
             w.writerow(r)
     open(path, "w", encoding="utf-8").write(head + "\n".join(lines) + "\n" + out.getvalue())
-    print(f"data/map/{name}.txt: {len(used):,} arcs, {sum(len(arcs[a]) for a in used):,} points, {os.path.getsize(path) / 2**20:.2f} MB", flush=True)
+    print(f"generated/map/{name}.txt: {len(used):,} arcs, {sum(len(arcs[a]) for a in used):,} points, {os.path.getsize(path) / 2**20:.2f} MB", flush=True)
     return [arcs[a] for a in used]
 
 
@@ -749,7 +1054,7 @@ if __name__ == "__main__":
             for size in SIZES:
                 shrink(name, size, **SIZES[size], world_full=None, follow=None)
         sys.exit()
-    old_world = read(os.path.join(ROOT, "data/map", "world.txt"))[1]
+    old_world = read(os.path.join(ROOT, "generated/map", "world.txt"))[1]
     world_full = mend_full("world", old_world)
     lines = Stretches(world_full)
     for name in ALL[1:]:

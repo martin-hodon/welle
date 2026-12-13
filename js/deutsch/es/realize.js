@@ -1,5 +1,5 @@
 // SPANISH SAYS A CLAUSE PLAN (data/world/CLAUSES.md) in Spain's Spanish: the words, closed words and frames of
-// engine/lexicon.js (data/dictionaries/es/dict.tsv, data/rules/es/{neutral,roles,frames,prefer}.txt), the verbs' forms of es/morph.js
+// engine/lexicon.js (generated/dictionaries/es/dict.tsv, data/rules/es/{neutral,roles,frames,prefer}.txt), the verbs' forms of es/morph.js
 // (data/rules/es/irregular.txt), the tense rules shared with English (engine/tense.js: the perfect as the indefinido with a
 // past time). The grammar here, in order: the noun phrase (gender and number agree), the clitics, the verb chain
 // (haber, ser / estar, the modals, the moods), the clause (subject dropped, clitics before the finite verb), the sentence.

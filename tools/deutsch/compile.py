@@ -48,7 +48,7 @@ def main():
     words.mark_generic(rows)     # (the generic concept and context a concept is declared `of`)
     words.mark_section(rows)     # (the section of its concept's topic file: mammals-wild)
     out = ["\t".join(COLS)] + ["\t".join(str({**d, "sk": d.get("sks") or d["sk"]}.get(c, "")) for c in COLS) for d in rows]   # (the sk column: all the Slovak meanings)
-    dest = os.path.join(check.ROOT, "dict.tsv")
+    dest = check.made(os.path.join(check.gen_dict_dir("de"), "dict.tsv"))
     open(dest, "w", encoding="utf-8").write("\n".join(out) + "\n")
     print(f"{len(out) - 1} entries -> {dest}")
     try: concepts.main()     # (the concept index, and the dictionary's words against it: tools/deutsch/concepts.py)

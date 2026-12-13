@@ -1,4 +1,4 @@
-// ITALIAN SAYS A CLAUSE PLAN (data/world/CLAUSES.md): the words, closed words and frames of engine/lexicon.js (data/dictionaries/it/dict.tsv,
+// ITALIAN SAYS A CLAUSE PLAN (data/world/CLAUSES.md): the words, closed words and frames of engine/lexicon.js (generated/dictionaries/it/dict.tsv,
 // data/rules/it/{neutral,roles,frames,prefer}.txt), the verbs' forms of it/morph.js (data/rules/it/irregular.txt), the tense rules
 // shared with English (engine/tense.js). The grammar here, in order: the noun phrase (the article by the next word's
 // sound -- il lo l' la i gli le, un uno un' una --, gender and number agreement, the article before a possessive, the

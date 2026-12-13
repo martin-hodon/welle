@@ -1,8 +1,8 @@
 // THE OFFLINE COPY, from the page's side (sw.js, shared by every page of welle, answers from the kept files;
-// data/offline/deutsch.json -- tools/deutsch/offline.py -- lists them): the version kept, a check for a newer one online, and
+// generated/offline/deutsch.json -- tools/deutsch/offline.py -- lists them): the version kept, a check for a newer one online, and
 // the update -- only when asked: the new files fetched into a new cache, the old one dropped once the new one is whole,
 // the page reloaded. Without a network nothing changes, and the trainer keeps working from what it has.
-const PREFIX = "trainer-", MANIFEST = "data/offline/deutsch.json";
+const PREFIX = "trainer-", MANIFEST = "generated/offline/deutsch.json";
 
 // only on a real site (http/https): a page opened from a FILE cannot have a service worker -- the browser refuses one --
 // and needs none (its files are on the disk); nor can an old browser. Either way the trainer just runs, with no copy kept.

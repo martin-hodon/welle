@@ -80,12 +80,13 @@ export function renderGroups() {
 // ---- THE GAME (the button top right): cities of the world, a continent or a country --------------------------------
 // "people": name cities -- their people add up, as a share of all the people there. "outside" / "inside": each city
 // named gets a circle (so many km across); the next must lie outside every circle / inside one. "place": the game names
-// a city, a click says where it is -- a circle round the city out to the click, so many km off (0 is best).
+// a city, a click says where it is -- a circle round the city out to the click, so many km off (0 is best). "spot": a city
+// marked on the blind map, its name typed (game.js nextSpot).
 // The countries' games (UNITS, below): "which", "flag", "capital", "all", "chain", "route".
 // While the game panel is open the map has no names but the cities named, and no points but theirs; a start begins
 // it all afresh.
 export const game = { open: false, scope: "world", style: "people", where: null, km: 500, named: [], finds: [], ask: null, pool: [], rounds: 10,
-               shown() { return SHAPES.has(this.style) ? [] : this.style === "place" ? this.finds.map((f) => f.i) : this.named.slice().sort((a, b) => a - b); } };
+               shown() { return SHAPES.has(this.style) ? [] : this.style === "place" || this.style === "spot" ? this.finds.map((f) => f.i) : this.named.slice().sort((a, b) => a - b); } };
 export const bareGame = () => game.open && game.bare && game.units && game.ask != null;   // (Bare shape, Bare flag: the one asked alone, no map to go by)
 export const pickedStyle = () => $("g-style").value.split(":")[0];         // ("which:bare": the game "which", played bare)
 // the screen beside the game's panel (above a phone's, across the top: below it)

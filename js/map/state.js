@@ -8,7 +8,7 @@ export const S = {};
 // A look at data/map/: every layer in any d3 projection. The layers are longitude/latitude with edges meant as the
 // shortest way over the globe, so each projection draws them as they are -- nothing here is pre-projected.
 // Speed: each layer's pieces sit in an R-tree by their bounding boxes and only the ones in view are drawn; every line
-// layer is three files (data/map/, data/map/small, data/map/xsmall: tools/map/small.py) and each view uses the coarsest still about as
+// layer is three files (data/map/, generated/map/small, generated/map/xsmall: tools/map/small.py) and each view uses the coarsest still about as
 // fine as a pixel; while the map moves it is drawn from a coarser one where that is still within a few pixels, without
 // labels, a frame at a time, and whole once it stops.
 // Memory: a layer's points sit in one typed array and its rows are numbers into it (THE LINES, below); GeoJSON is made

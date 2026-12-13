@@ -1,0 +1,67 @@
+# data/map/deserts.more.csv -- the deserts (tools/map/lite.py, from local/map/full/world.topo.json): a row an item, the largest first;
+# area_km2 as the map draws it; countries: its ISO codes, most of it first; lon/lat: where its name goes;
+# shapes: its rows in generated/map/world.txt ("areas 12": @areas, row 12)
+# every row: kind desert, mask land
+name,area_km2,countries,lon,lat,part_of,name_en,wikidata,rank,shapes
+Sahara,5.3M,DZ|LY|EG|MR|SD|NE|ML|TD|MA,-3.215,24.101,,,Q6583,1,areas 851
+Arabian Desert,2.3M,SA|IQ|OM|YE|JO|AE|EG,46.055,24.346,,,Q208299,1,areas 2460
+Great Australian Desert,1.8M,AU,124.889,-22.48,,,Q783129,1,areas 2462
+Libyan Desert,1.3M,LY|EG|SD|TD,22.107,25.332,Sahara,,Q181528,3,areas 751
+Kalahari Desert,650k,BW|ZA|NA,21.669,-24.409,,,Q47700,2,areas 825
+Simpson Desert,580k,AU,138.676,-26.367,Great Australian Desert,,Q211839,5,areas 483
+Rub' al Khali,530k,SA|AE|OM|YE,53.092,21.143,Arabian Desert,,Q229269,2,areas 823
+Patagonian Desert,510k,AR|CL|FK,-69.523,-47.641,,,Q1061324,2,areas 2463
+Gobi Desert,490k,CN|MN,103.389,39.799,,,Q42070,1,areas 850
+Kyzylkum,460k,KZ|UZ,64.19,43.187,,,Q184364,3,areas 756
+Eastern Desert,430k,SD|EG|ER,34.044,21.299,Sahara,,Q624170,5,areas 477
+Caatinga,420k,BR,-40.62,-8.943,,,Q375816,2,areas 824
+Great Victoria Desert,420k,AU,124.307,-28.023,Great Australian Desert,,Q145165,3,areas 752
+Karakum Desert,390k,TM|UZ,60.336,39.386,,,Q172702,3,areas 755
+Ténéré,340k,NE|DZ|TD,12.964,18.4,Sahara,,Q272521,4,areas 587
+Western Desert,330k,EG,27.917,27.595,Libyan Desert,,Q14314106,3,areas 749
+El Djouf,310k,MR|ML,-7.468,21.033,Sahara,,Q2064799,4,areas 594
+Sarïr Kalanshiyu ar Ramli al Kabi,310k,LY|EG,22.388,28.309,Libyan Desert,Calanshio Sand Sea,,4,areas 590
+Great Basin Desert,290k,US,-118.4,40.422,,,Q273446,3,areas 2464
+Thar Desert,240k,IN|PK,70.838,26.693,,,Q172691,3,areas 753
+Sonoran Desert,210k,US|MX,-113.837,33.048,,,Q189429,4,areas 596
+Taklamakan,210k,CN,83.333,38.838,,,Q132956,4,areas 600
+Chihuahuan Desert,200k,US|MX,-102.339,30.427,,,Q855658,4,areas 595
+Syrian Desert,200k,IQ|SA|JO|SY,40.28,32.272,Arabian Desert,,Q339162,3,areas 754
+Hamada du Drâa,170k,DZ|MA,-6.129,28.681,Sahara,Hamada du Draa,Q20155858,4,areas 586
+Gibson Desert,160k,AU,125.913,-24.021,Great Australian Desert,,Q272577,4,areas 598
+Mu Us Desert,150k,CN,108.18,39.248,,Ordos Desert,Q1670841,4,areas 599
+Tassili oua-n-Ahaggar,150k,DZ|NE,5.176,20.997,Sahara,,,4,areas 588
+‘Erg Chech,150k,DZ|ML,-3.303,24.076,Sahara,Erg Chech,Q3056157,4,areas 593
+Great Sandy Desert,140k,AU,124.344,-20.592,Great Australian Desert,,Q326896,3,areas 750
+Betpak-Dala,130k,KZ,71.119,44.762,,,Q1359850,2,areas 822
+Chalbi Desert,130k,KE|ET,36.934,3.073,,,Q1774690,5,areas 476
+Hamada de Tinrhert,120k,LY|DZ,12.441,29.889,Sahara,,Q23782559,5,areas 480
+Tassili-n-Ajjer,120k,DZ|LY|NE,7.828,25.675,Sahara,Tassili n'Ajjer,Q190048,4,areas 589
+Danakil,110k,ET|ER|DJ|SO,41.77,12.343,,Danakil Desert,Q141513,5,areas 474
+Mojave Desert,110k,US,-116.231,35.292,,,Q184355,3,areas 2465
+Namib,110k,NA|AO,15.398,-25.215,,,Q131377,3,areas 748
+Trarza,110k,MR,-13.791,17.926,,,,5,areas 478
+Grand Erg Oriental,90k,DZ,7.316,30.241,Sahara,,Q307143,4,areas 591
+Grand Erg Occidental,89k,DZ,2.115,31.011,Sahara,,Q1537020,4,areas 592
+Dasht-e Lut,79k,IR,57.742,31.752,,,Q767128,4,areas 601
+Atacama Desert,78k,CL,-69.504,-22.818,,,Q47141,3,areas 757
+Idhän Murzuq,71k,LY,13.1,24.703,Sahara,Murzuq Desert,Q3326866,4,areas 585
+Strzelecki Desert,61k,AU,141.516,-29.674,Simpson Desert,,Q1350167,5,areas 482
+An Nafud Desert,60k,SA,40.653,28.595,Arabian Desert,An Nafud,Q749205,5,areas 488
+Tanami Desert,55k,AU,131.657,-19.651,Great Australian Desert,,Q674262,5,areas 484
+Margo Desert,53k,AF|IR,63.188,31.431,,Dasht-e Margo,Q2356478,5,areas 486
+Kavir Desert,44k,IR,55.843,34.741,,Dasht-e Kavir,Q272514,5,areas 487
+Rigestan,43k,AF,65.121,30.737,,Registan Desert,Q2088454,5,areas 485
+ad-Dahna Desert,42k,SA,48.207,24.731,Arabian Desert,,Q1973934,4,areas 2461
+‘Erg Iguidi,35k,DZ,-2.77,27.822,Sahara,Erg Iguidi,Q3056158,5,areas 481
+Akchâr,26k,MR,-12.76,20.264,Sahara,,,5,areas 479
+Big Bend,26k,US,-103.727,30.184,Chihuahuan Desert,,Q3494060,5,areas 489
+Jabal as Sawdä’,25k,LY,15.554,29.159,,,,6,areas 313
+Makgadikgadi Pan,22k,BW,25.588,-20.591,,Makgadikgadi Pans,Q533041,6,areas 311
+Salar de Uyuni,15k,BO,-67.393,-20.249,,,Q76122,5,areas 472
+Great Salt Lake Desert,11k,US,-113.527,40.808,Great Basin Desert,,Q1548386,4,areas 597
+Wahiba Sands,11k,OM,58.748,21.86,,,Q1810329,5,areas 473
+Etosha Pan,7.3k,NA,16.55,-18.678,,Etosha pan,Q280231,6,areas 312
+Negev Desert,7k,IL|EG,34.875,30.219,Arabian Desert,Negev,Q162843,5,areas 475
+Black Rock Desert,1.6k,US,-119.08,40.876,Great Basin Desert,,Q880529,6,areas 315
+White Sands,880,US,-106.301,32.913,Chihuahuan Desert,,,6,areas 314

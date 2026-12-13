@@ -1,0 +1,5 @@
+# data/map/ports.main.csv -- the world's ports: Wikidata's in 5 Wikipedias or more (tools/map/ports.py)
+# [XX] Name: a country, its ports under it, the best known first; kind: sea, river, lake, container, fishing, naval, port;
+# wikipedias: how many write about it
+# main: the rows moved here by hand from the .more.csv beside it -- the most important; the page reads this file first
+name,lon,lat,kind,wikipedias,wikidata

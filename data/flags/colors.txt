@@ -302,7 +302,7 @@ spruce                   #052   # BR-PR
 calden-green-2           #342   # calden
 fk-grass-green-3         #241   # fk-grass
 ky-turtle-green          #043   # ky-shield, ky-turtle
-cocos-green              #142   # cocos-flag-1, keeling-palm
+cocos-green              #142   # CC, keeling-palm
 deep-green               #042   # 5 uses
 pine                     #041   # PK-KP, PK-PB, ky-shield
 gilgit-baltistan-green   #030   # PK-GB

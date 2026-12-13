@@ -1,12 +1,12 @@
 // pictbeasts.js -- ANIMALS from the game's own (../multiverse: assets/creatures, ~180 species with SCULPTED bodies -- a
 // field of ellipsoids, tubes, horns, cones, fins and feathers, painted with bellies, stripes and spots): tools/
-// syncbeasts.mjs stands each species in its rest pose and writes those shapes as data/concepts/beasts.json (its header has
+// syncbeasts.mjs stands each species in its rest pose and writes those shapes as generated/concepts/beasts.json (its header has
 // the format). Here an ellipsoid is drawn as the ellipse it is seen as, lit like a ball; a tube or a feather as tapered
 // PILLS (the silhouette the game's banner engine draws); a fin or a triangle a flat face; a paint patch over the body it
 // is on; the far side a little darker. The field's smooth blending is not here -- the shapes overlap instead, which at
 // this size reads as one body. Metres, x the way it faces, y up, z its left (the side the camera sees).
 //
-//   useBeasts(json)        the baked species (pictures.js loads data/concepts/beasts.json; the checks read the file)
+//   useBeasts(json)        the baked species (pictures.js loads generated/concepts/beasts.json; the checks read the file)
 //   BEASTS                 family name -> builder:
 //     beast dog              the animal
 //     beast lion f           the female (m: the male) -- the animal (a lioness without the mane, a hind without antlers: SHE), and the sign ♀ / ♂ in the picture's corner
@@ -36,7 +36,7 @@ export function useBeasts(json) {
 function body(name) {
   const B = LIB[name]; if (!B) return null;
   const one = evenColours(B.parts), items = [], lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9], see = (p) => p.forEach((v, i) => { lo[i] = Math.min(lo[i], v); hi[i] = Math.max(hi[i], v); });
-  for (const q of B.parts) {                                   // (data/concepts/beasts.json: tools/deutsch/syncbeasts.mjs has the format)
+  for (const q of B.parts) {                                   // (generated/concepts/beasts.json: tools/deutsch/syncbeasts.mjs has the format)
     const g = q.g, extra = { ...(q.pat ? { pat: q.pat } : {}), ...(q.t ? { t: q.t } : {}) };
     if (q.k === "e") {
       const c = g.slice(0, 3), ax = [g.slice(3, 6), g.slice(6, 9), g.slice(9, 12)], R = Math.max(...ax.map((a) => Math.hypot(...a)));

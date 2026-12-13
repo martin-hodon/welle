@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""flaggroups.py -- data/flags/groups.json: for each country's, dependency's and state's flag in data/flags/*.txt, what it
+"""flaggroups.py -- generated/flags/groups.json: for each country's, dependency's and state's flag in data/flags/*.txt, what it
 is and where, from the map's own layers (local/map/full/world.topo.json) -- so flags.html can show them by continent, countries
 apart from dependencies and states, and those by their country:
 
@@ -48,7 +48,7 @@ def main():
     for h in sorted(hcodes):
         st = hist.get(int(h[1:]))
         if st: out[h] = [min(pts, key=lambda t: (t[0][0] - st[1][0]) ** 2 + (t[0][1] - st[1][1]) ** 2)[1], "history"]
-    with open(os.path.join(ROOT, "data/flags/groups.json"), "w", encoding="utf-8") as f:
+    with open(os.path.join(ROOT, "generated/flags/groups.json"), "w", encoding="utf-8") as f:
         f.write("{\n" + ",\n".join(f"{json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}" for k, v in sorted(out.items())) + "\n}\n")
     print(f"flag_groups.json: {len(out) - sum(v[1] == 'history' for v in out.values())} of {len(codes)} flags placed ({sum(v[1] == 'history' for v in out.values())} historical states); not on the map: {' '.join(sorted(codes - set(out))) or 'none'}")
 

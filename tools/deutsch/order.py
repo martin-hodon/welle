@@ -28,7 +28,7 @@ from hints import CORPUS
 
 SENTENCES = CORPUS.replace("-words.txt", "-sentences.txt")
 LANG = sys.argv[1] if len(sys.argv) > 1 else "de"
-DEST = os.path.join(check.dict_dir(LANG), "order.tsv")
+DEST = check.made(os.path.join(check.gen_dict_dir(LANG), "order.tsv"))
 
 # the forms the rules below do not make
 WRITTEN_OUT = {

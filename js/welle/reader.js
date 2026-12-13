@@ -54,7 +54,7 @@ export function showFile(fi, li) {
     if (y) text.title = spanText(y);
     badge(row, fi, i); molChips(row, fi, i); treeChip(row, fi, i);
     const pic = D.pics[`${fi}:${i}`];
-    if (pic) { const img = el("img", "pic"); img.src = "data/welle/" + pic; img.alt = label(fi, i); img.loading = "lazy"; row.classList.add("has-pic"); row.append(img); }
+    if (pic) { const img = el("img", "pic"); img.src = "generated/welle/" + pic; img.alt = label(fi, i); img.loading = "lazy"; row.classList.add("has-pic"); row.append(img); }
     body.append(row);
   });
   // a section's timeline: its dated lines (four or more), over the card's lines

@@ -1,0 +1,987 @@
+# data/map/caves.more.csv -- the world's caves: Wikidata's in 6 Wikipedias or more, 50 km long, 1000 m deep or 100000 visitors a year or more (tools/map/caves.py)
+# [XX] Name: a country, its caves under it, the best known first; kind: show cave, cave art, ice cave, sea cave, lava tube, rock shelter, cave;
+# length, depth: metres; visitors: a year; wikipedias: how many write about it
+name,lon,lat,kind,length,depth,visitors,wikipedias,wikidata
+
+[AF] Afghanistan
+Darra-e Kur,70.0,36.783,cave,,,,9,Q5224217
+
+[AL] Albania
+Pellumbas Cave,19.965,41.257,cave,,,,6,Q13045859
+Treni Cave,20.987,40.672,cave,,,,6,Q30185157
+
+[DZ] Algeria
+Leopard Chasm,4.153,36.469,cave,,,,12,Q2982311
+Aïn Taïba,5.817,30.267,cave,,,,9,Q23786886
+Anou Boussouil,4.191,36.469,cave,,,,7,Q2852383
+The Marvelous Caves,5.518,36.683,cave,,,900000,4,Q23802378
+
+[AR] Argentina
+Cueva de las Manos,-70.667,-47.15,cave art,,,8000,56,Q223385
+
+[AM] Armenia
+Areni-1 cave complex,45.204,39.731,cave,,,,22,Q1007510
+Magellan cave,45.206,39.725,cave,,,,6,Q16686269
+Mozrov Cave,45.289,39.688,cave,,30,,6,Q622798
+
+[AW] Aruba
+Quadiriki Caves,-69.917,12.483,cave,,,,9,Q7268293
+
+[AU] Australia
+Jenolan Caves,150.021,-33.821,cave,,,,17,Q1670250
+Koonalda Cave,129.883,-31.4,cave,,,,7,Q6430667
+Abrakurrie Cave,128.49,-31.657,cave,,,,6,Q4669330
+Capricorn Caves,150.491,-23.167,show cave,,,,6,Q4362307
+Madjedbebe,132.883,-12.5,rock shelter,,,,6,Q8563176
+Mammoth Cave,115.031,-34.058,show cave,,,,6,Q10954073
+Wombeyan Caves,149.983,-34.317,cave,,,,6,Q2592939
+
+[AT] Austria
+Eisriesenwelt,13.19,47.503,show cave,,,,34,Q254117
+Spannagel Cave,11.672,47.08,show cave,10000,,,22,Q875718
+Lamprechtsofen,12.739,47.526,show cave,,,,16,Q874850
+Lurgrotte,15.38,47.227,show cave,,,,11,Q1275277
+Dragon's Lair at Mixnitz,15.379,47.326,cave,,,,10,Q23292
+Gudenus cave,15.396,48.447,cave,,,,10,Q1553040
+Tischofer Cave,12.197,47.592,cave,,,,9,Q875298
+Dachstein Giant Ice Cave,13.719,47.535,cave,,,,7,Q23286
+Hirlatzhöhle,13.632,47.545,cave,,,,7,Q1620179
+Dachstein Mammoth Cave,13.71,47.535,cave,,,,6,Q23282
+
+[AZ] Azerbaijan
+Azykh Cave,46.989,39.619,cave,600,,,31,Q2002193
+Tağlar Cave,46.965,39.605,cave,,,,20,Q4449657
+Damjili Cave,45.232,41.142,cave,,,,15,Q4154400
+Allar Cave,48.237,38.798,cave,,,,11,Q3663001
+Ashabi-Kahf in Nakhchivan,45.589,39.22,cave,,,,11,Q22640880
+Buzeyir Cave,48.396,38.727,cave,17,,,11,Q224776
+Zar Cave,45.952,40.005,cave,,,,9,Q4187549
+
+[BE] Belgium
+Caves of Han-sur-Lesse,5.189,50.125,show cave,,,,19,Q571145
+Grotte de Spy,4.675,50.48,cave,,,,17,Q2672127
+Schmerling Caves,5.409,50.592,cave,,,,10,Q3117248
+Goyet Caves,5.009,50.447,cave,,,,9,Q3117255
+Naulette,4.931,50.214,cave,,,,9,Q3117158
+Caves of Hotton,5.456,50.259,show cave,,,,7,Q2294632
+Scladina,5.025,50.484,show cave,,,,7,Q1547623
+Grottes de Remouchamps,5.712,50.48,cave,,,,6,Q337424
+Trou de l’Abîme,4.498,50.05,cave,,,,6,Q2943285
+
+[BZ] Belize
+Actun Tunichil Muknal,-88.862,17.114,cave,,,30135,20,Q344570
+Midnight Terror Cave,-88.813,17.147,cave,,,,6,Q24261047
+
+[BA] Bosnia and Herzegovina
+Vjetrenica,17.984,42.846,show cave,,,,29,Q2880621
+Badanj Cave,17.896,43.101,cave art,,,,15,Q4840605
+Govještica,18.894,43.774,cave,9682,,,15,Q16110042
+Orlovača cave,18.584,43.883,cave,2500,,,15,Q12757258
+Banja Stijena cave,18.888,43.774,cave,1200,,,13,Q12639646
+Bijambare,18.515,44.08,cave,,,,13,Q11854236
+Kazani pit killings,18.435,43.847,cave,,,,12,Q25387520
+Dabar Cave,16.64,44.711,cave,,,,9,Q12629460
+Tito’s Cave,16.387,44.381,cave,,,,8,Q11212124
+Hrustovačka pećina,16.699,44.672,cave,,,,7,Q16110583
+
+[BW] Botswana
+Gcwihaba caves,23.5,-19.5,cave,,,,8,Q29905437
+
+[BR] Brazil
+Pedra Furada,-42.553,-8.833,cave art,,,,14,Q2473573
+Caverna da Pedra Pintada,-52.733,-5.667,cave,,,,10,Q5055053
+Abismo Guy Collet,-63.372,0.873,cave,,,,8,Q2587478
+Gruta Rei do Mato,-44.284,-19.496,cave,,,,8,Q2301571
+Gruta Casa de Pedra,-48.352,-24.285,cave,,,,6,Q5612339
+Toca da Boa Vista,-40.86,-10.162,cave,,,,6,Q624844
+
+[BG] Bulgaria
+Magura Cave,22.6,43.718,show cave,2500,56,,29,Q1884722
+Bacho Kiro cave,25.43,42.947,show cave,3600,,,21,Q4838907
+Saeva dupka cave,24.188,43.048,show cave,210,40,,18,Q7398333
+"Kozarnika, Dimovo Municipality",22.695,43.653,show cave,210,,,17,Q2037533
+The Womb,25.248,41.705,cave,,,,16,Q12297316
+Prohodna Cave,24.073,43.176,show cave,365,3,,15,Q3657889
+Ledenika Cave,23.494,43.205,show cave,,,,14,Q1517071
+Uhlovitsa Cave,24.66,41.514,show cave,460,,,14,Q2475430
+Devetashka cave,24.887,43.233,show cave,2442,96,,13,Q2756370
+Devil's Throat Cave,24.379,41.615,show cave,1000,,,11,Q5267232
+Duhlata,23.196,42.496,cave,18200,53,,11,Q9212809
+Snezhanka cave,24.279,42.004,show cave,368,18,,9,Q2295825
+Orlova Chuka,25.96,43.59,show cave,13437,,,8,Q12289333
+"Temnata dupka, Gara Lakatnik",23.387,43.089,cave,7000,35,,7,Q12296153
+Wine Museum,24.635,43.357,cave,,,,7,Q8024903
+Kozarnika,23.745,43.011,cave,,,,6,Q52194922
+Yagodinska (cave),24.329,41.629,show cave,,,,6,Q12299619
+
+[CA] Canada
+Saint-Leonard Cavern,-73.608,45.588,show cave,,,,8,Q2943289
+Horne Lake Caves Provincial Park,-124.754,49.345,show cave,,,,7,Q12060537
+Trou du Diable,-72.09,46.67,cave,,,,7,Q7846376
+
+[CL] Chile
+Cueva Fell,-70.05,-52.033,rock shelter,,,,13,Q1404113
+
+[CN] China
+Baishiya Karst Cave,102.571,35.448,cave,,,,14,Q63435825
+Reed Flute Cave,110.276,25.304,show cave,,,,9,Q7306648
+Furong Cave,107.903,29.229,cave,,,,8,Q5509697
+Zhirendong,107.513,22.287,cave,,,,8,Q197793
+Cheung Po Tsai Cave,114.017,22.2,cave,,,,6,Q11068082
+Huanglong Cave,110.367,29.267,show cave,,,,6,Q5925989
+Seven-Star Cave,110.311,25.274,show cave,,,,6,Q7457139
+Shuanghedong Cave Network,107.276,28.242,cave,,,,6,Q39045351
+Zhijin Cave,105.931,26.758,cave,,,,6,Q3117185
+
+[HR] Croatia
+Blue Grotto,16.021,42.98,show cave,,,,20,Q631440
+Vindija Cave,16.071,46.299,cave,,,,19,Q1571803
+Jazovka,15.39,45.757,cave,,,,15,Q1684427
+Lukina jama–Trojama,15.026,44.767,cave,3731,,,15,Q7918880
+Krapina,15.863,46.165,cave,,,,14,Q12632775
+Biserujka cave,14.61,45.187,show cave,60,13,,13,Q866295
+Baredine Cave,13.662,45.27,show cave,150,132,,10,Q16113075
+Caves of Barać,15.729,44.986,show cave,,,,9,Q807294
+Grapčeva cave,16.754,43.134,show cave,,,,9,Q5597380
+Vela Spila,16.718,42.97,cave,40,,,9,Q3442384
+Cerovac caves,15.892,44.272,cave,,,,8,Q12628845
+Grabovača,15.355,44.643,show cave,,,,8,Q20526247
+Pazinska jama,13.929,45.24,cave,,,,7,Q11814704
+Veternica,15.874,45.841,cave,,,,7,Q12749707
+Vrtare Male,14.668,45.193,cave,,,,7,Q12633480
+
+[CW] Curacao
+Hato Caves,-68.948,12.179,cave,,,,10,Q5681711
+
+[CZ] Czechia
+Moravian Karst,16.734,49.278,cave,,,,23,Q1957269
+Macocha Gorge,16.73,49.373,cave,,,,18,Q673317
+Hranice Abyss,17.751,49.532,cave,,520,,16,Q1379640
+Býčí skála Cave,16.695,49.307,cave,,,,12,Q117004
+Punkva Caves,16.725,49.37,show cave,,,,12,Q462346
+Zbrasov aragonite caves,17.746,49.532,show cave,,,,11,Q168272
+Chýnovská jeskyně,14.833,49.43,cave,,,,10,Q221742
+Šipka,18.119,49.587,cave,,,,10,Q3493273
+Koněprusy Caves,14.067,49.915,show cave,,,,9,Q3890135
+Mladeč caves,17.017,49.706,show cave,,,,9,Q11087651
+Amatérská Cave,16.728,49.378,cave,,,,8,Q10788439
+Jeskyně Na Pomezí,17.138,50.246,cave,,,,7,Q1509783
+Kůlna Cave,16.739,49.408,cave,,,,7,Q12032376
+
+[CD] Democratic Republic of the Congo
+Matupi Cave,30.008,1.193,cave,,,,6,Q1167056
+
+[DK] Denmark
+Jons Kapel,14.721,55.233,cave,,,,7,Q3676084
+
+[DO] Dominican Republic
+Park nacional cueva de las maravillas,-69.159,18.453,cave,,,,6,Q6062972
+
+[TL] East Timor
+Laili,126.163,-8.541,cave,,,,6,Q47519911
+Lene Hara cave,127.297,-8.408,cave,,,,6,Q13403774
+
+[EC] Ecuador
+Cueva de los Tayos,-78.205,-3.051,cave,,,,11,Q5192642
+
+[EG] Egypt
+Cave of Swimmers,25.233,23.595,cave art,,,,16,Q647757
+Cave of the Beasts,25.16,23.653,cave art,,,,12,Q14209288
+Sannur Cave,31.286,28.623,cave,,,,8,Q4116382
+Cave of the Archers,25.234,23.595,cave art,,,,6,Q91643457
+
+[ET] Ethiopia
+Sof Omar Caves,40.85,6.9,show cave,,,,15,Q3444339
+
+[FI] Finland
+Wolf Cave,21.661,62.303,cave,,,,19,Q2298812
+
+[FR] France
+Lascaux,1.171,45.054,cave art,,,,69,Q172125
+Chauvet Cave,4.416,44.388,cave art,,,,59,Q374096
+Cro-Magnon rock shelter,1.01,44.94,rock shelter,,,,24,Q331409
+Font-de-Gaume cave,1.029,44.935,show cave,,,,23,Q914743
+Cosquer Cave,5.449,43.203,cave art,,,,22,Q747992
+Pech Merle cave,1.644,44.508,show cave,,,,19,Q1758359
+Abri de la Madeleine,1.036,44.967,cave art,,,,18,Q551959
+Cave of Niaux,1.594,42.821,show cave,2000,,,18,Q264242
+Rouffignac Cave,0.988,45.009,show cave,,,,18,Q550252
+Trois Frères Cave,1.212,43.032,cave art,,,,18,Q736006
+Les Combarelles,1.042,44.944,show cave,,,,17,Q1487492
+Padirac Cave,1.75,44.858,show cave,,,,16,Q1540116
+Bruniquel Cave,1.676,44.062,cave,,,,15,Q3117121
+Caves of Gargas,0.536,43.056,show cave,,,,14,Q25063
+Aven Armand,3.357,44.221,show cave,,,,13,Q790407
+La Ferrassie,0.938,44.952,cave,,,,13,Q39656
+Arago cave,2.755,42.839,cave,,,,12,Q1643777
+Grotte du Mas-d'Azil,1.355,43.069,show cave,,,,12,Q1232844
+Gouffre Lépineux,-0.769,42.968,cave,,,,11,Q2599455
+La Verna cave,-0.796,42.979,show cave,,,,11,Q21013094
+Mandrin cave,4.771,44.47,rock shelter,,,,11,Q3117102
+Aven d'Orgnac,4.412,44.322,show cave,,,,10,Q790408
+Bétharram caves,-0.188,43.102,show cave,,,,10,Q2426730
+Gouffre Berger,5.604,45.219,cave,,,,10,Q2663452
+Gouffre Jean-Bernard,6.794,46.105,cave,,,,10,Q2592438
+Villars Cave,0.785,45.442,show cave,,,,10,Q177657
+Abri du Poisson,0.998,44.944,cave art,,,,9,Q480763
+Cap Blanc rock shelter,1.097,44.946,cave art,,,,9,Q122281
+Laugerie-Haute,1.003,44.953,cave art,,,,9,Q555427
+Pair-non-Pair,-0.502,45.039,cave art,,,,9,Q1643799
+Grotte Chauvet 2 - Ardèche,4.428,44.407,cave,,,,8,Q19951965
+Grotte de Bédeilhac,1.571,42.871,cave art,,,,8,Q3117126
+Grotte de Montespan,0.849,43.073,cave art,,,,8,Q3117151
+Grotte du Lazaret,7.295,43.691,cave,,,,8,Q1547643
+Isturitz and Oxocelhaya caves,-1.206,43.353,show cave,,,,8,Q770589
+Lombrives,1.616,42.823,show cave,,,,8,Q2100387
+Cave Saint-Marcel-d'Ardèche,4.541,44.332,show cave,,,,7,Q1837168
+Gouffre Mirolda,6.771,46.089,cave,,,,7,Q3111600
+Grand Roc cave,0.998,44.948,show cave,,,,7,Q2452386
+Grotte de Cussac,0.848,44.83,cave art,,,,7,Q3087510
+Grotte des Fées,3.638,46.412,cave,,,,7,Q3117208
+Grottes de Cougnac,1.376,44.757,cave art,,,,7,Q1999693
+La Mouthe cave,1.021,44.925,cave art,,,,7,Q3117201
+Marsoulas Cave,0.986,43.103,cave art,,,,7,Q3117147
+Pindai Caves,164.95,-21.333,cave,,,,7,Q1550703
+Roc de Marsal,0.977,44.895,cave,,,,7,Q17644673
+Bernifal cave,1.067,44.931,cave art,,,,6,Q549339
+Cave of Dargilan,3.378,44.197,show cave,,,,6,Q2519300
+Cave of Tuc d'Audoubert,1.202,43.032,cave art,,,,6,Q1643818
+Caves of Sare,-1.571,43.268,cave,,,,6,Q3117280
+Fontéchevade cave,0.479,45.678,cave,,,,6,Q768949
+Grotte de Clamouse,3.553,43.71,show cave,,,,6,Q2975544
+Grotte de la Mairie,0.571,45.586,cave art,,,,6,Q1643811
+Grotte des Demoiselles,3.745,43.908,show cave,,,,6,Q251083
+Le Régourdou,1.179,45.055,show cave,,,,6,Q581818
+Noisetier Cave,0.371,42.928,cave,,,,6,Q3117240
+Roc de Saint-Cirq Cave,0.968,44.926,show cave,,,,6,Q1163298
+cave of Aurignac,0.865,43.222,cave,,,,6,Q3117113
+caves of Arcy-sur-Cure,3.767,47.592,show cave,,,,6,Q3117249
+
+[GE] Georgia
+Krubera Cave,40.362,43.41,cave,13,2199,,39,Q919184
+Veryovkina Cave,40.354,43.396,cave,14,2212,,25,Q46605456
+New Athos Cave,40.81,43.091,show cave,3285,183,,23,Q42202
+Prometheus Cave,42.601,42.377,show cave,2900,40,,20,Q3647379
+Satsurblia Cave,42.606,42.388,cave,130,,,12,Q28220554
+Cave of Bethlehem,44.508,42.717,cave,,,,11,Q3652363
+Solkota Cave Natural Monument,42.618,42.39,cave,210,32,,9,Q85847262
+Sakajia Cave Natural Monument,42.757,42.28,cave,35,20,,8,Q12868637
+Tetra Cave Natural Monument,42.617,42.329,show cave,100,7,,8,Q85806073
+Motena Cave Natural Monument,42.391,42.477,cave,95,,,7,Q86536847
+Sarma cave,40.373,43.394,cave,15,1830,,7,Q17085207
+Tsutskhvati Cave Natural Monument,42.854,42.271,cave,900,,,7,Q85810915
+Abrskil Cave,41.555,42.921,cave,2000,,,6,Q4669606
+Ghliana Cave Natural Monument,42.597,42.372,cave,1220,,,6,Q86462855
+Iazoni Cave Natural Monument,42.73,42.267,cave,40,,,6,Q16370293
+Jortsku Cave Natural Monument,42.418,42.51,cave,276,,,6,Q86463600
+Melouri Cave Natural Monument,42.628,42.387,cave,3000,,,6,Q85856965
+Nagarevi Cave Natural Monument,42.807,42.236,cave,140,6,,6,Q86756121
+Navenakhevi Cave,42.863,42.242,show cave,250,,,6,Q12867363
+Пещера Пантюхинская,40.499,43.327,cave,5500,1508,,3,Q4362262
+
+[DE] Germany
+Hohle Fels,9.756,48.379,show cave,,,,14,Q875927
+Geißenklösterle,9.772,48.398,rock shelter,,,,13,Q1282892
+Vogelherd cave,10.194,48.559,show cave,,,,13,Q2529989
+Atta Cave,7.916,51.125,show cave,,,,12,Q11400
+Erdmannshöhle,7.896,47.649,show cave,,,,12,Q1349351
+Unicorn Cave,10.404,51.635,show cave,,,,12,Q1307962
+Ofnethöhlen,10.45,48.819,cave,,,,11,Q1536412
+Barbarossa Cave,11.036,51.376,show cave,,,,10,Q153171
+Dechen Cave,7.645,51.366,show cave,,,,10,Q11326
+Devil's Cave,11.42,49.755,show cave,1500,,,10,Q314607
+Hohlenstein-Stadel,10.172,48.549,cave,,,,10,Q1498134
+Kleine Feldhofer Grotte,6.946,51.227,cave,,,,10,Q6420219
+Lichtenstein Cave,10.174,51.724,cave,,,,9,Q870236
+Sirgenstein Cave,9.761,48.387,cave,,,,9,Q24249376
+Baumann's Cave,10.843,51.755,show cave,,,,8,Q811511
+Bing Cave,11.217,49.812,show cave,270,,,8,Q863800
+Neptune Grotto,13.042,52.403,cave,,,,8,Q526924
+Riesending cave,12.983,47.699,cave,19500,,,7,Q1274976
+Balve Cave,7.872,51.339,show cave,,,,6,Q805845
+Daneil's Cave,10.988,51.963,cave,,,,6,Q880803
+Eberstadt Stalactite Cave,9.348,49.481,cave,,,,6,Q1279791
+Hermann's Cave,10.847,51.755,show cave,,,,6,Q883492
+Iberg Dripstone Cave,10.253,51.818,show cave,,,,6,Q1655795
+Karlshöhle and Bärenhöhle,9.215,48.371,show cave,,,,6,Q880386
+
+[GR] Greece
+Cave of the Apocalypse,26.544,37.314,cave,,,,27,Q1978886
+Petralona cave,23.159,40.37,show cave,,,,26,Q2302464
+Cave of Euripides,23.452,37.882,cave,,,,23,Q5054950
+Dikteon Andron,25.445,35.163,show cave,,,,23,Q1643807
+Franchthi Cave,23.131,37.422,cave,,,,21,Q1441331
+Theopetra Cave,21.682,39.682,show cave,,,,20,Q13424609
+Apidima Cave,22.362,36.663,cave,,,,19,Q15067212
+Idaean Cave,24.829,35.208,cave,,,,15,Q935991
+Melissani Cave,20.624,38.257,show cave,3500,37,,15,Q1573013
+Corycian Cave,22.521,38.515,cave,,,,13,Q2261709
+Alepotrypa cave,22.382,36.639,show cave,,,,12,Q38251077
+Aglaureion,23.729,37.972,cave,,,,11,Q394211
+Cave of Melidoni,24.73,35.384,show cave,,,,10,Q12874985
+Diros cave,22.38,36.638,show cave,15400,,,9,Q2455477
+Eileithyia Cave,25.205,35.325,show cave,,,,9,Q5349480
+Blue Cave,29.574,36.123,cave,,,,8,Q4928954
+Cave of the Lakes,22.141,37.961,show cave,2000,,,8,Q16328676
+Davelis Cave,23.877,38.071,cave,,,,8,Q3565311
+Vari Cave,23.802,37.858,cave,,,,8,Q5054943
+Cave of Caiada,22.341,37.095,cave,,,,7,Q38283240
+Drogaratis cave,20.629,38.227,show cave,,,,7,Q12884596
+Katafyki Cave,24.43,37.382,cave,,,,7,Q112666413
+Skotino cave,25.298,35.305,cave,,,,7,Q7536414
+Cave of Nestor,21.657,36.96,cave,,,,6,Q25162361
+Dragon's Cave,21.285,40.506,show cave,,,,6,Q25168348
+Kleidi Cave,20.677,39.957,cave,,,,6,Q6420118
+
+[GT] Guatemala
+Naj Tunich,-89.276,16.276,cave,,,,15,Q2985049
+Actún Can,-89.896,16.903,cave,,,,6,Q4677861
+
+[XX] Gue-Kaurik disputed area
+Laas Gaal,44.443,9.78,cave art,,,,24,Q1799347
+Zedekiah's Cave,35.231,31.782,show cave,300,,,12,Q184272
+Qumran Caves,35.459,31.742,cave,,,,11,Q7272782
+Harrison's Cave,-59.575,13.185,show cave,,,,8,Q5665387
+Cecil Cave,-90.7,-68.767,cave,,,,7,Q5056000
+
+[HN] Honduras
+Talgua caves,-85.877,14.907,cave,,,,6,Q7679447
+
+[HU] Hungary
+Szelim cave,18.407,47.59,show cave,,,,9,Q1295756
+Szent István Cave,20.621,48.1,show cave,,,,9,Q577679
+Abaliget Cave,18.117,46.137,show cave,,,,7,Q305277
+Molnár János Cave,19.036,47.518,cave,,,,7,Q1178652
+Anna Cave,20.625,48.105,show cave,,,,6,Q377657
+Pál-völgy Cave,19.016,47.533,show cave,,,,6,Q1241947
+
+[IS] Iceland
+Surtshellir,-20.724,64.782,lava tube,,,,19,Q1788663
+Grjótagjá,-16.881,65.558,cave,,,,13,Q966241
+Landmannahellir,-19.233,64.05,cave,,,,7,Q15715782
+Raufarhólshellir,-21.401,63.94,show cave,,,,7,Q2133154
+
+[IN] India
+Bhimbetka rock shelters,77.614,22.939,cave art,,,,59,Q331603
+Bhaja Caves,73.482,18.728,cave,,,,15,Q854709
+Hathigumpha inscription,85.786,20.263,cave,,,,14,Q3151502
+Mahakali Caves,72.874,19.13,cave,,,,14,Q6732862
+Belum Caves,78.112,15.102,show cave,,,,13,Q723862
+Edakkal Caves,76.231,11.631,cave art,,,,13,Q2372682
+Kondana Caves,73.384,18.84,cave,,,,13,Q15040927
+Pitalkhora,74.994,20.314,cave,,,,13,Q15040934
+Undavalli Caves,80.582,16.497,cave,,,,13,Q3520683
+Sambhajinagar Caves,75.312,19.917,cave,,,,12,Q4362303
+Jogeshwari Caves,72.857,19.139,cave,,,,11,Q6214734
+Borra Caves,83.0,18.167,show cave,,,,10,Q4946548
+Dharashiv Caves,76.01,18.196,cave,,,,10,Q20717665
+Kolvi Caves,75.847,24.011,cave,,,,10,Q16924791
+Mandapeshwar Caves,72.853,19.245,cave,,,,10,Q12444660
+Saptaparni Cave,85.411,25.007,cave,,,,10,Q7421148
+Shivneri Caves,73.858,19.199,cave,,,,10,Q15040937
+Junagadh Buddhist Cave Groups,70.467,21.526,cave,,,,9,Q16924755
+Kuda Caves,73.073,18.285,cave,,,,9,Q15040928
+Lomas Rishi Cave,85.066,25.006,cave,,,,9,Q19323329
+Bava Pyara caves,70.468,21.52,cave,,,,8,Q18110322
+Dhamnar Caves,75.498,24.193,cave,,,,8,Q16924509
+Dhank Caves,70.124,21.782,cave,,,,8,Q16924514
+Gandharpale Caves,73.404,18.087,cave,,,,8,Q15040923
+Ghorawadi Caves,73.704,18.692,cave,,,,8,Q5556939
+Patal Bhuvaneshwar,79.61,29.908,show cave,,,,8,Q7144196
+Sana Caves,71.201,20.962,cave,,,,8,Q16925000
+Ghatotkacha Cave,75.585,20.553,cave,,,,7,Q15040924
+Karad Caves,74.152,17.235,cave,,,,7,Q15040926
+Khambhalida Caves,70.708,21.775,cave,,,,7,Q16924784
+Kotumsar Cave,81.935,18.872,show cave,,,,7,Q24908612
+Panhalakaji Caves,73.244,17.646,cave,,,,7,Q16924964
+Sittanavasal Cave,78.725,10.454,cave,,,,7,Q7532018
+Thanale Caves,73.319,18.569,cave,,,,7,Q15040940
+Tulja Caves,73.836,19.208,cave,,,,7,Q15040941
+Uparkot Caves,70.469,21.526,cave,,,,7,Q26944017
+Hathiagor Buddhist Caves,75.864,24.111,cave,,,,6,Q16924572
+Kadia Dungar caves,73.272,21.674,cave,,,,6,Q16924762
+Robber's Cave,78.061,30.376,cave,,,,6,Q3632720
+Vikramkhol,83.8,21.85,cave,,,,6,Q19899151
+
+[ID] Indonesia
+Liang Bua,120.46,-8.534,cave,,,,16,Q1822737
+Lubang Jeriji Saléh,117.329,1.241,cave art,,,,13,Q58441632
+Deer Cave,114.919,4.132,show cave,,,,11,Q5250695
+
+[IR] Iran
+Ali-Sadr Cave,48.304,35.302,show cave,,,,16,Q4724513
+Chak Chak,54.409,32.348,cave,,,,15,Q3544439
+Shapur Cave,51.612,29.808,show cave,,,,14,Q7489301
+Bisotun Cave,47.437,34.391,cave,8,,,9,Q4918179
+Darband Cave,49.655,36.835,cave,,,,9,Q1165670
+Eshkaft-e Salman,49.85,31.819,cave,,,,9,Q5397859
+Katale Khor,48.162,35.836,cave,,,,9,Q6375049
+Quri Qaleh Cave,46.504,34.9,show cave,12000,,,9,Q254103
+Wezmeh Cave,46.648,34.059,cave,,,,9,Q5943673
+Rudafshan Cave,52.508,35.639,cave,1502,,,8,Q574177
+Do-Ashkaft Cave,47.131,34.401,cave,,,,7,Q5285877
+Chal Nakhjir Cave,50.765,34.037,cave,6000,61,,6,Q6561122
+Warwasi,47.105,34.459,cave,,,,6,Q7971088
+Yafteh,48.274,33.567,cave,,,,6,Q8046666
+
+[IQ] Iraq
+Shanidar Cave,44.243,36.801,cave,,,,42,Q909799
+Halamata Cave,42.941,36.838,cave,,,,6,Q106371911
+
+[IE] Ireland
+Aillwee Cave,-9.146,53.089,show cave,,,,11,Q405285
+Pol an Ionain,-9.345,53.042,show cave,,,,10,Q3107978
+Dunmore Cave,-7.247,52.734,show cave,,,,9,Q1258903
+Mitchelstown Cave,-8.08,52.31,show cave,,,,6,Q6881498
+
+[IL] Israel
+Kebara Cave,34.936,32.558,cave,,,,24,Q1737670
+Rosh HaNikra grottoes,35.105,33.093,cave,,,,21,Q1650601
+Tabun cave,34.965,32.67,rock shelter,,,,21,Q2906739
+Skhul Cave,34.959,32.626,rock shelter,,,,20,Q287341
+Qafzeh Cave,35.318,32.689,rock shelter,,,,17,Q2121357
+Avshalom Cave,35.023,31.756,show cave,83,,,16,Q2670579
+Qesem Cave,34.98,32.11,rock shelter,,,,15,Q24252
+Well of Souls,35.235,31.778,show cave,,,,14,Q7714247
+HaYonim Cave,35.218,32.92,cave,,,,13,Q3128874
+Ayalon Cave,34.928,31.91,cave,2500,,,12,Q412008
+Zuttiyeh,35.527,32.856,cave,,,,12,Q2944603
+Amud cave,35.296,32.946,cave,,,,10,Q481397
+Cave of Letters,35.343,31.433,cave,,,,10,Q997543
+Ha-Teomim cave,35.023,31.727,cave,,,,10,Q26765625
+Misliya Cave,34.972,32.741,rock shelter,,,,10,Q12409386
+Pa'ar Cave,35.385,33.031,cave,,,,10,Q7121295
+Raqefet Cave,35.077,32.654,cave,,,,10,Q13581163
+Manot Cave,35.193,33.035,rock shelter,,,,9,Q18916619
+Cave of Horror,35.333,31.431,cave,,,,8,Q2943294
+Keshet Cave,35.192,33.076,cave,,,,8,Q6588806
+El Wad,34.966,32.671,rock shelter,,,,7,Q9252252
+Malham cave,35.394,31.08,cave,,,,7,Q4286545
+Me‘arat ‘Alma,35.509,33.038,cave,,,,6,Q26764518
+Nahal Hemar Cave,35.294,31.139,cave,,,,6,Q112940062
+
+[IT] Italy
+Blue Grotto,14.205,40.561,show cave,56,,236464,39,Q605185
+Neptune's Grotto,8.16,40.565,show cave,,,,25,Q1501051
+Frasassi Caves,12.963,43.401,show cave,5000,,,23,Q1994964
+Lupercal,12.484,41.888,cave,,,,23,Q1235116
+Coreca Caves,16.084,39.094,cave,,,,21,Q29886508
+Ear of Dionysius,15.276,37.076,cave,,,,21,Q282839
+Cave of Dogs,14.167,40.833,cave,,,,17,Q924853
+Castellana Caves,17.149,40.876,show cave,,,,15,Q1547653
+Grotta Gigante,13.764,45.709,show cave,,,,15,Q1547628
+Grotta dell'Addaura,13.353,38.186,cave art,,,,14,Q352845
+Arene Candide,8.328,44.162,cave,,,,11,Q642002
+Balzi Rossi,7.536,43.783,cave,,,,11,Q555143
+Cascate del Varone,10.834,45.911,cave,,,,11,Q3661554
+Grotta del Cavallo,17.96,40.155,cave,,,,10,Q1431132
+Paglicci Cave,15.615,41.654,cave,,,,10,Q3777010
+Romito Cave,15.929,39.911,cave,,,12000,9,Q750837
+Pertosa Caves,15.456,40.537,show cave,,,,9,Q1547618
+Toirano Caves,8.202,44.138,show cave,,,,9,Q1332930
+Fumane Cave,10.905,45.592,cave,,,,8,Q3936338
+Grotta del Bue Marino,9.623,40.247,cave,,,,8,Q1225474
+Grotta dello Smeraldo,14.567,40.615,show cave,,,,8,Q3777058
+Grotta di Matromania,14.256,40.549,cave,,,,8,Q3777074
+Castelcivita Caves,15.209,40.495,show cave,,,17831,7,Q3777120
+Grotta del Cavallone,14.155,42.039,show cave,,,,7,Q3392526
+Grotta delle Felci,14.233,40.547,cave,,,,7,Q2059749
+Nereo Cave,8.161,40.562,cave,,,,7,Q3777082
+Scurati Caves,12.671,38.093,cave,,,,6,Q17632175
+grotta di Ispinigoli,9.6,40.32,show cave,,,,6,Q617591
+Casa Grotta,16.612,40.664,cave,,,124264,1,Q99493295
+"""W le Donne"" cave",9.385,45.956,cave,,1200,,1,Q56258378
+Abisso del Laresot,10.901,46.139,cave,,1411,,0,Q142116902
+
+[JP] Japan
+Reigandō,130.621,32.82,cave,,,,15,Q1856438
+Fugaku Wind Cave,138.657,35.477,lava tube,,,,8,Q47492536
+Narusawa Ice Cave,138.667,35.475,ice cave,,,,8,Q1965453
+Abukuma-do,140.673,37.345,show cave,,,,7,Q4670566
+Akkadō,141.736,39.984,show cave,,,,7,Q11450564
+Maki-do Cave,133.583,34.972,show cave,,,,7,Q5971328
+Ryusendo Cave,141.797,39.861,show cave,,,,6,Q7385643
+Shiraho Saonetabaru Cave Ruins,124.246,24.4,cave,,,,6,Q7498236
+
+[JO] Jordan
+Cave of the Seven Sleepers,35.974,31.899,cave,,,,7,Q56062705
+
+[KE] Kenya
+Kitum Cave,34.58,1.049,cave,200,,,12,Q6418650
+Enkapune Ya Muto,36.054,0.646,rock shelter,,,,7,Q4532001
+
+[XK] Kosovo
+Marble Cave,21.207,42.478,cave,1260,,,24,Q1662138
+
+[KG] Kyrgyzstan
+Kan-i-Gut cave,70.346,40.013,cave,,,,9,Q6360000
+Сель-Ункур,71.325,39.954,cave,,,,8,Q20628994
+Chil-Ustun,70.479,41.602,cave,,,,7,Q4515978
+
+[LA] Laos
+Tam Pa Ling Cave,103.41,20.209,cave,,,,14,Q27922296
+Pak Ou Caves,102.21,20.049,show cave,,,,13,Q2671098
+Viengxay caves,104.23,20.4,show cave,,,,9,Q2091650
+Tham Kong Lo,104.761,17.956,cave,,,,8,Q7709772
+Tham Jang,102.442,18.909,cave,,,,6,Q7709769
+Tham Non,104.91,17.404,cave,,,,6,Q7709775
+
+[LV] Latvia
+Gutmanis Cave,24.842,57.176,cave,,,,25,Q263710
+Riežupe Sand Caves,21.987,57.007,cave,,,,6,Q4992559
+
+[LB] Lebanon
+Jeita Grotto,35.641,33.944,show cave,,,,30,Q1552568
+Baatara gorge waterfall,35.87,34.173,cave,,,,18,Q38593
+Fortress of Niha,35.614,33.583,cave,,,,6,Q824442
+
+[LY] Libya
+Haua Fteah,22.051,32.903,cave,,,,10,Q25226810
+Uan Muhuggiag,10.366,24.899,cave,,,,7,Q4352659
+Takarkori,10.333,24.883,cave,,,,6,Q124881312
+
+[MY] Malaysia
+Batu Caves,101.684,3.237,cave,,,,44,Q687629
+Sarawak Chamber,114.877,4.072,cave,,,,17,Q555991
+Gomantong Caves,118.067,5.517,cave,,,,11,Q1536778
+Clearwater Cave,114.831,4.065,cave,109000,,,10,Q18210406
+Gua Tempurung,101.188,4.417,show cave,,,,10,Q2407453
+Gunung Buda Project,114.95,4.233,cave,,,,6,Q5619509
+
+[MT] Malta
+Għar Dalam,14.528,35.836,cave,,,,25,Q742598
+Blue Grotto,14.457,35.821,sea cave,,,,23,Q882491
+Ramla Bay,14.283,36.062,cave,,,,14,Q909059
+Ghar Lapsi,14.425,35.827,cave,,,,6,Q5627455
+
+[MX] Mexico
+Cave of the Crystals,-105.496,27.851,cave,,,,32,Q1190524
+Cave of Swallows,-99.099,21.6,show cave,,,,23,Q1688770
+Juxtlahuaca,-99.16,17.439,cave,,,,16,Q974552
+Sistema Ox Bel Ha,-87.487,20.16,cave,,,,14,Q1419105
+Loltun Cave,-89.456,20.253,cave,,,,13,Q2061976
+Sistema Sac Actun,-87.464,20.247,cave,386122,119,,13,Q2290344
+Zacatón,-98.161,22.993,cave,,,,12,Q139259
+Cueva de la Olla,-108.321,30.163,cave,,,,11,Q1143225
+Balankanche,-88.535,20.659,cave,,,,9,Q1156198
+Cueva de Villa Luz,-92.765,17.444,cave,,,,8,Q3777100
+Chevé Cave,-96.8,17.85,cave,,,,7,Q5094469
+Grutas de García,-100.524,25.849,show cave,,,,7,Q5612364
+Guilá Naquitz Cave,-96.309,16.975,cave,,,,7,Q3120596
+Oxtotitlán,-98.95,17.783,rock shelter,,,,7,Q3267114
+Sistema Huautla,-96.8,18.121,cave,,,,7,Q4468500
+Tolantongo,-99.0,20.65,cave,,,,7,Q7814093
+Choo-Ha,-87.768,20.469,cave,,,,6,Q41597660
+Sistema Dos Ojos,-87.392,20.325,cave,82,,,6,Q1273902
+
+[MD] Moldova
+Zolushka/Emil Racoviță cave,26.637,48.277,cave,91000,,,10,Q4193722
+
+[ME] Montenegro
+Lipa Cave,18.953,42.374,show cave,,,,7,Q23808470
+
+[MA] Morocco
+Caves of Hercules,-5.939,35.76,cave,,,,18,Q12244393
+Taforalt Cave,-2.408,34.811,cave,,,,18,Q167862
+
+[MM] Myanmar
+Phowintaung,94.984,22.046,cave,,,,10,Q522136
+Pindaya Caves,96.651,20.925,cave,,,,10,Q864504
+Padah-Lin Caves,96.3,21.1,cave art,,,,9,Q7123188
+
+[NA] Namibia
+Drachenhauchloch,17.786,-19.468,cave,,84,,18,Q1254270
+The White Lady,14.663,-21.111,cave art,,,,15,Q263097
+Apollo 11 Cave,17.1,-27.75,cave art,,,,10,Q14755864
+
+[NP] Nepal
+Davis Falls,83.959,28.19,cave,,,,13,Q37724
+Mahendra Cave,83.98,28.271,show cave,,,,11,Q16977242
+Mustang Caves,83.91,28.93,cave,,,,9,Q16935459
+Gupteshwor Mahadev Cave,83.958,28.189,cave,2950,,,8,Q31154559
+Bat Cave,83.976,28.267,cave,,,,7,Q31209926
+Maratika Cave,86.622,27.19,cave,,,,7,Q6755052
+
+[NZ] New Zealand
+Waitomo Caves,175.109,-38.261,cave,,,,15,Q1071889
+Cathedral Caves,169.381,-46.608,sea cave,,,,9,Q1050864
+Moncks Cave,172.739,-43.564,cave,,,,8,Q19690474
+Te Ana-au Caves,167.727,-45.295,show cave,,,,8,Q1436725
+Waitomo Glowworm Caves,175.104,-38.261,show cave,,,,8,Q7960635
+Bulmer Cavern,172.519,-41.558,cave,,,,6,Q1004641
+Cave Stream,171.743,-43.197,cave,,,,6,Q925795
+Harwoods Hole,172.869,-40.95,cave,,,,6,Q1587960
+
+[NG] Nigeria
+Awhum Waterfall,7.411,6.529,cave,,,,12,Q28232350
+Ogbunike Caves,6.906,6.186,cave,,,,8,Q8352506
+
+[NU] Niue
+Avaiki Cave,-169.911,-18.997,sea cave,,,,9,Q3045995
+
+[MK] North Macedonia
+Pešna Cave,21.253,41.547,show cave,,,,12,Q20569785
+Vrelo Cave,21.296,41.934,show cave,,230,,10,Q12905663
+Cocev Kamen,21.986,42.084,cave art,,,,9,Q599269
+Slatinski Izvor,21.217,41.575,cave,4000,,,6,Q12909548
+
+[NO] Norway
+Grønligrotta,14.274,66.413,cave,,,,10,Q1551739
+Svarthola,5.597,58.987,cave,,,,8,Q4580221
+Jordbrugrotta,14.773,66.219,cave,,,,7,Q15210706
+Setergrotta,14.258,66.421,cave,,,,6,Q12000053
+
+[OM] Oman
+Majlis al Jinn,59.105,22.881,cave,,,,15,Q957114
+Al Hoota Cave,57.355,23.082,cave,,,,9,Q2636101
+
+[PK] Pakistan
+Lahoot Lamakan,67.046,25.757,cave,,,,9,Q29057436
+
+[PA] Panama
+Bayano Caves,-78.883,9.25,cave,,,,7,Q4874316
+
+[PG] Papua New Guinea
+Kilu Cave,154.687,-5.336,cave,,,,9,Q28225102
+
+[PE] Peru
+Toquepala Caves,-70.718,-17.304,cave art,,,,17,Q568661
+Guitarrero Cave,-77.7,-9.2,cave,,,,16,Q1554172
+Pikimachay,-74.229,-13.038,cave,,,,12,Q2989612
+Chivateros,-77.061,-11.948,cave,,,,7,Q5102577
+Sima Pumacocha,-75.7,-12.391,cave,,,,6,Q7517317
+
+[PH] Philippines
+Tabon Caves,117.981,9.28,cave,,,,18,Q477329
+Callao Cave,121.824,17.703,show cave,,,,13,Q5021779
+Angono Petroglyphs,121.187,14.533,cave,,,,12,Q1637448
+Hinagdanan Cave,123.801,9.625,cave,,,,7,Q5765624
+
+[PL] Poland
+Jaskinia Wielka Śnieżna,19.923,49.24,cave,23753,,,16,Q3490271
+Jaskinia Raj,20.503,50.823,show cave,,,,14,Q2674737
+Kletno Bear Cave,16.852,50.244,show cave,,,,13,Q11721247
+Smocza Jama,19.933,50.053,show cave,,,,11,Q836876
+Jaskinia Radochowska,16.809,50.357,cave,,,,8,Q11721261
+Gądecz,18.179,53.221,cave,,,,7,Q5627302
+Obłazowa Cave,20.126,49.429,cave,9,,,7,Q11721251
+
+[PT] Portugal
+Cave of Aroeira,-8.616,39.506,cave,,,,9,Q29015763
+Gruta das Torres,-28.507,38.497,cave,,,,9,Q5245984
+Moinhos Velhos Cave,-8.718,39.553,cave,,,,9,Q5612355
+Escoural Cave,-8.137,38.544,cave art,,,,8,Q1127492
+Artificial caves of Casal do Pardo,-8.939,38.564,cave,,,,7,Q1404363
+Grutas de Mira de Aire,-8.704,39.54,cave,,,,6,Q30015021
+
+[PS] PS
+Shuqba cave,35.044,31.982,cave,,,,12,Q7505195
+
+[RO] Romania
+Movile Cave,28.557,43.827,cave,,,,26,Q492760
+Peștera cu Oase,21.833,45.017,cave,,,,20,Q946978
+Scărișoara Cave,22.81,46.49,show cave,,,,13,Q775801
+Peștera Muierilor,23.757,45.192,show cave,,,,12,Q4410491
+Bear's Cave,22.569,46.554,show cave,,,,11,Q989608
+Peștera Coliboaia,22.596,46.531,cave art,,,,8,Q13229605
+Basarabi Cave Complex,28.405,44.166,cave,,,,6,Q726336
+Cuciulat Cave,23.41,47.318,cave,,,,6,Q18545365
+
+[RU] Russia
+Shulgan-Tash Cave,57.064,53.044,cave art,3045,,,38,Q1643788
+Denisova Cave,84.676,51.398,cave,,,,33,Q1029322
+Kungur Ice Cave,57.007,57.44,show cave,8153,,,25,Q2607150
+Kinderle Cave,56.854,54.157,cave,9113,,,20,Q13055927
+Mezmaiskaya cave,40.0,44.167,cave,,,,17,Q34003
+Orda Cave,56.888,57.182,cave,4600,,,17,Q4362259
+Okladnikov Cave,84.037,51.732,cave,,,,15,Q2017307
+Akhshtyrskaya Cave,39.996,43.521,cave,,,,12,Q4073271
+Ignateva Cave,57.781,54.899,cave art,,,,12,Q1413298
+Askyn Ice Cave,56.904,54.253,cave,,,,11,Q16273374
+Chertovy Vorota Cave,135.383,44.483,cave,,,,11,Q30590768
+Salavat Yulayev Cave,56.647,53.601,cave,,,,9,Q4405601
+Chagyrskaya Cave,83.155,51.443,cave,,,,8,Q30889550
+Avilova Cave,40.805,48.184,cave,,,,7,Q29410834
+Kurgazak Cave,58.726,55.139,cave,,,,7,Q13667788
+Syukeyevo Caves,49.053,55.079,cave,,,,7,Q4448503
+Sugomak Cave,60.46,55.715,cave,,,,6,Q7635148
+
+[SA] Saudi Arabia
+Hira,39.859,21.458,cave,,,,46,Q850602
+Cave of Thor,39.85,21.377,cave,,,,9,Q6025084
+
+[RS] Serbia
+Resava cave,21.63,44.072,show cave,2304,,,13,Q2453168
+Cerje cave,21.94,43.43,show cave,7149,,,11,Q20438284
+Stopića Cave,19.855,43.702,show cave,1692,,,11,Q6589753
+Haji Prodan’s cave,20.242,43.633,cave,,,,8,Q12760797
+Rajko's Cave,21.953,44.441,show cave,,,,8,Q4859970
+Risovača Cave,20.567,44.3,show cave,800,,,8,Q5240279
+Drežnička Gradina,19.937,43.784,show cave,,,,7,Q12757663
+Lazar's Cave,21.963,44.029,show cave,16041,,,7,Q25048156
+Petnica Cave,19.936,44.245,show cave,600,,,7,Q12044790
+Pešturina,22.044,43.294,cave,,,,6,Q38251321
+
+[SK] Slovakia
+Dobšinská Ice Cave,20.304,48.868,show cave,1483,,,28,Q284340
+Domica,20.473,48.479,show cave,,,,25,Q908287
+Ochtinská Aragonite Cave,20.309,48.665,show cave,300,,,24,Q1075804
+Baradla cave,20.495,48.472,show cave,25500,,,20,Q631356
+Gombasek Cave,20.463,48.562,show cave,,,,16,Q1011733
+Jasovská Cave,20.976,48.677,show cave,,,,16,Q920499
+Belianska Cave,20.311,49.229,show cave,3829,,,13,Q815098
+Demänovská Cave of Liberty,19.582,48.999,show cave,,,,11,Q133949
+Driny,17.404,48.501,show cave,,,,11,Q1259107
+Krásnohorská Cave,19.812,48.78,show cave,1556,,,11,Q285306
+Važecká Cave,19.972,49.056,show cave,530,,,11,Q2297701
+Demänovská Ice Cave,19.582,48.999,show cave,,,,10,Q1186716
+Harmanecká Cave,19.04,48.814,show cave,,,,10,Q1585579
+Bystrianska Cave,19.596,48.84,show cave,,,,9,Q1018658
+Čertova pec,17.915,48.56,cave,27,,,9,Q11175083
+Baradla Domica cave system,20.5,48.467,cave,,,,6,Q28199244
+Brestovská jaskyňa (national natural monument),19.661,49.258,cave,,,,6,Q12763502
+Silická ľadnica,20.504,48.549,cave,,,,6,Q640870
+
+[SI] Slovenia
+Postojna Cave,14.204,45.783,show cave,,,,52,Q15903
+Škocjan Caves,13.995,45.665,show cave,6200,,,48,Q500376
+Cross Cave,14.46,45.742,show cave,,,,16,Q1779044
+Wild Lake,14.028,45.982,cave,,160,,16,Q3110294
+Vilenica Cave,13.912,45.674,show cave,,,,15,Q2722886
+Potok Cave,14.669,46.449,cave,,,,14,Q4863757
+Divje babe,13.915,46.112,show cave,,,,11,Q18533909
+Hell Cave,15.133,46.29,cave,,,,10,Q4809419
+Krka Cave,14.771,45.89,cave,,,,9,Q12794418
+Vrtoglavica Cave,13.467,46.337,cave,,,,8,Q4127219
+Planina Cave,14.246,45.821,show cave,,,,7,Q7201290
+Betalov spodmol,14.188,45.792,rock shelter,,,,6,Q10428977
+Skalarjevo brezno,13.466,46.357,cave,8524,1209,,2,Q12802779
+
+[ZA] South Africa
+Sterkfontein,27.735,-26.016,cave,,,,33,Q1476862
+Blombos Cave,21.223,-34.414,cave art,,,,27,Q884971
+Cango Caves,22.215,-33.393,show cave,,,,21,Q1033211
+Diepkloof Rock Shelter,18.453,-32.387,rock shelter,,,,19,Q2666120
+Rising Star Cave,27.709,-26.02,cave,,,,19,Q16899337
+Sibudu Cave,31.086,-29.523,rock shelter,,,,18,Q1322486
+Klasies River Caves,24.39,-34.108,cave,,,,15,Q3815801
+Wonder Cave,27.771,-25.97,show cave,,,,14,Q1480756
+Border Cave,31.989,-27.026,rock shelter,,,,12,Q2910728
+Wonderwerk Cave,23.554,-27.845,cave,,,,11,Q2543042
+Coopers Cave,27.747,-26.013,cave,,,,10,Q5167942
+Sudwala Caves,30.7,-25.37,cave,,,,10,Q1686963
+Gondolin Cave,27.847,-25.827,cave,,,,7,Q5581472
+Stadsaal Caves,19.317,-32.523,cave,,,,6,Q117235829
+
+[KR] South Korea
+"Gimnyeong Cave, Manjanggul Cave",126.77,33.528,lava tube,,,,11,Q6750353
+Hwanseon Cave,129.006,37.325,show cave,,,,9,Q10765372
+Gwangmyeong Cave,126.864,37.426,cave,,,,8,Q39060665
+Gosu Cave,128.382,36.989,show cave,,,,6,Q626117
+
+[ES] Spain
+Cave of Altamira,-4.12,43.377,cave art,,,,76,Q133575
+Cave of El Castillo,-3.966,43.292,show cave,,,,22,Q770666
+Cueva de los Verdes,-13.439,29.161,show cave,,,,22,Q899513
+Coves del Drach,3.331,39.536,show cave,,,,21,Q429431
+Conventico Caves,-2.934,35.294,cave,,,,20,Q32825652
+Cueva de Nerja,-3.845,36.762,show cave,,,,20,Q2169018
+Cueva de La Pasiega,-3.966,43.289,cave art,,,,18,Q3776436
+Cave of El Soplao,-4.41,43.296,show cave,,,,17,Q798648
+Cuevas de la Araña en Bicorp,-0.864,39.11,rock shelter,,,,16,Q1143252
+Sidrón Cave,-5.329,43.384,cave art,,,,16,Q1323820
+Tito Bustillo Cave,-5.068,43.461,cave art,,,,16,Q8352475
+Cueva de la Pileta,-5.27,36.691,cave,,,,15,Q97688683
+Ekain cave,-2.276,43.237,cave art,,,,15,Q1414019
+Santimamiñe kobazuloa,-2.637,43.347,cave art,,,,15,Q2993079
+Cave of Las Monedas,-3.967,43.289,cave art,,,,14,Q564822
+Cueva de los Casares,-2.291,40.958,cave,,,,14,Q579585
+Cave of Altxerri,-2.135,43.269,cave art,,,,12,Q361060
+Cueva de El Pendo,-3.912,43.388,cave art,,,,12,Q798018
+Roca dels Moros,0.697,41.465,cave art,,,,12,Q3390174
+Canelobre Caves,-0.411,38.51,show cave,,,,11,Q2480874
+Cave del Valle,-3.419,43.299,cave,,,,11,Q2043156
+Cave of Chufín,-4.458,43.291,show cave,,,,11,Q5054949
+Cave of Maltravieso,-6.371,39.457,cave,,,,11,Q3813753
+Cave of Niño,-2.155,38.543,cave,,,,11,Q5054954
+Coves dels Hams,3.32,39.546,show cave,,,,11,Q40697
+Grotto of Casteret,-0.032,42.685,cave,,,,10,Q2968640
+Cave of Candamo,-6.037,43.486,cave art,,,,9,Q555702
+Cave of Las Chimeneas,-3.964,43.289,cave art,,,,9,Q3813716
+Cueva de Hornos de la Peña,-4.03,43.261,cave art,,,,9,Q1150800
+Cueva del Pindal,-4.533,43.398,cave art,,,,9,Q555011
+Jameos del Agua,-13.432,29.157,cave,,,,9,Q447952
+La Garma cave complex,-3.666,43.431,cave art,,,,9,Q8348804
+Armintxe Cave,-2.508,43.362,cave art,,,,8,Q27267104
+Axlor cave,-2.728,43.121,rock shelter,,,,8,Q3755292
+Cueva de Covalanas,-3.452,43.246,cave art,,,,8,Q555083
+Gran Dolina,-3.518,42.352,cave,,,,8,Q5884310
+National Museum and Research Center of Altamira,-4.122,43.377,cave,,,,8,Q6974445
+Ojo Guareña,-3.663,43.034,cave,,,,8,Q12265047
+Praileaitz Cave,-2.368,43.277,cave art,,,,8,Q478482
+Cave of King Cintolo,-7.369,43.395,cave,,,,7,Q3398239
+Cave of Los Aviones,-0.986,37.585,cave,,,,7,Q1143227
+Cave of Valporquero,-5.559,42.906,show cave,,,,7,Q3394264
+Cova des Coloms,4.039,39.933,cave,,,,7,Q16190024
+Coves d’Artà,3.451,39.656,cave,,,,7,Q1138119
+Cueva de La Covaciella,-4.875,43.318,cave art,,,,7,Q3531702
+Sima de los Huesos,-3.5,42.35,cave,,,,7,Q28952348
+caves of Zugarramurdi,-1.548,43.269,cave,,,,7,Q10955341
+grotte de Chaves,-0.148,42.225,cave,,,,7,Q47323398
+Кова-Эйрос,-7.211,42.768,cave,,,,7,Q3393299
+Caves of Valeron,-15.604,28.139,show cave,,,,6,Q5760449
+Cueva de Llonín,-4.645,43.331,cave art,,,,6,Q5794156
+Grotta di Atxurra,-2.488,43.323,cave,,,,6,Q12254463
+La Cova Negra,-0.475,38.967,cave,,,,6,Q9018453
+Lumentza cave,-2.502,43.36,cave,,,,6,Q8464914
+Roca dels Moros,0.184,40.956,cave art,,,,6,Q18199963
+Sima de las Palomas,-0.896,37.8,cave,,,,6,Q10900351
+
+[LK] Sri Lanka
+Fa Hien Cave,80.218,6.602,cave,,,,14,Q3721993
+Batatotalena Cave,80.367,6.8,cave,,,,7,Q4868653
+
+[SE] Sweden
+Lummelunda cave,18.412,57.741,cave,,,100000,14,Q1547654
+Korallgrottan,14.111,64.889,cave,,,400,11,Q921197
+
+[CH] Switzerland
+Hölloch Cave,8.788,46.977,cave,,,,19,Q689423
+Saint-Léonard underground lake,7.426,46.256,show cave,260,4,,14,Q387415
+Wildkirchli,9.415,47.284,cave,,,,10,Q466081
+Siebenhengste-Hohgant-Höhle,7.901,46.784,cave,,,,9,Q689792
+St. Beatus Caves,7.782,46.685,cave,,,,7,Q664463
+"Drachenloch, Paleolithic dwelling cave",9.413,46.925,cave,,,,6,Q12751188
+Kesslerloch,8.694,47.745,cave,,,,6,Q1739831
+Nidlenloch,7.484,47.252,cave,,,,6,Q1987414
+
+[TW] Taiwan
+Bashian Caves,121.477,23.396,sea cave,,,,6,Q4866817
+
+[TZ] Tanzania
+Amboni Caves,39.05,-5.0,show cave,,,,7,Q4741674
+
+[TH] Thailand
+Tham Luang,99.868,20.381,cave,10316,85,,13,Q14752104
+"Spirit Cave, Thailand",98.281,19.568,cave,,,,12,Q372696
+Phraya Nakhon Cave,100.011,12.197,cave,,,,7,Q19730761
+Tham Lot,98.277,19.572,cave,,,,6,Q7709773
+
+[TR] Turkey
+Karain Cave,30.571,37.078,cave,,,,18,Q1062421
+Damlataş Cave,31.988,36.542,cave,,,,16,Q1158600
+Pınargözü Cave,31.309,37.696,cave,8500,627,,15,Q33056658
+Ayvaini Cave,28.707,40.126,cave,4866,,,11,Q2975410
+Karaca Cave,39.403,40.544,show cave,,,,11,Q4810702
+Ballıca Cave,36.301,40.227,show cave,,,,10,Q4852313
+Egma Sinkhole,32.779,36.315,cave,3118,1429,,10,Q4529784
+Cennet and Cehennem,34.106,36.453,cave,,,,9,Q474939
+Dupnisa Cave,27.564,41.859,show cave,3150,,,9,Q3658667
+Yarımburgaz Cave,28.742,41.075,cave,1021,,,8,Q6537899
+Belbaşı,29.971,36.578,cave,,,,7,Q2065330
+Gilindire Cave,33.403,36.131,show cave,,,,7,Q18125116
+Gökgöl Cave,31.831,41.443,show cave,3350,,,7,Q5626477
+Nimara Cave,28.297,36.813,cave,,,,7,Q15728104
+Hassuni Caves,41.091,38.137,cave,,,,6,Q86096623
+Tilkiler Cave,31.498,36.916,cave,6818,,,6,Q18394388
+Yenisu Cave,27.942,41.619,cave,1620,,,6,Q3449521
+Öküzini-cave,30.576,37.089,cave,,,,6,Q20874245
+Çukurpınar Cave,32.712,36.298,cave,3350,1196,,4,Q65040292
+
+[TM] Turkmenistan
+Cave of Dzhebel,54.276,39.622,cave,,,,6,Q25227189
+Бахарденская пещера,57.518,38.301,cave,,,,6,Q4079773
+
+[TV] Tuvalu
+Caves of Nanumanga,176.321,-6.269,cave,,,,10,Q616963
+
+[UA] Ukraine
+Optymistychna Cave,25.974,48.735,cave,264576,20,,29,Q1641035
+Marmurova Pechera,34.279,44.797,show cave,,,,24,Q1450358
+Atlantida,26.345,48.599,cave,,,,14,Q11686928
+Priest's Grotto,25.992,48.773,cave,,,,13,Q2914782
+Verteba,25.871,48.789,cave,,,,13,Q12088785
+Kyzyl-Koba,34.348,44.866,cave,,,,11,Q2376814
+Vyalova cave,34.3,44.733,cave,,,,8,Q12719462
+Crystal Cave,26.092,48.69,cave,,,,7,Q3918023
+Murzak-Koba Cave,33.7,44.53,cave,,,,6,Q4308001
+
+[GB] United Kingdom
+Gorham's Cave,-5.342,36.121,sea cave,,,,37,Q1355749
+Fingal's Cave,-6.341,56.431,show cave,1130,,,36,Q403134
+St. Michael's Cave,-5.346,36.126,show cave,,,,19,Q583655
+Creswell Crags,-1.198,53.261,cave art,,,,16,Q2580424
+Gough's Cave,-2.765,51.282,show cave,,,,12,Q4274798
+Kents Cavern,-3.503,50.468,show cave,,,,12,Q835378
+Smoo Cave,-4.72,58.563,show cave,,,,11,Q947881
+Vanguard Cave,-5.342,36.12,cave,,,,10,Q3405335
+Wookey Hole Caves,-2.671,51.228,show cave,3659,,,10,Q4274972
+Crystal Cave,-64.728,32.342,cave,,,,9,Q3304574
+Forbes' Quarry,-5.347,36.147,cave,,,,9,Q5467217
+Marble Arch Caves,-7.814,54.258,show cave,,,,8,Q739118
+Aveline's Hole,-2.753,51.325,cave,,,,7,Q790368
+Dan yr Ogof,-3.687,51.831,show cave,17000,,,7,Q3405158
+Ibex Cave,-5.344,36.132,cave,,,,7,Q5983996
+Mother Shipton's Cave,-1.475,54.009,show cave,,,,7,Q6917428
+Gaping Gill,-2.382,54.15,cave,,,,6,Q1493828
+Ingleborough Cave,-2.378,54.135,show cave,,,,6,Q1663064
+Martin's Cave,-5.342,36.125,cave,,,,6,Q6774783
+Peak Cavern,-1.778,53.34,show cave,,,,6,Q7157810
+Royston Cave,-0.023,52.048,cave,,,,6,Q3117172
+
+[US] United States
+Horse Cave,-85.906,37.176,show cave,,,,35,Q778747
+Lechuguilla Cave,-104.503,32.191,cave,,,,24,Q387771
+Nutty Putty Cave,-112.037,40.097,cave,,,,21,Q7070592
+Oregon Caves National Monument and Preserve,-123.406,42.096,show cave,,,160800,14,Q1187702
+Devils Hole,-116.291,36.425,cave,,,,13,Q629140
+Mammoth Cave,-86.1,37.183,cave,643738,,,13,Q2666855
+Jacob's Well (Texas),-98.126,30.034,cave,,,,12,Q16892775
+Luray Caverns,-78.502,38.669,show cave,,,,11,Q1476610
+Blanchard Springs Caverns,-92.179,35.964,show cave,,,,9,Q639485
+Meadowcroft Rockshelter,-80.492,40.286,rock shelter,,,,9,Q1896118
+Cave of the Winds,-79.071,43.083,cave,,,,8,Q2943304
+False Kiva,-109.918,38.418,rock shelter,,,,8,Q2062196
+Kazumura Cave,-155.031,19.519,cave,,,,8,Q744686
+Natural Bridge Caverns,-98.343,29.692,show cave,,,,8,Q10856113
+Paisley Caves,-120.551,42.761,cave,,,,8,Q837970
+Wyandotte Caves,-86.296,38.228,show cave,,,,8,Q10843447
+Florida Caverns State Park,-85.233,30.814,show cave,,,,7,Q3364043
+Kartchner Caverns State Park,-110.347,31.837,show cave,,,,7,Q387762
+Natural Tunnel State Park,-82.743,36.703,cave,270,,,7,Q6980626
+Sandia Cave,-106.406,35.255,show cave,,,,7,Q7416325
+Bracken Cave,-98.353,29.687,cave,,,,6,Q4953642
+California Caverns,-120.509,38.203,show cave,,,,6,Q2918763
+Carter Caves State Resort Park,-83.122,38.374,show cave,,,,6,Q5047138
+Caverns of Sonora,-100.812,30.555,show cave,,,,6,Q5055074
+Chumash Painted Cave State Historic Park,-119.787,34.504,show cave,,,,6,Q4518038
+Craighead Caverns,-84.431,35.536,show cave,,,,6,Q5181674
+Crystal Cave,-118.826,36.59,show cave,,,,6,Q5191154
+Fort Rock Cave,-121.102,43.379,cave,,,,6,Q4362277
+Kickapoo Cavern State Park,-100.448,29.612,show cave,,,,6,Q6404269
+Lovelock Cave,-118.558,39.963,show cave,,,,6,Q6692243
+Rickwood Caverns State Park,-86.845,33.88,show cave,,,,6,Q7332011
+
+[UY] Uruguay
+Palace Cave,-57.133,-33.276,cave,,,,6,Q7126157
+
+[UZ] Uzbekistan
+Teshik-Tash,67.157,37.966,cave,,,,24,Q1679526
+Boybuloq,67.53,38.396,cave,,,,9,Q60765748
+Amankutan cave,67.213,39.478,cave,,,,6,Q19724839
+
+[VA] Vatican City
+Grotta di Lourdes,12.448,41.903,cave,,,,8,Q13099380
+
+[VN] Vietnam
+Son Doong Cave,106.287,17.457,show cave,,,,84,Q44889
+Thien Duong Cave,106.223,17.52,show cave,,,,67,Q43171
+Hang Én (swift cave),106.3,17.435,cave,,,,13,Q22278419
+Tam Cốc-Bích Động,105.916,20.218,cave,,,,12,Q1406000
+Phong Nha Cave,106.282,17.582,show cave,,,,9,Q3395915
+
+[YE] Yemen
+Well of Barhout,52.444,17.34,cave,,112,,15,Q4078778
+
+[ZW] Zimbabwe
+Chinhoyi Caves,30.125,-17.35,show cave,,,,16,Q5101060

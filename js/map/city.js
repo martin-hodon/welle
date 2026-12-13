@@ -1,4 +1,4 @@
-// city.js -- THE CITY DETAIL MAPS (tools/map/citymaps.py: data/map/city/<wikidata>.txt, listed in data/map/city/index.csv with
+// city.js -- THE CITY DETAIL MAPS (tools/map/citymaps.py: generated/map/city/<wikidata>.txt, listed in data/map/city/index.csv with
 // each one's window): zoomed in close on such a city (CITY_KM a pixel or less, the middle of the map in its window), its
 // file is read -- only then, and only with the map at rest, as the roads' -- and drawn in the frame as the other line
 // layers are (its rows handed to the module and the painters, its fills and strokes ops of the frame): its parks and
@@ -10,7 +10,7 @@
 // is let go, as a layer is. A city map is one whole, whatever the network switches (the political map starts with
 // the railways off, the geographical with the roads off: a city map without its trains or streets is no city map), and
 // it shows the monuments and airports in it with the travel switch off too (view.js iconLayers).
-import { S } from "./state.js";
+import { S, on } from "./state.js";
 import { ctx, css, dark, MAX_ZOOM, R_KM } from "./state.js";
 import { parseLite } from "./lite.js";
 import { thingsOf } from "./geom.js";
@@ -32,11 +32,11 @@ export function cityAt(c = S.proj && S.proj.invert([S.W / 2, S.H / 2])) {
   if (!c || !isFinite(c[0])) return null;
   return index.find(({ win: [w, s, e, n] }) => c[0] >= w && c[0] <= e && c[1] >= s && c[1] <= n) ?? null;
 }
-// HOW CLOSE: in a city's window down to CITY_MAX_KM a pixel; elsewhere MAX_ZOOM -- or as close as the map already is (one
+// HOW CLOSE (with the city maps on -- layer 17, off unless chosen): in a city's window down to CITY_MAX_KM a pixel; elsewhere MAX_ZOOM -- or as close as the map already is (one
 // that leaves a window zoomed in is not thrown back out by the next turn of the wheel)
 export function zoomCap(at) {
   const base = S.proj.scale() / S.zoom;
-  return cityAt(at) ? Math.max(MAX_ZOOM, R_KM / (CITY_MAX_KM * base)) : Math.max(MAX_ZOOM, at ? 0 : S.zoom);
+  return on("citymaps") && cityAt(at) ? Math.max(MAX_ZOOM, R_KM / (CITY_MAX_KM * base)) : Math.max(MAX_ZOOM, at ? 0 : S.zoom);
 }
 // the city to draw in this frame: close enough, its file read (else asked for, at rest only, and drawn when it comes)
 export function cityShown(fast, redraw) {
@@ -49,7 +49,7 @@ export function cityShown(fast, redraw) {
   return null;
 }
 async function read(c) {
-  const t = await fetch(`data/map/city/${c.id}.txt`).then((r) => r.ok ? r.text() : null).catch(() => null);
+  const t = await fetch(`generated/map/city/${c.id}.txt`).then((r) => r.ok ? r.text() : null).catch(() => null);
   if (!t) return null;
   while (S.moving || S.pinch || S.drag) await new Promise((ok) => setTimeout(ok, 150));   // (read with the map at rest: not into a pinch's frames)
   const T = parseLite(t), O = {}, L = {}, trees = {};

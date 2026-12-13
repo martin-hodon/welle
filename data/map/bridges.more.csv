@@ -1,0 +1,1263 @@
+# data/map/bridges.more.csv -- the world's great and famous bridges: Wikidata's in 12 Wikipedias or more, 2 km long or with a span of 300 m (tools/map/bridges.py)
+# [XX] Name: a country, its bridges under it, the best known first; kind: suspension, cable-stayed, arch, truss, cantilever, beam, viaduct,
+# aqueduct, covered, movable, pontoon, bridge; length, span: metres; opened: a year; lon1,lat1,lon2,lat2: its ends (OSM; none: a point)
+name,lon,lat,kind,length,span,opened,lon1,lat1,lon2,lat2,crosses,wikipedias,wikidata
+
+[AL] Albania
+Mes Bridge,19.5752,42.1144,arch,108,,,19.57441,42.11436,19.57591,42.11448,Kir,23,Q856285
+Tanners' Bridge,19.8261,41.3264,arch,8,,,19.82594,41.32637,19.82616,41.32648,Lanë,18,Q1630016
+Kukës Bridge,20.4068,42.0756,bridge,2426,,,20.40537,42.07542,20.40817,42.07587,Fierza Reservoir,1,Q116695018
+
+[AD] Andorra
+Pont de la Margineda,1.492,42.4842,bridge,33,10,,1.49193,42.48428,1.49216,42.48411,Gran Valira,14,Q3137862
+
+[AR] Argentina
+Puente de la Mujer,-58.3651,-34.608,cable-stayed,160,100,,-58.36601,-34.60809,-58.36424,-34.60795,,23,Q2336867
+San Roque González de Santa Cruz Bridge,-55.8682,-27.3715,bridge,2550,,,-55.88061,-27.37619,-55.8557,-27.36678,Paraná River,14,Q654084
+Rosario-Victoria Bridge,-60.679,-32.8691,bridge,610,,,,,,,Paraná River,14,Q2385650
+
+[AM] Armenia
+Haghtanak bridge,44.4994,40.1749,bridge,200,,,,,,,Hrazdan River,21,Q2471370
+Red Bridge,44.5001,40.1719,bridge,80,,,44.49995,40.17145,44.50015,40.17227,Hrazdan River,20,Q3107472
+Great Bridge of Hrazdan,44.4822,40.1914,bridge,335,115,,,,,,Hrazdan River,18,Q3114751
+Davtashen Bridge,44.4933,40.2096,bridge,496,,,44.49183,40.21157,44.49479,40.20771,Hrazdan River,15,Q3396957
+
+[AU] Australia
+Sydney Harbour Bridge,151.2107,-33.8522,arch,1149,503,,,,,,Port Jackson,69,Q54495
+Richmond Bridge,147.44,-42.7338,arch,41,8,,147.43964,-42.73385,147.44031,-42.73383,Coal River,15,Q1079373
+ANZAC Bridge,151.1857,-33.8691,cable-stayed,805,,,151.18159,-33.86793,151.18979,-33.87029,,14,Q295838
+Tasman Bridge,147.3443,-42.8645,bridge,1395,,,147.33579,-42.86571,147.35289,-42.86336,River Derwent,12,Q2302289
+Batman Bridge,146.9149,-41.2168,cable-stayed,442,,,146.91343,-41.21843,146.91642,-41.21509,Tamar River,12,Q810853
+West Gate Bridge,144.9001,-37.8292,cable-stayed,2582,,,144.88703,-37.82511,144.91317,-37.83321,Yarra River,7,Q2564257
+Gladesville Bridge,151.1479,-33.8421,arch,579,305,,151.14615,-33.83996,151.14971,-33.84429,Parramatta River,6,Q1529051
+Macleay Valley Bridge,152.8879,-31.0405,beam,3200,,,,,,,Macleay River,3,Q6724668
+Hornibrook Bridge,153.071,-27.2732,bridge,2684,,,153.06329,-27.28327,153.0788,-27.26307,,3,Q5904379
+
+[AT] Austria
+Reichsbrücke,16.409,48.2278,beam,528,,,16.40192,48.22403,16.41603,48.23162,Danube,27,Q684821
+Europabrücke,11.4017,47.2023,beam,777,198,,11.39922,47.19899,11.40412,47.2056,Wipp Valley,25,Q520543
+Murinsel,15.4346,47.0732,bridge,56,,,15.43454,47.07341,15.43466,47.07291,,15,Q872931
+
+[AZ] Azerbaijan
+Khudafarin Bridges,46.9385,39.1574,arch,,,,,,,,Aras River,24,Q2993838
+Red Bridge,45.0726,41.3297,bridge,175,,,45.06836,41.33106,45.07694,41.32824,Khrami River,22,Q2511710
+
+[BH] Bahrain
+King Fahd Causeway,50.3543,26.1816,beam,25000,,,50.33557,26.18251,50.37296,26.18072,Persian Gulf,42,Q827735
+
+[BD] Bangladesh
+Padma Bridge,90.2612,23.4429,truss,6150,,,90.25503,23.40868,90.26738,23.47716,Padma River,19,Q7123825
+Jamuna Bridge,89.7769,24.3975,bridge,4987,100,,89.75213,24.39834,89.80174,24.39663,Brahmaputra River,18,Q10729282
+Jamuna Railway Bridge,89.7681,24.4026,bridge,4800,,,,,,,,3,Q118115032
+
+[BE] Belgium
+Pont-canal du Sart,4.1374,50.4934,aqueduct,537,498,,4.13423,50.49211,4.14065,50.49468,,4,Q13740948
+Arbre Viaduct,3.8098,50.6056,viaduct,2005,60,,3.79836,50.60032,3.8213,50.6109,Canal Blaton-Ath,2,Q3556522
+
+[BA] Bosnia and Herzegovina
+Stari Most,17.8151,43.3373,arch,29,,,17.81478,43.33724,17.81549,43.33731,Neretva,61,Q188528
+Mehmed Paša Sokolović Bridge,19.2881,43.7826,arch,180,,,19.28731,43.78324,19.28884,43.78194,Drina,52,Q210055
+Latin Bridge,18.429,43.8576,arch,36,,,18.42887,43.85778,18.42903,43.85748,Miljacka,31,Q1277685
+Arslanagić Bridge,18.354,42.7147,bridge,80,,,18.35387,42.71428,18.35412,42.71503,Trebišnjica,14,Q12044655
+Festina lente,18.4176,43.8563,bridge,36,,,18.41755,43.85645,18.41771,43.85615,Miljacka,14,Q2118712
+Suada and Olga bridge,18.4065,43.8533,bridge,42,,,18.40644,43.85312,18.40663,43.85348,Miljacka,12,Q1266711
+Šeher-Ćehaja Bridge,18.434,43.8588,arch,41,,,18.43403,43.85894,18.43407,43.85857,Miljacka,12,Q13091077
+
+[BR] Brazil
+Rio–Niterói Bridge,-43.1567,-22.8711,beam,13300,300,,,,,,Guanabara Bay,31,Q1367127
+Friendship Bridge,-54.6022,-25.5095,arch,552,290,,-54.60365,-25.5094,-54.60083,-25.50952,Paraná River,25,Q1140475
+Octávio Frias de Oliveira Bridge,-46.7006,-23.6123,cable-stayed,1600,,,-46.70131,-23.61591,-46.69982,-23.60862,Sul da Fepasa,24,Q1075303
+Juscelino Kubitschek bridge,-47.8299,-15.824,arch,1200,240,,-47.83257,-15.8193,-47.82717,-15.82874,Paranoá Lake,22,Q655018
+Rio Negro Bridge,-60.0786,-3.1201,cable-stayed,3595,,,-60.08778,-3.13356,-60.06937,-3.10668,Rio Negro,16,Q205516
+Carioca Aqueduct,-43.18,-22.913,aqueduct,310,,,-43.18034,-22.91437,-43.17957,-22.91168,,15,Q1579892
+Tancredo Neves Bridge,-54.5616,-25.5887,arch,480,220,,-54.56293,-25.58677,-54.56033,-25.59066,Iguazu River,14,Q2679759
+Hercilio Luz Bridge,-48.5659,-27.5938,suspension,821,340,,-48.56991,-27.59466,-48.56184,-27.59303,Atlantic Ocean,12,Q1500721
+Third Bridge,-40.2889,-20.3256,bridge,3300,,,-40.29277,-20.31264,-40.28504,-20.33855,,8,Q2499931
+
+[BN] Brunei
+Sultan Haji Omar Ali Saifuddien Bridge,115.0922,4.8427,bridge,30000,,,115.01387,4.9267,115.17051,4.75872,Brunei Bay,13,Q14629159
+
+[BG] Bulgaria
+New Europe Bridge,22.9477,44.0052,cable-stayed,1971,180,,22.9457,44.0113,22.94977,43.99907,Danube,33,Q1077240
+Dyavolski most,25.1142,41.6206,arch,56,,,25.11408,41.62084,25.11427,41.62033,Arda,20,Q2458142
+Lions' Bridge,23.3239,42.7049,bridge,26,,,23.32372,42.70482,23.32402,42.70501,Vladaya River,17,Q1138538
+Eagles' Bridge,23.3375,42.6906,arch,73,,,23.33706,42.6905,23.33793,42.69063,Perlovska,16,Q358267
+Constantine's Bridge,24.4569,43.7636,bridge,2437,,,,,,,Danube,13,Q3063225
+Asparuhov most,27.8881,43.1936,cantilever,2050,,,27.87955,43.18719,27.89667,43.19991,Lake Varna,12,Q2654734
+Belenski most,25.7244,43.4695,arch,276,,,25.72276,43.46932,25.72597,43.46965,Yantra,12,Q2466319
+
+[KH] Cambodia
+Kizuna bridge,105.47,11.9855,bridge,1500,,,105.46348,11.98632,105.47655,11.98462,Mekong River,13,Q3396600
+Spean Thma,103.8775,13.4447,arch,,,,,,,,,12,Q1092616
+Neak Loeung Bridge,105.2785,11.2747,bridge,2200,,,105.26878,11.27196,105.28818,11.27735,Mekong River,10,Q18402151
+
+[CA] Canada
+Confederation Bridge,-63.7601,46.2075,beam,12900,250,,-63.81517,46.16367,-63.70509,46.25126,Abegweit Passage,32,Q865076
+Quebec Bridge,-71.288,46.7457,cantilever,987,549,,-71.29059,46.7498,-71.28544,46.74164,St. Lawrence River,28,Q1427489
+Ambassador Bridge,-83.0729,42.3101,suspension,2300,564,,-83.07839,42.31785,-83.06746,42.3023,Detroit River,24,Q12575
+Lions Gate Bridge,-123.1364,49.3178,suspension,1823,472,,-123.14181,49.31177,-123.13097,49.32383,Burrard Inlet,18,Q124352
+Capilano Suspension Bridge,-123.115,49.3431,suspension,140,,,-123.11698,49.34241,-123.11308,49.3438,Capilano River,17,Q862283
+Peace Bridge,-78.9059,42.9067,arch,1768,130,,-78.9121,42.9079,-78.89968,42.90547,Niagara River,16,Q1188691
+SkyBridge,-122.8936,49.2048,cable-stayed,616,,,-122.90314,49.20629,-122.88415,49.20327,Fraser River,14,Q1509055
+Hartland Bridge,-67.5301,46.2967,covered,391,51,,-67.53235,46.29616,-67.52792,46.29728,Saint John River,13,Q99290
+Blue Water Bridge,-82.4231,42.9971,cantilever,1900,281,,-82.43271,42.99929,-82.4134,42.9949,St. Clair River,12,Q885931
+Underground City,-73.572,45.503,bridge,,,,,,,,,12,Q44558
+Jacques Cartier Bridge,-73.5371,45.5237,cantilever,2687,,,-73.55455,45.52559,-73.51967,45.52184,St. Lawrence River,11,Q1094877
+Pont Pierre-Laporte,-71.2905,46.7451,suspension,1041,668,,-71.29315,46.74979,-71.2878,46.74039,St. Lawrence River,11,Q761692
+Gordie Howe International Bridge,-83.0975,42.2881,cable-stayed,2500,853,,-83.10578,42.29691,-83.08925,42.27928,Detroit River,10,Q5266001
+Port Mann Bridge,-122.8145,49.2191,arch,2093,366,,-122.82023,49.22731,-122.8087,49.21088,Fraser River,10,Q528031
+Lewiston–Queenston Bridge,-79.0444,43.153,arch,488,305,,-79.04737,43.15342,-79.04142,43.15258,Niagara River,8,Q6537419
+Champlain Bridge,-73.5135,45.4681,cantilever,3440,,,,,,,St. Lawrence River,6,Q3396490
+Angus L. Macdonald Bridge,-63.5844,44.6638,suspension,1300,441,,-63.58921,44.6587,-63.57949,44.66888,Halifax Harbour,5,Q544473
+Île d'Orléans Bridge,-71.1333,46.8793,suspension,4430,,,-71.14448,46.8815,-71.1221,46.8771,St. Lawrence River,4,Q2103666
+Laviolette Bridge,-72.5617,46.3072,arch,2702,335,,,,,,St. Lawrence River,4,Q3396619
+Madeleine Parent Bridge,-73.9211,45.2975,bridge,2550,,,,,,,Beauharnois Canal,2,Q16510458
+pont Monseigneur-Langlois,-74.1811,45.2725,bridge,2200,,,,,,,St. Lawrence River,1,Q16025106
+Miscou bridge,-64.5769,47.8869,bridge,2000,,,,,,,,1,Q3397058
+Old Port Mann Bridge,-122.8116,49.2182,bridge,,366,,,,,,,0,Q48479129
+
+[CL] Chile
+Malleco Viaduct,-72.4386,-37.9631,viaduct,348,,,-72.43929,-37.96487,-72.43796,-37.96128,Malleco River,13,Q3085334
+Puente Industrial,-73.1317,-36.8155,bridge,2500,,,-73.13538,-36.82625,-73.12809,-36.80469,Bío Bío River,1,Q6091166
+
+[CN] China
+Danyang–Kunshan Grand Bridge,120.2459,31.6378,beam,164800,80,,,,,,,50,Q595768
+Hong Kong–Zhuhai–Macau Bridge,113.7133,22.2474,bridge,55000,460,,113.58325,22.21242,113.84341,22.28245,Pearl River Delta,48,Q1191515
+Hangzhou Bay Bridge,121.1333,30.45,cable-stayed,35673,448,,,,,,Hangzhou Bay,35,Q326249
+Qingdao Jiaozhou Bay Bridge,120.2999,36.1705,bridge,26707,260,,,,,,Jiaozhou Bay,34,Q497367
+Tsing Ma Bridge,114.073,22.3508,suspension,2160,1377,,114.06284,22.34808,114.08318,22.3536,Ma Wan Channel,32,Q16396
+Donghai Bridge,121.9817,30.7533,cable-stayed,32500,,,121.88131,30.88245,122.082,30.62422,East China Sea,31,Q338136
+Huajiang Canyon Bridge,105.5831,25.7008,suspension,2890,1420,,105.57259,25.69192,105.59369,25.7097,Beipan River,29,Q117857889
+Lugou Bridge,116.2129,39.849,arch,266,,,116.21154,39.84883,116.21423,39.84921,Yongding River,28,Q1060121
+Zhangjiajie Glass Bridge,110.698,29.3991,bridge,430,430,,110.69615,29.39835,110.69983,29.39975,,27,Q27925184
+Duge Bridge,104.6759,26.3859,cable-stayed,1341,720,,104.66906,26.37981,104.68283,26.39204,Beipan River,26,Q18109819
+Sino-Korean Friendship Bridge,124.3929,40.1148,truss,941,,,124.3888,40.11769,124.397,40.11187,Yalu River,25,Q317453
+Sidu River Bridge,110.3927,30.6219,suspension,1222,900,,110.38481,30.62166,110.40058,30.62205,,23,Q1110979
+Runyang Yangtze River Bridge,119.3578,32.2201,viaduct,35660,,,,,,,Yangtze River,22,Q1430275
+Sutong Yangtze River Bridge,120.995,31.7772,cable-stayed,32400,1088,,,,,,Yangtze River,21,Q568902
+Chengyang Yongji Bridge,109.6381,25.9004,cantilever,78,,,109.6377,25.90031,109.63843,25.9005,Linxi River,21,Q2035546
+Lupu Bridge,121.4766,31.1912,arch,3900,550,,121.47526,31.19446,121.47785,31.18796,Huangpu River,20,Q1194232
+Chaotianmen Bridge,106.5775,29.5883,arch,4881,552,,,,,,Yangtze River,19,Q1062588
+Governor Nobre de Carvalho Bridge,113.5462,22.1762,bridge,2570,,,113.54381,22.18721,113.54868,22.16523,,19,Q977841
+Zhaozhou Bridge,114.7633,37.7202,arch,50,,,114.76312,37.72001,114.76343,37.72045,Xiao River,19,Q551446
+Yangpu Bridge,121.5414,31.2571,cable-stayed,8354,602,,121.53713,31.26033,121.54568,31.25394,Huangpu River,18,Q1365598
+Jiangyin Yangtze River Bridge,120.2691,31.9464,suspension,3071,1385,,120.26519,31.95412,120.27307,31.9386,Yangtze River,18,Q2625335
+Xihoumen Bridge,121.918,30.0638,suspension,2700,1650,,121.90916,30.05612,121.92681,30.07139,,18,Q1343672
+Nanjing Yangtze River Bridge,118.7385,32.1155,truss,6772,160,,118.73083,32.11936,118.7461,32.11168,Yangtze River,17,Q3082765
+Amizade Bridge,113.5629,22.1848,bridge,3900,112,,113.56114,22.20455,113.56461,22.16504,,16,Q1318003
+Wuhan Yangtze River Bridge,114.2819,30.5525,truss,1670,128,,114.2745,30.55664,114.28935,30.54843,Yangtze River,16,Q8039097
+Stonecutters Bridge,114.1183,22.3261,cable-stayed,1596,1018,,,,,,Rambler Channel,16,Q1587288
+Tianjin Grand Bridge,117.0549,39.0561,beam,113700,,,,,,,,15,Q1066786
+Humen Pearl River Bridge,113.6042,22.7878,suspension,3618,,,113.58606,22.77472,113.62226,22.80084,Pearl River,15,Q3043107
+New Yalu River Bridge,124.3692,40.0358,cable-stayed,3008,636,,124.35312,40.03024,124.38533,40.04128,Yalu River,14,Q5045301
+Precious Belt Bridge,120.6495,31.2588,arch,317,,,120.64898,31.26024,120.64997,31.25728,Grand Canal,14,Q807059
+Wuhan Yangluo Yangtze River Bridge,114.555,30.6364,suspension,10000,1280,,,,,,Yangtze River,13,Q259664
+Baling River Bridge,105.633,25.963,suspension,2237,1088,,105.62228,25.95957,105.64367,25.96646,,13,Q804983
+Sai Van Bridge,113.5361,22.1722,cable-stayed,2200,180,,,,,,,13,Q1137940
+Aizhai Bridge,109.5968,28.3333,suspension,1534,1176,,109.59428,28.33515,109.59932,28.33146,,13,Q2914901
+Blagoveshchensk–Heihe Bridge,127.598,50.2013,cable-stayed,1280,147,,127.58899,50.20184,127.60695,50.20075,Amur River,13,Q65143215
+Ting Kau Bridge,114.0799,22.3643,cable-stayed,1177,,,,,,,Rambler Channel,13,Q179329
+Waibaidu Bridge,121.4857,31.2453,bridge,105,,,121.48549,31.24486,121.486,31.24576,Suzhou Creek,13,Q2121198
+Luding Bridge,102.2302,29.9145,suspension,98,104,,102.2297,29.91446,102.23071,29.91453,Dadu River,13,Q1873911
+Huangpu Bridge,113.4756,23.0717,suspension,7016,1108,,,,,,Pearl River,12,Q3055421
+Lótus Bridge,113.5468,22.1402,bridge,1780,,,,,,,,12,Q1318967
+Kap Shui Mun Bridge,114.0555,22.3442,cable-stayed,820,,,114.05251,22.3422,114.05846,22.34618,Kap Shui Mun,12,Q3236838
+Nanpu Bridge,121.5009,31.2075,cable-stayed,760,423,,121.49731,31.209,121.50454,31.20606,Huangpu River,12,Q910848
+Tianxingzhou Yangtze River Bridge,114.3923,30.6691,cable-stayed,4657,504,,114.38113,30.6866,114.40354,30.65154,Yangtze River,11,Q8039087
+Anping Bridge,118.4446,24.7096,arch,2255,,,118.43364,24.70643,118.45559,24.71285,Shijing River,11,Q568461
+Pingtang Bridge,107.0623,25.7861,bridge,2135,,,107.05674,25.78539,107.06779,25.78684,,11,Q61370117
+Xinguang Bridge,113.321,23.0516,arch,1083,428,,113.31981,23.04305,113.32226,23.06011,Pearl River,11,Q3397191
+Wanzhou Yangtze River Bridge,108.4197,30.7597,arch,856,420,,,,,,Yangtze River,11,Q1247183
+Wushan Yangtze River Bridge,109.9017,31.0638,arch,616,460,,109.90026,31.06143,109.90312,31.06622,Yangtze River,11,Q3397190
+Jintang Bridge,121.8044,30.0611,cable-stayed,26540,620,,,,,,East China Sea,10,Q1015411
+Jiaxing-Shaoxing Sea Bridge,120.778,30.259,cable-stayed,10138,,,,,,,Hangzhou Bay,10,Q10924079
+Edong Yangtze River Bridge,115.0722,30.2606,cable-stayed,1486,926,,,,,,Yangtze River,10,Q129403
+Bosideng Bridge,105.8796,28.8922,arch,841,530,,105.87762,28.89054,105.88164,28.89378,Yangtze River,10,Q14594069
+Nanjing Qixiashan Yangtze River Bridge,118.9406,32.1778,suspension,5437,1418,,,,,,Yangtze River,9,Q10906924
+Wuhan Baishazhou Yangtze River Bridge,114.2383,30.4886,cable-stayed,3586,618,,114.22799,30.49524,114.24858,30.48206,Yangtze River,9,Q8039078
+Longjiang Bridge,98.6737,24.8377,suspension,2471,1196,,98.66658,24.84264,98.68079,24.83278,Shweli River,9,Q18647721
+Qingshui River Bridge,107.1913,27.0308,suspension,2171,1130,,107.18965,27.02903,107.19305,27.03265,Qingshuihe River,9,Q18618984
+Yachi River Bridge,106.1368,26.8499,cable-stayed,1461,800,,106.13032,26.85277,106.14318,26.84702,Wu River,9,Q18110291
+Minpu Bridge,121.4769,31.0529,cable-stayed,1212,708,,121.4706,31.05248,121.48314,31.05337,Huangpu River,9,Q36113
+Yichang Yangtze River Highway Bridge,111.3911,30.5695,suspension,1188,960,,111.38434,30.56857,111.39787,30.57047,Yangtze River,9,Q952733
+Xupu Bridge,121.4645,31.1294,bridge,994,590,,121.45965,31.12771,121.46929,31.13112,Huangpu River,9,Q847819
+Weinan Weihe Grand Bridge,109.5738,34.5482,bridge,79732,,,,,,,Wei River,8,Q2661144
+Beijing Grand Bridge,116.3312,39.8374,bridge,48153,44,,,,,,,8,Q3114849
+Tongjiang-Nizhneleninskoye railway bridge,132.7004,47.9344,bridge,7194,,,132.69634,47.96645,132.70452,47.90227,Amur River,8,Q22099646
+Nanjing Dashengguan Yangtze River Bridge,118.6414,31.97,cable-stayed,4744,648,,,,,,Yangtze River,8,Q3540210
+Jingyue Yangtze River Bridge,113.2231,29.5439,cable-stayed,4512,816,,,,,,Yangtze River,8,Q3396998
+Caiyuanba Bridge,106.5478,29.5431,arch,1651,420,,,,,,Yangtze River,8,Q3396908
+Shibanpo Yangtze River Bridge,106.5595,29.5478,bridge,1104,330,,106.55896,29.55271,106.56002,29.54291,Yangtze River,8,Q653093
+Zhijinghe River Bridge,110.1966,30.6267,arch,547,430,,110.19384,30.62656,110.19935,30.62689,,8,Q197790
+Tongling Yangtze River Road-railway Bridge,117.9697,31.0836,cable-stayed,16719,,,,,,,Yangtze River,7,Q17007682
+Dashengguan Yangtze River Bridge,118.6296,31.9611,arch,14789,336,,118.62325,31.96653,118.63587,31.95561,Yangtze River,7,Q1352660
+Nansha Bridge,113.5367,22.8895,suspension,12891,,,,,,,Pearl River Delta,7,Q18658447
+Husutong Yangtze River Bridge,120.7133,32.0044,cable-stayed,11072,1092,,,,,,Yangtze River,7,Q17001596
+Wuhu Yangtze River Bridge,118.3356,31.3878,cable-stayed,10521,312,,,,,,Yangtze River,7,Q3397317
+Erqi Yangtze River Bridge,114.3399,30.6292,cable-stayed,6507,616,,114.33075,30.63573,114.34907,30.62264,Yangtze River,7,Q11124442
+Yangsigang Yangtze River Bridge,114.2564,30.5103,suspension,4318,1700,,114.2455,30.51769,114.26723,30.50283,Yangtze River,7,Q11124688
+Yingwuzhou Yangtze River Bridge,114.2769,30.5341,suspension,2100,,,114.26757,30.53956,114.28626,30.52869,Yangtze River,7,Q11124760
+Jin'an Bridge,100.4448,26.8211,suspension,1681,1386,,100.43619,26.82253,100.45338,26.81971,Jinsha River,7,Q18618992
+Mingzhou Bridge,121.6511,29.9136,bridge,1250,450,,121.6486,29.91572,121.65358,29.91144,Yong River,7,Q11087822
+Nanjing Baguazhou Yangtze River Bridge,118.8364,32.1625,cable-stayed,1238,628,,,,,,Yangtze River,7,Q210764
+Xiamen Zhangzhou Bridge,117.9494,24.4564,cable-stayed,11700,780,,,,,,Xiamen Bay,6,Q10911420
+Jiujiang Yangtze River Expressway Bridge,115.9083,29.7225,cable-stayed,8462,818,,,,,,Yangtze River,6,Q14629144
+Xiangshan Harbor Bridge,121.8063,29.6265,cable-stayed,4867,688,,121.79359,29.64535,121.81901,29.60762,Xiangshan Harbor,6,Q15944436
+Jingzhou Yangtze River Bridge,112.2163,30.3088,cable-stayed,4398,,,,,,,Yangtze River,6,Q11773514
+Anqing Yangtze River Railway Bridge,117.2486,30.5722,cable-stayed,2997,580,,,,,,Yangtze River,6,Q14629184
+Liuguanghe Xiqian Expressway Bridge,106.4017,27.0781,bridge,1260,580,,,,,,Wu River,6,Q28224626
+Yachi Railway Bridge,106.289,26.8852,arch,1004,436,,106.28508,26.88802,106.29283,26.88244,Wu River,6,Q19841065
+Taoyaomen Bridge,121.9597,30.1002,cable-stayed,888,580,,121.95571,30.10143,121.96371,30.09888,,6,Q7684345
+Qinglong Railway Bridge,105.2546,25.9502,arch,721,445,,105.25143,25.9484,105.25787,25.95195,Beipan River,6,Q19581770
+Changtai Yangtze River Bridge,119.9683,32.0086,cable-stayed,,1176,,,,,,Yangtze River,6,Q85879435
+Qingzhou Bridge,119.4717,25.9875,bridge,,605,,,,,,Min River,6,Q7267881
+Ma'anshan Yangtze River Bridge,118.3931,31.6139,suspension,11000,1080,,,,,,Yangtze River,5,Q14629163
+Jiujiang Yangtze River Bridge,116.0129,29.7512,arch,7675,,,116.00869,29.75872,116.01714,29.74378,Yangtze River,5,Q6203405
+Egongyan Bridge,106.5262,29.5232,suspension,6500,,,106.51882,29.52332,106.53365,29.52317,Yangtze River,5,Q4170537
+Wufengshan Yangtze River Bridge,119.6757,32.2266,suspension,6409,1092,,119.6622,32.23036,119.68924,32.22277,Yangtze River,5,Q18785856
+Lantau Link,114.0614,22.3476,bridge,4000,,,,,,,,5,Q6487542
+Tian'e Longtan Bridge,107.0211,25.0781,arch,2489,600,,,,,,Xi River,5,Q128256643
+Chishi Bridge,113.182,25.5383,bridge,2270,,,113.16859,25.52948,113.1954,25.54711,,5,Q17001194
+Chishuihe Bridge Chajiaotan,106.1353,28.1658,suspension,2003,1200,,,,,,Chishui River,5,Q61172577
+Queshi Bridge,116.6599,23.3449,bridge,1153,518,,116.65952,23.35006,116.66032,23.33973,,5,Q7271399
+Xiling Yangtze River Bridge,111.0465,30.8285,suspension,1119,900,,111.04414,30.8331,111.04879,30.82391,Yangtze River,5,Q8044448
+Yajisha Bridge,113.2702,23.0611,bridge,924,360,,113.26639,23.05896,113.27408,23.0633,Pearl River,5,Q8047007
+Najiehe Railway Bridge,106.1624,26.702,arch,810,352,,106.16042,26.70121,106.16444,26.7027,Wu River,5,Q19840462
+Daning River Bridge,109.8895,31.1143,arch,670,400,,109.88585,31.1144,109.8931,31.11411,Daning River,5,Q5219655
+Taizhou Yangtze River Bridge,119.8764,32.2469,suspension,,1080,,,,,,Yangtze River,5,Q11145104
+Anqing Yangtze River Bridge,117.0714,30.4992,cable-stayed,5985,510,,,,,,Yangtze River,4,Q4770457
+Wuhan Junshan Yangtze River Bridge,114.14,30.374,cable-stayed,4881,460,,,,,,Yangtze River,4,Q4718612
+Huanggang Yangtze River Bridge,114.8336,30.5353,cable-stayed,4008,567,,,,,,Yangtze River,4,Q17001848
+Bianyuzhou Yangtze River Bridge,115.8589,29.7403,cable-stayed,3537,672,,,,,,Yangtze River,4,Q22101173
+Zhongzhou Yangtze River Bridge,108.006,30.2319,cable-stayed,2145,,,,,,,Yangtze River,4,Q8070973
+Fuma Yangtze River Bridge,108.4686,30.8348,suspension,2030,1050,,108.46554,30.84322,108.47165,30.8264,Yangtze River,4,Q47010284
+Baijusi Yangtze River bridge,106.5069,29.4317,cable-stayed,1789,660,,,,,,Yangtze River,4,Q22100173
+Nanxi Bridge,104.9457,28.7837,suspension,1295,820,,,,,,Yangtze River,4,Q14629191
+Jianzha Yellow River Bridge,102.0572,35.9083,arch,650,366,,,,,,Yellow River,4,Q135929614
+Zhaoqing Bridge,112.4036,23.1221,arch,618,450,,112.40075,23.12117,112.40646,23.12304,Xi River,4,Q19841131
+Wanzhou Railway Bridge,108.4167,30.77,arch,,360,,,,,,Yangtze River,4,Q7968209
+Second Wuhu Yangtze River Bridge,118.1292,31.235,cable-stayed,13982,806,,,,,,Yangtze River,3,Q17498584
+Nanjing Xinshengwei Yangtze River Bridge,118.8944,32.1819,suspension,13500,1760,,,,,,Yangtze River,3,Q58830061
+Hong Kong-Zhuhai-Macao Bridge Hong Kong Link Road,113.887,22.2843,beam,9400,,,,,,,,3,Q56424521
+Chizhou Yangtze River Bridge,117.3456,30.6975,cable-stayed,8347,828,,,,,,Yangtze River,3,Q11135713
+Shenzhen Bay Bridge,113.96,22.4722,cable-stayed,5500,210,,,,,,Deep Bay,3,Q7222063
+Wuhan Zhuankou Yangtze River Bridge,114.1895,30.4321,cable-stayed,5296,760,,114.16924,30.44198,114.20983,30.42224,Yangtze River,3,Q17498607
+Third Wuhu Yangtze River Bridge,118.3417,31.3556,cable-stayed,4810,,,,,,,Yangtze River,3,Q17498582
+Jiayu Yangtze River Bridge,113.9669,30.0533,cable-stayed,4690,920,,,,,,Yangtze River,3,Q17498603
+Taihu Bridge,120.3638,31.204,bridge,4308,,,,,,,Lake Tai,3,Q3093334
+Qipanzhou Yangtze River Highway Bridge,115.2672,30.1525,suspension,3728,1038,,,,,,Yangtze River,3,Q19852886
+Ehuang Yangtze River Bridge,114.9194,30.4121,cable-stayed,3245,,,,,,,Yangtze River,3,Q11447329
+Chizhou Yangtze River Rail-Road Bridge,117.5752,30.7595,cable-stayed,3100,812,,117.56902,30.77236,117.58128,30.74661,Yangtze River,3,Q124632874
+Wujiagang Yangtze River Bridge,111.3608,30.6181,suspension,2813,1160,,111.35304,30.61311,111.3685,30.62305,Yangtze River,3,Q107225508
+Shishou Yangtze River Bridge,112.4933,29.7892,cable-stayed,2670,820,,,,,,Yangtze River,3,Q17498611
+Yidu Yangtze River Bridge,111.5164,30.4097,suspension,2670,1000,,,,,,Yangtze River,3,Q17498609
+Second Fengdu Yangtze River Bridge,107.7078,29.8681,cable-stayed,2234,,,,,,,Yangtze River,3,Q17160969
+Shiziyang Bridge,113.5664,22.8536,suspension,2180,,,,,,,Pearl River,3,Q136365568
+Third Wanzhou Yangtze River Bridge,108.3969,30.7903,cable-stayed,2120,730,,,,,,Yangtze River,3,Q17498570
+七都大桥,120.7381,28.0131,bridge,2067,,,,,,,Ou River,3,Q67932034
+Wuxue Yangtze River Bridge,115.5019,29.8417,cable-stayed,2052,808,,,,,,Yangtze River,3,Q17498605
+Dingshan Bridge,106.287,29.2747,cable-stayed,2047,,,,,,,Yangtze River,3,Q15614498
+七都大桥北汊桥,120.7519,28.0239,cable-stayed,1866,360,,,,,,Ou River,3,Q138856077
+Lingang Yangtze River Bridge,104.7261,28.7789,cable-stayed,1732,522,,,,,,Yangtze River,3,Q137884621
+Qingcaobei Yangtze River bridge,107.294,29.7274,suspension,1652,788,,,,,,Yangtze River,3,Q16510438
+Xiang River Bridge,107.2644,27.4478,cable-stayed,1648,560,,,,,,Xiang River,3,Q132026852
+Luding Yaye Expressway Bridge,102.2144,29.9658,suspension,1404,1100,,102.20759,29.96818,102.22112,29.96352,Dadu River,3,Q19572710
+Kaizhouhu Bridge,107.0863,27.1997,suspension,1257,1100,,107.08162,27.19984,107.09101,27.19951,Qingshuihe River,3,Q111288757
+Huangyi Yangtze River bridge,105.5487,28.8946,cable-stayed,952,520,,105.54598,28.89819,105.55133,28.89103,Yangtze River,3,Q15914884
+Nanpan River Qiubei Bridge,103.5862,24.1115,arch,821,416,,103.5828,24.11346,103.58962,24.1095,,3,Q48350522
+Jiangjiehe Bridge,107.3715,27.2987,bridge,510,330,,107.36906,27.2994,107.374,27.29808,Wu River,3,Q6191645
+Taiping Lake Bridge,117.9507,30.3305,arch,467,336,,117.94862,30.33165,117.95271,30.32938,Taiping Lake,3,Q7676334
+Deyu Expressway Wu River Bridge,107.9122,27.6508,arch,,475,,,,,,Wu River,3,Q137738072
+Gujin Chishui River Bridge,105.9822,27.7531,cable-stayed,,575,,,,,,,3,Q137733774
+Guniuhe Bridge,105.0436,26.1936,arch,,520,,,,,,,3,Q137733817
+Longli Bridge,106.8497,26.3858,cable-stayed,,528,,,,,,,3,Q137733760
+Longtan Yangtze River Bridge,119.0861,32.2439,suspension,,1560,,,,,,Yangtze River,3,Q94767072
+Nanmengxi Bridge,108.8522,26.5575,cable-stayed,,360,,,,,,,3,Q137884722
+Yunwu Bridge,107.1608,26.18,cable-stayed,,480,,,,,,,3,Q137758570
+Cangde Grand Bridge,116.5659,37.828,bridge,105810,,,,,,,,2,Q20063766
+Yangcun Bridge,116.8289,39.6158,viaduct,35812,32,,,,,,,2,Q56424961
+Pingtan Strait Rail-Road Bridge,119.6278,25.6958,viaduct,16321,,,,,,,Haitan Haixia,2,Q17498598
+Shanghai Yangtze River Bridge,121.7436,31.4344,cable-stayed,9970,730,,,,,,Yangtze River,2,Q67896716
+New Baishatuo Yangtze River Bridge,106.4306,29.3518,cable-stayed,5320,,,,,,,Yangtze River,2,Q21041396
+Chibi Yangtze River Bridge,113.5706,29.8586,cable-stayed,4557,,,,,,,Yangtze River,2,Q17498613
+Qingshan Yangtze River Bridge,114.4667,30.6797,cable-stayed,4364,938,,,,,,Yangtze River,2,Q17163750
+Nanjing Jiangxinzhou Yangtze River Bridge,118.6647,32.0083,cable-stayed,4300,,,,,,,Yangtze River,2,Q10906923
+Wangdong Yangtze River Bridge,116.7931,30.0981,cable-stayed,3608,638,,,,,,Yangtze River,2,Q17008069
+Zhixi Yangtze River Bridge,111.2731,30.7144,suspension,3235,838,,,,,,Yangtze River,2,Q28409632
+Xiushan Bridge,122.1849,30.2111,suspension,3063,926,,,,,,,2,Q83933487
+Huangshi Yangtze River Bridge,115.0721,30.2512,bridge,2580,,,,,,,Yangtze River,2,Q14629143
+Dongting Lake Bridge Hangrui,113.1247,29.4236,suspension,2390,1480,,,,,,Dongting Lake,2,Q28411457
+Yangmeizhou Bridge,112.883,27.838,cable-stayed,2123,658,,,,,,Xiang River,2,Q137706746
+Xindu Jinsha River Bridge,103.8626,28.6659,cable-stayed,1722,680,,103.85893,28.65892,103.86633,28.67296,Jinsha River,2,Q137882884
+佛山东平大桥,113.1179,22.9778,bridge,1536,300,,113.11781,22.9847,113.11791,22.9709,,2,Q10886727
+Taihong Yangtze River bridge,106.8926,29.6637,suspension,1463,808,,106.88595,29.66682,106.89932,29.66067,Yangtze River,2,Q17498572
+嘉松公路越江大桥,121.2305,30.9622,suspension,1454,336,,121.22948,30.96857,121.23162,30.95586,Huangpu River,2,Q135651897
+Feilonghu Wujiang Bridge,107.4528,27.3963,suspension,1211,680,,107.44999,27.40113,107.45561,27.39146,,2,Q110485454
+白帝城长江大桥,109.5522,31.0386,suspension,1170,916,,,,,,Yangtze River,2,Q138805387
+Danjiangkou Reservoir Bridge,111.2975,32.6061,cable-stayed,1076,760,,,,,,Danjiangkou Reservoir,2,Q136689629
+明月峡长江大桥,106.7919,29.5975,cable-stayed,810,425,,,,,,Yangtze River,2,Q130366356
+Hanjiangwan Bridge,114.2044,30.5853,arch,672,408,,,,,,Han River,2,Q107295339
+Lianxiang bridge,112.9543,27.8909,bridge,640,400,,112.9477,27.89257,112.96096,27.88926,Xiang River,2,Q3397028
+Cuntan Yangtze River Bridge,106.6061,29.6206,suspension,,880,,,,,,Yangtze River,2,Q28414130
+Fenglai Bridge,107.2914,29.3906,arch,,580,,,,,,,2,Q137733801
+Guantang Bridge,109.4944,24.3847,arch,,457,,,,,,Liu River,2,Q137738531
+Nanning Bridge,108.3678,22.7856,arch,,300,,,,,,Yong River,2,Q125269251
+Pumiao Bridge,108.4853,22.7644,arch,,312,,,,,,,2,Q48479363
+Second Hengqin Bridge,113.4588,22.1559,bridge,,400,,,,,,,2,Q48479063
+高明大桥,120.685,27.7069,cable-stayed,,380,,,,,,Feiyun River,2,Q138843650
+Jingzhou Yangtze River road-railway bridge,112.3275,30.0706,cable-stayed,6318,,,,,,,Yangtze River,1,Q17498601
+沪昆高铁湘江特大桥,112.973,27.987,bridge,4518,,,,,,,Xiang River,1,Q140072698
+灌江口大桥,119.7839,34.4031,cable-stayed,4366,400,,,,,,,1,Q17498543
+Beijing-Kowloon Railway Ji'an Ganjiang Bridge,114.9963,27.0566,bridge,2656,,,114.98638,27.05068,115.0062,27.06251,Gan River,1,Q36921184
+椒江大橋,121.3958,28.6961,bridge,2232,,,,,,,Jiao River,1,Q65965809
+Hesandu Wujiang Bridge,107.897,27.5678,suspension,2000,680,,,,,,,1,Q110485405
+Jijiang Yangtze River Bridge,106.2575,29.2972,suspension,1897,600,,,,,,Yangtze River,1,Q67931841
+泸州长江六桥,105.3898,28.8615,cable-stayed,1722,425,,105.38885,28.86627,105.39067,28.85682,Yangtze River,1,Q113584423
+Nanxi Xianyuan Yangtze River bridge,104.9606,28.8108,cable-stayed,1508,572,,,,,,Yangtze River,1,Q24836300
+Yibin Yangtze River Bridge,104.6564,28.7645,cable-stayed,929,460,,,,,,Yangtze River,1,Q15909000
+Hulukou Bridge,102.8917,26.9712,suspension,627,656,,102.88864,26.97203,102.89467,26.97033,Jinsha River,1,Q110485343
+百合郁江特大桥,109.4236,22.7486,cable-stayed,612,330,,,,,,Yu River,1,Q139145687
+Gaolangang Bridge,113.1211,22.0211,cable-stayed,,700,,,,,,,1,Q136544978
+Huangmaohai Bridge,113.0944,22.0103,cable-stayed,,720,,,,,,,1,Q136544859
+Meishan Chunxiao Bridge,121.9261,29.7675,bridge,,336,,,,,,,1,Q24837047
+Xiaohe River Bridge,109.2264,30.1942,arch,,338,,,,,,,1,Q48479226
+Zongqihe Bridge,105.241,27.023,bridge,,360,,,,,,Liuchong River,1,Q19582709
+乐清湾跨海大桥,121.156,28.237,cable-stayed,,365,,,,,,,1,Q51738871
+Hong Kong-Zhuhai-Macau Bridge Main Bridge,113.6886,22.2686,viaduct,22800,,,,,,,,0,Q56424214
+Gongan Yangtze River Bridge,112.3276,30.0707,cable-stayed,6318,518,,,,,,Yangtze River,0,Q67897539
+茜草长江大桥,105.4836,28.8992,cable-stayed,2189,576,,,,,,Yangtze River,0,Q138799236
+江安长江二桥,105.1542,28.7161,cable-stayed,1815,400,,,,,,Yangtze River,0,Q138798525
+泸州长江五桥,105.4214,28.8644,arch,1355,570,,,,,,Yangtze River,0,Q138799133
+神臂城长江大桥,105.6969,28.8722,cable-stayed,1330,520,,,,,,Yangtze River,0,Q138799528
+Daduhe Railway Bridge Chuanzang,102.2294,29.9308,suspension,1293,1060,,,,,,Dadu River,0,Q132021733
+纳溪长江大桥,105.3689,28.7917,cable-stayed,1206,520,,,,,,Yangtze River,0,Q138799032
+Sunxihe Bridge,106.462,28.7126,suspension,1204,660,,106.45588,28.71239,106.4682,28.71285,Sunxi River,0,Q110485357
+Hongshui River Huiluo Bridge,106.6914,25.1797,cable-stayed,956,508,,,,,,Hongshui River,0,Q67896732
+Qingzhou Channel Bridge,113.7313,22.2829,cable-stayed,930,458,,,,,,,0,Q56424437
+盐坪坝长江大桥,104.685,28.7767,cable-stayed,866,480,,,,,,Yangtze River,0,Q138798427
+Runyang Yangtze River North Bridge,119.3585,32.2289,cable-stayed,758,406,,,,,,Yangtze River,0,Q91888150
+Chunan Nanpu Bridge,118.8244,29.6678,arch,,308,,,,,,,0,Q48479378
+East Bridge of the Nansha Bridge,113.5653,22.8847,suspension,,1688,,,,,,Shiziyang,0,Q62700278
+Fenghuang Third Bridge,113.5111,22.7456,bridge,,308,,,,,,,0,Q48479403
+Haihuang Bridge,102.0851,35.8368,cable-stayed,,560,,,,,,,0,Q67896729
+Jiangshun Xi River Bridge,113.0691,22.7811,cable-stayed,,700,,,,,,,0,Q67896717
+Jingzhou Yangtze River North Bridge,112.2172,30.3178,cable-stayed,,500,,,,,,Yangtze River,0,Q67896733
+Langqi Min River Bridge,119.537,26.0992,cable-stayed,,680,,,,,,,0,Q67896718
+Lianxiang Bridge,112.9578,27.89,arch,,400,,,,,,,0,Q48478693
+Maocaojie Bridge,112.3019,29.0619,bridge,,368,,,,,,,0,Q48479116
+Nanning Yonghe Bridge,108.2919,22.8036,arch,,335,,,,,,,0,Q48479281
+Nanxi Xianyuan Yangtze River Bridge,104.9594,28.8096,cable-stayed,,572,,,,,,Yangtze River,0,Q67896727
+Runyang Yangtze River South Bridge,119.3636,32.2072,suspension,,1490,,,,,,Yangtze River,0,Q91888152
+Second Fengdu Yangtze River Bridge,107.7078,29.8683,cable-stayed,,680,,,,,,Yangtze River,0,Q67896720
+Second Tongling Yangtze River Bridge,117.9662,31.0834,cable-stayed,,630,,,,,,Yangtze River,0,Q67896722
+Taoyuan Jinsha River Bridge,100.5908,26.1839,suspension,,636,,,,,,Jinsha River,0,Q98381430
+West Bridge of the Nansha Bridge,113.5186,22.8831,suspension,,1200,,,,,,,0,Q62700586
+Xianghuoyan Bridge,106.9173,26.9633,bridge,,300,,,,,,,0,Q48479541
+Xiniu Bridge,100.0508,24.9467,arch,,390,,,,,,Heihui River,0,Q138655366
+Yelanghe Railway Bridge,106.8207,28.407,bridge,,370,,,,,,,0,Q48479106
+Yongchuan Yangtze River Bridge,105.8842,29.0439,cable-stayed,,608,,,,,,Yangtze River,0,Q67896724
+Zhangjinggao Yangtze River North Bridge,120.5517,32.0519,bridge,,1208,,,,,,Yangtze River,0,Q136525345
+Zhangjinggao Yangtze River South Bridge,120.5272,32.0264,bridge,,2300,,,,,,Yangtze River,0,Q136525304
+Zhaohua Jialing River Bridge,105.7323,32.3011,bridge,,364,,,,,,,0,Q48479144
+
+[HR] Croatia
+Pelješac Bridge,17.5355,42.9319,cable-stayed,2404,568,,17.5275,42.92291,17.54352,42.94096,Bay of Mali Ston,29,Q1155248
+Krk Bridge,14.5649,45.2439,arch,1430,416,,14.56208,45.2423,14.56771,45.24543,Adriatic Sea,24,Q842102
+Franjo Tuđman Bridge,18.0794,42.6681,cable-stayed,518,,,18.07759,42.66982,18.08126,42.66639,Ombla,18,Q1442774
+Maslenica Bridge,15.531,44.2247,arch,315,,,15.52969,44.22362,15.53226,44.22579,Adriatic Sea,13,Q1907223
+Paški most,15.2583,44.3248,bridge,301,,,15.25695,44.3256,15.25956,44.32391,Adriatic Sea,13,Q1269745
+Maslenica Bridge,15.5225,44.2368,arch,378,,,15.52045,44.23625,15.52461,44.23734,Novsko Ždrilo,12,Q2451540
+
+[CW] Curacao
+Queen Emma Bridge,-68.9354,12.1061,pontoon,154,,,-68.93594,12.10653,-68.93486,12.10564,Sint Anna Bay,14,Q182945
+Queen Juliana Bridge,-68.932,12.1112,bridge,500,,,-68.93403,12.11223,-68.92991,12.11026,Sint Anna Bay,12,Q2239182
+
+[CZ] Czechia
+Charles Bridge,14.4106,50.0866,arch,516,23,,14.40712,50.08713,14.41398,50.08612,Vltava,62,Q204871
+Sky Bridge 721,16.8368,50.149,suspension,721,,,16.83315,50.15106,16.84049,50.14695,Mlýnský Stream,20,Q109952773
+Mánes Bridge,14.4128,50.0895,bridge,186,,,14.41141,50.08969,14.41412,50.08939,Vltava,16,Q12039154
+Písek Stone Bridge,14.1456,49.3098,arch,110,,,14.14482,49.30978,14.14642,49.30989,Otava,15,Q3133093
+Nusle Bridge,14.4304,50.0656,bridge,485,116,,14.43034,50.06298,14.43054,50.06826,Botič,12,Q3564622
+Legion Bridge,14.4105,50.0813,bridge,363,,,14.40793,50.08126,14.41301,50.0814,Vltava,12,Q11785802
+Palacký Bridge,14.412,50.0729,bridge,229,,,14.41023,50.07274,14.4138,50.07313,Vltava,12,Q7126345
+Svatopluk Čech Bridge,14.4171,50.093,arch,169,53,,14.41681,50.0939,14.41733,50.09216,Vltava,12,Q3566417
+Žďákov Bridge,14.1835,49.5044,arch,543,362,,14.17982,49.50387,14.18716,49.50486,Vltava,8,Q770940
+Radotín Viaduct,14.3925,49.9867,beam,2291,114,,,,,,Berounka,4,Q11785838
+stezka Valaška,18.2678,49.4933,bridge,,,,,,,,,1,Q107363536
+
+[CD] Democratic Republic of the Congo
+Matadi Bridge,13.4341,-5.8252,suspension,722,520,,13.43339,-5.82207,13.43486,-5.82829,Congo River,11,Q2849739
+
+[DK] Denmark
+Great Belt Fixed Link,10.9667,55.3333,bridge,18000,,,,,,,Great Belt,50,Q213962
+Little Belt Bridge,9.7498,55.5185,suspension,1700,600,,9.73693,55.52098,9.76266,55.51605,Little Belt,26,Q1424674
+Little Belt Bridge,9.7099,55.5177,cantilever,1178,220,,9.70474,55.5133,9.715,55.5222,Little Belt,19,Q1536150
+Farø Bridges,11.9871,54.9509,cable-stayed,3322,290,,,,,,Storstrømmen,14,Q1397260
+Circle Bridge,12.5838,55.6724,bridge,32,,,12.58359,55.67229,12.58402,55.67254,Christianshavns Kanal,14,Q11963844
+Storstrøm Bridge,11.8831,54.9655,arch,3199,136,,11.86981,54.9533,11.89635,54.9776,Storstrømmen,12,Q1536603
+Langebro,12.5787,55.6703,bridge,250,,,12.57704,55.67097,12.58042,55.66968,Port of Copenhagen,12,Q944453
+Queen Margrethe II's Bridge,11.8715,54.9726,bridge,4000,,,11.86291,54.95639,11.88011,54.98881,Storstrømmen,6,Q118465022
+East bridge of the Great Belt Fixed Link,11.0431,55.3429,suspension,6790,1624,,10.99093,55.33622,11.09531,55.34949,Great Belt,1,Q3396535
+West bridge of the Great Belt Fixed Link,10.8994,55.3124,beam,6611,,,10.85265,55.29952,10.94616,55.32524,Great Belt,1,Q60332353
+
+[EC] Ecuador
+National Unity Bridge,-79.862,-2.1591,bridge,2186,,,-79.87722,-2.15436,-79.84684,-2.16376,Daule River,4,Q6091521
+
+[EG] Egypt
+Suez Canal Bridge,32.3177,30.8281,cable-stayed,3900,404,,,,,,Suez Canal,24,Q611964
+6th October Bridge,31.2296,30.0549,bridge,20500,141,,31.21182,30.04745,31.24742,30.06235,Nile,20,Q996111
+El Ferdan Railway Bridge,32.334,30.657,movable,640,340,,,,,,Suez Canal,19,Q610013
+Qasr al-Nil Bridge,31.2297,30.0437,bridge,1932,,,,,,,Nile,15,Q1973889
+
+[EE] Estonia
+Inglisild,26.7176,58.3796,bridge,,,,,,,,,13,Q12364556
+Kaarsild,26.7259,58.3808,bridge,62,,,26.72541,58.38063,26.72631,58.38093,Emajõgi,12,Q12365937
+Kuradisild,26.7159,58.3789,bridge,24,,,26.71571,58.37899,26.71608,58.37889,,12,Q12367783
+
+[FO] Faroe Islands
+Streymin bridge,-7.0056,62.2083,bridge,220,,,-7.00764,62.2081,-7.00351,62.20854,Sundini,14,Q845275
+
+[FI] Finland
+Replot Bridge,21.4727,63.2067,cable-stayed,1045,250,,21.46233,63.20676,21.4831,63.20663,Gulf of Bothnia,14,Q3046103
+Rantaraitti,25.7337,62.227,bridge,13000,,,,,,,,4,Q55467661
+
+[FR] France
+Millau Viaduct,3.0227,44.08,cable-stayed,2460,342,,3.02107,44.09102,3.02441,44.06895,railroad line from Béziers to Neussargues,74,Q99236
+Pont du Gard,4.5353,43.9473,aqueduct,275,,,4.53407,43.94804,4.53657,43.94649,Gardon,59,Q189764
+Pont Neuf,2.3417,48.8572,arch,238,,,2.3407,48.85612,2.34263,48.85832,Seine,45,Q335277
+Pont Alexandre III,2.3136,48.8636,arch,152,,,2.31315,48.86296,2.31395,48.86434,Seine,45,Q390418
+pont Saint-Bénézet,4.805,43.9537,arch,920,,,4.80445,43.95437,4.80555,43.95311,Rhône,38,Q284444
+Pont de Normandie,0.2739,49.4331,cable-stayed,2141,856,,0.27274,49.44271,0.27507,49.42348,Seine,36,Q504710
+Pont des Arts,2.3376,48.8584,bridge,155,,,2.33734,48.85776,2.33785,48.85912,Seine,36,Q1329141
+pont de l'Alma,2.3017,48.8633,bridge,153,110,,,,,,Seine,30,Q1621256
+pont de Bir-Hakeim,2.2876,48.8557,bridge,237,,,2.28681,48.85666,2.28834,48.85468,Seine,27,Q290355
+Pont Mirabeau,2.2756,48.8467,arch,173,,,2.2745,48.84701,2.27666,48.84632,Seine,26,Q291093
+Pont d'Iéna,2.2921,48.8598,arch,155,,,2.29148,48.86041,2.29266,48.8592,Seine,26,Q540781
+Pont de la Concorde,2.3196,48.8634,arch,153,,,2.31889,48.86282,2.3203,48.86393,Seine,25,Q644398
+Garabit Viaduct,3.1772,44.9754,viaduct,565,165,,,,,,Truyère,24,Q1333442
+Petit-Pont-Cardinal-Lustiger,2.3469,48.8533,arch,32,,,2.34686,48.85353,2.34699,48.85308,Seine,24,Q1323635
+Three Countries Bridge,7.5898,47.5916,arch,248,238,,7.58798,47.59185,7.59154,47.59131,Rhine,23,Q205682
+pont au Change,2.3468,48.8567,bridge,103,,,2.34633,48.85632,2.34736,48.85706,Seine,23,Q1327827
+pont Saint-Michel,2.3446,48.8541,arch,62,,,2.34419,48.85394,2.34499,48.85418,Seine,23,Q1329076
+Pont d'Austerlitz,2.366,48.8449,bridge,174,32,,2.36524,48.84431,2.3668,48.84555,Seine,22,Q2307722
+Pont des Invalides,2.3104,48.8636,bridge,152,,,2.31029,48.8629,2.31049,48.86425,Seine,21,Q1073098
+Pont Royal,2.3299,48.8601,arch,110,24,,2.32929,48.85967,2.33054,48.86058,Seine,21,Q1758497
+pont Notre-Dame,2.3487,48.8562,arch,106,60,,2.34838,48.85571,2.34896,48.85672,Seine,21,Q1061959
+pont Saint-Louis,2.3528,48.8528,bridge,67,,,2.35234,48.85255,2.3532,48.85297,Seine,21,Q1140060
+Pegasus Bridge,-0.2742,49.2424,movable,46,,,-0.27478,49.24247,-0.27366,49.2423,Canal de Caen à la Mer,21,Q594779
+Pont au Double,2.3484,48.8526,arch,45,,,2.34843,48.8528,2.34845,48.8524,Seine,21,Q1469250
+Pont de Sully,2.359,48.8502,bridge,256,,,2.35683,48.84953,2.36127,48.85088,Seine,20,Q1196688
+Pont du Carrousel,2.3329,48.8594,bridge,168,,,,,,,Seine,20,Q589000
+Pont Louis-Philippe,2.3544,48.8538,bridge,100,,,2.35399,48.85349,2.3549,48.85418,Seine,20,Q1196667
+viaduc d'Austerlitz,2.3679,48.8435,arch,140,,,2.36702,48.8431,2.36877,48.84396,Seine,19,Q2271703
+Pont de l'Archevêché,2.3516,48.8515,arch,68,,,2.35157,48.85116,2.35169,48.85181,Seine,19,Q2073308
+Pont Amont,2.3886,48.8264,bridge,270,,,2.38676,48.82601,2.39048,48.82674,Seine,18,Q1196669
+Pont de Bercy,2.3749,48.838,arch,175,,,2.37385,48.83773,2.37591,48.83837,Seine,18,Q1513866
+Pont de la Tournelle,2.3554,48.8506,arch,122,,,2.35522,48.85009,2.35563,48.85118,Seine,18,Q513655
+passerelle Léopold-Sédar-Senghor,2.3247,48.8618,arch,106,,,2.32434,48.8612,2.32503,48.86239,Seine,18,Q605912
+Pont Marie,2.3574,48.8528,bridge,92,,,2.35723,48.85243,2.35757,48.85326,Seine,18,Q963509
+Pont d'Arcole,2.3504,48.8555,arch,80,,,2.35026,48.85506,2.35063,48.85596,Seine,18,Q1418458
+Pont Aval,2.2643,48.8349,bridge,322,92,,2.26205,48.83488,2.26663,48.83499,Seine,17,Q2073282
+pont de Grenelle,2.2801,48.8503,beam,220,,,2.27883,48.85085,2.28138,48.84969,Seine,17,Q2273701
+pont Charles-de-Gaulle,2.3691,48.8426,bridge,208,,,2.36784,48.8421,2.37036,48.84305,Seine,17,Q1196676
+Pont Rouelle,2.2829,48.8527,bridge,370,,,2.28035,48.85303,2.28537,48.85237,Seine,16,Q2307584
+pont de Tolbiac,2.381,48.8329,bridge,168,,,2.38007,48.83219,2.38189,48.83356,Seine,16,Q2307670
+Saint-Nazaire Bridge,-2.1701,47.2832,cable-stayed,3356,404,,-2.17822,47.29722,-2.16203,47.26927,Loire,15,Q1060111
+pont National,2.3869,48.8279,bridge,188,,,2.38565,48.82705,2.38815,48.82872,Seine,15,Q2307685
+Passerelle Debilly,2.2969,48.8626,arch,125,,,2.29648,48.86312,2.29738,48.862,Seine,15,Q2274186
+Pont de pierre,-0.5629,44.8384,bridge,487,,,-0.56528,44.83709,-0.56042,44.83979,Garonne,14,Q1773424
+Pont Valentré,1.4317,44.4451,arch,172,,,1.43064,44.4449,1.43275,44.44526,Lot,14,Q1816823
+Passerelle Simone-de-Beauvoir,2.3781,48.8352,bridge,304,,,2.37645,48.83437,2.37977,48.83612,Seine,13,Q1853517
+Cize-Bolozon viaduct,5.451,46.2156,arch,273,,,5.44959,46.2164,5.45248,46.21486,Ain,13,Q2341779
+Pont Jacques-Chaban-Delmas,-0.5518,44.8583,movable,575,110,,-0.55245,44.85863,-0.55111,44.85798,Garonne,12,Q3396576
+Pont du Garigliano,2.2684,48.8393,bridge,209,,,2.26732,48.83994,2.26947,48.83867,Seine,12,Q2426843
+Vieux pont d'Albi,2.1446,43.9312,cable-stayed,152,,,2.14413,43.93182,2.14499,43.9306,Tarn,12,Q3396772
+Pont d'Aquitaine,-0.5361,44.8797,suspension,1767,394,,-0.54064,44.8807,-0.53149,44.87871,Garonne,11,Q774600
+Tancarville Bridge,0.4649,49.4725,suspension,1420,608,,0.46089,49.47627,0.46884,49.46879,Seine,11,Q2351952
+Pont de l'Iroise,-4.3988,48.3885,bridge,800,400,,-4.40227,48.39166,-4.39526,48.38531,Élorn,10,Q3397237
+Île de Ré bridge,-1.2392,46.1698,bridge,2926,,,-1.25602,46.16397,-1.22229,46.17563,Atlantic Ocean,7,Q2395741
+Brotonne Bridge,0.7472,49.5203,cable-stayed,1278,320,,,,,,Seine,7,Q734387
+Chavanon Viaduct,2.4797,45.6239,suspension,360,300,,,,,,Chavanon,6,Q3556715
+Oléron Bridge,-1.1808,45.854,cantilever,2862,79,,-1.19504,45.86211,-1.16666,45.84584,Pertuis de Maumusson,5,Q3397243
+Viaduc de l'aérotrain,1.884,48.0283,viaduct,18000,20,,,,,,,3,Q3562173
+Pont ferroviaire de Cubzac,-0.4678,44.9686,truss,2178,74,,,,,,Dordogne,3,Q3397541
+Littoral Viaduct,55.3901,-20.8851,viaduct,5400,,,,,,,Cape Bernard,2,Q21619183
+viaduc de La-Grande-Chaloupe,55.3763,-20.8955,viaduct,5400,,,55.37529,-20.8962,55.37722,-20.89486,Ravine de la Grande Chaloupe,2,Q21428117
+viaduc de la ligne b du métro de Rennes,-1.6303,48.1275,viaduct,2395,,,-1.64238,48.12222,-1.61829,48.13275,,2,Q109123235
+Oise-Aisne viaduct,2.8605,49.4351,viaduct,2143,,,,,,,Oise,2,Q18736774
+footbridge of Mazamet,2.3778,43.4778,suspension,140,,,,,,,Arnette,2,Q109352550
+viaduc de la ligne C du métro de Toulouse,1.5029,43.5523,viaduct,5400,,,,,,,,1,Q119852351
+Cheval-Blanc Viaduct,5.0443,43.8052,viaduct,2254,,,,,,,Durance,1,Q109291926
+
+[GE] Georgia
+Bridge of Peace,44.808,41.693,arch,156,,,44.80714,41.69295,44.80895,41.69302,Kura River,24,Q27574
+Besleti Bridge,41.0763,43.0307,arch,21,,,41.07622,43.03066,41.07638,43.03081,,12,Q374266
+
+[DE] Germany
+Magdeburg Canal Bridge,11.6962,52.2306,aqueduct,918,106,,11.68903,52.23005,11.70344,52.23105,Elbe,33,Q640980
+Glienicke Bridge,13.0902,52.4135,suspension,128,,,13.08913,52.41354,13.09133,52.41338,Havel,29,Q694708
+Hohenzollern Bridge,6.9657,50.9414,arch,409,168,,6.96274,50.94126,6.96867,50.94161,Rhine,27,Q696762
+Oberbaum Bridge,13.4457,52.5017,arch,150,22,,13.44515,52.50112,13.44617,52.50235,Spree,27,Q695082
+Roman Bridge,6.6265,49.7519,arch,198,,,6.62513,49.75191,6.62792,49.75186,Moselle,25,Q284125
+Göltzsch Viaduct,12.2441,50.6232,arch,578,,,12.2431,50.62063,12.24517,50.6257,Göltzsch,24,Q707706
+Waldschlösschen Bridge,13.7769,51.0635,arch,636,148,,13.77669,51.0662,13.77719,51.06072,Käthe-Kollwitz-Ufer,21,Q643881
+Stone Bridge,12.0971,49.0226,arch,316,,,12.09694,49.02119,12.09731,49.02402,Danube,18,Q695095
+Krämerbrücke,11.0307,50.9787,arch,125,,,11.02996,50.97881,11.03153,50.97867,Gera,17,Q896890
+Fehmarn Sound Bridge,11.1117,54.4006,arch,963,,,11.10924,54.39644,11.11422,54.40467,Fehmarn Sound,16,Q503740
+Augustus Bridge,13.7396,51.0554,arch,390,,,13.7389,51.05399,13.74039,51.05682,Terrassenufer,16,Q450445
+Loschwitz Bridge,13.8101,51.0534,suspension,280,,,13.8085,51.05267,13.81168,51.0541,Elbe,15,Q567518
+Schlossbrücke,13.3986,52.5176,arch,56,,,13.39815,52.51776,13.39895,52.51749,Spree,13,Q459161
+Köhlbrand Bridge,9.9465,53.518,cable-stayed,3618,,,9.92251,53.51814,9.9705,53.5178,Köhlbrand,12,Q520613
+Rendsburg High Bridge,9.6824,54.294,cantilever,2486,,,9.68137,54.2959,9.68348,54.29206,Wehrau,11,Q505745
+Emmerich Rhine Bridge,6.2263,51.8275,suspension,1228,500,,6.22602,51.82203,6.22658,51.83302,Rhine,8,Q469605
+Mülheim Bridge,6.9942,50.9648,suspension,683,315,,6.98975,50.96639,6.99859,50.96318,Rhine,7,Q316377
+Cologne Rodenkirchen Bridge,6.9905,50.8997,suspension,567,378,,6.98783,50.89776,6.99324,50.90159,Rhine,6,Q317993
+Saale-Elster Viaduct,11.9613,51.414,viaduct,6465,,,11.93467,51.40478,11.98794,51.42325,Halle (Saale) Hbf–Bebra railway,4,Q2208972
+Hochstraße Elbmarsch,9.9264,53.5219,beam,4258,35,,,,,,Elbe Marshes,4,Q873570
+Hochdonn High Bridge,9.2982,54.0154,truss,2218,,,9.28131,54.01624,9.31504,54.01463,Kiel Canal,4,Q1621705
+Alte Zoobrücke,7.1033,51.2406,bridge,3180,,,7.10307,51.24063,7.1035,51.24066,Wupper,2,Q436402
+Hochbrücke Brunsbüttel,9.1995,53.9216,truss,2831,,,9.17819,53.92304,9.22089,53.92009,Kiel Canal,2,Q1621700
+Unstruttalbrücke,11.6394,51.2816,bridge,2668,,,11.62534,51.27339,11.65349,51.28981,Unstrut,2,Q2496963
+Baumwipfelpfad Bad Harzburg,10.5631,51.87,bridge,,,,,,,,,2,Q47507422
+Rügen Bridge,13.1204,54.3131,bridge,4100,,,13.10835,54.30699,13.13251,54.31913,Strelasund,1,Q46998414
+
+[GR] Greece
+Rio-Antirrio bridge,21.7737,38.3198,cable-stayed,2880,560,,21.76725,38.3318,21.78009,38.30782,Gulf of Corinth,43,Q48353
+Kazarma Mycenaean Bridge,22.9376,37.5936,arch,22,,-1300,,,,,,22,Q254087
+Euripus Bridge,23.5908,38.445,cable-stayed,694,,,23.5897,38.44189,23.59189,38.44802,Euripus Strait,13,Q25040056
+Tsakona Arch Bridge,22.0256,37.2958,arch,490,300,,,,,,,13,Q18354894
+Bridge of Arta,20.9748,39.1519,arch,130,,,20.97427,39.15156,20.97527,39.15216,Arachthos,13,Q996126
+
+[XX] Gue-Kaurik disputed area
+Erasmusbrug,4.4864,51.9097,movable,802,284,,4.4821,51.9116,4.49062,51.90781,Nieuwe Maas,27,Q1348188
+Magere Brug,4.9024,52.3636,movable,80,,,4.90181,52.36343,4.90291,52.36373,Amstel,22,Q1344400
+Zeeland Bridge,3.8915,51.6125,cantilever,5022,95,,3.86809,51.59522,3.91486,51.62971,Oosterschelde,18,Q184390
+Blauwbrug,4.9009,52.3664,bridge,97,,,4.90025,52.36622,4.90159,52.36652,Amstel,15,Q883126
+Muntplein,4.8933,52.3669,bridge,,,,,,,,Singel,14,Q683180
+Van Brienenoordbrug,4.5434,51.9039,arch,1320,300,,4.53951,51.90944,4.54732,51.89837,Nieuwe Maas,9,Q937720
+Snelbinder,5.8576,51.8538,bridge,2000,235,,5.85611,51.8508,5.85919,51.85682,Waal,3,Q1948241
+Basiswegviaduct,4.8374,52.3927,viaduct,3300,,,,,,,Radarweg,2,Q90913883
+Hemboog,4.8388,52.385,viaduct,3300,,,,,,,Haarlemmerweg,2,Q1604713
+Путепровод в ТОСЭР «Невинномысск»,41.9444,44.6325,bridge,3000,,,,,,,railway,1,Q86669809
+Cheonsa East Bridge,126.2056,34.8603,suspension,,650,,,,,,,0,Q136669132
+Cheonsa West Bridge,126.1714,34.8606,cable-stayed,,510,,,,,,,0,Q136668949
+
+[GY] Guyana
+Demerara Harbour Bridge,-58.1863,6.7714,pontoon,2010,,,-58.19388,6.77502,-58.17877,6.76776,Demerara River,6,Q5255163
+
+[HU] Hungary
+Széchenyi Chain Bridge,19.0437,47.499,suspension,375,202,,19.04073,47.49854,19.04666,47.49943,Danube,46,Q465534
+Liberty Bridge,19.0549,47.4857,cantilever,333,,,19.05323,47.48474,19.05661,47.48672,Danube,34,Q915195
+Mária Valéria Bridge,18.73,47.7952,truss,518,,,18.7265,47.7958,18.73348,47.79464,Danube,29,Q1089516
+Elisabeth Bridge,19.0499,47.4911,suspension,379,,,19.04687,47.49019,19.05295,47.49201,Danube,29,Q699098
+Megyeri Bridge,19.0869,47.6089,bridge,1861,,,19.0767,47.61278,19.09705,47.60495,Danube,27,Q777301
+Margaret Bridge,19.0432,47.5141,bridge,608,,,19.03848,47.51483,19.048,47.51338,Danube,27,Q916120
+Petőfi Bridge,19.0635,47.4789,truss,378,,,19.06024,47.47708,19.06686,47.48075,Danube,24,Q781659
+Árpád Bridge,19.0497,47.5385,beam,928,,,19.04088,47.54073,19.05847,47.53625,Danube,23,Q252452
+Rákóczi Bridge,19.0674,47.4688,bridge,495,,,19.06409,47.469,19.07064,47.46861,Danube,23,Q787108
+Nine-holed Bridge,21.1477,47.5818,arch,167,,,21.147,47.58171,21.14831,47.58188,Hortobágy-Berettyó,12,Q1108489
+Pentele Bridge,18.9535,46.9048,bridge,1682,308,,18.94345,46.90785,18.96364,46.90173,Danube,8,Q717792
+Bridge of National Unity,21.6398,48.3899,suspension,723,700,,21.63889,48.38689,21.64068,48.39296,,7,Q130273355
+Kisar Tisza Bridge,22.5157,48.0615,truss,351,345,,22.51558,48.0599,22.51579,48.06305,Tisza,1,Q142330967
+
+[IN] India
+Howrah Bridge,88.3468,22.5851,cantilever,656,,,88.34371,22.58596,88.34989,22.58422,Hooghly River,28,Q739641
+Chenab Bridge,74.8799,33.1527,arch,1315,,,74.87497,33.15576,74.88485,33.14972,Chenab River,25,Q4855911
+Pamban Bridge,79.2003,9.2829,cantilever,2065,,,79.19089,9.28287,79.20962,9.28296,Palk Strait,24,Q1854285
+Mahatma Gandhi Setu,85.2071,25.6219,bridge,,,,,,,,Ganges,19,Q2724307
+Bandra–Worli Sea Link,72.8173,19.0365,cable-stayed,5633,250,,,,,,Mahim Bay,18,Q314572
+Vidyasagar Setu,88.3278,22.5569,cable-stayed,823,,,,,,,Hooghly River,17,Q1145433
+Dr. Bhupen Hazarika Bridge,95.6712,27.791,bridge,9157,50,,95.64409,27.7593,95.69834,27.8227,Brahmaputra River,14,Q24906291
+"Shahi Bridge, Jaunpur",82.6846,25.749,bridge,121,,,82.68443,25.74849,82.68478,25.74953,Gomti River,12,Q7461608
+Godavari Bridge,81.7558,16.9977,truss,2745,,,81.74245,16.99816,81.76911,16.99716,Godavari River,7,Q2736879
+Sudarshan Setu,69.0847,22.4519,cable-stayed,2320,,,,,,,Gulf of Kutch,7,Q114856436
+Ara–Chhapra Bridge,84.8136,25.7263,cable-stayed,4350,120,,84.81026,25.7152,84.81692,25.73736,Ganges,6,Q19882091
+Coastal Road,72.8105,18.9991,bridge,22200,,,,,,,,5,Q30689530
+Maa Flyover,88.3879,22.5415,bridge,9620,,,,,,,,3,Q21190905
+New Zuari Bridge,73.9061,15.4115,cable-stayed,640,360,,73.90571,15.4086,73.9065,15.41439,Zuari River,3,Q115972287
+Farakka Setu,87.9361,24.8002,beam,5468,,,,,,,Ganges,2,Q85328236
+Nehru Setu,84.2162,24.8925,bridge,3059,,,,,,,Son River,2,Q6987905
+
+[ID] Indonesia
+Suramadu Bridge,112.7803,-7.1841,cable-stayed,5438,,,112.77859,-7.20866,112.78201,-7.15948,Madura Strait,26,Q1275181
+Bali Mandara Toll Road,115.1972,-8.7665,bridge,12700,,,,,,,,10,Q15071570
+Tengku Fisabilillah Bridge,104.0415,0.9817,cable-stayed,642,350,,,,,,,1,Q99249332
+
+[IR] Iran
+Si-o-se Pol,51.6675,32.6446,arch,298,6,,51.66726,32.64327,51.66769,32.64591,Zayandeh River,34,Q667674
+Khaju Bridge,51.6833,32.6368,arch,137,,,51.6831,32.63754,51.68351,32.63608,Zayandeh River,26,Q1740490
+Band-e Kaisar,48.8486,32.0524,arch,500,9,,48.84846,32.05385,48.84876,32.05096,Karun River,25,Q806225
+Tabiat Bridge,51.4205,35.7544,truss,270,93,,,,,,Modarres Expressway,16,Q5691633
+Mameyand,45.6536,36.9917,bridge,,,,,,,,,12,Q5794125
+Karun-4 Arch Bridge,50.4897,31.6414,arch,378,300,,,,,,Karun-4 Lake,3,Q28169461
+Vali-e Asr Cable Bridge,52.5583,29.6082,bridge,2060,,,,,,,,2,Q132826112
+
+[IQ] Iraq
+Euphrates Tunnel,44.415,32.5363,bridge,929,,,,,,,Euphrates,16,Q28220942
+Delal Bridge,42.695,37.1361,arch,114,,,,,,,Khabur,14,Q2571655
+Hamrin Lake Bridge,45.0787,34.1005,bridge,3000,,,,,,,,1,Q139501275
+
+[IE] Ireland
+Samuel Beckett Bridge,-6.2412,53.3469,cable-stayed,123,,,-6.24122,53.3462,-6.24119,53.34762,Liffey,25,Q1193916
+Ha'penny Bridge,-6.2631,53.3463,bridge,43,,,-6.26329,53.34654,-6.2629,53.34611,Liffey,20,Q1034624
+James Joyce Bridge,-6.2826,53.3466,bridge,40,,,-6.28264,53.34646,-6.28253,53.34682,Liffey,17,Q945154
+O'Connell Bridge,-6.2591,53.3473,bridge,45,,,-6.25956,53.3474,-6.25865,53.34713,Liffey,15,Q1766409
+
+[IL] Israel
+Jerusalem Chords Bridge,35.2004,31.7882,cable-stayed,360,,,35.19942,31.7874,35.20135,31.78891,,24,Q1057872
+Daughters of Jacob Bridge,35.6283,33.0104,bridge,47,,,35.62802,33.01035,35.62852,33.0104,Jordan River,14,Q2916595
+
+[IT] Italy
+Rialto Bridge,12.3356,45.438,covered,48,32,,,,,,Grand Canal,52,Q52505
+Ponte Vecchio,11.2532,43.768,arch,95,30,,,,,,Arno,51,Q208633
+Bridge of Sighs,12.3409,45.4341,bridge,11,,,,,,,rio del Palazzo,51,Q52517
+Ponte Sant'Angelo,12.4665,41.9019,arch,127,18,,12.46636,41.90246,12.46657,41.90133,Tiber,37,Q870476
+Ponte Milvio,12.4669,41.9355,arch,136,,,12.46669,41.93625,12.46719,41.93476,Tiber,36,Q1127325
+Pons Aemilius,12.4794,41.8894,arch,,,,,,,,Tiber,29,Q640092
+Ponte dell'Accademia,12.329,45.4317,arch,48,,,12.32881,45.4313,12.32918,45.43202,Grand Canal,28,Q52509
+Ponte della Libertà,12.2895,45.4566,arch,3850,,,12.26358,45.47024,12.31534,45.44286,Venetian Lagoon,26,Q1134699
+Ponte Pietra,11.0,45.4478,arch,93,,,10.99956,45.44748,11.00044,45.44808,Adige,25,Q540546
+Pons Fabricius,12.4782,41.891,arch,62,,-61,,,,,Tiber,25,Q944688
+ponte della Costituzione,12.3194,45.4388,arch,94,,,12.31907,45.43847,12.31981,45.43922,Grand Canal,24,Q52501
+Pons Cestius,12.4772,41.89,arch,80,,-43,,,,,Tiber,24,Q734903
+Ponte Sisto,12.4719,41.8933,arch,105,,,12.47173,41.89323,12.47203,41.89332,Tiber,22,Q586329
+Ponte degli Scalzi,12.3227,45.4411,arch,40,,,12.32258,45.44138,12.32287,45.44091,Grand Canal,19,Q52508
+Admiral's bridge,13.3751,38.105,bridge,82,,,13.37494,38.10538,13.37519,38.10467,Oreto River,18,Q1262976
+Bridge Vittorio Emanuele II,12.4644,41.9011,arch,110,,,,,,,Tiber,16,Q770949
+Ponte d'Augusto,12.5638,44.0636,arch,74,11,,12.56359,44.06391,12.56406,44.06339,Marecchia,16,Q2063557
+Ponte delle Guglie,12.3255,45.4437,arch,17,,,12.3254,45.44361,12.3257,45.4437,Canale di Cannaregio,16,Q1268698
+Ponte delle Tette,12.3309,45.4388,arch,,,,,,,,rio di San Cassiano,15,Q2717392
+Genoa-Saint George viaduct,8.8876,44.4259,viaduct,1067,,,8.88149,44.42789,8.89362,44.42395,Polcevera,14,Q84709324
+Castelvecchio Bridge,10.9872,45.4405,arch,120,49,,10.98709,45.44101,10.98739,45.43991,Adige,14,Q1809027
+Ponte Cavour,12.4743,41.905,bridge,110,,,12.47358,41.90493,12.47496,41.90503,Tiber,14,Q2792530
+Ponte Umberto I,12.4714,41.9025,bridge,105,,,,,,,Tiber,14,Q2785646
+Ponte Nomentano,12.5325,41.9336,arch,60,,,12.53221,41.93371,12.53276,41.93349,Aniene,14,Q1351222
+Ponte della Paglia,12.341,45.4336,bridge,10,,,12.34077,45.43363,12.34122,45.43366,rio del Palazzo,14,Q1268692
+Ponte Palatino,12.4792,41.8891,bridge,155,,,12.47822,41.88921,12.48021,41.88902,Tiber,13,Q3908007
+Garibaldi Bridge,12.4745,41.8911,bridge,120,,,12.47448,41.89052,12.47459,41.89162,Tiber,13,Q2100416
+Pons Neronianus,12.4641,41.901,bridge,,,,,,,,Tiber,13,Q1902995
+Ponte Duca d'Aosta,12.4608,41.9312,bridge,222,100,,12.45951,41.93167,12.46216,41.93064,Tiber,12,Q2103704
+Ponte Regina Margherita,12.4724,41.9097,bridge,110,,,12.47182,41.9095,12.47291,41.90997,Tiber,12,Q1810206
+"Ponte Vecchio, Bassano",11.7312,45.7675,covered,58,,,11.73064,45.76753,11.73168,45.7675,Brenta,12,Q608492
+Strada sopraelevata di Genova,8.9275,44.4069,bridge,4507,,,,,,,,7,Q2303088
+Parchi Viaduct,9.2519,45.4806,viaduct,2896,,,,,,,Parco della Lambretta,3,Q97743854
+Paglia Viaduct,12.0398,42.7787,viaduct,5375,,,12.02145,42.79824,12.05815,42.7592,Paglia,2,Q4010906
+Eisenbahnbrücke Venedig,12.3026,45.4519,bridge,3605,,,,,,,Venetian Lagoon,2,Q3397384
+Morello Viaduct,14.1989,37.5617,viaduct,5440,,,,,,,,1,Q56302546
+San Rocco al Porto 2 Viaduct,9.7254,45.0978,viaduct,2863,,,,,,,,1,Q98078057
+Teccio Viaduct,8.3711,44.3248,viaduct,2674,35,,,,,,,1,Q57179807
+Santhià Viaduct,8.144,45.3828,viaduct,3782,,,,,,,A26/A4 Motorway,0,Q109342217
+viadotto di Rho,9.0606,45.5214,viaduct,2433,,,,,,,state road 33,0,Q109341785
+
+[JP] Japan
+Akashi Kaikyō Bridge,135.0211,34.6168,suspension,3911,1991,,135.00876,34.60224,135.0334,34.63145,Akashi Strait,71,Q184213
+Rainbow Bridge,139.7639,35.6364,suspension,798,570,,139.75919,35.63788,139.76868,35.63494,Tokyo Bay,29,Q1046736
+Eshima Ohashi Bridge,133.2007,35.5188,bridge,1431,,,133.19329,35.51653,133.20807,35.52107,Nakaumi,25,Q11550847
+Tatara Bridge,133.0643,34.2597,cable-stayed,1480,890,,133.05628,34.25834,133.07228,34.26116,Seto Inland Sea,23,Q1539750
+Kintai Bridge,132.1783,34.1676,arch,175,,,132.17747,34.16817,132.17917,34.16711,Nishiki River,21,Q1196460
+Kanmon Bridge,130.9588,33.9617,suspension,1068,712,,130.9538,33.96413,130.96376,33.95924,Hayatomo Strait,20,Q1196470
+Great Seto Bridge,133.81,34.3983,bridge,13100,,,,,,,Bisan Seto,19,Q976648
+Aioi Bridge,132.4526,34.3965,bridge,123,,,,,,,Kyū-Ōta River,19,Q23476
+Sanjō Ōhashi Bridge,135.7717,35.0091,bridge,74,,,135.7713,35.00908,135.77214,35.00902,Kamo River,19,Q3087620
+Yokohama Bay Bridge,139.6737,35.4545,cable-stayed,860,460,,139.66968,35.44848,139.67772,35.46046,Port of Yokohama,18,Q1138655
+Ōnaruto Bridge,134.6506,34.2386,suspension,1629,876,,134.6426,34.23633,134.65851,34.24094,Naruto Strait,14,Q1292175
+Tokyo Bay Aqua-Line,139.8338,35.4909,bridge,23700,,,139.79151,35.51853,139.87603,35.46325,Tokyo Bay,13,Q137728
+Kurushima-Kaikyō Bridge,133.001,34.1211,suspension,4105,,,,,,,Kurushima Strait,12,Q2740666
+Tokyo Gate Bridge,139.8272,35.6114,cantilever,2618,440,,,,,,Tokyo Bay,12,Q1644970
+Akinada Bridge,132.6794,34.2064,suspension,1175,750,,132.67614,34.20122,132.68265,34.2115,Meneko-no-seto,12,Q133534
+Hirado Bridge,129.5713,33.3566,suspension,665,,,129.56665,33.35716,129.57589,33.35605,Hirado Strait,12,Q2677447
+Megane Bridge,129.8801,32.7472,bridge,22,,,129.88,32.74723,129.8802,32.7471,Nakashima River,12,Q74710
+Innoshima Bridge,133.1802,34.3571,suspension,1270,770,,133.17415,34.35452,133.18631,34.35968,Mekari-seto,11,Q3019822
+Hakuchō Bridge,140.9504,42.3536,suspension,1380,720,,140.94903,42.34442,140.9517,42.36284,Port of Muroran,10,Q2918547
+Minato Bridge,135.4382,34.645,truss,983,510,,135.43441,34.63928,135.44203,34.65062,Port of Osaka,10,Q3397064
+Konohana Bridge,135.4124,34.6666,suspension,540,300,,135.40707,34.66688,135.41776,34.66622,Osaka Bay,9,Q3362657
+Aomori Bay Bridge,140.7372,40.8308,cable-stayed,1219,498,,140.72913,40.83286,140.74535,40.82873,Port of Aomori,7,Q4778670
+Chikugo River Lift Bridge,130.3619,33.215,movable,5072,,,,,,,Chikugo River,6,Q1056242
+Tsurumi Tsubasa Bridge,139.6991,35.4721,bridge,1306,510,,139.6928,35.46931,139.70543,35.47495,Port of Yokohama,6,Q5369910
+Sky Gate Bridge R,135.2791,34.4258,truss,3750,150,,135.26433,34.43721,135.29383,34.41443,Osaka Bay,5,Q750924
+Shimotsui-Seto Bridge,133.8059,34.4308,suspension,1447,940,,,,,,Shimotsui Seto,5,Q1795478
+Minami Bisan-Seto Bridge,133.8253,34.3644,suspension,1723,1100,,,,,,Seto Inland Sea,4,Q3362454
+Kita Bisan-Seto Bridge,133.8203,34.3792,suspension,1611,990,,,,,,Seto Inland Sea,4,Q3362596
+Meiko-Chuo Bridge,136.8603,35.0533,cable-stayed,1285,590,,136.85329,35.05263,136.8673,35.0539,Port of Nagoya,4,Q11415490
+Hiroshima Airport Bridge,132.9267,34.4576,arch,800,380,,132.92432,34.45463,132.9291,34.46064,Nuta river,4,Q11485256
+Shin-Kizugawa Bridge,135.4631,34.626,arch,2400,305,,135.4629,34.62375,135.46329,34.62822,Kizu River,3,Q11502522
+Ukai Bridge,136.7959,35.4397,bridge,,469,,,,,,,2,Q11675754
+Third Kurushima Kaikyō Bridge,132.9854,34.1156,suspension,1570,1030,,132.97851,34.11298,132.99236,34.11813,Kurushima Strait,1,Q11523688
+Second Kurushima Kaikyō Bridge,133.0,34.1211,suspension,1515,1020,,132.99229,34.11824,133.00762,34.12387,Kurushima Strait,1,Q17215923
+First Kurushima Kaikyō Bridge,133.0121,34.1258,suspension,960,600,,133.00748,34.12411,133.01671,34.12741,Kurushima Strait,1,Q11523689
+
+[JO] Jordan
+Allenby Bridge,35.5407,31.8745,cable-stayed,119,,,35.54048,31.87496,35.54098,31.87398,Jordan River,22,Q712133
+Abdoun Bridge,35.8945,31.9516,cable-stayed,417,,,35.89299,31.94993,35.89605,31.95322,,14,Q308447
+Jisr ed Damiye,35.5351,32.1027,bridge,77,,,35.53475,32.10259,35.53551,32.10285,Jordan River,12,Q2916379
+
+[XK] Kosovo
+Terzi Bridge,20.5094,42.3593,arch,190,,,20.50851,42.35981,20.51035,42.35872,Erenik,16,Q769963
+Ibër Bridge,20.8661,42.8916,bridge,91,,,,,,,Ibar,14,Q3656540
+
+[LA] Laos
+First Thai–Lao Friendship Bridge,102.7152,17.8801,bridge,1170,,,102.7143,17.88545,102.71603,17.87481,Mekong River,31,Q917862
+Second Thai–Lao Friendship Bridge,104.7423,16.6004,beam,1600,,,104.73267,16.60103,104.75194,16.59975,Mekong River,19,Q233452
+Fourth Thai–Lao Friendship Bridge,100.4167,20.2833,beam,480,,,,,,,Mekong River,16,Q581198
+Third Thai–Lao Friendship Bridge,104.7293,17.4847,bridge,1423,,,104.72298,17.48241,104.73553,17.48698,Mekong River,15,Q1259211
+
+[LV] Latvia
+Vanšu Bridge,24.0958,56.9513,cable-stayed,625,,,24.0906,56.95037,24.10109,56.95215,Daugava,19,Q317508
+Akmens tilts,24.1012,56.9446,bridge,503,,,24.09819,56.94298,24.10427,56.94631,Daugava,12,Q2041341
+
+[LT] Lithuania
+Mindaugas Bridge,25.2883,54.689,arch,101,,,25.28823,54.68947,25.2883,54.68853,Neris,18,Q2657645
+Green Bridge,25.28,54.6915,bridge,103,,,25.27964,54.69101,25.28027,54.69194,Neris,17,Q2029084
+Queen Louise Bridge,21.9063,55.0841,arch,416,,,21.9046,55.08257,21.90804,55.08561,Neman,15,Q530858
+
+[LU] Luxembourg
+Adolphe Bridge,6.1269,49.6085,suspension,154,85,,6.12655,49.60912,6.12732,49.6078,Pétrusse,19,Q365643
+Grand Duchess Charlotte Bridge,6.1318,49.6178,bridge,355,,,6.12931,49.61753,6.13421,49.61802,Alzette,14,Q359860
+Passerelle,6.1336,49.6059,viaduct,290,,,6.13344,49.60684,6.13367,49.60498,Pétrusse,12,Q1305120
+
+[MY] Malaysia
+Penang Bridge,100.3569,5.3658,cable-stayed,13500,,,100.3142,5.36164,100.39965,5.36997,Penang Strait,24,Q1155649
+Sultan Abdul Halim Muadzam Shah Bridge,100.3581,5.2592,cable-stayed,24000,250,,100.29008,5.2911,100.42618,5.22729,Penang Strait,15,Q2263851
+Langkawi Sky Bridge,99.6622,6.3865,cable-stayed,125,,,99.66219,6.38594,99.6622,6.38716,,15,Q1164611
+Sungai Johor Bridge,104.0219,1.5322,bridge,,500,,,,,,Johor River,7,Q7640150
+Seri Saujana Bridge,101.6763,2.9136,bridge,341,300,,101.67585,2.91511,101.67676,2.91218,Putrajaya Lake,5,Q7355043
+Batang Lupar 1 Bridge,110.9825,1.52,bridge,4884,,,,,,,Lupar River,3,Q138679006
+Pulai River Bridge,103.5369,1.3798,bridge,7500,,,,,,,Pulai River,0,Q116258673
+
+[MV] Maldives
+Sinamalé Bridge,73.5228,4.1728,bridge,2100,,,73.51716,4.17029,73.5285,4.1754,Hulhulé Island,10,Q39045567
+
+[MX] Mexico
+Baluarte Bridge,-105.7596,23.5343,cable-stayed,1124,520,,,,,,Baluarte River,24,Q805835
+Zacatal Bridge,-91.841,18.621,bridge,3861,,,,,,,Laguna de Términos,5,Q8063752
+Puente de la Unidad,-91.5122,18.7728,bridge,3277,,,,,,,,3,Q6091518
+Nichupté Vehicular Bridge,-86.7979,21.1162,bridge,11200,,,-86.82918,21.12941,-86.76655,21.10297,Nichupté Lagoon,2,Q121375664
+
+[MD] Moldova
+"Eiffel Bridge, Ungheni",27.7873,47.1998,bridge,171,,,27.78621,47.20001,27.78839,47.19959,Prut,20,Q13529390
+
+[ME] Montenegro
+Millennium Bridge,19.259,42.4449,cable-stayed,140,,,,,,,Morača,21,Q1267436
+Mala Rijeka Viaduct,19.3874,42.5531,truss,499,,,19.38443,42.55307,19.39043,42.55316,Mala Rijeka,18,Q1886615
+Đurđevića Tara Bridge,19.294,43.1496,arch,365,,,19.29246,43.14862,19.29562,43.15063,Tara,17,Q342168
+
+[MZ] Mozambique
+Dona Ana Bridge,35.0522,-17.4418,bridge,3670,,,35.03861,-17.4455,35.06576,-17.43817,Zambezi River,14,Q1239603
+Maputo–Catembe Bridge,32.5571,-25.973,suspension,3041,680,,,,,,Maputo Bay,13,Q19275941
+Armando Emilio Guebuza Bridge,35.3919,-17.8132,bridge,2376,,,35.38379,-17.82057,35.4001,-17.80574,Zambezi River,9,Q678108
+Mozambique Island Bridge,40.7092,-15.0444,bridge,3400,,,,,,,Indian Ocean,3,Q12270178
+
+[MM] Myanmar
+U Bein Bridge,96.0569,21.8927,bridge,1200,,,96.05148,21.89374,96.06223,21.89167,,18,Q2157246
+Goteik viaduct,96.8591,22.3417,viaduct,689,,,96.85874,22.33868,96.85948,22.34482,,16,Q1953756
+Thanlwin Bridge,97.6179,16.5113,bridge,6589,,,97.61327,16.52118,97.62247,16.50142,Salween River,11,Q1753493
+
+[NP] Nepal
+Karnali Bridge,81.2838,28.6409,cable-stayed,500,325,,81.28213,28.6423,81.28552,28.63947,Ghaghara River,10,Q3397000
+
+[NZ] New Zealand
+Auckland Harbour Bridge,174.7464,-36.8292,cantilever,1020,244,,174.74235,-36.83565,174.75054,-36.82276,Waitematā Harbour,20,Q758638
+Kiwi Esplanade,174.7744,-36.94,bridge,2500,,,174.76269,-36.94183,174.78619,-36.93822,,2,Q118471253
+
+[NG] Nigeria
+Third Mainland Bridge,3.4014,6.5,bridge,10500,,,,,,,Lagos Lagoon,15,Q567962
+
+[KP] North Korea
+Bridge of No Return,126.6705,37.9561,bridge,145,,,126.6697,37.95613,126.67135,37.95602,Military Demarcation Line,18,Q483844
+Ongryu Bridge,125.7613,39.0251,bridge,700,,,125.75729,39.02578,125.76537,39.0244,Taedong River,13,Q137501
+
+[MK] North Macedonia
+Stone Bridge in Skopje,21.4332,41.9971,arch,214,,,21.43226,41.99645,21.43422,41.99778,Vardar,28,Q1780883
+Skopje Aqueduct,21.4194,42.0224,aqueduct,385,,,21.41888,42.02383,21.41987,42.02088,,20,Q862032
+Art Bridge,21.4359,41.9958,bridge,83,,,,,,,Vardar,16,Q12470062
+
+[NO] Norway
+Svinesund Bridge,11.2519,59.0934,arch,704,247,,11.25115,59.0966,11.25255,59.09024,Iddefjorden,22,Q278229
+Hardanger Bridge,6.8304,60.4785,suspension,1380,1310,,6.82402,60.48383,6.83688,60.47312,Eidfjorden,21,Q314515
+Tromsø bridge,18.9753,69.6516,cantilever,1016,80,,18.9646,69.65436,18.98602,69.64883,Tromsøysundet,21,Q945944
+Sami Bridge,27.0323,69.9111,cable-stayed,316,155,,27.02992,69.90991,27.03469,69.91223,Tana,19,Q2209135
+Storseisundet Bridge,7.3547,63.0169,cantilever,263,130,,7.35222,63.01651,7.3572,63.01722,Averøy Municipality,19,Q264197
+Askøy Bridge,5.2148,60.3959,suspension,1057,850,,5.21114,60.40035,5.21848,60.3914,Byfjorden,17,Q2374688
+Helgeland bridge,12.7195,66.0377,cable-stayed,1065,425,,12.71806,66.04235,12.72092,66.03306,Leirfjorden,15,Q3319855
+Kvalsund Bridge,23.952,70.5126,suspension,741,525,,23.94863,70.51569,23.95527,70.50946,Kvalsundet,15,Q3044043
+Sandnessund bridge,18.8986,69.6914,cantilever,1220,150,,18.8884,69.69535,18.9089,69.68736,Sandnessundet,14,Q1069945
+Skarnsund Bridge,11.0762,63.8434,cable-stayed,1010,530,,11.06798,63.84152,11.08443,63.84533,Skarnsund,14,Q852967
+Hålogaland bridge,17.4809,68.4603,suspension,1559,1145,,17.47951,68.45246,17.48232,68.46821,Rombaken,13,Q11976408
+Old Sotra Bridge,5.1667,60.3719,suspension,1236,468,,5.15556,60.37202,5.17787,60.37182,Knarreviksundet,13,Q3315519
+Tjeldsund Bridge,16.5792,68.6282,suspension,1007,290,,16.56714,68.62925,16.5913,68.62719,Tjeldsundet,13,Q3314901
+Sundøy bridge,12.9342,66.0213,cantilever,538,298,,12.92822,66.0212,12.94012,66.02148,,13,Q2510652
+Drammen Bridge,10.2208,59.7375,bridge,1892,60,,,,,,Norwegian National Road 291,12,Q3314856
+Grenland Bridge,9.6758,59.0524,cable-stayed,608,305,,9.67488,59.05515,9.67676,59.04959,Frierfjord,12,Q1545696
+Gjemnessund Bridge,7.7781,62.9704,suspension,1257,623,,7.77093,62.9658,7.78533,62.97499,Gjemnessundet,10,Q3321684
+Skjomen bridge,17.2407,68.3708,suspension,770,525,,17.23176,68.37025,17.24973,68.37143,Skjomen,10,Q1774942
+Lysefjord Bridge,6.0989,58.9232,suspension,640,446,,6.09546,58.92528,6.1023,58.92105,Lysefjord,10,Q1777756
+Osterøy Bridge,5.5362,60.426,suspension,1065,595,,5.53442,60.42968,5.53795,60.4224,Sørfjorden,9,Q4587270
+Stord Bridge,5.4038,59.7464,suspension,1078,677,,5.40317,59.74178,5.40448,59.75103,Digernessundet,8,Q4993408
+Rombak bridge,17.7051,68.4416,suspension,750,325,,17.70134,68.44468,17.70893,68.43852,Rombaken,8,Q1777071
+Bømla bridge,5.3802,59.737,suspension,999,577,,5.37121,59.73662,5.38914,59.73747,,7,Q1770244
+Stolma Bridge,5.099,59.9963,cantilever,467,301,,5.09476,59.9961,5.10326,59.99648,,7,Q1256751
+Nærøysund Bridge,11.2194,64.8503,suspension,701,325,,11.21383,64.85238,11.22498,64.8482,Nærøysundet,4,Q4587381
+Fedafjorden bridge,6.8453,58.2611,suspension,574,335,,,,,,Norwegian county road 4160,4,Q12311156
+Sotra Bridge,5.1675,60.3691,suspension,901,608,,,,,,Vatlestraumen,2,Q136700657
+
+[PW] Palau
+Koror–Babeldaob Bridge,134.5043,7.3621,cable-stayed,413,,,134.50259,7.36134,134.50611,7.3629,reef pass,14,Q31374
+
+[PA] Panama
+Bridge of the Americas,-79.564,8.9436,cable-stayed,1654,344,,-79.571,8.94063,-79.55698,8.9466,Panama Canal,36,Q216061
+"Centennial Bridge, Panama",-79.6352,9.0309,cable-stayed,1052,420,,-79.63845,9.02743,-79.63193,9.03438,Panama Canal,23,Q747908
+Atlantic Bridge,-79.9177,9.3073,bridge,2820,,,-79.93192,9.3053,-79.90348,9.30939,Panama Canal,14,Q7784787
+
+[PE] Peru
+Cumbe Mayo,-78.5794,-7.1903,aqueduct,252,,,-78.5805,-7.19055,-78.57828,-7.19004,,13,Q973833
+Paraíso bridge,-73.5759,-4.5033,bridge,3975,,,-73.57612,-4.50432,-73.57571,-4.50232,Zaragoza River,2,Q112870226
+
+[PH] Philippines
+San Juanico Bridge,124.9698,11.3041,truss,2160,,,124.96464,11.29648,124.97503,11.31175,San Juanico Strait,20,Q2037013
+
+[PL] Poland
+Poniatowski Bridge,21.0407,52.2359,bridge,506,80,,21.03675,52.23495,21.0447,52.2368,Vistula,16,Q2340139
+Łazienkowski Bridge,21.0473,52.2247,bridge,424,,,21.0393,52.22298,21.05527,52.22646,Vistula,12,Q11785957
+Grunwald Bridge,17.0526,51.1095,suspension,112,,,17.05173,51.1094,17.05337,51.10958,Oder,12,Q745733
+Maurzyce Bridge,19.8708,52.1395,bridge,27,,,19.87062,52.13953,19.87098,52.13939,Słudwia River,12,Q11785930
+Gen. Elżbieta Zawacka Bridge in Toruń,18.6556,53.0119,bridge,4100,,,18.65327,53.01859,18.65795,53.00528,Vistula,4,Q11794049
+Railway viaduct in Gorzów,15.25,52.732,viaduct,2116,,,,,,,,4,Q17780987
+Castle Way,14.5658,53.4256,bridge,2300,,,,,,,,3,Q9361332
+Most im. św. Kingi,20.6356,49.5842,bridge,3288,,,,,,,,1,Q11785896
+
+[PT] Portugal
+Vasco da Gama Bridge,-9.0487,38.757,cable-stayed,12345,420,,-9.1061,38.78624,-8.99128,38.72777,Tagus,52,Q233737
+25 de Abril Bridge,-9.1765,38.6939,suspension,2278,1013,,-9.17807,38.70838,-9.1749,38.67946,Cascais railway,34,Q721152
+Dom Luís I Bridge,-8.6095,41.1401,arch,385,172,,-8.61001,41.14194,-8.60899,41.13831,Douro,31,Q1322447
+Ponte de D. Maria Pia,-8.5972,41.1398,arch,160,160,,-8.59895,41.13879,-8.5954,41.14072,Douro,23,Q1550899
+516 Arouca,-8.1746,40.9644,suspension,516,,,-8.17655,40.96258,-8.17274,40.96622,Paiva River,16,Q100166601
+Arrábida Bridge,-8.6403,41.1474,arch,493,,,-8.64102,41.14958,-8.63964,41.14521,Douro,13,Q1785740
+Vila Real Bridge,-7.7488,41.2777,cable-stayed,2796,,,-7.76545,41.27824,-7.73214,41.27724,Corgo River,6,Q15133762
+Ponte de Odeceixe,-8.7655,37.4344,arch,16320,,,,,,,Ribeira de Seixe,2,Q112623785
+
+[RO] Romania
+Danube Bridge,26.0079,43.8868,truss,2224,160,,25.9983,43.89629,26.01746,43.8773,Danube,35,Q203004
+Iron Gate I Hydroelectric Power Station,22.5291,44.6713,bridge,1147,34,,22.52904,44.66614,22.52908,44.67644,Danube,20,Q1289417
+Anghel Saligny Bridge,28.0109,44.3419,bridge,2632,190,,28.00097,44.34436,28.02082,44.33945,Borcea branch,15,Q3657086
+Iron Gate II Hydroelectric Power Station,22.5634,44.3026,bridge,1053,40,,22.56098,44.30011,22.56576,44.30509,Danube,14,Q1136390
+Brăila Bridge,28.0007,45.3156,suspension,1974,1120,,27.98751,45.31951,28.01395,45.31162,Danube,13,Q61085010
+
+[RU] Russia
+Russky Bridge,131.9114,43.0637,cable-stayed,3100,1104,,131.89813,43.05703,131.92473,43.07036,Eastern Bosphorus,41,Q209710
+Palace Bridge,30.3085,59.9411,movable,261,59,,,,,,Neva,26,Q148970
+Krymsky Bridge,37.5989,55.7339,suspension,668,168,,,,,,Moskva River,22,Q2361244
+Anichkov Bridge,30.3434,59.9332,arch,55,,,30.34288,59.93325,30.34389,59.93324,Fontanka,22,Q550953
+Bolshoy Obukhovsky Bridge,30.4983,59.8547,cable-stayed,2824,382,,30.48777,59.85361,30.50882,59.8558,Neva,21,Q1494544
+Zhivopisny Bridge,37.4425,55.7759,cable-stayed,1460,,,37.43266,55.77261,37.45243,55.77913,Moskva River,21,Q834287
+Korea–Russia Friendship Bridge,130.6401,42.4146,truss,623,,,130.63713,42.41321,130.64312,42.41608,Tumen River,20,Q30901234
+Saratov Bridge,46.0703,51.5173,arch,2804,,,46.06258,51.52898,46.078,51.50568,Volga,18,Q775528
+Volga Hydroelectric Station,44.6725,48.8263,bridge,718,,,44.66797,48.82752,44.67706,48.82512,Volga,18,Q1743883
+Trinity Bridge,30.3274,59.9488,movable,582,,,,,,,Neva,18,Q2060757
+Blagoveshchensky Bridge,30.2896,59.9348,movable,331,,,30.28845,59.93616,30.29076,59.9334,Neva,18,Q649396
+Bagration Bridge,37.5451,55.7473,beam,214,,,37.54399,55.7481,37.54611,55.74653,Moskva River,18,Q800135
+Egyptian Bridge,30.2973,59.9169,suspension,46,,,30.29719,59.9166,30.29732,59.91723,Fontanka,17,Q253210
+Blue Bridge,30.3089,59.9317,bridge,29,,,,,,,Moyka River,17,Q2618925
+Liteyny Bridge,30.3495,59.9519,movable,396,,,,,,,Neva,16,Q1865088
+Bank Bridge,30.3249,59.9322,suspension,25,,,,,,,Griboyedov Canal,16,Q1193149
+Bolshoy Moskvoretsky Bridge,37.6245,55.7491,arch,554,,,37.62429,55.74819,37.62475,55.74997,Moskva River,15,Q4092754
+Bolsheokhtinsky Bridge,30.4012,59.9427,movable,335,,,30.39817,59.9427,30.40424,59.94261,Neva,15,Q891580
+Khabarovsk Bridge,135.001,48.5363,truss,2590,,,,,,,Amur River,14,Q996167
+Zolotoy Bridge,131.8966,43.1093,cable-stayed,2100,737,,131.8952,43.10196,131.89802,43.11657,Zolotoy Rog,14,Q209832
+Red Bridge,30.3153,59.933,bridge,34,,,,,,,Moyka River,14,Q2994703
+Bolshoy Kamenny Bridge,37.6122,55.7467,arch,487,,,,,,,Moskva River,13,Q916741
+Green Bridge,30.3197,59.9361,bridge,40,,,,,,,Moyka River,13,Q186970
+Bridge of Four Lions,30.3014,59.9269,suspension,28,,,,,,,Griboyedov Canal,13,Q1432472
+Pevchesky Bridge,30.3194,59.94,bridge,21,,,,,,,Moyka River,13,Q1093454
+Yugra Bridge,73.1597,61.2261,cable-stayed,2110,,,,,,,Ob,12,Q598755
+Italian Bridge,30.3272,59.9372,bridge,1966,,,,,,,Griboyedov Canal,12,Q684619
+Voroshilovsky Bridge,39.7222,47.2142,bridge,620,,,,,,,Don,12,Q4126008
+Potseluev Bridge,30.295,59.9282,bridge,42,,,30.295,59.9283,30.29503,59.92807,Moyka River,12,Q1847759
+Kokushkin Bridge,30.3136,59.9258,bridge,19,,,,,,,Griboyedov Canal,12,Q2390563
+Lena Bridge,129.6889,61.8011,bridge,,,,,,,,Lena River,12,Q75982056
+Ufa Rail Bridge,55.908,54.7182,bridge,,,,,,,,Belaya,12,Q4479106
+Bugrinsky Bridge,82.9696,54.9777,arch,2098,380,,82.95594,54.9724,82.98322,54.98294,Ob,11,Q4333960
+Temernitsky Bridge,39.7026,47.2102,bridge,2255,,,39.70127,47.21208,39.70399,47.20837,Don,9,Q4454425
+Novosibirsk metro bridge,82.9315,55.0041,bridge,2145,,,,,,,Ob,7,Q4325475
+Luzhniki Metro Bridge,37.5615,55.712,arch,2030,,,37.5564,55.70844,37.56662,55.71555,Moskva River,7,Q994397
+Kirov vehicle bridge,50.3072,53.1797,bridge,10880,,,,,,,Samara,6,Q18398924
+President Bridge,48.4317,54.3609,truss,5825,,,48.38686,54.36232,48.47656,54.35941,Volga,6,Q3396854
+New Saratov Bridge,46.2229,51.5865,bridge,2351,,,46.19849,51.60013,46.24731,51.5728,Volga,6,Q3345075
+Amur Bay Bridge,131.9676,43.242,bridge,4364,,,131.96481,43.22274,131.97031,43.26118,Amur Bay,5,Q4304563
+Yuribey Bridge,70.3097,68.9233,truss,3893,,,,,,,Yuribey,4,Q1713944
+Bridge across the Volga near Tolyatti,49.0307,53.5042,bridge,3750,,,,,,,Volga,3,Q97577530
+Emperor Bridge,48.4423,54.316,bridge,2111,,,48.427,54.31275,48.45751,54.31925,Volga,3,Q4200353
+Komsomolsk-on-Amur road-rail bridge,137.0256,50.4738,bridge,1435,320,,,,,,Amur River,3,Q4304560
+Arkhangelsky Bridge,37.9717,59.1081,bridge,3500,,,,,,,Sheksna,2,Q110259624
+Мост через Волгу (М12),49.0052,55.5749,bridge,3362,,,,,,,Volga,2,Q113530053
+Belozersky overpass (Vologda),39.8656,59.2342,bridge,2300,,,39.86421,59.23442,39.86697,59.23397,,2,Q4082455
+Kommunalny bridge,92.8744,56.0033,bridge,2300,,,,,,,Yenisei,2,Q4229832
+Category:Yugra Railway Bridge,73.1597,61.2261,bridge,2010,,,,,,,Ob,2,Q114289163
+Вятскополянский мост,51.2223,56.2437,bridge,5053,,,,,,,Vyatka,1,Q16635144
+Road bridge across the Kanda Bay,32.1366,67.1067,beam,2200,,,,,,,White Sea,0,Q121300154
+
+[SA] Saudi Arabia
+Jamaraat Bridge,39.8728,21.421,bridge,523,,,39.87061,21.42218,39.87499,21.41985,,19,Q1261987
+
+[RS] Serbia
+Ada Bridge,20.4258,44.7973,cable-stayed,996,,,20.42519,44.80138,20.42641,44.79312,Sava,24,Q1272855
+Branko's Bridge,20.4471,44.8148,beam,450,,,20.44299,44.81448,20.45128,44.81514,Sava,18,Q898731
+Gazela Bridge,20.4401,44.803,arch,332,,,20.43688,44.80471,20.4434,44.8013,Sava,18,Q1289617
+Pančevo Bridge,20.4921,44.8293,truss,1075,,,20.49141,44.82445,20.4928,44.83421,Danube,17,Q1286851
+Liberty Bridge,19.8491,45.2348,cable-stayed,1382,,,19.84384,45.23935,19.8544,45.23031,Danube,16,Q637897
+New Railroad Bridge,20.4371,44.7993,cable-stayed,1928,,,20.43333,44.80171,20.44079,44.79682,Sava,14,Q1289610
+Pupin Bridge,20.3833,44.8672,bridge,1507,,,20.37852,44.86142,20.38816,44.87296,Danube,14,Q3397334
+Varadin Bridge,19.8573,45.2546,beam,304,,,19.85505,45.25437,19.85956,45.25491,Danube,12,Q1147288
+Beška Bridge (southbound),20.0797,45.1697,beam,2205,,,,,,,Danube,1,Q108487363
+
+[SG] Singapore
+The Helix Bridge,103.861,1.2876,bridge,280,,,,,,,Singapore River,25,Q2681107
+Johor–Singapore Causeway,103.7678,1.4499,beam,1038,,,103.76748,1.44413,103.76815,1.45561,Straits of Johor,23,Q892615
+Malaysia–Singapore Second Link,103.6331,1.3509,bridge,1920,150,,,,,,Straits of Johor,15,Q1083571
+
+[SK] Slovakia
+Bridge of the Slovak National Uprising,17.1046,48.1383,cable-stayed,432,,,17.1045,48.14145,17.10462,48.13524,Danube,36,Q837291
+Apollo Bridge,17.1289,48.1369,arch,854,231,,17.12869,48.13325,17.12909,48.14064,Danube,19,Q618937
+Lanfranconi Bridge,17.0753,48.1427,bridge,766,,,17.0743,48.13757,17.07635,48.14774,Danube,18,Q1067603
+Starý most,17.1172,48.138,beam,458,,,17.11689,48.13588,17.11749,48.14006,Danube,15,Q435423
+Prístavný most,17.1417,48.136,bridge,599,,,,,,,Danube,12,Q543863
+Lužný most,17.1516,48.083,bridge,3000,170,,17.13326,48.07815,17.1699,48.0879,Danube,5,Q106991493
+Estakáda Hričovský kanál,18.4656,49.1479,beam,2081,,,18.463,49.13916,18.46813,49.1567,,3,Q21809785
+viadukt Kriváň–Mýtná,19.5004,48.503,viaduct,4360,,,,,,,Krivánsky potok,2,Q137545836
+
+[SI] Slovenia
+Dragon Bridge,14.5104,46.0519,arch,45,,,14.51023,46.0521,14.51058,46.05179,Ljubljanica,25,Q660029
+Triple Bridge,14.5062,46.0511,arch,,,,,,,,,25,Q676315
+Solkan Bridge,13.649,45.9779,arch,222,,,13.64608,45.9762,13.65188,45.97955,Soča,17,Q12363
+Črni Kal Viaduct,13.8674,45.5562,viaduct,1065,,,13.86327,45.55265,13.87155,45.55983,Osapska reka,15,Q1085897
+Trnovo Bridge,14.5022,46.0434,arch,30,,,14.50206,46.04327,14.50229,46.04349,,14,Q7844773
+Butchers' Bridge,14.5088,46.0517,bridge,33,,,14.50863,46.05184,14.50895,46.05161,Ljubljanica,12,Q5002466
+
+[ZA] South Africa
+Nelson Mandela Bridge,28.0341,-26.1967,bridge,289,,,28.0337,-26.19548,28.03459,-26.19795,,15,Q10991765
+Bloukrans Bridge,23.6452,-33.9669,arch,451,272,,23.64272,-33.96685,23.64773,-33.9669,Bloukrans River,12,Q885469
+
+[KR] South Korea
+Banpo Bridge,126.9961,37.5165,beam,1684,,,126.99323,37.52369,126.99893,37.50925,Han River,20,Q255506
+Incheon Bridge,126.5826,37.4364,cable-stayed,12500,800,,126.5138,37.46861,126.65138,37.4042,Yellow Sea,19,Q483949
+Yi Sun-sin Bridge,127.7051,34.9088,suspension,2260,1545,,127.70504,34.92588,127.70511,34.89179,Yeosu,18,Q498235
+Gwangan Bridge,129.1284,35.1457,suspension,7420,500,,129.12527,35.14216,129.13149,35.14921,Sea of Japan,13,Q485443
+Mapo Bridge,126.9361,37.5336,bridge,1389,,,126.92983,37.52968,126.94243,37.5376,Han River,13,Q624409
+Yeongjong Bridge,126.5838,37.5446,suspension,4400,,,126.5611,37.53641,126.60645,37.55283,,12,Q496701
+Busan-Geoje Fixed Link,128.7427,35.0157,bridge,1870,475,,128.71967,35.01745,128.76571,35.01387,,12,Q490741
+Busan Harbor Bridge,129.0649,35.1057,cable-stayed,3100,450,,129.06086,35.1019,129.069,35.10954,Port of Busan,11,Q2187707
+Ulsan Bridge,129.3914,35.5117,suspension,,1150,,,,,,Taehwa River estuary,7,Q18648402
+Cheonsa Bridge,126.1943,34.8605,suspension,7260,650,,126.15484,34.86085,126.23379,34.86008,Yellow Sea,4,Q16097649
+Machang Grand Bridge,128.595,35.1634,bridge,1700,410,,,,,,Masan Bay,4,Q12594718
+Mokpo Bridge,126.3602,34.7882,bridge,2860,500,,126.35696,34.77567,126.36337,34.80082,Yeongsan River,3,Q12269719
+Gyodong Bridge,126.3415,37.7892,cable-stayed,2110,,,,,,,Ganghwa Island,3,Q16093323
+Geogeum Bridge,127.1267,34.4984,cable-stayed,2028,,,127.12402,34.48961,127.12943,34.5071,Sorokdo,3,Q16093346
+Hwatae Bridge,127.7357,34.5996,cable-stayed,1345,500,,127.73369,34.59365,127.73771,34.60548,,3,Q22975390
+Eulsukdo Bridge,128.9383,35.0893,bridge,5205,,,128.92145,35.09284,128.95523,35.08568,Nakdong river estuary,2,Q16060844
+Sindo Peace Bridge,126.4716,37.5062,bridge,3260,,,126.46785,37.51278,126.47533,37.49965,Yellow Sea,1,Q85982775
+Hwatae Bridge,127.7352,34.5979,cable-stayed,1345,500,,,,,,,0,Q67896735
+
+[ES] Spain
+Aqueduct of Segovia,-4.1148,40.9466,aqueduct,17000,,,-4.1191,40.94873,-4.11041,40.94443,,58,Q244947
+Vizcaya Bridge,-3.0171,43.3232,suspension,166,160,,-3.01791,43.32272,-3.01637,43.32371,Nervión,47,Q331996
+Alcántara Bridge,-6.8924,39.7224,arch,194,,,-6.89325,39.72301,-6.89162,39.72174,Tagus,35,Q996197
+Puente romano,-4.7779,37.8766,arch,247,,,-4.77903,37.87755,-4.77673,37.87568,Guadalquivir,26,Q97625652
+El Alamillo bridge,-5.9906,37.4133,cable-stayed,200,200,,-5.99219,37.41339,-5.98908,37.41327,Guadalquivir,23,Q1353494
+Puente Nuevo,-5.1659,36.7407,arch,66,,,-5.16605,36.74095,-5.16571,36.74049,Guadalevín,22,Q2004707
+Merida Roman Bridge,-6.3514,38.9128,arch,790,,,-6.35496,38.91064,-6.34789,38.91505,Guadiana,20,Q588535
+Acueducto de los Milagros,-6.3482,38.9234,aqueduct,827,,,-6.34858,38.92209,-6.34775,38.92479,,17,Q3774528
+Rande Bridge,-8.6616,42.2855,cable-stayed,1558,,,-8.66345,42.27878,-8.65971,42.29231,Ría de Vigo,15,Q2117406
+Pont del Diable,1.9375,41.475,arch,126,,,1.9368,41.47491,1.9383,41.475,Llobregat,15,Q250523
+Zubizuri,-2.9282,43.2663,bridge,10,,,-2.9289,43.26604,-2.92748,43.26661,Estuary of Bilbao,15,Q227583
+"Puente de Alcántara, Toledo",-4.0175,39.8603,arch,83,,,,,,,Tagus,14,Q581532
+Les Ferreres Aqueduct,1.2439,41.1459,aqueduct,217,,,1.24334,41.14693,1.24445,41.14492,,13,Q623448
+Assut de l'Or Bridge,-0.3497,39.4548,cable-stayed,180,155,,-0.35134,39.45388,-0.34808,39.45573,Turia Garden,13,Q2458493
+Bridge of Segovia,-3.7229,40.414,arch,157,,,-3.72375,40.41416,-3.72196,40.41381,Manzanares,13,Q2838423
+La Constitución de 1812 Bridge,-6.257,36.5235,cable-stayed,3092,540,,-6.27409,36.52151,-6.23995,36.52557,Bay of Cádiz,12,Q6464357
+Ponte Vella,-7.8687,42.3452,bridge,370,,,-7.86872,42.34373,-7.86861,42.34664,Minho River,12,Q3392505
+Alconétar Bridge,-6.4375,39.7543,arch,290,,,-6.43771,39.75447,-6.43727,39.75412,Tagus,12,Q967119
+Guadiana International Bridge,-7.4202,37.2376,cable-stayed,666,324,,-7.4241,37.23756,-7.41626,37.2377,Guadiana,10,Q1548495
+Puente del Centenario,-5.9949,37.3505,bridge,2016,,,-6.0027,37.3572,-5.98714,37.34379,Canal de Alfonso XIII,7,Q3397432
+"Paseo Marítimo, Pontevedra",-8.6546,42.4248,bridge,7000,,,,,,,,6,Q107634317
+Tagus River Viaduct,-6.4447,39.7139,viaduct,1488,324,,-6.44655,39.71078,-6.44293,39.71699,Tagus,4,Q21065638
+Ponte das Pías,-8.1847,43.484,bridge,2000,,,-8.18631,43.48502,-8.183,43.48293,Ferrol Ria,2,Q12397871
+Almonte River Railway Viaduct,-6.4612,39.6863,arch,996,384,,,,,,Almonte,2,Q48479074
+high-speed railway viaduct over Jarama River,-3.508,40.401,viaduct,2100,,,,,,,Jarama,1,Q113956671
+viaduct of El Portal,-6.1267,36.6317,viaduct,3222,,,,,,,Guadalete,0,Q113135671
+viaducto de Archidona,-4.3967,37.127,viaduct,3150,,,,,,,,0,Q109286818
+Guadalhorce Viaduct,-4.5116,37.0662,viaduct,2526,,,,,,,Motorway A-92 (Spain),0,Q109613344
+viaduct over the Jalón river,-1.7639,41.3145,viaduct,2238,,,,,,,Northeast Motorway,0,Q109268451
+
+[SE] Sweden
+Øresund Bridge,12.8307,55.5787,cable-stayed,7845,490,,12.76894,55.59198,12.8925,55.56541,Øresund,72,Q297871
+Öland Bridge,16.4221,56.6746,beam,6072,130,,16.37506,56.68275,16.46917,56.66647,Kalmar Strait,34,Q296799
+Gamla bron,20.2491,63.8249,bridge,301,,,20.2482,63.82354,20.24996,63.82621,Ume älv,30,Q3603782
+Kyrkbron,20.2666,63.8211,bridge,391,47,,20.26477,63.81948,20.26835,63.82275,Ume älv,23,Q3603778
+Höga Kusten Bridge,17.9383,62.7979,suspension,1867,1210,,17.92706,62.79105,17.9495,62.80469,Ångermanälven,16,Q593265
+Katarina Elevator,18.0728,59.32,bridge,,,,,,,,,16,Q615365
+Uddevalla Bridge,11.8446,58.3252,cable-stayed,1712,414,,11.83426,58.33065,11.85487,58.31972,Byfjorden,15,Q1785659
+Sandö Bridge,17.8791,62.8831,arch,811,264,,17.87176,62.88184,17.88635,62.88431,Ångermanälven,15,Q1104903
+Strömsund Bridge,15.5485,63.8502,cable-stayed,332,182,,15.54417,63.84955,15.55282,63.85079,Ströms vattudal,15,Q1574275
+Tjörn Bridge,11.7808,58.0594,cable-stayed,664,386,,11.77532,58.05974,11.78623,58.05899,,14,Q733320
+Älvsborg Bridge,11.9019,57.6907,suspension,933,417,,11.89906,57.69464,11.90466,57.6868,Göta älv,13,Q254996
+Västerbron,18.0284,59.323,arch,600,,,18.02465,59.32679,18.03212,59.3192,Rålambshovsparken,13,Q580518
+Djurgårdsbron,18.0939,59.3311,arch,66,,,18.09354,59.33138,18.09417,59.33088,Djurgårdsbrunnsviken,12,Q1232277
+Igelsta Bridge,17.6615,59.1656,bridge,2140,,,17.64471,59.16239,17.67834,59.16885,Södertälje Canal,10,Q3505055
+Sundsvall Bridge,17.343,62.389,bridge,2109,,,17.33741,62.39485,17.34849,62.38325,,8,Q10477352
+Oresund Connection,12.8233,55.5769,bridge,15900,,,,,,,Drogden,5,Q20191120
+
+[CH] Switzerland
+Chapel Bridge,8.3074,47.0516,covered,205,,,8.30662,47.05092,8.3082,47.05235,Reuss,33,Q25225
+Landwasser Viaduct,9.676,46.6808,arch,136,,,9.67529,46.681,9.67664,46.68056,Landwasser,27,Q113645
+Brusio spiral viaduct,10.1279,46.2539,viaduct,110,,,10.12728,46.25408,10.1286,46.25376,Bernina railway line,22,Q850305
+Wiesen Viaduct,9.7133,46.6945,arch,204,55,,9.71202,46.69404,9.71448,46.69498,Landwasser,18,Q355556
+Charles Kuonen Suspension Bridge,7.802,46.1011,suspension,494,,,7.79979,46.09952,7.80422,46.10275,,17,Q34048755
+Langwieser Viaduct,9.7053,46.8177,arch,284,,,9.70369,46.81707,9.70696,46.81827,Plessur,14,Q657639
+Salginatobel Bridge,9.718,46.9818,arch,132,,,9.71714,46.98196,9.71881,46.98164,,14,Q580046
+Viaduc de Chillon,6.9304,46.4135,beam,2150,,,,,,,,5,Q688086
+Yverdon Viaduct,6.6255,46.7741,beam,3155,,,,,,,Canal Oriental,4,Q2521711
+Lehnenviadukt Beckenried,8.496,46.9611,viaduct,3150,,,,,,,,4,Q1813234
+
+[TW] Taiwan
+Changhua-Kaohsiung Viaduct,120.5593,23.8645,viaduct,157315,30,,,,,,,7,Q30160840
+Kinmen Bridge,118.2818,24.4481,bridge,5400,,,118.25788,24.44408,118.30578,24.45221,,5,Q15915200
+Jinlun Bridge,120.3036,23.5621,bridge,3250,,,,,,,Jinlun River,4,Q42310047
+Kecheng Bridges,121.3119,23.3217,bridge,2492,,,121.31184,23.32153,121.312,23.32183,Lele River,2,Q96179699
+New Fonggang Bypass,120.6902,22.2057,viaduct,2957,,,,,,,,1,Q128627100
+
+[TJ] Tajikistan
+Tajik–Afghan Friendship Bridge,70.8271,38.4532,suspension,135,,,70.8268,38.45269,70.82742,38.45368,Panj River,13,Q7676856
+
+[TH] Thailand
+Burapha Withi Expressway,100.665,13.6594,beam,54000,,,,,,,,27,Q806452
+Rama VIII Bridge,100.4967,13.7692,cable-stayed,475,,,100.49519,13.77014,100.4983,13.76822,Chao Phraya River,20,Q1092231
+Rama IX Bridge,100.5177,13.6825,cable-stayed,781,450,,100.51556,13.67962,100.5198,13.68538,Chao Phraya River,18,Q1813523
+Bhumibol Bridge,100.5414,13.6667,bridge,3736,,,100.54117,13.64994,100.54169,13.6835,Chao Phraya River,16,Q855090
+Krungthep Bridge,100.492,13.7009,movable,626,64,,100.49022,13.702,100.49372,13.69981,Chao Phraya River,15,Q949446
+Kanchanaphisek Bridge,100.5383,13.6333,cable-stayed,951,500,,100.53431,13.6317,100.54236,13.63496,Chao Phraya River,12,Q1723648
+Memorial Bridge,100.4974,13.7391,truss,678,78,,100.49703,13.73771,100.49778,13.74044,Chao Phraya River,12,Q1519969
+Rama III Bridge,100.4923,13.7012,cantilever,2170,226,,100.49042,13.70234,100.49419,13.70011,Chao Phraya River,11,Q1813488
+Thotsamarachan Bridge,100.5181,13.6822,cable-stayed,780,450,,100.51602,13.67927,100.52009,13.68515,Chao Phraya River,3,Q116838716
+
+[TR] Turkey
+Bosphorus Bridge,29.0344,41.0455,suspension,1560,1074,,29.02881,41.05108,29.03995,41.0399,Bosporus Strait,58,Q4484
+Yavuz Sultan Selim Bridge,29.1117,41.2031,suspension,2164,1408,,29.10145,41.20744,29.12203,41.1987,Bosporus Strait,48,Q7784788
+1915 Çanakkale Bridge,26.6382,40.3389,suspension,4608,2023,,26.61543,40.35025,26.66089,40.32765,Dardanelles,47,Q8077503
+Fatih Sultan Mehmet Bridge,29.0612,41.0913,suspension,1510,1090,,29.05426,41.09106,29.06808,41.09149,Bosporus Strait,43,Q369967
+Galata Bridge,28.9733,41.02,movable,490,80,,28.97177,41.01826,28.97473,41.02177,Golden Horn,39,Q81523
+Osmangazi Bridge,29.516,40.756,suspension,2682,1550,,29.51349,40.74187,29.51851,40.77013,Gulf of İzmit,25,Q25338950
+Atatürk Bridge,28.9647,41.024,bridge,477,,,28.96161,41.02258,28.96775,41.02536,Golden Horn,24,Q4812886
+Sangarius Bridge,30.3727,40.7373,arch,429,,,30.37076,40.73679,30.37461,40.73787,Sakarya River,19,Q144629
+Golden Horn Metro Bridge,28.9665,41.0225,cable-stayed,919,,,,,,,Golden Horn,17,Q6076527
+Kanuni Sultan Suleiman bridge,28.5707,41.0218,arch,636,,,28.56681,41.02127,28.57462,41.02241,Lake Büyükçekmece,15,Q1394625
+Malabadi Bridge,41.2035,38.1536,arch,150,,,41.20299,38.15308,41.20411,38.15411,Batman Brook,15,Q3397053
+Severan Bridge,38.6085,37.9329,arch,120,,,38.60838,37.93348,38.60862,37.93233,Cendere Çayı,15,Q1058264
+Bridge near Limyra,30.2075,36.3488,arch,360,,,,,,,Alakır Çayı,14,Q996090
+Uzunköprü Bridge,26.6773,41.276,arch,1392,,,26.67445,41.27923,26.68007,41.27283,Ergene,12,Q6053470
+Haliç Bridge,28.942,41.0436,bridge,995,,,28.93913,41.03976,28.94494,41.04754,Golden Horn,12,Q5642498
+Sazlıdere Bridge,28.7205,41.1046,cable-stayed,860,440,,28.71228,41.10325,28.72873,41.10599,Bathynias,0,Q131748430
+
+[UA] Ukraine
+Crimean Bridge,36.5061,45.3086,arch,19000,227,,,,,,Strait of Kerch,69,Q2652980
+Paton Bridge,30.582,50.4273,bridge,1543,,,30.57206,50.42447,30.59201,50.43009,Dnieper,28,Q2642363
+Kyiv Metro Bridge,30.5657,50.443,arch,684,,,30.55986,50.44153,30.57156,50.4444,Dnieper,24,Q2475012
+Antonivka Road Bridge,32.7203,46.67,bridge,1366,,,,,,,Dnieper,22,Q4067525
+Amur Bridge,35.0276,48.4867,bridge,1261,,,35.02233,48.48085,35.03279,48.49259,Dnieper,18,Q28669169
+Pivnichnyi Bridge,30.5359,50.4907,bridge,791,,,30.53097,50.48903,30.54087,50.49231,Dnieper,15,Q2467654
+Merefa-Kherson bridge,35.0826,48.4663,arch,1610,,,35.07601,48.46041,35.08925,48.4721,Dnieper,14,Q4290838
+Pivdennyi Bridge,30.5869,50.3951,bridge,1256,,,30.57584,50.39544,30.59804,50.39468,Dnieper,13,Q2453110
+Bridge over Saint Volodymyr Descent,30.5284,50.4551,bridge,216,,,30.52703,50.45538,30.52977,50.4549,Saint Volodymyr Descent,12,Q64067623
+Podilskyi Bridge,30.5347,50.4729,arch,4430,,,30.53206,50.47347,30.53739,50.47227,Desenka,10,Q3394830
+
+[GB] United Kingdom
+Tower Bridge,-0.0753,51.5055,suspension,244,82,,-0.07614,51.50418,-0.07444,51.50687,River Thames,86,Q83125
+London Bridge,-0.0877,51.508,arch,283,104,,-0.08789,51.50675,-0.08743,51.50928,River Thames,78,Q130206
+Forth Bridge,-3.3876,55.9984,cantilever,2529,,,,,,,Firth of Forth,55,Q275
+Westminster Bridge,-0.1218,51.5009,arch,250,,,-0.12358,51.50091,-0.12,51.5008,River Thames,49,Q456960
+Millennium Bridge,-0.0985,51.5098,suspension,325,144,,-0.09859,51.50847,-0.0984,51.51106,River Thames,48,Q44057
+Pontcysyllte Aqueduct,-3.0879,52.9702,aqueduct,307,,,-3.08823,52.96874,-3.0875,52.97161,River Dee,42,Q158822
+Waterloo Bridge,-0.1169,51.5085,beam,381,71,,-0.11853,51.51021,-0.11529,51.50685,River Thames,41,Q501003
+Menai Suspension Bridge,-4.1633,53.2202,suspension,417,176,,-4.16459,53.22168,-4.16198,53.21881,Menai Strait,38,Q581526
+Humber Bridge,-0.4503,53.7068,suspension,2220,1410,,-0.45114,53.71677,-0.44943,53.69691,Humber,35,Q1141014
+Southwark Bridge,-0.0941,51.5089,arch,243,73,,-0.09481,51.50784,-0.09337,51.50986,River Thames,33,Q1324578
+The Iron Bridge,-2.4855,52.6273,arch,60,31,,-2.48559,52.62699,-2.48538,52.62755,River Severn,33,Q99200
+Lambeth Bridge,-0.123,51.4945,arch,252,,,-0.1247,51.49479,-0.12133,51.4943,River Thames,32,Q1130666
+Blackfriars Bridge,-0.1044,51.5098,arch,281,,,-0.10467,51.50849,-0.10409,51.51113,River Thames,30,Q880843
+Vauxhall Bridge,-0.127,51.4877,arch,270,,,-0.12873,51.48836,-0.12534,51.48698,River Thames,30,Q1142134
+Albert Bridge,-0.1667,51.4823,suspension,217,56,,-0.16735,51.48333,-0.16611,51.48131,River Thames,30,Q1972207
+Britannia Bridge,-4.1857,53.216,arch,460,,,-4.18808,53.21758,-4.18323,53.21434,Menai Strait,29,Q918066
+Severn Bridge,-2.6388,51.6092,suspension,1600,988,,-2.6499,51.61344,-2.62767,51.60505,River Wye,28,Q1850537
+Forth Road Bridge,-3.4042,56.0006,suspension,2512,1006,,-3.4049,55.98915,-3.40345,56.012,Firth of Forth,27,Q933000
+Clifton Suspension Bridge,-2.6278,51.455,suspension,412,214,,-2.62912,51.45445,-2.62649,51.45548,River Avon,27,Q162170
+Hungerford Bridge and Golden Jubilee Bridges,-0.1201,51.5061,cable-stayed,350,,,-0.12245,51.5067,-0.11775,51.50556,River Thames,27,Q1436185
+Chelsea Bridge,-0.1498,51.4845,suspension,213,,,-0.1498,51.4855,-0.14974,51.4834,River Thames,27,Q1069141
+Hammersmith Bridge,-0.2302,51.4884,suspension,210,,,-0.23113,51.48743,-0.22926,51.48937,River Thames,25,Q1573860
+Pulteney Bridge,-2.3579,51.383,bridge,45,,,-2.35809,51.38287,-2.35775,51.38321,River Avon,25,Q2450190
+Gateshead Millennium Bridge,-1.5998,54.9697,bridge,126,105,,-1.60006,54.97021,-1.59956,54.9691,River Tyne,24,Q1930127
+Tay Rail Bridge,-2.9823,56.4391,truss,3264,,,-2.98307,56.45314,-2.98153,56.42509,Firth of Tay,22,Q6480690
+Glenfinnan Viaduct,-5.4312,56.8756,arch,380,,,-5.434,56.87587,-5.42838,56.8754,River Finnan,21,Q1155735
+Battersea Bridge,-0.1725,51.4811,arch,221,50,,-0.17339,51.482,-0.17156,51.48016,River Thames,21,Q810945
+Monnow Bridge,-2.72,51.809,arch,35,,,-2.72021,51.80887,-2.71982,51.80913,River Monnow,21,Q250115
+Blackfriars Railway Bridge,-0.1032,51.5099,arch,284,,,-0.10354,51.50856,-0.10285,51.51124,River Thames,20,Q880838
+Grosvenor Bridge,-0.1473,51.4845,arch,284,53,,-0.1477,51.48564,-0.14699,51.48337,River Thames,20,Q693731
+Wandsworth Bridge,-0.1878,51.465,cantilever,200,,,-0.1889,51.46598,-0.18679,51.46406,River Thames,18,Q1502874
+The Rolling Bridge,-0.1747,51.5184,truss,12,,,,,,,Grand Union Canal,18,Q2001686
+Prince of Wales Bridge,-2.6993,51.5758,cable-stayed,5128,456,,-2.73456,51.58228,-2.66407,51.56928,Severn Estuary,17,Q1287969
+Kew Bridge,-0.2874,51.4868,arch,360,,,-0.28759,51.48819,-0.28728,51.48543,River Thames,17,Q371906
+South Stack,-4.6988,53.3068,suspension,260,,,,,,,,17,Q2346069
+Carrick-a-Rede Rope Bridge,-6.3325,55.2396,suspension,176,,,,,,,Atlantic Ocean,17,Q473467
+Tyne Bridge,-1.6061,54.968,arch,389,,,-1.60685,54.96856,-1.60529,54.96735,River Tyne,16,Q2465864
+Cannon Street Railway Bridge,-0.0917,51.5082,beam,243,,,-0.09263,51.50731,-0.09085,51.50919,River Thames,16,Q278314
+Putney Bridge,-0.2132,51.4667,arch,213,,,-0.21428,51.46565,-0.2122,51.46781,River Thames,16,Q475971
+Queensferry Crossing,-3.4139,56.0027,cable-stayed,2638,650,,-3.42111,55.99141,-3.40666,56.01405,Firth of Forth,15,Q8564816
+Conwy Suspension Bridge,-3.8238,53.2804,suspension,100,,,-3.82448,53.28025,-3.82313,53.28064,River Conwy,15,Q2091681
+Richmond Bridge,-0.3071,51.4574,bridge,142,,,-0.30778,51.45689,-0.30639,51.45783,River Thames,14,Q487356
+Barton Swing Aqueduct,-2.3522,53.4748,aqueduct,101,,,-2.35263,53.47509,-2.35186,53.47441,Manchester Ship Canal,14,Q809555
+Mathematical Bridge,0.115,52.2022,truss,12,,,,,,,River Cam,14,Q2980588
+Queen Elizabeth II Bridge,0.2564,51.4657,cable-stayed,2872,,,0.24594,51.4547,0.26687,51.47679,River Thames,13,Q179481
+Skye Bridge,-5.7428,57.2764,bridge,500,250,,-5.74468,57.27399,-5.74088,57.27879,Loch Alsh,13,Q385854
+Royal Albert Bridge,-4.204,50.4072,truss,414,,,-4.20858,50.40747,-4.19948,50.40694,River Tamar,13,Q1570586
+Chiswick Bridge,-0.2698,51.4732,arch,185,46,,-0.27082,51.47239,-0.26877,51.47395,River Thames,13,Q1074863
+Overtoun Bridge,-4.5253,55.9527,bridge,50,,,-4.52566,55.9528,-4.52498,55.95256,Overtoun Burn,13,Q17848538
+Tay Road Bridge,-2.9475,56.4527,bridge,2250,,,,,,,Firth of Tay,10,Q3441301
+Mersey Gateway Bridge,-2.7136,53.3514,cable-stayed,2200,,,-2.72496,53.35761,-2.70223,53.34522,Manchester Ship Canal,7,Q6820551
+Tamar Bridge,-4.2035,50.4082,suspension,623,335,,-4.20787,50.40873,-4.19923,50.40773,River Tamar,7,Q7680729
+Silver Jubilee Bridge,-2.7382,53.3458,arch,482,330,,-2.73942,53.34356,-2.73703,53.34814,River Mersey,7,Q7516091
+Almond Valley Viaduct,-3.4224,55.9345,arch,2400,,,,,,,River Almond,5,Q15782505
+Erskine Bridge,-4.4604,55.9204,cable-stayed,1322,305,,-4.46962,55.91721,-4.45118,55.92358,River Clyde,5,Q5395818
+Colne Valley Viaduct,-0.4901,51.5882,viaduct,3400,80,,-0.50752,51.5986,-0.47264,51.57783,Grand Union Canal,3,Q97860785
+Hitchin Flyover,-0.27,51.9671,bridge,2253,,,-0.2721,51.96404,-0.26796,51.97007,East Coast Main Line,3,Q16892340
+
+[US] United States
+Golden Gate Bridge,-122.4782,37.8197,suspension,2737,1280,,-122.48072,37.83233,-122.47566,37.80717,Golden Gate,111,Q44440
+Brooklyn Bridge,-73.9969,40.7062,suspension,1825,487,,-74.0041,40.71191,-73.98964,40.70045,East River,84,Q125006
+Verrazzano-Narrows Bridge,-74.0456,40.6064,suspension,4176,1298,,-74.05929,40.60191,-74.03183,40.61088,The Narrows,55,Q125673
+George Washington Bridge,-73.952,40.8517,suspension,1450,1067,,-73.96283,40.8538,-73.94126,40.84958,Hudson River,51,Q125821
+Manhattan Bridge,-73.9906,40.7069,suspension,2090,451,,-73.99606,40.71627,-73.9852,40.69763,East River,45,Q125050
+Lake Pontchartrain Causeway,-90.1228,30.1997,beam,38442,,,,,,,Lake Pontchartrain,37,Q1132510
+Williamsburg Bridge,-73.9734,40.7141,suspension,2227,490,,-73.9858,40.71773,-73.96106,40.71043,East River,35,Q125068
+Queensboro Bridge,-73.9522,40.7558,cantilever,1135,,,-73.96394,40.7607,-73.94047,40.75099,East River,32,Q125157
+Tacoma Narrows Bridge (2007),-122.5511,47.2681,suspension,1646,853,,-122.55818,47.27405,-122.54393,47.26224,Tacoma Narrows,29,Q226035
+Mackinac Bridge,-84.7287,45.8117,suspension,8038,1158,,-84.73245,45.78645,-84.72491,45.83693,Straits of Mackinac,28,Q12568
+Hell Gate Bridge,-73.922,40.7826,arch,310,310,,-73.92368,40.78355,-73.92031,40.78156,Hell Gate,21,Q1035131
+Sunshine Skyway Bridge,-82.6502,27.6164,cable-stayed,6700,366,,-82.67022,27.6405,-82.63013,27.59238,Tampa Bay,20,Q2302271
+Robert F. Kennedy Bridge,-73.9259,40.7874,suspension,3408,,,-73.93132,40.80213,-73.92048,40.77264,Harlem River,19,Q125450
+Vincent Thomas Bridge,-118.2728,33.7491,suspension,1847,547,,-118.28362,33.74883,-118.26188,33.74935,Port of Los Angeles,17,Q496944
+New River Gorge Bridge,-81.0829,38.0687,arch,924,518,,-81.08747,38.06652,-81.07841,38.07095,New River Subdivision,17,Q1982908
+Chesapeake Bay Bridge-Tunnel,-76.0861,37.0306,beam,28318,,,,,,,Chesapeake Bay,16,Q1070563
+Seven Mile Bridge,-81.1873,24.693,beam,10888,,,-81.22868,24.68229,-81.14596,24.70381,Moser Channel,16,Q2164354
+Chesapeake Bay Bridge,-76.3723,38.9959,suspension,7001,490,,-76.4041,39.00838,-76.34053,38.98345,Chesapeake Bay,16,Q1319988
+Benjamin Franklin Bridge,-75.1346,39.953,suspension,2273,533,,-75.14077,39.95379,-75.12847,39.95215,Delaware River,16,Q817485
+Bayonne Bridge,-74.1402,40.6426,arch,1762,511,,-74.14471,40.63233,-74.13564,40.6528,Kill Van Kull,16,Q812580
+Grand Canyon Skywalk,-113.8111,36.012,bridge,48,,,-113.8111,36.01224,-113.81107,36.01181,,16,Q1542550
+Bronx–Whitestone Bridge,-73.8306,40.8033,suspension,1149,701,,-73.8362,40.81181,-73.82499,40.7948,East River,15,Q125543
+San Diego–Coronado Bridge,-117.1536,32.6942,bridge,3407,,,-117.16424,32.68862,-117.14304,32.6998,San Diego Bay,14,Q2062395
+Royal Gorge Bridge,-105.3256,38.4613,suspension,366,,,-105.3271,38.46002,-105.32402,38.46249,Arkansas River,14,Q1846516
+London Bridge,-114.3475,34.4716,arch,280,,,-114.34866,34.4707,-114.34643,34.47256,Lake Havasu,14,Q1868889
+Roosevelt Island Bridge,-73.9455,40.7632,movable,877,127,,-73.94679,40.76396,-73.94412,40.76254,East River,13,Q282921
+Bear Mountain Bridge,-73.9838,41.3199,suspension,687,497,,-73.98795,41.32008,-73.97966,41.31978,Hudson River,13,Q813002
+Mike O'Callaghan–Pat Tillman Memorial Bridge,-114.7418,36.0127,arch,579,323,,-114.74473,36.01397,-114.73895,36.01151,Colorado River,13,Q1293993
+11 foot 8 Bridge,-78.9101,35.9991,bridge,28,,,-78.91027,35.99914,-78.90999,35.99901,,13,Q22905940
+Eads Bridge,-90.1806,38.6291,arch,1964,,,-90.18582,38.62965,-90.17536,38.6285,Mississippi River,12,Q1239907
+BP Pedestrian Bridge,-87.6205,41.8824,beam,160,,,-87.62126,41.88199,-87.61976,41.8829,Columbus Drive,12,Q2002163
+Sundial Bridge at Turtle Bay,-122.3775,40.5923,cable-stayed,66,,,-122.3776,40.59323,-122.3775,40.5913,Sacramento River,12,Q1153057
+San Mateo–Hayward Bridge,-122.2096,37.595,bridge,11265,229,,-122.26329,37.57301,-122.15581,37.61694,San Francisco Bay,11,Q128023
+Richmond–San Rafael Bridge,-122.4416,37.9375,cantilever,8851,326,,-122.47793,37.94264,-122.40536,37.93227,San Francisco Bay,11,Q1485003
+Hernando de Soto Bridge,-90.0684,35.1531,arch,5954,274,,-90.0782,35.15321,-90.05863,35.15296,Mississippi River,11,Q4532572
+Throgs Neck Bridge,-73.7908,40.8017,suspension,887,549,,,,,,East River,11,Q125575
+Atchafalaya Basin Bridge,-91.7592,30.3325,bridge,29290,,,,,,,Atchafalaya River,10,Q3120916
+Astoria–Megler Bridge,-123.8642,46.2139,truss,6545,752,,-123.87485,46.24088,-123.85352,46.18699,Columbia River,10,Q3043471
+Dumbarton Bridge,-122.1169,37.5069,bridge,2621,,,,,,,San Francisco Bay,10,Q2683895
+Woodrow Wilson Bridge,-77.0356,38.7932,movable,2053,,,-77.04626,38.79358,-77.02499,38.79283,Potomac River,10,Q664332
+Manchac Swamp Bridge,-90.4058,30.3029,bridge,36710,,,,,,,Manchac Swamps,9,Q1888744
+Horace Wilkinson Bridge,-91.1965,30.4395,cantilever,4313,376,,,,,,Mississippi River,9,Q3140476
+Commodore Barry Bridge,-75.3678,39.8251,cantilever,4240,502,,-75.38135,39.8381,-75.35422,39.81204,Delaware River,9,Q2740124
+Benicia–Martinez Bridge,-122.1226,38.0418,bridge,2700,161,,,,,,Carquinez Strait,9,Q817292
+Glen Canyon Dam Bridge,-111.4831,36.9356,arch,387,313,,-111.48525,36.93496,-111.48099,36.93626,Colorado River,9,Q1530700
+New Tappan Zee Bridge,-73.8911,41.07,bridge,4989,,,,,,,Hudson River,8,Q7684759
+Delaware Memorial Bridge,-75.5194,39.689,suspension,3291,,,-75.53678,39.69514,-75.50192,39.68276,Delaware River,8,Q3397465
+Arthur Ravenel Jr. Bridge,-79.9206,32.803,cable-stayed,3256,305,,-79.9379,32.80462,-79.90331,32.8014,Cooper River,8,Q4800088
+Pulaski Skyway,-74.0967,40.7359,cantilever,5600,,,-74.12937,40.73246,-74.064,40.73938,Hackensack River,7,Q452447
+Claiborne Pell Newport Bridge,-71.3417,41.5037,suspension,3428,490,,-71.36137,41.50794,-71.32195,41.49947,Narragansett Bay,7,Q1094720
+Talmadge Memorial Bridge,-81.1008,32.0848,bridge,3060,335,,-81.10648,32.07619,-81.09521,32.09339,Savannah River,7,Q3514553
+Betsy Ross Bridge,-75.0659,39.9848,truss,2586,222,,-75.06987,39.98662,-75.06194,39.98297,Delaware River,7,Q3396470
+James River Bridge,-76.484,36.9903,movable,7425,126,,-76.51195,36.96759,-76.45598,37.01307,James River,6,Q3161374
+Sidney Lanier Bridge,-81.4847,31.1164,cable-stayed,2371,,,,,,,Brunswick River,6,Q3483330
+Evergreen Point Floating Bridge,-122.2593,47.6408,pontoon,2350,,,,,,,Lake Washington,6,Q23885833
+Walt Whitman Bridge,-75.1341,39.906,suspension,3652,609,,-75.1526,39.90912,-75.1155,39.90291,Delaware River,5,Q3396791
+Outerbridge Crossing,-74.2532,40.5257,cantilever,2682,,,-74.26929,40.5261,-74.23719,40.52525,Arthur Kill,5,Q2041955
+Lewis and Clark Bridge,-122.9611,46.1055,cantilever,2526,366,,-122.96694,46.0991,-122.95535,46.1118,Columbia River,5,Q1822180
+Kingston–Rhinecliff Bridge,-73.9463,41.9776,truss,2375,,,,,,,Hudson River,5,Q6413680
+Rainbow Bridge,-93.8716,29.9805,cantilever,2363,,,-93.87366,29.96997,-93.86955,29.991,Neches River,5,Q2127916
+Jamestown Verrazzano Bridge,-71.4028,41.5282,bridge,2240,490,,-71.41598,41.53034,-71.38971,41.52614,Narragansett Bay,5,Q6146273
+Goethals Bridge,-74.1964,40.6359,cable-stayed,2225,,,-74.20675,40.6422,-74.18597,40.62965,Arthur Kill,5,Q1534090
+Caruthersville Bridge,-89.6113,36.1119,cantilever,2165,,,-89.61633,36.12081,-89.6063,36.10307,Mississippi River,5,Q5047500
+Lacey V. Murrow Memorial Bridge,-122.2705,47.5896,pontoon,2019,,,-122.28823,47.58983,-122.25284,47.5894,Lake Washington,5,Q1799668
+Margaret McDermott Bridge,-96.8181,32.7696,bridge,1004,343,,-96.82337,32.76906,-96.81274,32.77024,Trinity River,5,Q18154095
+Gramercy Bridge,-90.6725,30.0458,cantilever,945,445,,,,,,Mississippi River,5,Q2435597
+Jubilee Parkway,-87.9637,30.6652,bridge,12875,,,,,,,Mobile Bay,4,Q3187898
+Alaskan Way Viaduct,-122.3382,47.604,viaduct,3380,,,,,,,,4,Q4708669
+Dames Point Bridge,-81.5583,30.3858,cable-stayed,3245,,,,,,,St. Johns River,4,Q4116335
+Long Beach International Gateway Bridge,-118.2213,33.7649,cable-stayed,2682,,,,,,,"Back Channel, Port of Long Beach",4,Q104864023
+Fuller Warren Bridge,-81.6717,30.315,movable,2286,,,,,,,St. Johns River,4,Q5508270
+Walkway over the Hudson,-73.9418,41.7107,cantilever,2082,,,-73.95427,41.71064,-73.92934,41.71078,Hudson River,4,Q2106712
+Columbia–Wrightsville Bridge,-76.5178,40.029,arch,2029,,,-76.52877,40.02555,-76.50682,40.03243,Susquehanna River,4,Q3396511
+Delaware River – Turnpike Toll Bridge,-74.8318,40.1175,arch,2003,,,-74.84285,40.12065,-74.82071,40.11435,Delaware River,4,Q5253347
+Fremont Bridge,-122.6827,45.5383,arch,656,382,,-122.68665,45.53502,-122.67868,45.54162,Willamette River,4,Q3396538
+Kaibab Trail Suspension Bridge,-112.0893,36.1009,suspension,137,134,,-112.08973,36.10144,-112.08884,36.10044,Colorado River,4,Q17300121
+Transcontinental Railroad Grade,-112.3448,41.6057,bridge,20921,,,,,,,,3,Q85810436
+Chicago Skyway,-87.5652,41.7347,bridge,12875,,,-87.56624,41.73488,-87.56412,41.73453,Calumet River,3,Q1034845
+Buckman Bridge,-81.6665,30.1905,bridge,4968,,,,,,,St. Johns River,3,Q4983404
+Lindsay C. Warren Bridge,-76.0086,35.9006,movable,4550,,,,,,,Alligator River,3,Q92962145
+West Philadelphia Elevated,-75.1844,39.962,arch,2481,,,,,,,,3,Q141577
+Wabash Bridge,-90.4673,38.7975,cantilever,2400,,,-90.46967,38.79883,-90.46501,38.79616,Missouri River,3,Q7958633
+Hood Canal Bridge,-122.6239,47.8597,pontoon,2398,,,-122.63629,47.86661,-122.61157,47.8527,Hood Canal,3,Q5897434
+Mathews Bridge,-81.6225,30.3272,bridge,2248,,,-81.6342,30.32707,-81.61081,30.32737,St. Johns River,3,Q6787059
+Perrine Bridge,-114.4536,42.6005,arch,457,303,,-114.45428,42.59843,-114.45291,42.60257,Snake River,3,Q7169638
+Roosevelt Lake Bridge,-111.1569,33.6738,arch,404,329,,-111.15879,33.67478,-111.15511,33.67284,Theodore Roosevelt Lake,3,Q48479321
+"S Bridge, National Road",-81.374,40.0451,bridge,6400,,,-81.37405,40.04493,-81.37401,40.04534,Salt Fork,2,Q7395340
+Johnson Brook Trail,-68.5179,44.9817,bridge,5633,,,,,,,,2,Q66049278
+Robert O. Norris Bridge,-76.4227,37.6247,bridge,3425,198,,-76.43335,37.6139,-76.41202,37.63552,Rappahannock River,2,Q7348116
+Governor Thomas Johnson Bridge,-76.4757,38.3249,arch,2200,,,-76.4849,38.31861,-76.46647,38.33112,Patuxent River,2,Q5589616
+Portal North Bridge,-74.0947,40.7536,arch,,366,,,,,,Hackensack River,2,Q134455016
+Mid-Bay Bridge,-86.42,30.429,bridge,5794,,,-86.42415,30.40719,-86.41588,30.45087,Choctawhatchee Bay,1,Q6840654
+Marc Basnight Bridge,-75.534,35.7802,beam,4506,,,-75.54674,35.795,-75.52134,35.76533,Oregon Inlet,1,Q103708402
+Allée,-78.8979,40.0575,bridge,3862,,,,,,,,1,Q66684969
+Boardwalk Loop Trail,-80.824,33.8296,bridge,3862,,,,,,,,1,Q66309921
+Willie L. Brown Jr. Bridge,-122.3779,37.7982,suspension,3141,704,,,,,,San Francisco Bay,1,Q130699957
+Crescent City Connection (North),-90.0569,29.9389,cantilever,4093,486,,,,,,Mississippi River,0,Q102045968
+Crescent City Connection (South),-90.0578,29.9378,cantilever,4093,480,,,,,,Mississippi River,0,Q102045972
+
+[UY] Uruguay
+Laguna Garzón Bridge,-54.5721,-34.8024,bridge,202,,,,,,,Laguna Garzón,20,Q22342143
+Libertador General San Martín Bridge,-58.2487,-33.1006,bridge,3408,222,,,,,,Uruguay River,14,Q1132178
+General Artigas Bridge,-58.1061,-32.2646,bridge,2364,140,,-58.1187,-32.2642,-58.09355,-32.26496,Uruguay River,14,Q1853634
+Puente km329,-55.4282,-32.4438,bridge,2080,,,-55.43882,-32.44693,-55.41767,-32.44068,Río Negro,1,Q109423242
+
+[UZ] Uzbekistan
+Afghanistan–Uzbekistan Friendship Bridge,67.4276,37.229,truss,800,,,67.42637,37.2324,67.4289,37.22552,Amu Darya,24,Q509824
+
+[VE] Venezuela
+General Rafael Urdaneta Bridge,-71.5741,10.5747,cable-stayed,8700,235,,-71.61203,10.57377,-71.53621,10.57563,Lake Maracaibo,19,Q317207
+Angostura Bridge,-63.5984,8.144,suspension,1678,712,,-63.60379,8.13838,-63.59302,8.1496,Orinoco River,10,Q3089080
+Second Orinoco crossing,-62.8996,8.2718,cable-stayed,3156,300,,-62.89972,8.25751,-62.89954,8.28613,Orinoco River,7,Q3070587
+
+[VN] Vietnam
+Golden Bridge,107.9962,15.9949,bridge,150,,,107.9958,15.99526,107.99658,15.99459,,25,Q55954790
+Cần Thơ Bridge,105.8102,10.0328,cable-stayed,2650,550,,105.80018,10.02495,105.82016,10.04073,Bassac River,21,Q1151193
+Dragon River Bridge,108.2279,16.0612,bridge,666,,,108.22434,16.0612,108.23146,16.06111,Han River,19,Q5305270
+Long Bien Bridge,105.858,21.0431,cantilever,1680,,,105.85034,21.04006,105.8657,21.04613,Red River,16,Q2670019
+Japanese Bridge,108.326,15.8772,covered,18,,,,,,,,15,Q1091054
+Rạch Miễu Bridge,106.344,10.337,bridge,2868,270,,,,,,Tiền River,13,Q2684873
+Han River Bridge,108.2268,16.0722,bridge,488,,,108.22425,16.07182,108.22942,16.07249,Han River,12,Q10752400
+Mỹ Thuận Bridge,105.91,10.2774,bridge,1535,350,,105.90736,10.28392,105.91268,10.27094,Mekong River,11,Q3032279
+Phu My Bridge,106.7445,10.745,bridge,2031,,,,,,,Saigon River,9,Q4216999
+Bạch Đằng Bridge,106.7654,20.8479,bridge,5400,,,106.75428,20.83942,106.7766,20.85635,Bach Dang River,5,Q61132595
+Cao Lanh Bridge,105.6519,10.4127,cable-stayed,2010,350,,,,,,Tiền River,4,Q5034299
+Bai Chay bridge,107.0658,20.9603,cable-stayed,903,435,,,,,,,0,Q115191968
+
+[ZM] Zambia
+Kazungula Bridge,25.2635,-17.791,bridge,923,129,,25.26193,-17.79479,25.26501,-17.78717,Zambezi River,25,Q20808678
+Victoria Falls Bridge,25.8571,-17.9283,arch,198,,,25.85662,-17.92753,25.85768,-17.92905,Zambezi River,20,Q317323
+
+[ZW] Zimbabwe
+Birchenough Bridge,32.3443,-19.962,arch,378,329,,32.3425,-19.96252,32.346,-19.96143,Save River,17,Q865013

@@ -2,16 +2,16 @@
 ... they were part of, those into the bigger ones (Wikidata's "part of", P361, up to four levels), and in each the
 MOVES between its battles and sieges -- lines that go roughly as the armies did.
 
-    local/venv/bin/python tools/map/campaigns.py       # QLever -> local/map/raw/wd_partof.json (kept) -> data/map/campaigns.json
+    local/venv/bin/python tools/map/campaigns.py       # QLever -> local/map/raw/wd_partof.json (kept) -> generated/map/campaigns.json
 
-data/map/campaigns.json: {"groups": [...]}, one per war or campaign with at least two events in it (its own and its parts'):
+generated/map/campaigns.json: {"groups": [...]}, one per war or campaign with at least two events in it (its own and its parts'):
     id      the Wikidata id
     name    English
     kind    what Wikidata says it is (war, military campaign, invasion, ...: the first that is one of MILITARY)
     from, to   its years (astronomical: -217 is 218 BC): Wikidata's start and end, else its events' first and last
     parent  the index of the war it was part of, or -1
-    events  its own events, as rows of data/map/events.csv (0 the first under the header), by date
-    moves   pairs of those rows: from a battle to the next one its army is taken to have fought
+    events  its own events, by their Wikidata items (rows of data/map/events.<main|more>.csv), by date
+    moves   pairs of those: from a battle to the next one its army is taken to have fought
     ways    beside the moves: each its points between, over roads, valleys and short crossings (tools/map/warways.py)
 
 A move: the events of one group are taken by date; each battle or siege joins the THREAD (an army, as far as one can
@@ -30,8 +30,8 @@ import fetch_points as fp
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 RAW = os.path.join(ROOT, "local/map/raw/wd_partof.json")
-EVENTS = os.path.join(ROOT, "data/map/events.csv")
-OUT = os.path.join(ROOT, "data/map/campaigns.json")
+EVENTS = "events"                                # (the list: data/map/events.main.csv + events.more.csv, tools/map/lists.py)
+OUT = os.path.join(ROOT, "generated/map/campaigns.json")
 LEVELS = 4
 # what a war or a campaign is (Wikidata's classes, by word): a group of no such class is none
 MILITARY = re.compile(r"\b(war|wars|warfare|campaign|operation|invasion|battle|siege|conquest|rebellion|revolt|uprising|"
@@ -45,7 +45,8 @@ SLACK = {"day": 0, "month": 30, "year": 365, "decade": 3650, "century": 36500}  
 def fetch():
     if os.path.exists(RAW):
         return json.load(open(RAW))
-    ev = [r["wikidata"] for r in csv.DictReader(open(EVENTS)) if r["wikidata"]]
+    import lists
+    ev = [r["wikidata"] for r in lists.rows(EVENTS) if r["wikidata"]]
     seen, frontier, edges, info = set(), set(ev), set(), {}
     for level in range(LEVELS):
         todo = sorted(frontier - seen); seen |= frontier; frontier = set()
@@ -87,7 +88,8 @@ def km(a, b):
 
 def main():
     got = fetch()
-    rows = list(csv.DictReader(open(EVENTS)))
+    import lists
+    rows = lists.rows(EVENTS)
     row_of = {r["wikidata"]: i for i, r in enumerate(rows) if r["wikidata"]}
     info = got["info"]
     war = {q for q, d in info.items() if d["label"] and any(MILITARY.search(c) for c in d["classes"])}
@@ -176,7 +178,8 @@ def main():
         groups.append({"id": g, "name": d["label"], "kind": next(c for c in d["classes"] if MILITARY.search(c)),
                        "from": year(d["start"]) if d["start"] else (min(yrs) if yrs else None),
                        "to": year(d["end"]) if d["end"] else (max(yrs) if yrs else None),
-                       "parent": index.get(kept_up(parent_of.get(g)), -1), "events": evs, "moves": moves})
+                       "parent": index.get(kept_up(parent_of.get(g)), -1), "events": [rows[i]["wikidata"] for i in evs],
+                       "moves": [[rows[a]["wikidata"], rows[b]["wikidata"]] for a, b in moves]})   # (by item: the rows may move between the list's two files)
     # a group's years without its own: its parts'
     for gi in reversed(range(len(groups))):
         G, p = groups[gi], groups[gi]["parent"]

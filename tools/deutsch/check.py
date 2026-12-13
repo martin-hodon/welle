@@ -10,7 +10,7 @@ import os, re, sys, collections
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOP = os.path.normpath(os.path.join(HERE, "..", ".."))   # welle/: the pages; js/deutsch (the engine), data/ (a folder per kind, then per language)
-DICTS = os.path.join(TOP, "data", "dictionaries")      # a folder per language: its topic files, dict.tsv, order.tsv
+DICTS = os.path.join(TOP, "data", "dictionaries")      # a folder per language: its topic files (dict.tsv, order.tsv: gen_dict_dir)
 ROOT = os.path.join(DICTS, "de")           # the German dictionary (its topic folders)
 WORLD = os.path.join(TOP, "data", "world")   # the language-free world: categories, meanings, scenes, stories
 CONCEPTS = os.path.join(TOP, "data", "concepts")   # the concept index, the pictures' list, their flags and animals
@@ -19,9 +19,17 @@ LOCAL = os.path.join(TOP, "local", "language")   # the corpora, recordings and b
 def dict_dir(lang): return os.path.join(DICTS, lang)
 def rules_dir(lang): return os.path.join(TOP, "data", "rules", lang)
 def ui_file(lang): return os.path.join(TOP, "data", "ui", lang + ".txt")
-def books_dir(lang): return os.path.join(TOP, "data", "books", lang)
-def voice_dir(lang): return os.path.join(TOP, "data", "voices", lang)
-def listen_dir(lang): return os.path.join(TOP, "data", "listen", lang)
+# WHAT THE TOOLS MAKE (2026-12-10): under generated/, in the same places -- made again from data/ and the sources, never
+# edited by hand: each language's dict.tsv and order.tsv, the world's meaning.tsv and scenes.tsv, the concepts' flags and
+# animals, the books, the voices, the listening models
+GEN = os.path.join(TOP, "generated")
+WORLD_GEN = os.path.join(GEN, "world")       # meaning.tsv, scenes.tsv
+CONCEPTS_GEN = os.path.join(GEN, "concepts")  # flags.txt, beasts.json
+def gen_dict_dir(lang): return os.path.join(GEN, "dictionaries", lang)   # dict.tsv, order.tsv
+def books_dir(lang): return os.path.join(GEN, "books", lang)
+def voice_dir(lang): return os.path.join(GEN, "voices", lang)
+def listen_dir(lang): return os.path.join(GEN, "listen", lang)
+def made(path): os.makedirs(os.path.dirname(path), exist_ok=True); return path   # (a file to write: its folder made)
 
 POS = {"N", "V", "AN", "AV", "P", "PRE", "CON", "ART", "NUM", "PAR", "INT", "PHR"}
 ARTICLES = {"der", "die", "das", "der/das", "der/die", "die/das", "der/die/das", "(das)"}

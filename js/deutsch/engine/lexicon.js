@@ -25,7 +25,7 @@ export async function loadLexicon(base, lang, { meaning = null, vary = null, ver
   const get = async (u) => { const r = await fetch(base + u); return r.ok ? r.text() : ""; };
   const lines = async (u) => (await get(u)).split("\n").map((s) => s.trim()).filter((s) => s && !s.startsWith("#"));
   // ---- THE WORDS: a concept's words, its default first (<lang>/rules/prefer.txt's, then FREQ, then the file order)
-  const [head, ...rows] = (await get(`data/dictionaries/${lang}/dict.tsv`)).trim().split("\n");
+  const [head, ...rows] = (await get(`generated/dictionaries/${lang}/dict.tsv`)).trim().split("\n");
   const cols = head.split("\t");
   const prefer = new Map((await lines(`data/rules/${lang}/prefer.txt`)).map((s) => s.match(/^(\S+) (.+?) = (.+)$/)).filter(Boolean).map((m) => [`${m[1]}|${m[2]}`, m[3]]));
   const byConcept = new Map(), byWord = new Map();

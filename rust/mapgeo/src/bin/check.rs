@@ -17,7 +17,7 @@ fn main() {
     let p: Vec<f64> = fs::read_to_string(format!("{dir}/params.txt")).unwrap().split_whitespace().map(|v| v.parse().unwrap()).collect();
     let setup = Setup { kind: Kind::from_i32(p[0] as i32), rotate: [p[1], p[2], p[3]], k: p[4], tx: p[5], ty: p[6], clip_angle: p[7],
                         extent: if p[8] != 0.0 { Some([p[9], p[10], p[11], p[12]]) } else { None }, delta2: p[13] };
-    let t = Lines { xy: &xy, at: &at }; let g = Rows { start: &start, refs: &refs, polygon: p[14] != 0.0 };
+    let t = Lines { xy: &xy, at: &at, nodes: &[] }; let g = Rows { start: &start, refs: &refs, polygon: p[14] != 0.0 };
     let t0 = std::time::Instant::now();
     let mut proj = Proj::new(&setup);
     for &i in &ids { proj.trace(&t, &g, i as usize); }

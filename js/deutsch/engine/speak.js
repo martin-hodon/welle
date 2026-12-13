@@ -488,7 +488,7 @@ export function level(out, knee = .7) {
 // how loud (0 says nothing); `prosody` the language's (loadProsody), German's until set
 export const LEVELS = [0, .3, .6, 1];
 // the natural voices (engine/stimme.js), each loaded once, in the background, when a language naming one is set
-// (speech.txt `natural = data/voices/de/stimme`): until it is there -- or where it fails, or voice.natural is false -- the
+// (speech.txt `natural = generated/voices/de/stimme`): until it is there -- or where it fails, or voice.natural is false -- the
 // formant voice speaks
 const NATURAL = new Map();
 function natural(url) {

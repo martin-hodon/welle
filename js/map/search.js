@@ -83,11 +83,15 @@ export function indexUnions(t) {
 }
 export function indexRivers(L) {                                           // a river: every line of one river (from where it is first wide to its end), together
   const add = addToIndex, rv = new Map();
-  L.rivers.forEach((f, i) => { const p = f.properties; if (!p.name) return; const k = p.river || p.wikidata || p.name; if (!rv.has(k)) rv.set(k, []); rv.get(k).push(i); });
+  L.rivers.forEach((f, i) => { const p = f.properties; if (!p.name && !p.names_local?.length) return; const k = p.river || p.wikidata || p.name; if (!rv.has(k)) rv.set(k, []); rv.get(k).push(i); });
   for (const ids of rv.values()) {
     const fs = ids.map((i) => L.rivers[i]), p = fs[0].properties, wmax = Math.max(...fs.map((f) => f.properties.width_max_m || 0));
-    const km = p.river_km || fs.reduce((n, f) => n + (f.properties.length_km || 0), 0);
-    add({ cat: "river", name: p.name, alt: (p.names_local || []).join(" / ") || null, kind: "river", feats: fs, ids, layer: "rivers", weight: km * 1e3, info: [`${fmt(km)} km drawn`, `up to ${fmt(wmax)} m wide`] });
+    const km = p.river_km || p.drawn_km || fs.reduce((n, f) => n + (f.properties.length_km || 0), 0);
+    const into = p.mouth ? `into ${/^(Lake|Lac|Lago) /.test(p.mouth) ? "" : "the "}${p.mouth}` : p.mouth_kind === "inland" ? "ends inland" : null;
+    // (no English name: its own -- 2026-12-12)
+    add({ cat: "river", name: p.name || p.names_local[0], alt: (p.names_local || []).filter((x) => x !== (p.name || p.names_local[0])).join(" / ") || null, kind: "river", feats: fs, ids, layer: "rivers", weight: km * 1e3,
+          info: [`${fmt(km)} km long`, p.drawn_km && p.drawn_km < km ? `${fmt(p.drawn_km)} km drawn` : null, wmax ? `up to ${fmt(wmax)} m wide` : null, into,
+                 p.lakes?.length ? `through ${p.lakes.length} lake${p.lakes.length > 1 ? "s" : ""}` : null].filter(Boolean) });
   }
 }
 export function indexAreas(L) {                                            // the areas: each by its name; the parts of one (North and South Pacific) also together, by their common name
@@ -135,6 +139,10 @@ export function indexPoints(k) {
     [S.src.airports, (p) => `airport · ${p.country || "?"}`, (p) => (p.passengers || 0) / 10, (p) => [[p.iata, p.icao].filter(Boolean).join(" / "), p.city, p.passengers ? `${fmtPop(p.passengers)} passengers/yr` : null]],
     [S.src.mines, (p) => `${p.type.replace(/\//g, ", ")} mine · ${p.country || "?"}`, (p) => 50 - (p.rank || 0), (p) => [p.status, p.output && `${p.output} a year`, p.opened && `opened ${p.opened}`, p.closed && `closed ${p.closed}`, countryName[p.country]]],
     [S.src.dams, (p) => `dam · ${p.country || "?"}`, (p) => 40 - (p.rank || 0), (p) => [p.height && `${fmt(+p.height)} m high`, p.river && `on the ${p.river}`, p.reservoir, p.opened && `opened ${p.opened}`, countryName[p.country]]],
+    [S.src.caves, (p) => `${p.kind} · ${p.country || "?"}`, (p) => (p.wikipedias || 0) * 20, (p) => [p.length && `${p.length >= 1000 ? fmt(Math.round(p.length / 100) / 10) + " km" : fmt(p.length) + " m"} long`, p.depth && `${fmt(p.depth)} m deep`, p.visitors && `${fmt(+p.visitors)} visitors/yr`, countryName[p.country]]],
+    [S.src.ports, (p) => `${p.kind === "port" ? "port" : p.kind + " port"} · ${p.country || "?"}`, (p) => (p.wikipedias || 0) * 20, (p) => [countryName[p.country]]],
+    [S.src.bridges, (p) => `${p.kind === "bridge" ? "bridge" : p.kind + " bridge"} · ${p.country || "?"}`, (p) => (p.wikipedias || 0) * 20 + (p.length || 0) / 100, (p) => [p.length && `${(p.length >= 1000 ? fmt(Math.round(p.length / 100) / 10) + " km" : fmt(p.length) + " m")} long`, p.span && `main span ${fmt(p.span)} m`, p.crosses && `over the ${p.crosses}`, p.opened && `opened ${p.opened}`, countryName[p.country]]],
+    [S.src.nuclear, (p) => `nuclear power plant · ${p.status === "active" ? "active" : "shut down"} · ${p.country || "?"}`, (p) => (p.capacity || 0) / 100, (p) => [p.reactors && `${p.reactors} reactor${p.reactors > 1 ? "s" : ""}${p.status === "active" ? "" : " (shut down)"}`, p.capacity && `${fmt(p.capacity)} MW`, p.opened && `since ${p.opened}`, p.closed && `shut down ${p.closed}`, countryName[p.country]]],
     [S.src.nature, (p) => p.kind, (p) => (p.elevation_m || 0) * 100, (p) => [p.elevation_m != null && `${fmt(p.elevation_m)} m`]],
     [S.src.events, (p) => `${p.kind} · ${showDay(p.date)}`, (p) => (p.wikipedias || 0) * 100, (p) => [p.part_of, p.calendar === "julian" ? "Julian calendar" : null, p.place === "location" ? "at the place it happened in" : null, `${p.wikipedias} Wikipedias`]],
   ]) {

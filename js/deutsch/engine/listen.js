@@ -9,19 +9,19 @@
 // more checks: the SYLLABLES counted in the recording (the peaks of the voiced loudness) against the word's -- each
 // syllable too many or too few costs --, and a commoner word (FREQ) a little likelier.
 //
-//   await loadProfiles("data/listen/profiles.json")                (once: the classes' measured profiles)
-//   await loadNet("data/listen/net.json")                 (the network: when loaded, it judges the frames)
+//   await loadProfiles("generated/listen/profiles.json")                (once: the classes' measured profiles)
+//   await loadNet("generated/listen/net.json")                 (the network: when loaded, it judges the frames)
 //   lexicon(entries, prosody) -> lex                        (entries: the dictionary's, each { word, pos, ipa, freq })
 //   recognizeAll(samples, rate, lex, { top: 5 }) -> [{ i (entry rows), word, pos, cost, score }]   score: a share 0..1
 //   await record({ maxMs: 3500, silenceMs: 700, onLevel }) -> { samples, rate } | null   (the microphone, push to talk)
 //   voiceSample(ipa, prosody) -> sample | null; adaptVoice([sample...])   (the word just heard, confirmed: learning the voice)
 //   forceAlign(frames(...), ipa, prosody) -> [class index a frame] | null   (a known text lined up: labels for training)
 //
-// The profiles (data/listen/profiles.json) are measured by tools/deutsch/listen_fit.js on a labelled corpus of real voices -- the
+// The profiles (generated/listen/profiles.json) are measured by tools/deutsch/listen_fit.js on a labelled corpus of real voices -- the
 // Berlin emotional speech database (10 speakers, 5 men, 5 women, phone labels) --, each recording also heard through a
 // random cheap microphone (a bass cut, a tilt, noise) so that a laptop's microphone is no surprise. How well it does:
 // tools/deutsch/listen_eval.js (words cut from the corpus, two speakers left out of the fit; docs/deutsch.md "Listening").
-// The NETWORK (data/listen/net.json, 500 KB) judges the frames instead when it is loaded: a small one trained from scratch
+// The NETWORK (generated/listen/net.json, 500 KB) judges the frames instead when it is loaded: a small one trained from scratch
 // (tools/deutsch/listen_train.py) on the corpus and on VoxForge's people reading German at home into their own microphones (65 h
 // with the microphone copies), its frames labelled by forceAlign; it reads FEATURES the profiles do not (MIXTURE_DIMS).
 import { parse, SOUNDS, PROSODY } from "./speak.js";
@@ -195,7 +195,7 @@ export function classOfSound(sym) {
 }
 
 // the classes' profiles: each a mixture of Gaussians over the features -- [{ w (weight), m (mean), ic (the inverse
-// covariance, MIXTURE_DIMS x MIXTURE_DIMS), ld (its log determinant) }]; data/listen/profiles.json keeps ic's upper triangle
+// covariance, MIXTURE_DIMS x MIXTURE_DIMS), ld (its log determinant) }]; generated/listen/profiles.json keeps ic's upper triangle
 let PROFILES = null;
 export function setProfiles(json) {
   MEASURED = null;
@@ -347,7 +347,7 @@ export function recognizeAll(samples, rate, lex, { top = 5 } = {}) {
   return scored.slice(0, top).map((x) => ({ i: x.w.i, word: x.w.word, pos: x.w.pos, cost: x.cost / F.n, score: weight(x) / z }));
 }
 
-// ---- the network (data/listen/net.json, tools/deutsch/listen_train.py) ----------------------------------------------------------
+// ---- the network (generated/listen/net.json, tools/deutsch/listen_train.py) ----------------------------------------------------------
 // A frame's classes judged from a window of frames around it (NET.context: 0.2 s) -- the glide into a vowel, the lips
 // closing, a burst, which one frame alone does not show. Two hidden layers (ReLU, int8 weights with a scale a unit), a
 // softmax; the cost of a class: -(log its posterior - log its prior) x TUNING.net (a likelihood, as the mixtures give).

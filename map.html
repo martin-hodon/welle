@@ -14,7 +14,9 @@
      phone the height without the browser's bar, which the picture was stretched to whenever the bar came or went) */
   canvas#map { display: block; position: fixed; inset: 0; width: 100%; height: 100%; cursor: grab; touch-action: none; }
   canvas#map.dragging { cursor: grabbing; }
-  #panel { position: fixed; top: 12px; left: 12px; background: var(--panel); padding: 10px 12px; border-radius: 8px; width: 270px; max-width: calc(100vw - 48px); box-shadow: 0 1px 6px #0003; }
+  canvas#water { display: block; position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; }   /* (moving water over the map: js/map/water.js) */
+  #panel { position: fixed; top: 12px; left: 12px; background: var(--panel); padding: 10px 12px; border-radius: 8px; width: 296px; max-width: calc(100vw - 48px); box-shadow: 0 1px 6px #0003;
+           max-height: calc(100vh - 64px); max-height: calc(100dvh - 64px); overflow-y: auto; box-sizing: border-box; }
   #panel h1 { font-size: 14px; margin: 0 0 6px; }
   #roll { float: right; border: 0; background: none; color: var(--dim); cursor: pointer; font-size: 13px; line-height: 1; padding: 2px 4px; }
   #roll:hover { color: var(--ink); }
@@ -23,10 +25,31 @@
   /* the four maps a click apart (the others in the list below): political, geographical, time zones, biogeographical; and the
      networks drawn over them */
   #quick, .toggles { display: flex; gap: 6px; margin: 2px 0 8px; }
-  .toggles { gap: 4px; margin-top: -2px; }
+  .toggles { display: grid; grid-template-columns: repeat(auto-fill, minmax(62px, 1fr)); gap: 4px; margin-top: -2px; }
+  .toggles button { padding-left: 3px !important; padding-right: 3px !important; min-width: 0; overflow: hidden; }
+  /* THE LAYERS, by theme (2026-12-12): each group folded, its count of layers on beside its name */
+  #panel details.grp { border-top: 1px solid var(--line); padding: 3px 0; }
+  #panel details.grp > summary { cursor: pointer; font-weight: 600; font-size: 12px; padding: 2px 0; list-style-position: inside; }
+  #panel details.grp > summary .n { font-weight: 400; color: var(--dim); float: right; }
+  #panel details.grp[open] > summary { margin-bottom: 2px; }
+  #panel details.grp label { padding-left: 14px; }
+  #panel details.grp select { margin: 2px 0 4px; }
+  #layers + #look { border-bottom: 1px solid var(--line); margin-bottom: 4px; }
+  /* WHAT IS UNDER THE POINTER: a line at the bottom (ui.js under) -- a mouse's only */
+  #under { position: fixed; bottom: 12px; left: 50%; transform: translateX(-50%); max-width: calc(100vw - 360px); display: flex; gap: 4px 12px; flex-wrap: wrap; justify-content: center;
+           background: var(--panel); color: var(--dim); padding: 4px 10px; border-radius: 6px; box-shadow: 0 1px 4px #0002; font-size: 12px; pointer-events: none; }
+  #focus-badge { position: fixed; top: 12px; left: 50%; transform: translate(-50%, 52px); z-index: 5; font: 600 11.5px system-ui, sans-serif; padding: 3px 10px;
+    border-radius: 999px; border: 1px solid #c79a2e; background: #fff4d6; color: #6b4e0f; cursor: pointer; }
+  #focus-badge[hidden] { display: none; }
+  @media (prefers-color-scheme: dark) { #focus-badge { background: #3a2f12; color: #f3d98a; border-color: #8a6d24; } }
+  #under[hidden], body.gaming #under, body.bare #under { display: none; }
+  #under b { color: var(--ink); font-weight: 600; }
+  #under .ll { font-variant-numeric: tabular-nums; }
+  @media (pointer: coarse), (max-width: 700px) { #under { display: none; } }
   #quick button, .toggles button { flex: 1; display: flex; align-items: center; justify-content: center; gap: 5px; border: 1px solid var(--line); background: var(--field); color: var(--ink); border-radius: 6px; padding: 5px 0; cursor: pointer; font: 12px system-ui, sans-serif; }
   .toggles button { gap: 3px; font-size: 11px; padding: 4px 0; }
   #quick button svg, .toggles button svg { width: 16px; height: 16px; flex: none; }
+  #quick { gap: 4px; } #quick button { flex: 1 1 auto; min-width: 0; overflow: hidden; font-size: 11.5px; gap: 3px; padding-left: 2px; padding-right: 2px; } #quick button svg { width: 14px; height: 14px; }
   .toggles button svg { width: 14px; height: 14px; }
   #quick button.on, .toggles button.on { background: var(--ink); color: var(--field); border-color: var(--ink); }
   #panel.rolled #points { margin-bottom: 0; }
@@ -34,7 +57,7 @@
   #panel.rolled h1 { margin-bottom: 2px; }
   /* a phone: rolled up, only the three maps' icons (and ▾ for the rest), side by side; what you clicked and the year below */
   @media (max-width: 700px) {
-    #panel:not(.rolled) { max-height: calc(100vh - 76px); max-height: calc(100dvh - 76px); overflow-y: auto; box-sizing: border-box; }
+    #panel:not(.rolled) { max-height: calc(100vh - 140px); max-height: calc(100dvh - 140px); overflow-y: auto; box-sizing: border-box; }
     #panel.rolled { display: flex; flex-wrap: wrap; align-items: center; gap: 0 2px; width: auto; padding: 4px; }
     #panel.rolled .toggles { display: none; }
     #panel.rolled h1 { order: 1; margin: 0; font-size: 0; }
@@ -57,7 +80,7 @@
   #results li span:last-child, #info li span:last-child { color: var(--dim); font-size: 12px; white-space: nowrap; }
   #results li.on, #results li:hover, #info li:hover, #info .here li.on { background: var(--hi-fill); }
   #info .here { margin-top: 8px; border-top: 1px solid var(--line, #0002); padding-top: 4px; }
-  #info { border-top: 1px solid var(--line); margin-top: 8px; padding-top: 6px; display: none; }
+  #info { border-top: 1px solid var(--line); margin: 0 0 8px; padding-top: 6px; display: none; }
   #info h2 { font-size: 14px; margin: 0; }
   #info .kind { color: var(--dim); font-size: 12px; }
   #info .welle { margin-top: 6px; } #info .welle ul { list-style: none; margin: 2px 0 0; padding: 0; max-height: 180px; overflow-y: auto; }
@@ -115,7 +138,7 @@
   /* the rankings: a side view on the right (on a phone the whole screen, the map back when a row is chosen) */
   #lists-btn { position: fixed; top: 12px; right: 130px; border: 0; background: var(--panel); color: var(--ink); padding: 7px 12px; border-radius: 8px; box-shadow: 0 1px 6px #0003; cursor: pointer; font: 600 13px system-ui, sans-serif; }   /* (the lists: the same panel, unranked) */
   body.gaming #lists-btn, body.gaming #ranks, body.ranking #game-btn, #lists-btn[hidden] { display: none; }
-  #ranks { position: fixed; top: 12px; right: 12px; bottom: 12px; width: 360px; max-width: calc(100vw - 24px); box-sizing: border-box; display: flex; flex-direction: column; background: var(--panel); padding: 10px 12px; border-radius: 8px; box-shadow: 0 1px 6px #0003; }
+  #ranks { position: fixed; top: 56px; right: 12px; bottom: 12px; width: 360px; max-width: calc(100vw - 24px); box-sizing: border-box; display: flex; flex-direction: column; background: var(--panel); padding: 10px 12px; border-radius: 8px; box-shadow: 0 1px 6px #0003; }
   #ranks[hidden] { display: none; }
   #ranks h1 { font-size: 14px; margin: 0 0 6px; }
   #rk-close { float: right; border: 0; background: none; color: var(--dim); cursor: pointer; font-size: 17px; line-height: 1; padding: 0 2px; }
@@ -137,9 +160,18 @@
   #rk-rows .v { font-variant-numeric: tabular-nums; white-space: nowrap; font-size: 12px; }
   #rk-rows i { position: absolute; left: 38px; bottom: 1px; height: 3px; max-width: calc(100% - 44px); background: var(--hi); opacity: .55; border-radius: 2px; }
   #rk-rows li.more { color: var(--dim); justify-content: center; }
-  @media (max-width: 1040px) { #lists-btn, #ranks { top: 64px; } }   /* (under the search, which spans the top) */
-  @media (max-width: 700px) { #ranks { inset: 0; width: auto; max-width: none; border-radius: 0; z-index: 5; background: var(--field); } }
-  #game { position: fixed; top: 12px; right: 12px; background: var(--panel); padding: 10px 12px; border-radius: 8px; width: 280px; max-width: calc(100vw - 48px); max-height: calc(100vh - 48px); max-height: calc(100dvh - 48px); overflow-y: auto; box-shadow: 0 1px 6px #0003; }
+  @media (max-width: 1040px) { #lists-btn { top: 64px; } #ranks, #game { top: 108px !important; } }   /* (under the search, which spans the top) */
+  @media (max-width: 700px) { #ranks { inset: 0; top: 0 !important; width: auto; max-width: none; border-radius: 0; z-index: 5; background: var(--field); } }
+  /* A PHONE (2026-12-12, the user: "the apps overlaid over another UI component, the left menu overlaying lists and games
+     where the width is limited"): one thing at a time -- the Lists, Game and apps buttons at the bottom right, by the
+     thumb, out of the panel's way; a list or a game open: the panel, the search and the buttons away */
+  @media (max-width: 700px) {
+    #lists-btn, #game-btn, .wn-round { top: auto !important; bottom: 12px !important; }
+    #game-btn { right: 58px; } #lists-btn { right: 130px; }
+    body.ranking #panel, body.ranking #search, body.ranking .wn-round, body.gaming .wn-round, body.gaming #lists-btn { display: none !important; }
+    body:not(.rolledup) #scale, body:not(.rolledup) #copy { display: none; }
+  }
+  #game { position: fixed; top: 56px; right: 12px; background: var(--panel); padding: 10px 12px; border-radius: 8px; width: 280px; max-width: calc(100vw - 48px); max-height: calc(100vh - 48px); max-height: calc(100dvh - 48px); overflow-y: auto; box-shadow: 0 1px 6px #0003; }
   #game h1 { font-size: 14px; margin: 0 0 6px; }
   #game select, #game input, #game textarea { box-sizing: border-box; background: var(--field); color: var(--ink); border: 1px solid var(--line); border-radius: 5px; padding: 4px 6px; font: inherit; }
   #game select, #g-name { width: 100%; margin: 4px 0 6px; }
@@ -180,6 +212,7 @@
 </head>
 <body>
 <canvas id="map"></canvas>
+<canvas id="water"></canvas>
 <div id="panel">
   <h1>World layers <button id="roll" aria-expanded="true" aria-keyshortcuts="R" title="Roll the settings up (or down again) -- R">▴</button></h1>
   <div id="quick" role="group" aria-label="Map">
@@ -202,42 +235,69 @@
     <button data-layers="monuments airports" aria-pressed="false" title="Monuments and airports"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M1 15h14M2 6h12L8 2Z"/><path d="M4 6v9M8 6v9M12 6v9"/></svg>travel</button>
     <button data-layers="mines" aria-pressed="false" title="Mines: metals, coal, diamonds, salt… (by what they yield)"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6c3-3 9-3 12 0M8 4.5 4 15"/></svg>mines</button>
     <button data-layers="dams" aria-pressed="false" title="Dams: the great and the well known (their height, river, reservoir)"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M2 5q6 5 12 0"/><path d="M4 9h8M5 12h6" stroke-width="1"/></svg>dams</button>
+    <button data-layers="nuclear" aria-pressed="false" title="Nuclear power plants: yellow while active, grey once shut down for good (GeoNuclearData: IAEA PRIS, WNA; ODbL)"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.5"/><path d="M8 8 5 3.2a5.5 5.5 0 0 1 6 0Z M8 8l5.5 1.2a5.5 5.5 0 0 1-3 5.1Z M8 8l-2.5 6.3a5.5 5.5 0 0 1-3-5.1Z" fill="currentColor" stroke="none"/></svg>nuclear</button>
+    <button data-layers="bridges" aria-pressed="false" title="Bridges: the great and the famous -- suspension, cable-stayed, arch, viaducts -- drawn end to end as you zoom in"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M1 10h14M4.5 14V3M11.5 14V3"/><path d="M1 8 4.5 3Q8 10 11.5 3L15 8" stroke-width="1"/></svg>bridges</button>
+    <button data-layers="caves" aria-pressed="false" title="Caves: show caves, caves with prehistoric art, the longest and deepest"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M1 14Q2 3 8 3t7 11Z"/><path d="M5.5 14v-3a2.5 2.5 0 0 1 5 0v3Z" fill="currentColor"/></svg>caves</button>
+    <button data-layers="ports" aria-pressed="false" title="Ports: the world's best known sea, river and container ports"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="8" cy="3" r="1.3"/><path d="M8 4.3V14.5M5 6.5h6M2.5 9.5Q3 14.5 8 14.5T13.5 9.5"/></svg>ports</button>
   </div>
-  <select id="proj" aria-label="Projection"></select>
+  <div id="info"></div>
   <select id="mode" aria-label="Map mode"><option value="political">political map</option><option value="geographical">geographical map</option><option value="timezones">time zones</option><option value="language">languages</option><option value="density">population density</option><option value="bio">biogeographical (realms, biomes, ecoregions)</option><option value="history">historical borders (3000 BC–2019)</option></select>
   <select id="biolevel" aria-label="Biogeographic level" hidden><option value="realms">realms</option><option value="biomes">biomes</option><option value="ecoregions">ecoregions</option></select>
   <div id="histbox" hidden><input type="range" id="year" min="-2999" max="2019" step="1" aria-label="Year"><input type="text" id="day" size="11" aria-label="Day (1914-06-28, 1914, 700 BC)" title="a day (1914-06-28), a year (1914) or a year BC (700 BC)"><button id="wars-btn" title="Wars and campaigns: their battles and the moves between them">⚔</button></div>
   <div id="legend"></div>
-  <select id="palette" aria-label="Colours"></select>
-  <label><input type="checkbox" data-layer="land" checked> 1 land, coast, lakes</label>
-  <label><input type="checkbox" data-layer="countries" checked> 2 countries, borders</label>
-  <label><input type="checkbox" data-layer="regions" checked> 3 states, provinces</label>
-  <label><input type="checkbox" data-layer="rivers" checked> 4 rivers (50 m+ wide, 50 km+)</label>
-  <label><input type="checkbox" data-layer="monuments" checked> 5 monuments (100k+ visitors, or well known)</label>
-  <label><input type="checkbox" data-layer="cities" checked> 6 cities (100k+ people, 70k+ in Europe)</label>
-  <label><input type="checkbox" data-layer="areas" checked> 7 seas, mountains, peninsulas… (names)</label>
-  <label><input type="checkbox" data-layer="nature" checked> 8 peaks, capes, waterfalls</label>
-  <label><input type="checkbox" data-layer="airports" checked> 9 international airports</label>
-  <label><input type="checkbox" data-layer="mines"> 20 mines (metals, coal, diamonds, salt…)</label>
-  <label><input type="checkbox" data-layer="dams"> 22 dams (the great and the well known)</label>
-  <label><input type="checkbox" data-layer="motorways" checked> 10 roads (motorways, trunk roads)</label>
-  <label><input type="checkbox" data-layer="railways" checked> 11 main railways</label>
-  <label><input type="checkbox" data-layer="pipelines" checked> 12 oil and gas pipelines</label>
-  <label><input type="checkbox" data-layer="events" checked> 15 historical events (the historical map)</label>
-  <label><input type="checkbox" data-layer="voyages" checked> 19 voyages of discovery (the historical map)</label>
-  <label><input type="checkbox" data-layer="plates"> 16 tectonic plates (Bird 2003)</label>
-  <label><input type="checkbox" data-layer="currents"> 21 ocean currents (warm red, cold blue)</label>
-  <div id="plates-key" class="key" hidden></div>
+  <div id="layers" aria-label="Layers">
+  <details class="grp" data-grp="land"><summary>Land and borders <span class="n"></span></summary>
+    <label title="land, coast, lakes"><input type="checkbox" data-layer="land" checked> land, coast, lakes</label>
+    <label title="countries, borders"><input type="checkbox" data-layer="countries" checked> countries (coloured; on other maps their borders)</label>
+    <label title="states, provinces"><input type="checkbox" data-layer="regions" checked> states, provinces</label>
+    <label title="latitudes and longitudes (the equator, tropics, polar circles)"><input type="checkbox" data-layer="grid"> latitudes and longitudes</label>
+  </details>
+  <details class="grp" data-grp="water"><summary>Water and nature <span class="n"></span></summary>
+    <label title="rivers (50 m+ wide, 50 km+)"><input type="checkbox" data-layer="rivers" checked> rivers</label>
+    <label title="seas, mountains, peninsulas… (names)"><input type="checkbox" data-layer="areas" checked> names of seas, ranges, deserts…</label>
+    <label title="peaks, capes, waterfalls"><input type="checkbox" data-layer="nature" checked> peaks, capes, waterfalls</label>
+    <label title="caves (show caves, cave art, the longest and deepest)"><input type="checkbox" data-layer="caves"> caves</label>
+    <label title="moving water (glinting seas and lakes, flowing rivers)"><input type="checkbox" data-layer="waves" checked> moving water</label>
+    <label title="ocean currents (warm red, cold blue)"><input type="checkbox" data-layer="currents"> ocean currents</label>
+    <label title="tectonic plates (Bird 2003)"><input type="checkbox" data-layer="plates"> tectonic plates</label>
+    <div id="plates-key" class="key" hidden></div>
+  </details>
+  <details class="grp" data-grp="places"><summary>Places <span class="n"></span></summary>
+    <label title="cities (100k+ people, 70k+ in Europe)"><input type="checkbox" data-layer="cities" checked> cities</label>
+    <label title="city detail maps (streets, districts… of 295 cities, opened as you zoom in)"><input type="checkbox" data-layer="citymaps"> city detail maps (zoom in)</label>
+    <label title="monuments (100k+ visitors, or well known)"><input type="checkbox" data-layer="monuments" checked> monuments, parks</label>
+    <label title="international airports"><input type="checkbox" data-layer="airports" checked> airports</label>
+    <label title="ports (the best known sea, river and container ports)"><input type="checkbox" data-layer="ports"> ports</label>
+  </details>
+  <details class="grp" data-grp="ways"><summary>Roads and ways <span class="n"></span></summary>
+    <label title="roads (motorways, trunk roads)"><input type="checkbox" data-layer="motorways" checked> roads</label>
+    <label title="main railways"><input type="checkbox" data-layer="railways" checked> railways</label>
+    <label title="oil and gas pipelines"><input type="checkbox" data-layer="pipelines" checked> oil and gas pipelines</label>
+    <label title="bridges (the great and famous: suspension, arch, viaducts…)"><input type="checkbox" data-layer="bridges"> bridges</label>
+  </details>
+  <details class="grp" data-grp="energy"><summary>Mines and energy <span class="n"></span></summary>
+    <label title="mines (metals, coal, diamonds, salt…)"><input type="checkbox" data-layer="mines"> mines</label>
+    <label title="dams (the great and the well known)"><input type="checkbox" data-layer="dams"> dams</label>
+    <label title="nuclear power plants (active, shut down; GeoNuclearData, ODbL)"><input type="checkbox" data-layer="nuclear"> nuclear power plants</label>
+  </details>
+  <details class="grp" data-grp="history" hidden><summary>On the historical map <span class="n"></span></summary>
+    <label title="historical events (the historical map)"><input type="checkbox" data-layer="events" checked> historical events</label>
+    <label title="voyages of discovery (the historical map)"><input type="checkbox" data-layer="voyages" checked> voyages of discovery</label>
+  </details>
+  </div>
+  <details class="grp" id="look"><summary>Projection and colours</summary>
+    <select id="proj" aria-label="Projection"></select>
+    <select id="palette" aria-label="Colours"></select>
+    <select id="fills" aria-label="The land's fills" title="The geographical map's land: mountains, deserts, plains... with an atlas's marks, or in plain colours"><option value="textured">textured land</option><option value="plain">plain colours</option></select>
+  </details>
   <details id="groups-box"><summary>My groups</summary>
     <label><input type="checkbox" id="grouping"> a click puts it into the chosen group</label>
     <div class="note" id="groups-note"></div>
     <div id="groups"></div>
     <div class="buttons"><button id="add-group">+ group</button><button id="link-groups" title="A link to this map with these groups">copy link</button><button id="clear-groups">clear all</button></div>
   </details>
-  <div id="info"></div>
-  <div id="stats">loading…</div>
-  <div id="hint"></div>
-  <div id="version"><span id="version-text"></span> <button id="checkUpdate" hidden>check for update</button> <button id="doUpdate" hidden></button></div>
+  <details id="about" class="grp"><summary>About the map</summary><div id="hint"></div><div id="stats">loading…</div>
+  <div id="version"><span id="version-text"></span> <button id="checkUpdate" hidden>check for update</button> <button id="doUpdate" hidden></button></div></details>
 </div>
 <div id="search" role="search">
   <input id="q" type="search" placeholder="Find a country, city, river, sea, mountains…" autocomplete="off" aria-label="Find by name">
@@ -245,11 +305,13 @@
 </div>
 <div id="update-note" hidden><span id="update-text"></span> <button id="noteUpdate">update now</button></div>
 <div id="tip"></div>
+<div id="under" hidden aria-live="off"></div>
+<button id="focus-badge" hidden title="Focus: only the cities and places of the main lists -- F or a click to show all">focus · main lists only</button>
 <button id="game-btn" title="Name cities or countries, find them on the map">Game</button>
 <button id="lists-btn" title="Lists: countries, states, cities, rivers, mountains, seas ranked by a number; voyages, wars, unions, capitals, currents, plates, time offsets in their own order">Lists</button>
 <aside id="ranks" hidden aria-label="Lists">
   <h1><span id="rk-title">Lists</span> <button id="rk-close" title="Close">×</button></h1>
-  <div class="ctrl"><select id="rk-list" aria-label="What"></select><select id="rk-by" aria-label="By"></select><select id="rk-within" aria-label="Within"></select></div>
+  <div class="ctrl"><select id="rk-list" aria-label="What"></select><select id="rk-by" aria-label="By"></select><select id="rk-within" aria-label="Within"></select><select id="rk-type" aria-label="Of what type" hidden></select></div>
   <label id="rk-paint-l"><input type="checkbox" id="rk-paint" checked> colour the map</label>
   <div id="rk-key"></div>
   <div id="rk-sum"></div>
@@ -268,6 +330,7 @@
       <option value="outside" title="Name cities, each outside every circle so far">Outside circles</option>
       <option value="inside" title="Name cities, each inside a circle so far">Inside circles</option>
       <option value="place" title="Find the city: click where it is">Pin city</option>
+      <option value="spot" title="Which city is this? Name the one marked (none bigger within 50 km of it in its country)">Name city</option>
     </optgroup>
     <optgroup label="countries (or a country's states)">
       <option value="which" title="Which one is this? Name the one shown">Name shape</option>
@@ -310,6 +373,8 @@
 <script src="js/lib/topojson-client.min.js"></script>
 <script src="js/lib/rbush.min.js"></script>
 <script src="js/flags/flags.js"></script>
+<script src="js/map/textures.js"></script>
+<script src="js/map/curves.js"></script>
 <script type="module" src="js/map/main.js"></script>
 <script src="js/nav.js"></script>
 </body>

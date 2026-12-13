@@ -188,7 +188,7 @@ function compounds() {
 
 // ---- the isotopes: the notes' own, else Wikidata's ------------------------------------------------------------------
 let EXTRA = null;
-const loadExtra = async () => EXTRA ??= await fetch("data/welle/elements.json").then((r) => r.json()).catch(() => ({}));
+const loadExtra = async () => EXTRA ??= await fetch("generated/welle/elements.json").then((r) => r.json()).catch(() => ({}));
 // `- Rb87: 28%, radioactive, half-life 50 Gy` -> [87, 0.28, "50 Gy", line]
 function notedIsotopes(sym) {
   const out = [], f = D.files.findIndex((x) => x.id === "science/elements");

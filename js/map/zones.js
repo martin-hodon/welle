@@ -1,5 +1,5 @@
 // zones.js -- THE TIME ZONES, a map of their own beside the political and the geographical one (2026-11-28):
-// data/map/timezones.csv (tools/map/timezones.py) says which zone each country keeps, and each state that keeps another. No
+// generated/map/timezones.csv (tools/map/timezones.py) says which zone each country keeps, and each state that keeps another. No
 // shapes of their own: the sea is cut into the hours' slices of longitude (15° each, the date line at ±180°), tinted by
 // the hour, and the land is the countries' and the states' own shapes in a darker shade of their zone's hour -- a zone
 // of a half or three quarters (India's +5:30, Nepal's +5:45) striped in its two hours'. A click's country or state: its
@@ -28,7 +28,7 @@ export const zoneColour = (m) => m % 60 ? `stripes:${hourColour(Math.floor(m / 6
 export const Z = { of: new Map(), ready: false };
 let loading = null;
 export function loadZones(redraw) {
-  return loading ??= fetch("data/map/timezones.csv").then((r) => r.ok ? r.text() : "").catch(() => "").then((t) => {
+  return loading ??= fetch("generated/map/timezones.csv").then((r) => r.ok ? r.text() : "").catch(() => "").then((t) => {
     const lines = t.split("\n").filter((l) => l && l[0] !== "#"), cols = (lines.shift() || "").split(",");
     for (const l of lines) {
       const v = d3.csvParseRows(l)[0], r = Object.fromEntries(cols.map((k, i) => [k, v[i] || null]));

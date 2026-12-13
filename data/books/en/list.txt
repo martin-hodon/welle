@@ -1,8 +1,12 @@
-treasure-island	Treasure Island	R. L. Stevenson	3575
-jungle-book	The Jungle Book	Rudyard Kipling	3054
-wizard-of-oz	The Wonderful Wizard of Oz	L. Frank Baum	2106
-peter-pan	Peter Pan	J. M. Barrie	3092
-time-machine	The Time Machine	H. G. Wells	1899
-lost-world	The Lost World	Arthur Conan Doyle	4277
-king-solomons-mines	King Solomon's Mines	H. Rider Haggard	3885
-dracula	Dracula	Bram Stoker	8594
+# data/books/en/list.txt -- the books picked by hand, in order: stem<TAB>title<TAB>author<TAB>sentences<TAB>start.
+# stem: local/language/books/LANG/STEM.txt (or STEM-1.txt, STEM-2.txt ... its volumes); start: the story's first words (what
+# comes before them is left out); sentences: written by tools/deutsch/books.py -- the only column it changes. A row is a book:
+# add or remove one here, then run the tool (it makes generated/books/LANG/STEM.txt).
+treasure-island	Treasure Island	R. L. Stevenson	3575	Squire Trelawney, Dr. Livesey
+jungle-book	The Jungle Book	Rudyard Kipling	3054	It was seven o
+wizard-of-oz	The Wonderful Wizard of Oz	L. Frank Baum	2106	Dorothy lived in the midst
+peter-pan	Peter Pan	J. M. Barrie	3092	All children, except one
+time-machine	The Time Machine	H. G. Wells	1899	The Time Traveller (for so
+lost-world	The Lost World	Arthur Conan Doyle	4277	Mr. Hungerton, her father
+king-solomons-mines	King Solomon's Mines	H. Rider Haggard	3885	Now that this book is printed
+dracula	Dracula	Bram Stoker	8594	3 May.

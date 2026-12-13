@@ -1,4 +1,4 @@
-// wars.js -- the wars and campaigns (data/map/campaigns.json: tools/map/campaigns.py): each a group of the historical events
+// wars.js -- the wars and campaigns (generated/map/campaigns.json: tools/map/campaigns.py): each a group of the historical events
 // (events.csv rows) and of smaller ones (the Waterloo Campaign in the Hundred Days in the Napoleonic Wars), and the
 // MOVES between its battles -- lines from one battle to the next its army is taken to have fought.
 // On the historical map the day's moves are drawn faintly between the day's events. A war chosen (found by name, from
@@ -34,6 +34,10 @@ export async function loadWars() {
   const t = await fetchText("campaigns.json");
   if (!t || !S.src.events) return;
   const G = JSON.parse(t).groups, kids = new Map(), of = new Map(), moves = [];
+  // (events and moves by Wikidata item -- the rows of events.main.csv and .more.csv, read as one: their place in the page's list)
+  const row = new Map(S.src.events.features.map((f, i) => [f.properties.wikidata, i])), at = (q) => typeof q === "number" ? q : row.get(q);
+  for (const g of G) { g.events = g.events.map(at).filter((i) => i != null);
+    const ways = g.ways || []; g.ways = []; g.moves = g.moves.filter(([a, b], k) => { const ok = at(a) != null && at(b) != null; if (ok) g.ways.push(ways[k] || []); return ok; }).map(([a, b]) => [at(a), at(b)]); }
   G.forEach((g, gi) => {
     if (g.parent >= 0) { if (!kids.has(g.parent)) kids.set(g.parent, []); kids.get(g.parent).push(gi); }
     for (const r of g.events) of.set(r, gi);

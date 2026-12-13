@@ -10,6 +10,6 @@ for cfg in "countries 0 1400 900 1 20,-30,0" "country_borders 0 1400 900 3 -60,-
            "countries 5 1400 900 1 45,45,45" "countries 6 1400 900 3 60,-30,0" "areas 6 1400 900 1 -90,89,0" \
            "regions 7 1400 900 1 -179.99,0,0" "regions 8 1400 900 1 180,0,0" "coastline 0 1400 900 4 -170,-10,0"; do
   i=$((i+1)); set -- $cfg
-  node fixture.mjs data/map/small/world.txt $1 $2 $3 $4 $5 $6 $F/s$i 1 >/dev/null
+  node fixture.mjs generated/map/small/world.txt $1 $2 $3 $4 $5 $6 $F/s$i 1 >/dev/null
   ./target/release/check $F/s$i
 done

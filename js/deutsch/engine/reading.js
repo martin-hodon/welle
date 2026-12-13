@@ -155,7 +155,7 @@ async function useLang(l) {
   voice.prosody = await loadProsody(LANGS[l].speech);
   $("read-status").textContent = "";
 }
-// ---- THE BOOKS (data/books/LANG/: list.txt names them, a book a file, a sentence a line, a blank line a paragraph's end) ----
+// ---- THE BOOKS (generated/books/LANG/; data/books/LANG/list.txt names them, a book a file, a sentence a line, a blank line a paragraph's end) ----
 // #reading/books: the library, every language's books; #reading/de/winnetou-1/120: a passage of a book from its 120th
 // sentence, read like a text of one's own -- the book's language becomes the one learned, so its words are looked up in
 // its dictionary. Where one was in each book is kept (trainer:book:de/winnetou-1); ← and → turn the passages.
@@ -163,10 +163,10 @@ const PASSAGE = 30;   // (sentences a passage, then on to its paragraph's end)
 const lists = {}, bookText = {};
 let mode = "own", book = null, opening = null;   // (book: { lang, stem, title, author, sents, paraEnd: Set, at })
 const listOf = (l) => lists[l] ??= fetch(`data/books/${l}/list.txt`).then((r) => r.ok ? r.text() : "").then((t) =>
-  t.split("\n").filter(Boolean).map((s) => { const [stem, title, author, n] = s.split("\t"); return { lang: l, stem, title: title ?? stem, author: author ?? "", n: +n || 0 }; }));
+  t.split("\n").filter((s) => s && s[0] !== "#").map((s) => { const [stem, title, author, n] = s.split("\t"); return { lang: l, stem, title: title ?? stem, author: author ?? "", n: +n || 0 }; }));
 const keptAt = (l, stem) => { try { return +(localStorage.getItem(`trainer:book:${l}/${stem}`) ?? 0) || 0; } catch { return 0; } };
 async function loadBook(l, stem) {
-  const t = await (bookText[`${l}/${stem}`] ??= fetch(`data/books/${l}/${stem}.txt`).then((r) => r.ok ? r.text() : Promise.reject(new Error(`${l}/${stem}`))));
+  const t = await (bookText[`${l}/${stem}`] ??= fetch(`generated/books/${l}/${stem}.txt`).then((r) => r.ok ? r.text() : Promise.reject(new Error(`${l}/${stem}`))));
   const lines = t.split("\n"), head = lines[0].startsWith("#\t") ? lines.shift().split("\t") : ["#", stem, ""];
   const sents = [], paraEnd = new Set();
   for (const s of lines) { if (s.trim()) sents.push(s); else if (sents.length) paraEnd.add(sents.length - 1); }

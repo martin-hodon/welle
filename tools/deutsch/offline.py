@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""THE TRAINER'S OFFLINE PACKAGE: data/offline/deutsch.json -- every file the trainer needs, and a version (a hash of
+"""THE TRAINER'S OFFLINE PACKAGE: generated/offline/deutsch.json -- every file the trainer needs, and a version (a hash of
 their contents). The page keeps exactly these in the browser (js/deutsch/engine/offline.js; sw.js, shared by all
 pages, answers from them), and the trainer's Update compares this version with its own copy's.
 
@@ -12,12 +12,12 @@ import check
 # what the trainer and the speech bench load (sw.js itself is the browser's to keep)
 LANGS = ["de", "en", "es", "fr", "it", "pl", "ru", "zh"]   # (the languages the trainer drills: engine/langs.js)
 PATTERNS = ["deutsch.html", "js/nav.js", "trainer.html", "dictionary.html", "reading.html", "speak.html", "sentences.html", "js/deutsch/engine/*.js", "css/deutsch/*.css",
-            "data/listen/profiles.json", "data/listen/net.json", "data/world/*.txt", "data/world/*.tsv", "data/ui/sk.txt",
-            "data/concepts/labels.txt", "data/concepts/pictures.txt", "data/concepts/flags.txt", "data/concepts/beasts.json"] + \
-    [p.format(l=l) for l in LANGS for p in ("js/deutsch/{l}/*.js", "data/dictionaries/{l}/dict.tsv", "data/dictionaries/{l}/order.tsv", "data/ui/{l}.txt",
-                                            "data/dictionaries/{l}/composition.txt", "data/dictionaries/{l}/chars.txt", "data/books/{l}/*.txt", "data/rules/{l}/*.txt",
-                                            "data/voices/{l}/stimme.json", "data/voices/{l}/stimme.ogg", "data/voices/{l}/stimme.bin")]
-OUT = "data/offline/deutsch.json"
+            "generated/listen/profiles.json", "generated/listen/net.json", "data/world/*.txt", "generated/world/*.tsv", "data/ui/sk.txt",
+            "data/concepts/labels.txt", "data/concepts/pictures.txt", "js/flags/flags.js", "data/flags/*.txt", "generated/concepts/beasts.json"] + \
+    [p.format(l=l) for l in LANGS for p in ("js/deutsch/{l}/*.js", "generated/dictionaries/{l}/dict.tsv", "generated/dictionaries/{l}/order.tsv", "data/ui/{l}.txt",
+                                            "data/dictionaries/{l}/composition.txt", "data/dictionaries/{l}/chars.txt", "generated/books/{l}/*.txt", "data/books/{l}/list.txt", "data/rules/{l}/*.txt",
+                                            "generated/voices/{l}/stimme.json", "generated/voices/{l}/stimme.ogg", "generated/voices/{l}/stimme.bin")]
+OUT = "generated/offline/deutsch.json"
 
 
 def main():

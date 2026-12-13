@@ -99,7 +99,8 @@ def ne_areas():
 # hand-drawn polygon ([lon, lat] corners, wide of the range: only the line across it matters) -> an area of its own,
 # `part_of` the range (labels.js: its name from closer in, and then the range's own gone). A plain is a rough outline
 # less the ranges round it (NOT_IN) -- the Po Valley, the Pannonian Basin; a plain within another is `part_of` it.
-RENAME = {"Appennino Ligure": ("Apennines", "Q1285"), "Kyzyl Kum": ("Kyzylkum", None)}          # (Natural Earth's English name for APPENNINI is one part's)
+RENAME = {"Appennino Ligure": ("Apennines", "Q1285"), "Kyzyl Kum": ("Kyzylkum", None),
+          "Tatra Mts.": ("Western Carpathians", "Q927233")}   # (2026-12-12: Natural Earth's "Tatra Mts." is 40,000 km2 -- the Western Carpathians; the Tatras are under 1,000)          # (Natural Earth's English name for APPENNINI is one part's)
 KIND = {"Iberian Peninsula": "peninsula", "Skagerrak": "strait"}                                # (Natural Earth's "Plateau": the Meseta Central is, below)
 # (Natural Earth's own outline is a sliver -- the Scotia Sea 0.1 deg by 1 off Elephant Island, Drake Passage two specks:
 #  drawn here round the sea as it is, the Scotia Arc's islands its rim, its land cut away below as any sea's)
@@ -437,7 +438,7 @@ def low_ground(poly, top, op=None):
 
 
 NOT_IN = ["Alps", "Western Alps", "Eastern Alps", "Carpathian Mountains", "Western Carpathians", "Eastern Carpathians", "Southern Carpathians",
-          "Apuseni Mountains", "Apennines", "Northern Apennines", "Dinaric Alps", "Tatra Mts.", "Cord. Cantábrica", "Sierra Morena", "S. Nevada"]
+          "Apuseni Mountains", "Apennines", "Northern Apennines", "Dinaric Alps", "Cord. Cantábrica", "Sierra Morena", "S. Nevada"]
 IN_PLAIN = {"Alföld": "Pannonian Basin",                                   # (Natural Earth's own: part of an area above --
             "Libyan Desert": "Sahara", "Eastern Desert": "Sahara",           #  the Sahara's eastern deserts, whatever their overlap)
             **{n: "Sahara" for n in ("Grand Erg Occidental", "Hamada du Drâa", "Hamada de Tinrhert", "Tassili-n-Ajjer", "Akchâr")},
@@ -495,6 +496,9 @@ def gmba_areas(out):
         f"part of another; {other} the map has otherwise")
 
 
+RANGE_FAR_DEG = 0.5   # (a part this far or more from its whole, ~50 km: not grown into it, listed -- its part_of likely wrong)
+
+
 def no_overlap(out):
     """ONE RANGE OVER ANOTHER only as a part over its whole: where two others meet, the ground goes to the one drawn by
     hand, else to GMBA's (its outlines nested as its hierarchy), else to the smaller; a Natural Earth range left with
@@ -536,13 +540,41 @@ def no_overlap(out):
         if A["props"].get("part_of") is None:
             A["props"].pop("part_of", None)
     by = {A["props"]["name"]: A for A in out}
-    for A in sorted(out, key=lambda A: len(fam.get(A["props"]["name"], ()))):    # (the wholes first)
+    # (2026-12-12, the user's: "larger parts should include the smaller parts fully" -- Považský Inovec lay wholly
+    #  outside its Fatra-Tatra Area and half outside the Inner Western Carpathians: GMBA draws each level on its own, and
+    #  a part cut to its whole that left nothing was kept as it was) A WHOLE IS GROWN BY ITS PARTS, the deepest first:
+    #  its ground its own and all its parts', closed over gaps of a few km between them -- so a whole contains its parts
+    #  and no part's line runs across it. A part mostly outside its whole is listed: its part_of may be wrong.
+    depth = lambda A: len(fam.get(A["props"]["name"], ()))
+    outside, far = [], []
+    parts = {}                                               # (a whole's parts that reach out of it)
+    for A in out:
         P = by.get(A["props"].get("part_of"))
-        if P is not None and A["props"]["kind"] in ("mountains", "foothills") and not A.get("hand"):
-            g = polys(shapely.intersection(shapely.make_valid(A["G"]), shapely.make_valid(P["G"])))
-            if not g.is_empty:
-                A["G"] = g
+        if P is None or A["props"]["kind"] not in ("mountains", "foothills") or P["props"]["kind"] not in ("mountains", "foothills"):
+            continue
+        parts.setdefault(P["props"]["name"], []).append(A)
+    # (the wholes deepest first -- a whole grown before it grows its own; each by one union of it and its parts, no
+    #  closing buffer: on the Cordillera's size that ran past 3 GB. A part RANGE_FAR_DEG or more away from its whole is
+    #  no part of its ground -- GMBA's Mount Athos "in the Dinaric Alps": listed, its whole not stretched to it)
+    for P in sorted((by[n] for n in parts), key=depth, reverse=True):
+        p = shapely.make_valid(P["G"]); grow = []
+        for A in parts[P["props"]["name"]]:
+            a = shapely.make_valid(A["G"])
+            if a.is_empty:
+                continue
+            off = shapely.difference(a, p).area / max(a.area, 1e-12)
+            if off <= 1e-6:
+                continue
+            if shapely.distance(a, p) > RANGE_FAR_DEG:
+                far.append(f"{A['props']['name']} (in {P['props']['name']}?)"); continue
+            if off > 0.5:
+                outside.append(f"{A['props']['name']} ({off:.0%} outside {P['props']['name']})")
+            grow.append(a)
+        if grow:
+            P["G"] = polys(shapely.union_all([p] + grow))
     log(f"  {moved} ranges made part of the one they lie in; {cut} overlaps of ranges cut; dropped, under another's name: {sorted(gone)}")
+    log(f"  ranges mostly outside their whole (grown into it -- check part_of): {len(outside)}: {outside[:40]}")
+    log(f"  ranges far from their whole (left as they are -- part_of likely wrong): {len(far)}: {far}")
 
 
 # THE VALLEYS BETWEEN THE RANGES (2026-12-04): the low ground the ranges leave -- within a range, between its parts
@@ -949,6 +981,7 @@ def hand_areas(out):
         if A["props"]["name"] in RENAME:
             A["props"]["name"], wd = RENAME[A["props"]["name"]]
             A["props"]["wikidata"] = wd or A["props"]["wikidata"]
+            A["props"]["name_en"] = None                     # (Natural Earth's English name was the old one's)
     out[:] = [A for A in out if A["props"]["name"] not in DROP]
     by = {A["props"]["name"]: A for A in out}
     for name, (others, more) in MERGE.items():
@@ -1144,10 +1177,28 @@ def setup():
     return S
 
 
-def across(A, S):
+SEA_TIE_DEG = 0.02   # (a sea's outline within this of another sea's: a line between two waters, kept as a line across)
+
+
+def across(A, S, waters=None):
     """an area's lines across: all of its outline that is on its side of the coast (a sea's in the water, a range's on
-    the land). Each piece ends exactly on the coast (it was cut there). -> [coords]"""
-    return on_side(shapely.boundary(A["G"]), A["G"], A["mask"], S, ALONG_KM)
+    the land). Each piece ends exactly on the coast (it was cut there). -> [coords]
+    (2026-12-12, the user's: "we should only add new lines within the sea") A SEA'S OUTLINE IS A LINE ACROSS ONLY WHERE IT
+    MEETS ANOTHER WATER: where Natural Earth's sea meets Natural Earth's land, that is its coast -- coarser than the
+    map's, a few km off it, and around the Bahamas it cut the North Atlantic's water into faces no sea took (a hole
+    over Little Bahama Bank). There the map's own coast bounds the sea. `waters`: (tree, outlines) of the other water
+    areas; an outline drawn by hand (SHAPES: the straits) is kept whole."""
+    B = shapely.boundary(A["G"])
+    if A["mask"] == "water" and waters is not None and not A.get("hand"):
+        tree, geoms = waters
+        others = [geoms[i] for i in tree.query(shapely.buffer(A["G"], SEA_TIE_DEG)).tolist() if geoms[i] is not A["G"]]
+        if not others:
+            return []
+        near = shapely.buffer(shapely.union_all([shapely.boundary(g) for g in others]), SEA_TIE_DEG)
+        B = shapely.intersection(B, near)
+        if B.is_empty:
+            return []
+    return on_side(B, A["G"], A["mask"], S, ALONG_KM)
 
 
 def on_side(B, G, mask, S, near_km=None):
@@ -1578,13 +1629,77 @@ def faces_of(n, A, S, atree, ageoms, gtree, areas):
             continue
         if share(f, G) >= 0.5:
             out.append(f)
-        elif 2 * f.area / max(f.length, 1e-12) < SLIVER_DEG:
+        elif 2 * f.area / max(f.length, 1e-12) < SLIVER_DEG or (A["mask"] == "water" and unclaimed(f, gtree, areas)):
             around = shapely.buffer(f, SLIVER_DEG)
             best = max(((shapely.intersection(areas[i]["G"], around).area, i) for i in gtree.query(around).tolist()
                         if areas[i]["mask"] == A["mask"] and areas[i]["props"]["kind"] not in WHOLE), default=(0, None))
             if best[1] == n and best[0] > 0 and share(f, G) >= max(share(f, areas[i]["G"]) for i in gtree.query(f).tolist()):
                 out.append(f)
     return out
+
+
+def unclaimed(f, gtree, areas):
+    """(2026-12-12) water that lies mostly in no water area's outline (Natural Earth's seas have gaps: its land is
+    coarser than the map's) -- it goes, as a sliver does, to the area it borders most"""
+    return all(share(f, areas[i]["G"]) < 0.5 for i in gtree.query(f).tolist()
+               if areas[i]["mask"] == "water" and areas[i]["props"]["kind"] not in WHOLE)
+
+
+def smaller_wins(out, areas_G):
+    """(2026-12-12, the user's: the Strait of Gibraltar "gets only a tiny area near the coast instead of its full width")
+    WATER IS ONE AREA'S: a face two water areas both take goes to the smaller (by its outline) -- the strait over the
+    Alboran Sea and the North Atlantic, a gulf over its sea; the line between them then lies inside one area and goes
+    (write.py). A sea's children are its parts by `part_of` (sea_parents), not by overlap."""
+    order = sorted((k for k, r in enumerate(out) if r["props"].get("mask") == "water" and r["faces"]), key=lambda k: areas_G[k].area)
+    claimed, dropped = [], 0
+    for k in order:
+        faces = [shapely.from_wkb(w) for w in out[k]["faces"]]
+        if claimed:
+            tree = STRtree(claimed)
+            keep = []
+            for f in faces:
+                hit = tree.query(f).tolist()
+                if hit and shapely.intersection(f, shapely.union_all([claimed[i] for i in hit])).area >= 0.5 * f.area:
+                    dropped += 1; continue
+                keep.append(f)
+            faces = keep
+        out[k]["faces"] = [shapely.to_wkb(f) for f in faces]
+        claimed += faces
+    log(f"smaller_wins: {dropped} faces of water given to a smaller area over them")
+
+
+SEA_PARENT_SHARE = 0.12   # (a sea opening into a larger one along this much of its outline at least: part of it)
+
+
+def sea_parents(out, areas_G):
+    """(2026-12-12, the user's: "when the Indian Ocean is selected it includes the Arabian Sea ... except where seas are
+    almost fully separated, the Mediterranean not in the Atlantic, the Black Sea not within others") EACH SEA'S PARENT,
+    proposed: the larger water area it opens into along the most of its outline, if that is SEA_PARENT_SHARE of it or
+    more -- a gulf wide open to its sea; not a sea behind a strait (the Mediterranean, the Black Sea, the Red Sea, the
+    Baltic). A strait has no parent and is none. The user corrects them in data/map/seas.csv (its keep column)."""
+    W = [k for k, r in enumerate(out) if r["props"].get("mask") == "water" and r["faces"]]
+    geom = {k: shapely.union_all([shapely.from_wkb(w) for w in out[k]["faces"]]) for k in W}
+    tree = STRtree([geom[k] for k in W])
+    n = 0
+    for a, k in enumerate(W):
+        P = out[k]["props"]
+        if P.get("kind") in ("strait", "ocean") or P.get("part_of"):
+            continue
+        g = geom[k]
+        rim = shapely.boundary(g)
+        if rim.length == 0:
+            continue
+        best = None
+        for b in tree.query(shapely.buffer(g, 0.01)).tolist():
+            j = W[b]
+            if j == k or out[j]["props"].get("kind") == "strait" or geom[j].area <= g.area:
+                continue
+            s = shapely.intersection(rim, shapely.buffer(geom[j], 0.01)).length / rim.length
+            if best is None or s > best[0]:
+                best = (s, j)
+        if best and best[0] >= SEA_PARENT_SHARE:
+            P["part_of"] = out[best[1]]["props"]["name"]; n += 1
+    log(f"sea_parents: {n} seas given the larger water they open into as parent")
 
 
 def ends_onto_lines(lines, tol=1e-5):
@@ -1681,10 +1796,16 @@ def main():
 
     # ---- the lines across, all areas' together: shared pieces once, crossings noded; their ends into the coast
     pieces = []
+    # (2026-12-12: the first try kept a sea's outline only where it met another water -- `waters` to across(); Natural
+    #  Earth's seas leave gaps between them, the large seas lost their closing lines and with them their water: the
+    #  North Sea, the Mediterranean, the North Pacific left with a few km². Not passed: a sea's whole outline is a line
+    #  across again; the Bahamas' hole is water no outline holds, given to the sea it borders (unclaimed), and the line
+    #  round it, inside one sea, goes in write.py)
+    waters = None
     for n, A in enumerate(areas):
         if A["props"]["kind"] in WHOLE or A["props"]["kind"] == "lake":
             continue
-        pieces += [shapely.linestrings(c) for c in across(A, S)]
+        pieces += [shapely.linestrings(c) for c in across(A, S, waters)]
         if n % 200 == 0:
             log(f"  {n}/{len(areas)} areas, {len(pieces)} lines across")
     lines, added = into_coast(pieces, S, near_km=ALONG_KM, hug_arcs=True)
@@ -1705,7 +1826,7 @@ def main():
     gtree = STRtree([A["G"] for A in areas])
     out, empty = [], []
     for n, A in enumerate(areas):
-        rec = {"props": A["props"], "faces": [], "lakes": []}
+        rec = {"props": A["props"], "faces": [], "lakes": [], "_G": A["G"]}
         if A["props"]["kind"] != "lake":
             rec["faces"] = [shapely.to_wkb(f) for f in faces_of(n, A, S, atree, ageoms, gtree, areas)]
         if not rec["faces"] and A["mask"] == "water" and lake_tree is not None:    # (the Caspian: its lakes)
@@ -1717,6 +1838,11 @@ def main():
         if n % 100 == 0:
             log(f"  {n}/{len(areas)} areas cut into faces")
     log(len(out), "areas:", dict(collections.Counter(r["props"]["kind"] for r in out).most_common()), f"; {len(empty)} with nothing of the map's own:", empty[:40])
+    smaller_wins(out, [r.pop("_G") for r in out])
+    sea_parents(out, None)
+    small = [r["props"]["name"] for r in out if r["props"].get("mask") == "water" and not r["faces"] and not r["lakes"]]
+    out[:] = [r for r in out if r["faces"] or r["lakes"]]
+    log(f"  water areas left with nothing after smaller_wins: {small}")
     cf, rf = refit_faces(S["T"], added)
     pickle.dump({"arcs": [(a.c, a.kind, a.src, a.cut) for a in arcs], "ring_arcs": ring_arcs, "areas": out,
                  "country_faces": cf, "region_faces": rf},
@@ -1756,6 +1882,17 @@ SELECT ?item ?l ?c ?e ?n WHERE {{ VALUES ?cls {{ {cls} }} ?item wdt:P31 ?cls . ?
             out[q] = [b["l"]["value"], float(m.group(1)), float(m.group(2)), e, int(b["n"]["value"])]
         json.dump(out, open(path, "w"), ensure_ascii=False)
     got = json.load(open(path))
+    # (2026-12-12) a Natural Earth peak of no Wikidata item: the item of its name within PEAK_NEAR_KM (Monte Etna, Vesuvio --
+    # so its class is known: a volcano; only for that, "_wd": the row's wikidata is its key in the list, kept as it is)
+    norm = lambda s: re.sub(r"^(mount|mt\.?|monte|volc[aá]n|gunung|pico|cerro|nevado) |( volcano)$", "", (s or "").lower()).strip()
+    for r in have:
+        if r["kind"] == "peak" and not r.get("wikidata"):
+            names = {norm(r["name"]), norm(r.get("name_en"))} - {""}
+            near = [(geo.length_km(np.array([[r["lon"], r["lat"]], [lon, lat]])), q) for q, (name, lon, lat, e, n) in got.items()
+                    if norm(name) in names and abs(lon - r["lon"]) < 0.2 and abs(lat - r["lat"]) < 0.2]
+            near = [x for x in near if x[0] <= PEAK_NEAR_KM]
+            if near:
+                r["_wd"] = min(near)[1]
     qs = {r["wikidata"] for r in have if r.get("wikidata")}
     P = np.array([[r["lon"], r["lat"]] for r in have if r["kind"] == "peak"])
     xyz = lambda a: geo.to_xyz(np.asarray(a, dtype=float))
@@ -1778,6 +1915,21 @@ SELECT ?item ?l ?c ?e ?n WHERE {{ VALUES ?cls {{ {cls} }} ?item wdt:P31 ?cls . ?
     return out
 
 
+# (2026-12-12, the user: "different icons for volcano vs mountain") A VOLCANO: a peak Wikidata calls one -- any class of
+# its (P31) named so: a stratovolcano, a shield volcano, a caldera, a cinder cone, a lava dome, a maar...
+VOLCANO_CLASS = re.compile(r"volcan|caldera|cinder cone|scoria cone|lava dome|maar|tuya|tuff cone|tuff ring", re.I)
+
+
+def volcanoes(pts):
+    from points import wd_classes
+    cls = wd_classes([r.get("wikidata") or r.get("_wd") for r in pts if r["kind"] == "peak"])
+    n = 0
+    for r in pts:
+        if r["kind"] == "peak" and any(VOLCANO_CLASS.search(c) for c in cls.get(r.get("wikidata") or r.get("_wd")) or []):
+            r["kind"] = "volcano"; n += 1
+    log(n, "peaks are volcanoes (Wikidata's classes)")
+
+
 NATURE_COLUMNS = ["name", "lon", "lat", "kind", "elevation_m", "rank", "name_en", "wikidata"]
 
 
@@ -1798,9 +1950,10 @@ def natural_points():
                         "kind": kind, "elevation_m": int(el) if el not in (None, "", -99, -9999) else None,
                         "rank": p.get("scalerank"), "wikidata": p.get("wikidataid") or None})
     pts += wd_peaks(pts)
+    volcanoes(pts)
     pts.sort(key=lambda r: (99 if r["rank"] is None else r["rank"], -(r["elevation_m"] or 0)))
-    path = os.path.join(ROOT, "data/map/natural_points.csv")
-    write_points(pts, NATURE_COLUMNS, path)
+    path = "data/map/natural_points.<main|more>.csv"
+    write_points(pts, NATURE_COLUMNS, "natural_points")
     log(f"{path}: {len(pts)} points ({dict(collections.Counter(r['kind'] for r in pts))}); left out {dict(why)}")
 
 

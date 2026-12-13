@@ -67,7 +67,7 @@ export function createPractice({ loadLang }) {
       const gen = await loadSentences({ dict: d, level: 3, scenes: false, lang });
       return { d, meaning: gen.meaning, say: await sayerFor(gen, lang, Math.random), exact: await sayerFor({ ...gen, sayers: undefined }, lang, null) };
     }
-    const meaning = await loadMeaning("data/world/categories.txt", "data/world/meaning.tsv", d);
+    const meaning = await loadMeaning("data/world/categories.txt", "generated/world/meaning.tsv", d);
     return { d, meaning, say: await sayerFor({ meaning }, lang, Math.random), exact: await sayerFor({ meaning }, lang, null) };
   });
   // the grammar ladder of a language and a level (engine/build.js): `exact` for the ladder shown, free for exercises

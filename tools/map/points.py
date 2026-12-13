@@ -1,7 +1,7 @@
 """STAGE 5 -- THE POINTS: cities of 100,000 people or more (70,000 in Europe: MIN_POP_BY, by the continents
 local/map/full/world.topo.json gives the states and countries), and monuments with 100,000 visitors a year or more.
 
-    local/venv/bin/python tools/map/points.py [cities] [monuments] [airports]   # -> data/map/cities.csv, monuments.csv, airports.csv
+    local/venv/bin/python tools/map/points.py [cities] [monuments] [airports]   # -> data/map/cities, monuments, airports .main.csv + .more.csv (tools/map/lists.py)
 
 CITIES (layer 6): every place=city or place=town node OSM has, with its population tag -- or, where it has none (or
 none that reads as a number), the latest population Wikidata gives the item the node links to (P1082, by its date).
@@ -34,7 +34,7 @@ them (AIRPORT_LEVELS).
 All get the country and state they are in from the map's own faces (local/map/work/topology.pkl), so a point and the polygon it
 is drawn on always agree.
 """
-import os, sys, re, csv, json, time, pickle, collections
+import os, sys, re, io, csv, json, time, pickle, collections
 import numpy as np, requests, shapely
 from shapely import STRtree
 
@@ -44,7 +44,28 @@ import config, wdnames, citiescsv
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 RAW = os.path.join(ROOT, "local/map/raw")
 MIN_POP = 100_000
-ALSO_CITIES = {"Q4011", "Q4074", "Q6226", "Q783210", "Q646225",   # (2026-12-06: St Albans, Bracknell, Woking -- in the Greater London conurbation, data/map/cities.csv)
+ALSO_CITIES = {"Q4011", "Q4074", "Q6226", "Q783210", "Q646225",
+    "Q208750", "Q192904", "Q146363", "Q156080", "Q48194", "Q146342", "Q191793", "Q191805", "Q146307", "Q146356",   # (2026-12-10, user: Prievidza;
+    # Czechia's Havířov, Most, Opava, Frýdek-Místek, Teplice, Karviná, Mladá Boleslav, Děčín, Chomutov -- 42-69k)
+    "Q3634988", "Q7187342", "Q3695618", "Q2592708", "Q3075413", "Q4518335", "Q2449537", "Q2657702", "Q99735485", "Q3049021", "Q3696367",   # (2026-12-10, user: Pakistan's
+    "Q3246361", "Q4519132",   # Barikot, Phool Nagar, ... Shabqadar -- 2023 census by Wikipedia, CITY_POPULATION)
+    "Q988103", "Q18572348", "Q6433723", "Q3243452", "Q7504795", "Q954036", "Q2977109", "Q4311575", "Q2998238", "Q2662991",   # (2026-12-10, user: Pakistan's Kahuta,
+    "Q3251369", "Q3695872", "Q2985681", "Q5683547", "Q3695697",   # Bholari, Kot Abdul Malik, Jampur, ... Lala Musa -- 2023 census by Wikipedia, CITY_POPULATION)
+    "Q1251249", "Q2580069", "Q5445217",   # (2026-12-10, user: Pakistan's Vehari, Hub -- by Karachi --, Ferozewala -- by Lahore; CITY_ITEM, CITY_POPULATION)
+    "Q10269065", "Q446394",   # (2026-12-10, user: Pakistan's Dunyapur, Malakwal -- their tehsils' counts were taken; the town's, CITY_POPULATION, under 100,000)
+    "Q944395", "Q1014375", "Q1247205",   # (2026-12-10, user: Afghanistan's Charikar, Khulm, Khan Abad -- CITY_POPULATION)
+    "Q532244", "Q2580112", "Q130329704", "Q5276491", "Q3695300", "Q6403122", "Q3776565", "Q5278157", "Q2353077", "Q33687",   # (2026-12-10, user: Pakistan's Uch, Dera Allah Yar, ... Tando Jam -- 42 towns of 74-99k, 2023 census by Wikipedia's ranking; CITY_POPULATION)
+    "Q520821", "Q5491590", "Q6444811", "Q3243491", "Q3695832", "Q7798734", "Q3695904", "Q64181", "Q5105558", "Q6138129",
+    "Q1226177", "Q3246255", "Q3246396", "Q1069835", "Q141592159", "Q3321376", "Q1740586", "Q5555250", "Q56304924", "Q250478",
+    "Q3246249", "Q8076090", "Q268353", "Q7131436", "Q3249151", "Q7124531", "Q3308397", "Q4460662", "Q7267726", "Q252748",
+    "Q6787679", "Q7682470",
+    "Q3695624", "Q5208782", "Q3306408", "Q30304289",   # (2026-12-11, user: Pakistan's Kandhkot, Daharki, Mirpur Mathelo, Taxila -- 2023 census under 100,000; CITY_POPULATION)
+    "Q3472203", "Q4726830", "Q3243456", "Q3696284", "Q3777358", "Q3250492", "Q2578608", "Q2364754", "Q71037", "Q3321393",   # (2026-12-10, user: Pakistan's Sanghar, Alipur, ... Khairpur Nathan Shah -- 50 towns of 50-74k, Gwadar and Sahiwal (Sargodha) among them, listed before at 140k and 260k, 2023 census by Wikipedia's ranking; CITY_POPULATION; Makli has no item: by its node, Khalabat by EXTRA_PLACES)
+    "Q3695838", "Q6965345", "Q61072313", "Q6540185", "Q7195018", "Q2580372", "Q3694562", "Q3695241", "Q3696336", "Q86001810",
+    "Q55615610", "Q8050625", "Q3321415", "Q6433737", "Q5519605", "Q3243495", "Q13641386", "Q2579936", "Q3248274", "Q12126543",
+    "Q19462750", "Q4159993", "Q13139064", "Q3694673", "Q142571", "Q4494956", "Q6076674", "node/767436872", "Q3695612", "Q16319283",
+    "Q3298223", "Q10280269", "Q15244462", "Q27212", "Q7876431", "Q21854871", "Q10304899", "Q28105395", "Q580533", "Q7399661",
+    "Q21879823",   # (2026-12-10, user: Austria's Dornbirn -- 51k)   # (2026-12-06: St Albans, Bracknell, Woking -- in the Greater London conurbation, data/map/cities.csv)
     "Q765806", "Q3015863", "Q1820789", "Q720710", "Q720392", "Q720048", "Q720064", "Q643359", "Q765594", "Q720616", "Q645855",   # (2026-12-09, user: Iran's
     "Q2427450", "Q720689", "Q888926", "Q720045", "Q720657", "Q643166", "Q720059", "Q719776", "Q772940", "Q4168823", "Q888697",   # Salmas ... Golpayegan,
     "Q518985", "Q862519", "Q7135454", "Q2629400", "Q2438632", "Q720750", "Q1773455", "Q1773458", "Q783176", "Q655078", "Q814594",   # 62 towns; Nurabad twice:
@@ -137,8 +158,16 @@ ALSO_CITIES = {"Q4011", "Q4074", "Q6226", "Q783210", "Q646225",   # (2026-12-06:
                "Q4190", "Q4045", "Q33581", "Q2751", "Q155993", "Q483522", "Q178582", "Q82500", "Q29303", "Q6454", "Q157032", "Q9125", "Q7024", "Q133315", "Q183551", "Q179815", "Q209055", "Q776662", "Q204720", "Q549761", "Q180918", "Q5420", "Q3617", "Q4686", "Q205905", "Q27168", "Q190235", "Q27119", "Q27116", "Q102158", "Q194452", "Q230628", "Q235571", "Q1722", "Q542678", "Q225376", "Q737270", "Q2320876", "Q27176", "Q27274", "Q7672929", "Q276747", "Q1683958", "Q867586"}   # (2026-11-28: Mafraq, 60,000, Madaba, 65,000, As-Salt, 89,000 -- Jordan; Dubrovnik, 42,000; Rustaq, 56,000, Ibri, 98,000, Sur, 120,000 -- Oman; Seiyun, Yemen, 120,000; Al-Baha, 95,000, Rabigh, 92,000, Tabarjal, 49,000 -- Saudi Arabia) (2026-11-27: Erdenet, 87,000, Darkhan, 75,000 -- Mongolia; Karakol, Kyrgyzstan, 84,000; Narva, 53,000; Randers, Horsens, Kolding, Vejle, 59-63,000; Lancaster, 46,000; Varaždin, 36,000; Karlovac, 42,000; Slavonski Brod, 45,000; Paphos; Canterbury, 43,000; Durham, 42,000; Hereford, 59,000; Warwick, 31,000; Torquay, 65,000; Paignton, 50,000; Calais, 67,000; Prilep, 63,000; Lugano, 67,000; Limerick, 58,000; Waterford, 60,000; Sloviansk, 40,000 by OSM now, 106,000 before the war; Siena, 54,000; Kladno, 67,000; Villach, Wels, St. Pölten -- Lower Austria's capital --, 60,000 each) (2026-11-26: Fujairah, OSM's 94,000 -- an emirate's capital; Zamora, Ávila, Segovia, Mérida -- Spanish provincial and regional capitals of 50-60,000, by OSM node: Zamora's and Ávila's items there are their towns'; Passau, 54,000)   # (2026-11-09: Kalamata, Serres, Katerini, Xanthi, Rhodes, Chania, Trikala, Alexandroupolis -- Greek cities of 45-62,000 wanted on the map)   # (under the floor, wanted all the same, by Wikidata item -- or by OSM node, where the node names none: Zadar, Pula, Martin, Trnava, Trenčín, Poprad, Chalcis, Nizwa, Karlovy Vary, Jihlava, Pisa, Fulda)
 MONUMENT_NAMES = {"Q3491338": "Bohemian Switzerland National Park"}   # (the English name wanted, over Wikidata's label: České Švýcarsko)
 CITY_ALIAS = {"Q2427450": "Talesh", "Q720750": "Khomein", "Q572366": "Sverdlovsk", "Q955359": "Svetlogorsk", "Q200905": "Zhodino", "Q909612": "Rechitsa", "Q4702167": "Hofuf", "Q487689": "Jalal-Abad", "Q2773": "Braunschweig", "Q4062": "Hameln", "Q1822804": "Al-Thawrah", "Q75621": "Salamiyya"}   # (2026-11-28) other names a city goes by, written after a slash in data/map/cities.csv ("Al Ahsa/Hofuf"): in its tooltip, matched by search and the games
-CITY_ITEM = {"node/163298513": "Q12164", "node/11092959754": "Q488869", "node/240126519": "Q3994", "node/240047795": "Q3942", "node/246974873": "Q4178", "node/572557865": "Q173545"}   # (2026-11-29) the Wikidata item a node should name: Kempten's and Aschaffenburg's name their inner towns' items, Wetzlar's none (its population then Wikidata's); 2026-12-01: Arroyo de la Miel-Benalmádena Costa's node is Benalmádena's, Ponferrada's its municipality's (63,186; the town item 38,961)
-CITY_NAMES = {"Q238217": "Daraa", "Q175923": "Jableh",   # (2026-12-07: OSM's Dar'a, Jable)
+CITY_ITEM = {"node/290392914": "Q4726830", "node/4089248793": "Q3696284", "node/89383797": "Q3250492", "node/4307674400": "Q3321393", "node/1932752713": "Q61072313", "node/2992443535": "Q2580372", "node/895554359": "Q3694562", "node/290394056": "Q86001810", "node/89420944": "Q5519605", "node/2980368195": "Q3243495", "node/2487039858": "Q13641386", "node/8488590709": "Q2579936", "node/3105923429": "Q7399661", "node/2756053459": "Q13139064", "node/89460058": "Q7876431", "node/2517865351": "Q21854871", "node/1932752691": "Q28105395",   # (2026-12-10, user: Pakistan's 50 more -- their nodes untagged or tagged otherwise: Sahiwal's with the tehsil)
+    "node/2992365369": "Q2580112", "node/867737724": "Q130329704", "node/251156411": "Q3695300", "node/282302998": "Q3776565", "node/89437566": "Q33687", "node/3962599957": "Q7798734", "node/89404097": "Q64181", "node/279654090": "Q6138129", "node/8660800791": "Q141592159", "node/66319295": "Q5555250", "node/3315115680": "Q56304924", "node/2936255027": "Q250478", "node/2571130930": "Q268353", "node/2771687204": "Q7124531", "node/256824759": "Q4460662", "node/2907888325": "Q7267726",   # (2026-12-10, user: Pakistan's 42 -- their nodes untagged or tagged otherwise)
+    "node/3070502506": "Q3634988", "node/251316988": "Q7187342", "node/3467286705": "Q3695618", "node/2421644170": "Q4518335", "node/271909324": "Q2449537", "node/603555700": "Q99735485", "node/282300023": "Q3243452", "node/8455746340": "Q1251249", "node/253185684": "Q2580069", "node/9325952207": "Q5445217", "node/1129900561": "Q1247205", "node/163298513": "Q12164", "node/11092959754": "Q488869", "node/240126519": "Q3994", "node/240047795": "Q3942", "node/246974873": "Q4178", "node/572557865": "Q173545"}   # (2026-11-29) the Wikidata item a node should name: Kempten's and Aschaffenburg's name their inner towns' items, Wetzlar's none (its population then Wikidata's); 2026-12-01: Arroyo de la Miel-Benalmádena Costa's node is Benalmádena's, Ponferrada's its municipality's (63,186; the town item 38,961)
+CITY_NAMES = {"Q10280269": "Fatehpur", "Q61072313": "Mehar", "Q580533": "Gwadar", "Q6540185": "Liaqatpur", "Q71037": "Hasan Abdal", "Q6076674": "Pir Jo Goth", "Q4494956": "Khalabat",   # (2026-12-10, user: OSM's Mehar Taluka, Gwādar, Liaquatpur, Pir jo Goth, Fateh Pur, Khalabat Township; Hasan Abdal's name begins with a mark)
+    "Q532244": "Uch", "Q6138129": "Takht-i-Bahi", "Q1069835": "Chenab Nagar", "Q268353": "Alipur Chatha", "Q3249151": "Bahrain",   # (2026-12-10, user: OSM's Uch Sharif, Takht Bhai, Rabwah, Ali Pur Chatha, Behrain)
+    "Q238217": "Daraa", "Q175923": "Jableh",   # (2026-12-07: OSM's Dar'a, Jable)
+    "Q1014375": "Khulm", "Q1247205": "Khan Abad",
+    "Q1250229": "Chishtian", "Q5445217": "Ferozewala",
+    "Q3695697": "Lala Musa", "Q2985681": "Dipalpur",
+    "Q3243471": "Taunsa",   # (2026-12-10, user: OSM's Taunsa Sharif)   # (2026-12-10, user: OSM's Lalamusa, Depalpur)   # (2026-12-10, user: OSM's Chishtian Sharif)   # (2026-12-10, user: Wikidata's Kholm; Khan Abad's OSM node has only Pashto names)
     "Q2427450": "Hashtpar", "Q719776": "Omidiyeh", "Q2438632": "Bumahen", "node/4441227123": "Zarrin Shahr", "Q720750": "Khomeyn",   # (2026-12-09, user's spellings: OSM's Talesh, Omidieh, Bumehen, Zarrinshahr, Khomein; Bandar Kangan added then dropped, 2026-12-10: too small)
     "Q3160754": "Jalawla", "Q25630332": "Said Sadiq", "Q4165411": "Suq al-Shuyukh", "Q1023334": "Tuz Khurmatu", "Q4523051": "Al-Shirqat",
     "Q2350519": "Al-Hay", "node/2487995243": "Al-Aziziyah", "node/2093693402": "Al-Iskandariya", "node/2482665099": "Al-Nasr",   # (2026-12-07: OSM's Gulala, Saidsadiq,
@@ -183,7 +212,13 @@ PROPER_UNDER = 0.95
 METRO_NOT = {"Q26590", "Q738353", "Q328846"}
 # OSM places that are no towns, without a Wikidata item (hidden till 2026-11-26 by a filter's slip, view.js): a node named
 # CAPITAL RIFT on Bouvet Island, Chinese development zones, Indian villages with a district's count
-NOT_CITIES = {"node/10060610996", "node/246215983", "node/246987846",   # (2026-11-30: Uzbekistan's Pskent, Quva, Asaka)
+NOT_CITIES = {"node/1141791875", "node/918147526",   # (2026-12-12, user: Zambia's Mumbwa and Serenje -- small towns, OSM's counts their districts')
+    "node/253748822",   # (2026-12-10: OSM's untagged "Joharabad" -- Jauharabad's second node, EXTRA_PLACES has it)
+    "node/2091003080", "node/4029819717", "node/2676932805",   # (2026-12-10, user: Pakistan's Naushehra -- Punjab's, not Nowshera --, Skardu, Dadyal)
+    "node/2674313017",   # (2026-12-10, user: Forward Kahuta, Azad Kashmir -- its tehsil's count; Kahuta by Rawalpindi instead)
+    "node/1938752882", "node/5531917208", "node/1029602169", "node/6453095507", "node/2479350717", "node/279777458",   # (2026-12-10, user: Pakistan's Surab, Bhimber, Bhawana, Allai, Islamkot, Mastuj -- small towns with their tehsils' counts)
+    "node/312726837", "node/2388513950", "node/318097349",   # (2026-12-10, user: Afghanistan's Balkh, Pul-i-Alam, Sar-e Pol)
+    "node/10060610996", "node/246215983", "node/246987846",   # (2026-11-30: Uzbekistan's Pskent, Quva, Asaka)
     "node/2421209186", "node/836434376",   # (2026-12-09, user: Iran's Rudsar, Amiriyeh -- counties' figures, 140k and 190k)
     "node/2487918582", "node/348089814", "node/4389450002", "node/9641985372", "node/2488475713", "node/2486329955", "node/1418004700",   # (2026-12-07,
     # user: Iraq's Abu al-Khaseeb, Kufa, Al-Midaina, Al-Faw, Yathrib, Jurf al-Sakhar, Bardarash)
@@ -338,6 +373,7 @@ CITY_PLACE = {"Q199440": ("MX", "MX-BCN"), "Q923525": ("CO", "CO-NSA"), "Q14773"
 MUNICIPAL_BY_WIKIDATA = {"ES"}
 COUNTY_MAX = 500_000
 STATE_CAPITAL = {"Q173545",   # (2026-12-07, user: Hama, its governorate's seat -- its OSM node names no item, CITY_ITEM)
+    "Q605544",   # (2026-12-10, user: Halabja, Halabja Governorate's seat, IQ-HA -- the map's regions have it in Sulaymaniyah, so Wikidata's seat never matched)
     "Q189502", "Q180131", "Q206895", "Q6817536", "Q75445", "Q80036",   # (2026-12-02: Yozgat; Amasya, its province's seat -- neither OSM nor the region's Wikidata seat came through)
                  "Q16251875",   # (2026-12-02: Mardin -- the map's row is Artuklu, its central district, named Mardin; Wikidata's seat is the old town's item)
                  "Q31925679", "Q5836", "Q24008392",   # (2026-11-30: Valladolid, Castile and León's seat; Toledo, Castilla-La Mancha's; Vitoria-Gasteiz, the Basque Country's -- OSM tags none)
@@ -357,8 +393,39 @@ NO_STATE_CAPITALS = {"DK", "KG", "AM", "GE"}
 # sessions, their capitals Mumbai and Bengaluru)
 NOT_STATE_CAPITAL = {"Q93347", "Q37776", "Q47554", "Q104720", "Q1513", "Q270176"}
 # PLACES OSM MAPS AS AN AREA, not a place node (local/map/raw/osm_places.json holds nodes only): written as one, at its centre
-EXTRA_PLACES = [{"type": "way", "id": 287897721, "lat": 34.0013, "lon": 44.1528, "tags": {"name": "بلد", "name:en": "Balad", "place": "town", "wikidata": "Q1029645"}}]   # (2026-12-07, user: Iraq's Balad)
-CITY_POPULATION = {"Q7135454": 97_464, "Q1773455": 93_836,   # (2026-12-09: Iran's Parand, Alvand -- 2016 census by Wikidata; OSM's 450,000 and Mohammadiyeh's 90,513 copied)
+EXTRA_PLACES = [{"type": "wikidata", "id": "Q4494956", "lat": 34.0201, "lon": 72.9099, "tags": {"name": "کھلابٹ", "name:en": "Khalabat", "place": "town", "wikidata": "Q4494956"}},   # (2026-12-10, user: Khyber Pakhtunkhwa's Khalabat Township -- a suburb in OSM, not in the extract; at its point)
+    {"type": "wikidata", "id": "Q3075413", "lat": 32.2919, "lon": 72.2736, "tags": {"name": "جوہرآباد", "name:en": "Jauharabad", "place": "town", "wikidata": "Q3075413"}},   # (2026-12-10, user: Punjab's Jauharabad -- no place in the OSM extract; at Wikipedia's point)
+    {"type": "wikidata", "id": "Q18572348", "lat": 25.3167, "lon": 68.2167, "tags": {"name": "بھولاری", "name:en": "Bholari", "place": "town", "wikidata": "Q18572348"}},   # (2026-12-10, user: Sindh's Bholari -- no place in OSM, only its station; at Wikidata's point)
+    {"type": "way", "id": 287897721, "lat": 34.0013, "lon": 44.1528, "tags": {"name": "بلد", "name:en": "Balad", "place": "town", "wikidata": "Q1029645"}}]   # (2026-12-07, user: Iraq's Balad)
+SHARED_KM = 50   # (one round urban figure of two cities this near: their common area -- the urban figures, below)
+CITY_POPULATION = {"Q3808": 5_027_120,   # (2026-12-12, user: Yaoundé: 2026 projection -- OSM's count a district's or region's)
+    "Q528432": 657_875,   # (2026-12-12, user: Bamenda: 2026 projection -- OSM's count a district's or region's)
+    "Q157915": 402_371,   # (2026-12-12, user: Garoua: 2026 projection -- OSM's count a district's or region's)
+    "Q312209": 90_090,   # (2026-12-12, user: Buea: 2005 census (the projection, 47k, below it) -- OSM's count a district's or region's)
+    "Q745906": 231_257,   # (2026-12-12, user: Ngaoundéré: 2026 projection -- OSM's count a district's or region's)
+    "Q910616": 87_875,   # (2026-12-12, user: Ebolowa: 2026 projection -- OSM's count a district's or region's)
+    "Q2708429": 25_199,   # (2026-12-12, user: Kaélé: 2026 projection -- OSM's count a district's or region's)
+    "Q239580": 625_000,   # (2026-12-12, user: Kitwe: 2022 census -- OSM's count a district's or region's)
+    "Q856151": 141_800,   # (2026-12-12, user: Chipata: 2022 census -- OSM's count a district's or region's)
+    "Q219671": 624_579,   # (2026-12-12, user: Ndola: 2022 census -- OSM's count a district's or region's)
+    "Q1022290": 71_573,   # (2026-12-12, user: Kafue: 2010 census -- OSM's count a district's or region's)
+    "Q644799": 148_972,   # (2026-12-12, user: Mongu: 2022 census -- OSM's count a district's or region's)
+    "Q871209": 90_856,   # (2026-12-12, user: Solwezi -- OSM's 1,000,000 a guess; the 2010 census, the last count Wikipedia and Wikidata give)
+    "Q141844": 298_126,   # (2026-12-12, user: Gatineau -- not the Ottawa urban area's 1,068,821 (2024), Wikidata)
+    "Q608985": 55_222,   # (2026-12-12, user: Elda -- not the Elda-Petrer urban area's (2025), Wikidata)
+    "Q1751353": 34_022,   # (2026-12-12, user: Petrer -- likewise (2025), Wikidata)
+    "Q818824": 319_941,   # (2026-12-12, user: Maroua -- OSM's 3,119,000 is the Far North region's; Wikipedia's 2026 projection)
+    "Q523778": 538_344, "Q3695624": 99_155, "Q5208782": 90_177, "Q3306408": 74_651, "Q30304289": 75_444,   # (2026-12-11, user: Pakistan's Sahiwal, Kandhkot, Daharki, Mirpur Mathelo, Taxila -- 2023 census by Wikipedia; listed at 390k, 100k, 100k, 100k, 120k)
+    "Q3472203": 74_112, "Q4726830": 74_095, "Q3243456": 73_967, "Q3696284": 72_040, "Q3777358": 70_921, "Q3250492": 71_094, "Q580533": 70_852, "Q2578608": 70_759, "Q2364754": 69_300, "Q71037": 69_529, "Q3321393": 68_622, "Q3695838": 67_164, "Q6965345": 67_137, "Q61072313": 67_082, "Q6540185": 66_933, "Q7195018": 66_511, "Q2580372": 64_632, "Q3694562": 63_810, "Q3695241": 63_411, "Q3696336": 62_453, "Q86001810": 62_184, "Q55615610": 60_941, "Q8050625": 60_738, "Q3321415": 60_131, "Q6433737": 59_870, "Q5519605": 59_790, "Q3243495": 59_639, "Q13641386": 58_307, "Q2579936": 58_065, "Q3248274": 57_978, "Q7399661": 57_374, "Q12126543": 57_157, "Q19462750": 57_113, "Q4159993": 57_011, "Q13139064": 57_002, "Q3694673": 56_254, "Q142571": 56_642, "Q4494956": 55_850, "Q6076674": 54_266, "node/767436872": 54_137, "Q3695612": 52_846, "Q16319283": 52_639, "Q3298223": 52_542, "Q10280269": 52_255, "Q15244462": 51_746, "Q27212": 51_723, "Q7876431": 50_981, "Q21854871": 50_458, "Q10304899": 50_318, "Q28105395": 50_786,   # (2026-12-10, user: Pakistan's 50 more, 2023 census)
+    "Q532244": 98_852, "Q2580112": 98_761, "Q130329704": 98_627, "Q5276491": 96_934, "Q3695300": 98_325, "Q6403122": 96_743, "Q3776565": 95_921, "Q5278157": 94_252, "Q2353077": 94_988, "Q33687": 92_135, "Q520821": 91_915, "Q5491590": 91_932, "Q6444811": 90_905, "Q3243491": 89_638, "Q3695832": 89_679, "Q7798734": 88_554, "Q3695904": 87_547, "Q64181": 87_416, "Q5105558": 87_376, "Q6138129": 85_040, "Q1226177": 84_629, "Q3246255": 83_192, "Q3246396": 81_935, "Q1069835": 81_695, "Q141592159": 81_550, "Q3321376": 81_321, "Q1740586": 80_806, "Q5555250": 80_320, "Q56304924": 80_097, "Q250478": 79_567, "Q3246249": 79_431, "Q8076090": 76_979, "Q268353": 76_964, "Q7131436": 76_942, "Q3249151": 76_728, "Q7124531": 76_027, "Q3308397": 75_167, "Q4460662": 74_867, "Q7267726": 74_523, "Q252748": 74_479, "Q6787679": 74_402, "Q7682470": 74_303,   # (2026-12-10, user: Pakistan's 42, 2023 census)
+    "Q3634988": 115_045, "Q7187342": 114_530, "Q3695618": 114_406, "Q2592708": 113_735, "Q3075413": 113_188, "Q4518335": 109_717, "Q2449537": 107_646,   # (2026-12-10: Pakistan's
+    "Q2657702": 106_615, "Q99735485": 103_709, "Q3049021": 103_284, "Q3696367": 103_036, "Q3246361": 102_717, "Q4519132": 102_340,   # 2023 census by Wikipedia; Sangla Hill: its tehsil's urban people)
+    "Q988103": 75_349, "Q18572348": 169_613, "Q6433723": 162_030, "Q3243452": 155_243, "Q7504795": 151_115, "Q954036": 146_743, "Q2977109": 142_685,   # (2026-12-10:
+    "Q4311575": 140_112, "Q2998238": 137_553, "Q2662991": 137_278, "Q3251369": 126_742, "Q3695872": 125_431, "Q2985681": 122_759, "Q5683547": 122_389, "Q3695697": 121_036,   # Pakistan's 2023 census by Wikipedia)
+    "Q110017": 463_501, "Q159273": 1_008_290,   # (2026-12-10: Caxias do Sul, Arequipa -- their own counts; Wikipedia's metro figures, 830k and 1.3M, refetched that day, are their areas')
+    "Q10269065": 51_888, "Q446394": 51_327, "Q1251249": 210_288, "Q2580069": 195_661, "Q5445217": 177_238,   # (2026-12-10: Pakistan's 2023 census by Wikipedia -- Dunyapur, Malakwal, Vehari, Hub, Ferozewala)
+    "Q944395": 69_110, "Q1014375": 57_800, "Q1247205": 75_546,   # (2026-12-10: Charikar 2022 by Wikidata -- OSM has 34,900 --; Khulm 2022, Khan Abad 2002 by Wikipedia)
+    "Q7135454": 97_464, "Q1773455": 93_836,   # (2026-12-09: Iran's Parand, Alvand -- 2016 census by Wikidata; OSM's 450,000 and Mohammadiyeh's 90,513 copied)
     "Q990427": 178_457, "Q4165411": 143_688, "Q1023334": 120_712, "Q4532296": 108_105, "Q4120217": 107_559, "Q421302": 105_370,   # (2026-12-07,
     "Q2353893": 98_006, "Q4164784": 93_977, "Q4164616": 91_954, "Q2349664": 85_388, "Q2350519": 83_316, "Q25630332": 77_122, "Q2076861": 72_128,   # user: Iraq's
     "Q2422345": 70_052, "Q1029645": 69_499, "Q2617652": 68_793, "Q1778824": 68_379, "Q4523051": 67_339, "Q3160754": 63_875, "Q29512591": 62_886,   # towns: the
@@ -488,14 +555,18 @@ MONUMENT_COLUMNS = ["name", "lon", "lat", "kind", "level", "visitors", "visitors
 COORD_DECIMALS = 3          # a point's lon and lat: 0.001 degree, 111 m -- finer than the map's grid (config.QUANT_DEG, 278 m) needs
 
 
-def write_points(rows, columns, path):
+def write_points(rows, columns, name, head=""):
     """points (dicts with lon, lat) as a table: a header line of the columns, one point a line, an empty field for
-    none (index.html pointsOf reads it back); lon and lat to COORD_DECIMALS"""
-    with open(path, "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f, lineterminator="\n")
-        w.writerow(columns)
-        for r in rows:
-            w.writerow(["" if r.get(c) is None else round(r[c], COORD_DECIMALS) + 0.0 if c in ("lon", "lat") else r[c] for c in columns])
+    none (index.html pointsOf reads it back); lon and lat to COORD_DECIMALS -- the list `name` (data/map/<name>.main.csv
+    and .more.csv: each row kept in the file it is in, tools/map/lists.py)"""
+    import lists
+    f = io.StringIO()
+    f.write(head)
+    w = csv.writer(f, lineterminator="\n")
+    w.writerow(columns)
+    for r in rows:
+        w.writerow(["" if r.get(c) is None else round(r[c], COORD_DECIMALS) + 0.0 if c in ("lon", "lat") else r[c] for c in columns])
+    return lists.save(name, f.getvalue())
 
 
 def round_pop(n):
@@ -897,7 +968,10 @@ CITY = re.compile(r"\b(city of|big city|large city|million city|prefecture-level
 
 # (2026-12-06) a place kept by its core in GREATER_ROUND is no district of it either (Khimki, Lytkarino by Moscow:
 # Wikidata only "city or town")
-KEPT_BY_CORE = set().union(*(v[1] for v in GREATER_ROUND.values()), *GREATER_KEPT.values())
+# (2026-12-10, user) towns of their own by a big city, which Wikidata's classes do not call a city: Hub by Karachi
+# (in another province), Ferozewala by Lahore
+NOT_DISTRICT = {"Q2580069", "Q5445217", "Q6433723", "Q2657702"}
+KEPT_BY_CORE = set().union(*(v[1] for v in GREATER_ROUND.values()), *GREATER_KEPT.values(), NOT_DISTRICT)
 
 
 def districts(rows):
@@ -1021,6 +1095,22 @@ def cities(where):
             r["population_source"], r["population_year"] = "wikidata", w[1]
     seen = {k: r for k, r in seen.items() if r["population"] >= r["_floor"] / URBAN_FACTOR or r["capital"] == "country"}
     urban = wp_urban([r["wikidata"] for r in seen.values()])
+    # (2026-12-12, the user: Gatineau with Ottawa's 1,068,821) ONE URBAN FIGURE OF TWO CITIES: a neighbour's urban area
+    # (Ottawa's on Gatineau's page, Elda-Petrer's on both), or a count copied from one article to another (Suzhou's on
+    # Wuxi's, Waco's and Cedar Rapids' one figure) -- taken by the biggest alone: two cities of one exact count (not a round
+    # one), or of one round count within SHARED_KM
+    by_u = collections.defaultdict(list)
+    for r in seen.values():
+        if urban.get(r["wikidata"]): by_u[urban[r["wikidata"]]].append(r)
+    shared = set()
+    for v, rs in by_u.items():
+        if len(rs) < 2: continue
+        near = v % 1000 == 0 and any(abs(a["lon"] - b["lon"]) + abs(a["lat"] - b["lat"]) < SHARED_KM / 111 for a in rs for b in rs if a is not b)
+        if v % 1000 or near:                              # (the biggest of them keeps it: the area is its -- Ottawa's, Seattle's)
+            shared |= {r["wikidata"] for r in sorted(rs, key=lambda r: -r["population_municipal"])[1:]}
+    if shared:
+        print(f"cities: {len(shared)} with an urban figure of another city's too, not taken:", ", ".join(sorted(str(r.get("name") or r.get("_tags", {}).get("name")) for r in seen.values() if r["wikidata"] in shared)[:16]), file=sys.stderr)
+        urban = {q: v for q, v in urban.items() if q not in shared}
     metro = wp_metro([r["wikidata"] for r in seen.values() if not urban.get(r["wikidata"]) and r["population_municipal"] >= 50_000
                       and r["_cc"] not in CITY_PROPER_BY_DISTRICTS | URBAN_FACTOR_BIG_NOT])
     # (a metro figure is a region's: Dallas-Fort Worth's, Rhine-Neckar's -- it goes to the region's MAIN city alone, so
@@ -1068,6 +1158,13 @@ def cities(where):
         r["country"], r["region"] = CITY_PLACE.get(r["wikidata"], (c, g))
     rows = city_towns(city_parts(districts(rows)))
     national_capitals(rows, where)
+    # (2026-12-12) a state of another country -- the shapes' finding for a city on a border, or in a country of no
+    # states drawn (Vaduz in St. Gallen, Monaco in Provence): none; a state set by hand stays (the list's `keep`)
+    wrong = [r for r in rows if r.get("region") and r.get("country") and not r["region"].startswith(r["country"] + "-")]
+    for r in wrong:
+        r["region"] = None
+    if wrong:
+        print(f"cities: {len(wrong)} with a state of another country, left without:", ", ".join(r["name"] for r in wrong[:12]), file=sys.stderr)
     rows = greater(rows)
     by = collections.Counter(r["population_source"] for r in rows)
     for r in rows:
@@ -1091,7 +1188,7 @@ def cities(where):
     # (where each figure came from -- osm, wikidata, wikipedia-urban, wikipedia-metro, city-proper, set -- and the
     #  municipal count it replaced: tools/map/popcheck.py --spill reads it)
     json.dump({r["osm"] or r["wikidata"]: [r["population_source"], r["population_municipal"]] for r in rows}, open(os.path.join(RAW, "city_sources.json"), "w"))
-    print(f"{path}: {len(rows)} cities of {MIN_POP:,}+ ({', '.join(f'{v:,}+ in {k}' for k, v in MIN_POP_BY.items())}; population from {dict(by)}), {os.path.getsize(path) // 1024} KB", flush=True)
+    print(f"data/map/{path}.<main|more>.csv: {len(rows)} cities of {MIN_POP:,}+ ({', '.join(f'{v:,}+ in {k}' for k, v in MIN_POP_BY.items())}; population from {dict(by)})", flush=True)
 
 
 # the same place twice (twice()): words that only wrap a name ("archaeological excavations of Pompeii", "Castle Clinton
@@ -1206,6 +1303,15 @@ def monuments(where):
     for q, (name, kind, lon, lat, n, osm) in ALSO_MONUMENTS.items():
         if q not in have and q not in fame:
             feats.append((lon, lat, {"name": name, "kind": kind, "wikipedias": n, "wikidata": q, "osm": osm}))
+    # (a cave is in its own list now -- tools/map/caves.py, data/map/caves.csv, 2026-12-11: not a monument too)
+    import lists
+    caves = {r["wikidata"] for r in lists.rows("caves") if r.get("wikidata")} if lists.exists("caves") else set()
+    why["a cave (its own list)"] = sum(p["wikidata"] in caves for _, _, p in feats)
+    feats = [f for f in feats if f[2]["wikidata"] not in caves]
+    # (and so is a bridge -- tools/map/bridges.py, data/map/bridges.csv, 2026-12-11: its ends, kind and length there)
+    bridges = {r["wikidata"] for r in lists.rows("bridges") if r.get("wikidata")} if lists.exists("bridges") else set()
+    why["a bridge (its own list)"] = sum(p["wikidata"] in bridges for _, _, p in feats)
+    feats = [f for f in feats if f[2]["wikidata"] not in bridges]
     for _, _, p in feats:
         p["name"] = MONUMENT_NAMES.get(p["wikidata"], p["name"])
     langs = {}
@@ -1231,8 +1337,8 @@ def monuments(where):
     for r in out:
         r["level"] = level(r["visitors"], MONUMENT_LEVELS) if r.get("visitors") else level(r.get("wikipedias"), FAME_LEVELS)
     out.sort(key=lambda r: (r["level"], -(r.get("visitors") or 0), -(r.get("wikipedias") or 0)))
-    path = os.path.join(ROOT, "data/map/monuments.csv")
-    write_points([wdnames.drop_unread(dict(r)) for r in out], MONUMENT_COLUMNS, path)
+    path = "data/map/monuments.<main|more>.csv"
+    write_points([wdnames.drop_unread(dict(r)) for r in out], MONUMENT_COLUMNS, "monuments")
     print(f"{path}: {len(out)} monuments ({dict(collections.Counter(r['kind'] for r in out).most_common())};",
           f"by level {dict(sorted(collections.Counter(r['level'] for r in out).items()))}); left out: {dict(why)}", flush=True)
 

@@ -1,0 +1,9 @@
+# data/mines.csv -- the mines of the raw materials (metals, coal, diamonds and gems, uranium, salt, potash, phosphate...), not
+# the quarries: Wikidata's with an article in a Wikipedia, and the USGS's, Geoscience Australia's, MinCan's and the open mine
+# production database's (build/mines.py, build/minesrc.py). <gold>: what they yield first (the most mines first), then
+# [XX] Name: a country, its mines of that under it, the best known first
+# <districts> [XX] Name {Witwatersrand} Mine; Mine; ...: a country's mining districts, its mines (DISTRICTS)
+# type: what it yields, the main thing first; status: in use / idle / planned / closed / (unknown); opened, closed: the years;
+# output: a year's of its main thing, 2 digits (t, kt, Mt; ct carats) -- the latest reported, else the capacity
+# main: the rows moved here by hand from the .more.csv beside it -- the most important; the page reads this file first
+name,lon,lat,type,status,opened,closed,output,wikidata

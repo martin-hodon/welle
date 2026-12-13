@@ -7,11 +7,11 @@ import { setup } from "./geom.js";
 import { yearText, showDay, histDay, setDay, pxKm } from "./history.js";
 import { query, draw } from "./view.js";
 import { painter } from "./wasm.js";
-import { shown, visible } from "./labels.js";
+import { shown, visible, cityRadius } from "./labels.js";
 import { wanted, load, layerLoad, LAYERS } from "./data.js";
 import { search } from "./search.js";
 import { flagCode, flagSvg } from "./flags.js";
-import { clearSel, select, identify, showWars } from "./select.js";
+import { clearSel, select, identify, showWars, hitsAt } from "./select.js";
 import { isShown } from "./shown.js";
 import { groupClick, renderGroups, game } from "./groups.js";
 import { gameClick } from "./game.js";
@@ -130,33 +130,64 @@ export const lift = (e, cancelled) => {
   S.drag = null; canvas.classList.remove("dragging"); clearTimeout(S.idle);
   if (click && S.src) { if (game.open) gameClick(e); else if ($("grouping").checked) groupClick(e); else identify(e); } else still();
 };
-export function tip(e) {
-  const t = $("tip");
-  if (!S.src || game.open) return;                                  // (the game: no names to go by)
-  const ll = S.proj.invert([e.clientX, e.clientY]);
-  if (!ll || !isFinite(ll[0])) { t.style.display = "none"; return; }
-  const r = 8 * pxKm() / 111, c = Math.max(0.1, Math.cos(ll[1] * Math.PI / 180)), box = [[ll[0] - r / c, ll[1] - r, ll[0] + r / c, ll[1] + r]];
-  const best = [];
+// the points drawn under the pointer at px, the nearest first: [distance, label, layer, feature] -- an icon within 7 px,
+// a city anywhere over its circle (after the icons near: they are drawn over it). The tip names the first; a click
+// chooses it (select.js identifyAt)
+export function pointsNear(px) {
+  const ll = S.proj.invert(px), best = [];
+  if (!ll || !isFinite(ll[0])) return best;
+  const c = Math.max(0.1, Math.cos(ll[1] * Math.PI / 180)), around = (n) => { const r = n * pxKm() / 111; return [[ll[0] - r / c, ll[1] - r, ll[0] + r / c, ll[1] + r]]; };
+  const box = around(8), cityBox = around(Math.max(8, cityRadius(3e7).disc));   // (a city: anywhere over its circle, as large as it is drawn -- 2026-12-12)
   for (const [layer, label] of [
     ["cities", (p) => `${p.name}${p.aka ? " / " + p.aka : ""}${p.name_local ? " (" + p.name_local + ")" : ""} · ${fmtPop(p.population)}`],
     ["monuments", (p) => `${p.name} · ${p.kind}` + (p.visitors ? ` · ${fmt(p.visitors)} visitors/yr` : "")],
     ["airports", (p) => `${p.name} (${p.iata})` + (p.passengers ? ` · ${fmtPop(p.passengers)} passengers/yr` : "")],
     ["mines", (p) => `${p.name} · ${p.type.replace(/\//g, ", ")}${p.status ? " · " + p.status : ""}`],
     ["dams", (p) => `${p.name} · dam${p.height ? " · " + p.height + " m" : ""}${p.reservoir ? " · " + p.reservoir : ""}`],
+    ["caves", (p) => `${p.name} · ${p.kind}${p.length ? " · " + (p.length >= 1000 ? fmt(Math.round(p.length / 100) / 10) + " km" : fmt(p.length) + " m") + " long" : ""}${p.depth ? " · " + fmt(p.depth) + " m deep" : ""}`],
+    ["bridges", (p) => `${p.name} · ${p.kind === "bridge" ? "bridge" : p.kind + " bridge"}${p.length ? " · " + (p.length >= 1000 ? fmt(Math.round(p.length / 100) / 10) + " km" : fmt(p.length) + " m") : ""}${p.span ? " · span " + fmt(p.span) + " m" : ""}`],
+    ["ports", (p) => `${p.name} · ${p.kind === "port" ? "port" : p.kind + " port"}`],
+    ["nuclear", (p) => `${p.name} · nuclear power plant · ${p.status === "active" ? "active" : "shut down" + (p.closed ? " " + p.closed : "")}${p.capacity ? " · " + fmt(p.capacity) + " MW" : ""}`],
     ["nature", (p) => `${p.name} · ${p.kind}${p.elevation_m != null ? " · " + fmt(p.elevation_m) + " m" : ""}`],
     ["events", (p) => `${p.name} · ${p.kind} · ${showDay(p.date)}`],
   ]) {
     if (!S.src[layer] || !on(layer) || (layer === "events" && !(mode() === "history" && S.src.hist))) continue;
-    for (const i of query(points[layer], box)) {
+    const city = layer === "cities";
+    for (const i of query(points[layer], city ? cityBox : box)) {
       const f = S.src[layer].features[i];
       if (!visible(f.geometry.coordinates) || !shown(layer, i)) continue;   // (only what is drawn)
-      const [x, y] = S.proj(f.geometry.coordinates), d = Math.hypot(x - e.clientX, y - e.clientY);
-      if (d < 7) best.push([d, label(f.properties)]);
+      const [x, y] = S.proj(f.geometry.coordinates), d = Math.hypot(x - px[0], y - px[1]);
+      if (d < 7) best.push([d, label(f.properties), layer, f]);
+      else if (city && d <= cityRadius(f.properties.population).disc) best.push([7 + d / 1000, label(f.properties), layer, f]);   // (inside its circle: after any icon near, drawn over it)
     }
   }
-  best.sort((a, b) => a[0] - b[0]);
+  return best.sort((a, b) => a[0] - b[0]);
+}
+export function tip(e) {
+  const t = $("tip");
+  if (!S.src || game.open) return;                                  // (the game: no names to go by)
+  const best = pointsNear([e.clientX, e.clientY]);
   if (!best.length) { t.style.display = "none"; return; }
   t.textContent = best[0][1]; t.style.display = "block"; t.style.left = e.clientX + 12 + "px"; t.style.top = e.clientY + 12 + "px";
+}
+// WHAT IS UNDER THE POINTER (2026-12-12, the user: "when hovering show what is under by writing that somewhere"): the
+// pointer resting a moment, a line at the bottom names what a click there would choose among -- the state, the
+// country, the sea, a river near, the city -- and where it is (a mouse's: a finger has no hover)
+export function under(e) {
+  clearTimeout(S.underT);
+  const px = [e.clientX, e.clientY];
+  S.underT = setTimeout(() => {
+    const u = $("under"), ll = !S.drag && !game.open && S.src && S.proj.invert(px);
+    if (!ll || !isFinite(ll[0]) || !visible(ll)) { u.hidden = true; return; }
+    const { hits, onLand } = hitsAt(ll, px), deg = (v, p, n) => `${Math.abs(v).toFixed(2)}° ${v >= 0 ? p : n}`;
+    u.replaceChildren();
+    for (const x of hits.slice(0, 6)) {
+      const s = make("span"); s.append(make("b", { textContent: x.name }), " " + String(x.kind || "").split(" · ")[0]); u.append(s);
+    }
+    if (!hits.length) u.append(make("span", { textContent: onLand ? "land, nothing named" : "open water" }));
+    u.append(make("span", { className: "ll", textContent: `${deg(ll[1], "N", "S")}, ${deg(ll[0], "E", "W")}` }));
+    u.hidden = false;
+  }, 90);
 }
 // the three maps a click apart: the biogeographical one again switches between its biomes and its ecoregions
 export function quickShown() {
@@ -169,7 +200,14 @@ export function quickShown() {
 export const toggles = () => document.querySelectorAll(".toggles button");
 export const layersOf = (b) => b.dataset.layers.split(" ");
 export const TOGGLED = { political: ["motorways", "cities"], timezones: ["cities"], other: ["rivers", "nature"] };   // (the time zones: the cities, to see whose time -- no rivers or nature over the zones' colours)
-export function togglesShown() { for (const b of toggles()) { const v = layersOf(b).every(on); b.classList.toggle("on", v); b.setAttribute("aria-pressed", String(v)); } platesKey(); }
+export function togglesShown() { for (const b of toggles()) { const v = layersOf(b).every(on); b.classList.toggle("on", v); b.setAttribute("aria-pressed", String(v)); } platesKey(); groupCounts(); }
+// (each group of layers: how many of its layers are on, beside its name -- "2 of 5")
+function groupCounts() {
+  for (const g of document.querySelectorAll("#layers details.grp")) {
+    const bs = g.querySelectorAll("[data-layer]"), n = [...bs].filter((b) => b.checked).length;
+    g.querySelector(".n").textContent = `${n} of ${bs.length}`;
+  }
+}
 export function toggleDefaults() {
   const want = TOGGLED[mode()] ?? TOGGLED.other;
   for (const b of toggles()) for (const k of layersOf(b)) document.querySelector(`[data-layer="${k}"]`).checked = layersOf(b).some((x) => want.includes(x));
@@ -182,6 +220,7 @@ export function modeChanged(redraw = true) {
   quickShown(); toggleDefaults();
   $("biolevel").hidden = mode() !== "bio";
   $("histbox").hidden = mode() !== "history";
+  document.querySelector('[data-grp="history"]').hidden = mode() !== "history";   // (its layers' group only on its map: 2026-12-12)
   legend(); renderGroups(); wanted();
   if (redraw) draw();
 }
@@ -203,6 +242,17 @@ export function init() {
     else if (ev.key === "Escape") { if (S.sel && !S.found.length) clearSel(); S.found = []; showResults(); $("q").blur(); }
   });
   $("q").addEventListener("blur", () => { S.found = []; showResults(); });
+  // (2026-12-12, the user's: "Esc should remove the current selection") Escape anywhere but in a field you type in: the
+  // selection cleared (in the search box it already was); Shift+D: the view as it is now copied -- its rotation with
+  // its tilt, zoom, projection, the copy drawn, the window -- so a frame drawn wrong (land and sea swapped) can be drawn
+  // again exactly (also in the console, and as #view= in the address)
+  document.addEventListener("keydown", (ev) => {
+    if (ev.ctrlKey || ev.metaKey || ev.altKey || ev.target.closest?.("input, select, textarea, [contenteditable]")) return;
+    if (ev.key === "Escape" && S.sel) { clearSel(); ev.preventDefault(); }
+    else if (ev.key === "D" && ev.shiftKey) { ev.preventDefault(); copyView(); }
+    else if ((ev.key === "f" || ev.key === "F") && !ev.shiftKey) { ev.preventDefault(); setFocus(!S.focus); }
+  });
+  setFocus(localStorage.mapFocus === "1");
   canvas.addEventListener("pointerdown", (e) => {
     fingers.set(e.pointerId, [e.clientX, e.clientY]); canvas.setPointerCapture(e.pointerId);
     if (fingers.size === 2) {                                       // (a second finger: a pinch, never a click -- and the whole frame still
@@ -215,7 +265,7 @@ export function init() {
   canvas.addEventListener("pointermove", (e) => {
     if (fingers.has(e.pointerId)) fingers.set(e.pointerId, [e.clientX, e.clientY]);
     if (S.pinch && fingers.size === 2) return pinchMove();
-    if (!S.drag) return e.pointerType === "mouse" ? tip(e) : undefined;
+    if (!S.drag) return e.pointerType === "mouse" ? (tip(e), under(e)) : undefined;
     S.moved = Math.max(S.moved, Math.hypot(e.clientX - S.drag[0], e.clientY - S.drag[1]));
     if (S.moved < (e.pointerType === "mouse" ? 3 : 8)) return;    // (a finger wobbles more than a mouse on a tap)
     const k = 150 / S.proj.scale();
@@ -223,6 +273,7 @@ export function init() {
     S.proj.rotate(tilt(S.rotate));
     moveDraw();
   });
+  canvas.addEventListener("pointerleave", () => { clearTimeout(S.underT); $("under").hidden = true; $("tip").style.display = "none"; });
   canvas.addEventListener("pointerup", (e) => lift(e, false));
   canvas.addEventListener("pointercancel", (e) => lift(e, true));
   canvas.addEventListener("wheel", (e) => { e.preventDefault(); zoomTo(S.zoom * Math.exp(-e.deltaY * 0.0015), [e.clientX, e.clientY]); }, { passive: false });
@@ -243,9 +294,35 @@ export function init() {
   modeChanged(false);
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => legend());   // (the legend's swatches: the other scheme's)
   $("palette").onchange = () => { try { localStorage.palette = $("palette").value; } catch (e) { } legend(); draw(); };
+  try { if ($("fills").querySelector(`[value="${localStorage.fills}"]`)) $("fills").value = localStorage.fills; } catch (e) { }
+  $("fills").onchange = () => { try { localStorage.fills = $("fills").value; } catch (e) { } draw(); };   // (the land textured or plain: textures.js)
+  // (the city detail maps: off unless chosen, the choice kept -- 2026-12-11, the user: "turn off opening cities when zoomed
+  //  in, have it configurable")
+  const cm = document.querySelector('[data-layer="citymaps"]');
+  try { cm.checked = localStorage.citymaps === "1"; } catch (e) { }
+  cm.addEventListener("change", () => { try { localStorage.citymaps = cm.checked ? "1" : "0"; } catch (e) { } });
   for (const c of document.querySelectorAll("[data-layer]")) c.onchange = () => { togglesShown(); wanted(); dropHidden(); draw(); };
   canvas.addEventListener("painters-free", () => { if (!S.behind) return; S.behind = false; if (S.moving) S.frame ||= requestAnimationFrame(moveFrame); });
   addEventListener("resize", resized);
   new ResizeObserver(resized).observe(canvas);
   load();
+}
+// (2026-12-12, the user's) FOCUS, the F key: only the points of the lists' main files (data/map/<list>.main.csv, the rows
+// moved there by hand) -- what is only in .more.csv hidden (labels.js shownFrom); a list with no main rows shown whole.
+// Kept between visits; a badge says it is on (a click on it: off)
+export function setFocus(on) {
+  S.focus = on; try { localStorage.mapFocus = on ? "1" : "0"; } catch (e) { }
+  $("focus-badge").hidden = !on; $("focus-badge").onclick = () => setFocus(false);
+  if (S.src && S.proj) draw();
+}
+// the view, exactly (Shift+D): for a frame to be drawn again as it was -- view.html-free: map.html#view=... opens it
+export function copyView() {
+  const v = { rotate: S.rotate.map((x) => +x.toFixed(4)), zoom: +S.zoom.toFixed(3), proj: $("proj").value, mode: $("mode").value,
+              copy: document.getElementById("copy")?.textContent || "", w: innerWidth, h: innerHeight, dpr: devicePixelRatio,
+              layers: [...document.querySelectorAll("[data-layer]")].filter((b) => b.checked).map((b) => b.dataset.layer), dark: matchMedia("(prefers-color-scheme: dark)").matches };
+  const s = "#view=" + encodeURIComponent(JSON.stringify(v));
+  console.log("view", v, location.pathname + s);
+  navigator.clipboard?.writeText(location.origin + location.pathname + s).catch(() => {});
+  const t = $("tip"); t.textContent = "view copied (Shift+D)"; t.style.display = "block"; t.style.left = "50%"; t.style.top = "70px";
+  setTimeout(() => { t.style.display = "none"; }, 1500);
 }

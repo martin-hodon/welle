@@ -1,0 +1,1562 @@
+# data/map/ranges.more.csv -- the mountain ranges (and foothills), a range's parts with `part_of` (tools/map/lite.py, from local/map/full/world.topo.json): a row an item, the largest first;
+# area_km2 as the map draws it; countries: its ISO codes, most of it first; lon/lat: where its name goes;
+# shapes: its rows in generated/map/world.txt ("areas 12": @areas, row 12)
+# every row: mask land
+name,kind,area_km2,countries,lon,lat,part_of,name_en,wikidata,rank,shapes
+North American Cordillera,mountains,3.6M,US|CA|MX,-129.369,59.792,,,Q2263948,4,areas 1404
+South Siberian Mountains,mountains,2.1M,RU|MN|CN|KZ,97.595,49.228,,,Q1414139,4,areas 1915
+Andes,mountains,1.6M,PE|AR|CL|BO|CO|EC|VE,-66.172,-20.433,,,Q5456,1,areas 839
+Eastern Siberian Bergland,mountains,1.6M,RU,140.774,63.194,,,Q1751611,4,areas 1851
+Selva,foothills,1.2M,PE|BR|CO|EC|BO,-73.551,-2.262,,,,2,areas 827
+Central Andes,mountains,890k,PE|BO|AR|CL|EC,-66.145,-20.396,Andes,,,3,areas 2453
+Pacific Coast Ranges,mountains,740k,US|CA|MX,-128.723,54.609,North American Cordillera,,Q660304,5,areas 698
+Rocky Mountains,mountains,690k,US|CA,-114.527,44.576,North American Cordillera,,Q5463,5,areas 840
+Tian Shan,mountains,570k,CN|KG|KZ|TJ|UZ,74.994,41.237,,,Q5474,1,areas 835
+Ethiopian Highlands,mountains,520k,ET|ER,38.001,9.848,,,Q319288,2,areas 787
+Arctic Cordillera,mountains,450k,CA,-75.033,81.216,,,Q674017,4,areas 1628
+Central Africa,mountains,430k,CM|SD|CD|CF|GA|CG|AO|TD|SS|GQ|NG,10.486,6.076,,,Q27433,4,areas 1113
+Himalayas,mountains,430k,IN|NP|CN|PK|BT,78.038,31.768,,,Q5451,1,areas 838
+Transhimalaya,mountains,400k,CN,91.382,29.738,,,Q593003,4,areas 1241
+Southern Andes,mountains,380k,CL|AR,-69.656,-30.025,Andes,,,3,areas 2454
+Atlas Mountains,mountains,370k,MA|DZ|TN,-4.989,32.789,,,Q130135,2,areas 798
+Altai Mountains,mountains,360k,MN|RU|CN|KZ,87.196,49.926,South Siberian Mountains,,Q5955,5,areas 789
+Changtang,mountains,350k,CN,85.795,34.35,,,Q1062139,4,areas 1472
+Northern Andes,mountains,350k,CO|EC|VE,-76.643,2.05,Andes,,,3,areas 2452
+Verkhoyansk Range,mountains,350k,RU,139.295,62.054,Eastern Siberian Bergland,,Q215917,5,areas 677
+Sarawat Mountains,mountains,340k,SA|YE,44.766,14.648,,,Q2466169,4,areas 1379
+Zagros Mountains,mountains,340k,IR|IQ|TR,52.146,30.497,,,Q167021,2,areas 788
+Kunlun Mountains,mountains,330k,CN,98.92,35.473,,,Q187871,2,areas 797
+Great Dividing Range,mountains,320k,AU,148.441,-36.343,,,Q192583,1,areas 833
+Greater Khingan,mountains,320k,CN|RU,121.745,51.171,,,Q293713,2,areas 790
+Appalachian Mountains,mountains,310k,US|CA,-81.584,37.161,,,Q93332,2,areas 799
+Hengduan Mountains,mountains,310k,CN|MM,100.132,29.442,,,Q172351,4,areas 1267
+Transantarctic Mountains,mountains,310k,AQ,-80.333,-85.551,,,Q319671,1,areas 869|areas 907
+Hindu Kush,mountains,290k,AF|PK,66.879,34.249,,,Q5472,2,areas 795
+Scandinavian Mountains,mountains,290k,NO|SE,8.526,61.235,,,Q186547,3,areas 693
+Central European Highlands,mountains,280k,FR|AT|IT|DE|CH|CZ|SI|PL,6.87,46.145,,,Q5061046,4,areas 2433
+Wuyi Mts.,mountains,270k,CN,116.424,25.394,,Wuyi Mountains,Q207692,3,areas 687
+Dinaric Alps,mountains,260k,GR|BG|BA|RS|MK|AL|HR|ME|XK|SI,21.096,41.688,,,Q189915,4,areas 580
+Eastern Sayan Mountains,mountains,260k,RU|MN,96.525,53.041,South Siberian Mountains,,,5,areas 680
+Kolyma mountains,mountains,260k,RU,164.529,64.995,Eastern Siberian Bergland,,Q1245603,5,areas 557
+Chersky Range,mountains,250k,RU,146.295,63.511,Eastern Siberian Bergland,,Q683923,5,areas 558
+Piedmont,foothills,240k,US,-82.12,34.104,,,Q426977,3,areas 764
+Mackenzie Mountains,mountains,230k,CA,-127.251,62.211,North American Cordillera,,Q1817102,5,areas 703
+Middle Rocky Mountains,mountains,230k,US,-111.268,42.638,Rocky Mountains,,,5,areas 2451
+New Guinea Highlands,mountains,230k,PG|ID,144.029,-5.852,,,Q2961771,4,areas 552
+Thai highlands,mountains,230k,TH|MM|CN|LA,99.815,21.684,,,Q7709187,4,areas 2333
+Cordillera Blanca,mountains,220k,PE|EC,-78.163,-7.38,,,Q804330,3,areas 705|areas 706
+Arakan Yoma,mountains,200k,MM|IN|BD,93.401,23.39,,Arakan Mountains,Q625425,4,areas 569
+Baffin Mountains,mountains,200k,CA,-72.454,70.679,Arctic Cordillera,,Q3121157,5,areas 1799
+Central Iranian Range,mountains,200k,IR,48.171,35.901,,,Q1433124,4,areas 1792
+Coast Mountains,mountains,200k,CA|US,-123.735,50.86,Pacific Coast Ranges,,Q920070,6,areas 801
+Lower Guinea Swell,mountains,200k,CD|CG|GA|AO|CM|GQ,16.553,-6.249,Central Africa,,Q246701,5,areas 2434
+Qilian Mountains,mountains,200k,CN,97.367,38.166,,,Q1072879,3,areas 679
+Albertine Rift,mountains,190k,CD|UG|ZM|TZ|RW|BI,30.346,-1.332,,,Q4711888,4,areas 1468
+Changbai Mountains,mountains,190k,CN|RU|KP,127.732,42.537,,,Q512139,4,areas 1197
+Gangdise Shan,mountains,190k,CN,82.513,31.267,Transhimalaya,,Q1493437,5,areas 1733
+Northern Rocky Mountains,mountains,190k,US,-112.445,45.892,Rocky Mountains,,Q7058940,5,areas 2450
+Sierra Madre Occidental,mountains,190k,MX,-106.514,26.024,North American Cordillera,,Q1124584,5,areas 701
+Sikhote-Alin,mountains,190k,RU,137.163,47.201,,,Q155322,3,areas 676
+Espinhaço Mountains,mountains,180k,BR,-43.23,-18.74,,,Q958383,4,areas 1635
+Gregory Rift,mountains,180k,KE|UG|TZ|SS,36.462,-2.369,,,Q17060202,4,areas 2345
+Carpathian Mountains,mountains,170k,RO|SK|UA|PL|RS|HU|CZ,25.612,46.661,,,Q1288,3,areas 694
+Laurentian Mountains,mountains,170k,CA,-68.135,50.468,,,Q75596,4,areas 1450
+Shan Hills,mountains,170k,MM|TH|CN|LA,99.806,21.684,Thai highlands,,Q13420030,5,areas 1363
+Yungas,foothills,170k,BO,-65.992,-13.413,,,Q743261,3,areas 765
+Alps,mountains,160k,AT|IT|FR|CH|SI|DE,10.39,46.64,Central European Highlands,,Q1286,5,areas 834
+Brooks Range,mountains,160k,US|CA,-144.945,68.563,North American Cordillera,,Q929910,5,areas 800
+Dry Andes,mountains,160k,AR|CL,-69.026,-27.889,Southern Andes,,Q5309471,4,areas 2439
+Sierra Madre del Sur,mountains,160k,MX,-99.353,19.41,North American Cordillera,,Q1029702,5,areas 697
+Annamite Range,mountains,150k,VN|LA|KH,107.84,14.732,,,Q842139,2,areas 792
+Caucasus Mountains,mountains,150k,RU|GE|AZ|AM|TR,42.678,43.258,,,Q5477,1,areas 837
+Kjølen,mountains,150k,SE|NO|FI,14.295,65.409,Scandinavian Mountains,,Q14918449,4,areas 2421
+Western Tian Shan,mountains,150k,KG|TJ|UZ|CN|KZ|AF,70.643,41.72,Tian Shan,,Q16434635,4,areas 2326
+Drakensberg,mountains,140k,ZA|LS|SZ,27.67,-30.396,,,Q183295,3,areas 669
+Patagonian Andes,mountains,140k,CL|AR,-72.997,-47.105,Southern Andes,,Q2608181,4,areas 1858
+Selenga Highlands,mountains,140k,MN|RU,102.46,50.168,South Siberian Mountains,,Q19907588,5,areas 2445
+Serra do Mar,mountains,140k,BR,-49.524,-24.701,,,Q559784,4,areas 544
+Barisan Mountains,mountains,130k,ID,98.701,2.545,,,Q649051,5,areas 376
+Bayan Har Mountains,mountains,130k,CN,99.465,32.992,,,Q619687,4,areas 1496
+Eastern Ghats,mountains,130k,IN,83.918,19.878,,,Q465055,3,areas 685
+Guiana Highlands,mountains,130k,VE|GY|BR,-62.2,5.029,,,Q208807,4,areas 547
+Hangayn Mts.,mountains,130k,MN,98.901,47.722,South Siberian Mountains,Khangai Mountains,Q747843,5,areas 553
+Itbay,mountains,130k,SD|EG,36.182,19.546,,,Q2064009,4,areas 1805
+Mongolian Altai,mountains,130k,MN|CN|RU,89.359,48.662,Altai Mountains,,Q2655719,6,areas 1505
+Qinling Mountains,mountains,130k,CN,109.889,33.704,,Qinling,Q863798,4,areas 565
+Stanovoy Highlands,mountains,130k,RU,117.316,56.333,South Siberian Mountains,,Q175306,5,areas 1429
+Stanovoy Range,mountains,130k,RU,131.81,55.245,South Siberian Mountains,,Q214284,5,areas 791
+Ural Mountains,mountains,130k,RU,58.796,60.043,,,Q35600,1,areas 836
+Guinea Highlands,mountains,120k,GN|CI|SL|LR|ML,-9.229,8.827,,,Q5616476,5,areas 359
+Nyenchen Tanglha Mountains,mountains,120k,CN,92.811,30.535,Transhimalaya,,Q201609,5,areas 1500
+Southern Rocky Mountains,mountains,120k,US,-106.314,39.269,Rocky Mountains,,Q7570444,6,areas 2435
+Tenasserim Hills,mountains,120k,MY|TH|MM,101.789,4.964,,,Q1374803,4,areas 1470
+Vostochny Sayan,mountains,120k,RU|MN,100.119,52.629,Eastern Sayan Mountains,,Q2373883,6,areas 1643
+Western Sayan Mts.,mountains,120k,RU|MN,96.39,52.368,Eastern Sayan Mountains,Western Sayan,Q1974954,6,areas 561
+Yenisei Range,mountains,120k,RU,96.27,60.778,,,Q1686864,5,areas 1563
+Ahag,mountains,110k,DZ,6.181,23.241,,,Q23836082,3,areas 672
+Armenian Highlands,mountains,110k,TR|IR|AM|AZ,44.066,38.834,,,Q211263,4,areas 1140
+Assam Himalaya,mountains,110k,IN|BT|CN,91.601,27.703,Himalayas,,Q738861,4,areas 2373
+Cascade Range,mountains,110k,US|CA,-120.627,48.573,Pacific Coast Ranges,,Q4558,6,areas 802
+Chaîne des Mongos,mountains,110k,CF|SS|TD|SD,21.658,8.908,,Chaine des Mongos,,5,areas 356
+Columbia Kootenay Mountain,mountains,110k,CA|US,-118.052,50.176,North American Cordillera,,Q22529966,5,areas 550
+Govĭ Altayn Nuruu,mountains,110k,MN,97.201,45.647,Altai Mountains,,Q4140852,6,areas 1684
+Greater Caucasus,mountains,110k,RU|GE|AZ,42.72,43.242,Caucasus Mountains,,Q486986,4,areas 1135
+Koryak Range,mountains,110k,RU,171.474,62.353,Eastern Siberian Bergland,Koryak Mountains,Q644145,5,areas 556
+S. do Cachimbo,mountains,110k,BR,-56.487,-8.121,,Serra do Cachimbo,Q5761832,5,areas 428
+Saharan Atlas,mountains,110k,DZ|TN|MA,3.78,34.837,Atlas Mountains,,Q1898305,3,areas 667
+Sierras Pampeanas,mountains,110k,AR,-67.533,-28.549,,,Q1425938,4,areas 1852
+Yan Mountains,mountains,110k,CN,117.971,41.579,,,Q1330555,4,areas 1357
+Italian Peninsula,mountains,100k,IT|FR,12.137,43.247,,,Q145694,4,areas 1120
+Mantiqueira Mountains,mountains,100k,BR,-46.103,-22.354,,,Q200635,4,areas 1340
+Taurus Mts.,mountains,100k,TR,42.692,37.997,,Taurus mountains,Q172556,5,areas 395
+Pontic Mountains,mountains,98k,TR|GE,41.514,40.621,,,Q519263,4,areas 577
+Western Ghats,mountains,97k,IN,74.062,17.696,,,Q4527,3,areas 684
+Eastern Alps,mountains,95k,AT|IT|SI|CH|DE,11.251,46.68,Alps,,Q63817,6,areas 1215
+Pamir-Alay,mountains,95k,TJ|KG|UZ|AF|CN,69.464,39.227,Western Tian Shan,,Q2495755,5,areas 1409
+Southern Highlands,mountains,95k,TZ|MZ,33.434,-7.93,,,Q3492323,4,areas 1921
+Asir Mountains,mountains,92k,SA|YE,43.091,18.754,Sarawat Mountains,,Q730673,5,areas 691
+Serra do Espinhaço,mountains,91k,BR,-48.578,-16.062,,Serra do Espinho,Q22024985,5,areas 431
+Cordillera Oriental,mountains,90k,BO|PE,-67.213,-16.94,Central Andes,,Q4794486,4,areas 707
+Chukchi Range,mountains,89k,RU,176.168,67.824,Eastern Siberian Bergland,Chukotka Mountains,,5,areas 380
+Central Highlands,mountains,88k,MG,46.931,-19.655,,,,3,areas 678
+Taihang Mts.,mountains,88k,CN,112.989,36.071,,Taihang Mountains,Q284226,4,areas 563
+Wumeng Shan,mountains,88k,CN,104.261,26.126,,,Q2594961,4,areas 2411
+Pamir mountains,mountains,87k,TJ|CN|AF|KG,73.114,38.244,,,Q161750,2,areas 794
+Alaska Range,mountains,86k,US|CA,-147.84,63.393,North American Cordillera,,Q156684,5,areas 803
+Groot Karasberge,mountains,85k,NA|ZA,19.001,-27.37,,Karas Mountains,Q1464606,5,areas 358
+Daba Mountains,mountains,81k,CN,109.687,31.943,,,Q1156502,4,areas 1631
+Min Mountains,mountains,81k,CN,101.539,35.209,,,Q728955,4,areas 1585
+Yana-Oymyakon Highlands,mountains,81k,RU,137.204,64.791,Eastern Siberian Bergland,,Q2582385,5,areas 1860
+Atlas Tellien,mountains,80k,DZ|MA,3.181,36.114,Atlas Mountains,Tell Atlas,Q1478180,5,areas 364
+Selwyn Mountains,mountains,80k,CA,-130.169,62.621,Mackenzie Mountains,,Q7448930,6,areas 549
+Sudan,mountains,80k,SD|TD|CF|SS,24.536,13.146,Central Africa,,Q209703,5,areas 1153
+Canadian Rockies,mountains,79k,CA,-115.927,51.585,Rocky Mountains,,Q1353201,6,areas 1190
+Apennines,mountains,77k,IT,13.292,42.292,Italian Peninsula,,Q1285,5,areas 695
+Boundary Ranges,mountains,77k,CA|US,-135.579,60.189,Coast Mountains,,Q895152,7,areas 2413
+Nan Ling Mts.,mountains,77k,CN,112.265,25.001,,Nanling Mountains,Q1195285,3,areas 683
+Anadyr Highlands,mountains,75k,RU,168.485,67.946,Eastern Siberian Bergland,,Q483777,5,areas 1405
+Cape Fold Belt,mountains,75k,ZA,24.109,-33.425,,,Q2334182,4,areas 1407
+Amne Machin,mountains,74k,CN,98.904,35.472,Kunlun Mountains,,Q277661,4,areas 1602
+Cameroon line,mountains,74k,CM|NG|CF|TD,10.47,6.13,Central Africa,,Q945773,5,areas 1428
+S. dos Gradaús,mountains,74k,BR,-51.015,-8.018,,Serra dos Gradaús,,5,areas 430
+Tibesti Mountains,mountains,74k,TD|LY,17.467,20.984,,,Q309104,3,areas 671
+Dzhugdzhur Range,mountains,73k,RU,134.695,56.156,Eastern Siberian Bergland,Dzhugdzhur Mountains,,5,areas 382
+Eastern Arc Mountains,mountains,72k,TZ|KE,35.416,-8.126,,,Q2569921,4,areas 1916
+Sredinny Range,mountains,72k,RU,157.797,55.452,Eastern Siberian Bergland,,Q1429556,5,areas 555
+Principal Cordillera,mountains,71k,CL|AR,-70.254,-29.61,Dry Andes,,Q4139132,5,areas 2332
+Queen Maud Mountains,mountains,70k,AQ,-155.197,-86.197,,,Q1796029,2,areas 902|areas 919
+Suntar-Khayata Range,mountains,70k,RU,141.651,61.87,Verkhoyansk Range,,Q733842,6,areas 381
+Chapada Diamantina,mountains,69k,BR,-41.78,-13.082,Espinhaço Mountains,,Q1062622,5,areas 1647
+Cordillera Central,mountains,69k,CO,-76.017,2.891,Northern Andes,,Q143982,4,areas 1408
+Hentiyn Mts.,mountains,69k,MN,107.935,48.426,Khentei-Daur Highlands,Khentii Mountains,Q748435,6,areas 377
+Highland of Aldan,mountains,69k,RU,132.0,57.212,South Siberian Mountains,,Q1479585,5,areas 1337
+Appalachian Plateau,mountains,66k,US,-81.018,37.904,Appalachian Mountains,,Q620627,5,areas 1723
+Elburz Mountains,mountains,66k,IR|AZ,52.026,35.903,,,Q484725,3,areas 692
+Jabal bin Ghunaymah,mountains,66k,LY|NE,14.632,23.38,,Jabal Bin Ghunaymah,Q27496722,6,areas 302
+Western Alps,mountains,66k,FR|CH|IT,6.507,44.746,Alps,,Q74259,6,areas 1199
+Kaokoveld,mountains,65k,NA|AO,13.327,-17.372,,,Q3889166,5,areas 1864
+S. Dourada,mountains,65k,BR,-49.611,-13.537,,Serra Dourada,,5,areas 429
+Sierra Madre Oriental,mountains,65k,MX,-100.154,23.534,North American Cordillera,,Q144040,5,areas 699
+Yin Mts.,mountains,65k,CN,112.702,40.992,,Yin Mountains,Q1152132,4,areas 560
+Dalou Mts.,mountains,64k,CN,107.442,28.714,,Dalou Mountains,Q1158071,4,areas 566
+Hejaz Mountains,mountains,64k,SA,38.011,25.32,,,,3,areas 690
+Sulaiman Ra.,mountains,64k,PK|AF,69.203,30.0,,Sulaiman Mountains,Q784189,5,areas 387
+Shaluli Mountains,mountains,63k,CN,100.006,29.63,Hengduan Mountains,,Q1054810,5,areas 2219
+Eastern Carpathians,mountains,62k,RO|UA|PL|SK,25.68,46.926,Carpathian Mountains,,Q776842,4,areas 1387
+High Atlas,mountains,62k,MA,-5.562,32.126,Atlas Mountains,,Q584279,3,areas 668
+Serra Geral,mountains,62k,BR,-49.77,-28.118,Serra do Mar,,Q22041906,5,areas 545
+Altyn-Tagh,mountains,61k,CN,90.781,38.739,,,Q682334,3,areas 689
+Australian Alps,mountains,61k,AU,148.815,-35.834,Great Dividing Range,,Q390226,5,areas 366
+Karakoram,mountains,61k,PK|IN|CN|AF,78.414,34.011,,,Q5469,2,areas 796
+Satpura Range,mountains,61k,IN,81.073,22.833,,,Q1145416,4,areas 571
+Thanon Thong Chai Range,mountains,61k,TH|MM,98.0,18.347,Shan Hills,,Q7710615,6,areas 1826
+Tanggula Mountains,mountains,60k,CN,89.854,34.017,,,Q620820,4,areas 1449
+Anti Atlas,mountains,59k,MA,-5.802,30.698,Atlas Mountains,Anti-Atlas,Q574853,4,areas 542
+Cassiar Mts.,mountains,57k,CA,-128.435,58.305,North American Cordillera,Cassiar Mountains,Q22449163,5,areas 411
+Eastern Range,mountains,57k,RU,158.74,53.925,Eastern Siberian Bergland,,Q2216872,5,areas 1638
+Luoxiao Mountains,mountains,55k,CN,113.832,26.607,,,Q1156920,4,areas 1855
+Southern Alps/Kā Tiritiri o te Moana,mountains,55k,NZ,168.817,-44.733,,,Q206650,3,areas 945
+Chilean Coast Range,mountains,54k,CL|PE,-71.331,-31.192,,,Q174761,4,areas 1447
+Hijaz mountains,mountains,54k,SA,39.838,25.678,Sarawat Mountains,,Q3634836,5,areas 1474
+Muchinga Mts.,mountains,54k,ZM,29.397,-14.948,,Muchinga Mountains,,4,areas 543
+Titiwangsa Mountains,mountains,54k,MY|TH,101.708,4.968,Tenasserim Hills,,Q581621,5,areas 1364
+Hadhramaut,mountains,53k,YE,48.96,15.467,Sarawat Mountains,,Q1517159,5,areas 584
+Iran Mountains,mountains,53k,ID|MY,114.839,2.653,,,Q9283836,4,areas 2000
+Western High Plateau,mountains,53k,CM|NG,10.412,6.169,Cameroon line,,Q1627312,6,areas 1875
+Aleutian Range,mountains,52k,US,-153.631,60.269,North American Cordillera,,Q678687,5,areas 1264
+Baetic System,mountains,52k,ES,-2.453,37.894,,,Q831469,4,areas 1268
+Central Bruhui Range,mountains,52k,PK,66.487,28.86,,Central Brahui Range,Q11948856,5,areas 384
+Iberian System,mountains,52k,ES,-1.101,40.473,,,Q201496,5,areas 1209
+Muchinga Mountains,mountains,52k,ZM|CD,31.716,-11.475,,,Q358857,5,areas 2033
+Rilo–Rhodope massif,mountains,52k,BG|RS|GR|MK|XK,22.408,42.49,Dinaric Alps,,Q3434986,5,areas 2010
+Sierra Nevada,mountains,52k,US,-120.619,39.754,Pacific Coast Ranges,,Q26777,6,areas 700
+Eren Habirga Shan,mountains,51k,CN,85.873,43.162,Tian Shan,,Q28853878,4,areas 2446
+Maoke Mts.,mountains,51k,ID,137.957,-3.888,New Guinea Highlands,Maoke Mountains,,5,areas 375
+Sierra Chiapas,mountains,51k,GT|MX|SV|HN,-89.91,14.398,,Sierra Madre de Chiapas,Q27036,4,areas 548
+Bureinskiy Ra.,mountains,50k,RU,132.447,49.926,,Bureinsky Ridge,Q893279,5,areas 378
+Saint Elias Mountains,mountains,50k,CA|US,-140.315,61.037,Pacific Coast Ranges,,Q48719,6,areas 1240
+Wunaamin-Miliwundi Ranges,mountains,50k,AU,125.585,-15.888,,,Q3576627,7,areas 2009
+Northern Highlands,mountains,49k,MG,49.072,-14.571,,,Q7058393,4,areas 2436
+Siwalik Hills,mountains,49k,NP|IN,84.0,27.77,,,Q26813923,2,areas 793
+Southeastern Taurus,mountains,49k,TR|IR,42.676,38.014,Taurus Mts.,,Q18402160,6,areas 2223
+East Caucasus,mountains,48k,RU|AZ|GE,46.505,42.427,Greater Caucasus,,Q12862107,5,areas 2442
+Kitimat Ranges,mountains,48k,CA,-127.906,53.622,Coast Mountains,,Q3197589,7,areas 2330
+Ogo Mts.,mountains,48k,SO|ET,42.862,10.235,,Ogo Mountains,,5,areas 357
+Qionglai Mountains,mountains,47k,CN,102.872,32.197,,,Q252882,4,areas 1854
+Serra de Curupira,mountains,47k,VE|BR,-65.161,1.54,,,,5,areas 427
+KwaZulu-Natal midlands,mountains,46k,ZA,30.358,-28.577,,,Q1486549,4,areas 2438
+Yablonoi Mountains,mountains,46k,RU,114.502,53.34,South Siberian Mountains,,Q201678,5,areas 681
+California Coast Ranges,mountains,45k,US,-123.203,40.034,Pacific Coast Ranges,,Q636706,6,areas 1727
+Eastern Pontic Mountains,mountains,45k,TR|GE|AM,42.775,40.948,Pontic Mountains,,Q20751283,5,areas 2416
+Logan Mountains,mountains,45k,CA,-128.387,61.249,Selwyn Mountains,,Q3323079,7,areas 2449
+Birch Mts.,mountains,44k,CA,-112.468,58.11,,Birch Mountains,,5,areas 409
+Cuchilla Grande,mountains,44k,UY,-54.6,-33.616,,,Q1143026,5,areas 421
+Daxue Mountains,mountains,44k,CN,101.126,30.896,Hengduan Mountains,,Q1179025,5,areas 1800
+Ellsworth Mountains,mountains,44k,AQ,-84.986,-78.429,,,Q1139110,2,areas 889
+Southern Ural,mountains,44k,RU,58.062,54.009,Ural Mountains,,Q2393125,5,areas 1289
+Lesser Khingan Range,mountains,43k,CN,128.95,47.061,,Lesser Khingan,Q404600,3,areas 675
+Momskiy Mts.,mountains,43k,RU,148.163,65.262,Chersky Range,Momskiy Khrebet,Q1557099,6,areas 383
+North Urals,mountains,43k,RU,58.897,60.367,Ural Mountains,,Q2476466,5,areas 1527
+Peninsular Ranges,mountains,43k,MX|US,-116.33,32.341,Pacific Coast Ranges,,Q2068951,6,areas 1919
+Taniantaweng Shan,mountains,43k,CN,95.987,31.639,Hengduan Mountains,,Q26996572,5,areas 2447
+Blue Ridge,mountains,42k,US,-83.517,35.232,Appalachian Mountains,Blue Ridge Mountains,Q166755,5,areas 415
+Bohemian Massif,mountains,41k,CZ|DE|AT|PL,16.644,50.174,Central European Highlands,,Q704453,5,areas 1322
+Hoh Xil Shan,mountains,41k,CN,85.669,35.677,Changtang,,Q1559022,5,areas 2019
+North Baikal Highlands,mountains,41k,RU,110.741,56.92,South Siberian Mountains,,Q2631355,5,areas 1724
+Outer Eastern Carpathians,mountains,41k,UA|RO|PL|SK,26.306,45.817,Eastern Carpathians,,Q1471285,5,areas 2392
+Tsaratanana Range,mountains,41k,MG,49.033,-15.266,Northern Highlands,,,5,areas 2222
+Chugach Mountains,mountains,40k,US|CA,-145.493,61.127,Pacific Coast Ranges,,Q1089367,6,areas 702
+Kopet Dag Mts .,mountains,40k,IR|TM|AF,56.857,38.158,,Kopet Dag,Q328072,5,areas 391
+Kuznetsk Alatau,mountains,40k,RU,89.419,53.595,South Siberian Mountains,,Q72307,5,areas 1339
+Parima Mountains,mountains,40k,VE|BR,-63.913,2.855,,,Q1267492,5,areas 1936
+Western Pontic Mountains,mountains,40k,TR,33.353,41.12,Pontic Mountains,,Q18627286,5,areas 2443
+Anyuy Mountains,mountains,39k,RU,165.582,68.623,Anadyr Highlands,,Q359342,6,areas 1929
+Bukaluk Tag,mountains,39k,CN,91.348,36.158,Kunlun Mountains,,Q1722129,5,areas 2400
+Western Carpathians,mountains,39k,SK|PL|HU|CZ,19.348,49.104,Carpathian Mountains,,Q927233,5,areas 397
+Bismarck Range,mountains,38k,PG,143.795,-5.446,New Guinea Highlands,,Q866458,5,areas 1285
+Pindus Mts.,mountains,38k,GR|AL|MK|XK,21.098,40.08,Dinaric Alps,Pindus,Q201582,5,areas 398
+Pyrenees,mountains,38k,ES|FR|AD,0.744,42.462,,,Q12431,3,areas 696
+Stikine Ranges,mountains,38k,CA,-128.809,58.601,Cassiar Mts.,,Q7616926,6,areas 2444
+Xuefeng Mountains,mountains,38k,CN,110.93,27.872,,,Q1802424,5,areas 2382
+Lesser Caucasus,mountains,37k,GE|AZ|AM|TR,46.304,40.106,Caucasus Mountains,,Q216593,4,areas 576
+Muskwa Ranges,mountains,37k,CA,-124.57,57.816,Rocky Mountains,,Q6942848,6,areas 2224
+Notre Dame Mountains,mountains,37k,CA|US,-65.453,48.729,Appalachian Mountains,,Q693579,5,areas 1917
+Toba Kakar Range,mountains,37k,AF|PK,67.431,31.256,,,Q3309970,5,areas 2016
+Insular Mountains,mountains,36k,CA,-125.902,49.85,Pacific Coast Ranges,,Q386665,6,areas 2372
+Pegunungan Schwaner,mountains,36k,ID,111.613,-1.072,,,Q11703132,5,areas 2430
+Venezuelan Coastal Range,mountains,36k,VE,-67.117,10.165,,,Q2997153,4,areas 1672
+Omineca Mountains,mountains,35k,CA,-126.277,56.745,North American Cordillera,,Q3322329,5,areas 2218
+Sunnagyn Range,mountains,35k,RU,132.553,56.676,Highland of Aldan,,Q2195494,6,areas 2207
+Tuwayq Mts.,mountains,35k,SA,46.025,21.218,,Tuwayq Mountains,,5,areas 394
+Yilehuli Shan,mountains,35k,CN,123.67,51.671,Greater Khingan,,Q1393137,5,areas 2370
+Al Hajar Mts.,mountains,34k,OM|AE,57.123,23.118,,Al Hajar Mountains,Q1422726,5,areas 393
+Byrranga Mountains,mountains,34k,RU,109.849,75.725,,,Q804012,5,areas 1243
+Central Uplands,mountains,34k,DE|FR|AT,8.432,48.307,Central European Highlands,,Q315498,5,areas 1588
+Darling Range,mountains,34k,AU,116.306,-32.204,,,Q21961599,5,areas 372
+Galician Massif,mountains,34k,ES|PT,-7.282,41.938,,,Q3327031,4,areas 1920
+Owen Stanley Ra.,mountains,34k,PG,146.527,-7.285,New Guinea Highlands,Owen Stanley Range,Q633771,5,areas 374
+Serra da Ibiapaba,mountains,34k,BR,-40.8,-3.609,,,Q7455221,5,areas 425
+Allegheny Mountains,mountains,33k,US,-79.355,39.645,Appalachian Plateau,,Q1141373,6,areas 1288
+Ogilvie Mts.,mountains,33k,CA,-136.634,64.108,North American Cordillera,Ogilvie Mountains,Q283784,5,areas 412
+Sneeuberge,mountains,33k,ZA,24.86,-31.714,,,Q1848752,5,areas 2040
+Taebaek Mountains,mountains,33k,KR|KP,127.852,38.12,,,Q562098,4,areas 1356
+Hamersley Ra.,mountains,32k,AU,118.071,-22.693,,Hamersley Range,Q1573394,5,areas 373
+Lüliang Mts.,mountains,32k,CN,111.817,38.379,,Lüliang Mountains,Q1538623,4,areas 564
+Moyen Atlas,mountains,32k,MA,-4.879,33.298,Atlas Mountains,,Q1433137,6,areas 306
+Nganglong Mountains,mountains,32k,CN,83.479,31.898,Gangdise Shan,,Q4062402,6,areas 2339
+North Cascades,mountains,32k,US|CA,-120.601,48.661,Cascade Range,,Q3086162,7,areas 1940
+Pensacola Mountains,mountains,32k,AQ,-57.33,-84.056,,,Q2913098,2,areas 888
+S. do Piaui,mountains,32k,BR,-42.78,-8.577,,Serra da Capivara,,5,areas 424
+Southern Limestone Alps,mountains,32k,IT|SI|AT,11.904,46.376,Eastern Alps,,Q609634,7,areas 1292
+Calabria,mountains,31k,IT,15.715,40.525,Apennines,,Q859018,6,areas 399
+Chugoku Mountains,mountains,31k,JP,132.843,34.858,,,Q857567,5,areas 1923
+Kūh-e Hezār,mountains,31k,IR,57.392,29.861,Central Iranian Range,,Q5687603,5,areas 2147
+Philip Smith Mountains,mountains,31k,US,-147.406,68.237,Brooks Range,,Q1420181,6,areas 2440
+Qinghai Nanshan,mountains,31k,CN,97.979,37.435,Qilian Mountains,,Q681818,4,areas 2422
+Sobaek Mountains,mountains,31k,KR,127.724,35.917,,,Q1378602,5,areas 1494
+Alataw Mts.,mountains,30k,KZ|CN,77.833,44.582,,Alataw Mountains,,4,areas 574
+Arvalli Ra.,mountains,30k,IN,73.126,25.767,,Aravalli Range,,5,areas 386
+Borohoro Mts.,mountains,30k,CN|KZ,81.298,44.563,Tian Shan,Borohoro Mountains,Q9177711,4,areas 573
+Caparaó Mountains,mountains,30k,BR,-41.97,-20.407,Mantiqueira Mountains,,Q10370463,5,areas 2380
+Crystal Mountain,mountains,30k,GA|CG,11.598,-1.364,Lower Guinea Swell,,Q5191296,6,areas 670
+Khamar-Daban,mountains,30k,RU|MN,101.83,51.159,Selenga Highlands,,Q942698,6,areas 1338
+Lesotho Highlands,mountains,30k,LS|ZA,28.696,-29.444,Drakensberg,,Q22948949,4,areas 2386
+Midian Mountains,mountains,30k,SA|JO,35.574,28.853,Sarawat Mountains,,Q20412218,5,areas 2419
+Mitumba Mountains,mountains,30k,CD,26.037,-10.187,,,,3,areas 674
+Sierra Morena,mountains,30k,ES,-6.473,38.013,,,Q686362,4,areas 583
+Victoria and Albert Mountains,mountains,30k,CA,-72.551,80.466,Arctic Cordillera,,Q7927157,5,areas 2418
+Viljuy plateau,mountains,30k,RU,109.936,65.984,,,Q1767121,6,areas 1562
+Western Taurus,mountains,30k,TR,32.751,36.636,Taurus Mts.,,Q4186571,6,areas 2412
+Balkan Mts.,mountains,29k,BG|RS,23.576,42.785,Dinaric Alps,Balkan Mountains,Q170427,5,areas 579
+Central Eastern Alps,mountains,29k,AT|IT|CH,9.94,46.629,Eastern Alps,,Q190348,7,areas 1281
+Müller Mountains,mountains,29k,ID,114.33,0.2,,,Q19730537,5,areas 2166
+San Juan Mountains,mountains,29k,US,-106.891,37.915,Southern Rocky Mountains,,Q2165526,7,areas 1530
+Turan Range,mountains,29k,RU,131.802,51.421,,,Q4465697,5,areas 2378
+Udzungwa Mountains,mountains,29k,TZ,35.402,-8.133,Eastern Arc Mountains,,Q1955037,5,areas 1725
+Vancouver Island Ranges,mountains,29k,CA,-125.938,49.866,Insular Mountains,,Q1611163,7,areas 2381
+Aravalli Range,mountains,28k,IN,73.557,24.548,,,Q626690,4,areas 1151
+Dawna Range,mountains,28k,TH|MM,97.804,18.309,Thanon Thong Chai Range,,Q5242578,7,areas 2310
+Hamgyong Mts.,mountains,28k,KP,127.324,40.837,,Hamgyong Mountains,Q5644542,4,areas 554
+Princess Margaret Range,mountains,28k,CA,-91.028,79.443,Arctic Cordillera,,Q7244701,5,areas 2383
+Victorian Alps,mountains,28k,AU,147.681,-36.639,Australian Alps,,Q16902638,6,areas 2063
+Western Caucasus,mountains,28k,RU|GE,41.725,43.553,Greater Caucasus,,Q834521,5,areas 1244
+Wilhelmina Gebergte,mountains,28k,SR|BR,-56.162,2.543,,Wilhelmina Mountains,Q2120979,5,areas 423
+Wuliang Shan,mountains,28k,CN,100.718,23.378,,,Q2594919,4,areas 2441
+Cord. Cantábrica,mountains,27k,ES,-6.223,42.945,,Cantabrian Mountains,Q208076,4,areas 581
+Daliang Mountains,mountains,27k,CN,102.864,28.446,,,Q1157921,4,areas 2448
+Khrebet Orulgan,mountains,27k,RU,127.557,67.921,Verkhoyansk Range,,Q4337216,6,areas 2153
+Lushai hills,mountains,27k,IN|MM,92.85,23.644,Arakan Yoma,,Q3317337,5,areas 1692
+Selkirk Mountains,mountains,27k,CA|US,-117.398,49.818,Columbia Kootenay Mountain,,Q1420547,6,areas 1928
+Caribou Mts.,mountains,26k,CA,-115.241,59.353,,Caribou Mountains,Q3658589,5,areas 410
+Cord. de Mérida,mountains,26k,VE,-71.234,8.394,Northern Andes,Cordillera de Mérida,Q931210,5,areas 420
+Entoto Mountains,mountains,26k,ET,38.895,9.139,Ethiopian Highlands,,Q5380644,5,areas 2431
+Köroğlu Mountains,mountains,26k,TR,33.035,40.693,Western Pontic Mountains,,Q3296826,6,areas 1810
+Prince Charles Mountains,mountains,26k,AQ,65.972,-72.391,,,Q1641485,4,areas 909
+Eastern Highlands,mountains,25k,ZW|MZ,32.544,-19.136,,,Q1278183,5,areas 1473
+Endicott Mountains,mountains,25k,US,-152.704,67.874,Brooks Range,,Q1340463,6,areas 2376
+Hisar Range,mountains,25k,TJ|UZ,67.561,38.918,Pamir-Alay,,Q1552313,6,areas 1231
+Mangkam Shan,mountains,25k,CN,95.572,33.19,Hengduan Mountains,,Q1662016,5,areas 2385
+Richardson Mountains,mountains,25k,CA,-136.155,66.559,Brooks Range,,Q839280,6,areas 1866
+Sangre de Cristo Mountains,mountains,25k,US,-105.226,36.895,Southern Rocky Mountains,,Q2328749,7,areas 1803
+Serra da Mantiqueira,mountains,25k,BR,-42.127,-21.537,,Serra da Mantiquiera,Q22071997,4,areas 546
+Skeena Mountains,mountains,25k,CA,-128.986,56.801,North American Cordillera,,Q3322327,5,areas 2349
+Togo Mountains,mountains,25k,TG|GH|BJ,0.704,7.702,,,Q581452,5,areas 1323
+Vatnajökull,mountains,25k,IS,-17.793,64.455,,,Q179734,5,areas 408
+Abakan Range,mountains,24k,RU,88.665,53.059,Kuznetsk Alatau,,Q305058,6,areas 1342
+Chin Hills,mountains,24k,MM|IN,93.675,21.468,Arakan Yoma,,Q2597340,5,areas 559
+Dhofar Mountains,mountains,24k,YE|OM,53.47,17.023,,,Q5945323,7,areas 2098
+Gurvan Saikhan Mountains,mountains,24k,MN,102.978,43.655,Govĭ Altayn Nuruu,,Q3120982,7,areas 1888
+Inner Western Carpathians,mountains,24k,SK|HU|PL,19.288,48.784,Western Carpathians,,Q1997420,6,areas 2424
+Kyushu Mountains,mountains,24k,JP,131.271,32.811,,,Q11370238,5,areas 2327
+Sistema Central,mountains,24k,ES|PT,-5.03,40.493,,,Q53715,5,areas 1214
+Yandang Mountains,mountains,24k,CN,119.695,27.589,Wuyi Mts.,,Q21283576,5,areas 1873
+Adirondack Mts.,mountains,23k,US,-74.073,43.984,,Adirondack Mountains,Q357546,5,areas 414
+Ailao Mountains,mountains,23k,CN|VN|LA,102.068,22.954,,,Q405015,4,areas 1798
+Aïr Mountains,mountains,23k,NE,9.014,18.465,,,Q170383,3,areas 673
+Er Rif,mountains,23k,MA,-4.116,34.681,,Rif,Q275491,5,areas 363
+Northern Apennines,mountains,23k,IT,9.729,44.498,Apennines,,Q1069571,6,areas 2225
+Parahyangan,mountains,23k,ID,107.665,-7.071,,,Q2383259,5,areas 1825
+Pelly Mountains,mountains,23k,CA,-131.589,61.223,North American Cordillera,,Q2068206,5,areas 2410
+Qian Mountains,mountains,23k,CN,124.39,41.191,Changbai Mountains,,Q1322040,5,areas 1680
+Rhenish Massif,mountains,23k,DE|LU,8.227,50.99,Central Uplands,,Q313834,6,areas 1256
+Shackleton Range,mountains,23k,AQ,-21.311,-80.565,,,Q1550766,4,areas 913
+Sierra Madre de Oaxaca,mountains,23k,MX,-96.155,17.174,Sierra Madre del Sur,,Q3847579,6,areas 2023
+Torngat Mountains,mountains,23k,CA,-64.483,58.919,Arctic Cordillera,,Q1839756,5,areas 551
+Western Sakhalin Mountains,mountains,23k,RU,142.48,49.416,,,Q2577955,5,areas 2107
+Yunling Mountains,mountains,23k,CN,99.774,26.618,Hengduan Mountains,,Q1855359,5,areas 1644
+Ahmar Mts.,mountains,22k,ET,41.677,9.151,Ethiopian Highlands,Ahmar Mountains,Q2895205,5,areas 361
+Alay Mountains,mountains,22k,KG|TJ|CN,73.558,40.086,Pamir-Alay,,Q917817,6,areas 1203
+Ankaratra,mountains,22k,MG,46.806,-20.457,Central Highlands,,Q556594,5,areas 1589
+Chic-Choc Mountains,mountains,22k,CA,-65.39,48.713,Notre Dame Mountains,,Q2718094,6,areas 2015
+Flood Range,mountains,22k,AQ,-133.836,-75.961,,,Q5460053,4,areas 899
+Guatemalan Highlands,mountains,22k,GT|MX,-90.464,15.236,,,Q5614263,5,areas 2375
+Hoàng Liên Sơn mountain range,mountains,22k,VN|CN,104.204,21.76,,,Q3512306,5,areas 2014
+Huangshan,mountains,22k,CN,118.038,30.185,Wuyi Mts.,,Q36034,4,areas 1136
+Khentei-Daur Highlands,mountains,22k,RU,112.009,50.163,South Siberian Mountains,,Q4502801,5,areas 2406
+Ksour Range,mountains,22k,DZ|MA,-0.945,32.702,Saharan Atlas,,Q15240675,6,areas 1828
+MacDonnell Ranges,mountains,22k,AU,131.76,-23.482,,,Q1475441,5,areas 371
+Maikal Hills,mountains,22k,IN,81.005,22.81,Satpura Range,,Q6735630,7,areas 2283
+Oloyskiy Khrebet,mountains,22k,RU,163.6,65.717,Kolyma mountains,,Q55809385,6,areas 2348
+Omsukchan Ridge,mountains,22k,RU,155.325,62.455,Kolyma mountains,,Q4334755,6,areas 2329
+Oymyakon Highlands,mountains,22k,RU,139.996,64.312,Yana-Oymyakon Highlands,,Q1413786,6,areas 1565
+Flinders Ranges,mountains,21k,AU,138.635,-32.196,,,Q745846,5,areas 367
+Ford Ranges,mountains,21k,AQ,-144.515,-76.771,,,Q4529916,4,areas 900
+Itombwe Mountains,mountains,21k,CD,28.59,-3.711,Albertine Rift,,Q8536218,5,areas 1856
+Japanese Alps,mountains,21k,JP,137.842,35.555,,,Q645773,5,areas 1181
+Kangto,mountains,21k,CN|IN|BT,92.188,27.981,Assam Himalaya,,Q6362901,5,areas 1762
+Marrah Mts.,mountains,21k,SD,24.294,13.008,Sudan,Marrah Mountains,Q886772,6,areas 360
+Southern Ghats,mountains,21k,IN,78.214,10.31,,Western Ghats,,4,areas 570
+Talysh Mountains,mountains,21k,IR|AZ,48.541,37.563,Elburz Mountains,,Q1133443,5,areas 1160
+Tannu-Ola Ra.,mountains,21k,RU|MN,91.597,50.74,South Siberian Mountains,Tannu-Ola mountains,Q620493,5,areas 562
+Bitterroot Range,mountains,20k,US,-114.387,45.699,Northern Rocky Mountains,,Q879014,6,areas 354
+Blue Mts.,mountains,20k,AU,149.427,-33.146,Great Dividing Range,Blue Mountains,Q667529,5,areas 368
+Cardamom Mountains,mountains,20k,KH|TH,103.425,11.899,,,Q1089661,5,areas 1251
+Central Apennines,mountains,20k,IT,13.205,42.444,Apennines,,Q3620874,6,areas 2351
+Naga Hills,mountains,20k,IN|MM,94.769,25.754,Arakan Yoma,Naga hills,Q3109835,5,areas 568
+Phi Pan Nam Range,mountains,20k,TH|LA,100.173,19.132,Thai highlands,,Q7181554,5,areas 2362
+Polar Ural,mountains,20k,RU,66.226,67.629,Ural Mountains,,Q2641506,5,areas 1471
+Teffedest Mountains,mountains,20k,DZ,5.342,24.259,Ahag,,Q7694621,7,areas 2141
+Vindhya Range,mountains,20k,IN,80.534,24.054,,,Q271435,3,areas 686
+Badzhalsky Range,mountains,19k,RU,135.063,50.679,,,Q1961353,5,areas 2102
+Bogda Peak,mountains,19k,CN,88.649,43.625,Tian Shan,,Q1037396,5,areas 1451
+Fergana Range,mountains,19k,KG|CN,74.887,40.191,Western Tian Shan,,Q2512677,5,areas 1498
+Front Range,mountains,19k,US,-105.583,39.421,Southern Rocky Mountains,,Q1470027,7,areas 353
+Garhwal Himalayas,mountains,19k,IN|CN|XL|XQ,80.036,30.54,Himalayas,,Q4180735,5,areas 2047
+Grampian Mts.,mountains,19k,GB,-3.958,56.926,,Cruach nam Miseag,Q5189745,5,areas 406
+Jirisan,mountains,19k,KR,127.684,35.793,Sobaek Mountains,,Q483204,6,areas 1452
+Purcell Mountains,mountains,19k,CA|US,-116.354,50.001,Columbia Kootenay Mountain,,Q2961786,6,areas 1801
+Tarbagatay Ra.,mountains,19k,KZ|CN,84.665,46.751,Tian Shan,Tarbagatai Mountains,Q128500,3,areas 688
+Bale Mountains,mountains,18k,ET,39.7,6.921,Ethiopian Highlands,,Q2554147,5,areas 1694
+Chapada dos Veadeiros,mountains,18k,BR,-47.611,-13.717,,,,5,areas 1187
+Cordillera Domeyko,mountains,18k,CL,-68.989,-25.686,Central Andes,,Q1132237,5,areas 1677
+Denali,mountains,18k,US,-150.457,63.28,Alaska Range,,Q130018,6,areas 1123
+Dzungarian Alatau,mountains,18k,KZ|CN,81.284,45.454,Tian Shan,,Q1262289,5,areas 1252
+Fenghuang Mountain,mountains,18k,CN,107.588,25.258,,,Q5443429,5,areas 2387
+Huanzo mountain range,mountains,18k,PE,-73.188,-14.782,Central Andes,,Q13191153,5,areas 2432
+Kodar Mountains,mountains,18k,RU,117.17,56.953,Stanovoy Highlands,,Q4226126,6,areas 1558
+Meratus Mountains,mountains,18k,ID,115.812,-1.45,,,Q937746,5,areas 1986
+Monashee Mountains,mountains,18k,CA|US,-118.888,52.151,Columbia Kootenay Mountain,,Q1717468,6,areas 1865
+Semien Mountains,mountains,18k,ET,38.05,13.072,Ethiopian Highlands,,Q1982017,5,areas 1347
+Serra dos Aimorés,mountains,18k,BR,-41.227,-18.623,,,Q543282,5,areas 1360
+Sierra Gorda,mountains,18k,MX,-99.905,21.094,Sierra Madre Oriental,,Q3292893,6,areas 2342
+Transverse Ranges,mountains,18k,US,-116.869,34.188,Pacific Coast Ranges,,Q942677,6,areas 1728
+Vilcabamba mountain range,mountains,18k,PE,-73.48,-12.346,Cordillera Oriental,,Q2603124,5,areas 1829
+Central Makran,mountains,17k,PK,65.488,27.017,,Central Makran Range,Q5061389,5,areas 388
+Cordillera de Chichas,mountains,17k,BO,-66.381,-20.175,Central Andes,,Q1132292,5,areas 2367
+Khrebet Sette-Daban,mountains,17k,RU,137.808,61.712,Verkhoyansk Range,,Q451874,6,areas 2044
+Luang Prabang Range,mountains,17k,LA|TH,101.447,19.319,Thai highlands,,Q1646490,5,areas 1748
+Mbang Mts.,mountains,17k,CM|TD,14.724,8.026,,Mbang Mountains,,6,areas 308
+Ou Mountains,mountains,17k,JP,140.736,39.915,,,Q1357388,5,areas 1501
+Rhodope Mountains,mountains,17k,BG|GR,24.578,41.551,Rilo–Rhodope massif,,Q6489,6,areas 1138
+Selennyakh Range,mountains,17k,RU,139.551,69.347,Chersky Range,,Q2017075,6,areas 2039
+Xiangkhoang Plateau,mountains,17k,LA|TH,102.941,18.951,,,Q8044165,5,areas 2336
+Chuvanskiy Khrebet,mountains,16k,RU,167.854,64.605,Kolyma mountains,,Q31626380,6,areas 2408
+Cumberland Mountains,mountains,16k,US,-82.726,37.152,Appalachian Plateau,,Q1143699,7,areas 2213
+Dzungarian Gate,mountains,16k,CN,83.285,45.629,Tian Shan,,Q632335,5,areas 1291
+Eritrean Highlands,mountains,16k,ER|SD,38.4,16.138,Ethiopian Highlands,,Q2573438,4,areas 1895
+Hazelton Mountains,mountains,16k,CA,-127.615,54.62,Kitimat Ranges,,Q14874614,8,areas 2398
+Kuhrud Mountains,mountains,16k,IR,53.393,31.284,,,,4,areas 578
+Long Range Mountains,mountains,16k,CA,-57.176,49.915,Appalachian Mountains,,Q1697657,6,areas 1679
+Mikuni Mountains,mountains,16k,JP,139.448,37.127,,,Q11354734,5,areas 2328
+Pegu Range,mountains,16k,MM,96.107,18.559,Shan Hills,,Q491905,7,areas 2062
+Prebaetic System,mountains,16k,ES,-2.354,38.301,Baetic System,,Q4232764,5,areas 2350
+Salmon River Mts.,mountains,16k,US,-114.781,44.785,Northern Rocky Mountains,Salmon River Mountains,Q7405538,6,areas 417
+Salt Ra.,mountains,16k,PK|IN,73.256,33.521,,Salt Range,,4,areas 572
+Sarikol Range,mountains,16k,TJ|CN,73.862,38.913,Pamir mountains,,Q2569114,5,areas 1431
+Selwyn Ra.,mountains,16k,AU,139.919,-20.451,,Selwyn Mountains,,5,areas 370
+Sierra Madre,mountains,16k,PH,122.043,16.563,,,Q2166028,5,areas 1535
+Ukvushvuynen Range,mountains,16k,RU,178.322,62.913,Koryak Range,,Q9364656,6,areas 2355
+Ulaan Taiga,mountains,16k,MN|RU,98.505,50.756,South Siberian Mountains,,Q9198778,5,areas 2212
+Western Romanian Carpathians,mountains,16k,RO,23.109,46.344,Carpathian Mountains,,Q651349,5,areas 1645
+Zaskar Range,mountains,16k,IN|CN,78.352,32.962,Himalayas,,Q42309945,5,areas 2395
+Carajás Mountains,mountains,15k,BR,-51.138,-6.031,,,Q3108552,7,areas 2026
+Chonta mountain range,mountains,15k,PE,-75.093,-12.663,Central Andes,,Q13632272,5,areas 2344
+Danghe Nanshan,mountains,15k,CN,97.179,38.136,Qilian Mountains,,Q4470818,5,areas 2359
+Hart Ranges,mountains,15k,CA,-120.658,54.378,Rocky Mountains,,Q17072376,6,areas 2018
+Hess Mountains,mountains,15k,CA,-131.196,63.442,Selwyn Mountains,,Q5746114,7,areas 2397
+Karkas Mountains,mountains,15k,IR,52.74,32.885,Central Iranian Range,,Q490982,7,areas 1880
+Kenai Mountains,mountains,15k,US,-149.727,60.466,Pacific Coast Ranges,,Q1514701,6,areas 1590
+Kyrgyz Alatau,mountains,15k,KG|KZ,73.396,42.462,Tian Shan,,Q1116019,5,areas 1303
+Mount Lofty Ranges,mountains,15k,AU,138.93,-33.436,,,Q2961829,6,areas 1791
+Musgrave Ranges,mountains,15k,AU,130.985,-26.206,,,Q1954879,6,areas 1634
+Northwest Highlands,mountains,15k,GB,-5.099,57.466,,,Q1084560,5,areas 1985
+Ogo Mountains,mountains,15k,SO,47.148,10.323,Ogo Mts.,,Q17069122,6,areas 2414
+Pegunungan Foja,mountains,15k,ID|PG,138.909,-2.602,,,Q2415499,5,areas 1691
+Pennines,mountains,15k,GB,-2.173,54.339,,,Q35647,4,areas 1144
+Puna de Atacama,mountains,15k,AR|CL,-68.672,-27.463,Dry Andes,,Q2310805,5,areas 1504
+Shikoku Mountains,mountains,15k,JP,132.878,33.414,,,Q1093753,5,areas 2105
+Sierra de Juárez,mountains,15k,MX|US,-116.069,31.77,Peninsular Ranges,,Q1418937,7,areas 1987
+Southern Carpathians,mountains,15k,RO,23.528,45.52,Carpathian Mountains,,Q217202,5,areas 1191
+Star Mountains,mountains,15k,ID|PG,140.451,-4.579,New Guinea Highlands,,Q2533207,5,areas 1715
+Terskey Alatau,mountains,15k,KG|KZ|CN,79.532,42.599,Tian Shan,,Q1738171,5,areas 1430
+Arfak Mountains,mountains,14k,ID,133.548,-1.207,,,Q653527,5,areas 1569
+Cordillera Penibética,mountains,14k,ES,-2.883,37.133,Baetic System,,Q2504871,5,areas 1932
+Cordillera Real,mountains,14k,BO,-67.855,-16.532,Cordillera Oriental,,Q1132302,4,areas 704
+Cordillera Subbética,mountains,14k,ES,-3.666,37.507,Baetic System,,Q2508364,5,areas 2108
+Ilirney Range,mountains,14k,RU,168.212,67.75,Anadyr Highlands,,Q945617,6,areas 2334
+Jabal Haraz,mountains,14k,YE,44.016,15.077,Sarawat Mountains,,Q6109849,5,areas 1749
+Jiuling Mountains,mountains,14k,CN,114.411,28.657,Luoxiao Mountains,,Q6203420,5,areas 2347
+Kangnam Mountains,mountains,14k,KP|CN,125.966,40.497,,,Q4064446,5,areas 2346
+Kashgar Range,mountains,14k,CN,75.676,38.263,Kunlun Mountains,,Q4218076,5,areas 1954
+La Mixteca,mountains,14k,MX,-97.414,17.458,Sierra Madre del Sur,,Q3108926,6,areas 2357
+Mandara Mountains,mountains,14k,CM|NG,13.567,10.332,Cameroon line,,Q1888885,6,areas 1331
+Mishmi Hills,mountains,14k,IN|CN,96.31,28.681,Assam Himalaya,,Q6875597,5,areas 2338
+Ouachita Mts.,mountains,14k,US,-94.05,34.58,,Ouachita Mountains,Q2033447,5,areas 416
+Patkai,mountains,14k,IN|MM,96.484,27.142,Arakan Yoma,,Q1969254,5,areas 1454
+Pir Panjal,mountains,14k,IN|PK,74.059,34.128,Himalayas,,Q2352081,5,areas 1272
+Safēd Kōh,mountains,14k,AF|PK,69.534,34.196,,,Q2367275,5,areas 1385
+Sudetes Mts.,mountains,14k,CZ|PL,16.648,50.175,Bohemian Massif,Sudetes,Q152131,6,areas 402
+Tuwaiq,mountains,14k,SA,46.446,23.843,,,Q3071063,6,areas 1678
+Wasatch Range,mountains,14k,US,-111.456,41.364,Middle Rocky Mountains,,Q1544388,6,areas 303
+Aurès Mountains,mountains,13k,DZ,6.332,35.398,Saharan Atlas,,Q62624,5,areas 1238
+Cal Madow,mountains,13k,SO,47.162,10.391,Ogo Mountains,,Q1808897,7,areas 2051
+Cariboo Mountains,mountains,13k,CA,-119.799,52.593,Columbia Kootenay Mountain,,Q847449,6,areas 1732
+Clearwater Mountains,mountains,13k,US,-115.329,45.991,Northern Rocky Mountains,,Q5130948,6,areas 2409
+Crocker Range,mountains,13k,MY,116.927,6.196,,,Q2882563,5,areas 1554
+Daen Lao Range,mountains,13k,MM|TH,98.295,19.95,Shan Hills,,Q5208260,6,areas 2368
+Dong Phaya Yen Mountains,mountains,13k,TH,101.642,16.851,,,Q584688,5,areas 1648
+Dorsale,mountains,13k,TN|DZ,8.374,35.36,Saharan Atlas,,Q1250468,7,areas 2164
+Franklin Mountains,mountains,13k,CA,-123.229,63.47,,,Q1326192,7,areas 2232
+Kakshaal Too,mountains,13k,CN|KG,78.507,41.312,Tian Shan,,Q784733,5,areas 1641
+Khrebet Tas-Kystabyt,mountains,13k,RU,144.19,63.716,Chersky Range,,Q4452299,6,areas 1809
+Montes de Toledo,mountains,13k,ES,-4.733,39.323,,,Q628456,6,areas 1495
+Napier Mountains,mountains,13k,AQ,54.617,-66.643,,,Q5306381,4,areas 912
+Paropamisus Ra.,mountains,13k,AF,64.019,34.632,Hindu Kush,Paropamisus Mountains,,5,areas 392
+Serra Acaraí,mountains,13k,BR|GY,-58.003,1.285,,Acarai Mountains,Q3621380,5,areas 426
+Serra dos Órgãos,mountains,13k,BR,-42.734,-22.079,Serra do Mar,,Q21288679,5,areas 2354
+Southern Uplands,mountains,13k,GB,-3.105,55.478,,,Q1549065,5,areas 1346
+Stauning Alps,mountains,13k,GL,-24.937,71.919,,,Q13507396,5,areas 2337
+Sudirmanbergen,mountains,13k,ID,137.992,-4.229,Maoke Mts.,,Q1420375,6,areas 1375
+Talkeetna Mountains,mountains,13k,US,-148.382,62.306,Pacific Coast Ranges,,Q783415,6,areas 2220
+Wrangell Mts.,mountains,13k,US,-143.496,61.893,Pacific Coast Ranges,Wrangell Mountains,Q616559,6,areas 413
+Altiplano Cundiboyacense,mountains,12k,CO,-73.682,5.35,Northern Andes,,Q3362189,5,areas 1961
+Black Hills,mountains,12k,US,-103.823,44.018,,,Q250937,5,areas 418
+Diablo Range,mountains,12k,US,-120.725,36.306,California Coast Ranges,,Q2241223,7,areas 1891
+Dzhagdy Range,mountains,12k,RU,131.514,53.628,South Siberian Mountains,,Q116749,5,areas 1674
+Dzhidinskiy Mountains,mountains,12k,MN|RU,102.57,50.326,Selenga Highlands,,Q4160284,6,areas 2407
+Hazaribagh Wildlife Sanctuary,mountains,12k,IN,84.244,23.131,,,Q3595683,7,areas 2238
+Judaean Mountains,mountains,12k,IL|XW|LB,35.078,31.448,,,Q2328820,5,areas 1167
+Jura,mountains,12k,FR|CH|DE,6.002,46.686,Central European Highlands,Jura Mountains,Q178611,5,areas 405
+Kalarskiy Khrebet,mountains,12k,RU,118.312,56.301,Stanovoy Highlands,,Q4209076,6,areas 2011
+Kratke Range,mountains,12k,PG,145.937,-6.792,New Guinea Highlands,,Q1785943,5,areas 2404
+Ouarsenis,mountains,12k,DZ,1.571,35.724,Atlas Tellien,,Q3357948,7,areas 1898
+Pre-Pyrenees,mountains,12k,ES|FR,0.459,42.121,Pyrenees,,Q2080753,5,areas 1934
+Serra da Bodoquena,mountains,12k,BR,-56.667,-20.998,,,,7,areas 1937
+Snowy Mountains,mountains,12k,AU,148.539,-35.946,Australian Alps,,Q1577859,6,areas 1273
+Abajo Mountains,mountains,11k,US,-109.503,37.838,North American Cordillera,,Q130057,7,areas 2243
+Baird Mountains,mountains,11k,US,-160.188,67.501,Brooks Range,,Q803921,6,areas 2358
+Bei Shan,mountains,11k,CN,96.367,41.392,,,Q4101391,6,areas 1796
+Big Horn Mountains,mountains,11k,US,-107.1,43.465,Middle Rocky Mountains,,Q643243,6,areas 1640
+Catskill Mountains,mountains,11k,US,-74.661,42.215,Appalachian Plateau,,Q630566,6,areas 1198
+Central Mountain Range,mountains,11k,TW,121.413,24.417,,,Q710305,5,areas 1497
+Chatkal Range,mountains,11k,KG|UZ,70.741,41.333,Western Tian Shan,,Q870808,5,areas 1528
+Cordillera de los Frailes,mountains,11k,BO,-66.454,-19.215,Central Andes,,Q1132318,5,areas 2237
+De Long Mountains,mountains,11k,US,-160.438,68.62,Brooks Range,,Q1180112,6,areas 2127
+Green Mountains,mountains,11k,US|CA,-72.74,43.18,Appalachian Mountains,,Q41507,5,areas 1302
+Kaimur Range,mountains,11k,IN,82.393,24.327,Vindhya Range,,Q1721454,7,areas 1979
+Khun Tan Range,mountains,11k,TH,99.321,19.217,Thai highlands,,Q6402981,5,areas 2394
+Kii Mountains,mountains,11k,JP,135.718,34.067,,,Q863186,5,areas 2217
+Kinnaur Kailash,mountains,11k,IN|CN|XQ,78.799,31.423,Himalayas,,Q3634666,5,areas 2279
+Küre Mountains,mountains,11k,TR,33.133,41.559,Western Pontic Mountains,,Q6016199,6,areas 2360
+Nun-Kun Massif,mountains,11k,IN|PK,75.752,33.963,Himalayas,,Q120285,5,areas 1541
+Olekmo-Charski mountains,mountains,11k,RU,119.443,57.849,Stanovoy Highlands,,Q4334516,6,areas 2323
+Revelation Mountains,mountains,11k,US,-153.908,61.968,Alaska Range,,Q7317816,6,areas 2423
+S. de Pakaraima,mountains,11k,BR|VE,-61.954,3.718,,Pakaraima Mountains,,5,areas 432
+Sylan,mountains,11k,SE|NO,12.324,63.187,Kjølen,,Q1510626,6,areas 1706
+Turkestan Range,mountains,11k,TJ|KG|UZ,70.316,39.671,Pamir-Alay,,Q1256366,6,areas 1271
+Udinsky Range,mountains,11k,RU,97.71,53.308,Vostochny Sayan,,Q2117111,7,areas 2365
+Yana Plateau,mountains,11k,RU,130.872,66.515,Yana-Oymyakon Highlands,,Q375747,6,areas 2025
+Zuñi Mountains,mountains,11k,US,-108.357,35.07,North American Cordillera,,Q6436866,7,areas 2160
+Adrar Plateau,mountains,10k,MR,-12.998,20.456,,,Q366569,5,areas 1326
+Alsek Ranges,mountains,10k,CA|US,-136.839,59.413,Saint Elias Mountains,,Q1722858,7,areas 2356
+Amour Range,mountains,10k,DZ,1.2,33.604,Saharan Atlas,,Q15179857,6,areas 1705
+Apuseni Mountains,mountains,10k,RO,23.105,46.347,Western Romanian Carpathians,,Q285425,6,areas 1232
+Baikal Mountains,mountains,10k,RU,108.711,55.261,South Siberian Mountains,,Q215950,5,areas 1157
+Chigmit Mountains,mountains,10k,US,-153.494,60.148,Aleutian Range,,Q1072536,6,areas 2109
+Chimanimani Mountains,mountains,10k,ZW|MZ,32.791,-19.553,Eastern Highlands,,Q31776987,6,areas 2139
+Chittagong Hill Tracts,mountains,10k,BD|MM|IN,92.573,21.481,Arakan Yoma,,Q1074977,5,areas 1279
+East Sakhalin Mountains,mountains,10k,RU,143.335,50.503,,,Q904596,7,areas 1931
+Ezop,mountains,10k,RU,133.796,52.736,,,Q4529958,5,areas 2228
+Hardanger-vidda,mountains,10k,NO,7.77,60.091,Scandinavian Mountains,Hardangervidda,Q1585051,5,areas 355
+Karen Hills,mountains,10k,MM,96.966,19.035,Shan Hills,,Q6369706,6,areas 2402
+Kipengere Range,mountains,10k,TZ,34.793,-9.869,Southern Highlands,,Q1296892,5,areas 1477
+Ladakh Range,mountains,10k,IN|PK,77.056,34.567,Karakoram,,Q2578947,5,areas 1633
+Ligurian Apennines,mountains,10k,IT,9.278,44.674,Northern Apennines,,Q377264,7,areas 1884
+Mount Heng,mountains,10k,CN,113.952,39.644,Taihang Mts.,,Q1323539,5,areas 1388
+Nafusa Mountains,mountains,10k,LY,13.313,32.129,,,Q165620,5,areas 1410
+Nallamala Hills,mountains,10k,IN,78.853,16.215,Eastern Ghats,,Q1579454,6,areas 1811
+Serra do Gandarela,mountains,10k,BR,-43.785,-20.364,Espinhaço Mountains,,,7,areas 2028
+Serranía de Perijá,mountains,10k,VE|CO,-72.875,10.219,Northern Andes,,Q2015709,5,areas 1433
+Sierra Nevada de Santa Marta,mountains,10k,CO,-73.652,10.733,,,Q26728,5,areas 1230
+Uinta Mountains,mountains,10k,US,-110.588,40.816,Rocky Mountains,,Q738543,6,areas 1476
+Wulian Feng,mountains,10k,CN,103.258,27.095,,,Q28795334,5,areas 2417
+Northern Oregon Coast Range,mountains,9.9k,US,-123.479,45.797,Oregon Coast Range,,Q2961794,7,areas 2415
+Sierras de Córdoba,mountains,9.9k,AR,-64.889,-31.461,Sierras Pampeanas,,Q1719533,6,areas 1586
+Appennino Lucano,mountains,9.8k,IT,15.815,40.442,Calabria,,Q3620878,7,areas 2390
+Bongo Massif,mountains,9.8k,SS|CF,23.554,9.146,Sudan,,Q892416,6,areas 1795
+Catalan Mediterranean System,mountains,9.8k,ES,1.44,41.619,,,Q2379316,6,areas 1560
+Trans-Ili Alatau,mountains,9.8k,KZ|KG,78.036,43.218,Tian Shan,,Q634401,5,areas 1382
+Tumuc-Humac Mts.,mountains,9.8k,BR|GF|SR,-54.806,2.35,,Tumuc-Humac Mountains,Q1457996,5,areas 422
+United States Range,mountains,9.8k,CA,-66.232,82.212,Arctic Cordillera,,Q1780581,5,areas 2032
+Khrebet Ulakhan-Bom,mountains,9.7k,RU,136.742,59.773,Verkhoyansk Range,,Q31597108,6,areas 2399
+Kryazh Chekanovskogo,mountains,9.7k,RU,125.319,71.99,,,Q163494,7,areas 2100
+Nanga Parbat,mountains,9.7k,PK,74.638,35.117,Himalayas,,Q130736,4,areas 1125
+Wooded Carpathians,mountains,9.7k,UA|PL,23.397,49.01,Outer Eastern Carpathians,,Q2640474,7,areas 2311
+Cordillera de Azanaques,mountains,9.6k,BO,-66.57,-18.303,Central Andes,,Q1132205,5,areas 2364
+Gurans Himal,mountains,9.6k,NP|CN,81.111,29.877,Himalayas,,Q5619858,5,areas 2393
+Middle Ural,mountains,9.6k,RU,58.769,59.143,Ural Mountains,,Q1921255,6,areas 1559
+Bagelkhand,mountains,9.5k,IN,82.443,23.549,,,Q3628827,6,areas 1819
+Cherangany Hills,mountains,9.5k,KE|UG,35.259,1.26,Gregory Rift,,Q8526587,7,areas 2096
+Malkhanskiy Khrebet,mountains,9.5k,RU,107.95,50.316,Selenga Highlands,,Q1970589,6,areas 2374
+Cambrian Mts.,mountains,9.4k,GB,-3.709,52.898,,Cambrian Mountains,Q1028218,5,areas 407
+Saur Mountains,mountains,9.4k,CN|KZ,85.759,47.051,Tian Shan,,Q429528,6,areas 1591
+Skalisty Range,mountains,9.4k,RU,133.649,64.057,Verkhoyansk Range,,Q2604604,6,areas 1759
+Türgen,mountains,9.4k,MN,91.405,49.654,Mongolian Altai,,Q7862442,7,areas 2389
+Dhaulagiri Himal,mountains,9.3k,NP|CN,83.609,29.25,Himalayas,,Q1207615,5,areas 2340
+Wallowa Mountains,mountains,9.3k,US,-117.212,45.434,North American Cordillera,,Q751704,5,areas 2017
+Admiralty Mountains,mountains,9.2k,AQ,168.091,-71.734,,,Q359194,4,areas 864
+Borong Range,mountains,9.2k,RU,138.911,66.0,Chersky Range,,Q18729012,6,areas 2426
+Cerro General Belgrano,mountains,9.2k,AR,-67.816,-28.958,Sierras Pampeanas,,Q833222,5,areas 2324
+Inyanga Mts.,mountains,9.2k,ZW|MZ,32.565,-18.61,Eastern Highlands,Mount Nyangani,Q152294,6,areas 365
+Phuket Range,mountains,9.2k,TH,98.685,9.306,Tenasserim Hills,,Q4385001,5,areas 2363
+Maya Mts.,mountains,9.1k,BZ|GT,-88.962,16.747,,Maya Mountains,Q765874,5,areas 352
+Witwatersrand,mountains,9.1k,ZA,28.379,-26.59,,,Q587808,6,areas 301
+Sulitjelma,mountains,9k,NO|SE,18.114,68.372,Kjølen,,Q2364593,5,areas 2403
+Aberdare Range,mountains,8.9k,KE,36.592,-0.291,Gregory Rift,,Q319371,5,areas 1381
+Kitakami Mountains,mountains,8.9k,JP,141.547,39.801,,,Q4222434,5,areas 1740
+Sierra de Gredos,mountains,8.9k,ES,-5.268,40.451,Sistema Central,,Q1132904,6,areas 1325
+Allahuekber Mountains,mountains,8.8k,TR|GE|AM,42.73,40.804,Eastern Pontic Mountains,,Q2359589,7,areas 1876
+Cordillera Ampato,mountains,8.8k,PE,-71.831,-15.909,Central Andes,,Q5679589,5,areas 2287
+Sarek Mountains,mountains,8.8k,SE|NO,17.221,67.244,Kjølen,,,5,areas 1249
+Cordillera Apolobamba,mountains,8.7k,BO|PE,-68.882,-15.122,Cordillera Oriental,,Q1132209,5,areas 1765
+Cordillera Vilcanota,mountains,8.7k,PE,-71.345,-13.641,Central Andes,,Q648502,5,areas 1660
+Cottian Alps,mountains,8.7k,FR|IT,6.955,44.508,Western Alps,,Q1251,7,areas 1263
+Hogem Ranges,mountains,8.7k,CA,-126.731,56.598,Omineca Mountains,,Q5877194,6,areas 2428
+Ikat Range,mountains,8.7k,RU,110.688,53.542,Stanovoy Highlands,,Q2297663,6,areas 1673
+Roggeveld Mountains,mountains,8.7k,ZA,20.022,-31.684,,,Q1788055,7,areas 2056
+Gregory Ra.,mountains,8.5k,AU,142.475,-18.329,,Gregory Range,Q18346196,5,areas 369
+Kangri Karpo,mountains,8.5k,CN,96.925,29.018,Nyenchen Tanglha Mountains,,Q1723738,6,areas 2425
+Poloniny,mountains,8.5k,UA|PL|RO,23.565,48.499,Outer Eastern Carpathians,,Q245768,6,areas 2188
+Sacramento Mountains,mountains,8.5k,US,-105.533,33.147,North American Cordillera,,Q1388756,6,areas 1650
+Cordillera de Talamanca,mountains,8.4k,PA|CR,-83.282,9.708,,,Q957600,5,areas 1265
+Salang mountains,mountains,8.4k,AF,68.64,35.244,Hindu Kush,,Q7403623,5,areas 2420
+Appennino Calabrese,mountains,8.3k,IT,16.525,39.216,Calabria,,Q3620869,7,areas 2391
+British Empire Range,mountains,8.3k,CA,-74.51,81.906,Arctic Cordillera,,Q919170,5,areas 2123
+Helan Mountains,mountains,8.3k,CN,106.001,39.046,,,Q13770,5,areas 1359
+Prince Albert Mountains,mountains,8.3k,AQ,161.634,-76.563,,,Q3861086,4,areas 865
+Swartberg,mountains,8.3k,ZA,22.362,-33.266,Cape Fold Belt,,Q639193,6,areas 1603
+Cordillera Negra,mountains,8.2k,PE,-77.67,-9.718,Central Andes,,Q1132260,5,areas 1514
+Kanchenjunga,mountains,8.2k,NP|IN|CN,88.099,27.805,Himalayas,,Q82019,4,areas 1121
+Taconic Mountains,mountains,8.2k,US,-73.224,42.158,Appalachian Mountains,,Q2477664,7,areas 1918
+Yakan Range,mountains,8.2k,RU,118.283,55.738,Stanovoy Highlands,,Q1990146,6,areas 2371
+Byam Martin Mountains,mountains,8.1k,CA,-78.763,73.204,Baffin Mountains,,Q5003931,6,areas 2429
+Central Highlands of Sri Lanka,mountains,8.1k,LK,80.74,6.949,,,Q422941,5,areas 1301
+Executive Committee Range,mountains,8.1k,AQ,-126.42,-77.098,,,Q3544493,5,areas 906
+Olympic Mountains,mountains,8.1k,US,-123.516,47.696,Pacific Coast Ranges,,Q255079,6,areas 1320
+Queen Alexandra Range,mountains,8.1k,AQ,168.192,-84.164,,,Q1478409,4,areas 866
+Böhmerwald,mountains,8k,CZ|DE|AT,13.702,48.973,Bohemian Massif,,Q23821373,6,areas 396
+Maloti Mountains,mountains,8k,LS|ZA,28.529,-28.948,Lesotho Highlands,,Q3430420,5,areas 1608
+Mount Royal Range,mountains,8k,AU,151.496,-31.887,Great Dividing Range,,Q1554482,5,areas 2352
+Akaishi Mountains,mountains,7.9k,JP,138.105,35.288,Japanese Alps,,Q415350,6,areas 1366
+Khasi Hills,mountains,7.9k,IN,91.366,25.516,Arakan Yoma,,Q3182012,5,areas 575
+Saltfjellet,mountains,7.9k,NO|SE,14.662,66.792,Kjølen,,Q2582803,5,areas 1902
+Saruwaged Range,mountains,7.9k,PG,147.279,-6.337,New Guinea Highlands,,Q2225211,5,areas 2405
+Western Beskids,mountains,7.9k,PL|CZ|SK,19.046,49.553,Western Carpathians,,Q7987628,6,areas 1832
+Alashskoye Plato,mountains,7.7k,RU,89.772,51.271,Western Sayan Mts.,,Q4060569,7,areas 2366
+Andringitra Massif,mountains,7.7k,MG,46.781,-22.106,Central Highlands,,Q511672,6,areas 1676
+Jbel Saghro,mountains,7.7k,MA,-5.599,31.168,Anti Atlas,,Q1232107,7,areas 2050
+Vindelfjällen nature reserve,mountains,7.7k,SE|NO,16.254,65.895,Kjølen,,Q1777304,7,areas 1999
+Cordillera Darwin,mountains,7.6k,CL,-69.447,-54.634,Patagonian Andes,,Q288133,5,areas 1417
+Munzur Mountains,mountains,7.6k,TR,39.195,39.321,Armenian Highlands,,Q1953415,5,areas 2361
+Magaliesberg,mountains,7.5k,ZA,27.733,-25.999,,,Q1818961,6,areas 1646
+Sierra de los Cuchumatanes,mountains,7.5k,GT|MX,-91.443,15.663,Guatemalan Highlands,,Q1660972,6,areas 1592
+Ulan-Burgas,mountains,7.5k,RU,108.742,52.672,Selenga Highlands,,Q4470822,6,areas 1853
+Chapada dos Guimarães,mountains,7.4k,BR,-55.559,-15.203,,,,7,areas 2118
+Kirthar Ra.,mountains,7.4k,PK,67.506,26.049,,Kirthar Mountains,Q2140102,5,areas 389
+Western Rhaetian Alps,mountains,7.4k,CH|IT|AT,9.982,46.599,Central Eastern Alps,,Q664049,8,areas 2401
+Black Forest,mountains,7.3k,DE,8.172,47.919,Central Uplands,,Q4204,6,areas 1122
+Shire Highlands,mountains,7.3k,MW|MZ,35.144,-15.745,,,Q2279328,7,areas 2124
+Dabie Mts.,mountains,7.2k,CN,115.939,30.903,Qinling Mountains,Dabie Mountains,Q1156557,5,areas 682
+Ilgaz Mountains,mountains,7.2k,TR,33.651,41.161,Köroğlu Mountains,,Q6978160,7,areas 1573
+Jing Mountains,mountains,7.2k,CN,110.77,32.369,Daba Mountains,,Q6202233,5,areas 2377
+Otish Mountains,mountains,7.2k,CA,-70.856,52.295,,,Q1758915,7,areas 2110
+White Mountains,mountains,7.2k,US,-71.21,44.469,Appalachian Mountains,,Q1556007,6,areas 1526
+Echigo Mountains,mountains,7.1k,JP,139.868,38.368,,,Q4532970,7,areas 2235
+Neacola Mountains,mountains,7.1k,US,-154.446,60.568,Aleutian Range,,Q3468538,7,areas 2144
+Gangotri Group,mountains,7k,IN|CN|XQ|XL,79.32,30.823,Garhwal Himalayas,,Q3777888,6,areas 2369
+Ishikari Mountains,mountains,7k,JP,143.204,43.628,,,Q6080245,7,areas 2101
+Monts du Toura,mountains,7k,CI|GN,-7.535,7.7,Guinea Highlands,,Q536938,7,areas 2094
+Wind River Range,mountains,7k,US,-109.575,43.127,Middle Rocky Mountains,,Q1722116,6,areas 1502
+Abukuma Highlands,mountains,6.9k,JP,140.439,36.938,,,Q9283820,7,areas 2234
+Sierra de San Pedro Mártir,mountains,6.9k,MX,-115.509,30.844,Peninsular Ranges,,Q372185,7,areas 1988
+Trans-Alay Range,mountains,6.9k,KG|TJ|CN,73.215,39.452,Pamir mountains,,Q1206886,5,areas 1324
+Yam Alin’ Range,mountains,6.9k,RU,134.66,52.951,,Yam-Alin,Q4537513,5,areas 379
+Anti-Lebanon mountains,mountains,6.8k,SY|LB|XH,36.392,33.917,,,Q243276,4,areas 1141
+Challenger Mountains,mountains,6.8k,CA,-77.276,82.428,Arctic Cordillera,,Q1060117,5,areas 2335
+Cordillera Carabaya,mountains,6.8k,PE,-70.059,-14.028,Central Andes,,Q2603094,5,areas 1766
+Nu Shan,mountains,6.7k,CN,98.657,28.375,Hengduan Mountains,,Q973631,5,areas 2379
+Siskiyou Mountains,mountains,6.7k,US,-123.148,42.125,Pacific Coast Ranges,,Q476913,7,areas 1935
+Gaoligong Mountains,mountains,6.6k,CN|MM,98.498,27.869,Hengduan Mountains,,Q1493800,5,areas 1863
+Hindu Raj,mountains,6.6k,PK|AF,73.591,36.688,Hindu Kush,,Q2433305,6,areas 1479
+Sawatch Range,mountains,6.6k,US,-106.589,39.344,Southern Rocky Mountains,,Q1478903,7,areas 1927
+Big Salmon Range,mountains,6.5k,CA,-133.794,61.24,North American Cordillera,,Q4906262,5,areas 2427
+Bolkar Mountains,mountains,6.5k,TR,34.226,37.187,Taurus Mts.,,Q2909452,7,areas 2129
+Eifel,mountains,6.5k,DE|LU|BE,6.968,50.315,Rhenish Massif,,Q152356,7,areas 1137
+Graian Alps,mountains,6.5k,FR|IT|CH,6.766,45.572,Western Alps,,Q1262,7,areas 1294
+Okanagan Range,mountains,6.5k,US|CA,-120.212,48.955,North Cascades,,Q2961861,8,areas 2341
+Karabakh Range,mountains,6.4k,AZ|AM,46.375,39.844,Lesser Caucasus,,Q2657171,6,areas 1531
+Nilgiri Mountains,mountains,6.4k,IN,76.639,11.416,Western Ghats,,Q10094,5,areas 1188
+Rubeho Mountains,mountains,6.4k,TZ,36.389,-6.749,Eastern Arc Mountains,,Q2171501,7,areas 2209
+Sauerland,mountains,6.4k,DE,8.391,51.144,Rhenish Massif,,Q4194,7,areas 1309
+Dahra Range,mountains,6.3k,DZ,2.173,36.412,Atlas Tellien,,Q3011989,7,areas 2165
+Dauphiné Prealps,mountains,6.3k,FR,5.517,44.57,Western Alps,,Q2294597,7,areas 2280
+Finisterre Range,mountains,6.3k,PG,146.392,-5.95,New Guinea Highlands,,Q59585,6,areas 1779
+Naukluft Mountains,mountains,6.3k,NA,16.384,-23.892,,,Q1755306,6,areas 1698
+Santa Rosa Mountains,mountains,6.3k,US,-117.356,41.829,Category:Mountain ranges of the Great Basin,,Q2340368,7,areas 2137
+Sarydzhaz ridge,mountains,6.3k,CN|KG|KZ,80.996,42.354,Tian Shan,,Q1048063,7,areas 2106
+Koh-e Baba,mountains,6.2k,AF,67.472,34.617,Hindu Kush,,Q2886920,5,areas 1290
+Kungoy Ala-Too,mountains,6.2k,KG|KZ,77.873,42.918,Tian Shan,,Q2992199,6,areas 1475
+Lebombo Mts.,mountains,6.2k,SZ|ZA|MZ,31.951,-26.357,Drakensberg,Lebombo Mountains,Q1501766,6,areas 304
+Simlipal Massif,mountains,6.2k,IN,86.238,21.866,Eastern Ghats,,,6,areas 1510
+Wudang Mountains,mountains,6.2k,CN,109.647,32.618,Daba Mountains,,Q4034,5,areas 1158
+Akan Volcanic Complex,mountains,6.1k,JP,144.056,43.453,,,Q2618895,6,areas 1600
+Atakor,mountains,6.1k,DZ,5.779,23.33,Ahag,,Q753212,7,areas 1962
+Bohemian-Moravian Highlands,mountains,6.1k,CZ,16.757,49.411,Bohemian Massif,,Q871238,6,areas 1411
+Jayawijaya Mountains,mountains,6.1k,ID,139.455,-4.406,Maoke Mts.,,Q1327960,6,areas 1583
+Paramillo Massif,mountains,6.1k,CO,-76.027,7.099,,,Q1024898,7,areas 2247
+Soutpansberg,mountains,6.1k,ZA,30.212,-22.886,Drakensberg,,Q549377,7,areas 2116
+Ugam Range,mountains,6.1k,KZ|UZ|KG,70.376,42.196,Western Tian Shan,,Q3744499,7,areas 1867
+Serbian Carpathians,mountains,6k,RS,21.863,44.117,Carpathian Mountains,,Q646665,6,areas 1593
+Iglit-Baco Mountains,mountains,5.8k,PH,121.161,12.834,,,,7,areas 2159
+Kula Kangri,mountains,5.8k,CN|BT,90.768,28.057,Assam Himalaya,,Q866771,5,areas 1260
+Monts de Tlemcen,mountains,5.8k,DZ|MA,-1.488,34.531,Atlas Tellien,,Q3323143,7,areas 2281
+Babors,mountains,5.7k,DZ,5.629,36.415,Atlas Tellien,,Q2877938,6,areas 1823
+Cardamom Hills,mountains,5.7k,IN,77.183,9.556,Western Ghats,,Q1729075,6,areas 1455
+Chomolhari,mountains,5.7k,BT|CN,89.554,28.141,Assam Himalaya,,Q1076018,5,areas 1259
+Davis Mountains,mountains,5.7k,US,-104.194,30.696,North American Cordillera,,Q782359,7,areas 1975
+Hidaka Mountains,mountains,5.7k,JP,142.705,42.641,,,Q475451,7,areas 2103
+Saylyugem Mountains,mountains,5.7k,RU|MN|CN,88.95,49.519,Mongolian Altai,,Q2667865,7,areas 1605
+Vardenis Mountains,mountains,5.7k,AM|AZ,45.589,39.947,Armenian Highlands,,Q3545121,6,areas 1746
+Eastern Sudetes,mountains,5.6k,CZ|PL,17.422,49.992,Sudetes Mts.,,Q3492552,7,areas 2249
+Hida Mountains,mountains,5.6k,JP,137.689,36.611,Japanese Alps,,Q1072070,6,areas 1350
+Jones Mountains,mountains,5.6k,AQ,-94.242,-73.653,,,Q13639872,5,areas 897
+Kongur Tagh,mountains,5.6k,CN,75.333,38.313,Kashgar Range,,Q646398,6,areas 1196
+Mansiri Himal,mountains,5.6k,CN|NP,85.011,28.548,Himalayas,,Q1763730,5,areas 1752
+Shennongjia,mountains,5.6k,CN,110.459,31.863,Daba Mountains,,Q1359055,5,areas 1254
+Sierra Nevada del Cocuy,mountains,5.6k,CO,-72.18,6.544,Northern Andes,,,6,areas 1697
+Steens Mountain,mountains,5.6k,US,-118.819,42.585,Category:Mountain ranges of the Great Basin,,Q2335876,7,areas 1951
+Thuringian Forest,mountains,5.6k,DE,10.785,50.612,Central Uplands,,Q4210,6,areas 1192
+Vosges,mountains,5.6k,FR,6.925,48.047,Central Uplands,Vosges Mountains,Q187843,6,areas 401
+Basque Mountains,mountains,5.5k,ES,-3.251,42.904,Cord. Cantábrica,,Q2648558,5,areas 1642
+Erzgebirge,mountains,5.5k,DE|CZ,12.787,50.498,Bohemian Massif,Ore Mountains,Q4198,6,areas 403
+Fatra-Tatra Area,mountains,5.5k,SK|PL,19.965,49.26,Inner Western Carpathians,,Q2604501,7,areas 1904
+Katun Range,mountains,5.5k,RU|KZ,86.667,49.875,Altai Mountains,,Q2426779,6,areas 1764
+Khrebet Ulakhan-Chistay,mountains,5.5k,RU,145.909,65.304,Chersky Range,,Q4470910,7,areas 1894
+Strandzha,mountains,5.5k,TR|BG,27.399,41.982,Rilo–Rhodope massif,,Q539174,6,areas 1210
+Talas Alatau,mountains,5.5k,KG,72.224,42.176,Tian Shan,,Q1280576,6,areas 1499
+Zambales Mountains,mountains,5.5k,PH,120.302,15.186,,,Q145442,6,areas 1536
+Khrebet Kular,mountains,5.4k,RU,131.789,68.629,Verkhoyansk Range,,Q1274669,7,areas 1885
+Mount Wutai,mountains,5.4k,CN,113.307,38.895,Taihang Mts.,,Q120314,5,areas 1161
+Raja Ampat Islands,mountains,5.4k,ID,130.818,-0.217,,,Q15088317,5,areas 1201
+Rarytkin Range,mountains,5.4k,RU,175.46,64.478,Koryak Range,,Q4390091,7,areas 2117
+Salt Range,mountains,5.4k,PK,72.173,32.619,,,Q1254250,5,areas 1344
+Langeberg,mountains,5.3k,ZA,20.395,-33.762,Cape Fold Belt,,Q1734011,6,areas 1649
+Lepontine Alps,mountains,5.3k,CH|IT,8.506,46.355,Western Alps,,Q1274,7,areas 1247
+Oregon Coast Range,mountains,5.3k,US,-123.687,42.946,Pacific Coast Ranges,,Q2029517,6,areas 2325
+Parâng Mountains group,mountains,5.3k,RO,23.717,45.507,Southern Carpathians,,Q518979,6,areas 1817
+Polousny Range,mountains,5.3k,RU,142.104,69.654,Chersky Range,,Q1404479,7,areas 1893
+Sierra Maestra,mountains,5.3k,CU,-76.52,20.122,,,Q654527,5,areas 1216
+Cordillera de Guanacaste,mountains,5.2k,CR,-84.755,10.311,,,Q3693409,6,areas 1630
+Crimean Mountains,mountains,5.2k,UA,34.162,44.765,,,Q748282,4,areas 1145
+Dolomites,mountains,5.2k,IT,11.851,46.419,Southern Limestone Alps,,Q1283,8,areas 1128
+Mount Kenya,mountains,5.2k,KE,37.259,-0.164,Gregory Rift,,Q172070,5,areas 1126
+Urubamba mountain range,mountains,5.2k,PE,-71.887,-13.173,Central Andes,,Q7901546,7,areas 2170
+Al Jabal al Akhdar,mountains,5.1k,LY,21.581,32.642,,Al Jabal Al Akhdar,Q310342,5,areas 362
+Cordillera de Nahuelbuta,mountains,5.1k,CL,-73.048,-37.953,Chilean Coast Range,,Q2997143,5,areas 2331
+Kiso Mountains,mountains,5.1k,JP,137.509,35.906,Japanese Alps,,Q1072062,6,areas 1396
+Mount Elgon,mountains,5.1k,KE|UG,34.656,1.029,Gregory Rift,,Q732838,5,areas 1182
+An-Nusayriyah Mountains,mountains,5k,SY|TR,36.189,35.085,,,Q978233,6,areas 1469
+Bavarian Alps,mountains,5k,DE|AT,10.432,47.454,Eastern Alps,,Q7411906,7,areas 1237
+Provence Alps and Prealps,mountains,5k,FR,6.311,44.19,Western Alps,,Q607843,7,areas 1982
+Cévennes,mountains,4.9k,FR,3.659,44.213,Central European Highlands,,Q626655,5,areas 1162
+Jotunheimen,mountains,4.9k,NO,8.609,61.502,Scandinavian Mountains,,Q588281,5,areas 1195
+Kabir Kuh,mountains,4.9k,IR,46.173,33.732,Zagros Mountains,,Q3191663,7,areas 2239
+Kibara Mountains,mountains,4.9k,CD,26.305,-9.419,,,Q3323072,7,areas 2250
+Laramie Mountains,mountains,4.9k,US,-105.312,41.171,Middle Rocky Mountains,,Q1752253,7,areas 1950
+Mount Tai,mountains,4.9k,CN,117.148,36.445,,,Q216059,4,areas 1132
+Pennine Alps,mountains,4.9k,IT|CH,7.911,45.924,Western Alps,,Q1270,7,areas 1166
+Sahand,mountains,4.9k,IR,46.384,37.705,Central Iranian Range,,Q1432738,5,areas 1327
+Serra da Chela,mountains,4.9k,AO,13.91,-16.972,Kaokoveld,,Q1102439,6,areas 1742
+Skagit Range,mountains,4.9k,US|CA,-121.475,48.965,North Cascades,,Q2961872,8,areas 2267
+Breheimen,mountains,4.8k,NO,7.005,61.635,Scandinavian Mountains,,Q2064948,7,areas 2169
+Farallones de Cali,mountains,4.8k,CO,-76.774,3.27,Northern Andes,,Q8538001,7,areas 2254
+Tahtalı Dağı,mountains,4.8k,TR,35.676,38.029,Taurus Mts.,,Q2388359,6,areas 1690
+Nuba Mountains,mountains,4.7k,SD,31.127,11.932,Sudan,,Q1129989,6,areas 1242
+Nur Mountains,mountains,4.7k,TR,36.626,37.327,,,Q454456,5,areas 1266
+Southern Muya Range,mountains,4.7k,RU,114.64,55.903,Stanovoy Highlands,,Q3503061,6,areas 1726
+Hodna Mountains,mountains,4.6k,DZ,5.44,35.878,Saharan Atlas,,Q18207810,7,areas 2066
+Jemez Mountains,mountains,4.6k,US,-106.559,35.936,North American Cordillera,,Q6177126,7,areas 2136
+Rolwaling Himal,mountains,4.6k,CN|NP,86.303,28.176,Himalayas,,Q7361436,7,areas 2246
+San Gabriel Mountains,mountains,4.6k,US,-117.667,34.408,Transverse Ranges,,Q1419854,7,areas 1383
+Scott Mountains,mountains,4.6k,AQ,50.068,-67.607,,,Q6111566,4,areas 911
+Batura Muztagh,mountains,4.5k,PK|AF,74.479,36.576,Karakoram,,Q811056,6,areas 1587
+Caraballo Mountains,mountains,4.5k,PH,121.29,16.147,,,Q1035274,6,areas 1747
+North Alichur Range,mountains,4.5k,TJ,73.113,38.038,Pamir mountains,,Q4412430,7,areas 2030
+Phetchabun Mountains,mountains,4.5k,TH,100.884,16.773,Luang Prabang Range,,Q1246792,7,areas 2065
+Sierra de Guadarrama,mountains,4.5k,ES,-3.244,41.199,Sistema Central,,Q53711,6,areas 1255
+Transdanubian Mountains,mountains,4.5k,HU,17.783,47.162,Dinaric Alps,,Q911639,6,areas 1480
+Catalan Pre-Coastal Range,mountains,4.4k,ES,1.49,41.411,Catalan Mediterranean System,,Q520924,7,areas 2113
+Chibagalakh Range,mountains,4.4k,RU,139.735,66.261,Chersky Range,,Q4515574,7,areas 2252
+Kitami Mountains,mountains,4.4k,JP,142.795,44.086,,,Q8191765,7,areas 2121
+Monti Sicani,mountains,4.4k,IT,13.275,37.804,,,Q646047,7,areas 2142
+Pampa del Tamarugal,mountains,4.4k,CL|PE,-69.821,-18.076,Chilean Coast Range,,Q1766863,5,areas 1564
+Saltoro Mountains,mountains,4.4k,IN|PK,76.939,35.199,Karakoram,,Q1849107,6,areas 1561
+Swabian Jura,mountains,4.4k,DE,8.967,48.191,Central Uplands,,Q159589,6,areas 1165
+Tröllaskagi,mountains,4.4k,IS,-18.837,65.578,,,Q1188762,6,areas 1807
+Yalnızçam Mountains,mountains,4.4k,TR|GE,42.942,41.359,Eastern Pontic Mountains,,Q2725241,6,areas 1508
+Berkshires,mountains,4.3k,US,-73.166,42.397,Taconic Mountains,,Q820961,8,areas 1933
+Chaîne de la Selle,mountains,4.3k,HT|DO,-72.237,18.373,,,Q2384085,7,areas 1938
+Martial Mountains,mountains,4.3k,AR|CL,-67.036,-54.747,Patagonian Andes,,Q2946761,7,areas 2286
+Massif de la Hotte,mountains,4.3k,HT,-74.017,18.41,,,Q3116170,7,areas 2013
+Meskheti Range,mountains,4.3k,GE,42.424,41.802,Lesser Caucasus,,Q2503011,5,areas 1384
+Slovak Ore Mountains,mountains,4.3k,SK,20.531,48.715,Inner Western Carpathians,,Q521267,7,areas 1418
+Trialeti Range,mountains,4.3k,GE,43.997,41.791,Lesser Caucasus,,Q549560,5,areas 1343
+Vlašić,mountains,4.3k,BA,17.594,44.468,Dinaric Alps,,Q425929,6,areas 1616
+Bibans,mountains,4.2k,DZ,4.628,36.145,Atlas Tellien,,Q2900927,7,areas 1984
+Lebanon Mts.,mountains,4.2k,LB,35.914,34.067,,Mount Lebanon Range,,5,areas 390
+Moldo Too,mountains,4.2k,KG,74.64,41.668,Tian Shan,,Q4300340,7,areas 2122
+Sredna Gora,mountains,4.2k,BG,24.233,42.531,Balkan Mts.,,Q525263,6,areas 1333
+Ulakhan-Sis,mountains,4.2k,RU,149.125,69.406,Eastern Siberian Bergland,,Q1630819,6,areas 1797
+Bandiagara Escarpment,mountains,4.1k,ML,-3.055,14.876,,,Q650546,5,areas 1171
+Phu Phan Mountains,mountains,4.1k,TH,104.288,16.784,Thai highlands,,Q1380299,7,areas 2251
+Savoy Prealps,mountains,4.1k,FR|CH,6.723,46.158,Western Alps,,Q526310,7,areas 1822
+Serranía de Cuenca,mountains,4.1k,ES,-1.881,40.194,Iberian System,,Q2605436,6,areas 1816
+Tmolus,mountains,4.1k,TR,28.262,38.289,,,Q7878579,7,areas 1878
+Troodos Mountains,mountains,4.1k,CY,32.74,34.922,,,Q466628,4,areas 1149
+Central Sudetes,mountains,4k,CZ|PL,16.308,50.58,Sudetes Mts.,,Q3488922,7,areas 2248
+Dângrêk Ra.,mountains,4k,TH|KH|LA,105.082,14.308,,Dângrêk Mountains,Q939398,4,areas 567
+Gennargentu,mountains,4k,IT,9.279,39.982,,,Q955286,6,areas 1652
+North Hungarian Mountains,mountains,4k,HU|SK,20.456,48.1,Inner Western Carpathians,,Q1072077,7,areas 1485
+Zarafshan Range,mountains,4k,TJ,68.271,39.213,Pamir-Alay,,Q2573842,6,areas 1330
+Binalud Mountains,mountains,3.9k,IR,58.81,36.514,,,Q3490769,7,areas 2135
+Chocolate Mountains,mountains,3.9k,US,-115.156,33.348,North American Cordillera,,Q1075637,7,areas 2233
+Kitoyskie Goltsy,mountains,3.9k,RU,101.236,52.119,Vostochny Sayan,,Q2630781,7,areas 2152
+Vihorlat-Gutin Area,mountains,3.9k,RO|UA|SK,23.899,47.686,Eastern Carpathians,,Q916281,7,areas 2070
+Altyn-Emel Range,mountains,3.8k,KZ,79.049,44.294,Borohoro Mts.,,,5,areas 1416
+Banat Mountains,mountains,3.8k,RO,22.024,44.971,Western Romanian Carpathians,,Q252546,7,areas 1957
+Biligiriranga Hills,mountains,3.8k,IN,77.241,11.818,Eastern Ghats,,,7,areas 2049
+Djurdjura,mountains,3.8k,DZ,4.228,36.522,Atlas Tellien,,Q3033100,6,areas 1763
+Korvatunturi,mountains,3.8k,FI|RU,28.496,68.24,,,Q1784850,5,areas 1432
+Lammermuirs,mountains,3.8k,GB,-3.345,55.597,Southern Uplands,,Q1216412,7,areas 2179
+Lewis Range,mountains,3.8k,US|CA,-113.478,48.633,Northern Rocky Mountains,,Q2747638,7,areas 2240
+Mahalangur Himal,mountains,3.8k,CN|NP,87.537,28.121,Himalayas,,Q924257,5,areas 1392
+Mogollon Rim,mountains,3.8k,US,-110.49,34.021,North American Cordillera,,Q186910,5,areas 419
+Mount Taftan,mountains,3.8k,IR,60.862,28.781,,,Q524954,5,areas 1307
+Bihor Mountains,mountains,3.7k,RO,22.861,46.533,Apuseni Mountains,,Q794778,7,areas 1420
+Dauphiné Alps,mountains,3.7k,FR,6.142,45.038,Western Alps,,Q743382,7,areas 1295
+Goljak,mountains,3.7k,RS|XK,21.39,42.695,Rilo–Rhodope massif,,Q2133217,6,areas 1755
+High Tauern,mountains,3.7k,AT|IT,12.774,47.056,Central Eastern Alps,,Q679359,8,areas 1185
+Panamint Range,mountains,3.7k,US,-117.516,36.817,Category:Mountain ranges of the Great Basin,,Q1502403,7,areas 1883
+Petermann Ranges,mountains,3.7k,AU,129.012,-24.996,Musgrave Ranges,,Q1422186,7,areas 2226
+Tordrillo Mountains,mountains,3.7k,US,-152.413,61.618,Alaska Range,,Q828541,7,areas 1942
+Venetian Prealps,mountains,3.7k,IT,11.163,45.665,Southern Limestone Alps,,Q2643250,8,areas 1897
+Cederberg,mountains,3.6k,ZA,19.23,-32.311,Cape Fold Belt,,Q184284,6,areas 1567
+Central America Volcanic Arc,mountains,3.6k,NI,-86.242,11.926,,,Q2020072,6,areas 1584
+Fairweather Range,mountains,3.6k,US|CA,-137.409,58.919,Saint Elias Mountains,,Q1840447,7,areas 1943
+Khrebet Atbashi,mountains,3.6k,KG,75.876,40.896,Tian Shan,,Q3545703,7,areas 2029
+Khrebet Iolgo,mountains,3.6k,RU,86.486,51.568,Altai Mountains,,Q4202700,6,areas 2343
+Pare Mountains,mountains,3.6k,TZ|KE,37.789,-3.952,Eastern Arc Mountains,,Q2052132,6,areas 1637
+Saser Muztagh,mountains,3.6k,IN,77.902,34.708,Karakoram,,Q1674377,6,areas 1794
+Sierra de las Minas,mountains,3.6k,GT,-90.014,15.113,Guatemalan Highlands,,Q746425,7,areas 1930
+Accursed Mountains,mountains,3.5k,AL|ME|XK|RS,19.721,42.344,Dinaric Alps,,Q615771,5,areas 1173
+Aspromonte,mountains,3.5k,IT,15.891,38.128,Appennino Calabrese,,Q303853,8,areas 1369
+Brecon Beacons,mountains,3.5k,GB,-3.269,51.814,Cambrian Mts.,,Q904522,6,areas 1371
+Gallatin Range,mountains,3.5k,US,-110.863,44.881,Northern Rocky Mountains,,Q1027662,7,areas 1947
+Hajhir Mountains,mountains,3.5k,YE,53.578,12.53,,,Q30621643,7,areas 2111
+Kaikōura Ranges,mountains,3.5k,NZ,173.583,-42.135,,,Q497188,7,areas 1859
+Kanuku Mountains,mountains,3.5k,GY,-59.18,3.203,,,Q3656188,7,areas 2012
+Palani Hills,mountains,3.5k,IN,77.101,10.039,Western Ghats,,Q1501836,6,areas 1609
+Rushan Range,mountains,3.5k,TJ,72.5,37.923,Pamir mountains,,Q2601335,6,areas 1685
+Sabalan,mountains,3.5k,IR,47.763,38.158,Armenian Highlands,,Q1364168,5,areas 1221
+Serranía de San Lucas,mountains,3.5k,CO,-74.361,7.45,Cordillera Central,,Q3479950,5,areas 2388
+Shoshone Mountains,mountains,3.5k,US,-117.506,39.138,Category:Mountain ranges of the Great Basin,,Q7502362,7,areas 2138
+Simandou,mountains,3.5k,GN,-8.854,8.911,Guinea Highlands,,Q7517358,7,areas 2007
+Yazgulem Range,mountains,3.5k,TJ,72.125,38.326,Pamir mountains,,Q2598563,6,areas 1598
+Zangezur Mountains,mountains,3.5k,AM|AZ,46.104,39.196,Armenian Highlands,,Q920874,5,areas 1332
+Adelbert Range,mountains,3.4k,PG,145.355,-4.778,New Guinea Highlands,,Q3323023,7,areas 2186
+Gudbrandsdalen,mountains,3.4k,NO,10.694,61.299,Scandinavian Mountains,,Q1292655,5,areas 1445
+Hunsrück,mountains,3.4k,DE,7.378,49.948,Rhenish Massif,,Q311234,7,areas 1212
+Imatong Mountains,mountains,3.4k,SS|UG,32.881,3.834,Gregory Rift,,Q1659738,6,areas 1790
+La Sila,mountains,3.4k,IT,16.561,39.306,Appennino Calabrese,,Q1088296,8,areas 1462
+Qurama Mountains,mountains,3.4k,TJ|UZ,69.984,40.667,Western Tian Shan,,Q3862446,6,areas 1734
+Vakhsh Range,mountains,3.4k,TJ,70.03,38.623,Pamir-Alay,,Q3545419,7,areas 1965
+Darvaz Range,mountains,3.3k,TJ,71.404,38.622,Pamir mountains,,Q4155026,6,areas 1532
+Fann Mountains,mountains,3.3k,UZ|TJ,67.573,39.324,Hisar Range,,Q2997163,7,areas 1659
+Kopaonik,mountains,3.3k,RS|XK,20.875,43.222,Rilo–Rhodope massif,,Q1266471,6,areas 1205
+Kučaj mountains,mountains,3.3k,RS,21.689,44.015,Serbian Carpathians,,Q2346380,7,areas 2263
+Liupan Shan,mountains,3.3k,CN,106.278,35.286,,,Q841991,7,areas 1925
+Masherbrum Mountains,mountains,3.3k,PK,76.411,35.534,Karakoram,,Q1582651,6,areas 1729
+Mount Limbara,mountains,3.3k,IT,8.636,40.488,,,Q1945873,7,areas 1889
+Nguru Mountains,mountains,3.3k,TZ,37.361,-6.021,Eastern Arc Mountains,,Q1893565,7,areas 2006
+San Bernardino Mountains,mountains,3.3k,US,-116.795,34.191,Transverse Ranges,,Q1577959,7,areas 1529
+Serranía del Aguaragüe,mountains,3.3k,BO|AR,-63.723,-21.675,Central Andes,,Q1585042,7,areas 2130
+Spring Mountains,mountains,3.3k,US,-115.67,36.303,Category:Mountain ranges of the Great Basin,,Q3088333,7,areas 2041
+Taunus,mountains,3.3k,DE,7.811,50.206,Rhenish Massif,,Q158884,7,areas 1155
+Annapurna,mountains,3.2k,NP,83.853,28.554,Himalayas,,Q159621,4,areas 1124
+Anti-Taurus Mountains,mountains,3.2k,TR,35.239,37.625,Taurus Mts.,,Q1090601,6,areas 1257
+McPherson Range,mountains,3.2k,AU,152.719,-28.411,Great Dividing Range,,Q1629834,7,areas 1955
+Mount Chilalo,mountains,3.2k,ET,39.305,7.843,Ethiopian Highlands,,Q2963571,7,areas 2067
+Suusamyr Too,mountains,3.2k,KG,73.808,41.943,Tian Shan,,Q2607204,7,areas 1874
+Kaibab Plateau,mountains,3.1k,US,-112.229,36.583,North American Cordillera,,Q2487634,7,areas 2134
+La Sal Mountains,mountains,3.1k,US,-109.196,38.376,North American Cordillera,,Q467386,7,areas 2038
+Taita Hills,mountains,3.1k,KE,38.287,-3.465,Eastern Arc Mountains,,Q1692082,6,areas 1636
+Trollheimen,mountains,3.1k,NO,9.201,62.789,Scandinavian Mountains,,Q509970,6,areas 1827
+Ulugh Muztagh,mountains,3.1k,CN,87.475,36.48,Kunlun Mountains,,Q1560829,6,areas 1549
+Agrafa,mountains,3k,GR,21.604,39.221,Pindus Mts.,,Q1230182,6,areas 1774
+Black Mountains,mountains,3k,BT,90.337,27.229,Assam Himalaya,,Q1447164,7,areas 2148
+Guadalupe Mountains,mountains,3k,US,-104.803,32.166,North American Cordillera,,Q692982,6,areas 1824
+North Chuya Range,mountains,3k,RU,87.339,50.12,Altai Mountains,,Q2496976,7,areas 1901
+Pskem Mountains,mountains,3k,UZ|KG,70.792,41.941,Western Tian Shan,,Q2607215,6,areas 1738
+Shakhdara Range,mountains,3k,TJ,72.537,37.187,Pamir mountains,,Q2961875,6,areas 1597
+Anaimalai Hills,mountains,2.9k,IN,76.771,10.393,Western Ghats,,Q3519511,6,areas 1700
+Borschovochny Range,mountains,2.9k,RU,110.808,49.818,Khentei-Daur Highlands,,Q894188,7,areas 2215
+Chikhachyov Range,mountains,2.9k,RU|MN,89.67,49.852,Mongolian Altai,,Q3323112,7,areas 2140
+Elk Mountains,mountains,2.9k,US,-107.035,39.054,Southern Rocky Mountains,,Q1331413,7,areas 2132
+Forollhogna,mountains,2.9k,NO,10.693,62.589,Scandinavian Mountains,,Q1437903,7,areas 2185
+Garo Hills,mountains,2.9k,IN,90.382,25.588,Arakan Yoma,,Q3036349,6,areas 1814
+Gegham mountains,mountains,2.9k,AM,45.0,40.236,Armenian Highlands,,Q2622594,5,areas 1258
+Jumgal Too,mountains,2.9k,KG,74.334,42.133,Tian Shan,,Q4160589,7,areas 2037
+Köýtendag Range,mountains,2.9k,UZ|TM,66.654,38.003,Pamir-Alay,,Q3545429,6,areas 1741
+Mount Kilimanjaro,mountains,2.9k,TZ|KE,37.369,-3.033,Gregory Rift,,Q7296,5,areas 1112
+Peter I Range,mountains,2.9k,TJ,71.224,38.985,Pamir mountains,,Q3736530,6,areas 1599
+Sierra Carapé,mountains,2.9k,UY,-54.651,-34.362,Cuchilla Grande,,Q586928,7,areas 1980
+Chiricahua Mountains,mountains,2.8k,US,-109.318,31.841,North American Cordillera,,Q1074716,6,areas 1693
+Euboea,mountains,2.8k,GR,23.935,38.55,,,Q173096,4,areas 1129
+Guaniguanico,mountains,2.8k,CU,-83.927,22.462,,,Q15622837,7,areas 2230
+Mount Namuli,mountains,2.8k,MZ,37.056,-15.297,,,Q1516857,7,areas 2020
+Nimba Range,mountains,2.8k,GN|LR|CI,-8.477,7.697,Guinea Highlands,,Q22080914,7,areas 2093
+Outeniqua Mountains,mountains,2.8k,ZA,22.251,-33.801,Cape Fold Belt,,Q516536,6,areas 1689
+Peneda-Gerês Mountains,mountains,2.8k,ES|PT,-8.016,42.012,Galician Massif,,,5,areas 1278
+Serra da Estrela,mountains,2.8k,PT,-7.604,40.35,Sistema Central,,Q738004,6,areas 1204
+Shughnon Range,mountains,2.8k,TJ,72.049,37.483,Pamir mountains,,Q2961863,6,areas 1737
+Sierra del Lacandón,mountains,2.8k,GT|MX,-91.02,17.11,,,Q6799898,7,areas 2256
+Silsilat Jibāl Qandīl,mountains,2.8k,IQ|IR,44.824,36.783,Zagros Mountains,,Q1511240,6,areas 1571
+Usambara Mountains,mountains,2.8k,TZ,38.414,-4.754,Eastern Arc Mountains,,Q671222,5,areas 1341
+Westerwald,mountains,2.8k,DE,7.823,50.631,Rhenish Massif,,Q640966,7,areas 1310
+Dâmrei Mountains,mountains,2.7k,KH,103.958,11.338,Cardamom Mountains,,Q2423200,6,areas 1813
+Jostedal Glacier,mountains,2.7k,NO,6.956,61.628,Breheimen,,Q654352,8,areas 1208
+Mount Hamiguitan,mountains,2.7k,PH,126.011,7.269,,,Q1573427,5,areas 1233
+South Alichur Range,mountains,2.7k,TJ,73.474,37.605,Pamir mountains,,Q4533948,7,areas 1872
+Tunka Goltsy,mountains,2.7k,RU,102.073,51.95,Vostochny Sayan,,Q2413693,7,areas 1887
+Velebit,mountains,2.7k,HR,15.217,44.66,Dinaric Alps,,Q223275,5,areas 1174
+Zlatar,mountains,2.7k,RS|ME|XK,20.05,43.033,Dinaric Alps,,Q953591,7,areas 2291
+Great Smoky Mountains,mountains,2.6k,US,-83.306,35.632,Blue Ridge,,Q1360486,6,areas 1321
+Makhonjwa Mountains,mountains,2.6k,ZA|SZ,31.098,-25.736,Drakensberg,,Q19605615,6,areas 1483
+Pollino,mountains,2.6k,IT,16.053,39.877,Appennino Lucano,,Q1088265,8,areas 1550
+Ruahine Range,mountains,2.6k,NZ,176.03,-39.903,,,Q543821,7,areas 2104
+Serranía de la Macarena,mountains,2.6k,CO,-74.054,3.127,,,Q368819,6,areas 1683
+The Catlins,mountains,2.6k,NZ,169.2,-46.356,,,Q1819369,7,areas 2150
+Borkoldoy Too,mountains,2.5k,KG,77.828,41.38,Tian Shan,,Q3545700,7,areas 2036
+Henry Mountains,mountains,2.5k,US,-110.79,38.04,North American Cordillera,,Q2367757,7,areas 1949
+Hyblaean Mountains,mountains,2.5k,IT,14.814,37.045,,,Q181115,6,areas 1651
+Karatau Range,mountains,2.5k,KZ|KG,70.547,42.845,Western Tian Shan,Karatau Mountains,Q2062939,5,areas 385
+Mafinga Hills,mountains,2.5k,MW|ZM,33.534,-10.155,,,Q659679,6,areas 1804
+Mount Bosavi,mountains,2.5k,PG,142.847,-6.572,New Guinea Highlands,,Q1297541,6,areas 1716
+Rila,mountains,2.5k,BG,23.399,42.125,Rilo–Rhodope massif,,Q191795,6,areas 1147
+Rinjani,mountains,2.5k,ID,116.399,-8.459,,,Q847323,5,areas 1169
+Ruwenzori Range,mountains,2.5k,UG|CD,29.946,0.393,Albertine Rift,Rwenzori Mountains,Q106540,6,areas 305
+Tararua Range,mountains,2.5k,NZ,175.375,-40.848,,,Q497196,7,areas 2221
+Vicentine Alps,mountains,2.5k,IT,11.168,45.67,Venetian Prealps,,Q937540,9,areas 2194
+Auyán Tepuy,mountains,2.4k,VE,-62.549,5.974,Guiana Highlands,,Q126063,5,areas 1394
+Beartooth Mountains,mountains,2.4k,US,-109.576,45.07,Northern Rocky Mountains,,Q1145853,7,areas 2269
+Boysuntov Tizmasi,mountains,2.4k,UZ,67.52,38.471,Hisar Range,,Q4075748,7,areas 1907
+Giant Mountains,mountains,2.4k,CZ|PL,15.372,50.746,Sudetes Mts.,,Q214644,7,areas 1146
+Kuray Mountains,mountains,2.4k,RU,89.28,50.199,Altai Mountains,,Q2986362,6,areas 1658
+Matobo Hills,mountains,2.4k,ZW,28.749,-20.438,,,Q917429,5,areas 1412
+Montes de León,mountains,2.4k,ES,-6.535,42.275,Cord. Cantábrica,,Q3322331,6,areas 1806
+Mount Mabu,mountains,2.4k,MZ,36.504,-16.201,,,Q1613668,7,areas 1939
+Sierra Vicuña Mackenna,mountains,2.4k,CL,-70.409,-24.78,Chilean Coast Range,,Q5647134,5,areas 2384
+Sierra de Javalambre,mountains,2.4k,ES,-1.004,40.026,Iberian System,,Q3500432,6,areas 1754
+Vercors Massif,mountains,2.4k,FR,5.479,44.916,Dauphiné Prealps,,Q1435063,8,areas 1402
+Yuzhno-Chuyskiy Khrebet,mountains,2.4k,RU,87.855,49.808,Altai Mountains,,Q2013092,7,areas 1989
+Baltoro Muztagh,mountains,2.3k,CN|PK,76.512,35.914,Karakoram,,Q805805,5,areas 1380
+Barguzin Range,mountains,2.3k,RU,109.647,53.919,Stanovoy Highlands,,Q808171,6,areas 1378
+Beşparmak Mountains,mountains,2.3k,TR,27.732,37.565,,,Q854649,6,areas 1612
+Bogosskiy Range,mountains,2.3k,RU,46.212,42.335,East Caucasus,,Q3652687,7,areas 2174
+Bunya Mountains,mountains,2.3k,AU,151.602,-26.866,Great Dividing Range,,Q1010045,7,areas 2027
+Dovrefjell,mountains,2.3k,NO,9.344,62.284,Scandinavian Mountains,,Q2100974,5,areas 1435
+Escambray Mountains,mountains,2.3k,CU,-80.034,21.989,,,Q1366819,6,areas 1533
+Grmeč,mountains,2.3k,BA,16.462,44.532,Dinaric Alps,,Q1547157,6,areas 1770
+Gurktal Alps,mountains,2.3k,AT,13.834,46.871,Central Eastern Alps,,Q701681,8,areas 1579
+Mala Kapela,mountains,2.3k,HR,15.508,44.873,Dinaric Alps,,Q2166811,6,areas 1662
+Sierra de la Ventana,mountains,2.3k,AR,-62.008,-38.015,,,Q879368,7,areas 2097
+Sierra de los Tuxtlas,mountains,2.3k,MX,-94.94,18.31,Sierra Madre del Sur,,Q1080344,6,areas 1681
+Bakony,mountains,2.2k,HU,17.751,47.138,Transdanubian Mountains,,Q695810,7,areas 1414
+Bernese Alps,mountains,2.2k,CH,8.464,46.708,Western Alps,,Q327221,7,areas 1206
+Cantal mountains,mountains,2.2k,FR,2.727,45.072,Central European Highlands,,Q1276372,6,areas 1512
+Hispar Muztagh,mountains,2.2k,PK,75.275,36.268,Karakoram,,Q745507,6,areas 1793
+Jakupica,mountains,2.2k,MK,21.423,41.613,Dinaric Alps,,Q1826026,5,areas 1349
+Jundu Mountains,mountains,2.2k,CN,116.391,40.486,Yan Mountains,,Q1713256,7,areas 2216
+Mount Cholomon,mountains,2.2k,GR,23.309,40.494,Dinaric Alps,,Q1075970,6,areas 1708
+Mount Oku,mountains,2.2k,CM,10.444,6.228,Western High Plateau,,Q3322001,7,areas 1830
+Parnon,mountains,2.2k,GR,22.656,37.196,Pindus Mts.,,Q602371,6,areas 1542
+Pico da Neblina,mountains,2.2k,VE|BR,-65.983,0.898,,,Q739484,5,areas 1186
+Queen Elizabeth Range,mountains,2.2k,CA,-117.17,52.507,Canadian Rockies,,Q3323150,7,areas 1976
+Zagori,mountains,2.2k,GR,21.063,39.99,Pindus Mts.,,Q2712111,6,areas 1370
+Šar Mountains,mountains,2.2k,MK|XK,20.799,42.054,Pindus Mts.,,Q391195,6,areas 1177
+Cordillera de Lípez,mountains,2.1k,BO|AR,-66.359,-21.569,Central Andes,,Q1132308,5,areas 2131
+Goat Rocks,mountains,2.1k,US,-121.346,46.491,Cascade Range,,Q3109569,7,areas 2268
+Hex River Mountains,mountains,2.1k,ZA,19.578,-33.356,Cape Fold Belt,,Q3445625,7,areas 2133
+Lefka Ori,mountains,2.1k,GR,24.025,35.337,,,Q1137982,5,areas 1348
+Ligurian Alps,mountains,2.1k,IT|FR,7.815,44.132,Western Alps,,Q1134424,7,areas 1334
+Longmen Mountains,mountains,2.1k,CN,103.811,31.447,Min Mountains,,Q1811293,5,areas 2120
+Monadhliath Mountains,mountains,2.1k,GB,-4.021,57.29,Grampian Mts.,,Q6897866,7,areas 2204
+Mongun-Taiga,mountains,2.1k,RU|MN,90.043,50.231,Mongolian Altai,,Q2994323,7,areas 1751
+Mount Aragats,mountains,2.1k,AM,44.04,40.543,Armenian Highlands,,Q203568,5,areas 1134
+Mount Tianmu,mountains,2.1k,CN,119.671,30.43,Huangshan,,Q909648,6,areas 1743
+Muzkol Range,mountains,2.1k,TJ,73.767,38.396,Pamir mountains,,Q4306544,7,areas 1871
+Ngong Hills,mountains,2.1k,KE,36.662,-1.141,Gregory Rift,,Q1861057,6,areas 1675
+Santa Ana Mountains,mountains,2.1k,US,-117.437,33.712,Peninsular Ranges,,Q1756672,7,areas 1926
+Shirakami-Sanchi,mountains,2.1k,JP,140.164,40.511,,,Q501638,4,areas 1152
+Stirling Range,mountains,2.1k,AU,118.058,-34.359,,,Q2038735,7,areas 2211
+Vranica,mountains,2.1k,BA,17.812,43.918,Dinaric Alps,,Q1392085,7,areas 1903
+Warrumbungles,mountains,2.1k,AU,149.131,-31.326,Great Dividing Range,,Q1234848,7,areas 2229
+Adula Massif,mountains,2k,CH|IT,9.143,46.529,Lepontine Alps,,Q378887,8,areas 1781
+Ardennes,mountains,2k,BE|DE,5.896,50.402,Central Uplands,,Q151985,6,areas 404
+Cairngorms,mountains,2k,GB,-3.214,57.238,Grampian Mts.,,Q747064,6,areas 1520
+Category:Mountain ranges of the Great Basin,mountains,2k,US,-121.225,40.775,North American Cordillera,,Q8644187,5,areas 2437
+Erean Mountains,mountains,2k,IT,14.364,37.391,,,Q609465,7,areas 2053
+Knuckles Mountain Range,mountains,2k,LK,80.71,7.514,Central Highlands of Sri Lanka,,Q3531488,7,areas 2021
+Marojejy Massif,mountains,2k,MG,49.568,-14.507,Northern Highlands,,,5,areas 1269
+Mogollon Mountains,mountains,2k,US,-108.662,33.378,North American Cordillera,,Q4118599,7,areas 1881
+Monts du Forez,mountains,2k,FR,3.817,45.524,Central European Highlands,,Q3323161,7,areas 1974
+Mount Song,mountains,2k,CN,113.125,34.61,Qinling Mountains,,Q1140980,5,areas 1202
+Samursky khrebet,mountains,2k,RU,47.232,41.793,East Caucasus,,Q890673,7,areas 2302
+San Jacinto Mountains,mountains,2k,US,-116.705,33.747,Peninsular Ranges,,Q2337721,7,areas 1802
+Sultan Mountains,mountains,2k,TR,31.555,38.082,,,Q4821864,7,areas 2042
+Uluguru Mountains,mountains,2k,TZ,37.598,-7.115,Eastern Arc Mountains,,Q426767,5,areas 1406
+Xueshan Range,mountains,2k,TW,121.272,24.43,Central Mountain Range,,Q713776,6,areas 1808
+Ötztal Alps,mountains,2k,AT|IT,10.81,46.863,Central Eastern Alps,,Q307518,8,areas 1213
+Blue Mountains,mountains,1.9k,JM,-76.647,18.085,,,Q885808,5,areas 1361
+Cabinet Mountains,mountains,1.9k,US,-115.258,47.842,Northern Rocky Mountains,,Q5015465,7,areas 2236
+Carnic Alps,mountains,1.9k,IT|AT,12.706,46.55,Southern Limestone Alps,,Q660390,8,areas 1318
+Cordillera de Apaneca-Lamatepec,mountains,1.9k,SV|GT,-89.829,13.895,Sierra Chiapas,,Q1132294,7,areas 2099
+Dartmoor,mountains,1.9k,GB,-3.947,50.584,,,Q214823,5,areas 1184
+Dartry Mountains,mountains,1.9k,IE|GB,-7.924,54.297,,,Q3702858,7,areas 1997
+Mount Matutum,mountains,1.9k,PH,125.111,6.404,,,Q1910848,7,areas 2054
+Santa Cruz Mountains,mountains,1.9k,US,-122.162,37.195,California Coast Ranges,,Q1669849,7,areas 1604
+Voras Mountains,mountains,1.9k,GR|MK,22.206,41.216,Dinaric Alps,,Q6435173,5,areas 1389
+Bavarian Forest,mountains,1.8k,DE|CZ,13.016,48.98,Böhmerwald,,Q4207,7,areas 1168
+Harz,mountains,1.8k,DE,10.514,51.722,Central Uplands,,Q4186,6,areas 400
+Poiana Ruscă Mountains,mountains,1.8k,RO,22.667,45.688,Western Romanian Carpathians,,Q2667485,6,areas 1820
+Rhön Mountains,mountains,1.8k,DE,10.131,50.612,Central Uplands,,Q148988,6,areas 1225
+S. Nevada,mountains,1.8k,ES,-3.319,37.036,Cordillera Penibética,Sierra Nevada,Q26955,6,areas 582
+Tsaghkunyats Mountains,mountains,1.8k,AM,44.561,40.611,Lesser Caucasus,,Q4503362,7,areas 2022
+Alishan Range,mountains,1.7k,TW,120.722,23.566,,,Q717495,6,areas 1731
+Bingöl Dağları,mountains,1.7k,TR,41.427,39.417,Armenian Highlands,,Q15856901,7,areas 2128
+Blanca Peak,mountains,1.7k,US,-105.489,37.567,Sangre de Cristo Mountains,,Q670233,8,areas 1757
+Făgăraș Mountains,mountains,1.7k,RO,24.634,45.529,Southern Carpathians,,Q847604,6,areas 1274
+Glarus Alps,mountains,1.7k,CH,9.238,46.97,Western Alps,,Q327218,7,areas 1311
+Gramos,mountains,1.7k,GR|AL,20.832,40.413,Pindus Mts.,,Q1285400,6,areas 1368
+Mount Ida,mountains,1.7k,TR,27.001,39.786,,,Q1127771,5,areas 1246
+Mount Meru,mountains,1.7k,TZ,36.673,-3.213,Gregory Rift,,Q309098,5,areas 1176
+Osogovo,mountains,1.7k,MK|BG,22.487,42.101,Rilo–Rhodope massif,,Q1010089,6,areas 1328
+Plješivica,mountains,1.7k,HR|BA,15.896,44.577,Dinaric Alps,,Q657786,6,areas 1515
+Sperrins,mountains,1.7k,GB,-7.122,54.813,,,Q600408,6,areas 1665
+Swartruggens,mountains,1.7k,ZA,19.539,-33.088,Cape Fold Belt,,Q3643036,7,areas 1882
+Teton Range,mountains,1.7k,US,-110.876,43.892,Middle Rocky Mountains,,Q586241,6,areas 1391
+Ticino Alps,mountains,1.7k,CH|IT,8.612,46.338,Lepontine Alps,,Q692858,8,areas 2083
+Upper Palatine Forest,mountains,1.7k,DE|CZ,12.47,49.631,Böhmerwald,,Q685984,7,areas 1415
+Vrancea Mountains,mountains,1.7k,RO,26.452,45.894,Outer Eastern Carpathians,,Q897450,7,areas 2198
+Wicklow Mountains,mountains,1.7k,IE,-6.399,53.065,,,Q945002,5,areas 1248
+Čvrsnica,mountains,1.7k,BA,17.502,43.606,Dinaric Alps,,Q1267542,6,areas 1459
+Alcudina,mountains,1.6k,FR,9.099,41.71,,,Q1412839,7,areas 2143
+Athamanika,mountains,1.6k,GR,21.21,39.6,Pindus Mts.,,Q754695,6,areas 1620
+Bakossi Mountains,mountains,1.6k,CM,9.603,5.055,Western High Plateau,,Q4849508,7,areas 1750
+Dinara,mountains,1.6k,BA|HR,16.61,43.932,Dinaric Alps,,Q736047,5,areas 1179
+Glens of Antrim,mountains,1.6k,GB,-6.034,54.822,,,Q912837,7,areas 2305
+Jebel Uweinat,mountains,1.6k,LY|SD|EG,24.934,21.92,,,Q1441442,6,areas 1503
+Julian Alps,mountains,1.6k,SI|IT,13.824,46.332,Southern Limestone Alps,,Q119206,8,areas 1148
+Minkébé Hills,mountains,1.6k,GA|CG,13.221,1.024,Lower Guinea Swell,,,7,areas 1861
+Montes Universales,mountains,1.6k,ES,-1.914,40.648,Iberian System,,Q3054063,7,areas 1972
+Mount Bazardüzü,mountains,1.6k,AZ|RU,48.024,41.101,East Caucasus,,Q725591,6,areas 1118
+Nebrodi,mountains,1.6k,IT,14.884,37.986,,,Q1547109,6,areas 1543
+Shahdagh range,mountains,1.6k,AZ|AM,45.739,40.346,Lesser Caucasus,,Q3652978,7,areas 1869
+Tehachapi Mountains,mountains,1.6k,US,-118.528,35.006,Sierra Nevada,,Q1559442,7,areas 1756
+Uly Balkan,mountains,1.6k,TM,54.515,39.686,Kopet Dag Mts .,,Q1507669,6,areas 1617
+Vanoise massif,mountains,1.6k,FR,6.805,45.424,Graian Alps,,Q1703862,8,areas 1578
+Velika Kapela,mountains,1.6k,HR,15.005,45.276,Dinaric Alps,,Q781166,6,areas 1576
+Bogota savanna,mountains,1.5k,CO,-74.04,5.209,Altiplano Cundiboyacense,,Q3082696,6,areas 1767
+Căliman Mountains,mountains,1.5k,RO,25.239,47.156,Eastern Carpathians,,Q1073657,6,areas 1669
+Dena,mountains,1.5k,IR,51.766,30.751,Zagros Mountains,,Q3143042,6,areas 1654
+Egrisi Range,mountains,1.5k,GE,42.248,42.777,Greater Caucasus,,Q3651831,6,areas 1836
+Fiemme Mountains,mountains,1.5k,IT,11.447,46.238,Dolomites,,Q1427787,9,areas 2086
+Garda Mountains,mountains,1.5k,IT,10.845,45.897,Southern Limestone Alps,,Q1494024,8,areas 2085
+Gorski kotar,mountains,1.5k,HR|SI,14.441,45.571,Dinaric Alps,,Q1538487,5,areas 1353
+Gory Naryntau,mountains,1.5k,KG,77.018,41.408,Tian Shan,,Q3741809,7,areas 2035
+Korab,mountains,1.5k,MK|AL|XK,20.501,41.895,Pindus Mts.,,Q211616,6,areas 1351
+Labuche Kang,mountains,1.5k,CN,86.308,28.388,Rolwaling Himal,,Q1081475,8,areas 1661
+Meili Xue Shan,mountains,1.5k,CN,98.659,28.397,Nu Shan,,Q1937211,7,areas 1956
+Monti della Laga,mountains,1.5k,IT,13.461,42.727,Central Apennines,,Q838391,7,areas 2195
+Mount Moroto,mountains,1.5k,UG|KE,34.773,2.445,Gregory Rift,,Q1422911,6,areas 1686
+Odenwald,mountains,1.5k,DE,8.989,49.577,Central Uplands,,Q8359,6,areas 1235
+Pelion,mountains,1.5k,GR,23.033,39.437,Dinaric Alps,,Q1334825,5,areas 1262
+Raduša,mountains,1.5k,BA,17.24,44.122,Dinaric Alps,,Q3417170,7,areas 1992
+Serra do Courel,mountains,1.5k,ES,-7.181,42.635,Galician Massif,,Q3394437,7,areas 2271
+Serranía de Macuira,mountains,1.5k,CO,-71.55,12.111,,,Q3479944,7,areas 2210
+Silvretta Alps,mountains,1.5k,AT|CH,10.147,46.953,Western Rhaetian Alps,,Q123180,9,areas 1463
+Somcheti Range,mountains,1.5k,AM|GE,44.475,41.178,Lesser Caucasus,,Q4428733,7,areas 2112
+Tajik National Academy of Sciences Range,mountains,1.5k,TJ,72.127,38.939,Pamir mountains,,Q2585572,5,areas 1386
+Teide,mountains,1.5k,ES,-16.638,28.23,,,Q38954,4,areas 1119
+Tsiv-Gombori Range,mountains,1.5k,GE,45.347,41.859,East Caucasus,,Q7849797,7,areas 2072
+Uludağ,mountains,1.5k,TR,29.291,40.03,,,Q925688,5,areas 1222
+Upper Austrian Prealps,mountains,1.5k,AT,14.487,47.863,Eastern Alps,,Q694561,7,areas 2084
+Allgäu Alps,mountains,1.4k,DE|AT,10.439,47.456,Bavarian Alps,,Q655747,8,areas 1299
+Colima,mountains,1.4k,MX,-103.625,19.552,Sierra Madre del Sur,,Q825347,6,areas 1172
+Cyclops Mountains,mountains,1.4k,ID,140.36,-2.536,,,Q3323048,7,areas 2064
+Falakro,mountains,1.4k,GR|BG,23.98,41.32,Rhodope Mountains,,Q2581216,7,areas 1437
+Gran Sasso d'Italia,mountains,1.4k,IT,13.718,42.353,Central Apennines,,Q216869,7,areas 1175
+Ishkoshim Range,mountains,1.4k,TJ,71.662,37.083,Pamir mountains,,Q3545380,6,areas 1687
+Jablanica Mountains,mountains,1.4k,AL|MK,20.481,41.289,Pindus Mts.,,Q568256,6,areas 1397
+Javakheti Range,mountains,1.4k,GE|AM,43.923,41.264,Lesser Caucasus,,Q2590014,6,areas 1566
+Jinggang Mountains,mountains,1.4k,CN,114.336,26.834,Luoxiao Mountains,,Q1326780,5,areas 1434
+Karawanks,mountains,1.4k,AT|SI|IT,14.416,46.486,Southern Limestone Alps,,Q198007,8,areas 1229
+Karkaraly,mountains,1.4k,KZ,75.523,49.376,,,Q665548,7,areas 1922
+Kitzbühel Alps,mountains,1.4k,AT,12.235,47.372,Eastern Alps,,Q592910,7,areas 1317
+Low Tatras,mountains,1.4k,SK,20.149,48.945,Inner Western Carpathians,,Q558893,7,areas 1239
+Metaliferi Mountains,mountains,1.4k,RO,23.088,46.023,Apuseni Mountains,,Q635800,7,areas 1909
+Mount Cameroon,mountains,1.4k,CM,9.192,4.208,Western High Plateau,,Q190562,7,areas 1143
+Mount Tendürek,mountains,1.4k,TR,43.831,39.319,Armenian Highlands,,Q1125445,6,areas 1568
+Palatinate Forest,mountains,1.4k,DE|FR,7.837,49.226,Central Uplands,,Q707004,6,areas 1354
+Rodna Mountains,mountains,1.4k,RO,24.583,47.516,Eastern Carpathians,,Q903484,5,areas 1426
+Salzkammergut Mountains,mountains,1.4k,AT,13.375,47.772,Eastern Alps,,Q689198,7,areas 2191
+Skopska Crna Gora,mountains,1.4k,MK|XK|RS,21.493,42.231,Dinaric Alps,,Q2346964,6,areas 1511
+Stubai Alps,mountains,1.4k,AT|IT,11.248,47.029,Central Eastern Alps,,Q679261,8,areas 1374
+Sumapaz Paramo,mountains,1.4k,CO,-74.145,4.321,Northern Andes,,Q3411486,7,areas 2253
+Transylvanian Plain,mountains,1.4k,RO,24.636,46.991,Carpathian Mountains,,Q1058238,6,areas 1821
+Velež,mountains,1.4k,BA,18.021,43.358,Dinaric Alps,,Q1291525,6,areas 1709
+Ybbstal Alps,mountains,1.4k,AT,15.001,47.837,Eastern Alps,,Q697095,7,areas 1784
+Zillertal Alps,mountains,1.4k,AT|IT,11.773,46.994,Central Eastern Alps,,Q203151,8,areas 1315
+Şureanu Mountains,mountains,1.4k,RO,23.38,45.627,Parâng Mountains group,,Q549664,7,areas 2306
+Amber Mountain,mountains,1.3k,MG,49.19,-12.588,Northern Highlands,,,6,areas 1478
+Cangshan,mountains,1.3k,CN,99.996,25.897,Yunling Mountains,,Q844493,7,areas 1952
+Exmoor,mountains,1.3k,GB,-3.708,51.1,,,Q593627,5,areas 1372
+Fichtel Mountains,mountains,1.3k,DE,11.968,50.041,Central Uplands,,Q157728,6,areas 1236
+Helagsfjället,mountains,1.3k,SE,12.611,63.084,Sylan,,Q1601691,7,areas 1849
+Kaimanawa Mountains,mountains,1.3k,NZ,175.891,-39.349,,,Q599968,7,areas 1924
+Khrebet Dzhetim,mountains,1.3k,KG,76.883,41.588,Tian Shan,,Q4160229,7,areas 2034
+Käsivarsi Wilderness Area,mountains,1.3k,FI|SE,21.565,68.876,Kjølen,,Q3138321,7,areas 1998
+Lechkhumi Range,mountains,1.3k,GE,43.13,42.696,Greater Caucasus,,Q2029454,6,areas 1711
+Likhi Range,mountains,1.3k,GE,43.637,42.224,Greater Caucasus,,Q1779495,5,areas 1283
+Ljubišnja,mountains,1.3k,ME|BA,18.994,43.435,Dinaric Alps,,Q1288056,6,areas 1663
+Mount Othrys,mountains,1.3k,GR,22.557,39.074,Dinaric Alps,,Q775676,5,areas 1390
+Ortler Alps,mountains,1.3k,IT,10.617,46.438,Southern Limestone Alps,,Q689164,8,areas 1719
+Pinaleño Mountains,mountains,1.3k,US,-109.904,32.651,North American Cordillera,,Q7194814,7,areas 2284
+Sanfjallet,mountains,1.3k,SE,13.246,62.268,Scandinavian Mountains,,,5,areas 1440
+Sierra de los Filabres,mountains,1.3k,ES,-2.507,37.204,Cordillera Penibética,,Q602169,7,areas 1960
+Skanderbeg Mountains,mountains,1.3k,AL,20.059,41.325,Pindus Mts.,,Q15847720,7,areas 2292
+Taygetus,mountains,1.3k,GR,22.183,37.157,Pindus Mts.,,Q515809,6,areas 1193
+Trascău Mountains,mountains,1.3k,RO,23.345,46.255,Apuseni Mountains,,Q377143,7,areas 2182
+Zemplén Mountains,mountains,1.3k,SK|HU,21.477,48.809,North Hungarian Mountains,,Q897633,8,areas 1785
+Adamello-Presanella Alps,mountains,1.2k,IT,10.535,46.07,Southern Limestone Alps,,Q351585,8,areas 1846
+Babatag Range,mountains,1.2k,TJ|UZ,68.158,38.046,Pamir-Alay,,Q2370477,7,areas 1877
+Bazum mountains,mountains,1.2k,AM,44.149,40.948,Lesser Caucasus,,Q1963936,7,areas 1868
+Bergamo Alps,mountains,1.2k,IT,9.857,46.047,Southern Limestone Alps,,Q819347,8,areas 1465
+Bükk,mountains,1.2k,HU,20.456,48.096,North Hungarian Mountains,,Q855526,8,areas 1300
+Demanda mountain range,mountains,1.2k,ES,-3.012,42.27,Iberian System,,Q1543751,6,areas 1695
+Gran Paradiso,mountains,1.2k,IT,7.489,45.57,Graian Alps,,Q1372,8,areas 1189
+Ivanov ridge,mountains,1.2k,KZ,83.966,50.214,Altai Mountains,,Q1046261,7,areas 2282
+Jbel Siroua,mountains,1.2k,MA,-7.993,30.881,Anti Atlas,,Q3163385,6,areas 1699
+Katla,mountains,1.2k,IS,-19.05,63.645,Vatnajökull,,Q201914,6,areas 1164
+Khibiny Mountains,mountains,1.2k,RU,33.827,67.729,,,Q38131,5,areas 1218
+Kodori Range,mountains,1.2k,GE,42.134,43.088,Western Caucasus,,Q1963069,6,areas 1835
+Kyrenia Mountains,mountains,1.2k,CY,33.191,35.256,,,Q909107,5,areas 1223
+Lure Mountains,mountains,1.2k,AL,20.183,41.782,Pindus Mts.,,,6,areas 1399
+Lyngen Alps,mountains,1.2k,NO,20.079,69.632,Kjølen,,Q2080571,6,areas 1722
+Markotkh Range,mountains,1.2k,RU,38.615,44.474,Western Caucasus,,Q2989018,7,areas 1994
+Maurienne,mountains,1.2k,IT|FR,7.275,45.282,Graian Alps,,Q1242274,8,areas 1487
+Monte Arci,mountains,1.2k,IT,8.848,39.78,,,Q660633,7,areas 2052
+Mount Malindang,mountains,1.2k,PH,123.628,8.297,,,Q262298,7,areas 2045
+Murovdagh,mountains,1.2k,AZ,46.501,40.328,Lesser Caucasus,,Q965862,5,areas 1253
+Oquirrh Mountains,mountains,1.2k,US,-112.214,40.405,Category:Mountain ranges of the Great Basin,,Q1248010,7,areas 2266
+Pallastunturi,mountains,1.2k,FI,23.753,68.28,,,Q3361507,7,areas 2126
+Pirin,mountains,1.2k,BG,23.494,41.701,Rilo–Rhodope massif,,Q726158,6,areas 1163
+Romsdalsalpene,mountains,1.2k,NO,7.244,62.454,Scandinavian Mountains,,Q2839418,7,areas 2289
+Schladming Tauern,mountains,1.2k,AT,13.937,47.236,Central Eastern Alps,,Q668259,8,areas 2312
+Serra dos Ancares,mountains,1.2k,ES,-6.854,42.814,Galician Massif,,Q2983085,6,areas 1818
+Servarayan Hills,mountains,1.2k,IN,78.232,12.0,Eastern Ghats,,Q3523808,7,areas 2242
+Sierra de Béjar,mountains,1.2k,ES,-5.685,40.401,Sierra de Gredos,,Q20831012,7,areas 2146
+Svaneti Range,mountains,1.2k,GE,43.057,42.906,Greater Caucasus,,Q2026822,6,areas 1619
+Table Mountain,mountains,1.2k,ZA,18.445,-33.485,Cape Fold Belt,,Q213360,5,areas 1133
+Tambora,mountains,1.2k,ID,117.984,-8.252,,,Q168714,4,areas 1131
+Vermio Mountains,mountains,1.2k,GR,21.894,40.576,Dinaric Alps,,Q3392962,6,areas 1655
+Volovec Mountains,mountains,1.2k,SK,20.628,48.773,Slovak Ore Mountains,,Q1524965,8,areas 2200
+White Carpathians,mountains,1.2k,SK|CZ,18.009,49.03,Western Carpathians,,Q1338173,6,areas 1319
+Yushan Range,mountains,1.2k,TW,120.943,23.52,Central Mountain Range,,Q716198,7,areas 1953
+Antichasia,mountains,1.1k,GR,21.874,39.756,Dinaric Alps,,Q574974,7,areas 1969
+Carnic Prealps,mountains,1.1k,IT,12.651,46.281,Southern Limestone Alps,,Q152928,8,areas 2314
+Crnoljeva,mountains,1.1k,XK,20.87,42.635,Pindus Mts.,,Q3658771,7,areas 1910
+Derryveagh Mountains,mountains,1.1k,IE,-7.899,54.944,,,Q2698608,6,areas 1839
+Ganesh Himal,mountains,1.1k,NP|CN,85.224,28.253,Himalayas,,Q3095116,6,areas 1607
+Grand Combin,mountains,1.1k,CH|IT,7.353,45.99,Pennine Alps,,Q15126,8,areas 1298
+Island Beskids,mountains,1.1k,PL,20.45,49.689,Western Beskids,,Q6083026,7,areas 2322
+Maiella,mountains,1.1k,IT,14.08,42.1,Central Apennines,,Q1079434,7,areas 1490
+Massif des Écrins,mountains,1.1k,FR,6.387,44.912,Dauphiné Alps,,Q656421,8,areas 1519
+Monts Dore,mountains,1.1k,FR,2.847,45.553,Central European Highlands,,Q1475954,6,areas 1656
+Mount Erciyes,mountains,1.1k,TR,35.607,38.551,,,Q126804,4,areas 1159
+Mount Kulal,mountains,1.1k,KE,36.911,2.621,Gregory Rift,,Q1102979,7,areas 2008
+Palandöken Mountain,mountains,1.1k,TR,41.558,39.809,Armenian Highlands,,Q941456,6,areas 1537
+Pierian Mountains,mountains,1.1k,GR,22.125,40.156,Dinaric Alps,,Q1991030,6,areas 1760
+Siachen Muztagh,mountains,1.1k,CN|IN,77.278,35.561,Karakoram,,Q2280690,7,areas 1857
+Zulumart Range,mountains,1.1k,TJ,72.949,39.032,Pamir mountains,,Q4194674,7,areas 2231
+Bernina Range,mountains,1k,IT|CH,9.865,46.346,Western Rhaetian Alps,,Q427415,9,areas 1297
+Bjelašnica,mountains,1k,BA,18.238,43.649,Dinaric Alps,,Q879414,5,areas 1296
+Cordillera del Paine,mountains,1k,CL,-73.385,-50.93,Southern Andes,,Q930366,6,areas 1484
+Kartli Range,mountains,1k,GE,44.88,42.072,East Caucasus,,Q3545652,7,areas 2172
+Koʻolau Range,mountains,1k,US,-157.951,21.515,,,Q2701927,7,areas 2125
+Látrabjarg,mountains,1k,IS,-23.772,65.57,,,Q554480,6,areas 1657
+Mosquito Range,mountains,1k,US,-106.162,39.208,Southern Rocky Mountains,,Q6916494,7,areas 2270
+Northern Range,mountains,1k,TT,-61.153,10.737,,,Q7058903,7,areas 2241
+Serra da Malagueta,mountains,1k,CV,-23.601,15.047,,,Q3073175,6,areas 1739
+Vanj Range,mountains,1k,TJ,72.029,38.555,Pamir mountains,,Q3545382,6,areas 1736
+Zard Kuh,mountains,1k,IR,50.086,32.334,Zagros Mountains,,Q147826,6,areas 1481
+Kolli Hills,mountains,990,IN,78.434,11.557,Eastern Ghats,,Q3521516,7,areas 2154
+Lavanttal Alps,mountains,990,AT,14.572,47.009,Central Eastern Alps,,Q690698,8,areas 1844
+Tatra Mountains,mountains,990,SK|PL,20.07,49.194,Fatra-Tatra Area,,Q194263,8,areas 1130
+Trnovo Forest Plateau,mountains,990,SI,13.846,46.004,Dinaric Alps,,Q587474,7,areas 1991
+Valamara,mountains,990,AL,20.369,40.933,Pindus Mts.,,Q7909224,6,areas 1773
+Belasica,mountains,980,MK|GR|BG,22.65,41.316,Rilo–Rhodope massif,,Q587149,6,areas 1220
+Kitanglad Mountain Range,mountains,980,PH,124.852,8.162,,,Q657692,7,areas 2145
+Majevica,mountains,980,BA,18.785,44.582,Dinaric Alps,,Q163177,6,areas 1466
+Mount Marsabit,mountains,980,KE,37.977,2.304,Gregory Rift,,Q1106320,6,areas 1639
+Santa Monica Mountains,mountains,980,US,-118.561,34.116,Transverse Ranges,,Q1229470,7,areas 1453
+Sierra de Ayllón,mountains,980,ES,-3.391,41.109,Sierra de Guadarrama,,Q3751950,7,areas 2046
+Suva Planina,mountains,980,RS,22.194,43.119,Rilo–Rhodope massif,,Q1981857,6,areas 1611
+Chablais Massif,mountains,970,FR|CH,6.772,46.276,Savoy Prealps,,Q2732722,8,areas 1714
+Malá Fatra,mountains,970,SK,19.397,49.264,Fatra-Tatra Area,,Q523671,8,areas 1276
+Matese,mountains,970,IT,14.515,41.381,Calabria,,Q898150,7,areas 2173
+Monte Linas,mountains,970,IT,8.55,39.434,,,Q3861687,7,areas 2285
+Racha Range,mountains,970,GE,43.4,42.47,Greater Caucasus,,Q2474500,6,areas 1712
+Sinjar Mountains,mountains,970,IQ|SY,41.683,36.376,,,Q1261898,5,areas 1305
+Ennstal Alps,mountains,960,AT,14.462,47.614,Eastern Alps,,Q697900,7,areas 1522
+Jahorina,mountains,960,BA,18.577,43.696,Dinaric Alps,,Q187944,5,areas 1228
+Lugano Prealps,mountains,960,IT|CH,9.058,45.987,Western Alps,,Q677220,7,areas 1983
+Santa Catalina Mountains,mountains,960,US,-110.728,32.45,North American Cordillera,,Q59897,6,areas 1613
+Torricelli Mountains,mountains,960,PG,142.635,-3.39,,,Q3323115,7,areas 2168
+Totes Gebirge,mountains,960,AT,14.086,47.651,Eastern Alps,,Q697915,7,areas 1627
+Harghita Mountains,mountains,950,RO,25.586,46.418,Eastern Carpathians,,Q831430,7,areas 2320
+Mont Cenis,mountains,950,FR|IT,6.635,45.06,Cottian Alps,,Q7984158,8,areas 1718
+Monti Sabini,mountains,950,IT,12.889,42.129,Central Apennines,,Q905515,7,areas 1847
+Moravian-Silesian Beskids,mountains,950,CZ|SK,18.569,49.531,Western Beskids,,Q1365195,7,areas 1525
+Piton des Neiges,mountains,950,RE,55.446,-21.082,,,Q1545452,5,areas 1304
+Santa Rita Mountains,mountains,950,US,-110.807,31.667,North American Cordillera,,Q1428678,7,areas 2074
+Šator,mountains,950,BA,16.815,44.025,Dinaric Alps,,Q1291556,6,areas 1831
+Rincon Mountains,mountains,940,US,-110.479,32.165,North American Cordillera,,Q3432180,7,areas 2303
+Sierra de la Culebra,mountains,940,ES|PT,-6.397,41.91,Galician Massif,,Q3307610,7,areas 1945
+Sierra de Alcaraz,mountains,930,ES,-2.356,38.606,Prebaetic System,,Q657357,7,areas 2158
+Ciucaș Mountains,mountains,920,RO,26.06,46.414,Outer Eastern Carpathians,,Q432040,7,areas 2316
+Plana Mountain,mountains,920,BG,23.642,42.391,Balkan Mts.,,Q2199504,7,areas 2262
+Serra de Tramuntana,mountains,920,ES,2.815,39.773,,,Q379025,5,areas 1178
+Sierra de Baza,mountains,920,ES,-2.85,37.33,Cordillera Penibética,,Q1747940,7,areas 2245
+Maramureș Mountains,mountains,910,RO|UA,24.781,47.747,Eastern Carpathians,,Q923555,6,areas 1786
+Waputik Mountains,mountains,910,CA,-116.577,51.589,Canadian Rockies,,Q14874910,7,areas 2161
+Berchtesgaden Alps,mountains,900,AT|DE,12.951,47.551,Eastern Alps,,Q679384,7,areas 1286
+Esja,mountains,900,IS,-21.416,64.305,,,Q116693,5,areas 1345
+Karwendel,mountains,900,AT|DE,11.425,47.429,Eastern Alps,,Q671207,7,areas 1316
+Mosor,mountains,900,HR,16.182,43.612,Dinaric Alps,,Q1811912,6,areas 1625
+Mount Etna,mountains,890,IT,14.971,37.732,,,Q16990,4,areas 1115
+Kamnik–Savinja Alps,mountains,880,SI|AT,14.811,46.328,Southern Limestone Alps,,Q210436,8,areas 1443
+Mount Rungwe,mountains,880,TZ,33.701,-9.174,Southern Highlands,,Q546537,6,areas 1595
+Vogelsberg,mountains,880,DE,9.292,50.524,Central Uplands,,Q317074,6,areas 1226
+Gorgany,mountains,870,UA,23.951,48.616,Wooded Carpathians,,Q1538205,8,areas 1446
+Little San Bernardino Mountains,mountains,870,US,-116.293,34.031,Transverse Ranges,,Q6651844,7,areas 2057
+Maple Mountains,mountains,870,SK|CZ,18.32,49.269,Western Carpathians,,Q1387301,6,areas 1492
+Mecsek,mountains,870,HU,18.251,46.197,Dinaric Alps,,Q953076,5,areas 1413
+Monti Simbruini,mountains,870,IT,13.182,42.001,Central Apennines,,Q838788,7,areas 2315
+Samsari Range,mountains,870,GE,43.709,41.505,Lesser Caucasus,,Q3648707,6,areas 1594
+Bzyb Range,mountains,860,GE,40.738,43.303,Western Caucasus,,Q603574,6,areas 1618
+Montagne Noire,mountains,860,FR,2.249,43.419,Central European Highlands,,Q1509963,6,areas 1540
+Vitosha,mountains,860,BG,23.222,42.526,Balkan Mts.,,Q378943,6,areas 1183
+Țarcu Mountains,mountains,860,RO,22.506,45.36,Southern Carpathians,,Q763618,7,areas 2181
+Little Carpathians,mountains,850,SK|AT,17.235,48.388,Inner Western Carpathians,,Q426712,7,areas 1275
+Mau Escarpment,mountains,850,KE,35.668,-0.097,Gregory Rift,,Q6792164,7,areas 2214
+Peloritani,mountains,850,IT,15.299,38.035,,,Q599804,6,areas 1574
+Sierra de Gúdar,mountains,850,ES,-0.667,40.506,Iberian System,,Q3571501,7,areas 2258
+Lechtal Alps,mountains,840,AT,10.644,47.321,Eastern Alps,,Q700267,7,areas 1424
+Apuan Alps,mountains,830,IT,10.337,44.031,Ligurian Apennines,,Q622309,8,areas 1436
+Chiemgau Alps,mountains,830,DE|AT,12.632,47.697,Bavarian Alps,,Q572571,8,areas 1626
+Homolje mountains,mountains,830,RS,21.79,44.334,Serbian Carpathians,,Q615586,7,areas 2060
+Štiavnica Mountains,mountains,830,SK,18.898,48.431,Inner Western Carpathians,,Q1471431,7,areas 1670
+Aroania,mountains,820,GR,22.104,37.974,Pindus Mts.,,Q630782,6,areas 1551
+Cindrel Mountains,mountains,820,RO,23.774,45.681,Parâng Mountains group,,Q198356,7,areas 2080
+Gledić mountains,mountains,820,RS,20.945,43.848,Rilo–Rhodope massif,,Q3108650,7,areas 2275
+Livigno Alps,mountains,820,IT|CH,10.178,46.432,Western Rhaetian Alps,,Q869528,9,areas 1518
+Caha Mountains,mountains,800,IE,-9.364,51.848,,,Q1764408,7,areas 2196
+Codru-Moma Mountains,mountains,800,RO,22.335,46.472,Apuseni Mountains,,Q379337,7,areas 2183
+Horsley Hills,mountains,800,IN,78.417,13.493,,,Q3764191,7,areas 2274
+Sakar Mountain,mountains,800,BG,26.289,41.99,Rilo–Rhodope massif,,Q111676,6,areas 1506
+Mangfall Mountains,mountains,790,DE|AT,11.959,47.646,Bavarian Alps,,Q454505,8,areas 2004
+Ozren,mountains,790,RS,22.063,43.521,Rilo–Rhodope massif,,Q1276168,6,areas 1552
+Sierra de Gata,mountains,790,ES|PT,-6.771,40.232,Sistema Central,,Q1088937,6,areas 1509
+Gailtal Alps,mountains,780,AT,13.423,46.72,Southern Limestone Alps,,Q152704,8,areas 1556
+Mount Yamanlar,mountains,780,TR,27.359,38.5,,,Q962205,7,areas 2043
+Vepor Mountains,mountains,780,SK,19.644,48.672,Slovak Ore Mountains,,Q1373236,8,areas 2202
+Bambouto massif,mountains,770,CM,10.101,5.705,Western High Plateau,,Q3323024,7,areas 2068
+Pangaion,mountains,770,GR,24.069,40.867,Dinaric Alps,,Q1448901,5,areas 1362
+Sarntal Alps,mountains,770,IT,11.412,46.722,Central Eastern Alps,,Q1757258,8,areas 1845
+Strážov Mountains,mountains,770,SK,18.448,48.906,Fatra-Tatra Area,,Q1859297,8,areas 1843
+Albula Alps,mountains,760,CH,9.765,46.579,Western Rhaetian Alps,,Q267127,9,areas 1422
+Chisos Mountains,mountains,760,US,-103.303,29.27,North American Cordillera,,Q2478659,7,areas 1906
+Pilanesberg,mountains,760,ZA,27.052,-25.246,,,Q7193753,7,areas 1941
+Sierra de Albarracín,mountains,760,ES,-1.608,40.515,Iberian System,,Q7511633,7,areas 2244
+Bvumba Mountains,mountains,750,ZW|MZ,32.713,-19.097,Eastern Highlands,,Q986939,6,areas 1744
+Cserhát,mountains,750,HU,19.468,47.935,North Hungarian Mountains,,Q872024,8,areas 1787
+Sesvenna Range,mountains,750,CH|IT,10.373,46.65,Western Rhaetian Alps,,Q666965,9,areas 1623
+Slanské Hills,mountains,750,SK|HU,21.466,48.87,Zemplén Mountains,,Q1081467,9,areas 1850
+Andia mountain range,mountains,740,ES,-2.031,42.807,Basque Mountains,,Q3307550,7,areas 2171
+Edough massif,mountains,740,DZ,7.39,36.99,Atlas Tellien,,Q3048243,7,areas 1899
+Maleshevo,mountains,740,MK|BG,22.999,41.688,Rilo–Rhodope massif,,Q2377452,6,areas 1534
+Mulanje Massif,mountains,740,MW|MZ,35.653,-15.921,,,Q1510436,5,areas 1200
+Corbières,mountains,730,FR,2.483,42.989,Pre-Pyrenees,,Q1115037,6,areas 1548
+Remutaka Range,mountains,730,NZ,175.021,-41.267,,,Q498731,7,areas 2115
+Sibillini Mountains,mountains,730,IT,13.196,42.915,Central Apennines,,Q691073,7,areas 1523
+Türnitz Alps,mountains,730,AT,15.387,47.923,Eastern Alps,,Q691932,7,areas 2192
+Askio,mountains,720,GR,21.483,40.445,Dinaric Alps,,Q659083,7,areas 1970
+Cordillera Huayhuash,mountains,720,PE,-76.955,-10.309,Central Andes,,Q732567,6,areas 1458
+Durmitor,mountains,720,ME,19.073,43.094,Dinaric Alps,,Q212836,5,areas 1180
+Galičica,mountains,720,MK|AL,20.87,40.874,Pindus Mts.,,Q953691,6,areas 1352
+Mount Ararat,mountains,720,TR|IR,44.298,39.694,Armenian Highlands,,Q72303,5,areas 1116
+Mount Parnassus,mountains,720,GR,22.57,38.518,Pindus Mts.,,Q105261,6,areas 1139
+Măcin Mountains,mountains,720,RO,28.37,45.148,Dinaric Alps,,Q631522,6,areas 1507
+Plačkovica,mountains,720,MK,22.509,41.75,Rilo–Rhodope massif,,Q3043915,6,areas 1539
+Tomaros,mountains,720,GR,20.779,39.344,Dinaric Alps,,Q3562231,7,areas 1896
+Bauges Mountains,mountains,710,FR,6.132,45.7,Savoy Prealps,,Q811362,8,areas 1778
+Catalan Coastal Range,mountains,710,ES,1.885,41.352,Catalan Mediterranean System,,Q431898,7,areas 2114
+Dévoluy Mountains,mountains,710,FR,5.835,44.679,Dauphiné Prealps,,Q2326825,8,areas 1911
+Penyagolosa,mountains,710,ES,-0.313,40.31,Iberian System,,Q3571460,7,areas 1981
+Greater Fatra,mountains,700,SK,19.135,48.984,Fatra-Tatra Area,,Q778954,8,areas 1314
+Hottentots-Holland,mountains,700,ZA,19.022,-34.021,Cape Fold Belt,,Q950463,7,areas 2264
+Khokh Range,mountains,700,RU|GE,44.489,42.717,Greater Caucasus,,Q2601549,7,areas 2293
+Mariovo,mountains,700,MK,21.808,41.118,Dinaric Alps,,Q3041236,7,areas 1978
+Mount Helicon,mountains,700,GR,22.849,38.344,Dinaric Alps,,Q215516,5,areas 1194
+Chaîne des Puys,mountains,690,FR,2.729,46.064,Central European Highlands,,Q1068630,5,areas 1282
+Mount Ruapehu,mountains,690,NZ,175.537,-39.285,,,Q207284,4,areas 1154
+Mourne Mountains,mountains,690,GB,-5.998,54.334,,,Q1478931,5,areas 1400
+Okstindan,mountains,690,NO,14.024,65.959,Kjølen,,Q923637,7,areas 2308
+Papuk,mountains,690,HR,17.444,45.557,Dinaric Alps,,Q1778649,6,areas 1456
+Sierra Madrona,mountains,690,ES,-4.205,38.466,Sierra Morena,,Q2602926,7,areas 1958
+Verno,mountains,690,GR,21.351,40.66,Dinaric Alps,,Q2302492,6,areas 1753
+Appenzell Alps,mountains,680,CH,9.341,47.227,Western Alps,,Q599134,7,areas 1403
+Craigieburn Range,mountains,680,NZ,171.619,-43.256,Southern Alps/Kā Tiritiri o te Moana,,Q14950611,7,areas 2048
+Jastrebac,mountains,680,RS,21.403,43.384,Rilo–Rhodope massif,,Q1684066,7,areas 2055
+Svilaja,mountains,680,HR,16.426,43.768,Dinaric Alps,,Q1702343,6,areas 1717
+Abkhaz Range,mountains,670,GE,41.338,43.223,Western Caucasus,,Q2385666,6,areas 1710
+Bucegi Mountains,mountains,670,RO,25.553,45.532,Southern Carpathians,,Q841691,6,areas 1355
+Gagra Range,mountains,670,GE,40.336,43.399,Western Caucasus,,Q615617,6,areas 1461
+Provence Alps,mountains,670,FR,6.493,44.295,Provence Alps and Prealps,,Q16010313,8,areas 2002
+Serra de Monchique,mountains,670,PT,-8.622,37.348,Sierra Morena,,Q580119,6,areas 1758
+Sant Llorenç del Munt,mountains,660,ES,2.016,41.676,Catalan Pre-Coastal Range,,Q623534,8,areas 2259
+Sierra de Segura,mountains,660,ES,-2.666,38.071,Prebaetic System,,Q2651720,7,areas 1959
+Slavyanka,mountains,660,BG|GR,23.69,41.46,Rilo–Rhodope massif,,Q2742554,6,areas 1735
+Xerovouni,mountains,660,GR,20.943,39.542,Dinaric Alps,,Q3555829,7,areas 2061
+Monteregian Hills,mountains,650,CA,-72.628,45.342,Notre Dame Mountains,,Q528048,7,areas 2031
+Basse-Terre Island,mountains,640,GP,-61.67,16.076,,,Q153822,5,areas 1393
+Vlahina,mountains,640,BG|MK,22.933,41.857,Rilo–Rhodope massif,,Q2593389,6,areas 1696
+Eastern Tatras,mountains,630,SK|PL,20.117,49.184,Tatra Mountains,,Q3116470,9,areas 1789
+Levoča Mountains,mountains,630,SK,20.645,49.142,Western Carpathians,,Q1821697,7,areas 2090
+Mount Paiko,mountains,630,GR|MK,22.318,40.991,Dinaric Alps,,Q3394352,7,areas 1971
+Rakaposhi-Haramosh Mountains,mountains,630,PK,74.664,36.098,Karakoram,,Q2128996,7,areas 2095
+Chartreuse Mountains,mountains,620,FR,5.794,45.393,Savoy Prealps,,Q1067900,8,areas 1421
+Hostýnsko-vsetínská hornatina,mountains,620,CZ,17.918,49.373,Western Beskids,,Q3489774,7,areas 2206
+Monti Prenestini,mountains,620,IT,12.951,41.916,Central Apennines,,Q687617,7,areas 2319
+Khrebet Nurata,mountains,610,UZ,68.021,39.807,Pamir-Alay,,Q4120746,7,areas 1879
+Oberhalbstein Alps,mountains,610,CH|IT,9.508,46.479,Western Rhaetian Alps,,Q666241,9,areas 1553
+Rtanj,mountains,610,RS,21.926,43.728,Serbian Carpathians,,Q46047,7,areas 1761
+Tomorr,mountains,610,AL,20.096,40.765,Pindus Mts.,,,6,areas 1547
+Uri Alps,mountains,610,CH,8.473,46.71,Bernese Alps,,Q869491,8,areas 1488
+Aibiga Ridge,mountains,600,GE|RU,40.256,43.579,Western Caucasus,,Q4058486,7,areas 2073
+Beaufortain Mountains,mountains,600,FR,6.591,45.686,Graian Alps,,Q2529282,8,areas 2309
+Dahei Mountain,mountains,600,CN,121.437,38.912,Qian Mountains,,Q1524528,7,areas 2273
+Norefjell,mountains,600,NO,9.441,60.314,Scandinavian Mountains,,Q3041286,7,areas 2081
+Mount Hasan,mountains,590,TR,34.328,38.131,,,Q1302768,5,areas 1224
+Mátra,mountains,590,HU,19.961,47.899,North Hungarian Mountains,,Q756096,8,areas 1207
+Norra Storfjället,mountains,590,SE,15.245,65.916,Vindelfjällen nature reserve,,Q981038,8,areas 2318
+Radstädter Tauern,mountains,590,AT,13.367,47.238,Central Eastern Alps,,Q688792,8,areas 2001
+Silesian Beskids,mountains,590,PL|CZ,18.966,49.659,Western Beskids,,Q633849,7,areas 1377
+Fruška gora,mountains,580,RS,19.848,45.14,Dinaric Alps,,Q116285,5,areas 1245
+Nonsberg Group,mountains,580,IT,11.038,46.478,Southern Limestone Alps,,Q605818,8,areas 2193
+Vourinos,mountains,580,GR,21.672,40.135,Dinaric Alps,,Q3554874,6,areas 1815
+Babuna,mountains,570,MK,21.581,41.45,Jakupica,,Q2661572,7,areas 1990
+Mokra Gora,mountains,570,XK|RS|ME,20.481,42.879,Accursed Mountains,,Q1288045,6,areas 1720
+Picos de Europa,mountains,570,ES,-4.937,43.231,Cord. Cantábrica,,Q1141172,5,areas 1308
+Retezat Mountains,mountains,570,RO,22.891,45.379,Southern Carpathians,,Q389426,6,areas 1439
+Seckau Tauern,mountains,570,AT,14.618,47.342,Central Eastern Alps,,Q671988,8,areas 2313
+Baba Mountain,mountains,560,MK|GR,21.222,40.943,Dinaric Alps,,Q797539,5,areas 1211
+Loma Mts.,mountains,560,SL,-11.099,9.183,Guinea Highlands,Loma Mountains,Q1868712,6,areas 307
+Ograzhden,mountains,560,MK|BG,22.94,41.508,Rilo–Rhodope massif,,Q2381742,6,areas 1513
+Raura mountain range,mountains,560,PE,-76.797,-10.498,Central Andes,,Q3693411,7,areas 2288
+Vizovice Highlands,mountains,560,CZ,17.847,49.188,Western Carpathians,,Q846464,7,areas 2089
+Zelengora,mountains,560,BA,18.522,43.415,Dinaric Alps,,Q619701,6,areas 1460
+Chornohora,mountains,550,UA,24.523,48.146,Poloniny,,Q1814316,7,areas 1427
+Ivanšćica,mountains,550,HR,15.978,46.166,Dinaric Alps,,Q2447461,6,areas 1601
+Shehy Mountains,mountains,550,IE,-9.162,51.811,,,Q1761611,7,areas 2082
+Žumberak Mountains,mountains,550,HR|SI,15.429,45.756,Dinaric Alps,,Q394286,5,areas 1398
+Ammergau Alps,mountains,540,DE|AT,10.882,47.551,Bavarian Alps,,Q473095,8,areas 1580
+Biokovo,mountains,540,HR,17.202,43.238,Dinaric Alps,,Q864456,5,areas 1313
+Bow Range,mountains,540,CA,-116.281,51.33,Canadian Rockies,,Q734459,7,areas 2298
+Gratzen Mountains,mountains,540,CZ|AT,14.649,48.664,Bohemian Massif,,Q1543660,7,areas 2119
+Mont Blanc massif,mountains,540,FR|CH|IT,7.011,45.951,Graian Alps,,Q671343,8,areas 1335
+Hallingskarvet,mountains,530,NO,7.723,60.592,Scandinavian Mountains,,Q155204,7,areas 2187
+Tux Alps,mountains,530,AT,11.767,47.25,Eastern Alps,,Q697920,7,areas 1521
+Cameros,mountains,520,ES,-2.734,42.182,Iberian System,,Q2984661,7,areas 2277
+Mount Dyultydag,mountains,520,RU,46.973,42.11,East Caucasus,,Q4172239,7,areas 2300
+Piton de la Fournaise,mountains,520,RE,55.664,-21.23,,,Q1049644,5,areas 1219
+Sierra de Guara,mountains,520,ES,-0.214,42.32,Pre-Pyrenees,,Q1685429,7,areas 1905
+Bregenz Forest Mountains,mountains,510,AT,9.815,47.323,Bavarian Alps,,Q181311,8,areas 2003
+Kallidromo,mountains,510,GR,22.792,38.709,Dinaric Alps,,Q1227795,6,areas 1776
+Mount Manengouba,mountains,510,CM,9.861,5.018,Western High Plateau,,Q3290107,7,areas 1704
+Plessur Alps,mountains,510,CH,9.661,46.797,Western Rhaetian Alps,,Q328393,9,areas 1464
+Bjelasica range,mountains,500,ME,19.699,42.845,Dinaric Alps,,Q2721690,6,areas 1615
+Blackstairs Mountains,mountains,500,IE,-6.77,52.6,,,Q601719,7,areas 2178
+Carbet Mountains,mountains,500,MQ,-61.082,14.726,,,Q921987,6,areas 1570
+Ceraunian Mountains,mountains,500,AL,19.574,40.261,Dinaric Alps,,Q1054699,6,areas 1538
+Dachstein Mountains,mountains,500,AT,13.688,47.515,Eastern Alps,,Q261664,7,areas 1442
+Hawraman,mountains,500,IR|IQ,46.07,35.41,Zagros Mountains,,Q1585478,6,areas 1482
+Mount Emei,mountains,500,CN,103.322,29.587,Daliang Mountains,,Q134927,5,areas 1150
+Mount Giona,mountains,500,GR,22.285,38.628,Pindus Mts.,,Q730750,6,areas 1713
+Mount Süphan,mountains,500,TR,42.81,38.944,Armenian Highlands,,Q1433508,5,areas 1329
+Považský Inovec,mountains,500,SK,18.009,48.713,Fatra-Tatra Area,,Q595178,8,areas 1912
+Rätikon,mountains,500,AT|CH|LI,9.773,47.035,Western Rhaetian Alps,,Q659729,9,areas 1423
+Pratomagno,mountains,490,IT,11.641,43.697,Northern Apennines,,Q2263621,7,areas 2176
+Sinjajevina,mountains,490,ME,19.291,43.012,Dinaric Alps,,Q3047008,7,areas 2069
+Tukuringra,mountains,490,RU,125.882,54.455,South Siberian Mountains,,Q1413744,7,areas 2208
+Aurunci Mountains,mountains,480,IT,13.561,41.356,Italian Peninsula,,Q661926,6,areas 1702
+Beljanica,mountains,480,RS,21.524,44.177,Kučaj mountains,,Q2894533,8,areas 2180
+Belledonne,mountains,480,FR,6.106,45.312,Dauphiné Alps,,Q792472,8,areas 1841
+Hășmaș Mountains,mountains,480,RO,25.823,46.716,Eastern Carpathians,,Q715965,7,areas 2088
+Mount Kupe,mountains,480,CM,9.747,4.822,Bakossi Mountains,,Q3321906,8,areas 1768
+Brandberg,mountains,470,NA,14.551,-21.133,,,Q897834,5,areas 1365
+Brenta group,mountains,470,IT,10.926,46.185,Southern Limestone Alps,,Q909889,8,areas 1489
+Galtee Mountains,mountains,470,IE,-8.167,52.379,,,Q1492751,7,areas 1908
+Presidential Range,mountains,470,US,-71.336,44.267,White Mountains,,Q1264835,7,areas 1944
+Tribeč,mountains,470,SK,18.642,48.602,Fatra-Tatra Area,,Q1069966,8,areas 1780
+Nemrut,mountains,460,TR,42.254,38.671,Armenian Highlands,,Q948747,5,areas 1284
+Börzsöny,mountains,450,HU,18.943,47.933,North Hungarian Mountains,,Q855211,8,areas 1491
+Madonie,mountains,450,IT,13.995,37.894,,,Q1858387,6,areas 1544
+Monti Ausoni,mountains,450,IT,13.337,41.443,Italian Peninsula,,Q595477,7,areas 2058
+Mount Bistra,mountains,450,MK,20.785,41.601,Šar Mountains,,Q2379390,7,areas 1582
+Mourgana,mountains,450,AL|GR,20.293,39.814,Dinaric Alps,,Q258996,7,areas 2149
+Batanta Island,mountains,440,ID,130.625,-0.856,Raja Ampat Islands,,Q810729,6,areas 1395
+Kohala,mountains,440,US,-155.681,20.059,,,Q516606,6,areas 1632
+Krupinská planina,mountains,440,SK,19.132,48.274,Inner Western Carpathians,,Q820888,7,areas 2317
+Mount Lao,mountains,440,CN,120.55,36.237,,,Q1698782,6,areas 1745
+Mount Moco,mountains,440,AO,15.138,-12.456,,,Q1348116,5,areas 1261
+Orjen,mountains,440,ME|BA,18.568,42.581,Dinaric Alps,,Q1757305,6,areas 1555
+Psunj,mountains,440,HR,17.288,45.391,Dinaric Alps,,Q1269402,6,areas 1653
+Wetterstein,mountains,440,AT|DE,11.135,47.382,Eastern Alps,,Q264223,7,areas 1277
+Babadağ,mountains,430,TR,29.212,36.563,Western Taurus,,Q4837427,7,areas 1966
+Hualālai,mountains,430,US,-155.832,19.672,,,Q176762,6,areas 1448
+Jade Dragon Snow Mountain,mountains,430,CN,100.16,27.141,Yunling Mountains,,Q1465660,6,areas 1367
+Kremnica Mountains,mountains,430,SK,18.915,48.727,Inner Western Carpathians,,Q1437075,7,areas 1848
+Little Beskids,mountains,430,PL,19.39,49.777,Western Beskids,,Q6649083,7,areas 2321
+Mount Olympus,mountains,430,GR,22.389,40.071,Dinaric Alps,,Q80344,5,areas 1117
+Palomar Mountain,mountains,430,US,-116.881,33.353,Peninsular Ranges,,Q7128608,7,areas 2265
+Western Tatras,mountains,430,SK|PL,19.885,49.216,Tatra Mountains,,Q1072091,9,areas 1376
+Geraneia,mountains,420,GR,23.098,38.0,Dinaric Alps,,Q749507,6,areas 1777
+Mount Oshtoran,mountains,420,IR,49.386,33.291,Zagros Mountains,,Q5555891,7,areas 2255
+Rainbow Range,mountains,420,CA,-126.064,52.493,North American Cordillera,,Q7284691,7,areas 2304
+Rumija,mountains,420,ME,19.018,42.267,Dinaric Alps,,Q1785716,6,areas 1624
+Vrontous,mountains,420,GR,23.559,41.231,Rhodope Mountains,,Q3555954,7,areas 2175
+Albera Massif,mountains,410,ES|FR,2.948,42.442,Pyrenees,,Q1624531,6,areas 1834
+Cadí mountain range,mountains,410,ES,1.702,42.288,Pyrenees,,Q1394137,6,areas 1833
+Kreuzeck group,mountains,410,AT,13.113,46.842,Central Eastern Alps,,Q666999,8,areas 2189
+Maumturks,mountains,410,IE,-9.418,53.394,,,Q2639406,7,areas 1995
+Angachak Range,mountains,400,RU,148.502,62.777,Chersky Range,,Q81901844,6,areas 2396
+Garraf Massif,mountains,400,ES,1.89,41.353,Catalan Coastal Range,,Q1129102,8,areas 2157
+Parnitha,mountains,400,GR,23.665,38.167,Dinaric Alps,,Q781855,5,areas 1373
+Aralar mountain range,mountains,390,ES,-2.054,42.992,Basque Mountains,,Q3111010,7,areas 2071
+Sandia Mountains,mountains,390,US,-106.401,35.208,North American Cordillera,,Q1476263,6,areas 1837
+Vršac Mountains,mountains,390,RO|RS,21.484,45.15,Dinaric Alps,,Q1431570,7,areas 1870
+Vtáčnik,mountains,390,SK,18.659,48.621,Tribeč,,Q913080,9,areas 1671
+Bukovec Mountains,mountains,380,SK|PL,22.388,49.039,Outer Eastern Carpathians,,Q1003384,7,areas 1913
+Knockmealdown Mountains,mountains,380,IE,-7.977,52.208,,,Q1764394,7,areas 2177
+Macizo de la Maladeta,mountains,380,ES,0.64,42.586,Pyrenees,,Q2879118,7,areas 2076
+Mount Suswa,mountains,380,KE,36.357,-1.142,Gregory Rift,,Q3622751,6,areas 1730
+Obarenes Mountains,mountains,380,ES,-3.202,42.682,Basque Mountains,,Q3751102,6,areas 1838
+Serra d'Espadà,mountains,380,ES,-0.425,39.96,Iberian System,,Q20724847,7,areas 2257
+Slovak Karst,mountains,380,SK,20.464,48.586,Slovak Ore Mountains,,Q576413,8,areas 1444
+Gerecse Mountains,mountains,370,HU,18.49,47.636,Transdanubian Mountains,,Q256766,7,areas 1769
+Gorce Mountains,mountains,370,PL,20.231,49.539,Western Beskids,,Q973504,7,areas 1557
+Kharaulakh Range,mountains,370,RU,128.713,70.474,Verkhoyansk Range,,Q3323073,7,areas 1886
+Prades Mountains,mountains,370,ES,1.068,41.313,Catalan Pre-Coastal Range,,Q6745874,8,areas 2156
+Deli Jovan,mountains,360,RS,22.287,44.16,Kučaj mountains,,Q1561378,8,areas 2079
+Medvednica,mountains,360,HR,16.047,45.946,Dinaric Alps,,Q743452,5,areas 1270
+Prenj,mountains,360,BA,17.875,43.582,Dinaric Alps,,Q1276211,6,areas 1771
+High Tatras,mountains,350,SK|PL,20.092,49.185,Eastern Tatras,,Q690323,10,areas 1156
+Meseş Mountains,mountains,350,RO,22.876,47.01,Apuseni Mountains,,Q731065,7,areas 2307
+Mount Erymanthos,mountains,350,GR,21.834,37.938,Pindus Mts.,,Q1363703,6,areas 1438
+Svydovets,mountains,350,UA,24.063,48.283,Poloniny,,Q32474,7,areas 2205
+Vardousia,mountains,350,GR,22.119,38.691,Pindus Mts.,,Q1244234,6,areas 1668
+Żywiec Beskids,mountains,350,PL,19.116,49.476,Western Beskids,,Q2982654,7,areas 1788
+Kananaskis Range,mountains,340,CA,-115.263,50.868,Canadian Rockies,,Q2961855,7,areas 2299
+Mount Athos,mountains,340,GR,24.304,40.173,Dinaric Alps,,Q130321,5,areas 1127
+Slieve League,mountains,340,IE,-8.595,54.707,,,Q1120038,6,areas 1517
+Buda Hills,mountains,330,HU,18.867,47.513,Transdanubian Mountains,,Q850815,7,areas 1545
+Lechquellen Mountains,mountains,330,AT,9.998,47.215,Eastern Alps,,Q122641,7,areas 1782
+Lovozero massif,mountains,330,RU,34.569,67.822,,,Q1577258,6,areas 1596
+Mount Nemërçkë,mountains,330,AL|GR,20.415,40.128,Dinaric Alps,,Q1337784,6,areas 1812
+Ox Mountains,mountains,330,IE,-8.825,54.153,,,Q769748,7,areas 1996
+Tymfristos,mountains,330,GR,21.837,38.987,Pindus Mts.,,Q391510,6,areas 1622
+Montiferru,mountains,320,IT,8.618,40.164,,,Q1077628,7,areas 1967
+Mount Ossa,mountains,320,GR,22.667,39.786,Dinaric Alps,,Q1471677,5,areas 1293
+Comeragh Mountains,mountains,310,IE,-7.604,52.255,,,Q1762938,6,areas 1775
+Juhor,mountains,310,RS,21.216,43.802,Rilo–Rhodope massif,,Q3113323,7,areas 2059
+Kerlingarfjöll,mountains,310,IS,-19.277,64.592,Vatnajökull,,Q1739281,6,areas 1688
+Komovi range,mountains,310,ME|AL,19.732,42.657,Dinaric Alps,,Q1226167,6,areas 1664
+Montseny Massif,mountains,310,ES,2.378,41.796,Catalan Pre-Coastal Range,,Q937042,8,areas 1610
+Požeška gora,mountains,310,HR|BA,17.63,45.274,Dinaric Alps,,Q3514528,7,areas 1964
+Asterousia Mountains,mountains,300,GR,25.11,34.985,,,Q3566939,6,areas 1572
+Dandenong Ranges,mountains,300,AU,145.628,-37.916,Great Dividing Range,,Q1159413,7,areas 1890
+Kalnik,mountains,300,HR,16.629,46.165,Dinaric Alps,,Q2608471,7,areas 1946
+Krndija,mountains,300,HR,17.834,45.48,Dinaric Alps,,Q136911,6,areas 1701
+Macizo de Somiedo,mountains,300,ES,-6.149,43.043,Cord. Cantábrica,,,7,areas 1892
+Hurrungane,mountains,290,NO,7.614,61.356,Jotunheimen,,Q946828,6,areas 1842
+Kithairon,mountains,290,GR,23.262,38.205,Dinaric Alps,,Q1147780,5,areas 1312
+Lovćen,mountains,290,ME,18.845,42.385,Dinaric Alps,,Q1370044,5,areas 1250
+Piatra Craiului Mountains,mountains,290,RO,25.247,45.492,Southern Carpathians,,Q1072058,6,areas 1577
+Sierra de Aitana,mountains,290,ES,-0.184,38.774,Prebaetic System,,Q3571138,7,areas 1977
+Vihorlat Mountains,mountains,290,SK,22.204,48.885,Vihorlat-Gutin Area,,Q1640059,8,areas 1581
+Volujak,mountains,290,ME|BA,18.737,43.254,Dinaric Alps,,Q2501518,6,areas 1614
+Mangerton Mountain,mountains,280,IE,-9.523,51.961,,,Q1764399,7,areas 2197
+Mweelrea,mountains,270,IE,-9.712,53.679,,,Q1956300,6,areas 1666
+Salzburg Slate Alps,mountains,270,AT,12.999,47.353,Eastern Alps,,Q700280,7,areas 2190
+Slieve Bloom Mountains,mountains,270,IE,-7.588,53.086,,,Q2658989,6,areas 1621
+Twelve Bens,mountains,270,IE,-9.854,53.537,,,Q1093773,6,areas 1667
+Mount Pantokrator,mountains,260,GR,19.879,39.757,,,Q333229,6,areas 1707
+Pilis Mountains,mountains,260,HU,18.802,47.697,Transdanubian Mountains,,Q1072459,7,areas 1546
+Winston Churchill Range,mountains,260,CA,-117.473,52.353,Canadian Rockies,,Q2961868,7,areas 2296
+Brandenberg Alps,mountains,250,AT,11.809,47.503,Eastern Alps,,Q694555,7,areas 1783
+Jukagiren plateau,mountains,250,RU,154.376,64.212,Eastern Siberian Bergland,,Q1266739,5,areas 1629
+Mount Oeta,mountains,250,GR,22.279,38.793,Pindus Mts.,,Q132378,6,areas 1419
+Mount Tongariro,mountains,250,NZ,175.63,-39.133,,,Q122795,5,areas 1217
+Poľana,mountains,250,SK,19.422,48.671,Inner Western Carpathians,,Q1088187,7,areas 2005
+Ruby Mountains,mountains,250,US,-115.438,40.592,Category:Mountain ranges of the Great Basin,,Q3446571,7,areas 2167
+Slievenamon,mountains,250,IE,-7.244,52.397,,,Q1520625,7,areas 2077
+Black Mountain,mountains,240,SK,21.13,48.866,Slovak Ore Mountains,,Q341441,8,areas 2091
+Ol Doinyo Eburru,mountains,240,KE,36.191,-0.652,Gregory Rift,,Q4179179,7,areas 1862
+Tucson Mountains,mountains,240,US,-111.108,32.231,North American Cordillera,,Q1124512,7,areas 2294
+Virunga Mountains,mountains,240,CD,29.174,-1.398,Albertine Rift,,Q751607,5,areas 1170
+Waitākere Ranges,mountains,240,NZ,174.541,-36.942,,,Q1807035,7,areas 2024
+Elbe Sandstone Mountains,mountains,230,CZ|DE,14.095,50.802,Bohemian Massif,,Q315298,6,areas 1280
+Macizo de Anaga,mountains,230,ES,-16.307,28.52,,,,6,areas 1606
+Mount Kyllini,mountains,230,GR,22.418,37.937,Pindus Mts.,,Q1232572,6,areas 1401
+Serra del Montsec,mountains,230,ES,0.737,42.047,Pre-Pyrenees,,Q1628507,7,areas 1993
+Učka,mountains,230,HR|SI,14.047,45.426,Dinaric Alps,,Q1257749,6,areas 1486
+John Crow Mountains,mountains,220,JM,-76.372,18.089,,,Q6227775,6,areas 1682
+Kaiser Mountains,mountains,220,AT,12.326,47.569,Eastern Alps,,Q697614,7,areas 1425
+Kožuf,mountains,220,MK,22.155,41.262,Voras Mountains,,Q2733631,6,areas 1516
+MacGillycuddy's Reeks,mountains,220,IE,-9.764,51.989,,,Q1366878,5,areas 1336
+Maritime Alps,mountains,220,FR|IT,7.304,43.882,Western Alps,,Q2451856,7,areas 1227
+Monti Lattari,mountains,220,IT,14.563,40.667,Italian Peninsula,,Q929453,6,areas 1703
+Ceahlău Massif,mountains,210,RO,25.955,46.954,Eastern Carpathians,,Q870349,6,areas 1721
+Gavarres,mountains,200,ES,2.917,41.928,Catalan Coastal Range,,Q3124887,8,areas 2261
+Mali i Gjerë,mountains,200,AL,20.088,40.037,Dinaric Alps,,Q598012,7,areas 1948
+Mitsikeli,mountains,200,GR,20.833,39.757,Pindus Mts.,,Q752012,7,areas 2184
+Serra de Montsant,mountains,200,ES,0.801,41.291,Catalan Pre-Coastal Range,,Q1142793,8,areas 2155
+Tennen Mountains,mountains,200,AT,13.307,47.501,Eastern Alps,,Q701621,7,areas 1441
+Mount Hombori,mountains,180,ML,-1.661,15.317,,,Q1454300,5,areas 1358
+mountains of Sis,mountains,180,ES,0.666,42.365,Pyrenees,,Q3823889,7,areas 2290
+Slovak Paradise,mountains,170,SK,20.321,48.905,Low Tatras,,Q253514,8,areas 1493
+Lozenska Mountain,mountains,160,BG,23.593,42.544,Balkan Mts.,,Q12285030,7,areas 2278
+Muránska planina,mountains,150,SK,19.975,48.753,Slovak Ore Mountains,,Q2302968,8,areas 2092
+Waputik Range,mountains,140,CA,-116.401,51.517,Waputik Mountains,,Q2912061,8,areas 2297
+Pohronský Inovec,mountains,130,SK,18.537,48.421,Inner Western Carpathians,,Q929751,7,areas 2203
+Puigpedrós,mountains,130,ES|FR,1.768,42.469,Pyrenees,,Q968445,7,areas 2075
+Sierra de Mijas,mountains,130,ES,-4.611,36.633,Cordillera Penibética,,Q2281516,7,areas 2272
+Serra del Montsià,mountains,120,ES,0.488,40.614,Catalan Pre-Coastal Range,,Q2273949,8,areas 2163
+Sierra del Escudo de Cabuérniga,mountains,120,ES,-4.659,43.292,Cord. Cantábrica,,Q6980922,7,areas 2162
+Visegrád Mountains,mountains,100,HU,18.99,47.755,Transdanubian Mountains,,Q717892,7,areas 1963
+Sierra del Cabo de Gata,mountains,96,ES,-2.019,36.906,Cordillera Penibética,,,6,areas 1457
+Staré Hory Mountains,mountains,95,SK,19.231,48.837,Low Tatras,,Q1787739,8,areas 2201
+Branisko,mountains,92,SK,20.883,49.013,Fatra-Tatra Area,,Q430022,8,areas 2199
+Slieve Mish Mountains,mountains,92,IE,-9.852,52.2,,,Q2294156,7,areas 2087
+Choč Mountains,mountains,86,SK,19.359,49.148,Eastern Tatras,,Q1076846,10,areas 1914
+Massís del Montnegre,mountains,76,ES,2.462,41.628,Catalan Coastal Range,,Q12263797,8,areas 2260
+Sierra Blanca,mountains,72,ES,-4.799,36.585,Cordillera Penibética,,Q941982,7,areas 1973
+Kuskokwim Mountains,mountains,71,US,-154.488,61.315,North American Cordillera,,Q845183,5,areas 2227
+The Remarkables,mountains,71,NZ,168.805,-45.135,Southern Alps/Kā Tiritiri o te Moana,,Q1454313,7,areas 2151
+De syv søstre,mountains,68,NO,12.672,65.979,Kjølen,,Q1293127,6,areas 1575
+Mount Pelée,mountains,68,MQ,-61.172,14.823,,,Q76309,4,areas 1142
+Belianske Tatras,mountains,67,SK,20.283,49.232,Eastern Tatras,,Q815583,10,areas 1467
+Visitor massif,mountains,56,ME,19.856,42.621,Dinaric Alps,,Q1282391,6,areas 1772
+Superstition Mountains,mountains,52,US,-111.419,33.442,North American Cordillera,,Q2396891,7,areas 2295
+San Francisco Peaks,mountains,44,US,-111.749,35.046,North American Cordillera,,Q1974825,7,areas 1900
+Aiako harria,mountains,42,ES,-1.868,43.245,Pyrenees,,Q2530666,7,areas 2301
+Monfragüe,mountains,42,ES,-5.744,39.694,Montes de Toledo,,,7,areas 1306
+Sierra de Orihuela,mountains,41,ES,-1.042,38.117,Prebaetic System,,Q7511659,7,areas 2276
+Aiguilles Rouges,mountains,31,FR,6.852,45.959,Savoy Prealps,,Q784416,8,areas 1840
+Mount Brandon,mountains,22,IE,-10.247,52.223,,,Q1478911,6,areas 1524
+Acarnanian Mountains,mountains,17,GR,21.122,38.843,Dinaric Alps,,Q3566421,7,areas 1968
+Pacific Ranges,mountains,15,CA,-127.328,52.33,Coast Mountains,,Q1285418,7,areas 2353
+Pieniny,mountains,11,SK|PL,20.591,49.384,Western Beskids,,Q677415,7,areas 1287
+Soufrière Hills,mountains,10,MS,-62.18,16.709,,,Q845239,5,areas 1234

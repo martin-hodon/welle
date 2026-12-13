@@ -11,11 +11,11 @@ committed); what the pages load, derived from them, is in `data/`.
 - **The historical map** (`data/map/history.txt`, `local/map/full/history.topo.json`) keeps its sources' licences:
   CC BY-NC-SA 4.0, "CShapes 2.0, ETH Zurich ICR (Schvitz et al. 2022)" -- not for commercial use, shared alike -- and
   GPL-3.0, "historical-basemaps, A. Ourednik".
-- **The sky's stars and constellations** (`data/sky/stars.csv`, `constellations.csv`, `boundaries.csv`): CC BY-SA 4.0,
+- **The sky's stars and constellations** (`generated/sky/stars.csv`, `constellations.csv`, `boundaries.csv`): CC BY-SA 4.0,
   "HYG Database (D. Nash, astronexus); Stellarium's modern sky culture".
-- **The voices** (`data/voices/`): see the table -- CC0, public domain (LibriVox), CMU ARCTIC's and M-AILABS's
+- **The voices** (`generated/voices/`): see the table -- CC0, public domain (LibriVox), CMU ARCTIC's and M-AILABS's
   BSD-style licences (their notices below).
-- **The Russian books** (`data/books/ru/`): the texts are public domain, Wikisource's transcriptions CC BY-SA 4.0
+- **The Russian books** (`generated/books/ru/`): the texts are public domain, Wikisource's transcriptions CC BY-SA 4.0
   ("Wikisource contributors").
 
 ## The map (`data/map/`, `data/flags/`; built by `tools/map/` from `local/map/raw/`)
@@ -53,7 +53,7 @@ committed); what the pages load, derived from them, is in `data/`.
 | flags and coats of arms (`data/flags/`) | drawn here in the flag language (`js/flags/flags.js`), after the official drawings; Wikimedia Commons' drawings (`local/map/raw/flags_official/`) are only compared against, never shipped | ours; the emblems themselves are state symbols, mostly public domain |
 | the paths of a few emblems (`path "…"` in `data/flags/`) | the official SVG drawings on Wikimedia Commons, their curves taken over as geometry (Kosovo's map, Iran's emblem, Tajikistan's crown, the Suns of May) | public domain (state symbols; Commons' tags) |
 
-## The sky (`data/sky/`; built by `tools/sky/sky.py` from `local/sky/raw/`)
+## The sky (`generated/sky/`; built by `tools/sky/sky.py` from `local/sky/raw/`)
 
 | data | source | licence |
 |---|---|---|
@@ -62,29 +62,29 @@ committed); what the pages load, derived from them, is in `data/`.
 | planets | E. M. Standish, J. G. Williams, [Approximate Positions of the Planets](https://ssd.jpl.nasa.gov/planets/approx_pos.html), JPL | public (US government work) |
 | places | the map's `data/map/cities.csv` | ODbL / CC0 |
 
-## The language trainer (`data/dictionaries/`, `data/rules/`, `data/books/`, `data/voices/`, `data/listen/`)
+## The language trainer (`data/dictionaries/`, `data/rules/`, `generated/books/`, `generated/voices/`, `generated/listen/`)
 
 | data | source | licence |
 |---|---|---|
 | the dictionaries (`data/dictionaries/LANG/`), the rules (`data/rules/LANG/`), the world model (`data/world/`), the concepts (`data/concepts/`) | written here (seeded from the notes' own lists, `data/notes/languages/`, and the HSK 1-9 word list) | ours |
-| word order (`data/dictionaries/LANG/order.tsv`) | ranked by the [Leipzig Corpora Collection](https://wortschatz.uni-leipzig.de/en/download)'s news corpora (`local/language/LANG/`) -- only the counts are kept | CC BY 4.0 (the corpora) |
-| example sentences (`data/books/LANG/`) | public-domain novels: Project Gutenberg (de: Grimm 77905; en: 345, 120, 139, 35, 236, 2166, 16, 55; es: 2000; fr: 800, 13951, 17989-17992; it: 52484), Karl May Gesellschaft (Winnetou I), ru.wikisource.org (Dostoevsky, Pushkin) -- `local/language/books/README.md` lists each file | public domain; Wikisource's transcriptions CC BY-SA 4.0 |
-| the German voice (`data/voices/de/`) | [Thorsten-Voice](https://www.thorsten-voice.de) (Thorsten Müller), openslr.org/95 | CC0 |
-| the English voice (`data/voices/en/`) | [CMU ARCTIC](http://festvox.org/cmu_arctic/) bdl (Carnegie Mellon University) | BSD-style (CMU ARCTIC's licence: free use with its copyright notice) |
-| the Polish voice (`data/voices/pl/`) | MC Speech (Mateusz Czyżnikiewicz) | CC0 |
-| the Italian voice (`data/voices/it/`) | [M-AILABS](https://www.caito.de/2019/01/03/the-m-ailabs-speech-dataset/) (a LibriVox reader), via z-uo/male-LJSpeech-italian | BSD-style (M-AILABS' licence); the recordings LibriVox, public domain |
+| word order (`generated/dictionaries/LANG/order.tsv`) | ranked by the [Leipzig Corpora Collection](https://wortschatz.uni-leipzig.de/en/download)'s news corpora (`local/language/LANG/`) -- only the counts are kept | CC BY 4.0 (the corpora) |
+| example sentences (`generated/books/LANG/`) | public-domain novels: Project Gutenberg (de: Grimm 77905; en: 345, 120, 139, 35, 236, 2166, 16, 55; es: 2000; fr: 800, 13951, 17989-17992; it: 52484), Karl May Gesellschaft (Winnetou I), ru.wikisource.org (Dostoevsky, Pushkin) -- `local/language/books/README.md` lists each file | public domain; Wikisource's transcriptions CC BY-SA 4.0 |
+| the German voice (`generated/voices/de/`) | [Thorsten-Voice](https://www.thorsten-voice.de) (Thorsten Müller), openslr.org/95 | CC0 |
+| the English voice (`generated/voices/en/`) | [CMU ARCTIC](http://festvox.org/cmu_arctic/) bdl (Carnegie Mellon University) | BSD-style (CMU ARCTIC's licence: free use with its copyright notice) |
+| the Polish voice (`generated/voices/pl/`) | MC Speech (Mateusz Czyżnikiewicz) | CC0 |
+| the Italian voice (`generated/voices/it/`) | [M-AILABS](https://www.caito.de/2019/01/03/the-m-ailabs-speech-dataset/) (a LibriVox reader), via z-uo/male-LJSpeech-italian | BSD-style (M-AILABS' licence); the recordings LibriVox, public domain |
 | the Spanish, French, Russian, Chinese voices | [CSS10](https://github.com/Kyubyong/css10) (LibriVox readers), via ayousanz/css10-ljspeech-multilingual | public domain (LibriVox); CSS10 Apache-2.0 |
-| the listening profiles (`data/listen/profiles.json`, `net.json`) | measured here on the [Berlin Database of Emotional Speech](http://emodb.bilderbar.info) and [VoxForge](https://www.voxforge.org)'s German | EmoDB free for research; VoxForge GPL (only the trained weights are kept) |
+| the listening profiles (`generated/listen/profiles.json`, `net.json`) | measured here on the [Berlin Database of Emotional Speech](http://emodb.bilderbar.info) and [VoxForge](https://www.voxforge.org)'s German | EmoDB free for research; VoxForge GPL (only the trained weights are kept) |
 | IPA of the voices' sentences | [espeak-ng](https://github.com/espeak-ng/espeak-ng) (run, not shipped) | GPL-3.0 (the tool) |
 
-## The notes (`data/notes/`, `data/welle/`)
+## The notes (`data/notes/`, `generated/welle/`)
 
 | data | source | licence |
 |---|---|---|
 | the notes (`data/notes/`) | written by their owner | ours |
-| their pictures (`data/notes/pics/`, `data/welle/pics/`) | collected with the notes | as each picture's own source says |
-| element masses and isotopes (`data/welle/elements.json`) | [Wikidata](https://www.wikidata.org) via QLever | CC0 |
-| the links to the map, the game, the maths and the atlas (`data/welle/links.json`, `geo.json`, `back.json`) | made here from the map's data and the sibling apps | as the map |
+| their pictures (`data/notes/pics/`, `generated/welle/pics/`) | collected with the notes | as each picture's own source says |
+| element masses and isotopes (`generated/welle/elements.json`) | [Wikidata](https://www.wikidata.org) via QLever | CC0 |
+| the links to the map, the game, the maths and the atlas (`generated/welle/links.json`, `geo.json`, `back.json`) | made here from the map's data and the sibling apps | as the map |
 
 ## Code by others (`js/lib/`)
 
@@ -104,4 +104,4 @@ Their licence texts: `ISC.txt` and `MIT.txt` beside this file.
 |---|---|---|
 | `data/signs/signs.txt` | road signs described as geometry, drawn by `js/signs/signs.js`; the designs follow each country's official sign rules (official works of state, not copyrightable as such) | welle's own |
 | `data/ui/` | the pages' own words, per language | welle's own |
-| `data/offline/` | the offline bundles: lists of the files above for the service worker (`tools/map/offline.py`, `tools/deutsch/`) -- no content of their own, each file keeps its own licence | as their files |
+| `generated/offline/` | the offline bundles: lists of the files above for the service worker (`tools/map/offline.py`, `tools/deutsch/`) -- no content of their own, each file keeps its own licence | as their files |

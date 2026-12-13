@@ -1,8 +1,8 @@
 // THE OFFLINE COPIES: one service worker for every page of welle. Two pages keep a copy of all their files in the
 // browser and are then answered from there, so they open with no network at all:
 //
-//   the map (map.html)                       caches "map-<version>",     its files: data/offline/map.json (tools/map/offline.py)
-//   the language trainer (deutsch.html ...)  caches "trainer-<version>", its files: data/offline/deutsch.json (tools/deutsch/offline.py)
+//   the map (map.html)                       caches "map-<version>",     its files: generated/offline/map.json (tools/map/offline.py)
+//   the language trainer (deutsch.html ...)  caches "trainer-<version>", its files: generated/offline/deutsch.json (tools/deutsch/offline.py)
 //
 // A copy never updates on its own: the page checks for a newer version and offers it (js/map/offline.js,
 // js/deutsch/engine/offline.js), and the page also makes the first copy -- this worker only answers from them. The
@@ -14,7 +14,7 @@ self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (event) => event.waitUntil(self.clients.claim()));
 
 // every request: the kept copy if one holds it (a query string ignored; a folder is its index.html), the newest first,
-// else the network -- and a city's detail map (data/map/city/<wikidata>.txt: not in the package, read only when the map
+// else the network -- and a city's detail map (generated/map/city/<wikidata>.txt: not in the package, read only when the map
 // is zoomed in on that city) is kept from the network into the newest map copy, so a city once looked at opens offline
 self.addEventListener("fetch", (event) => {
   const url = new URL(event.request.url);
@@ -31,7 +31,7 @@ self.addEventListener("fetch", (event) => {
     }
     const r = await fetch(event.request);
     const maps = all.filter((k) => k.startsWith("map-"));
-    if (r.ok && /\/data\/map\/city\/[^/]+\.txt$/.test(url.pathname) && maps.length) (await caches.open(maps[maps.length - 1])).put(req, r.clone()).catch(() => { });
+    if (r.ok && /\/generated\/map\/city\/[^/]+\.txt$/.test(url.pathname) && maps.length) (await caches.open(maps[maps.length - 1])).put(req, r.clone()).catch(() => { });
     return r;
   })());
 });

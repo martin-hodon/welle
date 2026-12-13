@@ -7,7 +7,7 @@ always shown as at night.
 
     python3 -m http.server 8796 --bind 127.0.0.1 --directory ~/store/apps/welle     # then http://127.0.0.1:8796/sky.html
 
-(`sky.html` fetches `data/sky/*.csv`, which a browser does not do from `file://`.)
+(`sky.html` fetches `generated/sky/*.csv`, which a browser does not do from `file://`.)
 
 ## The page
 
@@ -89,11 +89,11 @@ and early December (Julian calendar).
 |---|---|
 | `sky.html` | the page (d3-geo draws the lines and areas, clipped to the view, in a stereographic projection) |
 | `js/sky/astro.js` | the arithmetic, with no page code: time, frames, refraction, extinction, planets, rise and set |
-| `data/sky/stars.csv` | 41,487 stars, magnitude 8 or brighter, brightest first: `hip`, `ra`, `dec` (degrees, J2000), `pmra`, `pmdec` (mas/yr), `mag`, `bv`, `name` (IAU), `desig` (Bayer/Flamsteed), `con` |
-| `data/sky/constellations.csv` | the 88: `abbr`, `name`, `english`, `lines` (polylines of HIP numbers: `-` within one, spaces between) |
-| `data/sky/boundaries.csv` | 781 boundary edges: `a`, `b` (the constellations on either side; `Ser1`/`Ser2` are Serpens' head and tail), `from`, `to` (vertices: a constellation's edges chain into its outline), `kind` (M meridian, P parallel), `ra1`, `dec1`, `ra2`, `dec2` (degrees, B1875) |
-| `data/sky/planets.csv` | the elements and their rates per century, and `b`, `c`, `s`, `f` |
-| `data/sky/places.csv` | 6,627 cities: `name`, `country`, `lat`, `lon` |
+| `generated/sky/stars.csv` | 41,487 stars, magnitude 8 or brighter, brightest first: `hip`, `ra`, `dec` (degrees, J2000), `pmra`, `pmdec` (mas/yr), `mag`, `bv`, `name` (IAU), `desig` (Bayer/Flamsteed), `con` |
+| `generated/sky/constellations.csv` | the 88: `abbr`, `name`, `english`, `lines` (polylines of HIP numbers: `-` within one, spaces between) |
+| `generated/sky/boundaries.csv` | 781 boundary edges: `a`, `b` (the constellations on either side; `Ser1`/`Ser2` are Serpens' head and tail), `from`, `to` (vertices: a constellation's edges chain into its outline), `kind` (M meridian, P parallel), `ra1`, `dec1`, `ra2`, `dec2` (degrees, B1875) |
+| `generated/sky/planets.csv` | the elements and their rates per century, and `b`, `c`, `s`, `f` |
+| `generated/sky/places.csv` | 6,627 cities: `name`, `country`, `lat`, `lon` |
 
 Build (standard library only; the downloads are read with `python3 -I`):
 

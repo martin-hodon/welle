@@ -1,4 +1,4 @@
-// lite.js -- parseLite: a light file (data/map/*.txt) read into typed arrays -- the shared arcs and each object's rows
+// lite.js -- parseLite: a light file (generated/map/*.txt) read into typed arrays -- the shared arcs and each object's rows
 // (split out of index.html's one script, 2026-11-09: split.js in the session's scratchpad; the names are the script's own)
 import { RING, POLY } from "./geom.js";
 
@@ -11,7 +11,8 @@ export function parseLite(text, base, known) {
   const len = text.length, objects = {};
   let pos = 0, sc = 1, tx = 0, ty = 0, xy = new Float32Array(1 << 16), np = 0, at = new Int32Array(1 << 12), na = 0;
   const lineEnd = () => { const e = text.indexOf("\n", pos); return e < 0 ? len : e; };
-  const value = (v, t) => v === "" ? undefined : t === "#" ? +v : t === "[]" ? v.split("|") : t === "[]#" ? v.split("|").map(Number) : t === "?" ? v === "1" : t === "{}" ? JSON.parse(v) : v;
+  const num = (v) => { const m = v.endsWith("k") ? 1e3 : v.endsWith("M") ? 1e6 : 0; return m ? Math.round(parseFloat(v) * m) : +v; };   // ("6.7k": two digits, tools/map/lite.py SHORT)
+  const value = (v, t) => v === "" ? undefined : t === "#" ? num(v) : t === "[]" ? v.split("|") : t === "[]#" ? v.split("|").map(Number) : t === "?" ? v === "1" : t === "{}" ? JSON.parse(v) : v;
   const readArcs = () => {
     for (; pos < len && text.charCodeAt(pos) !== 64; pos++) {       // (to the next @)
       const e = lineEnd();

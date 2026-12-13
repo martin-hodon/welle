@@ -6,8 +6,8 @@ import { colours } from "./util.js";
 
 let GEO = null;
 // (a failed load is forgotten, so the next globe tries again)
-export const loadGeo = () => GEO ??= fetch("data/welle/geo.json")
-  .then((r) => { if (!r.ok) throw new Error("data/welle/geo.json: " + r.status); return r.json(); })
+export const loadGeo = () => GEO ??= fetch("generated/welle/geo.json")
+  .then((r) => { if (!r.ok) throw new Error("generated/welle/geo.json: " + r.status); return r.json(); })
   .then((g) => {
     const ring = (flat) => decodeRing(flat, g.q);
     return { land: g.land.map(ring), borders: Object.values(g.countries).flatMap(([, rs]) => rs.map(ring)),

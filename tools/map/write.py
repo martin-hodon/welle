@@ -29,7 +29,7 @@ import numpy as np, shapely
 from scipy.spatial import cKDTree
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import geo, config, wdnames
+import geo, config, wdnames, thin
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 GAP_DEG = 1e-4             # merge: a ring of faces read back with a gap under this (11 m; the grid is 278 m) is closed over it
@@ -245,14 +245,93 @@ def geometry(rings_list, props, gid=None):
     return g
 
 
-def quantize(arcs):
-    q = config.QUANT_DEG
+LAKE_PART_KM2 = 0.5   # (a piece of a lake left smaller than this by clean_lakes: dropped)
+def clean_lakes(lakes, land):
+    """THE LAKES MADE TO FIT (2026-12-10): OSM's lakes overlap each other (a reservoir's polygon over its lake's: 9,117 crossings
+    of two shores) and run out over the coast (2,255) -- each is cut to the land, and a smaller one less the larger lakes
+    it overlaps (one water, drawn once). A lake's rings become `parts`: [[outer, holes...], ...], wound as before (outer
+    clockwise); its area_km2 measured again where it changed. -> the lakes kept"""
+    from shapely.geometry.polygon import orient
+    from pyproj import Geod
+    geod = Geod(ellps="WGS84")
+    ltree = shapely.STRtree(land)
+    shapes = []
+    for L in lakes:
+        rs = [np.asarray(r, float) for r in L["rings"] if len(r) >= 4]
+        P = shapely.make_valid(shapely.Polygon(rs[0], rs[1:])) if rs else None
+        shapes.append(P)
+    order = sorted(range(len(lakes)), key=lambda i: -(shapes[i].area if shapes[i] is not None else 0))
+    done, done_tree_items, kept = [], [], []
+    clipped = cut = gone = 0
+    for i in order:
+        P, L = shapes[i], lakes[i]
+        if P is None or P.is_empty:
+            gone += 1; continue
+        near = ltree.query(P, predicate="intersects")
+        Q = shapely.intersection(P, shapely.union_all([land[j] for j in near])) if len(near) else P
+        if not Q.equals(P):
+            clipped += 1
+        if done:
+            T = shapely.STRtree(done) if len(done) != len(done_tree_items) else T
+            done_tree_items = list(done)
+            over = T.query(Q, predicate="intersects")
+            if len(over):
+                R = shapely.difference(Q, shapely.union_all([done[j] for j in over]))
+                if not R.equals(Q):
+                    cut += 1
+                Q = R
+        polys = [g for g in shapely.get_parts(shapely.make_valid(Q)) if g.geom_type == "Polygon"]
+        km2 = lambda g: abs(geod.geometry_area_perimeter(g)[0]) / 1e6
+        polys = [orient(g, sign=-1.0) for g in polys if km2(g) >= LAKE_PART_KM2]
+        if not polys:
+            gone += 1; continue
+        G = shapely.MultiPolygon(polys) if len(polys) > 1 else polys[0]
+        if not G.equals(P):
+            L["area_km2"] = round(sum(km2(g) for g in polys), 1)
+        L["parts"] = [[np.asarray(g.exterior.coords)] + [np.asarray(h.coords) for h in g.interiors] for g in polys]
+        done.append(G)
+        kept.append(i)
+    log(f"lakes: {clipped:,} cut to the land, {cut:,} less a larger lake they overlapped, {gone:,} gone")
+    kept = sorted(kept)
+    return [lakes[i] for i in kept], {old: new for new, old in enumerate(kept)}
+
+
+def despike(p):
+    """grid points less the tips of spikes: a point the line goes straight back from (A B A, or A B C with C on the way
+    back to A) -- of no width, it can go without changing a shape; the ends stay. (Several points rounded onto one, their
+    repeats then dropped, leave such: 3,747 in the 2026-12-10 build.)"""
     out = []
-    for c in arcs:
-        p = np.column_stack((np.round((c[:, 0] + 180) / q), np.round((c[:, 1] + 90) / q))).astype(np.int64)
+    for x in p.tolist():
+        while len(out) >= 2:
+            a, b = out[-2], out[-1]
+            ux, uy, vx, vy = b[0] - a[0], b[1] - a[1], x[0] - b[0], x[1] - b[1]
+            if ux * vy - uy * vx == 0 and ux * vx + uy * vy < 0:
+                out.pop()
+            else:
+                break
+        if out and out[-1] == x:
+            continue
+        out.append(x)
+    if len(out) < len(p) and out[-1] != p[-1].tolist():
+        out.append(p[-1].tolist())
+    return np.array(out, dtype=np.int64)
+
+
+def quantize(arcs):
+    """the arcs on the grid, delta-encoded -- rounded so that no two lines cross where the fine ones did not
+    (2026-12-10: plain rounding made 5,006 crossings, narrow inlets and channels under a cell wide; thin.unsnap moves a
+    point to another corner of its cell, or leaves it out)"""
+    q = config.QUANT_DEG
+    g = [np.column_stack(((c[:, 0] + 180) / q, (c[:, 1] + 90) / q)) for c in arcs]
+    P = [thin.snap(c, q, np.array([-180.0, -90.0])) for c in arcs]   # (each point to the corner of its cell keeping its turn: no strip
+                                                                       #  under a cell wide comes back on itself, A B A)
+    n0, moved, dropped, left = thin.unsnap(g, P)
+    log(f"quantize: {n0:,} crossings made by rounding -- {moved:,} points moved within their cell, {dropped:,} left out; {len(left)} left")
+    out = []
+    for p in P:
         keep = np.ones(len(p), bool)
         keep[1:] = np.any(p[1:] != p[:-1], axis=1)
-        p = p[keep]
+        p = despike(p[keep])
         if len(p) == 1:
             p = np.vstack((p, p))
         d = np.vstack((p[:1], np.diff(p, axis=0)))
@@ -395,11 +474,24 @@ def main():
     lakes = pickle.load(open(os.path.join(ROOT, "local/map/work/lakes.pkl"), "rb")) if os.path.exists(os.path.join(ROOT, "local/map/work/lakes.pkl")) else []
     wdnames.rename(lakes)                                   # (by their English names: OSM's are the local ones)
     lake_first = len(arcs)
-    for L in lakes:
-        for r in L["rings"]:
-            arcs.append(r)
     topo = Topo(arcs[:lake_first])
     objects = {}
+    land_polys = []                                        # (the land as polygons: the lakes cut to it)
+    byp = collections.defaultdict(list)
+    for r, ids in enumerate(T["ring_arcs"]):
+        byp[int(T["poly"][r])].append(r)
+    for pid, rs in byp.items():
+        outer = [r for r in rs if not T["hole"][r]]
+        holes = [np.asarray(topo.coords(list(T["ring_arcs"][r]))) for r in rs if T["hole"][r]]
+        for r in outer:
+            c = np.asarray(topo.coords(list(T["ring_arcs"][r])))
+            if len(c) >= 4:
+                land_polys.append(shapely.make_valid(shapely.Polygon(c, [h for h in holes if len(h) >= 4])))
+    lakes, lake_at = clean_lakes(lakes, land_polys)   # (lake_at: a lake's index before -> after; areas.py's seas name lakes by it)
+    for L in lakes:
+        for part in L["parts"]:
+            for r in part:
+                arcs.append(r)
 
     # ---- land and coastline
     by = collections.defaultdict(list)
@@ -439,10 +531,14 @@ def main():
     # ---- lakes (their own arcs)
     lk, a = [], lake_first
     for L in lakes:
-        rings = []
-        for r in L["rings"]:
-            rings.append([a]); a += 1
-        lk.append({"type": "Polygon", "arcs": rings, "properties": {k: v for k, v in L.items() if k not in ("rings", "lagoon") and v is not None}})
+        parts = []
+        for part in L["parts"]:
+            rings = []
+            for r in part:
+                rings.append([a]); a += 1
+            parts.append(rings)
+        lk.append({"type": "Polygon", "arcs": parts[0]} if len(parts) == 1 else {"type": "MultiPolygon", "arcs": parts})
+        lk[-1]["properties"] = {k: v for k, v in L.items() if k not in ("rings", "parts", "lagoon") and v is not None}
     objects["lakes"] = {"type": "GeometryCollection", "geometries": lk}
 
     # ---- the areas (stage 6): faces of the coast and the lines across -- or, for a sea of no water of the map's own, lakes
@@ -458,7 +554,10 @@ def main():
             polys = merge(topo, polys) if polys else []
             if rec["props"].get("mask") == "water":         # (a sea's islands are no holes: drawn over it, as the land is)
                 polys = [[p[0]] + [h for h in p[1:] if not all(kinds[a if a >= 0 else ~a] == "coast" for a in h)] for p in polys]
-            polys += [lk[i]["arcs"] for i in rec["lakes"]]
+            for i in rec["lakes"]:                          # (its lakes, as clean_lakes left them: one polygon or several)
+                if i in lake_at:
+                    g = lk[lake_at[i]]
+                    polys += [g["arcs"]] if g["type"] == "Polygon" else g["arcs"]
             if polys:
                 geoms.append(geometry(polys, rec["props"]))
         objects["areas"] = {"type": "GeometryCollection", "geometries": geoms}
@@ -549,7 +648,7 @@ def main():
            "bbox": [-180, -90, 180, 90],
            "transform": {"scale": [config.QUANT_DEG, config.QUANT_DEG], "translate": [-180, -90]},
            "objects": objects, "arcs": qarcs}
-    os.makedirs(os.path.join(ROOT, "local/map/full"), exist_ok=True)   # (the full-detail layers: not committed -- the map loads data/map/*.txt)
+    os.makedirs(os.path.join(ROOT, "local/map/full"), exist_ok=True)   # (the full-detail layers: not committed -- the map loads generated/map/*.txt)
     path = os.path.join(ROOT, "local/map/full/world.topo.json")
     json.dump(out, open(path, "w"), separators=(",", ":"))
     log(f"{path}: {os.path.getsize(path) / 2**20:.1f} MB, {len(arcs)} arcs, {sum(len(c) for c in arcs):,} points")
@@ -615,15 +714,15 @@ def places(objects, qarcs):
     country in Asia."""
     from shapely.ops import polylabel
     ring = ring_reader(qarcs)
-    poly = lambda p: shapely.make_valid(shapely.Polygon(ring(p[0]), [ring(h) for h in p[1:]]))
+    poly = lambda p: shapely.make_valid(shapely.Polygon(ring(p[0]), [r for r in map(ring, p[1:]) if len(r) >= 4])) if len(ring(p[0])) >= 4 else None
     parts = lambda g: [g["arcs"]] if g["type"] == "Polygon" else g["arcs"] if g["type"] == "MultiPolygon" else []
-    land = {CONTINENTS[g["properties"]["wikidata"]]: shapely.union_all([poly(p) for p in parts(g)]) for g in objects.get("areas", {"geometries": []})["geometries"]
+    land = {CONTINENTS[g["properties"]["wikidata"]]: shapely.union_all([x for x in map(poly, parts(g)) if x is not None]) for g in objects.get("areas", {"geometries": []})["geometries"]
             if g["properties"].get("kind") == "continent" and g["properties"].get("wikidata") in CONTINENTS}
     of = continents_of()
     n = collections.Counter()
     for name in ("countries", "regions"):
         for g in objects[name]["geometries"]:
-            ps = [poly(p) for p in parts(g)]
+            ps = [x for x in map(poly, parts(g)) if x is not None]
             if not ps:
                 continue
             big = max((y for p in ps for x in shapely.get_parts(p) for y in shapely.get_parts(x) if y.geom_type == "Polygon"), key=lambda x: x.area, default=None)

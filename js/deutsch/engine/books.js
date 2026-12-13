@@ -1,5 +1,5 @@
 // THE BOOKS (2026-12-06): example sentences from public-domain novels -- LANG/books/STEM.txt, a plain text file a book
-// (tools/deutsch/books.py: one sentence a line, opened by "#<TAB>title<TAB>author"; LANG/books/list.txt names them), all of a
+// (tools/deutsch/books.py: one sentence a line, opened by "#<TAB>title<TAB>author"; data/books/LANG/list.txt names them), all of a
 // language's loaded the first time a word asks, joined into one text and kept.
 // No index: a word's sentences are found by one search of the whole text for any of its forms (a regular expression,
 // whole words; a German noun by its capital) -- some 10-60 ms over a language's 3-10 MB. Of the sentences found the
@@ -13,9 +13,9 @@ export function loadBooks(lang) {
   return (loaded[lang] ??= (async () => {
     const r = await fetch(`data/books/${lang}/list.txt`);
     if (!r.ok) return null;
-    const stems = (await r.text()).split("\n").filter(Boolean).map((l) => l.split("\t")[0]);   // (stem<TAB>title<TAB>author<TAB>sentences)
+    const stems = (await r.text()).split("\n").filter((l) => l && l[0] !== "#").map((l) => l.split("\t")[0]);   // (stem<TAB>title<TAB>author<TAB>sentences)
     const parts = await Promise.all(stems.map(async (stem) => {
-      const b = await fetch(`data/books/${lang}/${stem}.txt`);
+      const b = await fetch(`generated/books/${lang}/${stem}.txt`);
       return b.ok ? b.text() : "";   // (a book missing: the others still)
     }));
     const text = parts.map((p) => (p && !p.endsWith("\n") ? p + "\n" : p)).join("");

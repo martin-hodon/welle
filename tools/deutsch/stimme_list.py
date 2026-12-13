@@ -42,7 +42,7 @@ def zh_ipa(text):
             i = b.find("a") if "a" in b else b.find("e") if "e" in b else b.find("o") if "ou" in b else max(b.rfind(v) for v in "aeiouü")
             return unicodedata.normalize("NFC", b[:i + 1] + "\u0304\u0301\u030c\u0300"[t - 1] + b[i + 1:])
         words, chars = {}, {}
-        for line in open(os.path.join(here, "..", "..", "data", "dictionaries", "zh", "dict.tsv"), encoding="utf-8"):
+        for line in open(os.path.join(here, "..", "..", "generated", "dictionaries", "zh", "dict.tsv"), encoding="utf-8"):
             c = line.rstrip("\n").split("\t")
             if len(c) > 9 and c[5] and c[9] and c[5] != "word": words.setdefault(c[5], c[9].replace(" ", ""))
         for line in open(os.path.join(data, "HSK19"), encoding="utf-8"):

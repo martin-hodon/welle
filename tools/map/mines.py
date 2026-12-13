@@ -20,7 +20,7 @@ import citiescsv
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 RAW = os.path.join(ROOT, "local/map/raw/mines.json")
-OUT = os.path.join(ROOT, "data/map/mines.csv")
+OUT = "mines"                                    # (the list: data/map/mines.main.csv + mines.more.csv, tools/map/lists.py)
 MIN_SITELINKS = 1
 SAME_KM = 10
 # what Wikidata says a mine yields -> the word the map uses (None: a quarry's or nothing to show); the order of the
@@ -159,11 +159,10 @@ def main():
             for x in by_type[t][cc]:
                 w.writerow([x["name"], round(x["lon"], 3), round(x["lat"], 3), "/".join(x["types"]), x["status"] or "", x["opened"] or "", x["closed"] or "",
                             two(x["output"]), x["q"] or ""]); n += 1
-    tmp = OUT + ".new"
-    open(tmp, "w", encoding="utf-8").write(out.getvalue())
-    os.replace(tmp, OUT)
+    import lists
+    lists.save(OUT, out.getvalue())
     by = collections.Counter(x["types"][0] for gs in groups.values() for x in gs)
-    print(f"{OUT}: {n} mines in {len(groups)} countries, {sum(len(v) for v in sets.values())} districts, {os.path.getsize(OUT) / 1024:.0f} kB;",
+    print(f"{OUT}: {n} mines in {len(groups)} countries, {sum(len(v) for v in sets.values())} districts, ",
           ", ".join(f"{k} {v}" for k, v in by.most_common(20)))
     st = collections.Counter(x["status"] for gs in groups.values() for x in gs)
     print("status:", dict(st), "; with output:", sum(x["output"] is not None for gs in groups.values() for x in gs))

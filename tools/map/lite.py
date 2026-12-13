@@ -1,15 +1,18 @@
-"""THE LIGHT FILES: smaller, readable copies of the line layers -- data/map/world.txt, rivers.txt, transport.txt (and
+"""THE LIGHT FILES: smaller, readable copies of the line layers -- generated/map/world.txt, rivers.txt, transport.txt (and
 roads.txt, pipelines.txt, bio.txt, history.txt, parks.txt) -- for a page that needs the shapes but not every bend. The originals (local/map/full/*.topo.json) stay as they are.
 
-    local/venv/bin/python tools/map/lite.py [HEIGHT_KM [TRI_KM2 [NAME ...]]]     # local/map/full/*.topo.json -> data/map/*.txt (defaults 1, 25, all); then tools/map/small.py
+    local/venv/bin/python tools/map/lite.py [HEIGHT_KM [TRI_KM2 [NAME ...]]]     # local/map/full/*.topo.json -> generated/map/*.txt (defaults 0.5, -, all); then tools/map/small.py
 
-FEWER POINTS. A point is left out when it adds little to the shape: where the line hardly turns, the triangle it makes
-with its two neighbours is small. Visvalingam-Whyatt: the point of the smallest triangle goes first, its neighbours'
-triangles are measured again, until every point left makes a triangle of TRI_KM2 or more (km2 on the ground) -- but a
-point standing more than HEIGHT_KM off the line between its neighbours always stays: a sharp turn, a fjord's end, a
-cape, a border's corner keep their shape (a long thin spike makes a small triangle; the height tells). Each ARC is
-simplified once and its two ends always stay, so the file is still a topology: a border is the one line both countries
-use, and the coast still meets it exactly. A closed arc (a lake) keeps four points or more.
+FEWER POINTS (2026-12-10, the user's: discrete curve evolution, tools/map/thin.py rank()). Every point of an arc is
+RANKED -- the detail, in km on the globe, at which it would go: the least relevant first (how sharply it turns, times
+its arms' lengths; never less than the farthest any point it stood for would then be off the line) -- and the light file
+keeps those ranked HEIGHT_KM (0.5) or more: nothing left out is more than HEIGHT_KM from the line drawn, and a sharp turn,
+a fjord's end, a cape stay. The small copies (tools/map/small.py) are cuts of the same ranking. Each ARC is simplified
+once and its two ends always stay, so the file is still a topology: a border is the one line both countries use, and the
+coast still meets it exactly. A closed arc keeps four points or more, and starts at its westmost point. Always kept: the
+four extremes of every ring and line, a river's mouth, where a river crosses a lake's shore or a border (put into both
+lines), the border point nearest every city CITY_NEAR_KM or less from it -- and no point goes whose going would put a
+city on the other side of a country's, a coast's or a lake's line.
 
 THE FORMAT. Text, one thing a line, no name repeated:
 
@@ -36,13 +39,20 @@ index.html reads it into typed arrays (parseLite; the map loads only these, neve
 import unicodedata, os, re, sys, csv, io, json, heapq, collections
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import wdnames
+import wdnames, thin, lists
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 FILES = ["world", "rivers", "transport", "roads", "bio", "history", "parks"]
 APART = {"transport": ["pipelines"]}     # (objects in a file of their own, with only their arcs: the page loads it when shown)
-SHARE = ["bio", "history"]               # (their lines run much of their way along the world's -- its coast, lake shores,
-                                         #  borders: those stretches they take from world.txt's points, see share())
+SHARE = ["bio", "history", "rivers"]     # (their lines run much of their way along the world's -- its coast, lake shores,
+                                         #  borders: those stretches they take from world.txt's points, see share(); the
+                                         #  rivers: the borders that follow them are their lines, tools/map/borders.py)
+CITY_NEAR_KM = 15.0                      # (a city this near a border: the border's point nearest it fixed, in every copy -- the user's,
+                                         #  2026-12-10; and no point goes whose going would put a city on the line's other side: thin.rank's guard)
+GUARD_KM = 3.0                           # (the cities this near an arc guard it in the light files: nothing there moves more than HEIGHT_KM)
+GUARDED = ("continents", "islands", "lakes", "countries", "regions")   # (the world's objects whose lines a city must stay inside)
+CROSSED = ("lakes", "country_borders", "region_borders")   # (where a river crosses their lines: one point of both, fixed -- a lake's
+                                         #  inlet and outlet, a border crossing; the user's, 2026-12-10)
 DETAIL = {"parks": (0.3, 1.0)}           # (a file's own HEIGHT_KM, TRI_KM2: a park is drawn from a few pixels across -- its outline at
                                          #  25 km2 triangles would be a box; tools/map/parks.py has simplified it to 0.25 km)
 MIN_REF = 2                              # (a stretch of fewer of world.txt's points is cheaper written out)
@@ -54,45 +64,7 @@ UNNAMED = {"motorways", "railways", "roads"}
 KM_LAT = 110.57
 
 
-def keep_points(ll, height_km, tri_km2, fixed=None):
-    """Visvalingam-Whyatt on one arc (longitude/latitude), sharp points kept (and those `fixed` says) -> the indices kept"""
-    n = len(ll)
-    closed = n > 3 and ll[0, 0] == ll[-1, 0] and ll[0, 1] == ll[-1, 1]
-    floor = 4 if closed else 2
-    if n <= floor:
-        return np.arange(n)
-    lat = np.radians(ll[:, 1])
-    xy = np.column_stack((ll[:, 0] * KM_LAT * np.cos(lat), ll[:, 1] * KM_LAT))
-    def measure(a, b, c):                                   # -> (the triangle's area, b's height over the line a-c)
-        ar = abs((xy[b, 0] - xy[a, 0]) * (xy[c, 1] - xy[a, 1]) - (xy[c, 0] - xy[a, 0]) * (xy[b, 1] - xy[a, 1])) / 2
-        base = float(np.hypot(*(xy[c] - xy[a])))
-        return ar, (2 * ar / base if base > 1e-9 else float(np.hypot(*(xy[b] - xy[a]))))
-    prev, nxt = list(range(-1, n - 1)), list(range(1, n + 1))
-    alive = np.ones(n, bool)
-    cur, heap = {}, []
-    for i in range(1, n - 1):
-        cur[i] = measure(i - 1, i, i + 1)
-        if fixed is None or not fixed[i]:
-            heap.append((cur[i][0], i))
-    heapq.heapify(heap)
-    left = n
-    while heap and left > floor:
-        a, i = heapq.heappop(heap)
-        if not alive[i] or cur.get(i, (None,))[0] != a:
-            continue
-        if a >= tri_km2:
-            break
-        if cur[i][1] > height_km:                            # (a sharp point: stays, unless a neighbour's going changes it)
-            continue
-        alive[i] = False; left -= 1
-        p, q = prev[i], nxt[i]
-        nxt[p], prev[q] = q, p
-        for j in (p, q):
-            if 0 < j < n - 1 and alive[j] and (fixed is None or not fixed[j]):
-                ar, h = measure(prev[j], j, nxt[j])
-                cur[j] = (max(ar, a), h)                     # (never smaller than the one just dropped: the order holds)
-                heapq.heappush(heap, (cur[j][0], j))
-    return np.flatnonzero(alive)
+from thin import keep_points   # (2026-12-10: discrete curve evolution on the sphere, tools/map/thin.py rank())
 
 
 def crossing(q):
@@ -188,9 +160,15 @@ def column_type(values):
     return "{}"
 
 
-def cell(v, t):
+SHORT = {"area_km2", "density", "length_km", "river_km", "show_km", "drawn_km", "width_m", "width_max_m"}   # (2026-12-10, the user's:
+#  lengths, areas, widths, densities in two digits and k / M -- "6.7k", "1.2M"; the page reads them back: lite.js, data.js long)
+
+
+def cell(v, t, k=None):
     if v is None:
         return ""
+    if k in SHORT and t == "#":
+        return lists.short(v)
     if t == "?":
         return "1" if v else "0"
     if t in ("[]", "[]#"):
@@ -219,7 +197,7 @@ def table(rows, cols, types):
     w = csv.writer(out, lineterminator="\n")
     w.writerow([c + types[c] for c in cols])
     for r in rows:
-        w.writerow([cell(r.get(c), types[c]) if c != "arcs" else r["arcs"] for c in cols])
+        w.writerow([cell(r.get(c), types[c], c) if c != "arcs" else r["arcs"] for c in cols])
     return out.getvalue()
 
 
@@ -333,7 +311,7 @@ def short_river(n):
 
 # A RIVER'S NAME IN LATIN LETTERS (2026-12-03): one with none -- not its name, nor a local one (most with no Wikidata
 # item, so no English label came) -- is written in Latin letters where its script is Cyrillic (BGN/PCGN, plainly:
-# Конда Konda, Туул гол Tuul gol, Хилок Khilok), else left off the map's light files (潭江, a Burmese or Thai name: a
+# Конда Konda, Туул гол Tuul gol, Хилок Khilok), else drawn unnamed (2026-12-12: no longer left off -- 潭江, a Burmese or Thai name: a
 # reader of the map could not say it); its own name stays in names_local
 _CYR = dict(zip("абвгдеёжзийклмнопрстуфхцчшщъыьэюяіїєґөү",
                 "a b v g d e yo zh z i y k l m n o p r s t u f kh ts ch sh shch _ y _ e yu ya i yi ye g ö ü".split()))
@@ -372,8 +350,8 @@ def load(name):
                     local = pr.get("names_local") or []
                     local = local.split("|") if isinstance(local, str) else local
                     alt = next((x for x in local if latin(x)), None) or in_latin(pr["name"])
-                    if alt is None:
-                        continue
+                    # (2026-12-12: a line is never dropped for its name -- the Nile's Rosetta branch, فرع رشيد, had been;
+                    #  a name no reader could say is only not written: kept among the local names)
                     pr["names_local"] = [pr["name"]] + [x for x in local if x != alt]
                     pr["name"] = alt
                 keep.append(g)
@@ -439,8 +417,114 @@ def river_ends():
     return ends
 
 
+def start_west(t):
+    """a closed arc no other arc meets (an island's coast, a lake's shore) is made to start at its westmost point -- an
+    arc's ends always stay, so its start is then a point the ring keeps anyway (the user's, 2026-12-10)"""
+    ends = collections.Counter()
+    for q in t["arcs"]:
+        ends[tuple(q[0].tolist())] += 1; ends[tuple(q[-1].tolist())] += 1
+    n = 0
+    for i, q in enumerate(t["arcs"]):
+        if len(q) < 4 or (q[0] != q[-1]).any() or ends[tuple(q[0].tolist())] != 2:
+            continue
+        k = int(np.lexsort((q[:-1, 1], q[:-1, 0]))[0])
+        if k:
+            t["arcs"][i] = np.vstack((q[k:-1], q[:k + 1])); n += 1
+    return n
+
+
+def each_run(t):
+    """every ring of every polygon and every line of every line object of t -> its arcs (signed), one list each"""
+    for o in t["objects"].values():
+        for g in o["geometries"]:
+            a = g.get("arcs") or []
+            if g["type"] == "Polygon": yield from a
+            elif g["type"] == "MultiPolygon": yield from (r for p in a for r in p)
+            elif g["type"] == "LineString": yield a
+            elif g["type"] == "MultiLineString": yield from a
+
+
+def extreme_marks(t, arcs_q, marks):
+    """the westmost, eastmost, southmost and northmost points of every ring and line fixed (marks: changed in place) -> how many"""
+    n = 0
+    for run in each_run(t):
+        best = [None] * 4                                 # ((value, arc, place) of min x, max x, min y, max y)
+        for a in run:
+            i = a if a >= 0 else ~a
+            q = arcs_q[i]
+            if not len(q): continue
+            for c, (col, f) in enumerate(((0, np.argmin), (0, np.argmax), (1, np.argmin), (1, np.argmax))):
+                k = int(f(q[:, col])); v = int(q[k, col])
+                if best[c] is None or (v < best[c][0] if c in (0, 2) else v > best[c][0]):
+                    best[c] = (v, i, k)
+        for b in best:
+            if b is None: continue
+            _, i, k = b
+            if 0 < k < len(arcs_q[i]) - 1:
+                if marks[i] is None: marks[i] = np.zeros(len(arcs_q[i]), bool)
+                if not marks[i][k]: marks[i][k] = True; n += 1
+    return n
+
+
+def departures(A, B):
+    """the points of lines A where they join or leave lines B (a border that runs along a river from there on, or leaves it):
+    {A's index: places} -- a point of both whose neighbour in A is not B's"""
+    on = set()
+    for q in B:
+        if q is not None: on.update(map(tuple, q.tolist()))
+    out = {}
+    for i, q in enumerate(A):
+        if q is None or len(q) < 3: continue
+        m = np.fromiter((tuple(p) in on for p in q.tolist()), bool, len(q))
+        if not m.any() or m.all(): continue
+        edge = m & (~np.r_[m[1:], True] | ~np.r_[True, m[:-1]])
+        edge[[0, -1]] = False
+        if edge.any(): out[i] = np.flatnonzero(edge)
+    return out
+
+
+RIVER_CUTS = {}                                  # (river arc -> [(segment, grid point)]: where it crosses a lake's shore or a border --
+                                                 #  found with the world's lines, put into the rivers' when they are lightened)
+def cross_points(A, B):
+    """A, B: lists of arcs (grid points; None skipped) -> [(a, i, b, j, P)]: segment i of A[a] crosses segment j of B[b]
+    at grid point P (rounded)"""
+    import shapely
+    def segs(L):
+        S, own = [], []
+        for k, q in enumerate(L):
+            if q is None or len(q) < 2: continue
+            S.append(np.stack((q[:-1], q[1:]), axis=1)); own.append(np.column_stack((np.full(len(q) - 1, k), np.arange(len(q) - 1))))
+        return (shapely.linestrings(np.vstack(S).astype(float)), np.vstack(own)) if S else (None, None)
+    sa, oa = segs(A); sb, ob = segs(B)
+    if sa is None or sb is None: return []
+    x, y = shapely.STRtree(sb).query(sa, predicate="crosses")
+    out = []
+    for u, v in zip(x.tolist(), y.tolist()):
+        P = shapely.intersection(sa[u], sb[v])
+        if P.geom_type != "Point": continue
+        out.append((int(oa[u][0]), int(oa[u][1]), int(ob[v][0]), int(ob[v][1]), tuple(np.round(np.array(P.coords[0])).astype(np.int64).tolist())))
+    return out
+
+
+def insert_points(q, cuts):
+    """an arc with points put into its segments: cuts [(segment, point)] -> the new arc (a point already at either end of its
+    segment, or there twice, not again)"""
+    by = collections.defaultdict(list)
+    for j, P in cuts:
+        if tuple(q[j].tolist()) != P and tuple(q[j + 1].tolist()) != P: by[j].append(P)
+    if not by: return q
+    out, last = [], 0
+    for j in sorted(by):
+        out.append(q[last:j + 1])
+        a = q[j].astype(float)
+        ps = sorted(set(by[j]), key=lambda P: float(np.hypot(*(np.array(P) - a))))
+        out.append(np.array(ps, dtype=q.dtype)); last = j + 1
+    out.append(q[last:])
+    return np.vstack(out)
+
+
 def lighten(name, height_km, tri_km2, base=None):
-    """local/map/full/NAME.topo.json -> data/map/NAME.txt; base: (its name, its topology, the indices kept of its arcs) when NAME
+    """local/map/full/NAME.topo.json -> generated/map/NAME.txt; base: (its name, its topology, the indices kept of its arcs) when NAME
     takes stretches of it (share()) -> the indices kept of each arc"""
     src = os.path.join(ROOT, "local/map/full", name + ".topo.json")
     t = load(name)
@@ -450,14 +534,87 @@ def lighten(name, height_km, tri_km2, base=None):
     sc, tr = np.array(scale), np.array(translate)
     before = after = 0
     lines = []
-    mouths = river_ends() | land_necks(t) if name == "world" else set()
+    print(f"{name}: {start_west(t):,} closed arcs made to start at their westmost point", flush=True)
+    crossed = set()
+    if name == "world":                                   # (a river crossing a lake's shore or a border: the crossing a point of both)
+        rt_ = os.path.join(ROOT, "local/map/full/rivers.topo.json")
+        if os.path.exists(rt_):
+            RA = [np.cumsum(np.array(a, dtype=np.int64), axis=0) for a in json.load(open(rt_))["arcs"]]
+            ws = sorted({a if a >= 0 else ~a for o in CROSSED for g in t["objects"].get(o, {"geometries": []})["geometries"]
+                         for run in each_run({"objects": {o: {"geometries": [g]}}}) for a in run})
+            xs = cross_points(RA, [t["arcs"][i] for i in ws])
+            wc = collections.defaultdict(list)
+            RIVER_CUTS.clear()
+            for a, i, b, j, P in xs:
+                RIVER_CUTS.setdefault(a, []).append((i, P)); wc[ws[b]].append((j, P)); crossed.add(P)
+            for w, cuts in wc.items():
+                t["arcs"][w] = insert_points(t["arcs"][w], cuts)
+            json.dump([[P[0] * scale[0] + translate[0], P[1] * scale[1] + translate[1]] for P in sorted(crossed)],
+                      open(os.path.join(ROOT, "local/map/work/river_crossings.json"), "w"))
+            print(f"world: {len(xs):,} crossings of a river and a lake's shore or a border made points of both", flush=True)
+            RA = [insert_points(r, RIVER_CUTS[a]) if a in RIVER_CUTS else r for a, r in enumerate(RA)]
+            dep = departures([t["arcs"][i] for i in ws], RA)   # (2026-12-11, the user's: where a border leaves a river, or joins it -- fixed)
+            for k, places in dep.items():
+                crossed.update(map(tuple, t["arcs"][ws[k]][places].tolist()))
+            print(f"world: {sum(len(v) for v in dep.values()):,} points where a border or a shore joins or leaves a river fixed", flush=True)
+    if name == "rivers" and RIVER_CUTS:
+        for a, cuts in RIVER_CUTS.items():
+            t["arcs"][a] = insert_points(t["arcs"][a], cuts)
+            crossed |= {P for _, P in cuts}
+    mouths = (river_ends() | land_necks(t) if name == "world" else set()) | crossed
     stretches = share(base[1], base[2], t) if base else [[] for _ in t["arcs"]]
     kept, last_w = [], 0
     gentler = 0
     arcs_q = [np.asarray(q) for q in t["arcs"]]
     marks = [np.array([tuple(p) in mouths for p in q.tolist()]) if mouths else None for q in arcs_q]
-    light_k = lambda i, f: unspike(arcs_q[i], keep_points(arcs_q[i] * sc + tr, height_km / f, tri_km2 / f, marks[i]) if f else np.arange(len(arcs_q[i])))
+    print(f"{name}: {extreme_marks(t, arcs_q, marks):,} extreme points of rings and lines fixed", flush=True)
+    guards = {}
+    if name == "world":                                   # (2026-12-10, the user's: a city stays in its country in every copy -- the
+        import lists                                      #  border point nearest a city CITY_NEAR_KM or less from it fixed, and the
+        from scipy.spatial import cKDTree                 #  cities by a country's, a coast's or a lake's line guard it: thin.rank)
+        cs = np.array([[float(r["lon"]), float(r["lat"])] for r in lists.rows("cities") if r.get("lon")])
+        bs = sorted({a if a >= 0 else ~a for o in ("country_borders", "region_borders") for g in t["objects"].get(o, {"geometries": []})["geometries"]
+                     for run in each_run({"objects": {o: {"geometries": [g]}}}) for a in run})
+        own = np.concatenate([np.column_stack((np.full(len(arcs_q[i]), i), np.arange(len(arcs_q[i])))) for i in bs])
+        d, k = cKDTree(thin.geo.to_xyz(np.vstack([arcs_q[i] * sc + tr for i in bs]))).query(thin.geo.to_xyz(cs), distance_upper_bound=CITY_NEAR_KM / thin.R_KM)
+        nfix = 0
+        for kk_ in k[np.isfinite(d)].tolist():
+            i, j = own[kk_]
+            if 0 < j < len(arcs_q[i]) - 1:
+                if marks[i] is None: marks[i] = np.zeros(len(arcs_q[i]), bool)
+                marks[i][j] = True; nfix += 1
+        gs = sorted({a if a >= 0 else ~a for o in GUARDED for g in t["objects"].get(o, {"geometries": []})["geometries"]
+                     for run in each_run({"objects": {o: {"geometries": [g]}}}) for a in run})
+        gown = np.concatenate([np.full(len(arcs_q[i]), i) for i in gs])
+        tree = cKDTree(thin.geo.to_xyz(np.vstack([arcs_q[i] * sc + tr for i in gs])))
+        for c, hits in enumerate(tree.query_ball_point(thin.geo.to_xyz(cs), GUARD_KM / thin.R_KM)):
+            for i in set(gown[hits].tolist()):
+                guards.setdefault(i, []).append(cs[c])
+        print(f"world: {nfix:,} border points nearest a city fixed; {len(guards):,} arcs guarded by the cities near them", flush=True)
+    ranks = {}
+    def light_k(i, f):
+        if not f:
+            return np.arange(len(arcs_q[i]))
+        if i not in ranks:                                # (ranked once: a gentler cut is the same ranking's)
+            ranks[i] = thin.rank(arcs_q[i] * sc + tr, marks[i], guards.get(i), upto=height_km)
+        return unspike(arcs_q[i], np.flatnonzero(ranks[i] >= height_km / f))
     ks = [light_k(i, 1) for i in range(len(arcs_q))]
+    if name == "world":                                   # (2026-12-10: no two lines cross where the full ones do not -- each
+        rt = os.path.join(ROOT, "local/map/full/rivers.topo.json")   #  segment crossing another gets its points back, thin.uncross;
+        R = [np.cumsum(np.array(a, dtype=np.int64), axis=0) for a in json.load(open(rt))["arcs"]] if os.path.exists(rt) else []
+        R = [insert_points(r, RIVER_CUTS[a]) if a in RIVER_CUTS else r for a, r in enumerate(R)]
+        rh, ra = DETAIL.get("rivers", (height_km, tri_km2))   #  the rivers in it too, so a coast's chord over a river's mouth
+        kk = ks + [keep_points(r * sc + tr, rh, ra) for r in R]   #  gets its points: the rivers' are thrown away)
+        L_ = arcs_q + R
+        for _pass in range(4):                            # (no spike among the points given back -- and none crossing once the
+            rounds, given, left = thin.uncross(L_, kk)    #  spikes are gone: till neither changes, the crossings last)
+            un = [unspike(L_[i], k) if i < len(arcs_q) else k for i, k in enumerate(kk)]
+            if all(len(a) == len(b) for a, b in zip(un, kk)):
+                break
+            kk = un
+        ks = kk[:len(arcs_q)]
+        print(f"world: {given:,} points given back where lines crossed ({rounds} rounds); {len(left):,} crossings in the data itself", flush=True)
+        del R, kk
     if name == "rivers":                                  # (2026-12-09, the user's: a river must not cross itself -- where leaving
         line = lambda arcs, pick: np.vstack([(lambda q: q if a >= 0 else q[::-1])(pick(a if a >= 0 else ~a)) for a in arcs])   #  points out made a
         for g in t["objects"]["rivers"]["geometries"]:   #  piece of a river (its arcs one after another) cross itself, its arcs
@@ -615,6 +772,18 @@ def lighten(name, height_km, tri_km2, base=None):
                     if done: break
                 if not done: break
         if met: print(f"rivers: {met:,} crossings of two channels made a meeting point", flush=True)
+    if name == "rivers" and base:                         # (2026-12-10: and none over the world's lines as written -- those frozen)
+        nb = len(base[1]["arcs"])
+        lines_ = [None if stretches[i] else arcs_q[i] for i in range(len(arcs_q))] + list(base[1]["arcs"])
+        kk = ks + [np.asarray(k) for k in base[2]]
+        for _pass in range(4):
+            rounds, given, left = thin.uncross(lines_, kk, frozen=set(range(len(arcs_q), len(arcs_q) + nb)))
+            un = [unspike(arcs_q[i], k) if i < len(arcs_q) and lines_[i] is not None else k for i, k in enumerate(kk)]
+            if all(len(a) == len(b) for a, b in zip(un, kk)):
+                break
+            kk = un
+        ks = kk[:len(arcs_q)]
+        print(f"rivers: {given:,} points given back where they crossed a line ({rounds} rounds); {len(left):,} crossings in the data itself", flush=True)
     for ai, (q, rs) in enumerate(zip(t["arcs"], stretches)):
         k = ks[ai]
         before += len(q)
@@ -647,20 +816,22 @@ def lighten(name, height_km, tri_km2, base=None):
         lines.append(" ".join(toks))
     if name == "world":
         named_files(t, sc, tr)
+    if name == "rivers":
+        river_list(t)
     apart = APART.get(name, [])
     files = [(name, {k: o for k, o in t["objects"].items() if k not in apart})] + [(k, {k: t["objects"][k]}) for k in apart if k in t["objects"]]
-    os.makedirs(os.path.join(ROOT, "data", "map"), exist_ok=True)
+    os.makedirs(os.path.join(ROOT, "generated", "map"), exist_ok=True)
     for fname, objects in files:
         arcs = lines
         if apart:
             objects, arcs = renumber(objects, lines)
         what = f"a light copy of local/map/full/{name}.topo.json" + (f" ({', '.join(objects)})" if apart else "")
-        out = [f"# {fname}: {what} (tools/map/lite.py: points off by less than {height_km:g} km and in "
-               f"triangles under {tri_km2:g} km2 left out; the format: tools/map/lite.py)",
+        out = [f"# {fname}: {what} (tools/map/lite.py: points ranked under {height_km:g} km -- discrete curve evolution, "
+               f"none farther off the line -- left out; the format: tools/map/lite.py)",
                f"grid {scale[0]:g} {translate[0]:g} {translate[1]:g}", *([f"uses {base[0]}"] if base else []),
                "@arcs", *arcs]
         text = "\n".join(out) + "\n" + "".join(write_object(k, o) for k, o in objects.items())
-        dest = os.path.join(ROOT, "data/map", fname + ".txt")
+        dest = os.path.join(ROOT, "generated/map", fname + ".txt")
         open(dest, "w", encoding="utf-8").write(text)
         print(f"{dest}: {len(arcs):,} arcs, {os.path.getsize(dest) / 2**20:.1f} MB", flush=True)
     print(f"{name}: {before:,} -> {after:,} points ({100 * after / before:.0f} %), {os.path.getsize(src) / 2**20:.1f} MB before"
@@ -668,17 +839,58 @@ def lighten(name, height_km, tri_km2, base=None):
     return t, kept
 
 
+# THE RIVERS' LIST (2026-12-10, the user's): what a river is -- its names, its length (Wikidata's, of its whole course;
+# drawn_km: its lines'), its level, its width, where it ends (its MOUTH: the point, and what it flows into -- the sea,
+# the river, the lake; mouth_id: that water's Wikidata item, the river's `river` id) and the lakes it flows through
+# (tools/map/riverlevels.py) -- in data/map/rivers.main.csv and .more.csv (tools/map/lists.py: the main file the rows moved
+# there by hand); rivers.txt keeps only each river's id and its lines; js/map/data.js puts the rest back on them.
+RIVER_COLS = ["river", "name", "names_local", "river_km", "drawn_km", "show_km", "lvl", "width_m", "width_max_m", "wikidata",
+              "wikipedias", "mouth_lon", "mouth_lat", "mouth", "mouth_kind", "mouth_id", "lakes"]
+
+
+def river_list(t):
+    by = collections.OrderedDict()
+    for g in t["objects"]["rivers"]["geometries"]:
+        p = g.get("properties") or {}
+        r = by.setdefault(p["river"], {**p, "drawn_km": 0.0})
+        r["drawn_km"] += p.get("length_km") or 0
+        g["properties"] = {"river": p["river"]}
+    rows = sorted(by.values(), key=lambda r: (-(r.get("river_km") or 0), r.get("name") or ""))
+    out = io.StringIO()
+    out.write("# data/map/rivers.csv -- the rivers (tools/map/lite.py, from local/map/full/rivers.topo.json): a row a river, the longest first;\n"
+              "# river_km: its whole length (Wikidata's, else drawn_km: what the map draws); lvl 1-3 how thick (tools/map/riverlevels.py);\n"
+              "# mouth: where it ends (lon/lat) and what into: mouth_kind sea, ocean, gulf..., river (mouth_id its `river`), lake, reservoir, inland;\n"
+              "# lakes: the lakes it flows through (Wikidata items, else names); lengths and widths in two digits, k / M\n")
+    w = csv.writer(out, lineterminator="\n")
+    w.writerow(RIVER_COLS)
+    def val(r, c):
+        v = r.get(c)
+        if v is None or v == "" or v == []:
+            return ""
+        if c in SHORT:
+            return lists.short(v)
+        return "|".join(v) if isinstance(v, list) else v
+    w.writerows([[val(r, c) for c in RIVER_COLS] for r in rows])
+    lists.save("rivers", out.getvalue())
+    print(f"data/map/rivers.<main|more>.csv: {len(rows):,} rivers", flush=True)
+
+
 # THE NAMED AREAS IN FILES OF THEIR OWN (2026-12-03): the islands, the ranges, the deserts, the peninsulas (2026-12-04)
 # and the other areas (seas, gulfs, plateaus...) as readable tables -- data/map/islands.csv, ranges.csv, deserts.csv,
 # peninsulas.csv, areas.csv: a row an item, its
 # kind, its area (km2, as the map draws it, all its parts), the countries it lies in (most of it first; an island the
-# one its label point is in), its label point, and `shapes`: its rows in data/map/world.txt ("areas 12", "islands 3404";
+# one its label point is in), its label point, and `shapes`: its rows in generated/map/world.txt ("areas 12", "islands 3404";
 # an item in parts, or an island both a landmass and Natural Earth's area, all of them). world.txt's @areas and
 # @islands keep only the shapes, the geodata; js/map/data.js puts the names back on them.
+WATER_KINDS = ("ocean", "sea", "gulf", "bay", "strait", "sound", "channel", "fjord", "inlet", "estuary", "lagoon")
 NAMED = [("islands", "the islands: the landmasses Wikidata or Natural Earth names, and Natural Earth's island areas", ("island",)),
          ("ranges", "the mountain ranges (and foothills), a range's parts with `part_of`", ("mountains", "foothills")),
          ("deserts", "the deserts", ("desert",)),
          ("peninsulas", "the peninsulas", ("peninsula",)),
+         # (2026-12-12, the user's: "a seas file where seas, bays, gulfs, straits go ... there we can record parentage and
+         #  their area") the water outside the coast; part_of: its parent (areas.py sea_parents proposes, the user
+         #  corrects it -- with `part_of` in that row's keep column); area_all_km2: its own and all its parts'
+         ("seas", "the seas, oceans, gulfs, bays, straits, sounds, channels and fjords -- the water outside the coast; part_of its parent", WATER_KINDS),
          ("areas", "the other named areas: oceans, seas, gulfs, straits; plateaus, plains, basins, valleys...", None)]
 NAMED_COLS = ["name", "kind", "area_km2", "countries", "lon", "lat", "part_of", "name_en", "name_local", "wikidata", "wikipedias",
               "rank", "mask", "src", "shapes"]
@@ -700,7 +912,7 @@ def named_files(t, sc, tr):
             out.append(rs)
         return out
     def shape(g):
-        ps = [shapely.Polygon(rs[0], rs[1:]) for rs in rings_of(g) if len(rs[0]) >= 4]
+        ps = [shapely.Polygon(rs[0], [h for h in rs[1:] if len(h) >= 4]) for rs in rings_of(g) if len(rs[0]) >= 4]
         return shapely.MultiPolygon(ps) if ps else None
     def km2(g):
         a = 0.0
@@ -746,6 +958,7 @@ def named_files(t, sc, tr):
                 by[key] = {"p": p, "kind": kind, "mask": p.get("mask") or "land", "shapes": [], "G": [], "km2": 0.0, "big": -1}
                 items.append(by[key])
             it = by[key]
+            it.setdefault("names", set()).add(p["name"])
             it["shapes"].append(f"{obj} {ri}")
             a = km2(g)
             it["km2"] = None if a is None or it["km2"] is None else it["km2"] + a
@@ -754,37 +967,84 @@ def named_files(t, sc, tr):
                 if G.area > it["big"]:
                     it["big"] = G.area; it["label"] = p.get("label") or [G.representative_point().x, G.representative_point().y]
             g["properties"] = {}
+    lake_rows = []                                        # (2026-12-10: the lakes too -- data/map/lakes.csv, their rows in world.txt only shapes)
+    for ri, g in enumerate(t["objects"].get("lakes", {"geometries": []})["geometries"]):
+        p = wdnames.drop_unread(dict(g.get("properties") or {}))
+        g["properties"] = {}
+        if not p.get("name") and not p.get("wikidata"):
+            continue
+        G = shape(g)
+        lab = [round(G.representative_point().x, 4), round(G.representative_point().y, 4)] if G is not None and not G.is_empty else [None, None]
+        isos = countries(G, lab, True) if lab[0] is not None else []
+        loc = p.get("name_local")
+        lake_rows.append([p.get("name") or "", p.get("type") or "lake", p.get("area_km2") or "", "|".join(isos), lab[0], lab[1],
+                          "|".join(loc) if isinstance(loc, list) else loc or "", p.get("wikidata") or "", f"lakes {ri}"])
+    lake_rows.sort(key=lambda r: (-(r[2] or 0), r[0]))
+    out = io.StringIO()
+    out.write("# data/map/lakes.csv -- the lakes and reservoirs (tools/map/lite.py, from local/map/full/world.topo.json): a row a lake, the largest first;\n"
+              "# area_km2 in two digits, k / M; countries: the one its label point is in; shapes: its row in generated/map/world.txt (\"lakes 12\")\n")
+    w = csv.writer(out, lineterminator="\n")
+    w.writerow(["name", "kind", "area_km2", "countries", "lon", "lat", "name_local", "wikidata", "shapes"])
+    w.writerows([[r[0], r[1], lists.short(r[2]) if r[2] != "" else "", *r[3:]] for r in lake_rows])
+    lists.save("lakes", out.getvalue())
+    print(f"data/map/lakes.<main|more>.csv: {len(lake_rows):,} lakes", flush=True)
+    # (2026-12-12: one item in several outlines under several names -- Natural Earth's North and South Pacific, both
+    #  Wikidata's Q98 -- is one row: named in English as a whole, "Pacific Ocean"; a part_of naming any of its
+    #  outlines' names means it -- the Coral Sea's "South Pacific Ocean")
+    alias = {}
+    for it in items:
+        if len(it.get("names", ())) > 1 and it["p"].get("name_en"):
+            it["p"] = {**it["p"], "name": it["p"]["name_en"], "name_en": ""}
+        for n in it.get("names", ()):
+            alias[n] = it["p"]["name"]
     rows = {f: [] for f, _, _ in NAMED}
     for it in items:
         p, kind = it["p"], it["kind"]
+        if p.get("part_of") in alias:
+            p = {**p, "part_of": alias[p["part_of"]]}
         f = next(f for f, _, kinds in NAMED if kinds is None or kind in kinds)
         G = (it["G"][0] if len(it["G"]) == 1 else shapely.union_all([shapely.make_valid(g) for g in it["G"]])) if it["G"] else None
         lab = it.get("label") or p.get("label") or [None, None]
         isos = countries(G, lab, kind == "island" and it["shapes"][0].startswith("islands")) if G is not None and it["mask"] == "land" else []
         loc = p.get("name_local")
-        rows[f].append([p["name"], kind, round(it["km2"]) if it["km2"] else "", "|".join(isos), lab[0], lab[1], p.get("part_of") or "",
+        rows[f].append([p["name"], kind, lists.short(it["km2"]) if it["km2"] else "", "|".join(isos), lab[0], lab[1], p.get("part_of") or "",
                         p.get("name_en") or "", "|".join(loc) if isinstance(loc, list) else loc or "", p.get("wikidata") or "",
                         p.get("wikipedias") or "", p.get("rank") if p.get("rank") is not None else "", it["mask"], p.get("src") or "", "|".join(it["shapes"])])
     for f, what, _ in NAMED:
-        rs = sorted(rows[f], key=lambda r: (-(r[2] or 0), r[0]))
+        rs = sorted(rows[f], key=lambda r: (-float(lists.long(r[2]) or 0), r[0]))
+        cols = NAMED_COLS
+        if f == "seas":                                      # (the parents as lists.py will keep them: a hand part_of wins)
+            old_rows = {r.get("wikidata") or r.get("name"): r for r in (lists.rows("seas") if lists.exists("seas") else [])}
+            for r in rs:
+                o = old_rows.get(r[9] or r[0])
+                if o and "part_of" in (o.get("keep") or "").split():
+                    r[6] = o.get("part_of") or ""
+            own = {r[0]: float(lists.long(r[2]) or 0) for r in rs}
+            kids = collections.defaultdict(list)
+            for r in rs:
+                if r[6]: kids[r[6]].append(r[0])
+            def total(n, seen=()):
+                return own.get(n, 0) + sum(total(c, seen + (n,)) for c in kids[n] if c not in seen)
+            rs = [r[:-1] + [lists.short(total(r[0])) if kids[r[0]] else r[2], "", r[-1]] for r in rs]
+            cols = NAMED_COLS[:-1] + ["area_all_km2", "keep", "shapes"]
         out = io.StringIO()
         out.write(f"# data/map/{f}.csv -- {what} (tools/map/lite.py, from local/map/full/world.topo.json): a row an item, the largest first;\n"
                   "# area_km2 as the map draws it; countries: its ISO codes, most of it first; lon/lat: where its name goes;\n"
-                  "# shapes: its rows in data/map/world.txt (\"areas 12\": @areas, row 12)\n")
+                  "# shapes: its rows in generated/map/world.txt (\"areas 12\": @areas, row 12)\n")
         # (a column the same in every row said once, "# every row: kind desert, mask land"; one empty in all, not at all)
-        same = {c: rs[0][k] for k, c in enumerate(NAMED_COLS) if c not in ("name", "shapes") and len({str(r[k]) for r in rs}) == 1}
+        same = {c: rs[0][k] for k, c in enumerate(cols) if c not in ("name", "shapes", "keep") and len({str(r[k]) for r in rs}) == 1}
         if any(v != "" for v in same.values()):
             out.write("# every row: " + ", ".join(f"{c} {v}" for c, v in same.items() if v != "") + "\n")
-        keep = [k for k, c in enumerate(NAMED_COLS) if c not in same]
+        keep = [k for k, c in enumerate(cols) if c not in same]
         w = csv.writer(out, lineterminator="\n")
-        w.writerow([NAMED_COLS[k] for k in keep])
+        w.writerow([cols[k] for k in keep])
         w.writerows([[r[k] for k in keep] for r in rs])
-        open(os.path.join(ROOT, "data/map", f + ".csv"), "w", encoding="utf-8").write(out.getvalue())
-        print(f"data/map/{f}.csv: {len(rs):,} items", flush=True)
+        lists.save(f, out.getvalue())
+        print(f"data/map/{f}.<main|more>.csv: {len(rs):,} items", flush=True)
 
 
 if __name__ == "__main__":
-    h = float(sys.argv[1]) if len(sys.argv) > 1 else 1.0
+    h = float(sys.argv[1]) if len(sys.argv) > 1 else 0.5
     a = float(sys.argv[2]) if len(sys.argv) > 2 else 25.0
     world = None
     for f in sys.argv[3:] or FILES:                          # (only some: not one made of the world's lines without it)

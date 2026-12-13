@@ -1,4 +1,4 @@
-// POLISH SAYS A CLAUSE PLAN (data/world/CLAUSES.md): the words, closed words and frames of engine/lexicon.js (data/dictionaries/pl/dict.tsv,
+// POLISH SAYS A CLAUSE PLAN (data/world/CLAUSES.md): the words, closed words and frames of engine/lexicon.js (generated/dictionaries/pl/dict.tsv,
 // data/rules/pl/{neutral,roles,frames,prefer}.txt), the forms of pl/morph.js (data/rules/pl/irregular.txt). The grammar here, in
 // order: the noun phrase (the CASE a role or preposition asks for, gender and number agreement of adjectives and
 // possessives, a man's accusative and virile plural, the numbers' genitives), the verb (ASPECT: the imperfective for the

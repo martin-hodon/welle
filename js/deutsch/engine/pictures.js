@@ -22,7 +22,7 @@
 //   MAP                                 the concepts that have one (`POS|ID` -> spec)
 // (the scenes' code -- the boards, the kit, the flags, the animals: some 0.7 MB -- imported only by loadPictures, so the
 //  page starts and the words are looked up before it arrives; until then pictureFor gives null)
-let camera, palette, paint, underwater, sceneOf = () => null, useFlags, useBeasts, BOARDS = {};
+let camera, palette, paint, underwater, sceneOf = () => null, useBeasts, BOARDS = {};
 
 export const MAP = new Map();
 let loading = null;
@@ -35,15 +35,15 @@ export function parsePictures(txt, into = MAP) {
   }
   return into;
 }
-// (and beside it the flags, data/concepts/flags.txt -- the countries' pictures wave them, pictflags.js -- and the animals,
-// data/concepts/beasts.json: the game's species baked to parts, pictbeasts.js)
+// (and beside it the flags, the map's data/flags/*.txt -- the countries' pictures wave them, pictflags.js -- and the animals,
+// generated/concepts/beasts.json: the game's species baked to parts, pictbeasts.js)
 export function loadPictures(url = "data/concepts/pictures.txt") {
   const text = (u) => fetch(u).then((r) => r.ok ? r.text() : "").catch(() => "");
-  return loading ??= Promise.all([text(url), text(url.replace(/pictures\.txt$/, "flags.txt")), text(url.replace(/pictures\.txt$/, "beasts.json")),
+  return loading ??= Promise.all([text(url), text(url.replace(/data\/concepts\/pictures\.txt$/, "generated/concepts/beasts.json")),   // (made by the tools: generated/)
     import("./pictkit.js"), import("./pictscenes.js"), import("./pictflags.js"), import("./pictbeasts.js"), import("./pictboards.js")])
-    .then(([t, f, b, kit, sc, fl, be, bo]) => {
-      ({ camera, palette, paint, underwater } = kit); ({ sceneOf } = sc); ({ useFlags } = fl); ({ useBeasts } = be); ({ BOARDS } = bo);
-      useFlags(f); useBeasts(b); return parsePictures(t);
+    .then(async ([t, b, kit, sc, fl, be, bo]) => {
+      ({ camera, palette, paint, underwater } = kit); ({ sceneOf } = sc); ({ useBeasts } = be); ({ BOARDS } = bo);
+      await fl.loadFlags(url.replace(/data\/concepts\/pictures\.txt$/, "")); useBeasts(b); return parsePictures(t);
     });
 }
 

@@ -3,7 +3,7 @@
 // cones, tubes, boxes, triangles, fins, feathers and horns in the rest pose (metres, x the way it faces, y up, z its
 // left), painted (`op: "paint"`: a belly, a blaze) and patterned (a tiger's stripes, a giraffe's patches: coatpat.js,
 // laid in each shape's pattern frame at the body's pattern scale). Here each species is written as the few kinds of
-// item the pictures' painter draws (engine/pictbeasts.js), into data/concepts/beasts.json -- only the species
+// item the pictures' painter draws (engine/pictbeasts.js), into generated/concepts/beasts.json -- only the species
 // data/concepts/pictures.txt shows (`beast NAME`), and any named on the command line. An item:
 //
 //   { k: "e", g: [cx, cy, cz, ux, uy, uz, vx, vy, vz, wx, wy, wz], c: "#colour" }   an ellipsoid: centre, 3 semi-axes
@@ -408,5 +408,5 @@ for (const n of [...used].sort()) {
   const b = v ? bake(NAMES.get(v[0]), v[1]) : bake(NAMES.get(n)); if (!b) throw new Error(`syncbeasts: "${n}" has no sculpted body`);
   all[n] = b;
 }
-writeFileSync(`${TOP}data/concepts/beasts.json`, "{\n" + Object.entries(all).map(([k, v]) => `${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(",\n") + "\n}\n");
-console.log(`syncbeasts: data/concepts/beasts.json (${Object.keys(all).length} species, ${Object.values(all).reduce((s, v) => s + v.parts.length, 0)} items)`);
+writeFileSync(`${TOP}generated/concepts/beasts.json`, "{\n" + Object.entries(all).map(([k, v]) => `${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(",\n") + "\n}\n");
+console.log(`syncbeasts: generated/concepts/beasts.json (${Object.keys(all).length} species, ${Object.values(all).reduce((s, v) => s + v.parts.length, 0)} items)`);

@@ -55,32 +55,32 @@ taxon and time lenses -- one of a line above it (`lenses/util.js` onLine: up to 
 
 | lens | sees | draws | from |
 |---|---|---|---|
-| picture | a line with one of welle's pictures | the picture | `data/welle/pics` |
+| picture | a line with one of welle's pictures | the picture | `generated/welle/pics` |
 | molecule | a line's formulas | the molecule turning (js/welle/mol.js) | `index.json` chem |
 | element | an element chosen in the table, or a line whose entry is an element's name | its shells and outer orbitals | js/welle/chem.js (the table; under it the subatomic particles' table, js/welle/particles.js) |
 | particle | a particle chosen in the table under the elements (`#/elements/electron`), or a science/physics line naming one or a family (`Electron:`, `Quarks:`, `Bosons:`) | the particle: its symbol, charge, spin, mass; a hadron as its quarks (colour charges, their charges summed); and all the masses on one log scale (< 1 eV to 173 GeV), the chosen marked | js/welle/particles.js: the Standard Model's 17 and 3 hadrons, values rounded from the Particle Data Group |
-| taxon | a taxon (a line, the tree view) | its lineage and its relatives as a small tree | `data/welle/tree.json` |
+| taxon | a taxon (a line, the tree view) | its lineage and its relatives as a small tree | `generated/welle/tree.json` |
 | time | a dated line | its span among its section's dated lines and on the scale of all time | `notes.json` years |
-| place | a country, region, city, mountain, river, sea, battle... named | a globe turned to it, the thing drawn on it | `data/welle/geo.json` (from `../map`) |
+| place | a country, region, city, mountain, river, sea, battle... named | a globe turned to it, the thing drawn on it | `generated/welle/geo.json` (from `../map`) |
 | figure | a term of `science/geometry`, `abstract/shapes`, `science/physics`, `nature/minerals`, the two cell files | the figure (an angle, a conic, a polygon, a solid turning; a wave, the forces on a block, an orbit, a crystal's cell, the spectrum; a cell -- animal, plant, fungus, bacterium, or a prokaryote beside a eukaryote -- its named part marked) | code: js/welle/lenses/figure.js (a table per file), js/welle/lenses/physics.js, js/welle/lenses/cell.js |
 | graph | a term of `science/graph_teory` | a small graph of the kind, what it is about marked | code: js/welle/lenses/graph.js |
 | compare | an item of a section whose items say quantities (`Ganymede: 5.3 Mm`), or its header | its section as bars on one scale, the item marked, a click choosing another | the notes' numbers: js/welle/lenses/compare.js |
 | kin | a line naming 2+ living things as examples (`swimmers: shark / ichthyosaur / dolphin`) | them on the tree of life cut down to them, the groups they part at named | tree.json `named`: tools/welle/tree.py |
 | family | a line of a story's genealogy (`Geb + Nut => Osiris + Isis + Set + Nephthys`), a section of them | its families: parents, partners, children; the header all of the section's, generations as columns | the lines themselves, read in the page |
 | flow | a line writing a sequence with arrows (`evaporation -> condensation -> precipitation`, `grasses -> hares -> fox + cat -> birds of prey`) | its steps one under another, numbered; a line's several chains side by side; a return to its start a cycle | the line itself, read in the page |
-| topic | a section or term a mathphys topic is about | the live topic (`../mathphys`, embedded) | `data/welle/links.json` |
-| model | an animal, plant or building the game models | the model in 3D (`../multiverse/assets.html`, embedded) | `data/welle/links.json` |
-| body | an organ, bone or muscle `../atlas` has | the atlas turned to it (embedded) | `data/welle/links.json` |
+| topic | a section or term a mathphys topic is about | the live topic (`../mathphys`, embedded) | `generated/welle/links.json` |
+| model | an animal, plant or building the game models | the model in 3D (`../multiverse/assets.html`, embedded) | `generated/welle/links.json` |
+| body | an organ, bone or muscle `../atlas` has | the atlas turned to it (embedded) | `generated/welle/links.json` |
 
 ## Data: what is reused, not added
 
 `tools/welle/links.py` (after `tools/welle/index.py`) matches the notes' names (`index.json` entries) against what the other
 apps already have, and keeps only what matches:
 
-- `data/welle/geo.json` -- from `../map/full/world.topo.json` and `../map/data/*.csv`: the land (simplified to ~10 km),
+- `generated/welle/geo.json` -- from `../map/full/world.topo.json` and `../map/data/*.csv`: the land (simplified to ~10 km),
   each country, region, sea, desert or range the notes name (its outline), each city, peak, monument or battle
   (a point) and each river (its line, from `rivers.topo.json`). Loaded the first time the map lens opens.
-- `data/welle/links.json` -- per line (`"fi:li"`) its place id, model path, mathphys topic and atlas structure ([name, key]),
+- `generated/welle/links.json` -- per line (`"fi:li"`) its place id, model path, mathphys topic and atlas structure ([name, key]),
   per taxon its model; and the tables those point into: places [name, kind, lon, lat, what], models [name, group],
   topics [title, branch]. From the mathphys topics' titles and multi-word tags (`../mathphys/topics`), the game's
   models (`../multiverse/assets/index.json`), the atlas's structures (`../atlas/data/catalog.json`).
@@ -215,7 +215,7 @@ the recipes, the cell's anatomy, common names -- were each done in code (see Spe
 | ~~3~~ | **done** (2026-11-19): a place shows its section's others as dots (a click chooses its line); a line with 3+ places under it shows them all, fitted. **A section on the globe**: a header's places together (the satrapies under `Achaemenid Empire`, the battles of a war), numbered in the notes' order or by year | history and geography read as maps; the links exist line by line already | medium | links.json |
 | ~~4~~ | **done**: `[` `]` the tabs, Esc the sheet closed or the choice let go (folding by key left out: the ▾ is one click). **Keys for the panes**: `[` `]` the visual's tabs, `t` text / `v` visual folded, `Esc` the choice cleared | moving with the keyboard only | small | none |
 | ~~5~~ | **done**: chosen from a list, the line's siblings as chips (`beside it`); the mentions grouped by file. **Related lines** in the text pane: the line's siblings under its header as a compact list, and the same name in other files grouped by file | "what else is here" without scrolling the middle | small | notes.json, mentions |
-| ~~6~~ | **done**: links.py writes data/welle/back.json (210 KB, read only when first needed; a place keyed by the map's own name and cat -- `Monte Etna|point`, `Paraná|river` not the state; each thing's count beside its first 12 lines); `welle.js` (the same file in map/js, atlas/js, multiverse) gives the lines, the map's panel, the atlas's panel and the asset viewer's bar list them, each a link to its line. **Back from the other apps**: the map, the atlas and the game link a thing to welle's lines (`welle/#/notes/...?l=`) through a small reverse index written by links.py | the apps become one thread (PROPOSALS.md "Shared") | medium | links.json reversed |
+| ~~6~~ | **done**: links.py writes generated/welle/back.json (210 KB, read only when first needed; a place keyed by the map's own name and cat -- `Monte Etna|point`, `Paraná|river` not the state; each thing's count beside its first 12 lines); `welle.js` (the same file in map/js, atlas/js, multiverse) gives the lines, the map's panel, the atlas's panel and the asset viewer's bar list them, each a link to its line. **Back from the other apps**: the map, the atlas and the game link a thing to welle's lines (`welle/#/notes/...?l=`) through a small reverse index written by links.py | the apps become one thread (PROPOSALS.md "Shared") | medium | links.json reversed |
 | ~~7~~ | **done** (2026-11-20: a name's first part, after the whole -- `Colosseum, Rome`, `Alhambra + Generalife, Granada`, `Masseter + Temporalis` (tools/welle/links.py `line_names`; `+` not for places: `USA + Canada + Mexico` is all three; not a slash's names: `Dubrovnik/Ragusa` cut to Ragusa is Sicily's): 86 links more, 0 changed -- 22 models (Colosseum, Pantheon, St Peter's, Cologne, Blue Mosque…), 58 places, 6 atlas parts. Recipes looked at and left: 27 lines name 2+ of the game's foods, nearly all onion, garlic, tomato -- no picture of a dish. 2026-11-20: a whole the atlas has only in parts -- `deltoid`, `trapezius`, `pectoralis major`, `retina`, `jejunum` -- by its name at one of its parts, the left's (tools/welle/links.py `body_names`, `PART_OF`; the whole's name exactly, not `medial`): 152 -> 165 lines to the atlas; 2026-11-19: the game's food, tools and pots, and the trades' workshops matched -- 453 -> 496 lines with a model; a fruit before its tree where food is the subject; no plant in the body's files; the apple's framing fixed; mathphys topics may name the notes' words in `terms:` -- 8 lines so far; the economy's files about states, energy, industry, war, transport matched to the map -- 320 lines more (the countries'
 exports, dams, refineries, bases; a city before its namesake in war and industry; not the stories: `Phoenix`, `Medea`,
 `Naga` are towns too); a line in a file without headers has its paragraph's places beside it on the globe; a line LISTING places after its

@@ -34,7 +34,7 @@ from datetime import date
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
 WELLE = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "data", "notes")   # (the notes: data/notes/)
-OUT = os.path.join(ROOT, "data", "welle")
+OUT = os.path.join(ROOT, "generated", "welle")
 FOLDERS = ["history", "science", "biology", "nature", "geography", "economy", "culture", "stories", "it", "life", "abstract",
            "topten", "todo", "review/biology"]
 NAMES = {"review/biology": "biology (redo)"}

@@ -1,9 +1,9 @@
 // MEANING: what words are and what they ask for -- the category graph (data/world/categories.txt) and the CONCEPTS'
-// annotations (data/world/meaning.tsv, compiled from data/world/meaning/ by tools/deutsch/compile.py). A word means its concept (e.concept,
+// annotations (generated/world/meaning.tsv, compiled from data/world/meaning/ by tools/deutsch/compile.py). A word means its concept (e.concept,
 // its Slovak ID): every word of a concept, in any language, has the concept's annotation. A word FITS a category when
 // one of its concept's categories is that one or lies under it (fruit -> food -> consumable: a banana fits `food`).
 //
-//   const m = await loadMeaning("data/world/categories.txt", "data/world/meaning.tsv", dict)
+//   const m = await loadMeaning("data/world/categories.txt", "generated/world/meaning.tsv", dict)
 //   m.fits(entry, "food")       does this noun fit
 //   m.nouns("food")             every noun that does (cached)
 //   m.frames(verb)              [{ subj: "animal" | "es", slots: [{ role: "patient"|"theme"|...|"that"|"inf"|"adj", cat }] }]

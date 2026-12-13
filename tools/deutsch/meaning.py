@@ -213,7 +213,7 @@ def compile_all():
                 if pos == "V": out.append("\t".join([pos, cid, "", spec[0], ";".join(f"{r}|{c or ''}" for r, c in spec[1])]))
                 elif pos == "AV": out.append("\t".join([pos, cid, spec[0], ",".join(spec[1]), ""]))
                 else: out.append("\t".join([pos, cid, ",".join(spec[0]), ",".join(spec[1]), ""]))
-    open(os.path.join(check.WORLD, "meaning.tsv"), "w", encoding="utf-8").write("\n".join(out) + "\n")
+    open(check.made(os.path.join(check.WORLD_GEN, "meaning.tsv")), "w", encoding="utf-8").write("\n".join(out) + "\n")
     print(f"meaning.tsv: {len(out) - 1} annotations")
 
 

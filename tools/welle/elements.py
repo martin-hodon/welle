@@ -10,7 +10,7 @@ natural abundance (P2374) only, by its mass number (Z + neutrons, P1148); the ma
 """
 import json, os, sys, time, urllib.parse, urllib.request
 
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "data", "welle", "elements.json")
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "generated", "welle", "elements.json")
 QLEVER = "https://qlever.dev/api/wikidata"
 UA = {"User-Agent": "notes-viewer-builder/0.1", "Accept": "application/sparql-results+json"}
 PRE = """PREFIX wd: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/>

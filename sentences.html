@@ -54,7 +54,7 @@ import { createVoice, loadProsody } from "./js/deutsch/engine/speak.js";
 import { LANGS } from "./js/deutsch/engine/langs.js";
 import { sayerFor } from "./js/deutsch/engine/say.js";
 const $ = (id) => document.getElementById(id), voice = createVoice();
-const dict = await loadDictionary("data/dictionaries/de/dict.tsv", "data/dictionaries/de/order.tsv");
+const dict = await loadDictionary("generated/dictionaries/de/dict.tsv", "generated/dictionaries/de/order.tsv");
 const gens = {};
 // ?seed=N: the same sentences every time (a small seeded random source, mulberry32)
 const seed = Number(new URLSearchParams(location.search).get("seed"));

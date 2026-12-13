@@ -72,6 +72,106 @@ def absolute(arcs):
     return out
 
 
+WATER_KINDS = {"ocean", "sea", "gulf", "bay", "strait", "sound", "channel", "fjord", "lagoon", "estuary", "inlet"}
+MOUTH_SEA_KM = 5      # (a sea mouth: the most particular named water -- the smallest -- within this of it: the Gulf of Finland, not the Baltic)
+LAKE_KM = 0.6         # (an end this near a lake's shore ends in it, or goes on through it: tools/map/borders.py put it on the shore)
+
+
+def polygons(world, warcs, name):
+    """an object's polygons (shapely), in degrees -> [(its properties, its polygon)]"""
+    import shapely, numpy as np
+    def ring(r):
+        pts = []
+        for k, a in enumerate(r):
+            q = warcs[a] if a >= 0 else warcs[~a][::-1]
+            pts += q[(1 if k else 0):]
+        return np.array(pts, float) * GRID + (-180, -90)
+    out = []
+    for g in world["objects"][name]["geometries"]:
+        polys = [g["arcs"]] if g["type"] == "Polygon" else g["arcs"] if g["type"] == "MultiPolygon" else []
+        ps = []
+        for poly in polys:
+            rs = [ring(r) for r in poly]
+            if len(rs[0]) >= 4:
+                ps.append(shapely.make_valid(shapely.Polygon(rs[0], [r for r in rs[1:] if len(r) >= 4])))
+        if ps:
+            out.append((g.get("properties") or {}, shapely.union_all(ps)))
+    return out
+
+
+def mouths_and_lakes(by, arcs, ends_of, starts_of, sea, into, on, to_coast, world, warcs, wd_mouth):
+    """each river's MOUTH -- its final end, and what it flows into: the sea (the named water there), the river it joins,
+    a lake -- and the LAKES it flows through (a lake or reservoir on its way: its children, selected with it)
+    -> {river: {mouth_lon, mouth_lat, mouth, mouth_kind, mouth_id, lakes}}"""
+    import shapely, numpy as np
+    waters = [(p, g) for p, g in polygons(world, warcs, "areas") if p.get("kind") in WATER_KINDS and p.get("mask", "water") == "water"]
+    wtree = shapely.STRtree([g for _, g in waters])
+    lakes = polygons(world, warcs, "lakes")
+    ltree = shapely.STRtree([g for _, g in lakes])
+    lake_id = lambda p: p.get("wikidata") or p.get("name") or ""
+    deg = lambda q: (q[0] * GRID - 180, q[1] * GRID - 90)
+    kmdeg = lambda km, lat: km / 111.2 / max(np.cos(np.radians(lat)), 0.2)
+    def lakes_near(q, km=LAKE_KM):
+        x, y = deg(q); P = shapely.Point(x, y)
+        return [int(i) for i in ltree.query(P, predicate="dwithin", distance=kmdeg(km, y))]
+    out = {}
+    for rid, fs in by.items():
+        ends, starts = ends_of[rid], starts_of[rid]
+        m = {}
+        if rid in sea:
+            q = min(ends, key=to_coast)
+            x, y = deg(q); P = shapely.Point(x, y)
+            w = wd_mouth.get(by[rid][0]["properties"].get("wikidata") or "")
+            w = [w, None] if isinstance(w, str) else w        # (the cache also holds bare items: tools/map/rivermouths)
+            by_q = {p.get("wikidata"): p for p, _ in waters}
+            near = [int(i) for i in wtree.query(P, predicate="dwithin", distance=kmdeg(MOUTH_SEA_KM, y))]
+            if not near:                                  # (its line stops short of the coast -- the Nile at Cairo: the nearest
+                far = [int(i) for i in wtree.query(P, predicate="dwithin", distance=kmdeg(SEA_KM + 40, y))]   #  named water, and of
+                if far:                                   #  those as near, within MOUTH_SEA_KM more, the smallest)
+                    d0 = min(waters[i][1].distance(P) for i in far)
+                    near = [i for i in far if waters[i][1].distance(P) <= d0 + kmdeg(MOUTH_SEA_KM, y)]
+            if w and w[0] in by_q:                        # (Wikidata's, where the map has that water: the Nile's Mediterranean)
+                p = by_q[w[0]]
+                m = {"mouth": p.get("name"), "mouth_kind": p.get("kind"), "mouth_id": w[0]}
+            elif near:
+                p = min((waters[i] for i in near), key=lambda w: w[1].area)[0]
+                m = {"mouth": p.get("name"), "mouth_kind": p.get("kind"), "mouth_id": p.get("wikidata")}
+            elif w and w[0]:
+                m = {"mouth_kind": "sea", "mouth_id": w[0]}
+            else:
+                m = {"mouth_kind": "sea"}
+        elif rid in into:
+            r = into[rid]
+            q = next((q for q in ends if r in on[q]), ends[0])
+            p = by[r][0]["properties"]
+            m = {"mouth": p.get("name"), "mouth_kind": "river", "mouth_id": r}
+        else:
+            hit = [(q, lakes_near(q)) for q in ends]
+            hit = [(q, ls) for q, ls in hit if ls]
+            if hit:
+                q, ls = hit[0]
+                p = max((lakes[i] for i in ls), key=lambda l: l[1].area)[0]
+                m = {"mouth": p.get("name"), "mouth_kind": p.get("type") or "lake", "mouth_id": lake_id(p)}
+            else:
+                q = ends[0]
+                m = {"mouth_kind": "inland"}
+        x, y = deg(q)
+        m["mouth_lon"], m["mouth_lat"] = round(x, 4), round(y, 4)
+        through = set()                                   # (lakes on its way: an end of one of its pieces and the start of
+        e_l = {i for e in ends for i in lakes_near(e)}    #  another at the shore -- cut there, rivernet.py -- or its line
+        s_l = {i for s0 in starts for i in lakes_near(s0)}    #  across the lake, both its ends outside)
+        through |= e_l & s_l
+        line = shapely.MultiLineString([np.array(arcs[a], float) * GRID + (-180, -90) for f in fs for a in f["arcs"] if len(arcs[a]) > 1])
+        for i in ltree.query(line, predicate="intersects").tolist():
+            inside = line.intersection(lakes[i][1])
+            if inside.length * 111.2 > 0.5 and inside.length < 0.9 * line.length:
+                through.add(int(i))
+        mouth_lake = m.get("mouth_id") if m["mouth_kind"] in ("lake", "reservoir") else None
+        m["lakes"] = sorted({lake_id(lakes[i][0]) for i in through if lake_id(lakes[i][0])} - {mouth_lake})
+        out[rid] = m
+    return out
+
+
 def lengths(qids):
     """Wikidata's length of each river, km (cached; the longest where it has several)"""
     got = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
@@ -91,6 +191,25 @@ SELECT ?item ?amount ?unit ?rank WHERE {{ VALUES ?item {{ {vals} }} ?item p:P204
             got[q] = best[q][1] if q in best else None
         print(f"  lengths: {min(i + 300, len(todo))} of {len(todo)}", flush=True)
         json.dump(got, open(CACHE, "w"))
+    return got
+
+
+MOUTH_CACHE = os.path.join(ROOT, "local/map/raw/wd_river_mouth.json")
+def mouths_wd(qids):
+    """Wikidata's mouth of each river (P403: what it flows into) -> {qid: its item or None} (cached)"""
+    got = json.load(open(MOUTH_CACHE)) if os.path.exists(MOUTH_CACHE) else {}
+    todo = sorted(q for q in qids if q not in got)
+    for i in range(0, len(todo), 300):
+        vals = " ".join(f"wd:{q}" for q in todo[i:i + 300])
+        rows = sparql(f"""SELECT ?item ?m WHERE {{ VALUES ?item {{ {vals} }} ?item wdt:P403 ?m . }}""")
+        for q in todo[i:i + 300]:
+            got[q] = None
+        for r in rows:
+            q = r["item"]["value"].rsplit("/", 1)[1]
+            if got.get(q) is None:
+                got[q] = r["m"]["value"].rsplit("/", 1)[1]
+        print(f"  mouths (Wikidata): {min(i + 300, len(todo))} of {len(todo)}", flush=True)
+        json.dump(got, open(MOUTH_CACHE, "w"))
     return got
 
 
@@ -138,6 +257,40 @@ def join(by, keep, gone):
     print(f"  one river: {k.get('name')} {keep} <- {gone}")
 
 
+def own_names(by, arcs):
+    """A RIVER NAMED AFTER ANOTHER (2026-12-10): a river without an item of its own whose English name was lent it by
+    the ways of its local name elsewhere (tools/map/wdnames.py rename votes over the whole world: the Belgian Vesdre's
+    ways in Eupen are "Weser" -- and the Weser became "Vesdre"; Iceland's Þjórsá "Drau") -- where an item of its local
+    name (Wikidata's, cached: local/map/raw/wd_items_Q4022.json) lies on it, within 100 km, and every item of the lent
+    name is 150 km or more away, it takes its local name and that item"""
+    import shapely, numpy as np
+    path = os.path.join(ROOT, "local/map/raw/wd_items_Q4022.json")
+    if not os.path.exists(path):
+        return
+    items = json.load(open(path))
+    fixed = []
+    for rid, fs in by.items():
+        p = fs[0]["properties"]
+        name, loc = p.get("name"), p.get("name_local") or (p.get("names_local") or [None])[0]
+        if p.get("wikidata") or not name or not loc or name == loc:
+            continue
+        line = shapely.MultiLineString([np.array(arcs[a if a >= 0 else ~a], float) * GRID + (-180, -90) for f in fs for a in f["arcs"]
+                                        if len(arcs[a if a >= 0 else ~a]) > 1])
+        km = lambda it: line.distance(shapely.Point(it[1], it[2])) * 111.2
+        near = [it for it in items.get(loc, []) if it[1] is not None and km(it) <= 100]   # (100 km: an item's point is often its mouth, which a coast cut may have left that far below)
+        lent = [it for it in items.get(name, []) if it[1] is not None]
+        if not near or (lent and min(map(km, lent)) < 150):
+            continue
+        for f in fs:
+            q = f["properties"]
+            q["name"], q["wikidata"] = loc, near[0][0]
+            q.pop("name_local", None)
+            if q.get("names_local"):
+                q["names_local"] = [n for n in q["names_local"] if n != loc]
+        fixed.append(f"{name} -> {loc}")
+    print(f"  {len(fixed)} rivers named after another river take their own name: {', '.join(fixed)}")
+
+
 def main():
     topo, world = json.load(open(RIVERS)), json.load(open(WORLD))
     arcs, feats = absolute(topo["arcs"]), topo["objects"]["rivers"]["geometries"]
@@ -154,6 +307,7 @@ def main():
     by = collections.defaultdict(list)
     for f in feats:
         by[f["properties"]["river"]].append(f)
+    own_names(by, arcs)
     merge_same(by, arcs)
     on = collections.defaultdict(set)                                   # (a grid point -> the rivers whose lines pass it)
     ends_of = {}
@@ -234,9 +388,18 @@ def main():
             break
     carried = sum(show[r] > km[r] for r in by)
     print(f"  carried on: {carried:,} rivers drawn by the length of a river flowing into them")
+    ml = mouths_and_lakes(by, arcs, ends_of, starts_of, sea, into, on, to_coast, world, warcs,
+                          mouths_wd({fs[0]["properties"]["wikidata"] for fs in by.values() if fs[0]["properties"].get("wikidata")}))
+    kinds = collections.Counter(m["mouth_kind"] for m in ml.values())
+    print(f"  mouths: {dict(kinds)}; {sum(bool(m['lakes']) for m in ml.values()):,} rivers through {sum(len(m['lakes']) for m in ml.values()):,} lakes")
     for rid, fs in by.items():
         for f in fs:
+            for k in ("mouth", "mouth_kind", "mouth_id", "mouth_lon", "mouth_lat", "lakes"):
+                f["properties"].pop(k, None)
+            f["properties"].update({k: v for k, v in ml[rid].items() if v not in (None, [], "")})
             f["properties"]["lvl"] = lvl[rid]
+            f["properties"]["river_km"] = round(km[rid])     # (2026-12-10: its length -- Wikidata's, else its lines'; the
+                                                          #  sources' own river_km summed a basin: the Diamantina's 13,000 km)
             if show[rid] > km[rid]:
                 f["properties"]["show_km"] = round(show[rid])
             else:
