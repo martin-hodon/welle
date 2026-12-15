@@ -35,6 +35,8 @@ making `_` a space gives the word back. `[ipa]`: British RP, with the stress mar
 | `AN` | `word […]`, then `, COMPARATIVE/SUPERLATIVE` when irregular or written with more/most only where -er/-est would be wrong for a one-syllable word | `AN good [ɡʊd], better/best` |
 | `PRE` `AV` `P` `CON` `ART` `NUM` `PAR` `INT` `PHR` | `word […]` | `PHR at home [ət ˈhəʊm]` |
 
+A phrase (`PHR`) does not stand among the words: it is in `data/phrases/en.txt`, under its topic's `# folder/file` heading (as German).
+
 The trainer drills a concept in any pair of languages (Slovak included); its words in a language are all the lines
 with its ID. The concept index and the world: `../DESIGN.md`.
 

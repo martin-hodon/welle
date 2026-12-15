@@ -154,14 +154,12 @@
 1 N el vecino [beˈθino], vecinos = sused
 1 N la vecina [beˈθina], vecinas = susedka
 2 N la boda [ˈboða], bodas = sobáš
-2 PHR pedir la mano [peˈðiɾ la ˈmano] = požiadať o ruku
 2 N el matrimonio [matɾiˈmonjo], matrimonios = manželstvo
 2 N el esposo [esˈposo], esposos = manžel
 2 N la esposa [esˈposa], esposas = manželka
 2 N el matrimonio [matɾiˈmonjo], matrimonios = manželský pár
 2 N el divorcio [diˈβoɾθjo], divorcios = rozvod
 2 AN divorciado [diβoɾˈθjaðo], divorciada = rozvedený
-2 PHR divorciarse [diβoɾˈθjaɾse] = rozviesť sa
 2 V comprometerse [kompɾomeˈteɾse] (con) = zasnúbiť sa
 2 N el compromiso [kompɾoˈmiso], compromisos = zásnuby
 2 N el prometido [pɾomeˈtiðo], prometidos = snúbenec
@@ -239,7 +237,6 @@
 2 N la invitación [imbitaˈθjon], invitaciones = pozvanie
 2 N el saludo [saˈluðo], saludos = pozdrav
 2 N la bienvenida [bjembeˈniða], bienvenidas = privítanie
-2 PHR dar la bienvenida [daɾ la bjembeˈniða] = privítať
 2 N la despedida [despeˈðiða], despedidas = rozlúčka
 2 V acompañar [akompaˈɲaɾ] = sprevádzať
 2 N el compañero [kompaˈɲeɾo], compañeros = spoločník

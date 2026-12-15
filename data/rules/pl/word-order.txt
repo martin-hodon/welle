@@ -1,0 +1,26 @@
+# THE WORD ORDER (the realizer's: js/deutsch/pl/realize.js). The cases tell who does what, so the order is free: the
+# new, the important comes last. A table a group, as the Rules view shows it; the order of adjectives: adjectives.txt.
+
+order.sentence:
+columns = podmiot | orzeczenie | dopełnienie | reszta
+statement = Mama | czyta | książkę | w parku
+no subject = - | Czytam | książkę | wieczorem
+new last = Książkę | czyta | - | mama
+
+order.question:
+czy = Czy mówisz po polsku? · Czy on przyjdzie?
+question word = Gdzie mieszkasz? · Co czytasz?
+
+# nie right before the verb; a negative pronoun needs nie too; the object of a negated verb is in the genitive
+order.negation:
+nie = Nie wiem. · Nie mam czasu.
+ni- ... nie = Nikogo nie widzę. · Nigdy nie spóźnia się.
+nie + dop. = Nie mam samochodu. · Nie czytam gazet.
+
+# się and the short pronouns (mi, go, cię) not first, as early as they can: Nie wiem, czy go znasz.
+order.pronouns:
+się = Uczę się polskiego. · Jak się masz?
+short = Daj mi to. · Znam go dobrze.
+
+order.adverbs:
+before the verb = Dobrze mówi po polsku. · Często czytam.

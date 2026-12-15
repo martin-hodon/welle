@@ -28,7 +28,6 @@
 2 N санки [ˈsankʲɪ], мн, санки = sánky
 2 N судно [ˈsudnə], с, суда = loď
 2 N космический корабль [kɐˈsmʲitɕɪskʲɪj kɐˈrablʲ], м, космические корабли = vesmírna loď
-2 PHR на борту [nɐ bɐrˈtu] = na palube
 2 N парусник [ˈparusnʲɪk], м, парусники = plachetnica
 2 N парусная лодка [ˈparusnəjə ˈlotkə], ж, парусные лодки = plachetnica
 2 N подводная лодка [pɐdˈvodnəjə ˈlotkə], ж, подводные лодки = ponorka
@@ -58,7 +57,6 @@
 3 N легковая машина [lʲɪxkɐˈvajə mɐˈʂɨnə], ж, легковые машины = osobné auto
 3 N телега [tʲɪˈlʲeɡə], ж, телеги = kára
 3 N экипаж [ɪkʲɪˈpaʂ], м, экипажи = koč
-3 PHR на палубе [nɐ ˈpalubʲɪ] = na palube
 3 N субмарина [submɐˈrʲinə], ж, субмарины = ponorka
 3 N баржа [ˈbarʐə], ж, баржи = bárka
 3 N баржа [ˈbarʐə], ж, баржи = nákladný čln
@@ -396,7 +394,6 @@
 2 N кабина [kɐˈbʲinə], ж, кабины = kabína
 2 N каюта [kɐˈjutə], ж, каюты = kabína
 2 N заграница [zəɡrɐˈnʲitsə], ж, - = zahraničie
-2 PHR за границей [zə ɡrɐˈnʲitsɪj] = v zahraničí
 2 N парашют [pərɐˈʂut], м, парашюты = padák
 2 N спальный мешок [ˈspalʲnɨj mʲɪˈʂok], м, спальные мешки = spací vak
 2 N удостоверение [udəstəvʲɪˈrʲenʲɪjə], с, удостоверения = preukaz

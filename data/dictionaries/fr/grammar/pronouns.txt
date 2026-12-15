@@ -34,7 +34,6 @@
 2 P celui-ci [səlɥi ˈsi] = tento
 2 P celui-là [səlɥi ˈla] = tamten
 2 P tel [tɛl] = taký
-2 PHR un tel [œ̃ ˈtɛl] = taký
 
 # interrogative-and-relative
 1 P qui [ki] = kto
@@ -42,7 +41,6 @@
 1 P quoi [kwa] = čo
 1 P quel [kɛl] = ktorý
 2 P lequel [ləˈkɛl] = ktorý
-2 PHR quel genre de [kɛl ʒɑ̃ʁ ˈdə] = aký
 2 P laquelle [laˈkɛl] = ktorý
 
 # indefinite
@@ -53,7 +51,6 @@
 1 P certains [sɛʁˈtɛ̃] = niektorý
 1 P les deux [le dø] = obaja
 1 P plusieurs [plyˈzjœʁ] = niekoľkí
-1 PHR un peu [œ̃ pø] = trochu
 1 P aucun [oˈkœ̃] = žiadny
 2 P n'importe quel [nɛ̃ˈpɔʁt kɛl] = akýkoľvek
 2 P l'un d'entre nous [lœ̃ dɑ̃tʁ ˈnu] = jeden z nás

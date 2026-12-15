@@ -27,7 +27,6 @@
 1 AV this time [ðɪs ˈtaɪm] = tentoraz
 1 P that [ðæt] = tamten
 1 P such [sʌtʃ] = taký
-1 PHR such a [sʌtʃ ə] = taký
 1 P these [ðiːz] = tento
 1 P those [ðəʊz] = tamten
 
@@ -35,7 +34,6 @@
 1 P who [huː] = kto
 1 P what [wɒt] = čo
 1 P which [wɪtʃ] = ktorý
-1 PHR what kind of [wɒt ˈkaɪnd əv] = aký
 
 # indefinite
 1 P one [wʌn] = sa (neurčitý podmet)
@@ -47,10 +45,8 @@
 1 P some [sʌm] = niektorý
 1 P both [bəʊθ] = obaja
 1 P any [ˈenɪ] = akýkoľvek
-1 PHR a bit [ə ˈbɪt] = trochu
 1 P no [nəʊ] = žiadny
 1 P everyone [ˈevrɪwʌn] = každý človek
-1 PHR a little [ə ˈlɪtəl] = trochu
 2 P several [ˈsevərəl] = niekoľkí
 3 P one_of_us [ˈwʌn əv ˈʌs] = jeden z nás
 

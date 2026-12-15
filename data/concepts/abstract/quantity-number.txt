@@ -66,6 +66,7 @@ P mnohí
 PHR väčšina
 V znásobiť
 AV viac
+PHR viac-menej
 P niekoľko
 AN viacnásobný : adverb viacnásobne
 AV niekoľkokrát
@@ -90,6 +91,7 @@ AN dvojitý
 V zdvojnásobiť
 AV dosť
 AV iba
+PHR jedine
 AN celkový : adverb celkovo
 AV celkovo
 AN hojný : adverb hojne
@@ -186,6 +188,7 @@ N palec (jednotka dĺžky)
 N dávka
 N porcia
 N kus
+PHR kúsok po kúsku
 N stupnica
 N limit
 N maximum

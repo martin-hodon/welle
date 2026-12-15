@@ -33,7 +33,6 @@
 2 AN gigantesque [ʒiɡɑ̃ˈtɛsk] = obrovitý
 2 AN immense [iˈmɑ̃s] = nesmierny
 2 AN minuscule [minysˈkyl] = maličký
-2 PHR tout petit [tu pəˈti] = drobnučký
 2 AN à vie [a ˈvi] = doživotný
 2 AN étroit [eˈtʁwa], étroite = úzky
 2 N la profondeur [pʁɔfɔ̃ˈdœʁ], profondeurs = hĺbka
@@ -1022,7 +1021,6 @@
 # value-and-skill
 1 N l'ordre (m) [ɔʁdʁ], ordres = poriadok
 1 V ranger [ʁɑ̃ˈʒe] = zoradiť
-1 PHR ça va [sa va] = v poriadku
 1 AN négatif [neɡaˈtif], négative = negatívny
 1 AN en forme [ɑ̃ fɔʁm] = vo forme
 1 AN super [syˈpɛʁ] = super
@@ -1034,7 +1032,6 @@
 2 AN désordonné [dezɔʁdɔˈne], désordonnée = neporiadny
 2 AN en désordre [ɑ̃ deˈzɔʁdʁ] = neporiadny
 2 V ordonner [ɔʁdɔˈne] = zoradiť
-2 PHR en ordre [ɑ̃ nɔʁdʁ] = v poriadku
 2 AN délicat [deliˈka], délicate = záludný
 2 AN habile [aˈbil] = šikovný
 2 AN adroit [aˈdʁwa], adroite = šikovný

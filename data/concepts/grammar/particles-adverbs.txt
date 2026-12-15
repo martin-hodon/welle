@@ -12,6 +12,8 @@ PAR asi
 PAR teda
 PAR len
 PAR vlastne
+PHR vlastne
+PHR v podstate
 PAR azda
 PAR vôbec
 PAR prosím
@@ -30,18 +32,21 @@ PHR ešte nie
 PHR vôbec nie
 PHR nielen
 AV sotva
+PHR s odretými ušami
 
 # degree-and-focus
 AV aj
 AV takisto
 AV veľmi
 AV tak
+PHR ani len
 AV rovnako
 AV presne tak
 AV dokonca
 AV príliš
 AV pomerne
 AV takmer
+PHR takmer
 AV až
 AV minimálne
 AV aspoň
@@ -65,6 +70,7 @@ PHR trochu moc -- trochu priveľa: 未免
 AV teraz
 AV vtedy
 AV neskôr
+PHR skôr či neskôr
 AV väčšinou
 AV stále
 AV dávno
@@ -96,6 +102,7 @@ AV zadarmo
 AV márne
 AV každopádne
 AV nevyhnutne
+PHR bez výhrad
 AV osobitne
 AV natoľko
 AV vôbec nie
@@ -119,6 +126,9 @@ AV dnu (k hovoriacemu)
 AV nahor (k hovoriacemu)
 AV dolu (k hovoriacemu)
 AV tam (smer)
+PHR sem a tam
+PHR hore-dolu
+PHR krížom-krážom
 AV dnu (od hovoriaceho)
 AV von
 AV nahor (od hovoriaceho)

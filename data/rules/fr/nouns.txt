@@ -1,0 +1,20 @@
+# THE NOUNS: their gender and their plural (the dictionary gives each noun's own). A table a group, as the Rules view
+# shows it (js/deutsch/engine/grammarfile.js).
+
+# every noun is masculine or feminine; learn it with its article. Some endings tell it
+noun.gender:
+columns = masculin | féminin
+endings = -age, -ment, -eau, -isme, -oir: le fromage · le moment · le bateau | -tion, -sion, -té, -ure, -ette, -ence: la nation · la liberté · la voiture
+own = le musée · le lycée · le silence | la plage · la page · l'image · l'eau
+# a person: often -e for a woman
+person = l'ami · le voisin · l'étudiant | l'amie · la voisine · l'étudiante
+
+# the plural: -s, not said; the article tells the number (le livre, les livres)
+noun.plural:
+columns = singulier | pluriel
++ -s = le livre · la maison | les livres · les maisons
+-s, -x, -z = le bras · la voix · le nez | les bras · les voix · les nez
+-eau, -eu > -x = le bateau · le jeu | les bateaux · les jeux
+-al > -aux = le journal · le cheval | les journaux · les chevaux
+-ail > -aux = le travail | les travaux
+own = l'œil · monsieur · madame | les yeux · messieurs · mesdames

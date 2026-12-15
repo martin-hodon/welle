@@ -92,6 +92,7 @@ N pľuzgier
 
 # symptoms-and-feelings
 AN zdravý : adverb zdravo
+PHR živý a zdravý
 N zdravie
 AN nezdravý : adverb nezdravo
 V uzdraviť sa
@@ -125,6 +126,7 @@ AN so závratom
 AN nevoľný : adverb nevoľno
 N nevoľnosť
 V zvracať
+V chrliť
 N mdloba
 AN v mdlobách
 PHR omdlieť

@@ -2,7 +2,6 @@
 1 N bóg [buk], m, bogowie = boh
 1 AN święty [ˈɕfʲɛntɨ] = svätý
 1 N świątynia [ɕfʲɔnˈtɨɲa], ż, świątynie = svätyňa
-1 PHR Pismo Święte [ˈpʲismɔ ˈɕfʲɛntɛ] = Sväté písmo
 1 N dusza [ˈduʂa], ż, dusze = duša
 1 N duch [dux], m, duchy = duch
 1 N piekło [ˈpʲɛkwɔ], n, piekła = peklo

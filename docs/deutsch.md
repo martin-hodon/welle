@@ -198,9 +198,28 @@ Italian passato prossimo against the imperfetto, Polish adverb placement, Chines
 The line formats are in each `<lang>/README.md`; the shared parser is `tools/deutsch/words.py` (German: `tools/deutsch/check.py`).
 
 - **German** (`de/`): the original dictionary with articles, plurals, the three verb forms and their IPA, cases of
-  prepositions, combinations; `data/rules/de/morphology.txt` the full tables (articles, der- and ein-words, pronouns,
-  contractions, endings, umlaut, irregular verbs); the planner's own realizer path. Morphology drills: cases, verb
+  prepositions, combinations; the grammar a file a part of speech in `data/rules/de/` -- `morphology.txt` (the
+  notation, endings' sounds, umlaut, letters), `articles.txt`, `pronouns.txt`, `adjectives.txt`, `nouns.txt`,
+  `verbs.txt` (rules, own forms, the tenses of more than one verb), `prepositions.txt` (cases, contractions,
+  da-words, her-/hin-), `conjunctions.txt`, `grammar.txt` (word order), the lists `irregular-verbs.txt` and
+  `irregular-adjectives.txt` -- all shown on the grammar page's Rules; the planner's own realizer path. Morphology drills: cases, verb
   forms, adjective endings, the plural; der · die · das.
+- **Every other language**: its grammar a file a part of speech in `data/rules/<lang>/` too -- `verbs.txt`,
+  `nouns.txt`, `adjectives.txt` (the agreement and comparison under the adjectives' order), `articles.txt` (not pl, ru,
+  zh), `pronouns.txt`, `prepositions.txt`, `word-order.txt`, the lists `conjunctions.txt` (every conjunction of the
+  dictionary, an example each) and `irregular-adjectives.txt` -- tables of a group each (`js/deutsch/engine/grammarfile.js`),
+  shown on the grammar page's Rules as the file writes them. A row marked `@spec` (`-ar @hablar.pres = -o ~ hablo | ...`)
+  is the engine's: `node tools/deutsch/grammarcheck.mjs` makes every such cell with the language's morphology and the
+  realizer's `neutral.txt` and says each one that differs (2,591 cells; and the conjunctions' list against the
+  dictionary). The engines' own data stays where it was: `irregular.txt`, `neutral.txt`, `classifiers.txt`.
+  Spanish also has `irregular-verbs.txt`: each irregular verb's six telling forms (presente yo, él; pretérito yo; futuro
+  yo; participio; gerundio) by what makes it irregular, written from the engine by `node tools/deutsch/es_irregular.mjs`
+  and checked by grammarcheck.mjs. The conjunctions' lines: `word = clauses, comma: example | members, no comma: example`
+  -- what each use joins, the comma at the joint (`comma`, `no comma`, `comma optional`, `comma if first`).
+- **Phrases** (`PHR`: ab und zu, Schritt für Schritt): every language's in one file of their own, `data/phrases/<lang>.txt`,
+  not among the dictionary's words -- under `# folder/file` headings, the topic the dictionary filters them by; their
+  concepts stay in `data/concepts/`. check.py and words.py refuse a phrase in a topic file and a word in the phrases'
+  file (Chinese chengyu keep `humans/chengyu.txt`: they say no concept).
 - **English** (`en/`): forms `past/participle` for irregular verbs, `comparative/superlative`; letter rules for -s -ed
   -ing and `word` lines for the forms no rule makes (be / have / do, the pronouns, irregular plurals).
 - **Spanish, French, Italian** (`es/ fr/ it/`): a noun with its article and plural, a verb with its model (`e>ie`,

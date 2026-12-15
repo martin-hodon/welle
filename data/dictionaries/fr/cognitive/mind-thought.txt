@@ -50,14 +50,12 @@
 1 N la raison [ʁɛˈzɔ̃], raisons = rozumnosť
 1 V s'intéresser [sɛ̃teʁeˈse] (à) = zaujímať sa
 2 N le concept [kɔ̃ˈsɛpt], concepts = pojem
-2 PHR être sur le point de [ɛtʁ syʁ lə pwɛ̃ də] = byť na pochode
 2 N la logique [lɔˈʒik], logiques = logika
 2 AN logique [lɔˈʒik] = logický
 2 V conclure [kɔ̃ˈklyʁ], irr, conclu (à) = usudzovať
 2 AN raison|nable [ʁɛzɔˈnabl] = rozumný
 2 N la perspective [pɛʁspɛkˈtiv], perspectives = perspektíva
 2 AN intéressé [ɛ̃teʁeˈse], intéressée (par) = zainteresovaný
-2 PHR remettre en question [ʁəmɛtʁ ɑ̃ kɛsˈtjɔ̃] = spochybniť
 2 N l'argument (m) [aʁɡyˈmɑ̃], arguments = argument
 2 N la thèse [tɛz], thèses = téza
 2 N l'objection (f) [ɔbʒɛkˈsjɔ̃], objections = námietka
@@ -73,7 +71,6 @@
 3 AN dé|raisonnable [deʁɛzɔˈnabl] = nerozumný
 3 N la prémisse [pʁeˈmis], prémisses = premisa
 3 N l'intéressé (m) [ɛ̃teʁeˈse], intéressés = záujemca
-3 PHR entrer en ligne de compte [ɑ̃tʁe ɑ̃ liɲ də ˈkɔ̃t] = prichádzať do úvahy
 3 V conforter [kɔ̃fɔʁˈte] = utvrdiť
 3 AV déraisonnable|ment [deʁɛzɔnabləˈmɑ̃] = nerozumne
 3 N la déduction [dedykˈsjɔ̃], déductions = dedukcia
@@ -133,8 +130,6 @@
 1 N l'avis (m) [aˈvi], avis = názor
 1 V penser [pɑ̃ˈse] = myslieť si
 1 V croire [kʁwaʁ], irr, cru = myslieť si
-1 PHR à mon avis [a mɔ̃n aˈvi] = podľa môjho názoru
-1 PHR selon moi [səlɔ̃ mwa] = podľa môjho názoru
 1 N l'attention (f) [atɑ̃ˈsjɔ̃], - = pozornosť
 1 AN attentif [atɑ̃ˈtif], attentive = pozorný
 1 V se concentrer [sə kɔ̃sɑ̃ˈtʁe] = sústrediť sa
@@ -290,7 +285,6 @@
 2 V évaluer [evaˈlɥe] = posúdiť
 2 V condamner [kɔ̃daˈne] = odsúdiť
 2 N le jugement [ʒyʒˈmɑ̃], jugements = úsudok
-2 PHR être obsédé [ɛtʁ ɔbseˈde] (par) = byť posadnutý
 2 AV rationnelle|ment [ʁasjɔnɛlˈmɑ̃] = racionálne
 3 AN sub|conscient [sybkɔ̃ˈsjɑ̃], subconsciente = podvedomý
 3 AV indubitable|ment [ɛ̃dybitabləˈmɑ̃] = nepochybne
@@ -320,7 +314,6 @@
 
 # reasoning-and-forecasting
 1 AN fermé [fɛʁˈme], fermée = uzavretý
-1 PHR je ne sais pas [ʒə nə sɛ pa] = neviem
 2 V supposer [sypoˈze] = domnievať sa
 2 V conclure [kɔ̃ˈklyʁ], irr, conclu = zavrieť
 2 N la conclusion [kɔ̃klyˈzjɔ̃], conclusions = záver
@@ -344,7 +337,6 @@
 2 V pré|voir [pʁeˈvwaʁ], irr, prévu = predvídať
 2 AN attendu [atɑ̃ˈdy], attendue = predpokladaný
 2 AN prévu [pʁeˈvy], prévue = predpokladaný
-2 PHR aucune idée [okyn iˈde] = neviem
 2 V distraire [disˈtʁɛʁ], irr, distrait = rozptýliť
 2 V disperser [dispɛʁˈse] = rozptýliť
 2 N la distraction [distʁakˈsjɔ̃], distractions = rozptýlenie

@@ -172,8 +172,8 @@
 3 V ver|äußern [fɛɐˈɔʏsɐn], hat (A) = predať, scudziť
 3 V shoppen [ˈʃɔpən], hat = nakupovať, chodiť po nákupoch
 3 V offerieren [ɔfeˈʁiːʁən], hat (D A) = ponúknuť
-3 V ver|senden [fɛɐˈzɛndən], versendet/versandte/versandt [fɛɐˈzɛndət/fɛɐˈzantə/fɛɐˈzant], hat (A) = odoslať, rozosielať
-3 V ab_senden [ˈapzɛndən], sendet ab/sandte ab/abgesandt [ˈzɛndət ap/ˈzantə ap/ˈapɡəzant], hat (A) = odoslať
+3 V ver|senden [fɛɐˈzɛndən], hat (A) = odoslať, rozosielať
+3 V ab_senden [ˈapzɛndən], hat (A) = odoslať
 3 V ver|schachern [fɛɐˈʃaxɐn], hat (A) = predať
 3 V stiften [ˈʃtɪftən], hat (A) = sponzorovať
 3 N der Mäzen [mɛˈtseːn], Mäzene = sponzor

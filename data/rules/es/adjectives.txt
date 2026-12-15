@@ -1,9 +1,47 @@
 # THE ORDER OF ADJECTIVES IN SPANISH (engine/adjorder.js): where two or more adjectives of different kinds (world/
 # adjorder.txt) stand around one noun. A list of one kind keeps its order and its comma (the realizer's).
-#   NEAR kinds ...    the kinds by their distance from the noun, the nearest first -- before the noun the farthest comes
-#                     first, after it the nearest (one ranking, both sides: the mirror order of the Romance languages)
-#   AFTER kinds ...   the kinds that follow the noun (the rest precede it; a language with a word list of its own --
-#                     <lang>/rules/neutral.txt `list before` -- keeps that list before)
-#   BARE kinds ...    (Chinese) the kinds said without 的, right before the noun, after those with 的
-NEAR material origin colour shape age quality size opinion       -- un coche alemán rojo (the most defining nearest)
-AFTER material origin colour shape age quality size opinion       -- (gran, buen ... before: neutral.txt `list before`)
+#
+# THE ORDER as the words stand in the sentence, a kind a line -- `noun` the noun's place: the kinds above it come before
+# the noun (the top one the farthest from it), those below it after the noun (the first the nearest). Each line: the
+# kind, after `--` a word of it (krásny, veľký ... stôl in this language) for reading only.
+# (a word list of the language's own -- rules/neutral.txt `list before` -- puts those few before the noun, in the
+#  same order: the farthest first)
+#
+noun         -- mesa
+material     -- de madera
+origin       -- alemán
+colour       -- rojo
+shape        -- redondo
+age          -- viejo
+quality      -- cálido
+size         -- grande
+opinion      -- hermoso
+#   e.g. un coche alemán rojo (the most defining nearest)
+
+# ---- the forms (js/deutsch/es/morph.js adjForm; every `@` row is what it makes: tools/deutsch/grammarcheck.mjs) --------
+# an adjective agrees with its noun in gender and number; it usually stands after the noun (una casa blanca)
+adj.agreement:
+columns = m. sg. | f. sg. | m. pl. | f. pl.
+-o / -a @agree:rojo = rojo | roja | rojos | rojas
+-e @agree:verde = verde | verde | verdes | verdes
+consonant @agree:azul = azul | azul | azules | azules
+-z > -ces @agree:feliz = feliz | feliz | felices | felices
+# a nationality, and -or, -án, -ón: a feminine in -a
+nationality @agree:español = español | española | españoles | españolas
+-or @agree:trabajador = trabajador | trabajadora | trabajadores | trabajadoras
+
+# before a masculine singular noun a few lose their -o (un buen libro, el primer día); grande before any singular: gran
+adj.short:
+bueno = un buen amigo · una buena amiga
+malo = un mal día
+primero, tercero = el primer día · el tercer piso
+alguno, ninguno = algún libro · ningún problema
+grande = un gran hombre · una gran ciudad
+
+# más / menos ... que; the superlative: the article and más (el más alto de la clase); -ísimo: very (altísimo)
+adj.comparison:
+columns = comparativo | superlativo
+alto = más alto que | el más alto
+interesante = más interesante que | el más interesante
+igual = tan alto como | -
+muy = muy alto | altísimo

@@ -30,14 +30,12 @@
 1 P tale [ˈtaːle] = taký
 1 P quel [ˈkwel] = tamten
 2 AV stavolta [ˈstaːvolta] = tentoraz
-2 PHR un tale [un ˈtaːle] = taký
 
 # interrogative-and-relative
 1 P chi [ki] = kto
 1 P che [ke] = čo
 1 P quale [ˈkwaːle] = ktorý
 1 P cui [ˈkuːi] = ktorý
-2 PHR che tipo di [ke ˈtiːpo di] = aký
 
 # indefinite
 1 P si [si] = sa (neurčitý podmet)
@@ -45,7 +43,6 @@
 1 P nessuno [neˈsːuːno] = nikto
 1 P ognuno [oɲˈɲuːno] = každý človek
 1 P alcuni [alˈkuːni] = niektorý
-1 PHR un po' [un ˈpɔ] = trochu
 1 P nessuno [neˈsːuːno] = žiadny
 2 P uno [ˈuːno] = sa (neurčitý podmet)
 2 P ciascuno [tʃasˈkuːno] = každý človek
@@ -56,7 +53,6 @@
 2 P parecchi [paˈrekːi] = niekoľkí
 2 P diversi [diˈvɛrsi] = niekoľkí
 3 P ambedue [ambeˈduːe] = obaja
-3 PHR po' [pɔ] = trochu
 3 P uno come noi [ˈuːno ˈkoːme noi] = jeden z nás
 
 # language-specific closed words (no Slovak word: a description)

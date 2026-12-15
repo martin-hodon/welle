@@ -78,14 +78,10 @@
 2 N mentalność [mɛnˈtalnɔɕtɕ], ż, mentalności = zmýšľanie
 2 N sposób myślenia [ˈspɔsup mɨɕˈlɛɲa], m, sposoby myślenia = zmýšľanie
 3 V pojmować [pɔjˈmɔvatɕ], pojąć = pochopiť
-3 PHR być bliskim [bɨtɕ ˈbliskim] = byť na pochode
 3 AN rozumny [rɔˈzumnɨ] = rozumný
 3 AN nierozsądny [ɲɛrɔsˈsɔndnɨ] = nerozumný
 3 N przesłanka [pʂɛˈswanka], ż, przesłanki = premisa
 3 N zainteresowany [zaintɛrɛsɔˈvanɨ], m, zainteresowani = záujemca
-3 PHR poddawać w wątpliwość [pɔdˈdavatɕ v vɔntˈplivɔɕtɕ] = spochybniť
-3 PHR kwestionować [kfɛstjɔˈnɔvatɕ] = spochybniť
-3 PHR wchodzić w grę [ˈfxɔdʑitɕ v ɡrɛ] = prichádzať do úvahy
 3 V negować [nɛˈɡɔvatɕ], zanegować = poprieť
 3 V utwierdzać [uˈtfʲɛrdzatɕ], utwierdzić (w + Ms) = utvrdiť
 3 AV nierozsądnie [ɲɛrɔsˈsɔndɲɛ] = nerozumne
@@ -152,8 +148,6 @@
 1 N zdanie [ˈzdaɲɛ], n, zdania = názor
 1 V myśleć [ˈmɨɕlɛtɕ], pomyśleć (że) = myslieť si
 1 V uważać [uˈvaʐatɕ], - (że) = myslieť si
-1 PHR moim zdaniem [ˈmɔim ˈzdaɲɛm] = podľa môjho názoru
-1 PHR według mnie [ˈvɛdwuk mɲɛ] = podľa môjho názoru
 1 V roz|ważać [rɔzˈvaʐatɕ], rozważyć (B) = zvažovať
 1 V zastanawiać się [zastaˈnavʲatɕ ɕɛ], zastanowić się (nad + N) = zvažovať
 1 V roz|ważać [rɔzˈvaʐatɕ], rozważyć (B) = zvážiť
@@ -348,8 +342,6 @@
 3 N osąd [ˈɔsɔnt], m, osądy = úsudok
 3 V walidować [valiˈdɔvatɕ], zwalidować = validovať
 3 V obalać [ɔˈbalatɕ], obalić = vyvrátiť
-3 PHR mieć obsesję [mʲɛtɕ ɔpˈsɛsjɛ] = byť posadnutý
-3 PHR być opętanym [bɨtɕ ɔpɛnˈtanɨm] = byť posadnutý
 3 N opętanie [ɔpɛnˈtaɲɛ], n, opętania = posadnutosť
 3 AV podświadomie [pɔtɕfʲaˈdɔmʲɛ] = podvedome
 3 AV racjonalnie [ratsjɔˈnalɲɛ] = racionálne
@@ -362,7 +354,6 @@
 1 V zamykać [zaˈmɨkatɕ], zamknąć = zavrieť
 1 N warunek [vaˈrunɛk], m, warunki = predpoklad
 1 V radzić [ˈradʑitɕ], poradzić (C) = poradiť
-1 PHR nie wiem [ɲɛ vʲɛm] = neviem
 2 V przypuszczać [pʂɨˈpuʂtʂatɕ], przypuścić (że) = domnievať sa
 2 V sądzić [ˈsɔndʑitɕ], - (że) = domnievať sa
 2 V wnioskować [vɲɔsˈkɔvatɕ], wywnioskować (z + D) = zavrieť
@@ -391,7 +382,6 @@
 2 AN przewidywany [pʂɛvʲidɨˈvanɨ] = predpokladaný
 2 AN oczekiwany [ɔtʂɛkiˈvanɨ] = predpokladaný
 2 N przeczucie [pʂɛˈtʂutɕɛ], n, przeczucia = tušenie
-2 PHR pojęcia nie mam [pɔˈjɛɲtɕa ɲɛ mam] = neviem
 2 V podejrzewać [pɔdɛjˈʐɛvatɕ], - = tušiť
 2 V rozpraszać [rɔsˈpraʂatɕ], rozproszyć = rozptýliť
 2 N rozrywka [rɔzˈrɨfka], ż, rozrywki = rozptýlenie

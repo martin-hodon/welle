@@ -1,0 +1,155 @@
+# THE VERBS (js/deutsch/it/morph.js makes the forms; the irregular verbs' own: irregular.txt). A table a group, as the
+# Rules view shows it (js/deutsch/engine/grammarfile.js); every row with `@` is what the engine makes
+# (tools/deutsch/grammarcheck.mjs). The persons: io, tu, lui / lei / Lei, noi, voi, loro. Three classes: -are (parlare),
+# -ere (credere), -ire (dormire; many -ire verbs put -isc- before a stressed ending: finire, the dictionary's model isc).
+
+# ---- the simple tenses -------------------------------------------------------------------------------------------------
+# the stem (the infinitive without -are, -ere, -ire) and these endings; the subject is usually left out
+tense.present:
+columns = io | tu | lui | noi | voi | loro
+-are @parlare.pres = -o ~ parlo | -i ~ parli | -a ~ parla | -iamo ~ parliamo | -ate ~ parlate | -ano ~ parlano
+-ere @credere.pres = -o ~ credo | -i ~ credi | -e ~ crede | -iamo ~ crediamo | -ete ~ credete | -ono ~ credono
+-ire @dormire.pres = -o ~ dormo | -i ~ dormi | -e ~ dorme | -iamo ~ dormiamo | -ite ~ dormite | -ono ~ dormono
+-ire (-isc-) @finire.pres = -isco ~ finisco | -isci ~ finisci | -isce ~ finisce | -iamo ~ finiamo | -ite ~ finite | -iscono ~ finiscono
+
+# the spelling keeps the sound: -care, -gare add h before i and e; -ciare, -giare, -iare keep one i
+verb.spelling:
+columns = io | tu | lui | noi | voi | loro
+c > ch @cercare.pres = cerco | cerchi | cerca | cerchiamo | cercate | cercano
+g > gh @pagare.pres = pago | paghi | paga | paghiamo | pagate | pagano
+-ciare @cominciare.pres = comincio | cominci | comincia | cominciamo | cominciate | cominciano
+-iare @studiare.pres = studio | studi | studia | studiamo | studiate | studiano
+
+# the IMPERFETTO: what was going on, what used to be (da bambino giocavo molto)
+tense.imperfect:
+columns = io | tu | lui | noi | voi | loro
+-are @parlare.impf = -avo ~ parlavo | -avi ~ parlavi | -ava ~ parlava | -avamo ~ parlavamo | -avate ~ parlavate | -avano ~ parlavano
+-ere @credere.impf = -evo ~ credevo | -evi ~ credevi | -eva ~ credeva | -evamo ~ credevamo | -evate ~ credevate | -evano ~ credevano
+-ire @dormire.impf = -ivo ~ dormivo | -ivi ~ dormivi | -iva ~ dormiva | -ivamo ~ dormivamo | -ivate ~ dormivate | -ivano ~ dormivano
+essere @essere.impf = ero | eri | era | eravamo | eravate | erano
+
+# the infinitive without its -e (-are > -er-) and these endings; a few verbs a stem of their own
+tense.future:
+columns = io | tu | lui | noi | voi | loro
+-are @parlare.fut = -erò ~ parlerò | -erai ~ parlerai | -erà ~ parlerà | -eremo ~ parleremo | -erete ~ parlerete | -eranno ~ parleranno
+-ere @credere.fut = -erò ~ crederò | -erai ~ crederai | -erà ~ crederà | -eremo ~ crederemo | -erete ~ crederete | -eranno ~ crederanno
+c > ch @cercare.fut = cercherò | cercherai | cercherà | cercheremo | cercherete | cercheranno
+avr- @avere.fut = avrò | avrai | avrà | avremo | avrete | avranno
+sar- @essere.fut = sarò | sarai | sarà | saremo | sarete | saranno
+andr- @andare.fut = andrò | andrai | andrà | andremo | andrete | andranno
+far- @fare.fut = farò | farai | farà | faremo | farete | faranno
+verr- @venire.fut = verrò | verrai | verrà | verremo | verrete | verranno
+
+# the future's stem and these endings
+tense.conditional:
+columns = io | tu | lui | noi | voi | loro
+-are @parlare.cond = -ei ~ parlerei | -esti ~ parleresti | -ebbe ~ parlerebbe | -emmo ~ parleremmo | -este ~ parlereste | -ebbero ~ parlerebbero
+avr- @avere.cond = avrei | avresti | avrebbe | avremmo | avreste | avrebbero
+
+# the PASSATO REMOTO: a finished past of stories and books (in the south also of speech); strong verbs: io, lui, loro of
+# a stem of their own
+tense.preterite:
+columns = io | tu | lui | noi | voi | loro
+-are @parlare.pret = -ai ~ parlai | -asti ~ parlasti | -ò ~ parlò | -ammo ~ parlammo | -aste ~ parlaste | -arono ~ parlarono
+-ire @dormire.pret = -ii ~ dormii | -isti ~ dormisti | -ì ~ dormì | -immo ~ dormimmo | -iste ~ dormiste | -irono ~ dormirono
+avere @avere.pret = ebbi | avesti | ebbe | avemmo | aveste | ebbero
+essere @essere.pret = fui | fosti | fu | fummo | foste | furono
+fare @fare.pret = feci | facesti | fece | facemmo | faceste | fecero
+prendere @prendere.pret = presi | prendesti | prese | prendemmo | prendeste | presero
+
+# ---- the subjunctive and the imperative --------------------------------------------------------------------------------
+# the CONGIUNTIVO: after che of a wish, an opinion, a doubt, a feeling (penso che sia vero, voglio che tu venga), after
+# perché (so that), benché, prima che; io, tu, lui alike, so tu is often said
+tense.subjunctive:
+columns = che io | che tu | che lui | che noi | che voi | che loro
+-are @parlare.subj = -i ~ parli | -i ~ parli | -i ~ parli | -iamo ~ parliamo | -iate ~ parliate | -ino ~ parlino
+-ere @credere.subj = -a ~ creda | -a ~ creda | -a ~ creda | -iamo ~ crediamo | -iate ~ crediate | -ano ~ credano
+-ire @dormire.subj = -a ~ dorma | -a ~ dorma | -a ~ dorma | -iamo ~ dormiamo | -iate ~ dormiate | -ano ~ dormano
+-isc- @finire.subj = finisca | finisca | finisca | finiamo | finiate | finiscano
+avere @avere.subj = abbia | abbia | abbia | abbiamo | abbiate | abbiano
+essere @essere.subj = sia | sia | sia | siamo | siate | siano
+
+# the CONGIUNTIVO IMPERFETTO: after a past or a conditional (volevo che venisse), in an unreal if (se avessi tempo ...)
+tense.subj-imperfect:
+columns = io | tu | lui | noi | voi | loro
+-are @parlare.subjimpf = -assi ~ parlassi | -assi ~ parlassi | -asse ~ parlasse | -assimo ~ parlassimo | -aste ~ parlaste | -assero ~ parlassero
+-ere @credere.subjimpf = -essi ~ credessi | -essi ~ credessi | -esse ~ credesse | -essimo ~ credessimo | -este ~ credeste | -essero ~ credessero
+
+# the IMPERATIVO: tu of an -are verb -a (parla!), else the present's (credi!); noi, voi the present's; Lei the
+# congiuntivo's (parli!); a negative tu: non + infinitive (non parlare!)
+tense.imperative:
+columns = - | tu | Lei | noi | voi | Loro
+parlare @parlare.imp = - | parla | parli | parliamo | parlate | parlino
+credere @credere.imp = - | credi | creda | crediamo | credete | credano
+finire @finire.imp = - | finisci | finisca | finiamo | finite | finiscano
+essere @essere.imp = - | sii | sia | siamo | siate | siano
+avere @avere.imp = - | abbi | abbia | abbiamo | abbiate | abbiano
+andare @andare.imp = - | va' | vada | andiamo | andate | vadano
+fare @fare.imp = - | fa' | faccia | facciamo | fate | facciano
+dire @dire.imp = - | di' | dica | diciamo | dite | dicano
+
+# ---- the compound tenses -----------------------------------------------------------------------------------------------
+# avere or essere and the participle
+tense.compound:
+columns = io | tu | lui | noi | voi | loro
+# the PASSATO PROSSIMO: what happened, the past of speech (ieri ho parlato con lui)
+passato prossimo @avere.pres+parlare.pp = ho parlato | hai parlato | ha parlato | abbiamo parlato | avete parlato | hanno parlato
+trapassato prossimo @avere.impf+parlare.pp = avevo parlato | avevi parlato | aveva parlato | avevamo parlato | avevate parlato | avevano parlato
+futuro anteriore @avere.fut+parlare.pp = avrò parlato | avrai parlato | avrà parlato | avremo parlato | avrete parlato | avranno parlato
+condizionale passato @avere.cond+parlare.pp = avrei parlato | avresti parlato | avrebbe parlato | avremmo parlato | avreste parlato | avrebbero parlato
+congiuntivo passato @avere.subj+parlare.pp = abbia parlato | abbia parlato | abbia parlato | abbiamo parlato | abbiate parlato | abbiano parlato
+
+# ESSERE, not avere: most verbs of coming, going, staying, becoming (andare, venire, arrivare, partire, uscire, entrare,
+# restare, stare, diventare, nascere, morire), essere itself, and every reflexive verb; the participle agrees with the
+# subject
+verb.essere:
+columns = io | tu | lui | noi | voi | loro
+andare = sono andato/a | sei andato/a | è andato · è andata | siamo andati/e | siete andati/e | sono andati · sono andate
+alzarsi = mi sono alzato/a | ti sei alzato/a | si è alzato · si è alzata | ci siamo alzati/e | vi siete alzati/e | si sono alzati · si sono alzate
+
+verb.periphrasis:
+columns = io | tu | lui | noi | voi | loro
+# going on now
+stare + gerundio @stare.pres+parlare.ger = sto parlando | stai parlando | sta parlando | stiamo parlando | state parlando | stanno parlando
+# about to
+stare per + infinito @stare.pres+per+parlare.inf = sto per parlare | stai per parlare | sta per parlare | stiamo per parlare | state per parlare | stanno per parlare
+
+# the PASSIVE: essere (or venire) and the participle, which agrees; the si passive (si vendono case, qui si parla italiano)
+tense.passive:
+essere + participio = la casa è stata costruita · la lettera viene scritta
+si = qui si parla italiano · si vendono case
+
+# ---- the forms that do not change by person ----------------------------------------------------------------------------
+# the participle: -ato, -uto, -ito; the gerund: -ando, -endo
+verb.nonfinite:
+participio @parlare.pp = parlato
+participio @credere.pp = creduto
+participio @dormire.pp = dormito
+gerundio @parlare.ger = parlando
+gerundio @credere.ger = credendo
+
+verb.participles:
+essere @essere.pp = stato
+fare @fare.pp = fatto
+dire @dire.pp = detto
+prendere @prendere.pp = preso
+vedere @vedere.pp = visto
+scrivere @scrivere.pp = scritto
+aprire @aprire.pp = aperto
+mettere @mettere.pp = messo
+venire @venire.pp = venuto
+nascere @nascere.pp = nato
+morire @morire.pp = morto
+
+verb.own:
+columns = io | tu | lui | noi | voi | loro
+essere @essere.pres = sono | sei | è | siamo | siete | sono
+avere @avere.pres = ho | hai | ha | abbiamo | avete | hanno
+andare @andare.pres = vado | vai | va | andiamo | andate | vanno
+fare @fare.pres = faccio | fai | fa | facciamo | fate | fanno
+stare @stare.pres = sto | stai | sta | stiamo | state | stanno
+dire @dire.pres = dico | dici | dice | diciamo | dite | dicono
+venire @venire.pres = vengo | vieni | viene | veniamo | venite | vengono
+volere @volere.pres = voglio | vuoi | vuole | vogliamo | volete | vogliono
+potere @potere.pres = posso | puoi | può | possiamo | potete | possono
+dovere @dovere.pres = devo | devi | deve | dobbiamo | dovete | devono

@@ -1,0 +1,179 @@
+# THE VERBS (js/deutsch/es/morph.js makes the forms; the irregular verbs' own: irregular.txt). A table a group, as the
+# Rules view shows it (js/deutsch/engine/grammarfile.js); every row with `@` is what the engine makes
+# (tools/deutsch/grammarcheck.mjs). The persons: yo, tú, él / ella / usted, nosotros, vosotros, ellos / ellas / ustedes.
+# Three classes by the infinitive's ending: -ar (hablar), -er (comer), -ir (vivir); the stem is the infinitive without it.
+
+# ---- the simple tenses -------------------------------------------------------------------------------------------------
+# the stem and these endings
+tense.present:
+columns = yo | tú | él | nosotros | vosotros | ellos
+-ar @hablar.pres = -o ~ hablo | -as ~ hablas | -a ~ habla | -amos ~ hablamos | -áis ~ habláis | -an ~ hablan
+-er @comer.pres = -o ~ como | -es ~ comes | -e ~ come | -emos ~ comemos | -éis ~ coméis | -en ~ comen
+-ir @vivir.pres = -o ~ vivo | -es ~ vives | -e ~ vive | -imos ~ vivimos | -ís ~ vivís | -en ~ viven
+
+# a stressed stem vowel changes (yo, tú, él, ellos -- not nosotros, vosotros); the dictionary marks the verb (model)
+verb.stem-change:
+columns = yo | tú | él | nosotros | vosotros | ellos
+e > ie @pensar.pres = pienso | piensas | piensa | pensamos | pensáis | piensan
+o > ue @volver.pres = vuelvo | vuelves | vuelve | volvemos | volvéis | vuelven
+u > ue @jugar.pres = juego | juegas | juega | jugamos | jugáis | juegan
+# -ir verbs only
+e > i @pedir.pres = pido | pides | pide | pedimos | pedís | piden
+# -cer, -cir after a vowel: -zco in the yo form
+c > zc @conocer.pres = conozco | conoces | conoce | conocemos | conocéis | conocen
+# -go: a yo form of its own (the rest regular or stem-changing)
+tener @tener.pres = tengo | tienes | tiene | tenemos | tenéis | tienen
+hacer @hacer.pres = hago | haces | hace | hacemos | hacéis | hacen
+decir @decir.pres = digo | dices | dice | decimos | decís | dicen
+
+# the PRETÉRITO INDEFINIDO: an event, finished (ayer hablé con ella); -er and -ir share their endings
+tense.preterite:
+columns = yo | tú | él | nosotros | vosotros | ellos
+-ar @hablar.pret = -é ~ hablé | -aste ~ hablaste | -ó ~ habló | -amos ~ hablamos | -asteis ~ hablasteis | -aron ~ hablaron
+-er, -ir @comer.pret = -í ~ comí | -iste ~ comiste | -ió ~ comió | -imos ~ comimos | -isteis ~ comisteis | -ieron ~ comieron
+# a stem of its own and unstressed endings (tuv-, estuv-, pud-, pus-, quis-, hic-, vin-, sup-); after j: -eron
+strong @tener.pret = -e ~ tuve | -iste ~ tuviste | -o ~ tuvo | -imos ~ tuvimos | -isteis ~ tuvisteis | -ieron ~ tuvieron
+strong (j) @decir.pret = dije | dijiste | dijo | dijimos | dijisteis | dijeron
+# -ir stem-changers change in él and ellos too
+e > i, o > u @dormir.pret = dormí | dormiste | durmió | dormimos | dormisteis | durmieron
+# the spelling keeps the sound before é: c > qu, g > gu, z > c
+c > qu @buscar.pret = busqué | buscaste | buscó | buscamos | buscasteis | buscaron
+g > gu @pagar.pret = pagué | pagaste | pagó | pagamos | pagasteis | pagaron
+# a vowel before the ending: i > y
+i > y @leer.pret = leí | leíste | leyó | leímos | leísteis | leyeron
+ser, ir @ir.pret = fui | fuiste | fue | fuimos | fuisteis | fueron
+
+# the PRETÉRITO IMPERFECTO: what was going on, what used to be (cuando era niño, vivía en Madrid); only three irregular
+tense.imperfect:
+columns = yo | tú | él | nosotros | vosotros | ellos
+-ar @hablar.impf = -aba ~ hablaba | -abas ~ hablabas | -aba ~ hablaba | -ábamos ~ hablábamos | -abais ~ hablabais | -aban ~ hablaban
+-er, -ir @comer.impf = -ía ~ comía | -ías ~ comías | -ía ~ comía | -íamos ~ comíamos | -íais ~ comíais | -ían ~ comían
+ser @ser.impf = era | eras | era | éramos | erais | eran
+ir @ir.impf = iba | ibas | iba | íbamos | ibais | iban
+ver @ver.impf = veía | veías | veía | veíamos | veíais | veían
+
+# the whole infinitive and these endings, the same for all three classes; a few verbs a stem of their own
+tense.future:
+columns = yo | tú | él | nosotros | vosotros | ellos
+infinitive @hablar.fut = -é ~ hablaré | -ás ~ hablarás | -á ~ hablará | -emos ~ hablaremos | -éis ~ hablaréis | -án ~ hablarán
+tendr- @tener.fut = tendré | tendrás | tendrá | tendremos | tendréis | tendrán
+har- @hacer.fut = haré | harás | hará | haremos | haréis | harán
+dir- @decir.fut = diré | dirás | dirá | diremos | diréis | dirán
+podr- @poder.fut = podré | podrás | podrá | podremos | podréis | podrán
+saldr- @salir.fut = saldré | saldrás | saldrá | saldremos | saldréis | saldrán
+vendr- @venir.fut = vendré | vendrás | vendrá | vendremos | vendréis | vendrán
+
+# the future's stem and the imperfect's -ía endings (hablaría, tendría, haría)
+tense.conditional:
+columns = yo | tú | él | nosotros | vosotros | ellos
+infinitive @hablar.cond = -ía ~ hablaría | -ías ~ hablarías | -ía ~ hablaría | -íamos ~ hablaríamos | -íais ~ hablaríais | -ían ~ hablarían
+
+# ---- the subjunctive and the imperative --------------------------------------------------------------------------------
+# the PRESENT SUBJUNCTIVE: after a wish, a doubt, a feeling (quiero que vengas), after para que, antes de que, cuando of
+# the future. The yo form without -o and the other class's vowel: -ar takes e, -er / -ir take a
+tense.subjunctive:
+columns = yo | tú | él | nosotros | vosotros | ellos
+-ar @hablar.subj = -e ~ hable | -es ~ hables | -e ~ hable | -emos ~ hablemos | -éis ~ habléis | -en ~ hablen
+-er @comer.subj = -a ~ coma | -as ~ comas | -a ~ coma | -amos ~ comamos | -áis ~ comáis | -an ~ coman
+-ir @vivir.subj = -a ~ viva | -as ~ vivas | -a ~ viva | -amos ~ vivamos | -áis ~ viváis | -an ~ vivan
+tener (tengo) @tener.subj = tenga | tengas | tenga | tengamos | tengáis | tengan
+ser @ser.subj = sea | seas | sea | seamos | seáis | sean
+ir @ir.subj = vaya | vayas | vaya | vayamos | vayáis | vayan
+estar @estar.subj = esté | estés | esté | estemos | estéis | estén
+saber @saber.subj = sepa | sepas | sepa | sepamos | sepáis | sepan
+haber @haber.subj = haya | hayas | haya | hayamos | hayáis | hayan
+
+# the IMPERFECT SUBJUNCTIVE: the preterite's ellos form without -ron and these endings (si tuviera tiempo ...)
+tense.subj-imperfect:
+columns = yo | tú | él | nosotros | vosotros | ellos
+hablaron @hablar.subjimpf = -ra ~ hablara | -ras ~ hablaras | -ra ~ hablara | -ramos ~ habláramos | -rais ~ hablarais | -ran ~ hablaran
+comieron @comer.subjimpf = comiera | comieras | comiera | comiéramos | comierais | comieran
+tuvieron @tener.subjimpf = tuviera | tuvieras | tuviera | tuviéramos | tuvierais | tuvieran
+
+# the IMPERATIVE: tú = the present's él form (habla), vosotros = the infinitive's -r > -d (hablad); usted, nosotros,
+# ustedes = the present subjunctive's; a negative one is always the subjunctive's (no hables)
+tense.imperative:
+columns = - | tú | usted | nosotros | vosotros | ustedes
+hablar @hablar.imp = - | habla | hable | hablemos | hablad | hablen
+comer @comer.imp = - | come | coma | comamos | comed | coman
+tener @tener.imp = - | ten | tenga | tengamos | tened | tengan
+hacer @hacer.imp = - | haz | haga | hagamos | haced | hagan
+decir @decir.imp = - | di | diga | digamos | decid | digan
+ir @ir.imp = - | ve | vaya | vayamos | id | vayan
+ser @ser.imp = - | sé | sea | seamos | sed | sean
+poner @poner.imp = - | pon | ponga | pongamos | poned | pongan
+salir @salir.imp = - | sal | salga | salgamos | salid | salgan
+venir @venir.imp = - | ven | venga | vengamos | venid | vengan
+
+# ---- the compound tenses -----------------------------------------------------------------------------------------------
+# haber and the participle (it never agrees after haber): he hablado
+tense.compound:
+columns = yo | tú | él | nosotros | vosotros | ellos
+# what happened today, in a time not yet over (hoy he comido mucho)
+pretérito perfecto @haber.pres+hablar.pp = he hablado | has hablado | ha hablado | hemos hablado | habéis hablado | han hablado
+# what had happened before another past event
+pluscuamperfecto @haber.impf+hablar.pp = había hablado | habías hablado | había hablado | habíamos hablado | habíais hablado | habían hablado
+futuro perfecto @haber.fut+hablar.pp = habré hablado | habrás hablado | habrá hablado | habremos hablado | habréis hablado | habrán hablado
+condicional perfecto @haber.cond+hablar.pp = habría hablado | habrías hablado | habría hablado | habríamos hablado | habríais hablado | habrían hablado
+perfecto de subjuntivo @haber.subj+hablar.pp = haya hablado | hayas hablado | haya hablado | hayamos hablado | hayáis hablado | hayan hablado
+
+# a verb and an infinitive or gerund for an aspect of the action
+verb.periphrasis:
+columns = yo | tú | él | nosotros | vosotros | ellos
+# going on now (not with ser, estar, tener ...)
+estar + gerundio @estar.pres+hablar.ger = estoy hablando | estás hablando | está hablando | estamos hablando | estáis hablando | están hablando
+# the near future
+ir a + infinitivo @ir.pres+a+hablar.inf = voy a hablar | vas a hablar | va a hablar | vamos a hablar | vais a hablar | van a hablar
+# just done
+acabar de + infinitivo @acabar.pres+de+hablar.inf = acabo de hablar | acabas de hablar | acaba de hablar | acabamos de hablar | acabáis de hablar | acaban de hablar
+# must
+tener que + infinitivo @tener.pres+que+hablar.inf = tengo que hablar | tienes que hablar | tiene que hablar | tenemos que hablar | tenéis que hablar | tienen que hablar
+
+# the PASSIVE: ser and the participle, which agrees with the subject (la casa fue construida); more common is se with the
+# verb in the 3rd person (se venden casas, aquí se habla español)
+tense.passive:
+ser + participio = la casa fue construida · los libros son leídos
+se + 3ª persona = se vende la casa · se venden casas · se habla español
+
+# ---- the forms that do not change by person ----------------------------------------------------------------------------
+verb.nonfinite:
+# the participle: -ado, -ido (after a vowel -ído: leído)
+participio @hablar.pp = hablado
+participio @comer.pp = comido
+participio @vivir.pp = vivido
+# the gerund: -ando, -iendo (after a vowel -yendo); -ir stem-changers change e > i, o > u
+gerundio @hablar.ger = hablando
+gerundio @comer.ger = comiendo
+gerundio @leer.ger = leyendo
+gerundio @dormir.ger = durmiendo
+gerundio @pedir.ger = pidiendo
+
+# participles of their own
+verb.participles:
+hacer @hacer.pp = hecho
+decir @decir.pp = dicho
+escribir @escribir.pp = escrito
+ver @ver.pp = visto
+poner @poner.pp = puesto
+volver @volver.pp = vuelto
+abrir @abrir.pp = abierto
+romper @romper.pp = roto
+morir @morir.pp = muerto
+
+# the commonest verbs with forms of their own in the present
+verb.own:
+columns = yo | tú | él | nosotros | vosotros | ellos
+ser @ser.pres = soy | eres | es | somos | sois | son
+estar @estar.pres = estoy | estás | está | estamos | estáis | están
+ir @ir.pres = voy | vas | va | vamos | vais | van
+haber @haber.pres = he | has | ha | hemos | habéis | han
+tener @tener.pres = tengo | tienes | tiene | tenemos | tenéis | tienen
+hacer @hacer.pres = hago | haces | hace | hacemos | hacéis | hacen
+
+# SER and ESTAR, both "to be"; HAY (haber's own form): there is, there are
+verb.ser-estar:
+# what something is: its kind, origin, job, material, character; the time
+ser = es médico · es de Madrid · la mesa es de madera · son las tres
+# where something is, and how it is now
+estar = está en casa · está cansado · la puerta está abierta
+hay = hay un libro en la mesa · hay muchas personas

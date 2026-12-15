@@ -61,7 +61,6 @@
 3 AN gigantyczny [ɡiɡanˈtɨtʂnɨ] = gigantický
 3 AN kolosalny [kɔlɔˈsalnɨ] = enormný
 3 AN niezmierny [ɲɛzˈmʲɛrnɨ] = nesmierny
-3 PHR drobniutki [drɔˈbɲutki] = drobnučký
 3 AN przydługi [pʂɨˈdwuɡi] = zdĺhavý
 3 AN dożywotni [dɔʐɨˈvɔtɲi] = doživotný
 3 V przerzedzać [pʂɛˈʐɛdzatɕ], przerzedzić = preriediť
@@ -1171,7 +1170,6 @@
 
 # value-and-skill
 1 N porządek [pɔˈʐɔndɛk], m, porządki = poriadok
-1 PHR w porządku [f pɔˈʐɔntku] = v poriadku
 1 AN w formie [v ˈfɔrmʲɛ] = vo forme
 1 AN super [ˈsupɛr] = super
 1 AN świetny [ˈɕfʲɛtnɨ] = super

@@ -63,7 +63,6 @@
 1 N zranienie [zraˈɲɛɲɛ], n, zranienia = zranenie
 1 AN ranny [ˈranːɨ] = zranený
 1 N ranny [ˈranːɨ], m, ranni = zranený
-1 PHR siniak [ˈɕiɲak] = modrina
 1 N złamanie [zwaˈmaɲɛ], n, złamania = zlom
 1 AN cały [ˈtsawɨ] = nezranený
 2 N uraz [ˈuras], m, urazy = zranenie
@@ -131,8 +130,6 @@
 1 AN kulawy [kuˈlavɨ] = chromý
 1 AN chory [ˈxɔrɨ] = nevoľný
 1 V wymiotować [vɨmʲɔˈtɔvatɕ], zwymiotować = zvracať
-1 PHR ze|mdleć [ˈzɛmdlɛtɕ] = omdlieť
-1 PHR stracić przytomność [ˈstratɕitɕ pʂɨˈtɔmnɔɕtɕ] = omdlieť
 1 AN nie|przytomny [ɲɛpʂɨˈtɔmnɨ] = v bezvedomí
 1 V cierpieć [ˈtɕɛrpʲɛtɕ], - (na + B) = trpieť
 1 V doznawać [dɔˈznavatɕ], doznać (D) = utrpieť
@@ -156,7 +153,6 @@
 2 N nudności [nudˈnɔɕtɕi], lm, nudności = nevoľnosť
 2 N omdlenie [ɔˈmdlɛɲɛ], n, omdlenia = mdloba
 2 AN ze|mdlony [zɛˈmdlɔnɨ] = v mdlobách
-2 PHR zasłabnąć [zaˈswabnɔɲtɕ] = omdlieť
 2 V ponosić [pɔˈnɔɕitɕ], ponieść = utrpieť
 2 AN bez|senny [bɛsˈsɛnːɨ] = nespavý
 2 N bez|senność [bɛsˈsɛnːɔɕtɕ], ż, bezsenności = nespavosť
@@ -219,8 +215,6 @@
 2 V zaburzać [zaˈbuʐatɕ], zaburzyć = narušiť
 2 V podawać [pɔˈdavatɕ], podać = aplikovať
 2 AN widzący [vʲiˈdzɔntsɨ] = vidiaci
-2 PHR odzyskać przytomność [ɔˈdzɨskatɕ pʂɨˈtɔmnɔɕtɕ] = prebrať sa
-2 PHR ocknąć się [ˈɔtsknɔɲtɕ ɕɛ] = prebrať sa
 3 N odosobnienie [ɔdɔsɔbˈɲɛɲɛ], n, odosobnienia = izolácia (oddelenie)
 3 AN ambulatoryjny [ambulatɔˈrɨjnɨ] = ambulantný
 3 AN stacjonarny [statsjɔˈnarnɨ] = stacionárny

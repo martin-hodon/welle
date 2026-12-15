@@ -7,6 +7,7 @@
 - 2 AN sicht|bar [ˈzɪçtbaːɐ] = viditeľný
 - 2 AN un|sicht|bar [ˈʊnzɪçtbaːɐ] = neviditeľný
 - 2 V an_sehen [ˈanzeːən], sieht an/sah an/angesehen [ziːt an/zaː an/ˈanɡəzeːən], hat (A, sich D) = pozrieť si, prezerať si
+- 2 V hin_sehen [ˈhɪnzeːən], sieht hin/sah hin/hingesehen [ziːt hɪn/zaː hɪn/ˈhɪnɡəzeːən], hat (zu D) = pozrieť na, pozerať
 - 2 V aus_sehen [ˈaʊszeːən], sieht aus/sah aus/ausgesehen [ziːt aʊs/zaː aʊs/ˈaʊsɡəzeːən], hat = vyzerať
 - 2 V über|sehen [yːbɐˈzeːən], übersieht/übersah/übersehen [yːbɐˈziːt/yːbɐˈzaː/yːbɐˈzeːən], hat (A) = prehliadnuť, nezbadať
 - 2 N die Sehens|würdig|keit [ˈzeːənsvʏʁdɪçkaɪt], Sehenswürdigkeiten = pamätihodnosť, atrakcia

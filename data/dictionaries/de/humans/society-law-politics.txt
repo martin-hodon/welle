@@ -211,7 +211,7 @@
 2 V an_weisen [ˈanvaɪzən], weist an/wies an/angewiesen [vaɪst an/viːs an/ˈanɡəviːzən], hat (A) = prideliť
 3 V subventionieren [zʊpvɛntsjoˈniːʁən], hat (A) = dotovať, subvencovať
 3 V repräsentieren [ʁepʁɛzɛnˈtiːʁən], hat (A) = reprezentovať, zastupovať
-3 V ein_berufen [ˈaɪnbəʁuːfən], beruft ein/berief ein/einberufen [bəˈʁuːft aɪn/bəˈʁiːf aɪn/ˈaɪnbəʁuːfən], hat (A) = zvolať, povolať
+3 V ein_be|rufen [ˈaɪnbəʁuːfən], beruft ein/berief ein/einberufen [bəˈʁuːft aɪn/bəˈʁiːf aɪn/ˈaɪnbəʁuːfən], hat (A) = zvolať, povolať
 3 V zu_weisen [ˈtsuːvaɪzən], weist zu/wies zu/zugewiesen [vaɪst tsuː/viːs tsuː/ˈtsuːɡəviːzən], hat (D A) = prideliť
 3 V sich unter_ordnen [zɪç ˈʊntɐɔʁdnən], hat (D) = podriadiť sa
 3 V be|lehren [bəˈleːʁən], hat (A) = poučiť

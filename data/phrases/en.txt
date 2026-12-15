@@ -1,0 +1,276 @@
+# PHRASES: the fixed expressions of several words (ab und zu, Schritt für Schritt), in a file of their own, apart from the
+# dictionary's words. A line is a dictionary line with POS PHR (data/dictionaries/en/README.md); a `- ` line is a variant
+# of the phrase above it (a region's). A `# folder/file` heading names the topic of the phrases under it; their concepts
+# stand in that topic's file of data/concepts.
+
+# abstract/quality-property
+2 PHR to the point [tə ðə ˈpɔɪnt] = stručne a jasne
+3 PHR short and sweet [ˌʃɔːt ən ˈswiːt] = stručne a jasne
+3 PHR minute [maɪˈnjuːt] = drobnučký
+3 PHR as best one can [əz ˈbest wʌn kæn] = ako-tak
+3 PHR after a fashion [ˌɑːftər ə ˈfæʃən] = ako-tak
+3 PHR the alpha and omega [ði ˌælfə ənd ˈəʊmɪɡə] = alfa a omega
+3 PHR the be-all and end-all [ðə ˌbiː ɔːl ənd ˈend ɔːl] = alfa a omega
+3 PHR without a hitch [wɪˌðaʊt ə ˈhɪtʃ] = bez problémov
+2 PHR without a problem [wɪˌðaʊt ə ˈprɒbləm] = bez problémov
+2 PHR until further notice [ənˌtɪl ˌfɜːðə ˈnəʊtɪs] = až do odvolania
+2 PHR generally speaking [ˌdʒenərəli ˈspiːkɪŋ] = vo všeobecnosti
+1 PHR in general [ɪn ˈdʒenərəl] = vo všeobecnosti
+3 PHR done and dusted [ˌdʌn ən ˈdʌstɪd] = celkom hotový
+2 PHR all done [ˌɔːl ˈdʌn] = celkom hotový
+3 PHR par for the course [ˌpɑː fə ðə ˈkɔːs] = bežné
+2 PHR common practice [ˌkɒmən ˈpræktɪs] = bežné
+3 PHR on the quiet [ɒn ðə ˈkwaɪət] = potichu
+3 PHR in no uncertain terms [ɪn ˌnəʊ ʌnˈsɜːtən ˈtɜːmz] = jasne a zreteľne
+2 PHR loud and clear [ˌlaʊd ən ˈklɪə] = jasne a zreteľne
+1 PHR all right [ɔːl ˈraɪt] = v poriadku
+3 PHR at sixes and sevens [ət ˌsɪksɪz ən ˈsevənz] = hore nohami
+2 PHR upside down [ˌʌpsaɪd ˈdaʊn] = hore nohami
+3 PHR lock, stock and barrel [ˌlɒk ˌstɒk ən ˈbærəl] = úplne
+2 PHR a hundred per cent [ə ˌhʌndrəd pə ˈsent] = úplne
+2 PHR through and through [ˌθruː ən ˈθruː] = skrz-naskrz
+3 PHR hook, line and sinker [ˌhʊk ˌlaɪn ən ˈsɪŋkə] = s kožou aj chlpmi
+3 PHR body and soul [ˌbɒdi ən ˈsəʊl] = s kožou aj chlpmi
+2 PHR by and large [ˌbaɪ ən ˈlɑːdʒ] = celkovo
+2 PHR on the whole [ɒn ðə ˈhəʊl] = celkovo
+2 PHR okay [ˌəʊˈkeɪ] = v poriadku
+
+# abstract/quantity-number
+1 PHR most [məʊst] = väčšina
+1 PHR more or less [ˌmɔːr ɔː ˈles] = viac-menej
+3 PHR purely and simply [ˌpjʊəli ən ˈsɪmpli] = jedine
+2 PHR least [liːst] = najmenej
+1 PHR a couple of [ə ˈkʌpəl əv] = niekoľko
+2 PHR on average [ɒn ˈævərɪdʒ] = v priemere
+2 PHR piece by piece [ˌpiːs baɪ ˈpiːs] = kúsok po kúsku
+2 PHR bit by bit [ˌbɪt baɪ ˈbɪt] = kúsok po kúsku
+
+# abstract/relation-change
+2 PHR above all [əˈbʌv ˈɔːl] = predovšetkým
+2 PHR take place [teɪk ˈpleɪs] = uskutočniť sa
+2 PHR under certain circumstances [ˌʌndə ˌsɜːtən ˈsɜːkəmstənsɪz] = za určitých okolností
+2 PHR in any case [ɪn ˈeni ˈkeɪs] = v každom prípade
+2 PHR under no circumstances [ˌʌndə ˈnəʊ ˈsɜːkəmstənsɪz] = v žiadnom prípade
+3 PHR undo [ʌnˈduː] = zrušiť
+2 PHR among other things [əˈmʌŋ ˈʌðə ˈθɪŋz] = okrem iného
+2 PHR compared with [kəmˈpeəd wɪð] = v porovnaní s
+2 PHR in contrast to [ɪn ˈkɒntrɑːst tə] = na rozdiel od
+2 PHR compared to [kəmˈpeəd tuː] = v porovnaní s
+2 PHR quite the opposite [ˌkwaɪt ði ˈɒpəzɪt] = naopak
+2 PHR on the contrary [ɒn ðə ˈkɒntrəri] = naopak
+1 PHR in this way [ɪn ðɪs ˈweɪ] = takto
+1 PHR for example [fər ɪɡˈzɑːmpəl] = napríklad
+1 PHR such as [ˈsʌtʃ əz] = napríklad
+3 PHR manner [ˈmænə] = spôsob
+2 PHR in relation to [ɪn rɪˈleɪʃən tə] = vzhľadom na
+2 PHR at one's disposal [ət wʌnz dɪˈspəʊzəl] = k dispozícii
+1 PHR there is [ðər ˈɪz] = je
+2 PHR as a rule [əz ə ˈruːl] = spravidla
+
+# abstract/space-position
+1 PHR be able [bi ˈeɪbəl] (to do) = byť schopný
+2 PHR on site [ɒn ˈsaɪt] = na mieste
+1 PHR right next to [ˌraɪt ˈnekst tə] = hneď vedľa
+1 PHR towards [təˈwɔːdz] = smerom k
+1 PHR nearby [ˌnɪəˈbaɪ] = v blízkosti
+1 PHR in the vicinity [ɪn ðə vɪˈsɪnəti] = v blízkosti
+3 PHR for miles around [fə ˌmaɪlz əˈraʊnd] = široko-ďaleko
+2 PHR far and wide [ˌfɑːr ən ˈwaɪd] = široko-ďaleko
+1 PHR past [pɑːst] = okolo
+2 PHR in advance [ɪn ədˈvɑːns] = vopred
+2 PHR out|doors [ˌaʊtˈdɔːz] = vonku
+2 PHR clock|wise [ˈklɒkwaɪz] = v smere hodinových ručičiek
+2 PHR anti|clockwise [ˌæntɪˈklɒkwaɪz] = proti smeru hodinových ručičiek REG_UK
+2 PHR in a rush [ɪn ə ˈrʌʃ] = v zhone
+1 PHR in a hurry [ɪn ə ˈhʌri] = v zhone
+1 PHR drop [drɒp] (sth) = pustiť
+2 PHR any|where [ˈeniweə] = kdekoľvek
+
+# abstract/time
+1 PHR at the moment [ət ðə ˈməʊmənt] = práve teraz
+1 PHR right now [ˌraɪt ˈnaʊ] = práve teraz
+2 PHR night and day [ˌnaɪt ən ˈdeɪ] = vo dne v noci
+1 PHR day and night [ˌdeɪ ən ˈnaɪt] = vo dne v noci
+3 PHR day in, day out [ˌdeɪ ˈɪn ˌdeɪ ˈaʊt] = deň čo deň
+2 PHR day after day [ˌdeɪ ˈɑːftə ˈdeɪ] = deň čo deň
+2 PHR around the clock [əˌraʊnd ðə ˈklɒk] = nepretržite
+2 PHR round the clock [ˌraʊnd ðə ˈklɒk] = nepretržite
+1 PHR one day [wʌn ˈdeɪ] = jedného dňa
+3 PHR year in, year out [ˌjɪər ˈɪn ˌjɪər ˈaʊt] = rok čo rok
+2 PHR year after year [ˌjɪər ˈɑːftə ˈjɪə] = rok čo rok
+2 PHR at any time [ət ˈeni taɪm] = kedykoľvek
+2 PHR some|day [ˈsʌmdeɪ] = jedného dňa
+2 PHR overnight [ˌəʊvəˈnaɪt] = cez noc
+1 PHR tonight [təˈnaɪt] = dnes večer
+1 PHR this morning [ðɪs ˈmɔːnɪŋ] = dnes ráno
+1 PHR tonight [təˈnaɪt] = dnes v noci
+1 PHR last night [lɑːst ˈnaɪt] = včera večer
+2 PHR this evening [ðɪs ˈiːvnɪŋ] = dnes večer
+2 PHR shortly afterwards [ˈʃɔːtlɪ ˈɑːftəwədz] = krátko nato
+3 PHR not in a million years [ˌnɒt ɪn ə ˈmɪljən ˈjɪəz] = nikdy a za nič na svete
+2 PHR never ever [ˌnevər ˈevə] = nikdy a za nič na svete
+1 PHR still [stɪl] = stále
+1 PHR again and again [əˈɡen ənd əˈɡen] = stále znova
+1 PHR for|ever [fəˈrevə] = navždy
+2 PHR all at once [ˌɔːl ət ˈwʌns] = zrazu
+1 PHR all of a sudden [ˌɔːl əv ə ˈsʌdən] = zrazu
+3 PHR with immediate effect [wɪð ɪˌmiːdiət ɪˈfekt] = odteraz
+2 PHR as of now [əz əv ˈnaʊ] = odteraz
+2 PHR on the spot [ɒn ðə ˈspɒt] = okamžite
+1 PHR right away [ˌraɪt əˈweɪ] = okamžite
+3 PHR straight off [ˌstreɪt ˈɒf] = hneď na prvý raz
+2 PHR at the first attempt [ət ðə ˌfɜːst əˈtempt] = hneď na prvý raz
+2 PHR once more [wʌns ˈmɔː] = ešte raz
+2 PHR when|ever [wenˈevə] = kedykoľvek
+2 PHR every so often [ˌevri səʊ ˈɒfən] = občas
+2 PHR now and then [ˌnaʊ ən ˈðen] = občas
+2 PHR from time to time [frəm ˌtaɪm tə ˈtaɪm] = z času na čas
+2 PHR here and there [ˌhɪər ən ˈðeə] = tu a tam
+2 PHR little by little [ˈlɪtəl baɪ ˈlɪtəl] = postupne
+2 PHR with time [wɪð ˈtaɪm] = časom
+3 PHR in the course of time [ɪn ðə ˌkɔːs əv ˈtaɪm] = v priebehu času
+2 PHR over time [ˌəʊvə ˈtaɪm] = v priebehu času
+2 PHR not long ago [nɒt lɒŋ əˈɡəʊ] = nedávno
+2 PHR short|ly [ˈʃɔːtli] = čoskoro
+2 PHR late|ly [ˈleɪtli] = v poslednom čase
+2 PHR from the outset [frəm ði ˈaʊtset] = od začiatku
+1 PHR from the start [frəm ðə ˈstɑːt] = od začiatku
+2 PHR last of all [ˌlɑːst əv ˈɔːl] = na záver
+2 PHR in conclusion [ɪn kənˈkluːʒən] = na záver
+1 PHR in the end [ɪn ði ˈend] = koniec koncov
+2 PHR at the end of the day [ət ði ˌend əv ðə ˈdeɪ] = koniec koncov
+
+# cognitive/emotion
+3 PHR as luck would have it [əz ˈlʌk wʊd ˈhæv ɪt] = našťastie
+2 PHR thank goodness [ˌθæŋk ˈɡʊdnəs] = našťastie
+1 PHR good luck [ɡʊd ˈlʌk] = veľa šťastia
+3 PHR be mad keen [bi ˌmæd ˈkiːn] = byť celý nadšený
+3 PHR be all fired up [bi ˌɔːl ˈfaɪəd ˈʌp] = byť celý nadšený
+2 PHR at best [ət ˈbest] = v najlepšom prípade
+1 PHR I'm sorry [aɪm ˈsɒri] = je mi ľúto
+2 PHR in the worst case [ɪn ðə ˈwɜːst ˈkeɪs] = v najhoršom prípade
+2 PHR frown [fraʊn] (at) = zamračiť sa
+
+# cognitive/mind-thought
+2 PHR be about to [bi əˈbaʊt tuː] = byť na pochode
+2 PHR call into question [kɔːl ˈɪntə ˈkwestʃən] = spochybniť
+2 PHR be an option [bi ən ˈɒpʃən] = prichádzať do úvahy
+1 PHR in my opinion [ɪn maɪ əˈpɪnjən] = podľa môjho názoru
+3 PHR be obsessed [bi əbˈsest] (with, by) = byť posadnutý
+1 PHR I don't know [aɪ dəʊnt ˈnəʊ] = neviem
+2 PHR no idea [nəʊ aɪˈdɪə] = neviem
+
+# cognitive/will-character
+1 PHR on purpose [ɒn ˈpɜːpəs] = úmyselne
+1 PHR by accident [baɪ ˈæksɪdənt] = omylom
+1 PHR by mistake [baɪ mɪˈsteɪk] = omylom
+
+# grammar/conjunctions
+1 PHR and so on [ænd ˈsəʊ ˈɒn] = a tak ďalej
+1 PHR as if [əz ˈɪf] = akoby
+1 PHR in order to [ɪn ˈɔːdə tə] = aby
+
+# grammar/particles-adverbs
+2 PHR in itself [ɪn ɪtˈself] = vlastne
+2 PHR at heart [ət ˈhɑːt] = v podstate
+2 PHR in essence [ɪn ˈesəns] = v podstate
+1 PHR no problem [nəʊ ˈprɒbləm] = žiadny problém
+1 PHR never mind [ˈnevə ˈmaɪnd] = to nevadí
+2 PHR what a nuisance [ˈwɒt ə ˈnjuːsəns] = do kelu
+1 PHR no longer [nəʊ ˈlɒŋɡə] = už nie
+1 PHR not yet [nɒt ˈjet] = ešte nie
+1 PHR not at all [nɒt ət ˈɔːl] = vôbec nie
+1 PHR not only [nɒt ˈəʊnlɪ] = nielen
+2 PHR only just [ˌəʊnli ˈdʒʌst] = s odretými ušami
+3 PHR by the skin of one's teeth [baɪ ðə ˌskɪn əv wʌnz ˈtiːθ] = s odretými ušami
+1 PHR not even [ˌnɒt ˈiːvən] = ani len
+3 PHR all but [ˈɔːl bət] = takmer
+2 PHR as good as [əz ˈɡʊd əz] = takmer
+3 PHR a_bit_too_much [ə bɪt tuː ˈmʌtʃ] = trochu moc
+1 PHR sooner or later [ˌsuːnər ɔː ˈleɪtə] = skôr či neskôr
+3 PHR without reservation [wɪˌðaʊt ˌrezəˈveɪʃən] = bez výhrad
+3 PHR no ifs or buts [ˌnəʊ ˈɪfs ɔː ˈbʌts] = bez výhrad
+3 PHR to and fro [ˌtuː ən ˈfrəʊ] = sem a tam
+2 PHR back and forth [ˌbæk ən ˈfɔːθ] = sem a tam
+1 PHR up and down [ˌʌp ən ˈdaʊn] = hore-dolu
+3 PHR every which way [ˌevri wɪtʃ ˈweɪ] = krížom-krážom
+2 PHR all over the place [ˌɔːl ˌəʊvə ðə ˈpleɪs] = krížom-krážom
+1 PHR how much [haʊ ˈmʌtʃ] = koľko
+1 PHR good morning [ɡʊd ˈmɔːnɪŋ] = dobré ráno
+2 PHR above zero [əˈbʌv ˈzɪərəʊ] = nad nulou
+
+# grammar/prepositions
+2 PHR regardless of [rɪˈɡɑːdləs əv] = bez ohľadu na
+
+# grammar/pronouns
+1 PHR such a [sʌtʃ ə] = taký
+1 PHR what kind of [wɒt ˈkaɪnd əv] = aký
+1 PHR a bit [ə ˈbɪt] = trochu
+1 PHR a little [ə ˈlɪtəl] = trochu
+
+# humans/art-entertainment
+2 PHR the Olympic Games [ði əˈlɪmpɪk ˈɡeɪmz] = olympijské hry
+
+# humans/family-social
+2 PHR propose [prəˈpəʊz] (to sb) = požiadať o ruku
+2 PHR get divorced [ɡet dɪˈvɔːst] = rozviesť sa
+2 PHR make welcome [meɪk ˈwelkəm] = privítať
+
+# humans/health-medicine
+2 PHR bruise [bruːz] = modrina
+3 PHR hale and hearty [ˌheɪl ən ˈhɑːti] = živý a zdravý
+2 PHR alive and well [əˌlaɪv ən ˈwel] = živý a zdravý
+2 PHR pass out [pɑːs ˈaʊt] = omdlieť
+2 PHR come round [kʌm ˈraʊnd] = prebrať sa
+
+# humans/home-dwelling
+1 PHR at home [ət ˈhəʊm] = doma
+
+# humans/language-communication
+2 PHR word by word [ˌwɜːd baɪ ˈwɜːd] = slovo za slovom
+2 PHR word for word [ˌwɜːd fə ˈwɜːd] = slovo za slovom
+
+# humans/religion-custom
+3 PHR Holy Scripture [ˌhəʊli ˈskrɪptʃə] = Sväté písmo
+
+# humans/society-law-politics
+3 PHR goods and chattels [ˌɡʊdz ən ˈtʃætəlz] = všetok majetok
+3 PHR worldly goods [ˌwɜːldli ˈɡʊdz] = všetok majetok
+
+# humans/technology
+1 PHR artificial intelligence [ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns] = umelá inteligencia
+
+# humans/transport-travel
+2 PHR on board [ɒn ˈbɔːd] = na palube
+2 PHR abroad [əˈbrɔːd] = v zahraničí
+
+# humans/war-military
+2 PHR bow and arrow [ˌbəʊ ən ˈærəʊ] = luk a šípy
+
+# humans/work-industry
+2 PHR retire [rɪˈtaɪə] = odísť do dôchodku
+
+# life/body-actions
+3 PHR walk on tiptoe [wɔːk ɒn ˈtɪptəʊ] = chodiť po špičkách
+3 PHR with head bowed [wɪð ˌhed ˈbaʊd] = so sklonenou hlavou
+1 PHR step by step [ˌstep baɪ ˈstep] = krok za krokom
+2 PHR shrug one's shoulders [ʃrʌɡ wʌnz ˈʃəʊldəz] = pokrčiť plecami
+
+# life/body
+3 PHR all over the body [ˌɔːl əʊvə ðə ˈbɒdi] = po celom tele
+3 PHR from top to toe [frəm ˌtɒp tə ˈtəʊ] = od hlavy po päty
+2 PHR from head to toe [frəm ˌhed tə ˈtəʊ] = od hlavy po päty
+3 PHR in a mad rush [ɪn ə ˌmæd ˈrʌʃ] = bezhlavo
+2 PHR in private [ɪn ˈpraɪvət] = medzi štyrmi očami
+2 PHR side by side [ˌsaɪd baɪ ˈsaɪd] = plece pri pleci
+2 PHR shoulder to shoulder [ˌʃəʊldə tə ˈʃəʊldə] = plece pri pleci
+2 PHR hand in hand [ˌhænd ɪn ˈhænd] = ruka v ruke
+1 PHR on foot [ɒn ˈfʊt] = pešo
+
+# life/life-processes
+3 PHR hiber|nate [ˈhaɪbəneɪt] = prezimovať
+2 PHR enjoy your meal [ɪnˈdʒɔɪ jɔː ˈmiːl] = dobrú chuť
+
+# natural-world/sky-celestial
+2 PHR black hole [ˌblæk ˈhəʊl] = čierna diera
+3 PHR nebula [ˈnebjələ] = hmlovina

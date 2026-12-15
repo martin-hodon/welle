@@ -33,7 +33,6 @@
 2 AN 庞大 [pángdà] = obrovitý
 2 AN 极大 [jídà] = enormný
 2 AN 微小 [wēixiǎo] = maličký
-2 PHR 小小的 [xiǎoxiǎo de] = drobnučký
 2 N 长度 [chángdù], - = dĺžka
 2 AN 宽 [kuān] = široký
 2 N 宽度 [kuāndù], - = šírka
@@ -1149,9 +1148,6 @@
 # value-and-skill
 1 AN 可靠 [kěkào] = spoľahlivý
 1 AN 乱 [luàn] = neporiadny
-1 PHR 没问题 [méi wèntí] = v poriadku
-1 PHR 好的 [hǎo de] = v poriadku
-1 PHR 行 [xíng] = v poriadku
 1 AN 有意思 [yǒu yìsi] = zaujímavý
 1 AN 没意思 [méi yìsi] = nezaujímavý
 1 AN 值得 [zhídé] = stojí za to

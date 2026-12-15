@@ -4,14 +4,11 @@
 1 AV одно|временно [ɐdnəvrʲɪˈmʲenːə] = súčasne
 1 N момент [mɐˈmʲent], м, моменты = okamih
 1 AN текущий [tʲɪˈkuɕːɪj] = momentálny
-1 PHR сейчас [sʲɪjˈtɕas] = práve teraz
 1 N момент [mɐˈmʲent], м, моменты = chvíľa
 1 N секунда [sʲɪˈkundə], ж, секунды = sekunda
 1 N минута [mʲɪˈnutə], ж, минуты = minúta
 1 N час [tɕas], м, часы = hodina
 1 N день [dʲenʲ], м, дни = deň
-1 PHR однажды [ɐdˈnaʐdɨ] = jedného dňa
-1 PHR когда-нибудь [kɐɡˈdanʲɪbutʲ] = jedného dňa
 1 AV днём [dnʲom] = cez deň
 1 N ночь [notɕ], ж, ночи = noc
 1 AN ночной [nɐtɕˈnoj] = nočný
@@ -35,7 +32,6 @@
 2 AV временно [ˈvrʲemʲɪnːə] = dočasne
 2 N мгновение [mɡnɐˈvʲenʲɪjə], с, мгновения = okamih
 2 AN нынешний [ˈnɨnʲɪʂnʲɪj] = momentálny
-2 PHR в данный момент [v ˈdanːɨj mɐˈmʲent] = práve teraz
 2 N миг [mʲik], м, миги = chvíľa
 2 N четверть часа [ˈtɕetvʲɪrtʲ tɕɪˈsa], ж, четверти часа = štvrťhodina
 2 AN часовой [tɕɪsɐˈvoj] = hodinový
@@ -44,7 +40,6 @@
 2 N время суток [ˈvrʲemʲɪ ˈsutək], с, времена суток = denná doba
 2 AN актуальный [ɐktuˈalʲnɨj] = denne aktuálny
 2 N полночь [ˈpolnətɕ], ж, - = polnoc
-2 PHR за ночь [za notɕ] = cez noc
 2 AN еже|недельный [jɪʐɪnʲɪˈdʲelʲnɨj] = týždenný
 2 N день недели [dʲenʲ nʲɪˈdʲelʲɪ], м, дни недели = deň v týždni
 2 N будний день [ˈbudnʲɪj dʲenʲ], м, будние дни = deň v týždni
@@ -126,11 +121,7 @@
 1 N вечер [ˈvʲetɕɪr], м, вечера = večer
 1 AV вечером [ˈvʲetɕɪrəm] = večer
 1 AV сегодня [sʲɪˈvodnʲə] = dnes
-1 PHR сегодня вечером [sʲɪˈvodnʲə ˈvʲetɕɪrəm] = dnes večer
-1 PHR сегодня утром [sʲɪˈvodnʲə ˈutrəm] = dnes ráno
-1 PHR сегодня ночью [sʲɪˈvodnʲə ˈnotɕju] = dnes v noci
 1 AV вчера [ftɕɪˈra] = včera
-1 PHR вчера вечером [ftɕɪˈra ˈvʲetɕɪrəm] = včera večer
 1 AV завтра [ˈzaftrə] = zajtra
 2 N полдень [ˈpoldʲɪnʲ], м, - = poludnie
 2 N вторая половина дня [ftɐˈrajə pəlɐˈvʲinə dnʲa], ж, - = odpoludnie
@@ -138,7 +129,6 @@
 2 AV в полдень [f ˈpoldʲɪnʲ] = napoludnie
 2 N конец рабочего дня [kɐˈnʲets rɐˈbotɕɪvə dnʲa], м, - = koniec pracovnej doby
 2 AN сегодняшний [sʲɪˈvodnʲɪʂnʲɪj] = dnešný
-2 PHR вскоре после этого [ˈfskorʲɪ ˈposlʲɪ ˈɛtəvə] = krátko nato
 2 AV в наше время [v ˈnaʂɨ ˈvrʲemʲə] = v dnešnej dobe
 2 AV поза|вчера [pəzəftɕɪˈra] = predvčerom
 2 AV после|завтра [pəslʲɪˈzaftrə] = pozajtra
@@ -167,13 +157,10 @@
 1 AV когда-то [kɐɡˈdatə] = kedysi
 1 AV уже [uˈʐe] = už
 1 AV ещё [jɪˈɕːo] = ešte
-1 PHR ещё раз [jɪˈɕːo ras] = ešte raz
 1 AV снова [ˈsnovə] = znova
 1 AV опять [ɐˈpʲatʲ] = opäť
 1 AV никогда [nʲɪkɐɡˈda] = nikdy
 1 AV всегда [fsʲɪɡˈda] = vždy
-1 PHR всё ещё [fsʲo jɪˈɕːo] = stále
-1 PHR навсегда [nəfsʲɪɡˈda] = navždy
 1 AV всё-таки [ˈfsʲotəkʲɪ] = predsa len
 1 AV часто [ˈtɕastə] = často
 1 AV чаще [ˈtɕaɕːɪ] = častejšie
@@ -182,7 +169,6 @@
 1 AV вдруг [vdruk] = náhle
 1 AV сразу [ˈsrazu] = hneď
 1 AV недавно [nʲɪˈdavnə] = nedávno
-1 PHR в последнее время [f pɐˈslʲednʲɪjə ˈvrʲemʲə] = v poslednom čase
 1 AV с|начала [snɐˈtɕalə] = spočiatku
 1 AV в итоге [v ɪˈtoɡʲɪ] = nakoniec
 1 N прошлый год [ˈproʂlɨj ɡot], м, прошлые годы = minulý rok
@@ -192,15 +178,10 @@
 2 AV не позднее [nʲɪ ˈpoznʲɪjə] = najneskôr
 2 AN ранний [ˈranʲːɪj] = raný
 2 AV заново [ˈzanəvə] = znova
-2 PHR снова и снова [ˈsnovə i ˈsnovə] = stále znova
-2 PHR в любое время [v lʲuˈbojə ˈvrʲemʲə] = kedykoľvek
 2 AV внезапно [vnʲɪˈzapnə] = náhle
 2 AV немедленно [nʲɪˈmʲedlʲɪnːə] = hneď
 2 AV постепенно [pəstʲɪˈpʲenːə] = postupne
-2 PHR мало-помалу [ˈmalə pɐˈmalu] = postupne
 2 AV тем временем [tʲem ˈvrʲemʲɪnʲɪm] = medzitým
-2 PHR не так давно [nʲɪ tak dɐvˈno] = nedávno
-2 PHR вскоре [ˈfskorʲɪ] = čoskoro
 2 AV в конце концов [f kɐnˈtse kɐnˈtsof] = nakoniec
 2 AN оперативный [ɐpʲɪrɐˈtʲivnɨj] = promptný
 2 N предыдущий день [prʲɪdɨˈduɕːɪj dʲenʲ], м, предыдущие дни = predchádzajúci deň
@@ -293,7 +274,6 @@
 2 AV вечно [ˈvʲetɕnə] = večne
 2 AV постоянно [pəstɐˈjanːə] = trvalo
 2 AV периодически [pʲɪrʲɪɐˈdʲitɕɪskʲɪ] = periodicky
-2 PHR за всю жизнь [zə fsʲu ʐɨznʲ] = za celý život
 3 AN бес|причинный [bʲɪsprʲɪˈtɕinːɨj] = bez príčiny
 3 AN жизне|способный [ʐɨznʲɪspɐˈsobnɨj] = životaschopný
 3 AN футуристический [futurʲɪˈstʲitɕɪskʲɪj] = futuristický

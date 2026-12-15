@@ -247,7 +247,6 @@
 2 AN numérique [nymeˈʁik] = digitálny
 2 N la numérisation [nymeʁizaˈsjɔ̃], numérisations = digitalizácia
 2 V numériser [nymeʁiˈze] = digitalizovať
-2 PHR intelligence artificielle [ɛ̃teliˈʒɑ̃s aʁtifiˈsjɛl] = umelá inteligencia
 2 N l'intelligence artificielle (f) [ɛ̃teliˈʒɑ̃s aʁtifiˈsjɛl], intelligences artificielles = umelá inteligencia
 2 N l'IA (f) [i a], IA = umelá inteligencia
 2 N le signal [siˈɲal], signaux = signál

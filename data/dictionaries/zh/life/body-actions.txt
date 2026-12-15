@@ -31,7 +31,6 @@
 2 V 保持平衡 [bǎochí pínghéng] = balansovať
 2 N 平衡 [pínghéng], - = rovnováha
 2 V 挺直 [tǐngzhí] = vzpriamiť
-2 PHR 踮着脚走 [diǎnzhe jiǎo zǒu] = chodiť po špičkách
 2 V 停下 [tíngxià] = zastaviť sa
 2 V 远离 [yuǎnlí] = vzďaľovať sa
 2 V 跪下 [guìxià] = kľaknúť si
@@ -52,7 +51,6 @@
 3 V 伸|懒腰 [shēnlǎnyāo] = vystierať sa
 3 AV 跨坐着 [kuàzuòzhe] = obkročmo
 3 V 趴 [pā] = ležať na bruchu
-3 PHR 低着头 [dīzhetóu] = so sklonenou hlavou
 3 AN 蜷缩 [quánsuō] = skrčený
 3 V 起 [qǐ] = vstať
 3 V 站立 [zhànlì] = stáť (v stoji)
@@ -430,6 +428,7 @@
 2 V 剪下 [jiǎnxià] = vystrihnúť
 2 V 剪出 [jiǎnchū] = vystrihnúť
 2 V 刺 [cì] = bodať
+2 V 扎 [zhā] = pichnúť
 2 V 擦亮 [cāliàng] = leštiť
 2 V 涂 [tú] = mazať
 2 V 抹 [mǒ] = mazať
@@ -553,7 +552,6 @@
 2 V 旋转 [xuánzhuǎn] = otáčať
 2 V 扭 [niǔ] = skrútiť
 2 V 转 [zhuǎn] = pootočiť
-2 PHR 耸|肩 [sǒngjiān] = pokrčiť plecami
 2 V 眨|眼 [zhǎyǎn] = žmurkať
 2 V 拍 [pāi] = potľapkať
 2 V 敲 [qiāo] = ťukať

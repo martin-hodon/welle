@@ -1,0 +1,42 @@
+# THE PREPOSITIONS (js/deutsch/de/morph.js, with morphology.txt -- its notation): the case each takes; the words a
+# preposition makes -- with the article, with a thing as its object, as a direction.
+
+# ---- THE CASE a preposition takes: each preposition's is its dictionary line's (`PRE word [ipa], CASE`); here by case,
+# the commonest first (tools/deutsch/check.py: the two the same; the contractions -- im, zum -- not listed)
+#   A/D  two-way: D for WHERE (a place, a state: Das Buch liegt auf dem Tisch), A for WHERE TO (a movement toward it:
+#        Ich lege das Buch auf den Tisch); in a fixed pairing with a verb or noun the frame says which (warten auf A,
+#        denken an A, Angst vor D, teilnehmen an D)
+#   D/G  the genitive written, the dative spoken (and where the genitive is not seen)
+#   G    in speech many take the dative (wegen dem, trotz dem)
+CASE:
+A   = für | um | gegen | durch | bis | ohne | pro | je | per | entlang | via | wider
+D   = mit | von | bei | zu | nach | aus | ab | seit | zufolge | gegenüber | entgegen | außer | samt | gemäß | nebst | zuliebe
+A/D = in | auf | an | vor | über | unter | zwischen | neben | hinter
+G   = wegen | statt | trotz | während | aufgrund | angesichts | innerhalb | außerhalb | mithilfe | seitens | mittels | anlässlich | infolge | abseits | anhand | einschließlich | anstatt | inklusive | bezüglich | hinsichtlich | ausschließlich | zugunsten | inmitten | unterhalb | jenseits | oberhalb | unweit | anstelle | zwecks | vorbehaltlich | diesseits | vermöge
+D/G = laut | dank | binnen
+
+# an example of each case
+EXAMPLE:
+A   = für meinen Freund, durch den Park, ohne dich
+D   = mit dem Bus, nach der Arbeit, seit einem Jahr
+A/D = Ich lege das Buch auf den Tisch. -- Das Buch liegt auf dem Tisch.
+G   = wegen des Regens, während der Woche, trotz der Kälte
+D/G = dank seiner Hilfe, dank seinem Freund
+
+# HOW THE CASE IS CHOSEN in a sentence, the first that says it: 1. the verb's frame (frames.txt: a role marked `auf A`,
+# `an D` ...); 2. the role's marking (roles.txt -- location in D, goal in A, source aus D, path durch A ...); 3. the
+# preposition's own case, the first where it has two (engine/sentences.js; a plan may name it: auf.A, auf.D)
+
+# a preposition and the definite article as one word (in dem -> im)
+# a preposition with a THING as its pronoun object: one word (mit ihm -> damit, über A -> darüber); `prep.case` where
+# only that case has one (in D: darin)
+da-word = an: daran [daˈʁan] | auf: darauf [daˈʁaʊf] | aus: daraus [daˈʁaʊs] | bei: dabei [daˈbaɪ] | durch: dadurch [daˈdʊʁç] | für: dafür [daˈfyːɐ] | gegen: dagegen [daˈɡeːɡən] | in.D: darin [daˈʁɪn] | mit: damit [daˈmɪt] | nach: danach [daˈnaːx] | über: darüber [daˈʁyːbɐ] | um: darum [daˈʁʊm] | unter: darunter [daˈʁʊntɐ] | von: davon [daˈfɔn] | vor: davor [daˈfoːɐ] | zu: dazu [daˈtsuː] | zwischen: dazwischen [daˈtsvɪʃən] | neben: daneben [daˈneːbən] | hinter: dahinter [daˈhɪntɐ]
+contraction = an dem: am [am] | in dem: im [ɪm] | von dem: vom [fɔm] | zu dem: zum [tsʊm] | zu der: zur [tsuːɐ] | bei dem: beim [baɪm] | in das: ins [ɪns] | an das: ans [ans]
+
+# a preposition as a DIRECTION: her- toward the speaker, hin- away from them (Komm herein! Geh hinaus!) -- an adverb or
+# a separable prefix (hereinkommen, hinausgehen); spoken, both shortened to r- (Komm rein! Geh raus!). A preposition
+# missing from a line has no such word
+DIRECTION:
+her = an: heran [hɛˈʁan] | auf: herauf [hɛˈʁaʊf] | aus: heraus [hɛˈʁaʊs] | in: herein [hɛˈʁaɪn] | über: herüber [hɛˈʁyːbɐ] | unter: herunter [hɛˈʁʊntɐ] | um: herum [hɛˈʁʊm] | ab: herab [hɛˈʁap] | vor: hervor [hɛɐˈfoːɐ] | bei: herbei [hɛɐˈbaɪ]
+hin = an: hinan [hɪˈnan] | auf: hinauf [hɪˈnaʊf] | aus: hinaus [hɪˈnaʊs] | in: hinein [hɪˈnaɪn] | über: hinüber [hɪˈnyːbɐ] | unter: hinunter [hɪˈnʊntɐ] | ab: hinab [hɪˈnap] | durch: hindurch [hɪnˈdʊʁç] | zu: hinzu [hɪnˈtsuː]
+r   = an: ran [ʁan] | auf: rauf [ʁaʊf] | aus: raus [ʁaʊs] | in: rein [ʁaɪn] | über: rüber [ˈʁyːbɐ] | unter: runter [ˈʁʊntɐ] | um: rum [ʁʊm]

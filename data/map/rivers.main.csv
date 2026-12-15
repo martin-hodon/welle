@@ -1,6 +1,7 @@
 # data/map/rivers.main.csv -- the rivers (tools/map/lite.py, from local/map/full/rivers.topo.json): a row a river, the longest first;
+# river: its id -- its Wikidata item (Q...), else its name@its mouth (lon_lat);
 # river_km: its whole length (Wikidata's, else drawn_km: what the map draws); lvl 1-3 how thick (tools/map/riverlevels.py);
 # mouth: where it ends (lon/lat) and what into: mouth_kind sea, ocean, gulf..., river (mouth_id its `river`), lake, reservoir, inland;
 # lakes: the lakes it flows through (Wikidata items, else names); lengths and widths in two digits, k / M
 # main: the rows moved here by hand from the .more.csv beside it -- the most important; the page reads this file first
-river,name,names_local,river_km,drawn_km,show_km,lvl,width_m,width_max_m,wikidata,wikipedias,mouth_lon,mouth_lat,mouth,mouth_kind,mouth_id,lakes
+river,name,names_local,river_km,drawn_km,show_km,lvl,width_m,width_max_m,mouth_lon,mouth_lat,mouth,mouth_kind,mouth_id,lakes

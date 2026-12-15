@@ -21,11 +21,9 @@
 1 N l'area (f) [ˈaːrea], aree = oblasť
 2 N la località [lokaliˈta], località = lokalita
 2 N il sito [ˈsiːto], siti = lokalita
-2 PHR sul posto [sul ˈpɔsto] = na mieste
 2 N la posizione [poziˈtsjoːne], posizioni = poloha
 2 V conservare [konserˈvaːre] = skladovať
 2 V depositare [depoziˈtaːre] = skladovať
-2 PHR essere in grado [ˈɛsːere in ˈɡraːdo] (di + inf) = byť schopný
 2 V trasferire [trasfeˈriːre], isc = presunúť
 2 V posare [poˈzaːre] = postaviť
 2 V constatare [konstaˈtaːre] = zistiť
@@ -50,7 +48,6 @@
 2 N il locale [loˈkaːle], locali = miestnosť
 2 N la regione [reˈdʒoːne], regioni = oblasť
 2 N il fuoco [ˈfwɔːko], fuochi = ohnisko
-3 PHR in loco [in ˈlɔːko] = na mieste
 3 N l'ubicazione (f) [ubikaˈtsjoːne], ubicazioni = poloha
 3 V immagazzinare [imːaɡaddziˈnaːre] = skladovať
 3 N lo status [ˈstaːtus], status = postavenie
@@ -136,7 +133,6 @@
 2 AV qui accanto [kwi aˈkːanto] = odvedľa
 2 AV lì accanto [li aˈkːanto] = odvedľa
 2 AV tra l'altro [tra ˈlaltro] = popri tom
-2 PHR proprio accanto [ˈprɔːprjo aˈkːanto] = hneď vedľa
 2 PRE davanti a [daˈvanti a] = oproti
 2 N il lato opposto [ˈlaːto oˈpːosto], lati opposti = protistrana
 2 AV attorno [aˈtːorno] = dokola
@@ -155,7 +151,6 @@
 3 N il sotto|suolo [sotːoˈswɔːlo], sottosuoli = podložie
 3 AN sotterraneo [sotːeˈrːaːneo], sotterranea = podzemný
 3 AV per inciso [per inˈtʃiːzo] = popri tom
-3 PHR subito accanto [ˈsuːbito aˈkːanto] = hneď vedľa
 3 V fronteggiare [frontedˈdʒaːre] = stáť oproti
 3 N il primo piano [ˈpriːmo ˈpjaːno], primi piani = popredie
 
@@ -188,10 +183,8 @@
 
 # direction-distance
 1 N la direzione [direˈtsjoːne], direzioni = smer
-1 PHR verso [ˈvɛrso] = smerom k
 1 AN lontano [lonˈtaːno], lontana = vzdialený
 1 AN vicino [viˈtʃiːno], vicina = blízky
-1 PHR nelle vicinanze [ˈnelːe vitʃiˈnantse] = v blízkosti
 1 AN prossimo [ˈprɔsːimo], prossima = najbližší
 1 V avvicinarsi [avːitʃiˈnarsi] (a) = približovať sa
 1 AN lontano [lonˈtaːno], lontana = ďaleký
@@ -218,13 +211,11 @@
 1 AV lontano [lonˈtaːno] = ďaleko
 2 V dirigere [diˈriːdʒere], irr, diretto = nasmerovať
 2 V puntare [punˈtaːre] = nasmerovať
-2 PHR in direzione di [in direˈtsjoːne di] = smerom k
 2 V allineare [alːineˈaːre] = zarovnať
 2 AN distante [disˈtante] = vzdialený
 2 N la lontananza [lontaˈnantsa], lontananze = diaľka
 2 N la distanza [disˈtantsa], distanze = diaľka
 2 N la vicinanza [vitʃiˈnantsa], vicinanze = blízkosť
-2 PHR qui vicino [kwi viˈtʃiːno] = v blízkosti
 2 AN più vicino [pju viˈtʃiːno] = najbližší
 2 AN successivo [sutʃeˈsːiːvo], successiva = najbližší
 2 N l'approccio (m) [aˈprɔttʃo], approcci = priblíženie
@@ -246,21 +237,14 @@
 2 AV da parte a parte [da ˈparte a ˈparte] = skrz
 2 AV totalmente [totalˈmente] = úplne
 2 AV del tutto [del ˈtutːo] = úplne
-2 PHR davanti a [daˈvanti a] = okolo
-2 PHR oltre [ˈoltre] = okolo
 2 PRE oltre [ˈoltre] = na druhej strane
 2 PRE al di là di [al di la di] = na druhej strane
 2 N l'aldilà (m) [aldiˈla], - = onen svet
-2 PHR in anticipo [in anˈtiːtʃipo] = vopred
 2 AN separato [sepaˈraːto], separata = oddelený
 2 AV altrove [alˈtroːve] = inde
 2 AV da un'altra parte [da un ˈaltra ˈparte] = inde
-2 PHR all'aperto [alːaˈpɛrto] = vonku
-2 PHR all'aria aperta [aˈlːaːrja aˈpɛrta] = vonku
 2 AN verticale [vertiˈkaːle] = kolmý
 2 AN parallelo [paraˈlːɛːlo], parallela = rovnobežný
-2 PHR in senso orario [in ˈsɛnso oˈraːrjo] = v smere hodinových ručičiek
-2 PHR in senso antiorario [in ˈsɛnso antjoˈraːrjo] = proti smeru hodinových ručičiek
 2 N la traccia [ˈtrattʃa], tracce = stopa
 2 N l'impronta (f) [imˈpronta], impronte = stopa
 2 N il nordest [norˈdɛst], - = severovýchod
@@ -448,8 +432,6 @@
 2 V scappare [skaˈpːaːre], essere = uniknúť
 2 V arrangiarsi [arːanˈdʒarsi] = zaobísť sa
 2 V fare a meno [ˈfaːre a ˈmeːno], irr, fatto (di) = zaobísť sa
-2 PHR far cadere [far kaˈdeːre] = pustiť
-2 PHR lasciar cadere [laˈʃːar kaˈdeːre] = pustiť
 2 V colpire [kolˈpiːre], isc = upútať
 2 V venire in mente [veˈniːre in ˈmente], irr, venuto, essere = napadnúť
 2 V saltare [salˈtaːre], essere = zrušiť sa
@@ -542,7 +524,3 @@
 3 AN percorribile [perkoˈrːiːbile] = priechodný
 3 V vagare [vaˈɡaːre] = blúdiť
 3 V errare [eˈrːaːre] = blúdiť
-
-# more
-2 PHR ovunque [oˈvuŋkwe] = kdekoľvek
-3 PHR dovunque [doˈvuŋkwe] = kdekoľvek

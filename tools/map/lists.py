@@ -86,8 +86,8 @@ AT_DEG = 0.1    # (a row known only by its name and place: the same row when its
 
 def key(cols, values):
     r = dict(zip(cols, values))
-    if cols and cols[0] == "river" and r.get("river"):     # (the rivers' list: by its id -- two rows may share an item, the
-        return f"river:{r['river']}"                        #  Amazon and its arm; the dams' `river` is a name)
+    if cols and cols[0] == "river" and r.get("river"):     # (the rivers' list: by its id -- its item, else name@mouth; the dams'
+        return f"river:{r['river']}"                        #  `river` is a name)
     for k in KEYS:
         if r.get(k):
             return f"{k}:{r[k]}"

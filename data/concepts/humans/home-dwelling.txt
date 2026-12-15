@@ -1,5 +1,7 @@
 # house-and-property
 N dom
+PHR doma
+PHR domov
 N domov
 N výšková budova
 N obytný dom

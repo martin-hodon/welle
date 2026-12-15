@@ -85,7 +85,7 @@ const dicts = {}, paradigms = {}, voice = createVoice();
 const loadLang = async (l) => {
   if (dicts[l]) return dicts[l];
   const d = await loadLanguage(l);
-  if (l === "de") await DE.loadMorphology("data/rules/de/morphology.txt");   // (the German tables: de/morph.js reads them first)
+  if (l === "de") await DE.loadMorphology("data/rules/de/");   // (the German tables: de/morph.js reads them first)
   // the components of every word's parts (ver|laufen: ver, laufen) that are words themselves -> the words sharing them
   // Chinese: the pinyin as typed -- its letters without tone marks (nihao) and its tones as digits (3 3), so that nihao,
   // ni3hao3 and nǐhǎo all find 你好
@@ -241,7 +241,7 @@ function showResults() {
   if (listView) return showMyList();
   if (scenesView && !compare) return showScenes();
   const list = $("results"); list.replaceChildren();
-  if (!query.trim() && topic) return showTopic();
+  if (!query.trim() && (topic || posf)) return showTopic();   // (nothing typed, a category or a part of speech chosen: its words)
   const found = lookup(query), q = query.trim();
   const comp = lang === "zh" && [...q].length === 1 && dict.hanzi?.has(q) ? q : null;   // (a character or component typed: its component view too)
   $("no-results").hidden = !(q && !found.length && !comp);
@@ -261,7 +261,27 @@ const inTopic = (e) => !topic || pathOf(e) === topic || pathOf(e).startsWith(top
 // one stays on. Both filters narrow every view: `kept`
 let freqs = new Set([1, 2, 3]);
 const FREQ_KEY = "dictionary:freq";
-const kept = (e) => freqs.has(e.freq) && inTopic(e);
+const kept = (e) => freqs.has(e.freq) && inPos(e) && inTopic(e);
+// THE PART-OF-SPEECH FILTER: one part of speech shown (verbs only), or all -- a select beside the others, narrowing
+// every view as they do; its numbers: the words of each at the FREQ levels and the category chosen
+let posf = "";
+const POS_KEY = "dictionary:pos";
+const POS_ORDER = ["N", "V", "AN", "AV", "PRE", "P", "CON", "ART", "NUM", "PAR", "INT", "PHR"];
+const inPos = (e) => !posf || e.pos === posf;
+function showPoses() {
+  const count = new Map();
+  for (const e of dict.entries) if (freqs.has(e.freq) && inTopic(e)) count.set(e.pos, (count.get(e.pos) ?? 0) + 1);
+  const poses = [...count.keys()].sort((a, b) => (POS_ORDER.indexOf(a) + 1 || 99) - (POS_ORDER.indexOf(b) + 1 || 99));
+  if (posf && !count.has(posf)) poses.push(posf);   // (the one chosen stays, at 0, till changed)
+  const all = [...count.values()].reduce((a, b) => a + b, 0);
+  $("posf").replaceChildren(new Option(`${t("pos-all")} (${all})`, ""), ...poses.map((p) => new Option(`${t("pos." + p)} (${count.get(p) ?? 0})`, p)));
+  $("posf").value = posf;
+}
+function choosePos(value) {
+  posf = value; try { localStorage.setItem(POS_KEY, posf); } catch { /* (storage blocked) */ }
+  showTopics();
+  if (open) { history.pushState(null, "", "#" + lang); showList(); } else showResults();
+}
 function showFreqs() {
   for (const box of document.querySelectorAll("#freq input")) { box.checked = freqs.has(Number(box.value)); box.parentElement.classList.toggle("chosen", box.checked); }
 }
@@ -282,7 +302,7 @@ async function loadLabels() {
 function showTopics() {
   // (every category of the language listed; its number: its words at the FREQ levels shown)
   const count = new Map();
-  for (const e of dict.entries) { const p = pathOf(e).split("/"); for (let n = 1; n <= 3; n++) { const k = p.slice(0, n).join("/"); count.set(k, (count.get(k) ?? 0) + (freqs.has(e.freq) ? 1 : 0)); } }
+  for (const e of dict.entries) { const p = pathOf(e).split("/"); for (let n = 1; n <= 3; n++) { const k = p.slice(0, n).join("/"); count.set(k, (count.get(k) ?? 0) + (freqs.has(e.freq) && inPos(e) ? 1 : 0)); } }
   const keys = [...count.keys()], groups = keys.filter((k) => !k.includes("/")).sort((a, b) => nameOf(a).localeCompare(nameOf(b)));
   const opt = (k, label) => new Option(`${label} (${count.get(k)})`, k);
   $("topic").replaceChildren(new Option(t("all-categories"), ""), ...groups.map((g) => {
@@ -297,6 +317,7 @@ function showTopics() {
   $("section").hidden = secs.length < 2;
   $("section").replaceChildren(new Option(t("all-sections"), top), ...secs.map((k) => opt(k, nameOf(k))));
   $("section").value = topic.split("/").length === 3 ? topic : top;
+  showPoses();
 }
 function chooseTopic(value) {
   topic = value; try { localStorage.setItem(TOPIC_KEY, topic); } catch { /* (storage blocked) */ }
@@ -307,7 +328,7 @@ function chooseTopic(value) {
 function showTopic() {
   const list = $("results"); $("no-results").hidden = true;
   const all = dict.entries.filter(kept).sort((a, b) => a.freq - b.freq || a.rank - b.rank || a.order - b.order);
-  list.append(el("div", "mute topic-count", `${nameOf(topic)} · ${all.length}`));
+  list.append(el("div", "mute topic-count", [topic && nameOf(topic), posf && t("pos." + posf), all.length].filter(Boolean).join(" · ")));
   paged(list, all, (e) => resultRow(e, rowStar(e)), { pictured: true });
 }
 
@@ -1106,6 +1127,8 @@ export async function start() {
   for (const box of document.querySelectorAll("#freq input")) box.onchange = () => chooseFreq(box);
   showFreqs();
   $("topic").onchange = () => chooseTopic($("topic").value);
+  try { posf = localStorage.getItem(POS_KEY) ?? ""; } catch { /* (none kept) */ }
+  $("posf").onchange = () => choosePos($("posf").value);
   $("section").onchange = () => chooseTopic($("section").value);
   const h = fromHash();
   await useLang(h?.lang ?? learning());

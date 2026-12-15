@@ -257,7 +257,6 @@
 2 AN digitale [didʒiˈtaːle] = digitálny
 2 N la digitalizzazione [didʒitaliddzatˈtsjoːne], digitalizzazioni = digitalizácia
 2 V digitalizzare [didʒitalidˈdzaːre] = digitalizovať
-2 PHR intelligenza artificiale [intelːiˈdʒɛntsa artifiˈtʃaːle] = umelá inteligencia
 2 N l'intelligenza artificiale (f) [intelːiˈdʒɛntsa artifiˈtʃaːle], intelligenze artificiali = umelá inteligencia
 2 N l'IA (f) [iˈa], IA = umelá inteligencia
 2 N il server [ˈsɛrver], server = server

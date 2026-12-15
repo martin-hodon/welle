@@ -1,0 +1,17 @@
+# THE NOUNS (js/deutsch/de/morph.js, with morphology.txt -- its notation): the genitive's -s or -es, the n-declension,
+# the mixed one. (A noun's plural is the dictionary's.)
+
+# ---- nouns -----------------------------------------------------------------------------------------------------------
+# genitive singular of a masculine or neuter noun: -es after these endings or for one syllable, else -s
+NOUN:
+gen-es-after = s | ß | x | z | sch | st
+# (a one-syllable loanword: -s only -- des Chefs, des Jobs, not "des Chefes")
+gen-s-only   = Chef | Job | Team | Fan | Star | Song | Klub | Club | Shop | Trend | Hit | Chip | Clip | Check | Snack | Boss | Pub
+# the N-DECLENSION: masculine nouns with -(e)n in every form but the nominative singular (der Junge, den Jungen) --
+# those ending so whose plural is the singular + -(e)n, and these words
+weak-endings = e | ent | ant | ist | oge | at | ad | soph | graf | nom | et
+weak-words   = Satellit | Bandit | Christ | Katholik | Architekt | Leopard | Spatz | Fink | Mensch | Herr | Held | Bär | Prinz | Graf | Narr | Nachbar | Bauer | Fürst | Kamerad | Soldat | Pilot | Astronaut | Planet | Rebell
+# (noun.not-weak and noun.mixed also cover compounds ending so: Stausee, Vorname)
+not-weak     = Käse | See | Staat
+# the MIXED declension: -n, and -ns in the genitive (der Name, den Namen, des Namens)
+mixed        = Name | Gedanke | Buchstabe | Glaube | Wille | Friede | Funke | Same | Haufe

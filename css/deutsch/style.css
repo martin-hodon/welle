@@ -24,6 +24,8 @@ body[data-mode="vocabReverse"] { --accent: #7c3aed; }
 [hidden] { display: none !important; }        /* (a display rule must not show what is hidden) */
 body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.45 system-ui, sans-serif; }
 main { max-width: 600px; margin: 0 auto; padding: 16px; }
+/* the grammar's Rules: its tables as wide as the screen allows (up to 1100px) -- every other view stays narrow */
+body[data-view="trainer"][data-mode^="rules:"] main { max-width: 1100px; }
 h1 { margin: 4px 0 14px; font-size: 24px; }
 
 /* the articles, wherever they are shown */
@@ -103,14 +105,8 @@ button, select { font: inherit; color: inherit; background: var(--card); border:
 .stats th:first-child, .stats td:first-child { text-align: left; overflow-wrap: anywhere; }
 .stats tr.total td { font-weight: 700; color: var(--accent); }
 
-/* the welcome */
-.welcome { background: var(--card); border: 1px solid var(--line); border-top: 5px solid var(--accent); border-radius: 16px;
-           padding: 36px 20px; text-align: center; }
-.welcome h2 { font-size: 30px; margin: 0 0 8px; }
-.welcome p { color: var(--mute); margin: 0 0 22px; }
-.welcome form { display: flex; flex-direction: column; gap: 12px; align-items: center; }
-.welcome input { font: inherit; font-size: 20px; padding: 10px 14px; border: 2px solid var(--line); border-radius: 10px;
-                 background: var(--bg); color: var(--ink); text-align: center; width: min(320px, 100%); }
+/* the loading line, before the exercises */
+.loading-line { color: var(--mute); text-align: center; padding: 36px 20px; margin: 0; }
 .version { margin: 6px 0 0; color: var(--mute); font-size: 13px; }
 .version button { font-size: 13px; padding: 3px 9px; }
 /* a newer version online: one line over whatever is shown (ui.showVersion) */
@@ -118,10 +114,6 @@ button, select { font: inherit; color: inherit; background: var(--card); border:
                background: var(--card); font-size: 15px; display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; justify-content: space-between; }
 .update-note[hidden] { display: none; }
 .update-note button { font-size: 15px; padding: 4px 12px; }
-.welcome-stats { display: grid; gap: 6px; margin: 0 auto 24px; font-size: 17px; }
-.welcome-stats .label { display: inline-block; min-width: 5.5em; color: var(--mute); font-size: 13px; text-transform: uppercase;
-                        letter-spacing: .05em; }
-.big { font-size: 20px; font-weight: 650; padding: 12px 34px; background: var(--accent); border-color: var(--accent); color: #fff; }
 
 /* the result, at once and on the whole card: tint, border, a big badge, a bounce or a shake */
 .card { position: relative; transition: background-color .15s; }
@@ -378,6 +370,8 @@ body[data-group="sentences"] #prompt { font-size: 24px; line-height: 1.35; }
 .ladder .rung-text .new { font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
 .ladder .rung-rules { margin: 4px 0 0; padding-left: 18px; font-size: 14px; color: var(--mute); }
 .ladder .rung-rules b { color: var(--ink); font-weight: 600; }
+.ladder .rule-lines { margin: 4px 0 2px; padding-left: 22px; }   /* (the adjective order, a line each; the noun marked) */
+.ladder .rule-lines li.noun { color: var(--ink); font-weight: 600; }
 .ladder .ladder-own { display: flex; gap: 8px; margin: 6px 0 4px; }
 .ladder .ladder-input { flex: 1; min-width: 0; font: inherit; padding: 7px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); }
 .ladder .ladder-unchecked { margin: 4px 0; font-size: 14px; color: #b45309; }
@@ -394,7 +388,7 @@ body[data-group="sentences"] #prompt { font-size: 24px; line-height: 1.35; }
 .ladder .tree-words { overflow-wrap: anywhere; }
 .ladder .tree-pos { font-size: 12px; color: var(--mute); margin-left: 6px; }
 /* the dictionary's category filter (in ☰): a group or topic, then its section */
-.menu #topic, .menu #section { flex: 1 1 100%; min-width: 0; }
+.menu #topic, .menu #section, .menu #posf { flex: 1 1 100%; min-width: 0; }
 .topic-count { margin: 4px 0 6px; font-size: 14px; }
 .stats-roots { display: block; margin: 4px 0 8px; font-size: 14px; cursor: pointer; }
 /* the dictionary's FREQ filter: three toggles, on = shown; the box itself hidden, the chip is the box */
@@ -439,6 +433,37 @@ body[data-group="sentences"] #prompt { font-size: 24px; line-height: 1.35; }
 
 /* ---- the dictionary side by side (⇄): a row a concept, a column a language --------------------------------------------- */
 .compare-langs { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; }
+/* LISTS (as the map's): what is listed, of which type -- two selects over the words */
+/* the grammar's Rules (engine/rules.js): a kind of word form a table -- its rules' endings, each with its example's
+   forms under them --, or a list of words */
+.rules-table { border-collapse: collapse; width: 100%; margin: 4px 0 10px; font-size: 13px; }
+.rules-table th, .rules-table td { padding: 4px 5px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.rules-table th { color: var(--mute); font-weight: 600; font-size: 11px; }
+.rules-table code { font-family: inherit; font-weight: 650; }
+.rules-table tr.rule-standard { background: var(--bg); }
+.rules-table td.rule-next code { color: var(--mute); }
+.rules-table .rule-example { color: var(--mute); font-size: 12px; }
+.rules-table .rule-use + .rule-use { margin-top: 6px; }
+.rules-forms { table-layout: fixed; }
+.rules-forms .col-pattern { width: 19%; } .rules-forms .col-cut { width: 9%; } .rules-forms .col-person { width: 12%; }
+.rules-forms td, .rules-forms th { overflow-wrap: anywhere; }
+.rules-grid, .rules-list { table-layout: fixed; }
+.rules-grid .col-head { width: 16%; } .rules-grid .col-cell { width: 21%; }
+.rules-grid th.row-head { color: inherit; font-size: 13px; font-weight: 650; }
+.rules-grid td, .rules-grid th { overflow-wrap: anywhere; }
+.rules-table tr.rule-first td { border-top: 2px solid var(--line); }
+.rules-list td { font-size: 14px; overflow-wrap: anywhere; }
+.rules-list .col-word { width: 24%; } .rules-list .col-extra { width: 40%; } .rules-list .col-sk { width: 36%; }
+.rules-list .col-sentence { width: 52%; } .rules-list .col-sk-narrow { width: 24%; }
+.rules-order { table-layout: fixed; }
+.rules-order .col-order-name { width: 28%; } .rules-order .col-order { width: 18%; } .rules-order .col-order-verb { width: 18%; }
+.rules-order td { overflow-wrap: anywhere; vertical-align: top; }
+.rules-help { font-size: 13px; margin: -4px 0 8px; }
+.rules-list .rule-word { font-weight: 650; }
+.rules-table a.rule-link { color: inherit; text-decoration: none; }
+.rules-table a.rule-link:hover { color: var(--accent); }
+.rules-list .irregular-form { color: var(--wrong); }
+.rules .table-wrap { overflow-x: auto; }
 .compare-langs .chip { display: inline-flex; gap: 4px; align-items: center; border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; font-size: 14px; cursor: pointer; background: var(--card); }
 .compare-langs .chip.chosen { border-color: var(--accent); }
 .compare-langs input { margin: 0; accent-color: var(--accent); }
@@ -519,8 +544,5 @@ body[data-group="sentences"] #prompt { font-size: 24px; line-height: 1.35; }
 .passage-bar { display: flex; align-items: center; gap: 10px; margin: 12px 0 24px; position: sticky; bottom: 0; padding: 8px 0; background: var(--bg, #f2f2f7); }
 .passage-bar input[type=range] { flex: 1; }
 .passage-bar span { font-size: 13px; white-space: nowrap; }
-.welcome-links { display: flex; justify-content: center; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
-.welcome-links a { padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); text-decoration: none; background: var(--bg); }
-.welcome-links a:hover { border-color: var(--accent); }
-.welcome .loading { animation: wl-pulse 1.4s ease-in-out infinite; }
+.loading-line .loading { animation: wl-pulse 1.4s ease-in-out infinite; }
 @keyframes wl-pulse { 50% { opacity: .4; } }

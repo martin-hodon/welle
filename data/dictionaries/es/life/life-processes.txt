@@ -96,7 +96,6 @@
 1 V estar despierto [esˈtaɾ desˈpjeɾto], irr = bdieť
 2 V quedarse dormido [keˈðaɾse doɾˈmiðo] = prespať
 2 V dormir bien [doɾˈmiɾ ˈbjen] = vyspať sa
-2 PHR hibernar [iβeɾˈnaɾ] = prezimovať
 2 V despertar [despeɾˈtaɾ], e>ie = prebudiť sa
 2 AN incansable [inkanˈsaβle] = neúnavný
 2 AN agotado [aɣoˈtaðo], agotada = vyčerpaný
@@ -200,7 +199,6 @@
 1 N la sed [seð], sedes = smäd
 1 AN sediento [seˈðjento], sedienta = smädný
 1 N el apetito [apeˈtito], apetitos = chuť do jedla
-1 PHR buen provecho [ˈbwem pɾoˈβetʃo] = dobrú chuť
 1 V alimentar [alimenˈtaɾ] = kŕmiť
 1 N el alimento [aliˈmento], alimentos = potrava
 2 V pasar hambre [paˈsaɾ ˈambɾe] = hladovať

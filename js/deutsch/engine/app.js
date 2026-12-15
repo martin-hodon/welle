@@ -1,4 +1,4 @@
-// The trainer: welcome the learner, then ask a question, take the answer, log it, schedule, show feedback and
+// The trainer: ask a question, take the answer, log it, schedule, show feedback and
 // statistics, ask the next. Two groups of exercises: WORDS (a word asked by spaced repetition, srs.js) and GRAMMAR
 // (a sentence made for the language learned, engine/practice.js: its syntax -- the word order --, its morphology -- a
 // form left out --, and the overview of both with examples). The page speaks the learner's own language (engine/text.js; Slovak until chosen in the settings), the
@@ -16,6 +16,7 @@ import * as ui from "./ui.js";
 import { createVoice, loadProsody } from "./speak.js";
 import { startOffline, keptVersion, onlineVersion, update } from "./offline.js";
 import { createPractice } from "./practice.js";
+import { showRules } from "./rules.js";
 import { loadText, t } from "./text.js";
 import { pictureFor, loadPictures } from "./pictures.js";
 
@@ -57,30 +58,25 @@ export async function start() {
   storage = await openStorage();
   pair = { ...pair, ...(await storage.getSetting("pair")), learn: learning() };   // (the language learned: the header's flag, the one record)
   if (pair.other !== (document.documentElement.lang || "sk")) await useText(pair.other);
-  ui.showLoading();   // (the welcome's title and a "loading" line while the dictionary comes -- not an empty box)
+  ui.showLoading();   // (a "loading" line while the dictionary comes -- not an empty box)
   try {
-    await loadMorphology("data/rules/de/morphology.txt");   // (the morphology: a German plural's sound)
+    await loadMorphology("data/rules/de/");   // (the morphology: a German plural's sound)
   } catch (error) {
-    return ui.showEmpty(t("load-failed", { error: error.message }));
+    return ui.showFailed(t("load-failed", { error: error.message }));
   }
   view = { ...view, ...(await storage.getSetting("view")) };
   if (view.mode) mode = view.mode;
   try { await usePair(pair); } catch (error) {
-    return ui.showEmpty(t("load-failed", { error: error.message }));
+    return ui.showFailed(t("load-failed", { error: error.message }));
   }
   answers = await storage.allAnswers();
   cards = buildCards(answers);
 
-  // the offline copy (sw.js): kept in the browser, updated only from the welcome screen
+  // the offline copy (sw.js): kept in the browser, updated from the ☰ settings
   if (await startOffline()) ui.showVersion(await keptVersion(), { check: onlineVersion, update });
   // the language chosen in the header: the exercises in it (the kind kept), before or after Learn
   onLearn(async (code) => { await usePair({ ...pair, learn: code }); storage.setSetting("pair", pair); if (begun) { await showFilters(); ask(); } });
-  // (the welcome once a visit: after Learn was clicked, coming back -- from the dictionary -- goes straight to the questions)
-  const was = (() => { try { return sessionStorage.getItem("trainer:begun") === "1"; } catch { return false; } })();
-  const more = moreHash();   // (a ☰ section asked for: straight to it)
-  window.addEventListener("hashchange", () => { if (moreHash() && !begun) learn(); });   // (a ☰ section asked for from the welcome: past it)
-  if (was || more) await learn();
-  else ui.showWelcome(summarize(answers, null, startOfToday()).all, summarize(answers, null).all, learn);
+  await learn();   // (no welcome: straight to the exercise last chosen)
 }
 let begun = false;
 
@@ -97,7 +93,6 @@ const say = (ipa) => {   // -> ms it speaks; what was said can be heard again (u
 async function learn() {
   if (begun) return;
   begun = true;
-  try { sessionStorage.setItem("trainer:begun", "1"); } catch { /* (storage blocked: the welcome shows again) */ }
   ui.showTrainer();
   const speech = { level: 2, kind: "man", tempo: 1, natural: true, ...(await storage.getSetting("speech")) };   // (medium, a man, the language's tempo, the natural voice: until chosen)
   Object.assign(voice, { level: speech.level, kind: speech.kind, tempo: speech.tempo, natural: speech.natural !== false });
@@ -174,7 +169,7 @@ function chooseMode(name) {
 // an exercise's name: this pair's mode's label, else one made from its key (an answer of another pair in the recorded
 // data: vocab:es-sk -> Español → Slovensky, order:fr -> Syntax (Français); irregular:en -- the irregular verbs once asked
 // as words, now the Morphology's "irregular verbs" switch)
-const KINDS = { order: "syntax", forms: "morphology", ladder: "ladder", overview: "overview", irregular: "irregular-verbs" };
+const KINDS = { order: "syntax", forms: "morphology", ladder: "ladder", overview: "overview", rules: "rules", irregular: "irregular-verbs" };
 const labelOfMode = (m) => {
   if (MODES[m]) return t(MODES[m].label);
   const [kind, rest = ""] = m.split(":"), [a, b] = rest.split("-"), name = (l) => LANGS[l]?.name ?? l;
@@ -189,6 +184,7 @@ function ask() {
   if (kind === "order") return askOrder();
   if (kind === "forms") return askForms();
   if (kind === "overview") return showOverview();
+  if (kind === "rules") { current = null; return showRules(pair.learn, dict).then(() => showProgress()); }
   if (kind === "ladder") return showLadder();
   return askWord();
 }

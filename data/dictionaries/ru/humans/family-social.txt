@@ -145,12 +145,10 @@
 1 AN чужой [tɕuˈʐoj] = cudzí
 2 V жениться [ʐɨˈnʲitsə], - (на + П) = oženiť sa
 2 AN женатый [ʐɨˈnatɨj] = ženatý
-2 PHR сделать предложение [ˈzdʲelətʲ prʲɪdlɐˈʐenʲɪjə] = požiadať o ruku
 2 N брак [brak], м, браки = manželstvo
 2 N супруги [suˈprugʲɪ], мн, супруги = manželský pár
 2 N развод [rɐzˈvot], м, разводы = rozvod
 2 AN разведённый [rəzvʲɪˈdʲonːɨj] = rozvedený
-2 PHR развестись [rəzvʲɪsʲˈtʲisʲ] (с + Т) = rozviesť sa
 2 N помолвка [pɐˈmolfkə], ж, помолвки = zásnuby
 2 N жених [ʐɨˈnʲix], м, женихи = snúbenec
 2 V договариваться [dəɡɐˈvarʲɪvətsə], договориться (о + П) = dohodnúť si stretnutie
@@ -173,7 +171,6 @@
 2 N спутница жизни [ˈsputnʲɪtsə ˈʐɨznʲɪ], ж, спутницы жизни = životná partnerka
 2 AV дружелюбно [druʐɨˈlʲubnə] = priateľsky
 2 AV добровольно [dəbrɐˈvolʲnə] = dobrovoľne
-3 PHR просить руки [prɐˈsʲitʲ ˈrukʲɪ] = požiadať o ruku
 3 N супруг [suˈpruk], м, супруги = manželský partner
 3 V обручаться [ɐbruˈtɕatsə], обручиться (с + Т) = zasnúbiť sa
 3 N любовник [lʲuˈbovnʲɪk], м, любовники = milenec
@@ -229,7 +226,6 @@
 2 N приветствие [prʲɪˈvʲetstvʲɪjə], с, приветствия = pozdrav
 2 V приветствовать [prʲɪˈvʲetstvəvətʲ], поприветствовать = privítať
 2 N приветствие [prʲɪˈvʲetstvʲɪjə], с, приветствия = privítanie
-2 PHR тепло встретить [tʲɪpˈlo ˈfstrʲetʲɪtʲ] = privítať
 2 V представлять [prʲɪtstɐˈvlʲatʲ], представить (Д) = predstaviť
 2 V знакомить [znɐˈkomʲɪtʲ], познакомить (с + Т) = predstaviť
 2 N прощание [prɐˈɕːanʲɪjə], с, прощания = rozlúčka

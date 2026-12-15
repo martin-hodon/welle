@@ -31,18 +31,14 @@
 1 AV esta vez [ˈesta βeθ] = tentoraz
 1 P ese [ˈese] = tamten
 1 P tal [tal] = taký
-1 PHR tal [tal] = taký
 1 P esto [ˈesto] = tento
 1 P eso [ˈeso] = tamten
 2 P aquel [aˈkel] = tamten
-2 PHR semejante [semeˈxante] = taký
 
 # interrogative-and-relative
 1 P quién [kjen] = kto
 1 P qué [ke] = čo
 1 P cuál [kwal] = ktorý
-1 PHR qué tipo de [ke ˈtipo ðe] = aký
-2 PHR qué clase de [ke ˈklase ðe] = aký
 
 # indefinite
 1 P se [se] = sa (neurčitý podmet)
@@ -52,7 +48,6 @@
 1 P alguno [alˈɣuno] = niektorý
 1 P los dos [los ˈðos] = obaja
 1 P varios [ˈbaɾjos] = niekoľkí
-1 PHR un poco [um ˈpoko] = trochu
 1 P ninguno [niŋˈɡuno] = žiadny
 2 P uno [ˈuno] = sa (neurčitý podmet)
 2 P ambos [ˈambos] = obaja

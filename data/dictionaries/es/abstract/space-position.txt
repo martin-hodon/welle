@@ -16,11 +16,9 @@
 1 N la habitación [aβitaˈθjon], habitaciones = miestnosť
 1 N la sala [ˈsala], salas = miestnosť
 1 N la zona [ˈθona], zonas = oblasť
-2 PHR en el lugar [en el luˈɣaɾ] = na mieste
 2 N la posición [posiˈθjon], posiciones = pozícia
 2 N la ubicación [uβikaˈθjon], ubicaciones = poloha
 2 V almacenar [almaθeˈnaɾ] = skladovať
-2 PHR ser capaz [seɾ kaˈpaθ] (de) = byť schopný
 2 V trasladar [tɾaslaˈðaɾ] = presunúť
 2 N la posición [posiˈθjon], posiciones = postavenie
 2 N la situación [sitwaˈθjon], situaciones = postavenie
@@ -116,7 +114,6 @@
 2 V dejar atrás [deˈxaɾ aˈtɾas] = zanechať
 2 PRE junto a [ˈxunto a] = vedľa
 2 AV de paso [de ˈpaso] = popri tom
-2 PHR justo al lado [ˈxusto al ˈlaðo] = hneď vedľa
 2 V estar enfrente [esˈtaɾ emˈfɾente], irr (de) = stáť oproti
 2 AV todo alrededor [ˈtoðo alreðeˈðoɾ] = dookola
 2 AV desde dentro [ˈdesðe ˈdentɾo] = zvnútra
@@ -157,9 +154,7 @@
 # direction-distance
 1 N la dirección [diɾekˈθjon], direcciones = smer
 1 N el sentido [senˈtiðo], sentidos = smer
-1 PHR hacia [ˈaθja] = smerom k
 1 N la distancia [disˈtanθja], distancias = diaľka
-1 PHR cerca [ˈθeɾka] (de) = v blízkosti
 1 AV a la izquierda [a la iθˈkjeɾða] = vľavo
 1 AV a la derecha [a la deˈɾetʃa] = vpravo
 1 AV arriba [aˈriβa] = hore
@@ -181,7 +176,6 @@
 1 AV lejos [ˈlexos] = ďaleko
 1 AV cerca [ˈθeɾka] = blízko
 2 V dirigir [diɾiˈxiɾ] = nasmerovať
-2 PHR en dirección a [en diɾekˈθjon a] = smerom k
 2 AN lejano [leˈxano], lejana = vzdialený
 2 AN distante [disˈtante] = vzdialený
 2 AN cercano [θeɾˈkano], cercana = blízky
@@ -200,17 +194,11 @@
 2 PRE a lo largo de [a lo ˈlaɾɣo de] = pozdĺž
 2 PRE a través de [a tɾaˈβes de] = cez
 2 AV a través [a tɾaˈβes] = skrz
-2 PHR por delante de [poɾ deˈlante de] = okolo
 2 PRE más allá de [mas aˈʎa de] = na druhej strane
 2 PRE al otro lado de [al ˈotɾo ˈlaðo de] = na druhej strane
 2 N el más allá [mas aˈʎa], - = onen svet
-2 PHR de antemano [de anˈtemano] = vopred
-2 PHR por adelantado [poɾ aðelanˈtaðo] = vopred
 2 AN separado [sepaˈɾaðo], separada = oddelený
 2 AV en otro sitio [en ˈotɾo ˈsitjo] = inde
-2 PHR al aire libre [al ˈaiɾe ˈliβɾe] = vonku
-2 PHR en el sentido de las agujas del reloj [en el senˈtiðo de las aˈɣuxas del reˈlox] = v smere hodinových ručičiek
-2 PHR en sentido contrario a las agujas del reloj [en senˈtiðo konˈtɾaɾjo a las aˈɣuxas del reˈlox] = proti smeru hodinových ručičiek
 2 N la carrera [kaˈreɾa], carreras = beh
 2 N la huella [ˈweʎa], huellas = stopa
 2 N el rastro [ˈrastɾo], rastros = stopa
@@ -390,7 +378,6 @@
 2 V forzar [foɾˈθaɾ], o>ue = prinútiť
 2 V escapar [eskaˈpaɾ] (de) = uniknúť
 2 V arreglárselas [areɣˈlaɾselas] = zaobísť sa
-2 PHR dejar caer [deˈxaɾ kaˈeɾ] = pustiť
 2 V destacar [destaˈkaɾ] = upútať
 2 V ocurrirse [okuˈriɾse] = napadnúť
 2 V cancelarse [kanθeˈlaɾse] = zrušiť sa
@@ -495,7 +482,3 @@
 3 AN transitable [tɾansiˈtaβle] = priechodný
 3 V vagar [baˈɣaɾ] = blúdiť
 3 V deambular [deambuˈlaɾ] = blúdiť
-
-# more
-1 PHR donde sea [ˈdonde ˈsea] = kdekoľvek
-2 PHR en cualquier parte [en kwalˈkjeɾ ˈpaɾte] = kdekoľvek

@@ -169,7 +169,7 @@
 3 AN hohl [hoːl] = dutý, prázdny
 - 3 V aus_höhlen [ˈaʊshøːlən], hat (A) = vyhĺbiť, vydlabať
 3 N die Spalte [ˈʃpaltə], Spalten = stĺpec, štrbina
-- 3 V spalten [ˈʃpaltən], spaltet/spaltete/gespalten [ˈʃpaltət/ˈʃpaltətə/ɡəˈʃpaltən], hat (A) = štiepiť, rozdeliť
+- 3 V spalten [ˈʃpaltən], hat (A) = štiepiť, rozdeliť
 - 3 N die Spaltung [ˈʃpaltʊŋ], Spaltungen = rozštiepenie, rozkol
 3 N die Textur [tɛksˈtuːɐ], Texturen = textúra
 3 N die Beule [ˈbɔʏlə], Beulen = hrča, vypuklina

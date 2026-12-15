@@ -12,11 +12,20 @@
 //                            adjectives by a word list of its own (French beau, vieux before; the rest after)
 //   ao.bare(a)               (Chinese) said without 的, next to the noun
 
+// THE FILE: the kinds a line in the sentence's order, `noun` among them (above it before the noun, below it after);
+// `BARE kinds ...` a line of its own. Read into one ranking, the nearest to the noun first (NEAR: those after it, then
+// those before it from the noun outward), and the kinds after it (AFTER) -- parseAdjOrder(text), the ladder's too
+export function parseAdjOrder(text) {
+  const lines = text.split("\n").map((s) => s.split(/\s--\s/)[0].trim()).filter((s) => s && !s.startsWith("#"));
+  const order = lines.filter((s) => /^[a-z]+$/.test(s)), at = order.indexOf("noun");
+  const before = at < 0 ? order : order.slice(0, at), after = at < 0 ? [] : order.slice(at + 1);
+  const bare = (lines.find((s) => s.split(/\s+/)[0] === "BARE") ?? "").split(/\s+/).slice(1);
+  return { NEAR: [...after, ...before.slice().reverse()], AFTER: new Set(after), BARE: new Set(bare), before, after };
+}
+
 export async function loadAdjOrder(base, lang, meaning) {
   const r = await fetch(`${base}data/rules/${lang}/adjectives.txt`).catch(() => null);
-  const lines = r?.ok ? (await r.text()).split("\n").map((s) => s.split(/\s--\s/)[0].trim()).filter((s) => s && !s.startsWith("#")) : [];
-  const line = (key) => (lines.find((s) => s.split(/\s+/)[0] === key) ?? "").split(/\s+/).slice(1);
-  const NEAR = line("NEAR"), AFTER = new Set(line("AFTER")), BARE = new Set(line("BARE"));
+  const { NEAR, AFTER, BARE } = parseAdjOrder(r?.ok ? await r.text() : "");
   const kind = (a) => meaning?.adjKind(a) ?? null;
   const dist = (a) => { const i = NEAR.indexOf(kind(a)); return i < 0 ? NEAR.length : i; };   // (no kind: the farthest)
   const nearest = (adjs) => adjs.map((a, i) => [a, i]).sort((x, y) => dist(x[0]) - dist(y[0]) || x[1] - y[1]).map((x) => x[0]);

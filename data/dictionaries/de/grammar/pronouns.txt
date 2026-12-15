@@ -29,7 +29,6 @@
 1 P dies [diːs] = tento
 2 P jener [ˈjeːnɐ] = tamten, onen
 2 P solcher [ˈzɔlçɐ] = taký
-- 1 PHR so ein [zoː ˈaɪn] = taký
 2 P solch [zɔlç] = taký
 
 # interrogative-and-relative
@@ -37,7 +36,6 @@
 - 2 P irgend|wer [ˈɪʁɡəntveːɐ] = niekto, ktokoľvek
 1 P was [vas] = čo
 1 P welcher [ˈvɛlçɐ] = ktorý, aký
-- 1 PHR was für ein [vas fyːɐ ˈaɪn] = aký
 
 # indefinite
 1 P man [man] = sa (neurčitý podmet), človek
@@ -46,7 +44,6 @@
 1 P niemand [ˈniːmant] = nikto
 2 P mancher [ˈmançɐ] = niektorý, mnohý
 2 P beide [ˈbaɪdə] = obaja, obidva
-2 PHR ein bisschen [aɪn ˈbɪsçən] = trochu, troška
 3 P jeder|mann [ˈjeːdɐman] = každý človek, každý
 3 P jeglicher [ˈjeːɡlɪçɐ] = akýkoľvek, každý
 3 P etliche [ˈɛtlɪçə] = niekoľkí, mnohí

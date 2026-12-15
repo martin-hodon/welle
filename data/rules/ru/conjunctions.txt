@@ -1,0 +1,57 @@
+# RUSSIAN CONJUNCTIONS (the Rules view's list: js/deutsch/engine/lists.js) -- by what they join, each with an
+# example: `word = what it joins, the comma: example`. Every conjunction of the dictionary is here (tools/deutsch/grammarcheck.mjs). A comma before a
+# subordinate clause, always.
+# After the =, a use of the word a part, `|`-separated: what it joins -- `clauses` whole clauses, `members` sentence
+# members, words and phrases --, then the comma at the joint -- `comma`, `no comma`, `comma optional`, `comma if first`
+# (only when the subordinate clause comes first) --, then `:` and an example; a word that does both: two parts.
+
+joining:
+и = clauses, comma: Я готовлю, и ты накрываешь на стол. | members, no comma: хлеб и молоко
+а = clauses, comma: Я работаю, а он спит. | members, comma: Не сегодня, а завтра.
+но = clauses, comma: Это дорого, но это хорошо. | members, comma: дорого, но хорошо
+или = clauses, comma: Ты придёшь, или ты останешься? | members, no comma: Чай или кофе?
+или же = clauses, comma: Позвони, или же напиши. | members, no comma: Сегодня или же завтра.
+либо = clauses, comma: Либо ты придёшь, либо я уйду. | members, comma: Либо сегодня, либо завтра.
+а также = members, comma: Он говорит по-английски, а также по-французски.
+плюс = members, no comma: Два плюс два — четыре.
+так что = clauses, comma: Шёл дождь, так что я остался дома.
+так и = members, comma: Как дети, так и взрослые.
+ибо = clauses, comma: Он остался, ибо шёл дождь.
+
+subordinate:
+что = clauses, comma: Он говорит, что придёт завтра.
+чтобы = clauses, comma: Я говорю это, чтобы ты знал.
+потому что = clauses, comma: Я дома, потому что идёт дождь.
+так как = clauses, comma: Так как идёт дождь, я дома.
+поскольку = clauses, comma: Поскольку идёт дождь, мы остаёмся.
+тем что = clauses, comma: Он помог тем, что пришёл.
+тем более что = clauses, comma: Это полезно, тем более что бесплатно.
+если = clauses, comma: Если будет дождь, я останусь дома.
+если не = clauses, comma: Если не придёшь, я обижусь.
+когда = clauses, comma: Когда я прихожу домой, я ем.
+пока = clauses, comma: Пока я готовлю, он читает.
+пока не = clauses, comma: Жди, пока я не вернусь.
+как только = clauses, comma: Как только он придёт, мы поедем.
+каждый раз когда = clauses, comma: Каждый раз когда он приходит, он приносит цветы.
+с тех пор как = clauses, comma: С тех пор как я живу здесь, я счастлив.
+после того как = clauses, comma: После того как он ушёл, мы поужинали.
+до того как = clauses, comma: До того как он пришёл, мы ели.
+прежде чем = clauses, comma: Подумай, прежде чем говорить.
+в то время как = clauses, comma: Я работаю, в то время как он спит.
+хотя = clauses, comma: Хотя идёт дождь, я иду гулять.
+хоть = clauses, comma: Хоть устал, он работает.
+как = clauses, comma: Делай, как хочешь. | members, comma: Белый, как снег.
+как и = clauses, comma: Он пришёл, как и обещал. | members, comma: Он, как и я, любит музыку.
+чем = clauses, comma: Он старше, чем я думал. | members, comma: Он старше, чем я.
+насколько = clauses, comma: Насколько я знаю, это правда.
+разве что = clauses, comma: Приду, разве что заболею.
+ли = clauses, comma: Я не знаю, придёт ли он.
+
+paired:
+ни… ни = members, comma: Он не ест ни мяса, ни рыбы.
+как… так и = members, comma: Как он, так и она говорят по-английски.
+так же … как = members, comma: Он так же высок, как отец.
+то … то = clauses, comma: То смеётся, то плачет. | members, comma: Он то весел, то грустен.
+хотя и … но = clauses, comma: Хотя и дорого, но хорошо.
+с одной стороны … с другой стороны = clauses, comma: С одной стороны дорого, с другой стороны хорошо.
+отчасти … отчасти = clauses, comma: Отчасти он боялся, отчасти ленился. | members, comma: Отчасти из страха, отчасти из лени.

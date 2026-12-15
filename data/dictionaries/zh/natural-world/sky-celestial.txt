@@ -32,7 +32,6 @@
 2 N 星系 [xīngxì], 个 = galaxia
 2 N 轨道 [guǐdào], 条 = obežná dráha
 2 N 银河 [Yínhé], - = Mliečna cesta
-2 PHR 黑洞 [hēidòng] = čierna diera
 2 N 宇宙 [yǔzhòu], 个 = vesmír
 2 N 太空 [tàikōng], - = vesmír
 2 N 月球 [yuèqiú], 个 = mesiac (na oblohe)
@@ -42,7 +41,6 @@
 3 N 矮行星 [ǎixíngxīng], 颗 = trpasličia planéta
 3 N 陨石 [yǔnshí], 块 = meteorit
 3 N 小行星 [xiǎoxíngxīng], 颗 = asteroid
-3 PHR 星云 [xīngyún] = hmlovina
 3 N 月落 [yuèluò], - = západ mesiaca
 3 N 日食 [rìshí], 次 = zatmenie
 3 N 月食 [yuèshí], 次 = zatmenie

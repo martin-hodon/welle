@@ -4,7 +4,6 @@
 1 AN счастливый [ɕːɪsˈlʲivɨj] = šťastný
 1 AN не|счастный [nʲɪˈɕːasnɨj] = nešťastný
 1 AV к счастью [k ˈɕːastʲju] = našťastie
-1 PHR удачи [uˈdatɕɪ] = veľa šťastia
 1 N радость [ˈradəsʲtʲ], ж, радости = radosť
 1 V радоваться [ˈradəvətsə], обрадоваться (Д) = tešiť sa
 1 AN радостный [ˈradəsnɨj] = radostný
@@ -51,7 +50,6 @@
 2 AV охотно [ɐˈxotnə] = rado
 2 AV восхитительно [vəsxʲɪˈtʲitʲɪlʲnə] = rozkošne
 2 N без|надёжность [bʲɪznɐˈdʲoʐnəstʲ], ж, - = beznádej
-2 PHR в лучшем случае [v ˈlutɕʂɨm ˈslutɕəjɪ] = v najlepšom prípade
 3 N блаженство [blɐˈʐenstvə], с, - = blaženosť
 3 AN испытавший облегчение [ɪspɨˈtavʂɨj ɐblʲɪxˈtɕenʲɪjə] = uľavený
 3 N азарт [ɐˈzart], м, - = nadšenie
@@ -201,10 +199,8 @@
 # sadness-and-suffering
 1 AN грустный [ˈɡrusnɨj] = smutný
 1 N грусть [ɡrusʲtʲ], ж, - = smútok
-1 PHR в худшем случае [v ˈxudʂɨm ˈslutɕəjɪ] = v najhoršom prípade
 1 AN бедный [ˈbʲednɨj] = biedny
 1 N бедность [ˈbʲednəsʲtʲ], ж, - = bieda
-1 PHR мне жаль [mnʲe ʐalʲ] = je mi ľúto
 1 AV грустно [ˈɡrusnə] = smutno
 2 AN печальный [pʲɪˈtɕalʲnɨj] = smutný
 2 N печаль [pʲɪˈtɕalʲ], ж, - = smútok
@@ -213,7 +209,6 @@
 2 N от|чаяние [ɐtˈtɕajənʲɪjə], с, - = zúfalstvo
 2 AN отчаянный [ɐtˈtɕajənːɨj] = zúfalý
 2 N нужда [nuʐˈda], ж, - = núdza
-2 PHR в крайнем случае [f ˈkrajnʲɪm ˈslutɕəjɪ] = v najhoršom prípade
 2 N мучение [muˈtɕenʲɪjə], с, мучения = trápenie
 2 N страдание [strɐˈdanʲɪjə], с, страдания = trápenie
 2 AN жалкий [ˈʐalkʲɪj] = biedny
@@ -459,7 +454,6 @@
 2 V издеваться [ɪzdʲɪˈvatsə], поиздеваться (над + Т) = posmievať sa
 2 V вздыхать [vzdɨˈxatʲ], вздохнуть = vzdychať
 2 N вздох [vzdox], м, вздохи = vzdych
-2 PHR на|хмуриться [nɐˈxmurʲɪtsə] = zamračiť sa
 2 N на|смешка [nɐˈsmʲeʂkə], ж, насмешки = výsmech
 2 N досада [dɐˈsadə], ж, - = frustrácia
 2 AN раздражающий [rəzdrɐˈʐajuɕːɪj] = frustrujúci
@@ -479,7 +473,6 @@
 2 AN шутливый [ʂʊˈtlʲivɨj] = žartovný
 2 V морщить [ˈmorɕːɪtʲ], сморщить (В) = zvraštiť
 2 V ныть [nɨtʲ], заныть = fňukať
-3 PHR хмуриться [ˈxmurʲɪtsə] = zamračiť sa
 3 N осмеяние [ɐsmʲɪˈjanʲɪjə], с, - = výsmech
 3 N фрустрация [fruˈstratsɨjə], ж, - = frustrácia
 3 N пред|вкушение [prʲɪtfkuˈʂenʲɪjə], с, - = radosť z očakávania

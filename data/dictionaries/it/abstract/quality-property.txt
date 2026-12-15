@@ -43,7 +43,6 @@
 2 AN immenso [iˈmːɛnso], immensa = nesmierny
 2 AN minuscolo [miˈnuskolo], minuscola = maličký
 2 AN piccolino [pikːoˈliːno], piccolina = maličký
-2 PHR piccolissimo [pikːoˈlisːimo] = drobnučký
 2 N la lunghezza [lunˈɡettsa], lunghezze = dĺžka
 2 AN interminabile [intermiˈnaːbile] = zdĺhavý
 2 AN a vita [a ˈviːta] = doživotný
@@ -76,7 +75,6 @@
 3 AN gigante [dʒiˈɡante] = gigantický
 3 AN smisurato [zmizuˈraːto], smisurata = enormný
 3 AN sconfinato [skonfiˈnaːto], sconfinata = nesmierny
-3 PHR minuscolo [miˈnuskolo] = drobnučký
 3 AN laborioso [laboˈrjoːzo], laboriosa = zdĺhavý
 3 AN vitalizio [vitaˈlittsjo], vitalizia = doživotný
 3 AN angusto [anˈɡusto], angusta = úzky
@@ -1034,7 +1032,6 @@
 
 # value-and-skill
 1 N l'ordine (m) [ˈɔrdine], ordini = poriadok
-1 PHR va bene [va ˈbɛːne] = v poriadku
 1 AN complicato [kompliˈkaːto], complicata = záludný
 1 AN negativo [neɡaˈtiːvo], negativa = negatívny
 1 AN bravo [ˈbraːvo], brava (in) = šikovný
@@ -1046,7 +1043,6 @@
 2 AN ordinato [ordiˈnaːto], ordinata = poriadny
 2 AN disordinato [dizordiˈnaːto], disordinata = neporiadny
 2 V ordinare [ordiˈnaːre] = zoradiť
-2 PHR a posto [a ˈpɔsto] = v poriadku
 2 AN abile [ˈaːbile] = šikovný
 2 AN super [ˈsuːper] = super
 2 AN ottimo [ˈɔtːimo], ottima = super

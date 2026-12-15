@@ -37,7 +37,6 @@
 2 V se redresser [sə ʁədʁeˈse] = vzpriamiť
 2 AN droit [dʁwa], droite = vzpriamený
 2 V se vautrer [sə voˈtʁe] = rozvaliť sa
-2 PHR marcher sur la pointe des pieds [maʁˈʃe syʁ la pwɛ̃t de pje] = chodiť po špičkách
 2 V s'éloigner [selwaˈɲe] (de) = vzďaľovať sa
 2 V s'écarter [sekaʁˈte] (de) = vzďaľovať sa
 2 V s'agenouiller [saʒənuˈje] = kľaknúť si
@@ -55,7 +54,6 @@
 3 V faire la révérence [fɛʁ la ʁeveˈʁɑ̃s], irr, fait = pokloniť sa
 3 AV à califourchon [a kalifuʁˈʃɔ̃] = obkročmo
 3 V être à plat ventre [ɛtʁ a pla vɑ̃tʁ], irr, été = ležať na bruchu
-3 PHR tête baissée [tɛt bɛˈse] = so sklonenou hlavou
 3 AN recroquevillé [ʁəkʁɔkviˈje], recroquevillée = skrčený
 
 # running-and-jumping
@@ -382,6 +380,7 @@
 2 V couper [kuˈpe] = odrezať
 2 V découper [dekuˈpe] = vystrihnúť
 2 V piquer [piˈke] = bodať
+2 V piquer [piˈke] = pichnúť
 2 V poignarder [pwaɲaʁˈde] = bodať
 2 V tatouer [tatuˈe] = tetovať
 2 V polir [pɔˈliʁ] = leštiť
@@ -470,7 +469,6 @@
 2 V tordre [tɔʁdʁ], irr, tordu = prekrúcať
 2 V sursauter [syʁsoˈte] = trhnúť sa
 2 V tressaillir [tʁesaˈjiʁ], irr, tressailli = trhnúť sa
-2 PHR hausser les épaules [oˈse lez eˈpol] = pokrčiť plecami
 2 V tressaillir [tʁesaˈjiʁ], irr, tressailli = striasť sa
 2 V sursauter [syʁsoˈte] = striasť sa
 2 N le haussement d'épaules [osˈmɑ̃ depol], haussements d'épaules = pokrčenie plecami

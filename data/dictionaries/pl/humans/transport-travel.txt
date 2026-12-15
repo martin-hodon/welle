@@ -30,7 +30,6 @@
 2 N sanie [ˈsaɲɛ], lm, sanie = sánky
 2 N okręt [ˈɔkrɛnt], m, okręty = loď
 2 N statek kosmiczny [ˈstatɛk kɔsˈmʲitʂnɨ], m, statki kosmiczne = vesmírna loď
-2 PHR na pokładzie [na pɔˈkwadʑɛ] = na palube
 2 N żaglówka [ʐaˈɡlufka], ż, żaglówki = plachetnica
 2 N łódź podwodna [wutɕ pɔdˈvɔdna], ż, łodzie podwodne = ponorka
 2 N barka [ˈbarka], ż, barki = bárka
@@ -68,7 +67,6 @@
 3 N osobówka [ɔsɔˈbufka], ż, osobówki = osobné auto
 3 N furmanka [furˈmaŋka], ż, furmanki = kára
 3 N kareta [kaˈrɛta], ż, karety = koč
-3 PHR na burcie [na ˈburtɕɛ] = na palube
 3 N żaglowiec [ʐaˈɡlɔvʲɛts], m, żaglowce = plachetnica
 3 N okręt podwodny [ˈɔkrɛnt pɔdˈvɔdnɨ], m, okręty podwodne = ponorka
 3 N moped [ˈmɔpɛt], m, mopedy = moped
@@ -372,7 +370,6 @@
 1 N walizka [vaˈliska], ż, walizki = kufor
 1 N plecak [ˈplɛtsak], m, plecaki = batoh
 1 N zagranica [zaɡraˈɲitsa], ż, - = zahraničie
-1 PHR za granicą [za ɡraˈɲitsɔ̃] = v zahraničí
 1 N paszport [ˈpaʂpɔrt], m, paszporty = pas
 1 N dowód osobisty [ˈdɔvut ɔsɔˈbistɨ], m, dowody osobiste = občiansky preukaz
 1 N mapa [ˈmapa], ż, mapy = mapa

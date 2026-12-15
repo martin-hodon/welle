@@ -20,7 +20,6 @@
 2 N комета [kɐˈmʲetə], ж, кометы = kométa
 2 N галактика [ɡɐˈlaktʲɪkə], ж, галактики = galaxia
 2 N орбита [ɐrˈbʲitə], ж, орбиты = obežná dráha
-2 PHR чёрная дыра [ˈtɕornəjə dɨˈra] = čierna diera
 2 N вселенная [fsʲɪˈlʲenːəjə], ж, вселенные = vesmír
 2 N космос [ˈkosməs], м, - = vesmír
 3 N солнечное затмение [ˈsolnʲɪtɕnəjə zɐtˈmʲenʲɪjə], с, солнечные затмения = zatmenie Slnka
@@ -41,7 +40,6 @@
 3 N метеорит [mʲɪtʲɪɐˈrʲit], м, метеориты = meteorit
 3 N астероид [ɐstʲɪˈroɪt], м, астероиды = asteroid
 3 N Млечный Путь [ˈmlʲetɕnɨj putʲ], м, - = Mliečna cesta
-3 PHR туманность [tuˈmanːəstʲ] = hmlovina
 3 N заход луны [zɐˈxot luˈnɨ], м, заходы луны = západ mesiaca
 3 N затмение [zɐtˈmʲenʲɪjə], с, затмения = zatmenie
 

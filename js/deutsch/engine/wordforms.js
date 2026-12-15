@@ -2,7 +2,7 @@
 // forms (engine/paradigm.js; a separable verb's finite part alone is left out), in German the article forms (den, dem,
 // einen ... -> der / die / das / ein), and the personal pronouns' forms from the realizer's own data -- the `pron` lines
 // of <lang>/rules/neutral.txt (I/me/my/mine/myself, yo/me/me/mi/mí/me, 我/我的) and, in German, the pron.* cells of
-// data/rules/de/morphology.txt (mich, mir, ihm ...) -> the P entry of the base pronoun. One index, built once per language,
+// data/rules/de/pronouns.txt (mich, mir, ihm ...) -> the P entry of the base pronoun. One index, built once per language,
 // shared by the reading page (the word under the mouse) and the dictionary (dem finds der, sind sein, them they).
 //   await formsIndex(d, lang) -> Map: folded form -> [{ e, cell, cells, ipa }]   (cell: the first -- present.3sg, pl, dat.m,
 //   pron.1sg.acc ...; cells: every cell a form folded alike fills, with that form: ran -> { cell: V.past.1sg, form: ran } ...,

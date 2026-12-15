@@ -67,7 +67,6 @@
 1 AN much [mʌtʃ] = veľa
 1 AN a lot of [ə ˈlɒt əv] = veľa
 1 P many [ˈmeni] = mnohí
-1 PHR most [məʊst] = väčšina
 1 AV more [mɔː] = viac
 1 P several [ˈsevrəl] = niekoľko
 1 AN little [ˈlɪtəl] = málo
@@ -91,7 +90,6 @@
 2 AN multiple [ˈmʌltɪpəl] = viacnásobný
 2 AV several times [ˈsevrəl ˈtaɪmz] = niekoľkokrát
 2 N majority [məˈdʒɒrəti], majorities = väčšina
-2 PHR least [liːst] = najmenej
 2 N minority [maɪˈnɒrəti], minorities = menšina
 2 AV each time [iːtʃ ˈtaɪm] = pokaždé
 2 AN double [ˈdʌbəl] = dvojitý
@@ -109,7 +107,6 @@
 # sums-and-parts
 1 N pair [peə], pairs = pár
 1 N couple [ˈkʌpəl], couples = pár
-1 PHR a couple of [ə ˈkʌpəl əv] = niekoľko
 1 N rest [rest], - = zvyšok
 1 V fill [fɪl] (with, sth) = naplniť
 2 N couple [ˈkʌpəl], couples = párik
@@ -117,7 +114,6 @@
 2 N sum [sʌm], sums = súčet
 2 N average [ˈævərɪdʒ], averages = priemer (priemerná hodnota)
 2 AN average [ˈævərɪdʒ] = priemerný
-2 PHR on average [ɒn ˈævərɪdʒ] = v priemere
 2 AN extra [ˈekstrə] = prídavný
 2 AN remain|ing [rɪˈmeɪnɪŋ] = zvyšný
 2 N plus [plʌs], pluses = plus

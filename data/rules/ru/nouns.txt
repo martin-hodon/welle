@@ -1,0 +1,51 @@
+# THE NOUNS: six cases in two numbers, by the noun's gender and its ending (js/deutsch/ru/morph.js noun; every `@` row
+# is what it makes: tools/deutsch/grammarcheck.mjs; a noun's own forms: irregular.txt). The accusative of a masculine
+# animate noun (and of every animate plural) is its genitive; else its nominative.
+
+# the cases: what each answers and when it is used
+noun.cases:
+# the subject
+им. = кто? что? · Книга лежит на столе.
+# of; none; after a number (2-4 the singular, 5- the plural); after без, для, до, из, от, у, после
+род. = кого? чего? · нет книги · пять книг · у брата
+# to whom; after к, по
+дат. = кому? чему? · Я дал книгу брату. · к врачу
+# the object; where to, after в, на
+вин. = кого? что? · Я читаю книгу. · Я иду в школу.
+# with what, by whom, as what; after с (with), под, над, перед, за
+твор. = кем? чем? · писать ручкой · с другом · быть врачом
+# where, after в, на; about, after о
+предл. = о ком? о чём? где? · о книге · в школе
+
+# masculine: a consonant, -й, -ь
+noun.masculine:
+columns = им. | род. | дат. | вин. | твор. | предл.
+стол @noun:стол.sg = стол | стола | столу | стол | столом | столе
+столы @noun:стол.pl = столы | столов | столам | столы | столами | столах
+музей @noun:музей.sg = музей | музея | музею | музей | музеем | музее
+# an animate one: the accusative is the genitive
+студент @noun:студент.sg.animate = студент | студента | студенту | студента | студентом | студенте
+студенты @noun:студент.pl.animate = студенты | студентов | студентам | студентов | студентами | студентах
+# a fleeting vowel: день > дня
+день @noun:день.sg = день | дня | дню | день | днём | дне
+
+# feminine: -а, -я, -ь
+noun.feminine:
+columns = им. | род. | дат. | вин. | твор. | предл.
+книга @noun:книга.sg = книга | книги | книге | книгу | книгой | книге
+книги @noun:книга.pl = книги | книг | книгам | книги | книгами | книгах
+неделя @noun:неделя.sg = неделя | недели | неделе | неделю | неделей | неделе
+ночь @noun:ночь.sg = ночь | ночи | ночи | ночь | ночью | ночи
+
+# neuter: -о, -е, -мя
+noun.neuter:
+columns = им. | род. | дат. | вин. | твор. | предл.
+окно @noun:окно.sg = окно | окна | окну | окно | окном | окне
+окна @noun:окно.pl = окна | окон | окнам | окна | окнами | окнах
+море @noun:море.sg = море | моря | морю | море | морем | море
+время @noun:время.sg = время | времени | времени | время | временем | времени
+
+# the spelling rule: after г к х ж ш ч щ not ы but и; after ж ш ч щ ц an unstressed о is е
+noun.spelling:
+и, not ы = книги · ножи · врачи
+е, not о = улицей · месяцем

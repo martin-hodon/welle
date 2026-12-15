@@ -215,7 +215,7 @@
 - 3 V aus_strahlen [ˈaʊsʃtʁaːlən], hat = vyžarovať, vysielať
 - 3 V be|strahlen [bəˈʃtʁaːlən], hat = osvetliť
 - 3 V an_strahlen [ˈanʃtʁaːlən], hat = osvetliť
-3 V aus_senden [ˈaʊszɛndən], sendet aus/sandte aus/ausgesandt [ˈzɛndət aʊs/ˈzantə aʊs/ˈaʊsɡəzant], hat = vyslať, vysielať
+3 V aus_senden [ˈaʊszɛndən], hat = vyslať, vysielať
 3 N die Emission [emɪˈsjoːn], Emissionen = emisia
 3 V federn [ˈfeːdɐn], hat = pružiť
 3 N die Träg|heit [ˈtʁɛːkhaɪt], - = zotrvačnosť

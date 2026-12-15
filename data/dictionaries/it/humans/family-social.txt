@@ -147,7 +147,6 @@
 1 N la moglie [ˈmɔʎːe], mogli = manželka
 1 N la coppia [ˈkɔpːja], coppie = manželský pár
 1 N il divorzio [diˈvɔrtsjo], divorzi = rozvod
-1 PHR divorziare [divorˈtsjaːre] = rozviesť sa
 1 N il fidanzato [fidanˈtsaːto], fidanzati = snúbenec
 1 N l'appuntamento (m) [apːuntaˈmento], appuntamenti = dohodnuté stretnutie
 1 N l'amico (m) [aˈmiːko], amici = priateľ
@@ -162,7 +161,6 @@
 1 N la vicina [viˈtʃiːna], vicine = susedka
 2 N le nozze [ˈnɔttse], PL = sobáš
 2 AN sposato [spoˈzaːto], sposata = ženatý
-2 PHR chiedere la mano [ˈkjɛːdere la ˈmaːno] = požiadať o ruku
 2 AN divorziato [divorˈtsjaːto], divorziata = rozvedený
 2 V fidanzarsi [fidanˈtsarsi] (con) = zasnúbiť sa
 2 N il fidanzamento [fidantsaˈmento], fidanzamenti = zásnuby
@@ -244,7 +242,6 @@
 2 N la visitatrice [vizitaˈtriːtʃe], visitatrici = návštevníčka
 2 V accogliere [aˈkːɔʎːere], irr, accolto = privítať
 2 N l'accoglienza (f) [akːoˈʎːɛntsa], accoglienze = privítanie
-2 PHR dare il benvenuto [ˈdaːre il benveˈnuːto] = privítať
 2 N l'addio (m) [aˈdːiːo], addii = rozlúčka
 2 V congedarsi [kondʒeˈdarsi] (da) = rozlúčiť sa
 2 N la scorta [ˈskɔrta], scorte = sprievod

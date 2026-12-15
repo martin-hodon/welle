@@ -241,7 +241,6 @@
 2 AN sport|y [ˈspɔːti] = športový
 2 N athlete [ˈæθliːt], athletes = športovec
 2 AN Olympic [əˈlɪmpɪk] = olympijský
-2 PHR the Olympic Games [ði əˈlɪmpɪk ˈɡeɪmz] = olympijské hry
 2 N basket|ball [ˈbɑːskɪtbɔːl], - = basketbal
 2 N tennis [ˈtenɪs], - = tenis
 2 N hockey [ˈhɒki], - = hokej

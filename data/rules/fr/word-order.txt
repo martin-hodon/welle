@@ -1,0 +1,32 @@
+# THE WORD ORDER (the realizer's: js/deutsch/fr/realize.js). A table a group, as the Rules view shows it
+# (js/deutsch/engine/grammarfile.js); the order of adjectives: adjectives.txt.
+
+# subject, verb, object; the subject is always said
+order.sentence:
+columns = sujet | verbe | objet | reste
+statement = Marie | lit | un livre | dans le parc
+pronoun object = Marie | le lit | - | ce soir
+time first = Demain, je | pars | - | -
+
+# three ways to ask: the voice rising (tu viens ?), est-ce que, or the verb before the subject joined by a hyphen
+order.question:
+voice = Tu viens demain ?
+est-ce que = Est-ce que tu viens demain ? · Où est-ce que tu habites ?
+inversion = Viens-tu demain ? · Où habites-tu ? · Parle-t-il français ?
+
+# ne before the verb (and its object pronouns), pas after it; in a compound tense around avoir / être
+order.negation:
+ne ... pas = Je ne parle pas anglais. · Je ne le sais pas.
+compound = Je n'ai pas mangé. · Il n'est pas venu.
+ne ... jamais / rien / personne / plus = Il ne vient jamais. · Je ne vois rien. · Il n'y a personne. · Je ne fume plus.
+infinitive = Il préfère ne pas venir.
+
+order.pronouns:
+before the verb = Je le vois. · Il me le donne. · Je ne te le dis pas.
+compound = Je l'ai vu. · Il me l'a donné.
+infinitive = Je veux le voir.
+imperative = Donne-le-moi ! · Ne me le donne pas !
+
+order.adverbs:
+after the verb = Il parle bien. · Elle mange beaucoup.
+compound = Il a bien mangé. · J'ai déjà vu ce film.

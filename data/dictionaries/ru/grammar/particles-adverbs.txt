@@ -17,9 +17,6 @@
 1 PAR совсем [sɐfˈsʲem] = vôbec
 1 PAR пожалуйста [pɐˈʐaləstə] = prosím
 1 PAR спасибо [spɐˈsʲibə] = ďakujem
-1 PHR без проблем [bʲɪs prɐˈblʲem] = žiadny problém
-1 PHR ничего страшного [nʲɪtɕɪˈvo ˈstraʂnəvə] = to nevadí
-1 PHR ничего [nʲɪtɕɪˈvo] = to nevadí
 1 PAR ну [nu] = no
 1 PAR пусть [pustʲ] = nech
 2 PAR вероятно [vʲɪrɐˈjatnə] = asi
@@ -28,9 +25,6 @@
 2 PAR вообще-то [vəɐpˈɕːeto] = vlastne
 2 PAR разве [ˈrazvʲɪ] = azda
 2 PAR неужели [nʲɪuˈʐelʲɪ] = azda
-2 PHR никаких проблем [nʲɪkɐˈkʲix prɐˈblʲem] = žiadny problém
-2 PHR чёрт возьми [tɕort vɐzˈmʲi] = do kelu
-2 PHR блин [blʲin] = do kelu
 2 PAR правда [ˈpravdə] = všakže
 3 PAR -ка [kə] = raz (častica)
 3 PAR благодарю [bləɡədɐˈrʲu] = ďakujem
@@ -39,11 +33,6 @@
 
 # negation
 1 AV не [nʲe] = nie
-1 PHR больше не [ˈbolʲʂɨ nʲe] = už nie
-1 PHR ещё не [jɪˈɕːo nʲe] = ešte nie
-1 PHR совсем не [sɐfˈsʲem nʲe] = vôbec nie
-1 PHR не только [nʲɪ ˈtolʲkə] = nielen
-2 PHR вовсе не [ˈvofsʲɪ nʲe] = vôbec nie
 2 AV едва [jɪdˈva] = sotva
 2 AV вряд ли [vrʲat lʲi] = sotva
 2 AV чуть [tɕutʲ] = sotva
@@ -223,7 +212,6 @@
 
 # question-words
 1 AV как [kak] = ako
-1 PHR сколько [ˈskolʲkə] = koľko
 1 AV почему [pətɕɪˈmu] = prečo
 1 AV зачем [zɐˈtɕem] = prečo
 1 AV когда [kɐɡˈda] = kedy
@@ -253,12 +241,7 @@
 1 PAR вот [vot] = hľa
 1 PAR ни [nʲi] = záporová zdôrazňovacia častica (ни)
 1 PAR самый [ˈsamɨj] = tvorba najvyššieho stupňa (самый)
-1 PHR нельзя [nʲɪlʲˈzʲa] (+ inf) = nemožno
-1 PHR не|возможно [nʲɪvɐzˈmoʐnə] (+ inf) = nemožno
 1 N раз [ras], м, разы = raz (príležitosť)
 1 AV случайно [sluˈtɕajnə] = náhodou
-1 PHR доброе утро [ˈdobrəjə ˈutrə] = dobré ráno
-1 PHR спокойной ночи [spɐˈkojnəj ˈnotɕɪ] = dobrú noc
 2 AV нечаянно [nʲɪˈtɕajɪnːə] = náhodou
 2 AV последним [pɐˈslʲednʲɪm] = ako posledný
-2 PHR выше нуля [ˈvɨʂɨ nuˈlʲa] = nad nulou

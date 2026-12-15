@@ -53,7 +53,6 @@
 3 AN широко|масштабный [ʂɨrəkəmɐʂˈtabnɨj] = veľkoplošný
 3 AN исполинский [ɪspɐˈlʲinskʲɪj] = obrovitý
 3 AN безмерный [bʲɪzˈmʲernɨj] = nesmierny
-3 PHR малюсенький [mɐˈlʲusʲɪnʲkʲɪj] = drobnučký
 3 AN затяжной [zətʲɪˈʐnoj] = zdĺhavý
 3 AN по|жизненный [pɐˈʐɨznʲɪnːɨj] = doživotný
 3 V про|реживать [prɐˈrʲeʐɨvətʲ], проредить = preriediť
@@ -1093,7 +1092,6 @@
 
 # value-and-skill
 1 N порядок [pɐˈrʲadək], м, порядки = poriadok
-1 PHR в порядке [f pɐˈrʲatkʲɪ] = v poriadku
 1 AN отличный [ɐˈtlʲitɕnɨj] = super
 1 AN интересный [ɪntʲɪˈrʲesnɨj] = zaujímavý
 1 AN правильный [ˈpravʲɪlʲnɨj] = riadny

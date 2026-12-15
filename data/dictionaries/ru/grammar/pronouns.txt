@@ -28,7 +28,6 @@
 1 AV на этот раз [nɐ ˈɛtət ras] = tentoraz
 1 P тот [tot] = tamten
 1 P такой [tɐˈkoj] = taký
-1 PHR такой [tɐˈkoj] = taký
 2 P данный [ˈdanːɨj] = tento
 
 # interrogative-and-relative
@@ -36,7 +35,6 @@
 1 P что [ʂto] = čo
 1 P какой [kɐˈkoj] = ktorý
 1 P который [kɐˈtorɨj] = ktorý
-1 PHR какой [kɐˈkoj] = aký
 
 # indefinite
 1 P кто-то [ˈktotə] = niekto
@@ -45,7 +43,6 @@
 1 P оба [ˈobə] = obaja
 1 P любой [lʲuˈboj] = akýkoľvek
 1 P несколько [ˈnʲeskəlʲkə] = niekoľkí
-1 PHR не|много [nʲɪmˈnoɡə] = trochu
 1 P никакой [nʲɪkɐˈkoj] = žiadny
 2 P некоторый [ˈnʲekətərɨj] = niektorý
 2 P один из нас [ɐˈdʲin ɪz nas] = jeden z nás

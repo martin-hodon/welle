@@ -271,7 +271,6 @@
 1 V uprawiać sport [upraˈvʲatɕ spɔrt], - = športovať
 2 N sportowiec [spɔrˈtɔvʲɛts], m, sportowcy = športovec
 2 AN olimpijski [ɔlimˈpʲijski] = olympijský
-2 PHR igrzyska olimpijskie [iɡˈʐɨska ɔlimˈpʲijskɛ] = olympijské hry
 2 N koszykówka [kɔʂɨˈkufka], ż, - = basketbal
 2 N tenis [ˈtɛɲis], m, - = tenis
 2 N hokej [ˈxɔkɛj], m, - = hokej

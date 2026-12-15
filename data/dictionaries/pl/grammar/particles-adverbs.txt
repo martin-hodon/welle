@@ -19,24 +19,15 @@
 1 PAR proszę [ˈprɔʂɛ] = prosím
 1 PAR dziękuję [dʑɛŋˈkujɛ] = ďakujem
 1 PAR dzięki [ˈdʑɛŋki] = ďakujem
-1 PHR żaden problem [ˈʐadɛn ˈprɔblɛm] = žiadny problém
-1 PHR nie ma problemu [ɲɛ ma prɔˈblɛmu] = žiadny problém
-1 PHR nie szkodzi [ɲɛ ˈʂkɔdʑi] = to nevadí
 1 PAR no [nɔ] = no
 1 PAR niech [ɲɛx] = nech
 2 PAR no [nɔ] = raz (častica)
 2 PAR jedynie [jɛˈdɨɲɛ] = len
-2 PHR nic się nie stało [ɲits ɕɛ ɲɛ ˈstawɔ] = to nevadí
-2 PHR do cholery [dɔ xɔˈlɛrɨ] = do kelu
 2 PAR prawda [ˈpravda] = všakže
 3 PAR czyżby [ˈtʂɨʐbɨ] = azda
 
 # negation
 1 AV nie [ɲɛ] = nie
-1 PHR już nie [juʂ ɲɛ] = už nie
-1 PHR jeszcze nie [ˈjɛʂtʂɛ ɲɛ] = ešte nie
-1 PHR wcale nie [ˈftsalɛ ɲɛ] = vôbec nie
-1 PHR nie tylko [ɲɛ ˈtɨlkɔ] = nielen
 1 AV ledwo [ˈlɛdvɔ] = sotva
 2 AV ledwie [ˈlɛdvʲɛ] = sotva
 
@@ -88,7 +79,6 @@
 2 AV przeważnie [pʂɛˈvaʐɲɛ] = prevažne
 2 AV coraz mniej [ˈtsɔras mɲɛj] = čoraz menej
 2 AV znacznie [ˈznatʂɲɛ] = oveľa
-2 PHR trochę za dużo [ˈtrɔxɛ za ˈduʐɔ] = trochu moc
 3 AV nadzwyczaj [nadˈzvɨtʂaj] = nanajvýš
 
 # time
@@ -225,7 +215,6 @@
 
 # question-words
 1 AV jak [jak] = ako
-1 PHR ile [ˈilɛ] = koľko
 1 AV dlaczego [dlaˈtʂɛɡɔ] = prečo
 1 AV czemu [ˈtʂɛmu] = prečo
 1 AV kiedy [ˈkjɛdɨ] = kedy
@@ -248,16 +237,10 @@
 
 # language-specific closed words (no Slovak word: a description)
 1 PAR by [bɨ] = by
-1 PHR można [ˈmɔʐna] (+ inf) = dá sa
-1 PHR trzeba [ˈtʂɛba] (+ inf) = treba
-1 PHR należy [naˈlɛʐɨ] (+ inf) = treba
 1 PAR widać [ˈvʲidatɕ] = je vidieť (widać)
 1 PAR wiadomo [vʲaˈdɔmɔ] = je známe (wiadomo)
 1 AV dalej [ˈdalɛj] = ďalej
 1 NUM pół [puw] = pol
-1 PHR chodzi o [ˈxɔdʑi ɔ] (B) = ide o
 1 AV przypadkiem [pʂɨˈpatkjɛm] = náhodou
-1 PHR dzień dobry [dʑɛɲ ˈdɔbrɨ] = dobré ráno
 2 AV jako ostatni [ˈjakɔ ɔˈstatɲi] = ako posledný
-2 PHR powyżej zera [pɔˈvɨʐɛj ˈzɛra] = nad nulou
 2 AV podobno [pɔˈdɔbnɔ] = vraj

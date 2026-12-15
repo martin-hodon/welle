@@ -530,7 +530,7 @@
 2 V ladrar [laˈðɾaɾ] = štekať
 3 N el bigote [biˈɣote], bigotes = fúz
 3 N la vibrisa [biˈβɾisa], vibrisas = fúz
-3 V aullar [auˈʎaɾ] = vyť
+3 V aullar [auˈʎaɾ], u>ú = vyť
 3 V rugir [ruˈxiɾ] = revať
 3 V gruñir [ɡɾuˈɲiɾ] = vrčať
 3 V ronronear [ronroneˈaɾ] = priasť

@@ -1,0 +1,10 @@
+# FRENCH ADJECTIVES WITH A COMPARISON OF THEIR OWN (the Rules view's list: js/deutsch/engine/lists.js) -- `word =
+# comparative / superlative`. The rest: plus grand, le plus grand (adjectives.txt).
+
+another word:
+bon = meilleur / le meilleur
+mauvais = pire / le pire
+bien = mieux / le mieux
+petit = moindre / le moindre
+beaucoup = plus / le plus
+peu = moins / le moins

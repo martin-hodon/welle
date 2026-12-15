@@ -378,7 +378,6 @@ abstract/quality-property	巨大	0	2	AN	巨大				tɕy4ta4	巨大							obrovsk�
 abstract/quality-property	庞大	0	2	AN	庞大				pʰaŋ2ta4	庞大							obrovitý	pángdà				abstract/quality-property/size	
 abstract/quality-property	极大	0	2	AN	极大				tɕi2ta4	极大							enormný	jídà		AN nepatrný		abstract/quality-property/size	
 abstract/quality-property	微小	0	2	AN	微小				weɪ1ɕjaʊ3	微小							maličký	wēixiǎo		AN veľký | AN obrovský | AN gigantický		abstract/quality-property/size	
-abstract/quality-property	小小的	0	2	PHR	小小的				ɕjaʊ3ɕjaʊ3 tɤ5	小小的							drobnučký	xiǎoxiǎo de				abstract/quality-property/size	
 abstract/quality-property	长度	0	2	N	长度				tʂʰaŋ2tu4	长度							dĺžka	chángdù		N krátkosť		abstract/quality-property/size	
 abstract/quality-property	宽	0	2	AN	宽				kʰwan1	宽							široký	kuān		AN úzky		abstract/quality-property/size	
 abstract/quality-property	宽度	0	2	N	宽度				kʰwan1tu4	宽度							šírka	kuāndù				abstract/quality-property/size	
@@ -1589,9 +1588,6 @@ abstract/quality-property	可计算	0	3	AN	可计算				kʰɤ3tɕi4swan4	可计�
 abstract/quality-property	可预料	0	3	AN	可预料				kʰɤ3y4ljaʊ4	可预料							vypočítateľný	kěyùliào		AN nevyspytateľný | AN nepredvídateľný		abstract/quality-property/truth-and-possibility	
 abstract/quality-property	可靠	0	1	AN	可靠				kʰɤ3kʰaʊ4	可靠							spoľahlivý	kěkào		AN nespoľahlivý		abstract/quality-property/value-and-skill	
 abstract/quality-property	乱	0	1	AN	乱				lwan4	乱							neporiadny	luàn		AN poriadny | AN upratný		abstract/quality-property/value-and-skill	
-abstract/quality-property	没问题	0	1	PHR	没问题				meɪ2 wən4tʰi2	没问题							v poriadku	méi wèntí				abstract/quality-property/value-and-skill	
-abstract/quality-property	好的	0	1	PHR	好的				xaʊ3 tɤ5	好的							v poriadku	hǎo de				abstract/quality-property/value-and-skill	
-abstract/quality-property	行	0	1	PHR	行				ɕiŋ2	行							v poriadku	xíng				abstract/quality-property/value-and-skill	
 abstract/quality-property	有意思	0	1	AN	有意思				joʊ3 i4sɨ5	有意思							zaujímavý	yǒu yìsi		AN nezaujímavý | AN nudný		abstract/quality-property/value-and-skill	
 abstract/quality-property	没意思	0	1	AN	没意思				meɪ2 i4sɨ5	没意思							nezaujímavý	méi yìsi		AN zaujímavý		abstract/quality-property/value-and-skill	
 abstract/quality-property	值得	0	1	AN	值得				tʂɨ2tɤ2	值得							stojí za to	zhídé		AN nestojí za to		abstract/quality-property/value-and-skill	
@@ -2212,8 +2208,6 @@ abstract/quantity-number	多	0	1	AN	多				two1	多							veľa	duō		AN málo |
 abstract/quantity-number	许多	0	1	AN	许多				ɕy3two1	许多							veľa	xǔduō		AN málo | P málo		abstract/quantity-number/quantifiers	
 abstract/quantity-number	许多人	0	1	P	许多人				ɕy3two1 ɻən2	许多人							mnohí	xǔduō rén				abstract/quantity-number/quantifiers	
 abstract/quantity-number	很多人	0	1	P	很多人				xən3 two1 ɻən2	很多人							mnohí	hěn duō rén				abstract/quantity-number/quantifiers	
-abstract/quantity-number	大多数	0	1	PHR	大多数				ta4two1ʂu4	大多数							väčšina	dàduōshù		N menšina		abstract/quantity-number/quantifiers	
-abstract/quantity-number	大部分	0	1	PHR	大部分				ta4pu4fən5	大部分							väčšina	dàbùfen		N menšina		abstract/quantity-number/quantifiers	
 abstract/quantity-number	更多	0	1	AV	更多				kɤŋ4two1	更多							viac	gèngduō		AV menej		abstract/quantity-number/quantifiers	
 abstract/quantity-number	更	0	1	AV	更				kɤŋ4	更							viac	gèng		AV menej		abstract/quantity-number/quantifiers	
 abstract/quantity-number	几个	0	1	P	几个				tɕi3 kɤ4	几个							niekoľko	jǐ gè				abstract/quantity-number/quantifiers	
@@ -2225,7 +2219,6 @@ abstract/quantity-number	少	0	1	AN	少				ʂaʊ3	少							málo	shǎo		AN veľ
 abstract/quantity-number	少数	0	1	P	少数				ʂaʊ3ʂu4	少数							málo	shǎoshù		AN veľa		abstract/quantity-number/quantifiers	
 abstract/quantity-number	很少	0	1	P	很少				xən3 ʂaʊ3	很少							málo	hěn shǎo		AN veľa		abstract/quantity-number/quantifiers	
 abstract/quantity-number	更少	0	1	AV	更少				kɤŋ4ʂaʊ3	更少							menej	gèngshǎo		AV viac		abstract/quantity-number/quantifiers	
-abstract/quantity-number	最少	0	1	PHR	最少				tsweɪ4ʂaʊ3	最少							najmenej	zuìshǎo		AV najviac		abstract/quantity-number/quantifiers	
 abstract/quantity-number	少数	0	1	N	少数				ʂaʊ3ʂu4	少数							menšina	shǎoshù		N väčšina | PHR väčšina		abstract/quantity-number/quantifiers	
 abstract/quantity-number	大家	0	1	P	大家				ta4tɕja1	大家							všetci	dàjiā		P nikto		abstract/quantity-number/quantifiers	
 abstract/quantity-number	所有人	0	1	P	所有人				swo3joʊ3 ɻən2	所有人							všetci	suǒyǒu rén		P nikto		abstract/quantity-number/quantifiers	
@@ -2296,8 +2289,6 @@ abstract/quantity-number	对半	0	3	AV	对半				tweɪ4pan4	对半							napoly	
 abstract/quantity-number	开怀	0	3	AV	开怀				kʰaɪ1xwaɪ2	开怀							dosýta	kāihuái				abstract/quantity-number/quantifiers	
 abstract/quantity-number	对	0	1	N	对				tweɪ4	对							pár	duì				abstract/quantity-number/sums-and-parts	
 abstract/quantity-number	双	0	1	N	双				ʂwaŋ1	双							pár	shuāng				abstract/quantity-number/sums-and-parts	
-abstract/quantity-number	几个	0	1	PHR	几个				tɕi3 kɤ4	几个							niekoľko	jǐ gè				abstract/quantity-number/sums-and-parts	
-abstract/quantity-number	两三个	0	1	PHR	两三个				ljaŋ3 san1 kɤ4	两三个							niekoľko	liǎng sān gè				abstract/quantity-number/sums-and-parts	
 abstract/quantity-number	一般	0	1	AN	一般				i1pan1	一般							priemerný	yībān		AN nadpriemerný | AN podpriemerný		abstract/quantity-number/sums-and-parts	
 abstract/quantity-number	一般	1	1	AV	一般				i1pan1	一般							priemerne	yībān		AV nadpriemerne		abstract/quantity-number/sums-and-parts	
 abstract/quantity-number	情侣	0	2	N	情侣				tɕʰiŋ2ly3	情侣							párik	qínglǚ	对			abstract/quantity-number/sums-and-parts	
@@ -2307,8 +2298,6 @@ abstract/quantity-number	平均值	0	2	N	平均值				pʰiŋ2tɕyn1tʂɨ2	平均
 abstract/quantity-number	平均数	0	2	N	平均数				pʰiŋ2tɕyn1ʂu4	平均数							priemer (priemerná hodnota)	píngjūnshù				abstract/quantity-number/sums-and-parts	
 abstract/quantity-number	平均	0	2	AN	平均				pʰiŋ2tɕyn1	平均							priemerný	píngjūn		AN nadpriemerný | AN podpriemerný		abstract/quantity-number/sums-and-parts	
 abstract/quantity-number	平均	1	2	AV	平均				pʰiŋ2tɕyn1	平均							priemerne	píngjūn		AV nadpriemerne		abstract/quantity-number/sums-and-parts	
-abstract/quantity-number	平均来说	0	2	PHR	平均来说				pʰiŋ2tɕyn1 laɪ2 ʂwo1	平均来说							v priemere	píngjūn lái shuō				abstract/quantity-number/sums-and-parts	
-abstract/quantity-number	平均下来	0	2	PHR	平均下来				pʰiŋ2tɕyn1 ɕja4laɪ2	平均下来							v priemere	píngjūn xiàlái				abstract/quantity-number/sums-and-parts	
 abstract/quantity-number	高于平均水平	0	2	AN	高于平均水平				kaʊ1y2 pʰiŋ2tɕyn1 ʂweɪ3pʰiŋ2	高于平均水平							nadpriemerný	gāoyú píngjūn shuǐpíng		AN podpriemerný | AN priemerný		abstract/quantity-number/sums-and-parts	
 abstract/quantity-number	附加	0	2	AN	附加				fu4tɕja1	附加							prídavný	fùjiā				abstract/quantity-number/sums-and-parts	
 abstract/quantity-number	配料	0	2	N	配料				pʰeɪ4ljaʊ4	配料							prísada	pèiliào	种			abstract/quantity-number/sums-and-parts	
@@ -2485,7 +2474,6 @@ abstract/relation-change	物体	0	2	N	物体				u4tʰi3	物体							predmet	wù
 abstract/relation-change	物品	0	2	N	物品				u4pʰin3	物品							predmet	wùpǐn	件			abstract/relation-change/existence-being	
 abstract/relation-change	任何东西	0	2	P	任何东西				ɻən4xɤ2 tʊŋ1ɕi5	任何东西							čokoľvek	rènhé dōngxi				abstract/relation-change/existence-being	
 abstract/relation-change	某种东西	0	2	P	某种东西				moʊ3 tʂʊŋ3 tʊŋ1ɕi5	某种东西							čosi	mǒu zhǒng dōngxi				abstract/relation-change/existence-being	
-abstract/relation-change	尤其是	0	2	PHR	尤其是				joʊ2tɕʰi2ʂɨ4	尤其是							predovšetkým	yóuqíshì				abstract/relation-change/existence-being	
 abstract/relation-change	状况	0	2	N	状况				tʂwaŋ4kʰwaŋ4	状况							situácia	zhuàngkuàng				abstract/relation-change/existence-being	
 abstract/relation-change	状态	0	2	N	状态				tʂwaŋ4tʰaɪ4	状态							stav	zhuàngtài	种			abstract/relation-change/existence-being	
 abstract/relation-change	状况	0	2	N	状况				tʂwaŋ4kʰwaŋ4	状况							stav	zhuàngkuàng				abstract/relation-change/existence-being	
@@ -2493,11 +2481,7 @@ abstract/relation-change	有条件	0	2	AN	有条件				joʊ3 tʰjaʊ2tɕjɛn4	�
 abstract/relation-change	无条件	0	2	AN	无条件				u2 tʰjaʊ2tɕjɛn4	无条件							bezpodmienečný	wú tiáojiàn		AN podmienený		abstract/relation-change/existence-being	
 abstract/relation-change	无条件	1	2	AV	无条件				u2 tʰjaʊ2tɕjɛn4	无条件							bezpodmienečne	wú tiáojiàn				abstract/relation-change/existence-being	
 abstract/relation-change	情形	0	2	N	情形				tɕʰiŋ2ɕiŋ5	情形							okolnosť	qíngxing	种			abstract/relation-change/existence-being	
-abstract/relation-change	在某些情况下	0	2	PHR	在某些情况下				tsaɪ4 moʊ3ɕjɛ1 tɕʰiŋ2kʰwaŋ4 ɕja4	在某些情况下							za určitých okolností	zài mǒuxiē qíngkuàng xià				abstract/relation-change/existence-being	
 abstract/relation-change	案例	0	2	N	案例				an4li4	案例							prípad	ànlì	个			abstract/relation-change/existence-being	
-abstract/relation-change	反正	0	2	PHR	反正				fan3tʂɤŋ4	反正							v každom prípade	fǎnzhèng		PHR v žiadnom prípade		abstract/relation-change/existence-being	
-abstract/relation-change	绝不	0	2	PHR	绝不				tɕɥɛ2pu4	绝不							v žiadnom prípade	juébù		PHR v každom prípade		abstract/relation-change/existence-being	
-abstract/relation-change	绝对不	0	2	PHR	绝对不				tɕɥɛ2tweɪ4 pu4	绝对不							v žiadnom prípade	juéduì bù		PHR v každom prípade		abstract/relation-change/existence-being	
 abstract/relation-change	偶然	0	2	N	偶然				oʊ3ɻan2	偶然							náhoda	ǒurán		N úmysel | N zákonitosť		abstract/relation-change/existence-being	
 abstract/relation-change	巧合	0	2	N	巧合				tɕʰjaʊ3xɤ2	巧合							náhoda	qiǎohé	个	N úmysel | N zákonitosť		abstract/relation-change/existence-being	
 abstract/relation-change	随机	0	2	AN	随机				sweɪ2tɕi1	随机							náhodný	suíjī		AN cielený | AN úmyselný | AN plánovaný		abstract/relation-change/existence-being	
@@ -2528,7 +2512,6 @@ abstract/relation-change	归属	0	3	N	归属				kweɪ1ʂu3	归属							príslu�
 abstract/relation-change	存在性	0	3	AN	存在性				tsʰwən2tsaɪ4ɕiŋ4	存在性							existenčný	cúnzàixìng				abstract/relation-change/existence-being	
 abstract/relation-change	虚无	0	3	N	虚无				ɕy1u2	虚无							nič	xūwú				abstract/relation-change/existence-being	
 abstract/relation-change	某事	0	3	P	某事				moʊ3ʂɨ4	某事							niečo	mǒushì		P nič		abstract/relation-change/existence-being	
-abstract/relation-change	得以实现	0	3	PHR	得以实现				tɤ2i3 ʂɨ2ɕjɛn4	得以实现							uskutočniť sa	déyǐ shíxiàn				abstract/relation-change/existence-being	
 abstract/relation-change	制约	0	3	V	制约				tʂɨ4ɥɛ1	制约							podmieňovať	zhìyuē				abstract/relation-change/existence-being	
 abstract/relation-change	盛行	0	3	V	盛行				ʂɤŋ4ɕiŋ2	盛行							panovať	shèngxíng				abstract/relation-change/existence-being	
 abstract/relation-change	共计	0	3	V	共计				kʊŋ4tɕi4	共计							činiť	gòngjì				abstract/relation-change/existence-being	
@@ -2731,7 +2714,6 @@ abstract/relation-change	修复	0	2	V	修复				ɕjoʊ1fu4	修复							obnoviť
 abstract/relation-change	恢复	0	2	N	恢复				xweɪ1fu4	恢复							obnovenie	huīfù				abstract/relation-change/change-transform	
 abstract/relation-change	更新	0	2	V	更新				kɤŋ1ɕin1	更新							obnoviť (nahradiť novým)	gēngxīn				abstract/relation-change/change-transform	
 abstract/relation-change	更新	0	2	N	更新				kɤŋ1ɕin1	更新							obnova	gēngxīn	次			abstract/relation-change/change-transform	
-abstract/relation-change	撤销	0	2	PHR	撤销				tʂʰɤ4ɕjaʊ1	撤销							zrušiť	chèxiāo				abstract/relation-change/change-transform	
 abstract/relation-change	更换	0	2	V	更换				kɤŋ1xwan4	更换							vymeniť	gēnghuàn				abstract/relation-change/change-transform	
 abstract/relation-change	交换	0	2	V	交换				tɕjaʊ1xwan4	交换							vymeniť	jiāohuàn				abstract/relation-change/change-transform	
 abstract/relation-change	不断变化	0	2	AN	不断变化				pu4twan4 pjɛn4xwa4	不断变化							meniaci sa	bùduàn biànhuà		AN nezmenený		abstract/relation-change/change-transform	
@@ -2978,7 +2960,6 @@ abstract/relation-change	不一样	0	1	AN	不一样				pu4i1jaŋ4	不一样					
 abstract/relation-change	其他	0	1	AN	其他				tɕʰi2tʰa1	其他							iný	qítā		AN rovnaký		abstract/relation-change/sameness-difference	
 abstract/relation-change	别的	0	1	AN	别的				pjɛ2tɤ5	别的							iný	biéde		AN rovnaký		abstract/relation-change/sameness-difference	
 abstract/relation-change	比较	0	1	N	比较				pi3tɕjaʊ4	比较							porovnanie	bǐjiào				abstract/relation-change/sameness-difference	
-abstract/relation-change	不像	0	1	PHR	不像				pu4 ɕjaŋ4	不像							na rozdiel od	bù xiàng				abstract/relation-change/sameness-difference	
 abstract/relation-change	属于	0	1	V	属于				ʂu3y2	属于							patriť k tomu	shǔyú				abstract/relation-change/sameness-difference	
 abstract/relation-change	相同	0	2	AN	相同				ɕjaŋ1tʰʊŋ2	相同							rovnaký	xiāngtóng		AN iný | AN nerovnaký | AN rôzny | AN rozličný		abstract/relation-change/sameness-difference	
 abstract/relation-change	平等	0	2	N	平等				pʰiŋ2tɤŋ3	平等							rovnosť	píngděng		N rozdiel (odlišnosť)		abstract/relation-change/sameness-difference	
@@ -2992,22 +2973,18 @@ abstract/relation-change	相似	0	2	AN	相似				ɕjaŋ1sɨ4	相似							podobn
 abstract/relation-change	类似	0	2	AN	类似				leɪ4sɨ4	类似							podobný	lèisì				abstract/relation-change/sameness-difference	
 abstract/relation-change	对比	0	2	N	对比				tweɪ4pi3	对比							kontrast	duìbǐ		N podobnosť		abstract/relation-change/sameness-difference	
 abstract/relation-change	否则	0	2	AV	否则				foʊ3tsɤ2	否则							inak (iným spôsobom)	fǒuzé		AV rovnako		abstract/relation-change/sameness-difference	
-abstract/relation-change	等等	0	2	PHR	等等				tɤŋ3tɤŋ3	等等							okrem iného	děngděng				abstract/relation-change/sameness-difference	
 abstract/relation-change	相反	0	2	N	相反				ɕjaŋ1fan3	相反							opak	xiāngfǎn				abstract/relation-change/sameness-difference	
 abstract/relation-change	反面	0	2	N	反面				fan3mjɛn4	反面							opak	fǎnmiàn				abstract/relation-change/sameness-difference	
 abstract/relation-change	相反	0	2	AN	相反				ɕjaŋ1fan3	相反							opačný	xiāngfǎn				abstract/relation-change/sameness-difference	
 abstract/relation-change	相反	1	2	AV	相反				ɕjaŋ1fan3	相反							opačne	xiāngfǎn				abstract/relation-change/sameness-difference	
 abstract/relation-change	反	0	2	AN	反				fan3	反							opačný	fǎn				abstract/relation-change/sameness-difference	
 abstract/relation-change	对比	0	2	N	对比				tweɪ4pi3	对比							porovnanie	duìbǐ				abstract/relation-change/sameness-difference	
-abstract/relation-change	相比	0	2	PHR	相比				ɕjaŋ1pi3	相比							v porovnaní s	xiāngbǐ				abstract/relation-change/sameness-difference	
-abstract/relation-change	比起	0	2	PHR	比起				pi3tɕʰi3	比起							v porovnaní s	bǐqǐ				abstract/relation-change/sameness-difference	
 abstract/relation-change	符合	0	2	V	符合				fu2xɤ2	符合							zodpovedať	fúhé				abstract/relation-change/sameness-difference	
 abstract/relation-change	对应	0	2	V	对应				tweɪ4iŋ4	对应							zodpovedať	duìyìng				abstract/relation-change/sameness-difference	
 abstract/relation-change	相应	0	2	AN	相应				ɕjaŋ1iŋ4	相应							zodpovedajúci	xiāngyìng		AN protichodný		abstract/relation-change/sameness-difference	
 abstract/relation-change	相应	1	2	AV	相应				ɕjaŋ1iŋ4	相应							zodpovedajúco	xiāngyìng		AV protichodne		abstract/relation-change/sameness-difference	
 abstract/relation-change	对应	0	2	AN	对应				tweɪ4iŋ4	对应							zodpovedajúci	duìyìng		AN protichodný		abstract/relation-change/sameness-difference	
 abstract/relation-change	对比	0	2	N	对比				tweɪ4pi3	对比							protiklad	duìbǐ		N podobnosť | N zhoda		abstract/relation-change/sameness-difference	
-abstract/relation-change	不同于	0	2	PHR	不同于				pu4tʰʊŋ2y2	不同于							na rozdiel od	bùtóngyú				abstract/relation-change/sameness-difference	
 abstract/relation-change	矛盾	0	2	AN	矛盾				maʊ2twən4	矛盾							protichodný	máodùn		AN zodpovedajúci		abstract/relation-change/sameness-difference	
 abstract/relation-change	一致	0	2	N	一致				i1tʂɨ4	一致							zhoda	yīzhì		N rozdiel (odlišnosť) | N protiklad | N nezhoda | N rozpor		abstract/relation-change/sameness-difference	
 abstract/relation-change	共同点	0	2	N	共同点				kʊŋ4tʰʊŋ2tjɛn3	共同点							spoločná črta	gòngtóngdiǎn	个	N rozdiel (odlišnosť)		abstract/relation-change/sameness-difference	
@@ -3026,7 +3003,6 @@ abstract/relation-change	相似性	0	3	N	相似性				ɕjaŋ1sɨ4ɕiŋ4	相似�
 abstract/relation-change	相似点	0	3	N	相似点				ɕjaŋ1sɨ4tjɛn3	相似点							podobnosť	xiāngsìdiǎn	个	N rozdiel (odlišnosť) | N kontrast | N protiklad		abstract/relation-change/sameness-difference	
 abstract/relation-change	反差	0	3	N	反差				fan3tʂʰa1	反差							kontrast	fǎnchā		N podobnosť		abstract/relation-change/sameness-difference	
 abstract/relation-change	不同地	0	3	AV	不同地				pu4tʰʊŋ2tɤ5	不同地							inak (iným spôsobom)	bùtóngde		AV rovnako		abstract/relation-change/sameness-difference	
-abstract/relation-change	其中包括	0	3	PHR	其中包括				tɕʰi2tʂʊŋ1 paʊ1kʰwo4	其中包括							okrem iného	qízhōng bāokuò				abstract/relation-change/sameness-difference	
 abstract/relation-change	不可比拟	0	3	AN	不可比拟				pu4kʰɤ3pi3ni3	不可比拟							neporovnateľný	bùkěbǐ'nǐ		AN porovnateľný		abstract/relation-change/sameness-difference	
 abstract/relation-change	对立	0	3	N	对立				tweɪ4li4	对立							protiklad	duìlì		N podobnosť | N zhoda		abstract/relation-change/sameness-difference	
 abstract/relation-change	对立	0	3	AN	对立				tweɪ4li4	对立							protichodný	duìlì		AN zodpovedajúci		abstract/relation-change/sameness-difference	
@@ -3037,10 +3013,7 @@ abstract/relation-change	分成	0	1	V	分成				fən1tʂʰɤŋ2	分成							roz
 abstract/relation-change	种	0	1	N	种				tʂʊŋ3	种							druh	zhǒng				abstract/relation-change/kinds-and-order	
 abstract/relation-change	方法	0	1	N	方法				faŋ1fa3	方法							spôsob	fāngfǎ	个			abstract/relation-change/kinds-and-order	
 abstract/relation-change	办法	0	1	N	办法				pan4fa3	办法							spôsob	bànfǎ	个			abstract/relation-change/kinds-and-order	
-abstract/relation-change	这样	0	1	PHR	这样				tʂɤ4jaŋ4	这样							takto	zhèyàng				abstract/relation-change/kinds-and-order	
 abstract/relation-change	例子	0	1	N	例子				li4tsɨ5	例子							príklad	lìzi	个			abstract/relation-change/kinds-and-order	
-abstract/relation-change	比如	0	1	PHR	比如				pi3ɻu2	比如							napríklad	bǐrú				abstract/relation-change/kinds-and-order	
-abstract/relation-change	例如	0	1	PHR	例如				li4ɻu2	例如							napríklad	lìrú				abstract/relation-change/kinds-and-order	
 abstract/relation-change	例如	0	1	AV	例如				li4ɻu2	例如							napríklad	lìrú				abstract/relation-change/kinds-and-order	
 abstract/relation-change	比如	0	1	AV	比如				pi3ɻu2	比如							napríklad	bǐrú				abstract/relation-change/kinds-and-order	
 abstract/relation-change	标准	0	1	AN	标准				pjaʊ1tʂwən3	标准							sériový	biāozhǔn				abstract/relation-change/kinds-and-order	
@@ -3064,8 +3037,6 @@ abstract/relation-change	新型	0	2	AN	新型				ɕin1ɕiŋ2	新型							novodo
 abstract/relation-change	类型	0	2	N	类型				leɪ4ɕiŋ2	类型							typ	lèixíng	种			abstract/relation-change/kinds-and-order	
 abstract/relation-change	种类	0	2	N	种类				tʂʊŋ3leɪ4	种类							typ	zhǒnglèi	种			abstract/relation-change/kinds-and-order	
 abstract/relation-change	方式	0	2	N	方式				faŋ1ʂɨ4	方式							spôsob	fāngshì	种			abstract/relation-change/kinds-and-order	
-abstract/relation-change	方式	0	2	PHR	方式				faŋ1ʂɨ4	方式							spôsob	fāngshì				abstract/relation-change/kinds-and-order	
-abstract/relation-change	这样一来	0	2	PHR	这样一来				tʂɤ4jaŋ4 i1laɪ2	这样一来							takto	zhèyàng yīlái				abstract/relation-change/kinds-and-order	
 abstract/relation-change	手段	0	2	N	手段				ʂoʊ3twan4	手段							prostriedok	shǒuduàn	种	N cieľ		abstract/relation-change/kinds-and-order	
 abstract/relation-change	顺序	0	2	N	顺序				ʂwən4ɕy4	顺序							poradie	shùnxù				abstract/relation-change/kinds-and-order	
 abstract/relation-change	排名	0	2	N	排名				pʰaɪ2miŋ2	排名							poradie	páimíng	个			abstract/relation-change/kinds-and-order	
@@ -3094,7 +3065,6 @@ abstract/relation-change	型号	0	2	N	型号				ɕiŋ2xaʊ4	型号							model	x
 abstract/relation-change	比方	0	2	N	比方				pi3faŋ5	比方							príklad	bǐfang	个			abstract/relation-change/kinds-and-order	
 abstract/relation-change	群体	0	2	N	群体				tɕʰyn2tʰi3	群体							skupina	qúntǐ	个	N jednotlivec		abstract/relation-change/kinds-and-order	
 abstract/relation-change	团	0	2	N	团				tʰwan2	团							skupina	tuán	个	N jednotlivec		abstract/relation-change/kinds-and-order	
-abstract/relation-change	如下	0	2	PHR	如下				ɻu2ɕja4	如下							takto	rúxià				abstract/relation-change/kinds-and-order	
 abstract/relation-change	层面	0	2	N	层面				tsʰɤŋ2mjɛn4	层面							úroveň	céngmiàn	个			abstract/relation-change/kinds-and-order	
 abstract/relation-change	渠道	0	2	N	渠道				tɕʰy2taʊ4	渠道							prostriedok	qúdào	个	N cieľ		abstract/relation-change/kinds-and-order	
 abstract/relation-change	整体	0	2	N	整体				tʂɤŋ3tʰi3	整体							celok	zhěngtǐ		N časť		abstract/relation-change/kinds-and-order	
@@ -3108,7 +3078,6 @@ abstract/relation-change	局外	0	3	AN	局外				tɕy2waɪ4	局外							nezúč
 abstract/relation-change	新颖	0	3	AN	新颖				ɕin1iŋ3	新颖							novodobý	xīnyǐng				abstract/relation-change/kinds-and-order	
 abstract/relation-change	类别	0	3	N	类别				leɪ4pjɛ2	类别							kategória	lèibié	个			abstract/relation-change/kinds-and-order	
 abstract/relation-change	范畴	0	3	N	范畴				fan4tʂʰoʊ2	范畴							kategória	fànchóu	个			abstract/relation-change/kinds-and-order	
-abstract/relation-change	方式方法	0	3	PHR	方式方法				faŋ1ʂɨ4 faŋ1fa3	方式方法							spôsob	fāngshì fāngfǎ				abstract/relation-change/kinds-and-order	
 abstract/relation-change	途径	0	3	N	途径				tʰu2tɕiŋ4	途径							prostriedok	tújìng	条	N cieľ		abstract/relation-change/kinds-and-order	
 abstract/relation-change	传达	0	3	V	传达				tʂʰwan2ta2	传达							sprostredkovať	chuándá				abstract/relation-change/kinds-and-order	
 abstract/relation-change	调解	0	3	V	调解				tʰjaʊ2tɕjɛ3	调解							sprostredkovať	tiáojiě				abstract/relation-change/kinds-and-order	
@@ -3142,8 +3111,6 @@ abstract/relation-change	联系	0	1	N	联系				ljɛn2ɕi4	联系							spojenie
 abstract/relation-change	分开	0	1	V	分开				fən1kʰaɪ1	分开							oddeliť	fēnkāi		V spojiť		abstract/relation-change/joining-and-splitting	
 abstract/relation-change	关系	0	1	N	关系				kwan1ɕi5	关系							vzťah	guānxi	种			abstract/relation-change/joining-and-splitting	
 abstract/relation-change	联系	0	1	N	联系				ljɛn2ɕi4	联系							vzťah	liánxì				abstract/relation-change/joining-and-splitting	
-abstract/relation-change	关于	0	1	PHR	关于				kwan1y2	关于							vzhľadom na	guānyú				abstract/relation-change/joining-and-splitting	
-abstract/relation-change	对于	0	1	PHR	对于				tweɪ4y2	对于							vzhľadom na	duìyú				abstract/relation-change/joining-and-splitting	
 abstract/relation-change	联系	0	1	N	联系				ljɛn2ɕi4	联系							súvislosť	liánxì				abstract/relation-change/joining-and-splitting	
 abstract/relation-change	划分	0	2	V	划分				xwa4fən1	划分							deliť	huàfēn		V násobiť		abstract/relation-change/joining-and-splitting	
 abstract/relation-change	分享	0	2	V	分享				fən1ɕjaŋ3	分享							deliť	fēnxiǎng		V násobiť		abstract/relation-change/joining-and-splitting	
@@ -3395,7 +3362,6 @@ abstract/relation-change	潜力	0	2	N	潜力				tɕʰjɛn2li4	潜力							poten
 abstract/relation-change	危机	0	2	N	危机				weɪ1tɕi1	危机							kríza	wēijī	场			abstract/relation-change/claims-and-chances	
 abstract/relation-change	拥有	0	2	V	拥有				jʊŋ1joʊ3	拥有							disponovať	yōngyǒu				abstract/relation-change/claims-and-chances	
 abstract/relation-change	具备	0	2	V	具备				tɕy4peɪ4	具备							disponovať	jùbèi				abstract/relation-change/claims-and-chances	
-abstract/relation-change	可用	0	2	PHR	可用				kʰɤ3jʊŋ4	可用							k dispozícii	kěyòng				abstract/relation-change/claims-and-chances	
 abstract/relation-change	涉及	0	2	V	涉及				ʂɤ4tɕi2	涉及							týkať sa	shèjí				abstract/relation-change/claims-and-chances	
 abstract/relation-change	通道	0	2	N	通道				tʰʊŋ1taʊ4	通道							prístup	tōngdào	条			abstract/relation-change/claims-and-chances	
 abstract/relation-change	访问	0	2	N	访问				faŋ3wən4	访问							prístup	fǎngwèn				abstract/relation-change/claims-and-chances	
@@ -3429,7 +3395,6 @@ abstract/relation-change	坚韧	0	3	AN	坚韧				tɕjɛn1ɻən4	坚韧							odo
 abstract/relation-change	有抵抗力	0	3	AN	有抵抗力				joʊ3 ti3kʰaŋ4li4	有抵抗力							odolný	yǒu dǐkànglì		AN krehký | AN náchylný | AN zraniteľný		abstract/relation-change/claims-and-chances	
 abstract/relation-change	支配权	0	3	N	支配权				tʂɨ1pʰeɪ4tɕʰɥɛn2	支配权							dispozícia	zhīpèiquán	项			abstract/relation-change/claims-and-chances	
 abstract/relation-change	处置	0	3	N	处置				tʂʰu3tʂɨ4	处置							dispozícia	chǔzhì				abstract/relation-change/claims-and-chances	
-abstract/relation-change	可供使用	0	3	PHR	可供使用				kʰɤ3 kʊŋ1 ʂɨ3jʊŋ4	可供使用							k dispozícii	kě gōng shǐyòng				abstract/relation-change/claims-and-chances	
 abstract/relation-change	关系到	0	3	V	关系到				kwan1ɕi5taʊ4	关系到							týkať sa	guānxidào				abstract/relation-change/claims-and-chances	
 abstract/relation-change	前期	0	3	N	前期				tɕʰjɛn2tɕʰi1	前期							predpolie	qiánqī				abstract/relation-change/claims-and-chances	
 abstract/relation-change	领先优势	0	3	N	领先优势				liŋ3ɕjɛn1 joʊ1ʂɨ4	领先优势							náskok	lǐngxiān yōushì	个	N zaostávanie		abstract/relation-change/claims-and-chances	
@@ -3445,7 +3410,6 @@ abstract/relation-change	可降解	0	3	AN	可降解				kʰɤ3tɕjaŋ4tɕjɛ3	可
 abstract/relation-change	扣除	0	3	N	扣除				kʰoʊ4tʂʰu2	扣除							odpočet	kòuchú				abstract/relation-change/claims-and-chances	
 abstract/relation-change	看点	0	3	N	看点				kʰan4tjɛn3	看点							zlatý klinec	kàndiǎn	个			abstract/relation-change/claims-and-chances	
 abstract/relation-change	给	0	1	V	给				keɪ3	给							dať	gěi		V dostať | V vziať		abstract/relation-change/transfer-basic-verbs	
-abstract/relation-change	有	0	1	PHR	有				joʊ3	有							je	yǒu				abstract/relation-change/transfer-basic-verbs	
 abstract/relation-change	结果	0	1	N	结果				tɕjɛ2kwo3	结果							výsledok	jiéguǒ	个			abstract/relation-change/transfer-basic-verbs	
 abstract/relation-change	交	0	1	V	交				tɕjaʊ1	交							odovzdať	jiāo		V prevziať		abstract/relation-change/transfer-basic-verbs	
 abstract/relation-change	交给	0	1	V	交给				tɕjaʊ1keɪ3	交给							odovzdať	jiāogěi		V prevziať		abstract/relation-change/transfer-basic-verbs	
@@ -3757,8 +3721,6 @@ abstract/relation-change	调整	0	2	N	调整				tʰjaʊ2tʂɤŋ3	调整							ú
 abstract/relation-change	规定	0	2	N	规定				kweɪ1tiŋ4	规定							úprava	guīdìng	项			abstract/relation-change/control-and-rules	
 abstract/relation-change	规则	0	2	N	规则				kweɪ1tsɤ2	规则							pravidlo	guīzé	条	N výnimka		abstract/relation-change/control-and-rules	
 abstract/relation-change	规矩	0	2	N	规矩				kweɪ1tɕy5	规矩							pravidlo	guīju	条	N výnimka		abstract/relation-change/control-and-rules	
-abstract/relation-change	一般来说	0	2	PHR	一般来说				i1pan1 laɪ2ʂwo1	一般来说							spravidla	yībān láishuō				abstract/relation-change/control-and-rules	
-abstract/relation-change	通常	0	2	PHR	通常				tʰʊŋ1tʂʰaŋ2	通常							spravidla	tōngcháng				abstract/relation-change/control-and-rules	
 abstract/relation-change	提出	0	2	V	提出				tʰi2tʂʰu1	提出							predložiť	tíchū				abstract/relation-change/control-and-rules	
 abstract/relation-change	给予	0	2	V	给予				tɕi3y3	给予							udeliť	jǐyǔ		V odňať		abstract/relation-change/control-and-rules	
 abstract/relation-change	遵守	0	2	N	遵守				tswən1ʂoʊ3	遵守							dodržiavanie	zūnshǒu				abstract/relation-change/control-and-rules	
@@ -4577,7 +4539,6 @@ abstract/shape-form	折痕	0	3	N	折痕				tʂɤ2xən2	折痕							záhyb	zhéh
 abstract/shape-form	褶皱	0	3	N	褶皱				tʂɤ3tʂoʊ4	褶皱							záhyb	zhězhòu	道			abstract/shape-form/surface-and-structure	
 abstract/shape-form	窟窿	0	3	N	窟窿				kʰu1lʊŋ5	窟窿							diera	kūlong	个			abstract/shape-form/surface-and-structure	
 abstract/space-position	地方	0	1	N	地方				ti4faŋ5	地方							miesto (v priestore)	dìfang	个			abstract/space-position/place-and-area	
-abstract/space-position	能够	0	1	PHR	能够				nɤŋ2koʊ4	能够							byť schopný	nénggòu				abstract/space-position/place-and-area	
 abstract/space-position	地方	0	1	N	地方				ti4faŋ5	地方							miesto (bod)	dìfang	个			abstract/space-position/place-and-area	
 abstract/space-position	放	0	1	V	放				faŋ4	放							postaviť	fàng		V zbúrať | V zdemolovať		abstract/space-position/place-and-area	
 abstract/space-position	发现	0	1	V	发现				fa1ɕjɛn4	发现							zistiť	fāxiàn				abstract/space-position/place-and-area	
@@ -4589,11 +4550,9 @@ abstract/space-position	地方	0	1	N	地方				ti4faŋ5	地方							miesto (pri
 abstract/space-position	基础	0	1	N	基础				tɕi1tʂʰu3	基础							základňa	jīchǔ	个			abstract/space-position/place-and-area	
 abstract/space-position	房间	0	1	N	房间				faŋ2tɕjɛn1	房间							miestnosť	fángjiān	间			abstract/space-position/place-and-area	
 abstract/space-position	地点	0	2	N	地点				ti4tjɛn3	地点							lokalita	dìdiǎn	个			abstract/space-position/place-and-area	
-abstract/space-position	在现场	0	2	PHR	在现场				tsaɪ4 ɕjɛn4tʂʰaŋ3	在现场							na mieste	zài xiànchǎng				abstract/space-position/place-and-area	
 abstract/space-position	位置	0	2	N	位置				weɪ4tʂɨ5	位置							pozícia	wèizhi	个			abstract/space-position/place-and-area	
 abstract/space-position	位置	0	2	N	位置				weɪ4tʂɨ5	位置							poloha	wèizhi	个			abstract/space-position/place-and-area	
 abstract/space-position	储存	0	2	V	储存				tʂʰu3tsʰwən2	储存							skladovať	chǔcún				abstract/space-position/place-and-area	
-abstract/space-position	有能力	0	2	PHR	有能力				joʊ3 nɤŋ2li4	有能力							byť schopný	yǒu nénglì				abstract/space-position/place-and-area	
 abstract/space-position	移动	0	2	V	移动				i2tʊŋ4	移动							presunúť	yídòng				abstract/space-position/place-and-area	
 abstract/space-position	转移	0	2	V	转移				tʂwan3i2	转移							presunúť	zhuǎnyí				abstract/space-position/place-and-area	
 abstract/space-position	地点	0	2	N	地点				ti4tjɛn3	地点							miesto (bod)	dìdiǎn	个			abstract/space-position/place-and-area	
@@ -4627,7 +4586,6 @@ abstract/space-position	区域	0	2	N	区域				tɕʰy1y4	区域							oblasť	q�
 abstract/space-position	焦点	0	2	N	焦点				tɕjaʊ1tjɛn3	焦点							ohnisko	jiāodiǎn	个			abstract/space-position/place-and-area	
 abstract/space-position	重点	0	2	N	重点				tʂʊŋ4tjɛn3	重点							ohnisko	zhòngdiǎn	个			abstract/space-position/place-and-area	
 abstract/space-position	田	0	2	N	田				tʰjɛn2	田							pole	tián	块			abstract/space-position/place-and-area	
-abstract/space-position	当场	0	2	PHR	当场				taŋ1tʂʰaŋ3	当场							na mieste	dāngchǎng				abstract/space-position/place-and-area	
 abstract/space-position	所在	0	2	N	所在				swo3tsaɪ4	所在							miesto (v priestore)	suǒzài	个			abstract/space-position/place-and-area	
 abstract/space-position	一带	0	2	N	一带				i1taɪ4	一带							oblasť	yīdài				abstract/space-position/place-and-area	
 abstract/space-position	职位	0	2	N	职位				tʂɨ2weɪ4	职位							pozícia	zhíwèi	个			abstract/space-position/place-and-area	
@@ -4685,7 +4643,6 @@ abstract/space-position	留下	0	1	V	留下				ljoʊ2ɕja4	留下							zanecha�
 abstract/space-position	旁边	0	1	PRE	旁边				pʰaŋ2pjɛn1	旁边							vedľa	pángbiān				abstract/space-position/relative-position	
 abstract/space-position	旁边	0	1	AV	旁边				pʰaŋ2pjɛn1	旁边							vedľa	pángbiān				abstract/space-position/relative-position	
 abstract/space-position	同时	0	1	AV	同时				tʰʊŋ2ʂɨ2	同时							popri tom	tóngshí				abstract/space-position/relative-position	
-abstract/space-position	就在旁边	0	1	PHR	就在旁边				tɕjoʊ4 tsaɪ4 pʰaŋ2pjɛn1	就在旁边							hneď vedľa	jiù zài pángbiān				abstract/space-position/relative-position	
 abstract/space-position	对面	0	1	PRE	对面				tweɪ4mjɛn4	对面							oproti	duìmiàn				abstract/space-position/relative-position	
 abstract/space-position	对面	0	1	N	对面				tweɪ4mjɛn4	对面							protistrana	duìmiàn				abstract/space-position/relative-position	
 abstract/space-position	周围	0	1	AV	周围				tʂoʊ1weɪ2	周围							dokola	zhōuwéi				abstract/space-position/relative-position	
@@ -4795,7 +4752,6 @@ abstract/space-position	充实	0	3	N	充实				tʂʰʊŋ1ʂɨ2	充实							plno
 abstract/space-position	方向	0	1	N	方向				faŋ1ɕjaŋ4	方向							smer	fāngxiàng	个			abstract/space-position/direction-distance	
 abstract/space-position	远	0	1	AN	远				ɥɛn3	远							vzdialený	yuǎn		AN blízky		abstract/space-position/direction-distance	
 abstract/space-position	近	0	1	AN	近				tɕin4	近							blízky	jìn		AN vzdialený | AN ďaleký | AN odľahlý		abstract/space-position/direction-distance	
-abstract/space-position	在附近	0	1	PHR	在附近				tsaɪ4 fu4tɕin4	在附近							v blízkosti	zài fùjìn				abstract/space-position/direction-distance	
 abstract/space-position	最近	0	1	AN	最近				tsweɪ4tɕin4	最近							najbližší	zuìjìn				abstract/space-position/direction-distance	
 abstract/space-position	下一个	0	1	AN	下一个				ɕja4i1kɤ5	下一个							najbližší	xiàyīge				abstract/space-position/direction-distance	
 abstract/space-position	靠近	0	1	V	靠近				kʰaʊ4tɕin4	靠近							približovať sa	kàojìn				abstract/space-position/direction-distance	
@@ -4826,12 +4782,10 @@ abstract/space-position	西方	0	1	AN	西方				ɕi1faŋ1	西方							západný
 abstract/space-position	离开	0	1	AV	离开				li2kʰaɪ1	离开							preč	líkāi				abstract/space-position/direction-distance	
 abstract/space-position	通过	0	1	PRE	通过				tʰʊŋ1kwo4	通过							cez	tōngguò				abstract/space-position/direction-distance	
 abstract/space-position	完全	0	1	AV	完全				wan2tɕʰɥɛn2	完全							úplne	wánquán		AV neúplne | AV čiastočne | AV vôbec nie		abstract/space-position/direction-distance	
-abstract/space-position	经过	0	1	PHR	经过				tɕiŋ1kwo4	经过							okolo	jīngguò				abstract/space-position/direction-distance	
 abstract/space-position	另一边	0	1	PRE	另一边				liŋ4i1pjɛn1	另一边							na druhej strane	lìngyībiān		PRE na tejto strane		abstract/space-position/direction-distance	
 abstract/space-position	分开	0	1	AN	分开				fən1kʰaɪ1	分开							oddelený	fēnkāi		AN spoločný		abstract/space-position/direction-distance	
 abstract/space-position	分开	1	1	AV	分开				fən1kʰaɪ1	分开							oddelene	fēnkāi		AV spoločne | AV spolu		abstract/space-position/direction-distance	
 abstract/space-position	别的地方	0	1	AV	别的地方				pjɛ2tɤ5 ti4faŋ5	别的地方							inde	biéde dìfang				abstract/space-position/direction-distance	
-abstract/space-position	在外面	0	1	PHR	在外面				tsaɪ4 waɪ4mjɛn4	在外面							vonku	zài wàimiàn		AV vnútri		abstract/space-position/direction-distance	
 abstract/space-position	跑步	0	1	N	跑步				pʰaʊ3pu4	跑步							beh	pǎobù				abstract/space-position/direction-distance	
 abstract/space-position	东北	0	1	N	东北				tʊŋ1peɪ3	东北							severovýchod	dōngběi		N juhozápad		abstract/space-position/direction-distance	
 abstract/space-position	东北	0	1	AN	东北				tʊŋ1peɪ3	东北							severovýchodný	dōngběi		AN juhozápadný		abstract/space-position/direction-distance	
@@ -4845,10 +4799,7 @@ abstract/space-position	南边	0	1	N	南边				nan2pjɛn5	南边							juh	nánb
 abstract/space-position	西边	0	1	N	西边				ɕi1pjɛn5	西边							západ	xībian		N východ (svetová strana)		abstract/space-position/direction-distance	
 abstract/space-position	上边	0	1	AV	上边				ʂaŋ4pjɛn5	上边							hore	shàngbian		AV dole		abstract/space-position/direction-distance	
 abstract/space-position	下边	0	1	AV	下边				ɕja4pjɛn5	下边							dole	xiàbian		AV hore		abstract/space-position/direction-distance	
-abstract/space-position	身边	0	1	PHR	身边				ʂən1pjɛn1	身边							v blízkosti	shēnbiān				abstract/space-position/direction-distance	
 abstract/space-position	指向	0	2	V	指向				tʂɨ3ɕjaŋ4	指向							nasmerovať	zhǐxiàng				abstract/space-position/direction-distance	
-abstract/space-position	朝着	0	2	PHR	朝着				tʂʰaʊ2tʂɤ5	朝着							smerom k	cháozhe				abstract/space-position/direction-distance	
-abstract/space-position	向着	0	2	PHR	向着				ɕjaŋ4tʂɤ5	向着							smerom k	xiàngzhe				abstract/space-position/direction-distance	
 abstract/space-position	远方	0	2	N	远方				ɥɛn3faŋ1	远方							diaľka	yuǎnfāng		N blízkosť		abstract/space-position/direction-distance	
 abstract/space-position	远处	0	2	N	远处				ɥɛn3tʂʰu4	远处							diaľka	yuǎnchù		N blízkosť		abstract/space-position/direction-distance	
 abstract/space-position	附近	0	2	N	附近				fu4tɕin4	附近							blízkosť	fùjìn		N diaľka | N vzdialenosť | N odstup		abstract/space-position/direction-distance	
@@ -4869,19 +4820,14 @@ abstract/space-position	穿过	0	2	PRE	穿过				tʂʰwan1kwo4	穿过							cez	
 abstract/space-position	穿过	0	2	AV	穿过				tʂʰwan1kwo4	穿过							skrz	chuān'guò				abstract/space-position/direction-distance	
 abstract/space-position	透过	0	2	AV	透过				tʰoʊ4kwo4	透过							skrz	tòuguò				abstract/space-position/direction-distance	
 abstract/space-position	彻底	0	2	AV	彻底				tʂʰɤ4ti3	彻底							úplne	chèdǐ		AV neúplne | AV čiastočne | AV vôbec nie		abstract/space-position/direction-distance	
-abstract/space-position	路过	0	2	PHR	路过				lu4kwo4	路过							okolo	lùguò				abstract/space-position/direction-distance	
 abstract/space-position	之外	0	2	PRE	之外				tʂɨ1waɪ4	之外							na druhej strane	zhīwài		PRE na tejto strane		abstract/space-position/direction-distance	
-abstract/space-position	提前	0	2	PHR	提前				tʰi2tɕʰjɛn2	提前							vopred	tíqián				abstract/space-position/direction-distance	
-abstract/space-position	事先	0	2	PHR	事先				ʂɨ4ɕjɛn1	事先							vopred	shìxiān				abstract/space-position/direction-distance	
 abstract/space-position	单独	0	2	AN	单独				tan1tu2	单独							oddelený	dāndú		AN spoločný		abstract/space-position/direction-distance	
 abstract/space-position	单独	1	2	AV	单独				tan1tu2	单独							oddelene	dāndú		AV spoločne | AV spolu		abstract/space-position/direction-distance	
-abstract/space-position	在户外	0	2	PHR	在户外				tsaɪ4 xu4waɪ4	在户外							vonku	zài hùwài		AV vnútri		abstract/space-position/direction-distance	
 abstract/space-position	距离	0	2	N	距离				tɕy4li2	距离							vzdialenosť	jùlí	个	N blízkosť		abstract/space-position/direction-distance	
 abstract/space-position	脚印	0	2	N	脚印				tɕjaʊ3in4	脚印							stopa	jiǎoyìn	个			abstract/space-position/direction-distance	
 abstract/space-position	痕迹	0	2	N	痕迹				xən2tɕi4	痕迹							stopa	hénjì	道			abstract/space-position/direction-distance	
 abstract/space-position	东北部	0	2	AN	东北部				tʊŋ1peɪ3pu4	东北部							severovýchodný	dōngběibù		AN juhozápadný		abstract/space-position/direction-distance	
 abstract/space-position	沿	0	2	PRE	沿				jɛn2	沿							pozdĺž	yán				abstract/space-position/direction-distance	
-abstract/space-position	朝	0	2	PHR	朝				tʂʰaʊ2	朝							smerom k	cháo				abstract/space-position/direction-distance	
 abstract/space-position	紧密	0	2	AN	紧密				tɕin3mi4	紧密							blízky	jǐnmì		AN vzdialený | AN ďaleký | AN odľahlý		abstract/space-position/direction-distance	
 abstract/space-position	紧密	1	2	AV	紧密				tɕin3mi4	紧密							blízko	jǐnmì		AV vzdialene | AV ďaleko		abstract/space-position/direction-distance	
 abstract/space-position	密切	0	2	AN	密切				mi4tɕʰjɛ4	密切							blízky	mìqiè		AN vzdialený | AN ďaleký | AN odľahlý		abstract/space-position/direction-distance	
@@ -4909,8 +4855,6 @@ abstract/space-position	竖直	1	3	AV	竖直				ʂu4tʂɨ2	竖直							kolmo	sh
 abstract/space-position	平行	0	3	AN	平行				pʰiŋ2ɕiŋ2	平行							rovnobežný	píngxíng				abstract/space-position/direction-distance	
 abstract/space-position	平行	1	3	AV	平行				pʰiŋ2ɕiŋ2	平行							rovnobežne	píngxíng				abstract/space-position/direction-distance	
 abstract/space-position	平行线	0	3	N	平行线				pʰiŋ2ɕiŋ2ɕjɛn4	平行线							rovnobežka	píngxíngxiàn	条			abstract/space-position/direction-distance	
-abstract/space-position	顺时针	0	3	PHR	顺时针				ʂwən4ʂɨ2tʂən1	顺时针							v smere hodinových ručičiek	shùnshízhēn		PHR proti smeru hodinových ručičiek		abstract/space-position/direction-distance	
-abstract/space-position	逆时针	0	3	PHR	逆时针				ni4ʂɨ2tʂən1	逆时针							proti smeru hodinových ručičiek	nìshízhēn		PHR v smere hodinových ručičiek		abstract/space-position/direction-distance	
 abstract/space-position	单车道	0	3	AN	单车道				tan1tʂʰɤ1taʊ4	单车道							jednopruhový	dānchēdào				abstract/space-position/direction-distance	
 abstract/space-position	单线	0	3	AN	单线				tan1ɕjɛn4	单线							jednopruhový	dānxiàn				abstract/space-position/direction-distance	
 abstract/space-position	阳间	0	3	N	阳间				jaŋ2tɕjɛn1	阳间							tento svet	yángjiān		N onen svet		abstract/space-position/direction-distance	
@@ -5115,7 +5059,6 @@ abstract/space-position	沾边	0	3	V	沾边				tʂan1pjɛn1	沾|边							súvis
 abstract/space-position	动	0	1	V	动				tʊŋ4	动							hýbať	dòng				abstract/space-position/falling-and-swaying	
 abstract/space-position	运动	0	1	N	运动				yn4tʊŋ4	运动							pohyb	yùndòng	种	N pokoj		abstract/space-position/falling-and-swaying	
 abstract/space-position	掉	0	1	V	掉				tjaʊ4	掉							padnúť	diào		V vstať		abstract/space-position/falling-and-swaying	
-abstract/space-position	放下	0	1	PHR	放下				faŋ4ɕja4	放下							pustiť	fàngxià		V držať		abstract/space-position/falling-and-swaying	
 abstract/space-position	想到	0	1	V	想到				ɕjaŋ3taʊ4	想到							napadnúť	xiǎngdào				abstract/space-position/falling-and-swaying	
 abstract/space-position	想起	0	1	V	想起				ɕjaŋ3tɕʰi3	想起							napadnúť	xiǎngqǐ				abstract/space-position/falling-and-swaying	
 abstract/space-position	下来	0	1	V	下来				ɕja4laɪ2	下来							zostúpiť	xiàlái		V vystúpiť		abstract/space-position/falling-and-swaying	
@@ -5130,7 +5073,6 @@ abstract/space-position	可移动	0	2	AN	可移动				kʰɤ3i2tʊŋ4	可移动		
 abstract/space-position	活动	0	2	AN	活动				xwo2tʊŋ4	活动							pohyblivý	huódòng		AN statický		abstract/space-position/falling-and-swaying	
 abstract/space-position	说服	0	2	V	说服				ʂwo1fu2	说服							prinútiť	shuōfú				abstract/space-position/falling-and-swaying	
 abstract/space-position	倒下	0	2	V	倒下				taʊ3ɕja4	倒下							padnúť	dǎoxià		V vstať		abstract/space-position/falling-and-swaying	
-abstract/space-position	松手	0	2	PHR	松手				sʊŋ1ʂoʊ3	松手							pustiť	sōngshǒu		V držať		abstract/space-position/falling-and-swaying	
 abstract/space-position	吸引	0	2	V	吸引				ɕi1in3	吸引							upútať	xīyǐn				abstract/space-position/falling-and-swaying	
 abstract/space-position	取消	0	2	V	取消				tɕʰy3ɕjaʊ1	取消							zrušiť sa	qǔxiāo				abstract/space-position/falling-and-swaying	
 abstract/space-position	退出	0	2	V	退出				tʰweɪ4tʂʰu1	退出							vypadnúť	tuìchū				abstract/space-position/falling-and-swaying	
@@ -5272,14 +5214,11 @@ abstract/space-position	畅通	0	3	AN	畅通				tʂʰaŋ4tʰʊŋ1	畅通							p
 abstract/space-position	迁居	0	3	V	迁居				tɕʰjɛn1tɕy1	迁居							presťahovať sa	qiānjū				abstract/space-position/position	
 abstract/space-position	徘徊	0	3	V	徘徊				pʰaɪ2xwaɪ2	徘徊							blúdiť	páihuái				abstract/space-position/position	
 abstract/space-position	漫游	0	3	V	漫游				man4joʊ2	漫游							blúdiť	mànyóu				abstract/space-position/position	
-abstract/space-position	任何地方	0	1	PHR	任何地方				ɻən4xɤ2 ti4faŋ5	任何地方							kdekoľvek	rènhé dìfang				abstract/space-position/more	
-abstract/space-position	无论哪里	0	2	PHR	无论哪里				u2lwən4 na3li3	无论哪里							kdekoľvek	wúlùn nǎlǐ				abstract/space-position/more	
 abstract/time	时间	0	1	N	时间				ʂɨ2tɕjɛn1	时间							čas (trvanie)	shíjiān	段			abstract/time/units	
 abstract/time	同时	0	1	AV	同时				tʰʊŋ2ʂɨ2	同时							súčasne	tóngshí				abstract/time/units	
 abstract/time	随时	0	1	AV	随时				sweɪ2ʂɨ2	随时							kedykoľvek	suíshí				abstract/time/units	
 abstract/time	任何时候	0	1	AV	任何时候				ɻən4xɤ2 ʂɨ2xoʊ5	任何时候							kedykoľvek	rènhé shíhou				abstract/time/units	
 abstract/time	目前	0	1	AN	目前				mu4tɕʰjɛn2	目前							momentálny	mùqián				abstract/time/units	
-abstract/time	现在	0	1	PHR	现在				ɕjɛn4tsaɪ4	现在							práve teraz	xiànzài				abstract/time/units	
 abstract/time	一会儿	0	1	N	一会儿				i1xweɪɹ4	一会儿							chvíľa	yīhuìr				abstract/time/units	
 abstract/time	分钟	0	1	N	分钟				fən1tʂʊŋ1	分钟							minúta	fēnzhōng				abstract/time/units	
 abstract/time	分	0	1	N	分				fən1	分							minúta	fēn				abstract/time/units	
@@ -5290,7 +5229,6 @@ abstract/time	好几个小时	0	1	AN	好几个小时				xaʊ3tɕi3kɤ5 ɕjaʊ3ʂ
 abstract/time	天	0	1	N	天				tʰjɛn1	天							deň	tiān		N noc		abstract/time/units	
 abstract/time	每天	0	1	AN	每天				meɪ3tʰjɛn1	每天							denný	měitiān		AN nočný		abstract/time/units	
 abstract/time	每天	1	1	AV	每天				meɪ3tʰjɛn1	每天							denne	měitiān				abstract/time/units	
-abstract/time	有一天	0	1	PHR	有一天				joʊ3 i1tʰjɛn1	有一天							jedného dňa	yǒu yītiān				abstract/time/units	
 abstract/time	白天	0	1	AV	白天				paɪ2tʰjɛn1	白天							cez deň	báitiān		AV v noci		abstract/time/units	
 abstract/time	好几天	0	1	AN	好几天				xaʊ3tɕi3tʰjɛn1	好几天							celé dni trvajúci	hǎojǐtiān				abstract/time/units	
 abstract/time	夜	0	1	N	夜				jɛ4	夜							noc	yè	个	N deň		abstract/time/units	
@@ -5317,7 +5255,6 @@ abstract/time	年底	0	1	N	年底				njɛn2ti3	年底							koniec roka	niándǐ
 abstract/time	号	0	1	N	号				xaʊ4	号							dátum	hào	个			abstract/time/units	
 abstract/time	时候	0	1	N	时候				ʂɨ2xoʊ5	时候							časový bod	shíhou				abstract/time/units	
 abstract/time	日子	0	1	N	日子				ɻɨ4tsɨ5	日子							deň	rìzi	个	N noc		abstract/time/units	
-abstract/time	这时候	0	1	PHR	这时候				tʂɤ4ʂɨ2xoʊ5	这时候							práve teraz	zhèshíhou				abstract/time/units	
 abstract/time	工夫	0	1	N	工夫				kʊŋ1fu5	工夫							čas (trvanie)	gōngfu				abstract/time/units	
 abstract/time	永远	0	1	AV	永远				jʊŋ3ɥɛn3	永远							natrvalo	yǒngyuǎn		AV dočasne		abstract/time/units	
 abstract/time	时期	0	2	N	时期				ʂɨ2tɕʰi1	时期							obdobie	shíqī	个			abstract/time/units	
@@ -5339,7 +5276,6 @@ abstract/time	秒钟	0	2	N	秒钟				mjaʊ3tʂʊŋ1	秒钟							sekunda	miǎozh
 abstract/time	分钟	0	2	AN	分钟				fən1tʂʊŋ1	分钟							minútový	fēnzhōng				abstract/time/units	
 abstract/time	钟头	0	2	N	钟头				tʂʊŋ1tʰoʊ2	钟头							hodina	zhōngtóu	个			abstract/time/units	
 abstract/time	一刻钟	0	2	N	一刻钟				i1kʰɤ4tʂʊŋ1	一刻钟							štvrťhodina	yīkèzhōng				abstract/time/units	
-abstract/time	总有一天	0	2	PHR	总有一天				tsʊŋ3joʊ3 i1tʰjɛn1	总有一天							jedného dňa	zǒngyǒu yītiān				abstract/time/units	
 abstract/time	最新	0	2	AN	最新				tsweɪ4ɕin1	最新							denne aktuálny	zuìxīn				abstract/time/units	
 abstract/time	当天	0	2	AN	当天				taŋ4tʰjɛn1	当天							denne aktuálny	dàngtiān				abstract/time/units	
 abstract/time	夜晚	0	2	N	夜晚				jɛ4wan3	夜晚							noc	yèwǎn	个	N deň		abstract/time/units	
@@ -5347,8 +5283,6 @@ abstract/time	夜间	0	2	AN	夜间				jɛ4tɕjɛn1	夜间							nočný	yèjiān
 abstract/time	夜里	0	2	AN	夜里				jɛ4li3	夜里							nočný	yèlǐ		AN denný		abstract/time/units	
 abstract/time	午夜	0	2	N	午夜				u3jɛ4	午夜							polnoc	wǔyè		N poludnie		abstract/time/units	
 abstract/time	半夜	0	2	N	半夜				pan4jɛ4	半夜							polnoc	bànyè		N poludnie		abstract/time/units	
-abstract/time	过夜	0	2	PHR	过夜				kwo4jɛ4	过夜							cez noc	guòyè				abstract/time/units	
-abstract/time	一夜之间	0	2	PHR	一夜之间				i1jɛ4 tʂɨ1tɕjɛn1	一夜之间							cez noc	yīyè zhījiān				abstract/time/units	
 abstract/time	过夜	0	2	V	过夜				kwo4jɛ4	过|夜							prenocovať	guòyè				abstract/time/units	
 abstract/time	住宿	0	2	V	住宿				tʂu4su4	住宿							prenocovať	zhùsù				abstract/time/units	
 abstract/time	住宿	0	2	N	住宿				tʂu4su4	住宿							nocľah	zhùsù				abstract/time/units	
@@ -5401,7 +5335,6 @@ abstract/time	即时	0	3	AN	即时				tɕi2ʂɨ2	即时							bezodkladný	jísh
 abstract/time	即时	1	3	AV	即时				tɕi2ʂɨ2	即时							bezodkladne	jíshí				abstract/time/units	
 abstract/time	短暂	0	3	AN	短暂				twan3tsan4	短暂							krátkodobý	duǎnzàn		AN dlhodobý		abstract/time/units	
 abstract/time	瞬间	0	3	N	瞬间				ʂwən4tɕjɛn1	瞬间							okamih	shùnjiān	个	N večnosť		abstract/time/units	
-abstract/time	此刻	0	3	PHR	此刻				tsʰɨ3kʰɤ4	此刻							práve teraz	cǐkè				abstract/time/units	
 abstract/time	片刻	0	3	N	片刻				pʰjɛn4kʰɤ4	片刻							chvíľa	piànkè				abstract/time/units	
 abstract/time	数小时	0	3	AN	数小时				ʂu4ɕjaʊ3ʂɨ2	数小时							hodiny trvajúci	shùxiǎoshí				abstract/time/units	
 abstract/time	每日	0	3	AN	每日				meɪ3ɻɨ4	每日							denný	měirì		AN nočný		abstract/time/units	
@@ -5448,16 +5381,8 @@ abstract/time	晚上	0	1	N	晚上				wan3ʂaŋ5	晚上							večer	wǎnshang		N
 abstract/time	晚上	0	1	AV	晚上				wan3ʂaŋ5	晚上							večer	wǎnshang		AV ráno		abstract/time/day-parts	
 abstract/time	今天	0	1	AV	今天				tɕin1tʰjɛn1	今天							dnes	jīntiān				abstract/time/day-parts	
 abstract/time	今天的	0	1	AN	今天的				tɕin1tʰjɛn1 tɤ5	今天的							dnešný	jīntiān de				abstract/time/day-parts	
-abstract/time	今天晚上	0	1	PHR	今天晚上				tɕin1tʰjɛn1 wan3ʂaŋ5	今天晚上							dnes večer	jīntiān wǎnshang		PHR dnes ráno		abstract/time/day-parts	
-abstract/time	今晚	0	1	PHR	今晚				tɕin1wan3	今晚							dnes večer	jīnwǎn		PHR dnes ráno		abstract/time/day-parts	
-abstract/time	不久以后	0	1	PHR	不久以后				pu4tɕjoʊ3 i3xoʊ4	不久以后							krátko nato	bùjiǔ yǐhòu				abstract/time/day-parts	
-abstract/time	今天早上	0	1	PHR	今天早上				tɕin1tʰjɛn1 tsaʊ3ʂaŋ5	今天早上							dnes ráno	jīntiān zǎoshang		PHR dnes večer		abstract/time/day-parts	
-abstract/time	今天夜里	0	1	PHR	今天夜里				tɕin1tʰjɛn1 jɛ4li3	今天夜里							dnes v noci	jīntiān yèlǐ				abstract/time/day-parts	
-abstract/time	今晚	0	1	PHR	今晚				tɕin1wan3	今晚							dnes v noci	jīnwǎn				abstract/time/day-parts	
 abstract/time	昨天	0	1	AV	昨天				tswo2tʰjɛn1	昨天							včera	zuótiān		AV zajtra		abstract/time/day-parts	
 abstract/time	前天	0	1	AV	前天				tɕʰjɛn2tʰjɛn1	前天							predvčerom	qiántiān		AV pozajtra		abstract/time/day-parts	
-abstract/time	昨天晚上	0	1	PHR	昨天晚上				tswo2tʰjɛn1 wan3ʂaŋ5	昨天晚上							včera večer	zuótiān wǎnshang				abstract/time/day-parts	
-abstract/time	昨晚	0	1	PHR	昨晚				tswo2wan3	昨晚							včera večer	zuówǎn				abstract/time/day-parts	
 abstract/time	明天	0	1	AV	明天				miŋ2tʰjɛn1	明天							zajtra	míngtiān		AV včera		abstract/time/day-parts	
 abstract/time	后天	0	1	AV	后天				xoʊ4tʰjɛn1	后天							pozajtra	hòutiān		AV predvčerom		abstract/time/day-parts	
 abstract/time	上午	0	1	AV	上午				ʂaŋ4u3	上午							predpoludním	shàngwǔ		AV popoludní		abstract/time/day-parts	
@@ -5500,17 +5425,11 @@ abstract/time	早	0	1	AN	早				tsaʊ3	早							raný	zǎo		AN neskorý		abstra
 abstract/time	以前	0	1	AV	以前				i3tɕʰjɛn2	以前							kedysi	yǐqián		AV v dnešnej dobe		abstract/time/timing-adverbs	
 abstract/time	已经	0	1	AV	已经				i3tɕiŋ1	已经							už	yǐjīng		AV ešte		abstract/time/timing-adverbs	
 abstract/time	还	0	1	AV	还				xaɪ2	还							ešte	hái		AV už		abstract/time/timing-adverbs	
-abstract/time	再一次	0	1	PHR	再一次				tsaɪ4 i1 tsʰɨ4	再一次							ešte raz	zài yī cì				abstract/time/timing-adverbs	
 abstract/time	又	0	1	AV	又				joʊ4	又							znova	yòu				abstract/time/timing-adverbs	
 abstract/time	再	0	1	AV	再				tsaɪ4	再							opäť	zài				abstract/time/timing-adverbs	
 abstract/time	从来不	0	1	AV	从来不				tsʰʊŋ2laɪ2 pu4	从来不							nikdy	cónglái bù		AV vždy		abstract/time/timing-adverbs	
 abstract/time	总是	0	1	AV	总是				tsʊŋ3ʂɨ4	总是							vždy	zǒngshì		AV nikdy		abstract/time/timing-adverbs	
 abstract/time	一直	0	1	AV	一直				i1tʂɨ2	一直							vždy	yīzhí		AV nikdy		abstract/time/timing-adverbs	
-abstract/time	仍然	0	1	PHR	仍然				ɻɤŋ2ɻan2	仍然							stále	réngrán		PHR už nie		abstract/time/timing-adverbs	
-abstract/time	还是	0	1	PHR	还是				xaɪ2ʂɨ5	还是							stále	háishi		PHR už nie		abstract/time/timing-adverbs	
-abstract/time	一次又一次	0	1	PHR	一次又一次				i1 tsʰɨ4 joʊ4 i1 tsʰɨ4	一次又一次							stále znova	yī cì yòu yī cì				abstract/time/timing-adverbs	
-abstract/time	永远	0	1	PHR	永远				jʊŋ3ɥɛn3	永远							navždy	yǒngyuǎn				abstract/time/timing-adverbs	
-abstract/time	无论什么时候	0	1	PHR	无论什么时候				u2lwən4 ʂən2mɤ5 ʂɨ2xoʊ5	无论什么时候							kedykoľvek	wúlùn shénme shíhou				abstract/time/timing-adverbs	
 abstract/time	经常	0	1	AV	经常				tɕiŋ1tʂʰaŋ2	经常							často	jīngcháng		AV zriedka | AV ojedinele		abstract/time/timing-adverbs	
 abstract/time	常常	0	1	AV	常常				tʂʰaŋ2tʂʰaŋ2	常常							často	chángcháng		AV zriedka | AV ojedinele		abstract/time/timing-adverbs	
 abstract/time	更经常	0	1	AV	更经常				kɤŋ4 tɕiŋ1tʂʰaŋ2	更经常							častejšie	gèng jīngcháng				abstract/time/timing-adverbs	
@@ -5522,10 +5441,6 @@ abstract/time	突然	0	1	AV	突然				tʰu1ɻan2	突然							náhle	tūrán		AV
 abstract/time	马上	0	1	AV	马上				ma3ʂaŋ4	马上							hneď	mǎshàng				abstract/time/timing-adverbs	
 abstract/time	就	0	1	AV	就				tɕjoʊ4	就							hneď	jiù				abstract/time/timing-adverbs	
 abstract/time	最近	0	1	AV	最近				tsweɪ4tɕin4	最近							nedávno	zuìjìn		AV dávno		abstract/time/timing-adverbs	
-abstract/time	不久前	0	1	PHR	不久前				pu4tɕjoʊ3 tɕʰjɛn2	不久前							nedávno	bùjiǔ qián				abstract/time/timing-adverbs	
-abstract/time	不久	0	1	PHR	不久				pu4tɕjoʊ3	不久							čoskoro	bùjiǔ				abstract/time/timing-adverbs	
-abstract/time	很快	0	1	PHR	很快				xən3 kʰwaɪ4	很快							čoskoro	hěn kuài				abstract/time/timing-adverbs	
-abstract/time	最近	0	1	PHR	最近				tsweɪ4tɕin4	最近							v poslednom čase	zuìjìn				abstract/time/timing-adverbs	
 abstract/time	今后	0	1	AV	今后				tɕin1xoʊ4	今后							odteraz	jīnhòu		AV doteraz		abstract/time/timing-adverbs	
 abstract/time	一开始	0	1	AV	一开始				i1kʰaɪ1ʂɨ3	一开始							spočiatku	yīkāishǐ		AV nakoniec		abstract/time/timing-adverbs	
 abstract/time	最后	0	1	AV	最后				tsweɪ4xoʊ4	最后							nakoniec	zuìhòu		AV spočiatku | AV najprv		abstract/time/timing-adverbs	
@@ -5549,20 +5464,14 @@ abstract/time	重新	0	2	AV	重新				tʂʰʊŋ2ɕin1	重新							znova	chóngx
 abstract/time	反复	0	2	AN	反复				fan3fu4	反复							opakujúci sa	fǎnfù		AN jednorazový		abstract/time/timing-adverbs	
 abstract/time	再次	0	2	AV	再次				tsaɪ4tsʰɨ4	再次							opäť	zàicì				abstract/time/timing-adverbs	
 abstract/time	从不	0	2	AV	从不				tsʰʊŋ2pu4	从不							nikdy	cóngbù		AV vždy		abstract/time/timing-adverbs	
-abstract/time	依然	0	2	PHR	依然				i1ɻan2	依然							stále	yīrán		PHR už nie		abstract/time/timing-adverbs	
 abstract/time	毕竟	0	2	AV	毕竟				pi4tɕiŋ4	毕竟							predsa len	bìjìng				abstract/time/timing-adverbs	
-abstract/time	随时	0	2	PHR	随时				sweɪ2ʂɨ2	随时							kedykoľvek	suíshí				abstract/time/timing-adverbs	
 abstract/time	偶尔	0	2	AV	偶尔				oʊ3ɐɹ3	偶尔							občas	ǒu'ěr				abstract/time/timing-adverbs	
 abstract/time	忽然	0	2	AV	忽然				xu1ɻan2	忽然							náhle	hūrán		AV postupne		abstract/time/timing-adverbs	
 abstract/time	立刻	0	2	AV	立刻				li4kʰɤ4	立刻							hneď	lìkè				abstract/time/timing-adverbs	
 abstract/time	逐渐	0	2	AV	逐渐				tʂu2tɕjɛn4	逐渐							postupne	zhújiàn		AV prudko | AV náhle | AV naraz		abstract/time/timing-adverbs	
 abstract/time	渐渐	0	2	AV	渐渐				tɕjɛn4tɕjɛn4	渐渐							postupne	jiànjiàn		AV prudko | AV náhle | AV naraz		abstract/time/timing-adverbs	
-abstract/time	渐渐	0	2	PHR	渐渐				tɕjɛn4tɕjɛn4	渐渐							postupne	jiànjiàn				abstract/time/timing-adverbs	
-abstract/time	一点一点地	0	2	PHR	一点一点地				i1tjɛn3 i1tjɛn3 tɤ5	一点一点地							postupne	yīdiǎn yīdiǎn de				abstract/time/timing-adverbs	
 abstract/time	同时	0	2	AV	同时				tʰʊŋ2ʂɨ2	同时							medzitým	tóngshí				abstract/time/timing-adverbs	
 abstract/time	前不久	0	2	AV	前不久				tɕʰjɛn2pu4tɕjoʊ3	前不久							nedávno	qiánbùjiǔ		AV dávno		abstract/time/timing-adverbs	
-abstract/time	前不久	0	2	PHR	前不久				tɕʰjɛn2pu4tɕjoʊ3	前不久							nedávno	qiánbùjiǔ				abstract/time/timing-adverbs	
-abstract/time	近来	0	2	PHR	近来				tɕin4laɪ2	近来							v poslednom čase	jìnlái				abstract/time/timing-adverbs	
 abstract/time	从今以后	0	2	AV	从今以后				tsʰʊŋ2tɕin1 i3xoʊ4	从今以后							odteraz	cóngjīn yǐhòu		AV doteraz		abstract/time/timing-adverbs	
 abstract/time	最初	0	2	AV	最初				tsweɪ4tʂʰu1	最初							spočiatku	zuìchū		AV nakoniec		abstract/time/timing-adverbs	
 abstract/time	起初	0	2	AV	起初				tɕʰi3tʂʰu1	起初							spočiatku	qǐchū		AV nakoniec		abstract/time/timing-adverbs	
@@ -5582,8 +5491,6 @@ abstract/time	迟	1	2	AV	迟				tʂʰɨ2	迟							neskoro	chí		AV včas | AV s
 abstract/time	纷纷	0	2	AV	纷纷				fən1fən1	纷纷							postupne	fēnfēn		AV prudko | AV náhle | AV naraz		abstract/time/timing-adverbs	
 abstract/time	即将	0	2	AV	即将				tɕi2tɕjaŋ1	即将							čoskoro	jíjiāng		AV neskoro		abstract/time/timing-adverbs	
 abstract/time	陆续	0	2	AV	陆续				lu4ɕy4	陆续							postupne	lùxù		AV prudko | AV náhle | AV naraz		abstract/time/timing-adverbs	
-abstract/time	一再	0	2	PHR	一再				i2tsaɪ4	一再							stále znova	yízài				abstract/time/timing-adverbs	
-abstract/time	再三	0	2	PHR	再三				tsaɪ4san1	再三							stále znova	zàisān				abstract/time/timing-adverbs	
 abstract/time	不曾	0	2	AV	不曾				pu4tsʰɤŋ2	不曾							nikdy	bùcéng		AV vždy		abstract/time/timing-adverbs	
 abstract/time	不时	0	2	AV	不时				pu4ʂɨ2	不时							občas	bùshí				abstract/time/timing-adverbs	
 abstract/time	将要	0	2	AV	将要				tɕjaŋ1jaʊ4	将要							čoskoro	jiāngyào		AV neskoro		abstract/time/timing-adverbs	
@@ -5714,7 +5621,6 @@ abstract/time	长久	1	2	AV	长久				tʂʰaŋ2tɕjoʊ3	长久							trvalo	chá
 abstract/time	此前	0	2	AV	此前				tsʰɨ3tɕʰjɛn2	此前							predtým	cǐqián		AV potom		abstract/time/time-spans-periods	
 abstract/time	过后	0	2	AV	过后				kwo4xoʊ4	过后							potom	guòhòu		AV predtým		abstract/time/time-spans-periods	
 abstract/time	事后	0	2	AV	事后				ʂɨ4xoʊ4	事后							potom	shìhòu		AV predtým		abstract/time/time-spans-periods	
-abstract/time	一辈子	0	2	PHR	一辈子				i1peɪ4tsɨ5	一辈子							za celý život	yībèizi				abstract/time/time-spans-periods	
 abstract/time	可持续	0	3	AN	可持续				kʰɤ3tʂʰɨ2ɕy4	可持续							životaschopný	kěchíxù				abstract/time/time-spans-periods	
 abstract/time	未来主义的	0	3	AN	未来主义的				weɪ4laɪ2tʂu3i4 tɤ5	未来主义的							futuristický	wèiláizhǔyì de				abstract/time/time-spans-periods	
 abstract/time	古典时代	0	3	N	古典时代				ku3tjɛn3 ʂɨ2taɪ4	古典时代							staroveká doba	gǔdiǎn shídài		N novovek		abstract/time/time-spans-periods	
@@ -5757,7 +5663,6 @@ cognitive/emotion	运气	0	1	N	运气				yn4tɕʰi5	运气							šťastie	yùnq
 cognitive/emotion	快乐	0	1	AN	快乐				kʰwaɪ4lɤ4	快乐							šťastný	kuàilè		AN nešťastný | AN smutný		cognitive/emotion/joy-and-delight	
 cognitive/emotion	幸福	0	1	AN	幸福				ɕiŋ4fu2	幸福							šťastný	xìngfú		AN nešťastný | AN smutný		cognitive/emotion/joy-and-delight	
 cognitive/emotion	不开心	0	1	AN	不开心				pu4 kʰaɪ1ɕin1	不开心							nešťastný	bù kāixīn		AN šťastný		cognitive/emotion/joy-and-delight	
-cognitive/emotion	祝你好运	0	1	PHR	祝你好运				tʂu4 ni3 xaʊ3yn4	祝你好运							veľa šťastia	zhù nǐ hǎoyùn				cognitive/emotion/joy-and-delight	
 cognitive/emotion	快乐	0	1	N	快乐				kʰwaɪ4lɤ4	快乐							radosť	kuàilè		N smútok | N žiaľ		cognitive/emotion/joy-and-delight	
 cognitive/emotion	高兴	0	1	V	高兴				kaʊ1ɕiŋ4	高兴							tešiť sa	gāoxìng		V smútiť		cognitive/emotion/joy-and-delight	
 cognitive/emotion	高兴	0	1	AN	高兴				kaʊ1ɕiŋ4	高兴							potešený	gāoxìng		AN sklamaný		cognitive/emotion/joy-and-delight	
@@ -5782,7 +5687,6 @@ cognitive/emotion	不满意	0	1	N	不满意				pu4 man3i4	不满意							nespok
 cognitive/emotion	使高兴	0	1	V	使高兴				ʂɨ3 kaʊ1ɕiŋ4	使高兴							potešiť	shǐ gāoxìng		V sklamať		cognitive/emotion/joy-and-delight	
 cognitive/emotion	高兴地	0	1	AV	高兴地				kaʊ1ɕiŋ4tɤ5	高兴地							rado	gāoxìngde				cognitive/emotion/joy-and-delight	
 cognitive/emotion	开心地	0	1	AV	开心地				kʰaɪ1ɕin1tɤ5	开心地							veselo	kāixīnde		AV smutno | AV mrzuto | AV pochmúrne | AV melancholicky		cognitive/emotion/joy-and-delight	
-cognitive/emotion	在最好的情况下	0	1	PHR	在最好的情况下				tsaɪ4 tsweɪ4 xaʊ3 tɤ5 tɕʰiŋ2kʰwaŋ4 ɕja4	在最好的情况下							v najlepšom prípade	zài zuì hǎo de qíngkuàng xià		PHR v najhoršom prípade		cognitive/emotion/joy-and-delight	
 cognitive/emotion	幸运	0	2	AN	幸运				ɕiŋ4yn4	幸运							šťastný	xìngyùn		AN nešťastný | AN smutný		cognitive/emotion/joy-and-delight	
 cognitive/emotion	不幸	0	2	AN	不幸				pu4ɕiŋ4	不幸							nešťastný	bùxìng		AN šťastný		cognitive/emotion/joy-and-delight	
 cognitive/emotion	幸好	0	2	AV	幸好				ɕiŋ4xaʊ3	幸好							našťastie	xìnghǎo		AV bohužiaľ		cognitive/emotion/joy-and-delight	
@@ -6018,8 +5922,6 @@ cognitive/emotion	惊恐	0	3	AN	惊恐				tɕiŋ1kʰʊŋ3	惊恐							vystraše
 cognitive/emotion	受惊	0	3	AN	受惊				ʂoʊ4tɕiŋ1	受惊							vystrašený	shòujīng				cognitive/emotion/fear-and-shock	
 cognitive/emotion	难过	0	1	AN	难过				nan2kwo4	难过							smutný	nánguò		AN šťastný | AN radostný | AN veselý		cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	伤心	0	1	AN	伤心				ʂaŋ1ɕin1	伤心							smutný	shāngxīn		AN šťastný | AN radostný | AN veselý		cognitive/emotion/sadness-and-suffering	
-cognitive/emotion	在最坏的情况下	0	1	PHR	在最坏的情况下				tsaɪ4 tsweɪ4 xwaɪ4 tɤ5 tɕʰiŋ2kʰwaŋ4 ɕja4	在最坏的情况下							v najhoršom prípade	zài zuì huài de qíngkuàng xià		PHR v najlepšom prípade		cognitive/emotion/sadness-and-suffering	
-cognitive/emotion	对不起	0	1	PHR	对不起				tweɪ4pu5tɕʰi3	对不起							je mi ľúto	duìbuqǐ				cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	悲伤	0	2	AN	悲伤				peɪ1ʂaŋ1	悲伤							smutný	bēishāng		AN šťastný | AN radostný | AN veselý		cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	悲伤	0	2	N	悲伤				peɪ1ʂaŋ1	悲伤							smútok	bēishāng		N šťastie | N radosť		cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	悲伤	0	2	V	悲伤				peɪ1ʂaŋ1	悲伤							smútiť	bēishāng		V jasať | V tešiť sa		cognitive/emotion/sadness-and-suffering	
@@ -6029,7 +5931,6 @@ cognitive/emotion	痛苦	0	2	N	痛苦				tʰʊŋ4kʰu3	痛苦							trápenie	t�
 cognitive/emotion	可怜	0	2	AN	可怜				kʰɤ3ljɛn2	可怜							biedny	kělián				cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	贫穷	0	2	N	贫穷				pʰin2tɕʰjʊŋ2	贫穷							bieda	pínqióng		N bohatstvo | N blahobyt		cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	痛苦	0	2	N	痛苦				tʰʊŋ4kʰu3	痛苦							utrpenie	tòngkǔ				cognitive/emotion/sadness-and-suffering	
-cognitive/emotion	很抱歉	0	2	PHR	很抱歉				xən3 paʊ4tɕʰjɛn4	很抱歉							je mi ľúto	hěn bàoqiàn				cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	伤心地	0	2	AV	伤心地				ʂaŋ1ɕin1tɤ5	伤心地							smutno	shāngxīnde		AV šťastne | AV radostne | AV veselo		cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	绝望地	0	2	AV	绝望地				tɕɥɛ2waŋ4tɤ5	绝望地							zúfalo	juéwàngde				cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	悲痛	0	3	N	悲痛				peɪ1tʰʊŋ4	悲痛							smútok	bēitòng		N šťastie | N radosť		cognitive/emotion/sadness-and-suffering	
@@ -6038,7 +5939,6 @@ cognitive/emotion	悲哀	0	3	N	悲哀				peɪ1aɪ1	悲哀							žiaľ	bēi'āi	
 cognitive/emotion	忧愁	0	3	N	忧愁				joʊ1tʂʰoʊ2	忧愁							žiaľ	yōuchóu		N radosť		cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	困境	0	3	N	困境				kʰwən4tɕiŋ4	困境							núdza	kùnjìng	个	N hojnosť | N blahobyt		cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	贫困	0	3	N	贫困				pʰin2kʰwən4	贫困							núdza	pínkùn		N hojnosť | N blahobyt		cognitive/emotion/sadness-and-suffering	
-cognitive/emotion	大不了	0	3	PHR	大不了				ta4pu5ljaʊ3	大不了							v najhoršom prípade	dàbuliǎo		PHR v najlepšom prípade		cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	折磨	0	3	N	折磨				tʂɤ2mwo2	折磨							trápenie	zhémó				cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	悲惨	0	3	AN	悲惨				peɪ1tsʰan3	悲惨							biedny	bēicǎn				cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	苦难	0	3	N	苦难				kʰu3nan4	苦难							bieda	kǔnàn		N bohatstvo | N blahobyt		cognitive/emotion/sadness-and-suffering	
@@ -6339,8 +6239,6 @@ cognitive/emotion	微笑	0	2	V	微笑				weɪ1ɕjaʊ4	微笑							usmievať sa	
 cognitive/emotion	微笑	0	2	N	微笑				weɪ1ɕjaʊ4	微笑							úsmev	wēixiào	个			cognitive/emotion/expressions	
 cognitive/emotion	笑容	0	2	N	笑容				ɕjaʊ4ɻʊŋ2	笑容							úsmev	xiàoróng	个			cognitive/emotion/expressions	
 cognitive/emotion	叹气	0	2	V	叹气				tʰan4tɕʰi4	叹|气							vzdychať	tànqì				cognitive/emotion/expressions	
-cognitive/emotion	皱眉	0	2	PHR	皱眉				tʂoʊ4meɪ2	皱|眉							zamračiť sa	zhòuméi				cognitive/emotion/expressions	
-cognitive/emotion	皱眉头	0	2	PHR	皱眉头				tʂoʊ4meɪ2tʰoʊ2	皱|眉头							zamračiť sa	zhòuméitóu				cognitive/emotion/expressions	
 cognitive/emotion	玩笑	0	2	N	玩笑				wan2ɕjaʊ4	玩笑							žart	wánxiào	个	N vážnosť		cognitive/emotion/expressions	
 cognitive/emotion	期待	0	2	N	期待				tɕʰi1taɪ4	期待							radosť z očakávania	qīdài				cognitive/emotion/expressions	
 cognitive/emotion	斗争	0	2	V	斗争				toʊ4tʂɤŋ1	斗争							sporiť sa	dòuzhēng				cognitive/emotion/expressions	
@@ -6578,7 +6476,6 @@ cognitive/mind-thought	否认	0	1	V	否认				foʊ3ɻən4	否认							poprieť	
 cognitive/mind-thought	道理	0	1	N	道理				taʊ4li5	道理							rozumnosť	dàoli				cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	概念	0	2	N	概念				kaɪ4njɛn4	概念							pojem	gàiniàn	个			cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	理解	0	2	V	理解				li3tɕjɛ3	理解							pochopiť	lǐjiě		V nepochopiť		cognitive/mind-thought/argument-and-logic	
-cognitive/mind-thought	正要	0	2	PHR	正要				tʂɤŋ4jaʊ4	正要							byť na pochode	zhèngyào				cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	逻辑	0	2	N	逻辑				lwo2tɕi5	逻辑							logika	luóji		N intuícia		cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	合乎逻辑	0	2	AN	合乎逻辑				xɤ2xu1 lwo2tɕi5	合乎逻辑							logický	héhū luóji		AN intuitívny | AN nelogický		cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	推断	0	2	V	推断				tʰweɪ1twan4	推断							usudzovať	tuīduàn				cognitive/mind-thought/argument-and-logic	
@@ -6589,7 +6486,6 @@ cognitive/mind-thought	不明智	0	2	AN	不明智				pu4 miŋ2tʂɨ4	不明智		
 cognitive/mind-thought	前提	0	2	N	前提				tɕʰjɛn2tʰi2	前提							premisa	qiántí	个			cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	角度	0	2	N	角度				tɕjaʊ3tu4	角度							perspektíva	jiǎodù	个			cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	前景	0	2	N	前景				tɕʰjɛn2tɕiŋ3	前景							perspektíva	qiánjǐng				cognitive/mind-thought/argument-and-logic	
-cognitive/mind-thought	可以考虑	0	2	PHR	可以考虑				kʰɤ3i3 kʰaʊ3ly4	可以考虑							prichádzať do úvahy	kěyǐ kǎolǜ				cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	反对意见	0	2	N	反对意见				fan3tweɪ4 i4tɕjɛn4	反对意见							námietka	fǎnduì yìjiàn	条	N argument		cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	提示	0	2	V	提示				tʰi2ʂɨ4	提示							naznačovať	tíshì				cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	不合逻辑	0	2	AN	不合逻辑				pu4 xɤ2 lwo2tɕi5	不合逻辑							nelogický	bù hé luóji		AN logický		cognitive/mind-thought/argument-and-logic	
@@ -6598,7 +6494,6 @@ cognitive/mind-thought	心态	0	2	N	心态				ɕin1tʰaɪ4	心态							zmýšľ
 cognitive/mind-thought	思想	0	2	N	思想				sɨ1ɕjaŋ3	思想							zmýšľanie	sīxiǎng				cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	视角	0	3	N	视角				ʂɨ4tɕjaʊ3	视角							perspektíva	shìjiǎo	个			cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	有意者	0	3	N	有意者				joʊ3i4tʂɤ3	有意者							záujemca	yǒuyìzhě	位			cognitive/mind-thought/argument-and-logic	
-cognitive/mind-thought	提出质疑	0	3	PHR	提出质疑				tʰi2tʂʰu1 tʂɨ4i2	提出质疑							spochybniť	tíchū zhìyí				cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	论点	0	3	N	论点				lwən4tjɛn3	论点							argument	lùndiǎn	个	N námietka		cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	论题	0	3	N	论题				lwən4tʰi2	论题							téza	lùntí	个			cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	命题	0	3	N	命题				miŋ4tʰi2	命题							téza	mìngtí	个			cognitive/mind-thought/argument-and-logic	
@@ -6680,7 +6575,6 @@ cognitive/mind-thought	想法	0	1	N	想法				ɕjaŋ3fa3	想法							nápad	xi�
 cognitive/mind-thought	意见	0	1	N	意见				i4tɕjɛn4	意见							názor	yìjiàn	个			cognitive/mind-thought/thinking-and-ideas	
 cognitive/mind-thought	觉得	0	1	V	觉得				tɕɥɛ2tɤ5	觉得							myslieť si	juéde				cognitive/mind-thought/thinking-and-ideas	
 cognitive/mind-thought	认为	0	1	V	认为				ɻən4weɪ2	认为							myslieť si	rènwéi				cognitive/mind-thought/thinking-and-ideas	
-cognitive/mind-thought	我认为	0	1	PHR	我认为				wo3 ɻən4weɪ2	我认为							podľa môjho názoru	wǒ rènwéi				cognitive/mind-thought/thinking-and-ideas	
 cognitive/mind-thought	注意	0	1	N	注意				tʂu4i4	注意							pozornosť	zhùyì				cognitive/mind-thought/thinking-and-ideas	
 cognitive/mind-thought	观念	0	1	N	观念				kwan1njɛn4	观念							predstava	guānniàn	个			cognitive/mind-thought/thinking-and-ideas	
 cognitive/mind-thought	梦	0	1	N	梦				mɤŋ4	梦							sen	mèng	场	N realita | N skutočnosť | N nočná mora		cognitive/mind-thought/thinking-and-ideas	
@@ -6701,7 +6595,6 @@ cognitive/mind-thought	理想	0	2	AN	理想				li3ɕjaŋ3	理想							ideálny	
 cognitive/mind-thought	完美	0	2	AN	完美				wan2meɪ3	完美							ideálny	wánměi				cognitive/mind-thought/thinking-and-ideas	
 cognitive/mind-thought	看法	0	2	N	看法				kʰan4fa3	看法							názor	kànfǎ	个			cognitive/mind-thought/thinking-and-ideas	
 cognitive/mind-thought	观点	0	2	N	观点				kwan1tjɛn3	观点							názor	guāndiǎn	个			cognitive/mind-thought/thinking-and-ideas	
-cognitive/mind-thought	在我看来	0	2	PHR	在我看来				tsaɪ4 wo3 kʰan4laɪ2	在我看来							podľa môjho názoru	zài wǒ kànlái				cognitive/mind-thought/thinking-and-ideas	
 cognitive/mind-thought	考虑	0	2	V	考虑				kʰaʊ3ly4	考虑							zvažovať	kǎolǜ				cognitive/mind-thought/thinking-and-ideas	
 cognitive/mind-thought	考虑	0	2	N	考虑				kʰaʊ3ly4	考虑							zváženie	kǎolǜ				cognitive/mind-thought/thinking-and-ideas	
 cognitive/mind-thought	注意力	0	2	N	注意力				tʂu4i4li4	注意力							pozornosť	zhùyìlì				cognitive/mind-thought/thinking-and-ideas	
@@ -6942,8 +6835,6 @@ cognitive/mind-thought	定罪	0	3	V	定罪				tiŋ4tsweɪ4	定|罪							odsúdi
 cognitive/mind-thought	判断力	0	3	N	判断力				pʰan4twan4li4	判断力							úsudok	pànduànlì				cognitive/mind-thought/belief-and-doubt	
 cognitive/mind-thought	验证	0	3	V	验证				jɛn4tʂɤŋ4	验证							validovať	yànzhèng		V zneplatniť		cognitive/mind-thought/belief-and-doubt	
 cognitive/mind-thought	反驳	0	3	V	反驳				fan3pwo2	反驳							vyvrátiť	fǎnbó		V potvrdiť | V dokázať		cognitive/mind-thought/belief-and-doubt	
-cognitive/mind-thought	痴迷于	0	3	PHR	痴迷于				tʂʰɨ1mi2y2	痴迷于							byť posadnutý	chīmíyú				cognitive/mind-thought/belief-and-doubt	
-cognitive/mind-thought	着迷	0	3	PHR	着迷				tʂaʊ2mi2	着迷							byť posadnutý	zháomí				cognitive/mind-thought/belief-and-doubt	
 cognitive/mind-thought	痴迷	0	3	AN	痴迷				tʂʰɨ1mi2	痴迷							posadnutý	chīmí				cognitive/mind-thought/belief-and-doubt	
 cognitive/mind-thought	着魔	0	3	AN	着魔				tʂaʊ2mwo2	着魔							posadnutý	zháomó				cognitive/mind-thought/belief-and-doubt	
 cognitive/mind-thought	执念	0	3	N	执念				tʂɨ2njɛn4	执念							posadnutosť	zhí'niàn	种			cognitive/mind-thought/belief-and-doubt	
@@ -6955,8 +6846,6 @@ cognitive/mind-thought	判处	0	3	V	判处				pʰan4tʂʰu3	判处							odsúdi
 cognitive/mind-thought	最后	0	1	AN	最后				tsweɪ4xoʊ4	最后							záverečný	zuìhòu		AN priebežný | AN počiatočný		cognitive/mind-thought/reasoning-and-forecasting	
 cognitive/mind-thought	建议	0	1	V	建议				tɕjɛn4i4	建议							poradiť	jiànyì				cognitive/mind-thought/reasoning-and-forecasting	
 cognitive/mind-thought	猜到	0	1	V	猜到				tsʰaɪ1taʊ4	猜到							uhádnuť	cāidào				cognitive/mind-thought/reasoning-and-forecasting	
-cognitive/mind-thought	我不知道	0	1	PHR	我不知道				wo3 pu4 tʂɨ1taʊ4	我不知道							neviem	wǒ bù zhīdào				cognitive/mind-thought/reasoning-and-forecasting	
-cognitive/mind-thought	不知道	0	1	PHR	不知道				pu4 tʂɨ1taʊ4	不知道							neviem	bù zhīdào				cognitive/mind-thought/reasoning-and-forecasting	
 cognitive/mind-thought	猜想	0	2	V	猜想				tsʰaɪ1ɕjaŋ3	猜想							domnievať sa	cāixiǎng				cognitive/mind-thought/reasoning-and-forecasting	
 cognitive/mind-thought	估计	0	2	V	估计				ku1tɕi4	估计							domnievať sa	gūjì				cognitive/mind-thought/reasoning-and-forecasting	
 cognitive/mind-thought	结论	0	2	N	结论				tɕjɛ2lwən4	结论							záver	jiélùn	个	N úvod		cognitive/mind-thought/reasoning-and-forecasting	
@@ -8257,7 +8146,6 @@ grammar/articles	一个	0	1	ART	一个				i1 kɤ5	一个							jeden	yī ge				g
 grammar/articles	一些	0	2	ART	一些				i1ɕjɛ1	一些							nejaký	yīxiē				grammar/articles/indefinite-article	
 grammar/articles	某	0	2	ART	某				moʊ3	某							nejaký	mǒu				grammar/articles/indefinite-article	
 grammar/conjunctions	和	0	1	CON	和				xɤ2	和							a	hé				grammar/conjunctions/coordinating	
-grammar/conjunctions	等等	0	1	PHR	等等				tɤŋ3tɤŋ3	等等							a tak ďalej	děngděng				grammar/conjunctions/coordinating	
 grammar/conjunctions	或者	0	1	CON	或者				xwo4tʂɤ3	或者							alebo	huòzhě				grammar/conjunctions/coordinating	
 grammar/conjunctions	还是	0	1	CON	还是				xaɪ2ʂɨ5	还是							alebo	háishi				grammar/conjunctions/coordinating	
 grammar/conjunctions	但是	0	1	CON	但是				tan4ʂɨ4	但是							ale	dànshì				grammar/conjunctions/coordinating	
@@ -8285,8 +8173,6 @@ grammar/conjunctions	并	0	2	CON	并				piŋ4	并							a	bìng				grammar/conju
 grammar/conjunctions	既	0	2	CON	既				tɕi4	既							ako… tak aj	jì				grammar/conjunctions/coordinating	
 grammar/conjunctions	可	0	2	CON	可				kʰɤ3	可							ale	kě				grammar/conjunctions/coordinating	
 grammar/conjunctions	或是	0	2	CON	或是				xwo4ʂɨ4	或是							alebo	huòshì				grammar/conjunctions/coordinating	
-grammar/conjunctions	之类	0	2	PHR	之类				tʂɨ1leɪ4	之类							a tak ďalej	zhīlèi				grammar/conjunctions/coordinating	
-grammar/conjunctions	等	0	2	PHR	等				tɤŋ3	等							a tak ďalej	děng				grammar/conjunctions/coordinating	
 grammar/conjunctions	一部分	0	2	CON	一部分				i1pu4fən5	一部分							sčasti… sčasti	yībùfen				grammar/conjunctions/coordinating	
 grammar/conjunctions	固然	0	3	CON	固然				ku4ɻan2	固然							síce… ale	gùrán				grammar/conjunctions/coordinating	
 grammar/conjunctions	时而	0	3	CON	时而				ʂɨ2ɐɹ2	时而							niekedy… niekedy	shí'ér				grammar/conjunctions/coordinating	
@@ -8297,7 +8183,6 @@ grammar/conjunctions	因为	0	1	CON	因为				in1weɪ4	因为							pretože	yī
 grammar/conjunctions	如果	0	1	CON	如果				ɻu2kwo3	如果							ak	rúguǒ		CON ak nie		grammar/conjunctions/subordinating	
 grammar/conjunctions	要是	0	1	CON	要是				jaʊ4ʂɨ5	要是							ak	yàoshi		CON ak nie		grammar/conjunctions/subordinating	
 grammar/conjunctions	虽然	0	1	CON	虽然				sweɪ1ɻan2	虽然							hoci	suīrán				grammar/conjunctions/subordinating	
-grammar/conjunctions	好像	0	1	PHR	好像				xaʊ3ɕjaŋ4	好像							akoby	hǎoxiàng				grammar/conjunctions/subordinating	
 grammar/conjunctions	的时候	0	1	CON	的时候				tɤ5 ʂɨ2xoʊ5	的时候							keď	de shíhou				grammar/conjunctions/subordinating	
 grammar/conjunctions	像	0	1	CON	像				ɕjaŋ4	像							ako	xiàng				grammar/conjunctions/subordinating	
 grammar/conjunctions	之前	0	1	CON	之前				tʂɨ1tɕʰjɛn2	之前							predtým než	zhīqián		CON potom čo		grammar/conjunctions/subordinating	
@@ -8306,7 +8191,6 @@ grammar/conjunctions	以前	0	1	CON	以前				i3tɕʰjɛn2	以前							skôr ne
 grammar/conjunctions	之后	0	1	CON	之后				tʂɨ1xoʊ4	之后							potom čo	zhīhòu		CON predtým než | CON skôr než		grammar/conjunctions/subordinating	
 grammar/conjunctions	以后	0	1	CON	以后				i3xoʊ4	以后							potom čo	yǐhòu		CON predtým než | CON skôr než		grammar/conjunctions/subordinating	
 grammar/conjunctions	通过	0	1	CON	通过				tʰʊŋ1kwo4	通过							tým že	tōngguò				grammar/conjunctions/subordinating	
-grammar/conjunctions	为了	0	1	PHR	为了				weɪ4lɤ5	为了							aby	wèile				grammar/conjunctions/subordinating	
 grammar/conjunctions	的话	0	1	CON	的话				tɤ5xwa4	的话							ak	dehuà		CON ak nie		grammar/conjunctions/subordinating	
 grammar/conjunctions	像	0	1	CON	像				ɕjaŋ4	像							tak… ako	xiàng				grammar/conjunctions/subordinating	
 grammar/conjunctions	以便	0	2	CON	以便				i3pjɛn4	以便							aby	yǐbiàn		CON aby nie		grammar/conjunctions/subordinating	
@@ -8317,9 +8201,7 @@ grammar/conjunctions	刚一	0	2	CON	刚一				kaŋ1 i1	刚一							len čo	gān
 grammar/conjunctions	每当	0	2	CON	每当				meɪ3taŋ1	每当							vždy keď	měidāng				grammar/conjunctions/subordinating	
 grammar/conjunctions	是否	0	2	CON	是否				ʂɨ4foʊ3	是否							či	shìfǒu				grammar/conjunctions/subordinating	
 grammar/conjunctions	尽管	0	2	CON	尽管				tɕin3kwan3	尽管							hoci	jǐn'guǎn				grammar/conjunctions/subordinating	
-grammar/conjunctions	似乎	0	2	PHR	似乎				sɨ4xu1	似乎							akoby	sìhū				grammar/conjunctions/subordinating	
 grammar/conjunctions	当	0	2	CON	当				taŋ1	当							keď	dāng				grammar/conjunctions/subordinating	
-grammar/conjunctions	以便	0	2	PHR	以便				i3pjɛn4	以便							aby	yǐbiàn				grammar/conjunctions/subordinating	
 grammar/conjunctions	时	0	2	CON	时				ʂɨ2	时							keď	shí				grammar/conjunctions/subordinating	
 grammar/conjunctions	作为	0	2	CON	作为				tswo4weɪ2	作为							ako	zuòwéi				grammar/conjunctions/subordinating	
 grammar/conjunctions	如	0	2	CON	如				ɻu2	如							ako	rú				grammar/conjunctions/subordinating	
@@ -8401,11 +8283,7 @@ grammar/particles-adverbs	就	0	1	PAR	就				tɕjoʊ4	就							len	jiù				gram
 grammar/particles-adverbs	其实	0	1	PAR	其实				tɕʰi2ʂɨ2	其实							vlastne	qíshí				grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	请	0	1	PAR	请				tɕʰiŋ3	请							prosím	qǐng				grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	谢谢	0	1	PAR	谢谢				ɕjɛ4ɕjɛ5	谢谢							ďakujem	xièxie				grammar/particles-adverbs/modal-particles	
-grammar/particles-adverbs	没问题	0	1	PHR	没问题				meɪ2 wən4tʰi2	没问题							žiadny problém	méi wèntí				grammar/particles-adverbs/modal-particles	
-grammar/particles-adverbs	没关系	0	1	PHR	没关系				meɪ2kwan1ɕi5	没关系							to nevadí	méiguānxi				grammar/particles-adverbs/modal-particles	
-grammar/particles-adverbs	没事	0	1	PHR	没事				meɪ2ʂɨ4	没事							to nevadí	méishì				grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	到底	0	1	PAR	到底				taʊ4ti3	到底							vlastne	dàodǐ				grammar/particles-adverbs/modal-particles	
-grammar/particles-adverbs	没什么	0	1	PHR	没什么				meɪ2ʂən2mɤ5	没什么							to nevadí	méishénme				grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	事实上	0	1	PAR	事实上				ʂɨ4ʂɨ2ʂaŋ5	事实上							vlastne	shìshíshang				grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	才	0	1	PAR	才				tsʰaɪ2	才							len	cái				grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	让	0	1	PAR	让				ɻaŋ4	让							nech	ràng				grammar/particles-adverbs/modal-particles	
@@ -8417,33 +8295,17 @@ grammar/particles-adverbs	实际上	0	2	PAR	实际上				ʂɨ2tɕi4ʂaŋ5	实际
 grammar/particles-adverbs	难道	0	2	PAR	难道				nan2taʊ4	难道							azda	nándào				grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	根本	0	2	PAR	根本				kən1pən3	根本							vôbec	gēnběn				grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	多谢	0	2	PAR	多谢				two1ɕjɛ4	多谢							ďakujem	duōxiè				grammar/particles-adverbs/modal-particles	
-grammar/particles-adverbs	糟糕	0	2	PHR	糟糕				tsaʊ1kaʊ1	糟糕							do kelu	zāogāo				grammar/particles-adverbs/modal-particles	
-grammar/particles-adverbs	不要紧	0	2	PHR	不要紧				pu4jaʊ4tɕin3	不要紧							to nevadí	bùyàojǐn				grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	究竟	0	2	PAR	究竟				tɕjoʊ1tɕiŋ4	究竟							vlastne	jiūjìng				grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	倒是	0	2	PAR	倒是				taʊ4ʂɨ5	倒是							vlastne	dàoshi				grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	罢了	0	2	PAR	罢了				pa4lɤ5	罢了							len	bàle				grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	呗	0	3	PAR	呗				peɪ5	呗							veď	bei				grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	压根	0	3	PAR	压根				ja4kən1	压根							vôbec	yàgēn				grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	拜托	0	3	PAR	拜托				paɪ4tʰwo1	拜托							prosím	bàituō				grammar/particles-adverbs/modal-particles	
-grammar/particles-adverbs	见鬼	0	3	PHR	见鬼				tɕjɛn4kweɪ3	见|鬼							do kelu	jiàn'guǐ				grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	嘛	0	3	PAR	嘛				ma5	嘛							no	ma				grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	不	0	1	AV	不				pu4	不							nie	bù				grammar/particles-adverbs/negation	
 grammar/particles-adverbs	没	0	1	AV	没				meɪ2	没							nie	méi				grammar/particles-adverbs/negation	
-grammar/particles-adverbs	不再	0	1	PHR	不再				pu4 tsaɪ4	不再							už nie	bù zài		PHR stále		grammar/particles-adverbs/negation	
-grammar/particles-adverbs	还没有	0	1	PHR	还没有				xaɪ2 meɪ2joʊ3	还没有							ešte nie	hái méiyǒu				grammar/particles-adverbs/negation	
-grammar/particles-adverbs	一点也不	0	1	PHR	一点也不				i1tjɛn3 jɛ3 pu4	一点也不							vôbec nie	yīdiǎn yě bù				grammar/particles-adverbs/negation	
-grammar/particles-adverbs	不但	0	1	PHR	不但				pu4tan4	不但							nielen	bùdàn				grammar/particles-adverbs/negation	
-grammar/particles-adverbs	不光	0	1	PHR	不光				pu4kwaŋ1	不光							nielen	bùguāng				grammar/particles-adverbs/negation	
-grammar/particles-adverbs	再也不	0	2	PHR	再也不				tsaɪ4 jɛ3 pu4	再也不							už nie	zài yě bù		PHR stále		grammar/particles-adverbs/negation	
-grammar/particles-adverbs	根本不	0	2	PHR	根本不				kən1pən3 pu4	根本不							vôbec nie	gēnběn bù				grammar/particles-adverbs/negation	
-grammar/particles-adverbs	不仅	0	2	PHR	不仅				pu4tɕin3	不仅							nielen	bùjǐn				grammar/particles-adverbs/negation	
 grammar/particles-adverbs	几乎不	0	2	AV	几乎不				tɕi1xu1 pu4	几乎不							sotva	jīhū bù				grammar/particles-adverbs/negation	
 grammar/particles-adverbs	几乎没	0	2	AV	几乎没				tɕi1xu1 meɪ2	几乎没							sotva	jīhū méi				grammar/particles-adverbs/negation	
-grammar/particles-adverbs	未	0	2	PHR	未				weɪ4	未							ešte nie	wèi				grammar/particles-adverbs/negation	
-grammar/particles-adverbs	不止	0	2	PHR	不止				pu4tʂɨ3	不止							nielen	bùzhǐ				grammar/particles-adverbs/negation	
-grammar/particles-adverbs	再也	0	2	PHR	再也				tsaɪ4jɛ3	再也							už nie	zàiyě		PHR stále		grammar/particles-adverbs/negation	
-grammar/particles-adverbs	不仅仅	0	2	PHR	不仅仅				pu4tɕin3tɕin3	不仅仅							nielen	bùjǐnjǐn				grammar/particles-adverbs/negation	
-grammar/particles-adverbs	尚未	0	3	PHR	尚未				ʂaŋ4weɪ4	尚未							ešte nie	shàngwèi				grammar/particles-adverbs/negation	
 grammar/particles-adverbs	也	0	1	AV	也				jɛ3	也							aj	yě		AV tiež nie (záporné aj) | CON ani		grammar/particles-adverbs/degree-and-focus	
 grammar/particles-adverbs	还	0	1	AV	还				xaɪ2	还							aj	hái		AV tiež nie (záporné aj) | CON ani		grammar/particles-adverbs/degree-and-focus	
 grammar/particles-adverbs	一样	0	1	AV	一样				i1jaŋ4	一样							takisto	yīyàng		AV tiež nie (záporné aj)		grammar/particles-adverbs/degree-and-focus	
@@ -8508,7 +8370,6 @@ grammar/particles-adverbs	刚好	0	2	AV	刚好				kaŋ1xaʊ3	刚好							práve
 grammar/particles-adverbs	好似	0	2	AV	好似				xaʊ3sɨ4	好似							akoby	hǎosì				grammar/particles-adverbs/degree-and-focus	
 grammar/particles-adverbs	恰好	0	2	AV	恰好				tɕʰja4xaʊ3	恰好							práve	qiàhǎo				grammar/particles-adverbs/degree-and-focus	
 grammar/particles-adverbs	远远	0	2	AV	远远				ɥɛn3ɥɛn3	远远							oveľa	yuǎnyuǎn				grammar/particles-adverbs/degree-and-focus	
-grammar/particles-adverbs	未免	0	2	PHR	未免				weɪ4mjɛn3	未免							trochu moc	wèimiǎn				grammar/particles-adverbs/degree-and-focus	
 grammar/particles-adverbs	至多	0	3	AV	至多				tʂɨ4two1	至多							najviac	zhìduō		PHR najmenej		grammar/particles-adverbs/degree-and-focus	
 grammar/particles-adverbs	与此同时	0	3	AV	与此同时				y3tsʰɨ3 tʰʊŋ2ʂɨ2	与此同时							zároveň	yǔcǐ tóngshí				grammar/particles-adverbs/degree-and-focus	
 grammar/particles-adverbs	偏偏	0	3	AV	偏偏				pʰjɛn1pʰjɛn1	偏偏							práve	piānpiān				grammar/particles-adverbs/degree-and-focus	
@@ -8700,8 +8561,6 @@ grammar/particles-adverbs	与此相反	0	3	AV	与此相反				y3tsʰɨ3 ɕjaŋ1f
 grammar/particles-adverbs	由此	0	3	AV	由此				joʊ2tsʰɨ3	由此							z toho	yóucǐ				grammar/particles-adverbs/da-compounds	
 grammar/particles-adverbs	其下	0	3	AV	其下				tɕʰi2ɕja4	其下							pod tým	qíxià		AV nad tým		grammar/particles-adverbs/da-compounds	
 grammar/particles-adverbs	怎么	0	1	AV	怎么				tsən3mɤ5	怎么							ako	zěnme				grammar/particles-adverbs/question-words	
-grammar/particles-adverbs	多少	0	1	PHR	多少				two1ʂaʊ5	多少							koľko	duōshao				grammar/particles-adverbs/question-words	
-grammar/particles-adverbs	几	0	1	PHR	几				tɕi3	几							koľko	jǐ				grammar/particles-adverbs/question-words	
 grammar/particles-adverbs	为什么	0	1	AV	为什么				weɪ4ʂən2mɤ5	为什么							prečo	wèishénme				grammar/particles-adverbs/question-words	
 grammar/particles-adverbs	什么时候	0	1	AV	什么时候				ʂən2mɤ5 ʂɨ2xoʊ5	什么时候							kedy	shénme shíhou				grammar/particles-adverbs/question-words	
 grammar/particles-adverbs	有一天	0	1	AV	有一天				joʊ3 i1 tʰjɛn1	有一天							niekedy	yǒu yī tiān				grammar/particles-adverbs/question-words	
@@ -8745,7 +8604,6 @@ grammar/particles-adverbs	们	0	1	PAR	们				mən5	们							prípona množného
 grammar/particles-adverbs	会	0	1	PAR	会				xweɪ4	会							častica budúceho deja (会)	huì				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	正在	0	1	PAR	正在				tʂɤŋ4tsaɪ4	正在							častica prebiehajúceho deja (在)	zhèngzài				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	都	0	1	AV	都				toʊ1	都							všetko bez výnimky (都)	dōu				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	不要	0	1	PHR	不要				pu4jaʊ4	不要							zákaz konania (不要)	bùyào				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	个	0	1	PAR	个				kɤ4	个							počítacie slovo (个)	gè				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	把	0	1	PAR	把				pa3	把							počítacie slovo (把)	bǎ				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	次	0	1	PAR	次				tsʰɨ4	次							počítacie slovo (次)	cì				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
@@ -8761,7 +8619,6 @@ grammar/particles-adverbs	辆	0	1	PAR	辆				ljaŋ4	辆							počítacie slovo 
 grammar/particles-adverbs	把	0	1	PAR	把				pa3	把							častica predmetu (把)	bǎ				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	啊	0	1	PAR	啊				a5	啊							dôrazová častica (啊)	a				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	万	0	1	NUM	万				wan4	万							desaťtisíc	wàn				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	别	0	1	PHR	别				pjɛ2	别							zákaz konania (不要)	bié				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	艘	0	1	PAR	艘				soʊ1	艘							počítacie slovo (艘)	sōu				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	杯	0	1	PAR	杯				peɪ1	杯							počítacie slovo (杯)	bēi				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	遍	0	1	PAR	遍				pjɛn4	遍							počítacie slovo (遍)	biàn				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
@@ -8771,48 +8628,24 @@ grammar/particles-adverbs	棵	0	1	PAR	棵				kʰɤ1	棵							počítacie slovo 
 grammar/particles-adverbs	瓶	0	1	PAR	瓶				pʰiŋ2	瓶							počítacie slovo (瓶)	píng				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	亿	0	1	NUM	亿				i4	亿							sto miliónov	yì				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	喂	0	1	INT	喂				weɪ4	喂							hej (upútanie pozornosti)	wèi				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	不客气	0	1	PHR	不客气				pu2kʰɤ4tɕʰi5	不客气							niet za čo	búkèqi				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	不用	0	1	PHR	不用				pu2jʊŋ4	不用							netreba	búyòng		PHR treba		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	家里	0	1	AV	家里				tɕja1li3	家里							doma	jiālǐ		PHR v zahraničí		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	在家	0	1	AV	在家				tsaɪ4tɕja1	在家							doma	zàijiā		PHR v zahraničí		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	请进	0	1	PHR	请进				tɕʰiŋ3tɕin4	请进							poďte ďalej	qǐngjìn				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	请坐	0	1	PHR	请坐				tɕʰiŋ3tswo4	请坐							posaďte sa	qǐngzuò				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	请问	0	1	PHR	请问				tɕʰiŋ3wən4	请问							dovoľte otázku	qǐngwèn				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	上次	0	1	AV	上次				ʂaŋ4tsʰɨ4	上次							minule	shàngcì		AV nabudúce		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	下次	0	1	AV	下次				ɕja4tsʰɨ4	下次							nabudúce	xiàcì		AV minule		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	最好	0	1	AV	最好				tsweɪ4xaʊ3	最好							najlepšie	zuìhǎo				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	不太	0	1	PHR	不太				pu2tʰaɪ4	不太							nie veľmi	bútài				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	不如	0	1	PHR	不如				pu4ɻu2	不如							nie taký dobrý ako	bùrú				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	不如	0	1	PHR	不如				pu4ɻu2	不如							lepšie by bolo	bùrú				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	不行	0	1	PHR	不行				pu4ɕiŋ2	不行							nejde to	bùxíng		PHR dá sa		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	不一定	0	1	PHR	不一定				pu4i1tiŋ4	不一定							nie nevyhnutne	bùyīdìng				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	从小	0	1	AV	从小				tsʰʊŋ2ɕjaʊ3	从小							od detstva	cóngxiǎo				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	多久	0	1	AV	多久				two1tɕjoʊ3	多久							ako dlho	duōjiǔ				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	刚才	0	1	AV	刚才				kaŋ1tsʰaɪ2	刚才							pred chvíľou	gāngcái				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	零下	0	1	PHR	零下				liŋ2ɕja4	零下							pod nulou	língxià		PHR nad nulou		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	晚安	0	1	PHR	晚安				wan3an1	晚安							dobrú noc	wǎn'ān		PHR dobré ráno		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	怎么办	0	1	PHR	怎么办				tsən3mɤ5pan4	怎么办							čo robiť	zěnmebàn				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	只能	0	1	PHR	只能				tʂɨ3nɤŋ2	只能							nemať inú možnosť	zhǐnéng				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	不必	0	1	PHR	不必				pu2pi4	不必							netreba	búbì		PHR treba		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	不得不	0	1	PHR	不得不				pu4tɤ2pu4	不得不							nemať inú možnosť	bùdébù				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	哈哈	0	1	INT	哈哈				xa1xa1	哈哈							haha	hāhā				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	据说	0	1	AV	据说				tɕy4ʂwo1	据说							vraj	jùshuō				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	眼前	0	1	PHR	眼前				jɛn3tɕʰjɛn2	眼前							pred očami	yǎnqián				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	有的是	0	1	PHR	有的是				joʊ3tɤ5ʂɨ4	有的是							je toho dosť	yǒudeshì				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	着	0	1	PAR	着				tʂɤ5	着							častica trvajúceho stavu (着)	zhe				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	最后	0	1	AV	最后				tsweɪ4xoʊ4	最后							ako posledný	zuìhòu		AV ako prvý		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	零上	0	1	PHR	零上				liŋ2ʂaŋ4	零上							nad nulou	língshàng		PHR pod nulou		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	早上好	0	1	PHR	早上好				tsaʊ3ʂaŋ5 xaʊ3	早上好							dobré ráno	zǎoshang hǎo		PHR dobrú noc		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	早	0	1	PHR	早				tsaʊ3	早							dobré ráno	zǎo		PHR dobrú noc		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	了	0	1	PAR	了				lɤ5	了							častica dokončeného deja (了)	le				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	之	0	2	PAR	之				tʂɨ1	之							častica prívlastku (的)	zhī				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	将	0	2	PAR	将				tɕjaŋ1	将							častica budúceho deja (会)	jiāng				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	正	0	2	PAR	正				tʂɤŋ4	正							častica prebiehajúceho deja (在)	zhèng				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	起来	0	2	PAR	起来				tɕʰi3laɪ2	起来							doplnok začiatku deja (起来)	qǐlái				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	均	0	2	AV	均				tɕyn1	均							všetko bez výnimky (都)	jūn				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	之一	0	2	PHR	之一				tʂɨ1i1	之一							jeden z (之一)	zhīyī				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	越	0	2	PHR	越				ɥɛ4	越							čím… tým (越…越)	yuè				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	无法	0	2	PHR	无法				u2fa3	无法							nemožnosť konania (无法)	wúfǎ				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	道	0	2	PAR	道				taʊ4	道							počítacie slovo (道)	dào				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	首	0	2	PAR	首				ʂoʊ3	首							počítacie slovo (首)	shǒu				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	期	0	2	PAR	期				tɕʰi1	期							počítacie slovo (期)	qī				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
@@ -8847,32 +8680,20 @@ grammar/particles-adverbs	阵	0	2	PAR	阵				tʂən4	阵							počítacie slovo
 grammar/particles-adverbs	朵	0	2	PAR	朵				two3	朵							počítacie slovo (朵)	duǒ				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	哎	0	2	INT	哎				aɪ1	哎							hej (upútanie pozornosti)	āi				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	样	0	2	PAR	样				jaŋ4	样							počítacie slovo (样)	yàng				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	不在乎	0	2	PHR	不在乎				pu4tsaɪ4xu5	不在乎							je mi to jedno	bùzàihu				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	分之	0	2	PAR	分之				fən1tʂɨ1	分之							zlomok (分之)	fēnzhī				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	公元	0	2	PHR	公元				kʊŋ1ɥɛn2	公元							po Kristovi	gōngyuán				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	尽快	0	2	AV	尽快				tɕin3kʰwaɪ4	尽快							čo najskôr	jǐnkuài				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	没法	0	2	PHR	没法				meɪ2fa3	没法							nedá sa nič robiť	méifǎ				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	没想到	0	2	PHR	没想到				meɪ2ɕjaŋ3taʊ4	没想到							nečakal som	méixiǎngdào				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	善于	0	2	PHR	善于				ʂan4y2	善于							byť dobrý v	shànyú				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	率先	0	2	AV	率先				ʂwaɪ4ɕjɛn1	率先							ako prvý	shuàixiān		AV ako posledný		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	未必	0	2	AV	未必				weɪ4pi4	未必							nie nevyhnutne	wèibì		AV nevyhnutne		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	不敢当	0	2	PHR	不敢当				pu4kan3taŋ1	不敢当							to je priveľa cti	bùgǎndāng				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	全都	0	2	AV	全都				tɕʰɥɛn2toʊ1	全都							všetko bez výnimky (都)	quándōu				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	一句话	0	2	PHR	一句话				i1tɕy4xwa4	一句话							skrátka	yījùhuà				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	一路	0	2	AV	一路				i1lu4	一路							po celej ceste	yīlù				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	一口气	0	2	AV	一口气				i1kʰoʊ3tɕʰi4	一口气							jedným dychom	yīkǒuqì				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	用不着	0	2	PHR	用不着				jʊŋ4pu5tʂaʊ2	用不着							netreba	yòngbuzháo		PHR treba		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	不禁	0	2	AV	不禁				pu4tɕin1	不禁							mimovoľne	bùjīn		AV zámerne		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	不怎么	0	2	PHR	不怎么				pu4tsən3mɤ5	不怎么							nie veľmi	bùzěnme				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	不怎么样	0	2	PHR	不怎么样				pu4tsən3mɤ5jaŋ4	不怎么样							nič moc	bùzěnmeyàng				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	好容易	0	2	AV	好容易				xaʊ3ɻʊŋ2i4	好容易							s námahou	hǎoróngyì		AV ľahko		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	很难说	0	2	PHR	很难说				xən3nan2ʂwo1	很难说							ťažko povedať	hěnnánshuō				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	救命	0	2	INT	救命				tɕjoʊ4miŋ4	救命							pomoc	jiùmìng				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	面对面	0	2	AV	面对面				mjɛn4tweɪ4mjɛn4	面对面							tvárou v tvár	miànduìmiàn				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	亲眼	0	2	AV	亲眼				tɕʰin1jɛn3	亲眼							na vlastné oči	qīnyǎn				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	全力	0	2	AV	全力				tɕʰɥɛn2li4	全力							zo všetkých síl	quánlì				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	日夜	0	2	AV	日夜				ɻɨ4jɛ4	日夜							dňom i nocou	rìyè				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	算了	0	2	PHR	算了				swan4lɤ5	算了							nechaj tak	suànle				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	特地	0	2	AV	特地				tʰɤ4ti4	特地							zámerne	tèdì		AV mimovoľne | AV náhodou		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	特意	0	2	AV	特意				tʰɤ4i4	特意							zámerne	tèyì		AV mimovoľne | AV náhodou		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	一路上	0	2	AV	一路上				i2lu4ʂaŋ5	一路上							po ceste	yílùshang				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
@@ -8883,7 +8704,6 @@ grammar/particles-adverbs	照样	0	2	AV	照样				tʂaʊ4jaŋ4	照样							ako 
 grammar/particles-adverbs	碰巧	0	2	AV	碰巧				pʰɤŋ4tɕʰjaʊ3	碰巧							náhodou	pèngqiǎo		AV zámerne		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	偶然	0	2	AV	偶然				oʊ3ɻan2	偶然							náhodou	ǒurán		AV zámerne		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	最后一个	0	2	AV	最后一个				tsweɪ4xoʊ4 i1kɤ4	最后一个							ako posledný	zuìhòu yīgè		AV ako prvý		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	早安	0	2	PHR	早安				tsaʊ3an1	早安							dobré ráno	zǎo'ān		PHR dobrú noc		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	呵呵	0	2	INT	呵呵				xɤ1xɤ1	呵呵							haha	hēhē				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	股	0	3	PAR	股				ku3	股							počítacie slovo (股)	gǔ				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	户	0	3	PAR	户				xu4	户							počítacie slovo (户)	hù				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
@@ -9008,9 +8828,6 @@ grammar/prepositions	在里面	0	1	PRE	在里面				tsaɪ4 li3mjɛn4	在里面		
 grammar/prepositions	上	0	1	PRE	上				ʂaŋ4	上							na (navrchu)	shàng		PRE pod		grammar/prepositions/two-way	
 grammar/prepositions	靠	0	2	PRE	靠				kʰaʊ4	靠							na (v kontakte)	kào				grammar/prepositions/two-way	
 grammar/prepositions	于	0	2	PRE	于				y2	于							v	yú				grammar/prepositions/two-way	
-grammar/prepositions	不管	0	1	PHR	不管				pu4kwan3	不管							bez ohľadu na	bùguǎn				grammar/prepositions/more	
-grammar/prepositions	不论	0	1	PHR	不论				pu2lwən4	不论							bez ohľadu na	búlùn				grammar/prepositions/more	
-grammar/prepositions	无论	0	2	PHR	无论				u2lwən4	无论							bez ohľadu na	wúlùn				grammar/prepositions/more	
 grammar/prepositions	比	0	1	PRE	比				pi3	比							porovnávacia predložka (比)	bǐ				grammar/prepositions/language-specific closed words (no Slovak word: a description)	
 grammar/prepositions	离	0	1	PRE	离				li2	离							od (vzdialenosť)	lí				grammar/prepositions/language-specific closed words (no Slovak word: a description)	
 grammar/prepositions	超过	0	1	PRE	超过				tʂʰaʊ1kwo4	超过							viac ako	chāoguò		PRE menej ako		grammar/prepositions/language-specific closed words (no Slovak word: a description)	
@@ -9051,10 +8868,8 @@ grammar/pronouns	那	0	1	P	那				na4	那							tamten	nà		P tento		grammar/pro
 grammar/pronouns	那个	0	1	P	那个				na4kɤ5	那个							tamten	nàge		P tento		grammar/pronouns/demonstrative	
 grammar/pronouns	这种	0	1	P	这种				tʂɤ4tʂʊŋ3	这种							taký	zhèzhǒng				grammar/pronouns/demonstrative	
 grammar/pronouns	这样的	0	1	P	这样的				tʂɤ4jaŋ4 tɤ5	这样的							taký	zhèyàng de				grammar/pronouns/demonstrative	
-grammar/pronouns	这么一个	0	1	PHR	这么一个				tʂɤ4mɤ5 i1 kɤ4	这么一个							taký	zhème yī gè				grammar/pronouns/demonstrative	
 grammar/pronouns	这些	0	1	P	这些				tʂɤ4ɕjɛ1	这些							tento	zhèxiē		P tamten		grammar/pronouns/demonstrative	
 grammar/pronouns	那些	0	1	P	那些				na4ɕjɛ1	那些							tamten	nàxiē		P tento		grammar/pronouns/demonstrative	
-grammar/pronouns	这样一个	0	2	PHR	这样一个				tʂɤ4jaŋ4 i1 kɤ4	这样一个							taký	zhèyàng yī gè				grammar/pronouns/demonstrative	
 grammar/pronouns	此	0	2	P	此				tsʰɨ3	此							tento	cǐ		P tamten		grammar/pronouns/demonstrative	
 grammar/pronouns	此次	0	2	AV	此次				tsʰɨ3tsʰɨ4	此次							tentoraz	cǐcì				grammar/pronouns/demonstrative	
 grammar/pronouns	谁	0	1	P	谁				ʂeɪ2	谁							kto	shéi				grammar/pronouns/interrogative-and-relative	
@@ -9062,10 +8877,7 @@ grammar/pronouns	什么	0	1	P	什么				ʂən2mɤ5	什么							čo	shénme				g
 grammar/pronouns	什么	1	2	P	啥				ʂa2	啥							čo	shá				grammar/pronouns/interrogative-and-relative	CN-N
 grammar/pronouns	哪个	0	1	P	哪个				na3kɤ5	哪个							ktorý	nǎge				grammar/pronouns/interrogative-and-relative	
 grammar/pronouns	哪	0	1	P	哪				na3	哪							ktorý	nǎ				grammar/pronouns/interrogative-and-relative	
-grammar/pronouns	什么样的	0	1	PHR	什么样的				ʂən2mɤ5jaŋ4 tɤ5	什么样的							aký	shénmeyàng de				grammar/pronouns/interrogative-and-relative	
-grammar/pronouns	哪种	0	1	PHR	哪种				na3tʂʊŋ3	哪种							aký	nǎzhǒng				grammar/pronouns/interrogative-and-relative	
 grammar/pronouns	哪些	0	1	P	哪些				na3ɕjɛ1	哪些							ktorý	nǎxiē				grammar/pronouns/interrogative-and-relative	
-grammar/pronouns	什么样	0	1	PHR	什么样				ʂən2mɤ5jaŋ4	什么样							aký	shénmeyàng				grammar/pronouns/interrogative-and-relative	
 grammar/pronouns	何	0	2	P	何				xɤ2	何							čo	hé				grammar/pronouns/interrogative-and-relative	
 grammar/pronouns	人们	0	1	P	人们				ɻən2mən5	人们							sa (neurčitý podmet)	rénmen				grammar/pronouns/indefinite	
 grammar/pronouns	有人	0	1	P	有人				joʊ3ɻən2	有人							sa (neurčitý podmet)	yǒurén				grammar/pronouns/indefinite	
@@ -9076,14 +8888,10 @@ grammar/pronouns	大家	0	1	P	大家				ta4tɕja1	大家							každý človek	d
 grammar/pronouns	一些	0	1	P	一些				i1ɕjɛ1	一些							niektorý	yīxiē				grammar/pronouns/indefinite	
 grammar/pronouns	两个都	0	1	P	两个都				ljaŋ3 kɤ4 toʊ1	两个都							obaja	liǎng gè dōu				grammar/pronouns/indefinite	
 grammar/pronouns	几个	0	1	P	几个				tɕi3 kɤ4	几个							niekoľkí	jǐ gè				grammar/pronouns/indefinite	
-grammar/pronouns	一点	0	1	PHR	一点				i1tjɛn3	一点							trochu	yīdiǎn				grammar/pronouns/indefinite	
 grammar/pronouns	没有	0	1	P	没有				meɪ2joʊ3	没有							žiadny	méiyǒu		P každý		grammar/pronouns/indefinite	
 grammar/pronouns	有的	0	1	P	有的				joʊ3tɤ5	有的							niektorý	yǒude				grammar/pronouns/indefinite	
-grammar/pronouns	一点点	0	1	PHR	一点点				i1tjɛn3tjɛn3	一点点							trochu	yīdiǎndiǎn				grammar/pronouns/indefinite	
-grammar/pronouns	有点儿	0	1	PHR	有点儿				joʊ3tjɛnɹ3	有点儿							trochu	yǒudiǎnr				grammar/pronouns/indefinite	
 grammar/pronouns	两者	0	2	P	两者				ljaŋ3tʂɤ3	两者							obaja	liǎngzhě				grammar/pronouns/indefinite	
 grammar/pronouns	任何	0	2	P	任何				ɻən4xɤ2	任何							akýkoľvek	rènhé				grammar/pronouns/indefinite	
-grammar/pronouns	稍微	0	2	PHR	稍微				ʂaʊ1weɪ1	稍微							trochu	shāowēi				grammar/pronouns/indefinite	
 grammar/pronouns	我们这种人	0	3	P	我们这种人				wo3mən5 tʂɤ4 tʂʊŋ3 ɻən2	我们这种人							jeden z nás	wǒmen zhè zhǒng rén				grammar/pronouns/indefinite	
 grammar/pronouns	咱们这种人	0	3	P	咱们这种人				tsan2mən5 tʂɤ4 tʂʊŋ3 ɻən2	咱们这种人							jeden z nás	zánmen zhè zhǒng rén				grammar/pronouns/indefinite	
 grammar/pronouns	他们	0	1	P	他们				tʰa1mən5	他们							oni	tāmen				grammar/pronouns/language-specific closed words (no Slovak word: a description)	
@@ -9761,7 +9569,6 @@ humans/art-entertainment	运动	0	1	V	运动				yn4tʊŋ4	运动							cvičiť 
 humans/art-entertainment	体育	0	1	N	体育				tʰi3y4	体育							šport	tǐyù				humans/art-entertainment/sports-and-fitness	
 humans/art-entertainment	爱运动	0	2	AN	爱运动				aɪ4 yn4tʊŋ4	爱运动							športový	ài yùndòng		AN nešportový		humans/art-entertainment/sports-and-fitness	
 humans/art-entertainment	运动员	0	2	N	运动员				yn4tʊŋ4ɥɛn2	运动员							športovec	yùndòngyuán	名			humans/art-entertainment/sports-and-fitness	
-humans/art-entertainment	奥运会	0	2	PHR	奥运会				aʊ4yn4xweɪ4	奥运会							olympijské hry	àoyùnhuì				humans/art-entertainment/sports-and-fitness	
 humans/art-entertainment	冰球	0	2	N	冰球				piŋ1tɕʰjoʊ2	冰球							ľadový hokej	bīngqiú				humans/art-entertainment/sports-and-fitness	
 humans/art-entertainment	拳击	0	2	N	拳击				tɕʰɥɛn2tɕi1	拳击							box	quánjī				humans/art-entertainment/sports-and-fitness	
 humans/art-entertainment	打拳击	0	2	V	打拳击				ta3tɕʰɥɛn2tɕi1	打|拳击							boxovať	dǎquánjī				humans/art-entertainment/sports-and-fitness	
@@ -9786,7 +9593,6 @@ humans/art-entertainment	耐力	0	2	N	耐力				naɪ4li4	耐力							výdrž	n�
 humans/art-entertainment	运动	0	2	V	运动				yn4tʊŋ4	运动							športovať	yùndòng				humans/art-entertainment/sports-and-fitness	
 humans/art-entertainment	运动型	0	3	AN	运动型				yn4tʊŋ4ɕiŋ2	运动型							športový	yùndòngxíng		AN nešportový		humans/art-entertainment/sports-and-fitness	
 humans/art-entertainment	奥林匹克	0	3	AN	奥林匹克				aʊ4lin2pʰi3kʰɤ4	奥林匹克							olympijský	àolínpǐkè				humans/art-entertainment/sports-and-fitness	
-humans/art-entertainment	奥林匹克运动会	0	3	PHR	奥林匹克运动会				aʊ4lin2pʰi3kʰɤ4 yn4tʊŋ4xweɪ4	奥林匹克运动会							olympijské hry	àolínpǐkè yùndònghuì				humans/art-entertainment/sports-and-fitness	
 humans/art-entertainment	曲棍球	0	3	N	曲棍球				tɕʰy1kwən4tɕʰjoʊ2	曲棍球							hokej	qūgùnqiú				humans/art-entertainment/sports-and-fitness	
 humans/art-entertainment	滑雪者	0	3	N	滑雪者				xwa2ɕɥɛ3tʂɤ3	滑雪者							lyžiar	huáxuězhě	位			humans/art-entertainment/sports-and-fitness	
 humans/art-entertainment	滑雪运动员	0	3	N	滑雪运动员				xwa2ɕɥɛ3 yn4tʊŋ4ɥɛn2	滑雪运动员							lyžiar	huáxuě yùndòngyuán	名			humans/art-entertainment/sports-and-fitness	
@@ -10901,7 +10707,6 @@ humans/family-social	年迈	0	3	AN	年迈				njɛn2maɪ4	年迈							postarší
 humans/family-social	幼儿	0	3	N	幼儿				joʊ4ɐɹ2	幼儿							batoľa	yòu'ér	个			humans/family-social/people-stages	
 humans/family-social	结婚	0	1	V	结婚				tɕjɛ2xwən1	结|婚							oženiť sa	jiéhūn		PHR rozviesť sa		humans/family-social/marriage-social-bonds	
 humans/family-social	离婚	0	1	N	离婚				li2xwən1	离婚							rozvod	líhūn	次	N sobáš | N manželstvo | N svadba		humans/family-social/marriage-social-bonds	
-humans/family-social	离婚	0	1	PHR	离婚				li2xwən1	离|婚							rozviesť sa	líhūn		V oženiť sa		humans/family-social/marriage-social-bonds	
 humans/family-social	朋友	0	1	N	朋友				pʰɤŋ2joʊ5	朋友							priateľ	péngyou	个	N nepriateľ | N priateľka		humans/family-social/marriage-social-bonds	
 humans/family-social	男朋友	0	1	N	男朋友				nan2pʰɤŋ2joʊ5	男朋友							priateľ	nánpéngyou	个	N nepriateľ | N priateľka		humans/family-social/marriage-social-bonds	
 humans/family-social	女朋友	0	1	N	女朋友				ny3pʰɤŋ2joʊ5	女朋友							priateľka	nǚpéngyou	个	N priateľ		humans/family-social/marriage-social-bonds	
@@ -10920,7 +10725,6 @@ humans/family-social	志愿	0	1	AN	志愿				tʂɨ4ɥɛn4	志愿							dobrovoľ
 humans/family-social	志愿	1	1	AV	志愿				tʂɨ4ɥɛn4	志愿							dobrovoľne	zhìyuàn		AV nedobrovoľne | AV povinne		humans/family-social/marriage-social-bonds	
 humans/family-social	婚礼	0	2	N	婚礼				xwən1li3	婚礼							sobáš	hūnlǐ	场	N rozvod		humans/family-social/marriage-social-bonds	
 humans/family-social	已婚	0	2	AN	已婚				i3xwən1	已婚							ženatý	yǐhūn		AN slobodný (bez partnera) | AN rozvedený		humans/family-social/marriage-social-bonds	
-humans/family-social	求婚	0	2	PHR	求婚				tɕʰjoʊ2xwən1	求|婚							požiadať o ruku	qiúhūn				humans/family-social/marriage-social-bonds	
 humans/family-social	丈夫	0	2	N	丈夫				tʂaŋ4fu5	丈夫							manžel	zhàngfu	个	N manželka		humans/family-social/marriage-social-bonds	
 humans/family-social	老公	0	2	N	老公				laʊ3kʊŋ5	老公							manžel	lǎogong	个	N manželka		humans/family-social/marriage-social-bonds	
 humans/family-social	妻子	0	2	N	妻子				tɕʰi1tsɨ5	妻子							manželka	qīzi	个	N manžel		humans/family-social/marriage-social-bonds	
@@ -11016,7 +10820,6 @@ humans/family-social	打招呼	0	2	V	打招呼				ta3tʂaʊ1xu5	打|招呼						
 humans/family-social	问好	0	2	V	问好				wən4xaʊ3	问|好							pozdraviť	wènhǎo		V rozlúčiť sa		humans/family-social/meeting-and-greeting	
 humans/family-social	问候	0	2	N	问候				wən4xoʊ4	问候							pozdrav	wènhòu	句	N rozlúčka		humans/family-social/meeting-and-greeting	
 humans/family-social	欢迎光临	0	2	INT	欢迎光临				xwan1iŋ2 kwaŋ1lin2	欢迎光临							vitajte	huānyíng guānglín				humans/family-social/meeting-and-greeting	
-humans/family-social	表示欢迎	0	2	PHR	表示欢迎				pjaʊ3ʂɨ4 xwan1iŋ2	表示欢迎							privítať	biǎoshì huānyíng		V rozlúčiť sa		humans/family-social/meeting-and-greeting	
 humans/family-social	告别	0	2	N	告别				kaʊ4pjɛ2	告别							rozlúčka	gàobié	次	N stretnutie | N pozdrav | N privítanie		humans/family-social/meeting-and-greeting	
 humans/family-social	告别	0	2	V	告别				kaʊ4pjɛ2	告别							rozlúčiť sa	gàobié		V pozdraviť | V privítať | V stretnúť sa | PHR privítať		humans/family-social/meeting-and-greeting	
 humans/family-social	道别	0	2	V	道别				taʊ4pjɛ2	道|别							rozlúčiť sa	dàobié		V pozdraviť | V privítať | V stretnúť sa | PHR privítať		humans/family-social/meeting-and-greeting	
@@ -11959,7 +11762,6 @@ humans/health-medicine	伤害	0	2	V	伤害				ʂaŋ1xaɪ4	伤害							zraniť	s
 humans/health-medicine	弄伤	0	2	V	弄伤				nʊŋ4ʂaŋ1	弄伤							zraniť	nòngshāng				humans/health-medicine/injuries-and-wounds	
 humans/health-medicine	伤	0	2	N	伤				ʂaŋ1	伤							zranenie	shāng	处			humans/health-medicine/injuries-and-wounds	
 humans/health-medicine	受伤	0	2	AN	受伤				ʂoʊ4ʂaŋ1	受|伤							zranený	shòushāng		AN nezranený		humans/health-medicine/injuries-and-wounds	
-humans/health-medicine	淤青	0	2	PHR	淤青				y1tɕʰiŋ1	淤青							modrina	yūqīng				humans/health-medicine/injuries-and-wounds	
 humans/health-medicine	伤疤	0	2	N	伤疤				ʂaŋ1pa1	伤疤							jazva	shāngbā	道			humans/health-medicine/injuries-and-wounds	
 humans/health-medicine	肿	0	2	V	肿				tʂʊŋ3	肿							napúchať	zhǒng				humans/health-medicine/injuries-and-wounds	
 humans/health-medicine	出血	0	2	N	出血				tʂʰu1ɕɥɛ4	出血							krvácanie	chūxuè				humans/health-medicine/injuries-and-wounds	
@@ -11967,7 +11769,6 @@ humans/health-medicine	伤	0	2	V	伤				ʂaŋ1	伤							zraniť	shāng				human
 humans/health-medicine	伤员	0	2	N	伤员				ʂaŋ1ɥɛn2	伤员							zranený	shāngyuán	名			humans/health-medicine/injuries-and-wounds	
 humans/health-medicine	伤者	0	3	N	伤者				ʂaŋ1tʂɤ3	伤者							zranený	shāngzhě	名			humans/health-medicine/injuries-and-wounds	
 humans/health-medicine	脆弱	0	3	AN	脆弱				tsʰweɪ4ɻwo4	脆弱							zraniteľný	cuìruò		AN odolný		humans/health-medicine/injuries-and-wounds	
-humans/health-medicine	瘀伤	0	3	PHR	瘀伤				y1ʂaŋ1	瘀伤							modrina	yūshāng				humans/health-medicine/injuries-and-wounds	
 humans/health-medicine	挫伤	0	3	N	挫伤				tsʰwo4ʂaŋ1	挫伤							pomliaždenina	cuòshāng	处			humans/health-medicine/injuries-and-wounds	
 humans/health-medicine	疤痕	0	3	N	疤痕				pa1xən2	疤痕							jazva	bāhén	道			humans/health-medicine/injuries-and-wounds	
 humans/health-medicine	肿胀	0	3	N	肿胀				tʂʊŋ3tʂaŋ4	肿胀							opuch	zhǒngzhàng				humans/health-medicine/injuries-and-wounds	
@@ -12033,7 +11834,6 @@ humans/health-medicine	头晕	0	2	AN	头晕				tʰoʊ2yn1	头晕							so závra
 humans/health-medicine	恶心	0	2	AN	恶心				ɤ3ɕin5	恶心							nevoľný	ěxin				humans/health-medicine/symptoms-and-feelings	
 humans/health-medicine	恶心	0	2	N	恶心				ɤ3ɕin5	恶心							nevoľnosť	ěxin				humans/health-medicine/symptoms-and-feelings	
 humans/health-medicine	吐	0	2	V	吐				tʰu4	吐							zvracať	tù				humans/health-medicine/symptoms-and-feelings	
-humans/health-medicine	晕倒	0	2	PHR	晕倒				yn1taʊ3	晕倒							omdlieť	yūndǎo		PHR prebrať sa		humans/health-medicine/symptoms-and-feelings	
 humans/health-medicine	失眠	0	2	AN	失眠				ʂɨ1mjɛn2	失眠							nespavý	shīmián				humans/health-medicine/symptoms-and-feelings	
 humans/health-medicine	失眠	0	2	N	失眠				ʂɨ1mjɛn2	失眠							nespavosť	shīmián		N spánok (stav)		humans/health-medicine/symptoms-and-feelings	
 humans/health-medicine	障碍	0	2	N	障碍				tʂaŋ4aɪ4	障碍							porucha	zhàng'ài	种			humans/health-medicine/symptoms-and-feelings	
@@ -12081,8 +11881,6 @@ humans/health-medicine	病危	0	3	AN	病危				piŋ4weɪ1	病危							smrteľne
 humans/health-medicine	松弛	0	3	AN	松弛				sʊŋ1tʂʰɨ2	松弛							ochabnutý	sōngchí				humans/health-medicine/symptoms-and-feelings	
 humans/health-medicine	微醺	0	3	AN	微醺				weɪ1ɕyn1	微醺							podnapitý	wēixūn				humans/health-medicine/symptoms-and-feelings	
 humans/health-medicine	宫缩	0	3	N	宫缩				kʊŋ1swo1	宫缩							kontrakcia	gōngsuō	次			humans/health-medicine/symptoms-and-feelings	
-humans/health-medicine	昏倒	0	3	PHR	昏倒				xwən1taʊ3	昏倒							omdlieť	hūndǎo		PHR prebrať sa		humans/health-medicine/symptoms-and-feelings	
-humans/health-medicine	醒过来	0	1	PHR	醒过来				ɕiŋ3kwo4laɪ5	醒过来							prebrať sa	xǐngguòlai		PHR omdlieť		humans/health-medicine/medical-care	
 humans/health-medicine	瞎	0	2	AN	瞎				ɕja1	瞎							slepý	xiā		AN vidiaci		humans/health-medicine/medical-care	
 humans/health-medicine	残疾	0	2	AN	残疾				tsʰan2tɕi2	残疾							zdravotne postihnutý	cánjí				humans/health-medicine/medical-care	
 humans/health-medicine	残疾	0	2	N	残疾				tsʰan2tɕi2	残疾							postihnutie	cánjí				humans/health-medicine/medical-care	
@@ -12110,7 +11908,6 @@ humans/health-medicine	给药	0	3	V	给药				keɪ3jaʊ4	给|药							aplikova�
 humans/health-medicine	施用	0	3	V	施用				ʂɨ1jʊŋ4	施用							aplikovať	shīyòng				humans/health-medicine/medical-care	
 humans/health-medicine	重创	0	3	V	重创				tʂʊŋ4tʂʰwaŋ1	重创							zdecimovať	zhòngchuāng				humans/health-medicine/medical-care	
 humans/health-medicine	看得见	0	3	AN	看得见				kʰan4tɤ5tɕjɛn4	看得见							vidiaci	kàndejiàn		AN slepý		humans/health-medicine/medical-care	
-humans/health-medicine	苏醒	0	3	PHR	苏醒				su1ɕiŋ3	苏醒							prebrať sa	sūxǐng		PHR omdlieť		humans/health-medicine/medical-care	
 humans/health-medicine	独眼	0	3	AN	独眼				tu2jɛn3	独眼							jednooký	dúyǎn				humans/health-medicine/medical-care	
 humans/health-medicine	癞皮	0	3	AN	癞皮				laɪ4pʰi2	癞皮							prašivý	làipí				humans/health-medicine/medical-care	
 humans/health-medicine	药片	0	1	N	药片				jaʊ4pʰjɛn4	药片							tabletka	yàopiàn	片			humans/health-medicine/remedies-and-supplies	
@@ -13865,7 +13662,6 @@ humans/religion-custom	神	0	2	N	神				ʂən2	神							boh	shén	位	N bohyňa
 humans/religion-custom	女神	0	2	N	女神				ny3ʂən2	女神							bohyňa	nǚshén	位	N boh		humans/religion-custom/god-and-spirit	
 humans/religion-custom	神的	0	2	AN	神的				ʂən2 tɤ5	神的							božský	shén de				humans/religion-custom/god-and-spirit	
 humans/religion-custom	偶像	0	2	N	偶像				oʊ3ɕjaŋ4	偶像							modla	ǒuxiàng	个			humans/religion-custom/god-and-spirit	
-humans/religion-custom	圣经	0	2	PHR	圣经				ʂɤŋ4tɕiŋ1	圣经							Sväté písmo	shèngjīng				humans/religion-custom/god-and-spirit	
 humans/religion-custom	精神的	0	2	AN	精神的				tɕiŋ1ʂən2 tɤ5	精神的							duševný	jīngshén de		AN fyzický | AN telesný		humans/religion-custom/god-and-spirit	
 humans/religion-custom	心理的	0	2	AN	心理的				ɕin1li3 tɤ5	心理的							duševný	xīnlǐ de		AN fyzický | AN telesný		humans/religion-custom/god-and-spirit	
 humans/religion-custom	惊讶	0	2	V	惊讶				tɕiŋ1ja4	惊讶							čudovať sa	jīngyà				humans/religion-custom/god-and-spirit	
@@ -15863,7 +15659,6 @@ humans/technology	链接	0	2	V	链接				ljɛn4tɕjɛ1	链接							prepojiť od
 humans/technology	在线	0	2	AV	在线				tsaɪ4ɕjɛn4	在线							online	zàixiàn		AV offline		humans/technology/internet-and-online	
 humans/technology	数字	0	2	AN	数字				ʂu4tsɨ4	数字							digitálny	shùzì		AN analógový		humans/technology/internet-and-online	
 humans/technology	数码	0	2	AN	数码				ʂu4ma3	数码							digitálny	shùmǎ		AN analógový		humans/technology/internet-and-online	
-humans/technology	人工智能	0	2	PHR	人工智能				ɻən2kʊŋ1 tʂɨ4nɤŋ2	人工智能							umelá inteligencia	réngōng zhìnéng				humans/technology/internet-and-online	
 humans/technology	人工智能	0	2	N	人工智能				ɻən2kʊŋ1 tʂɨ4nɤŋ2	人工智能							umelá inteligencia	réngōng zhìnéng				humans/technology/internet-and-online	
 humans/technology	信号	0	2	N	信号				ɕin4xaʊ4	信号							signál	xìnhào	个			humans/technology/internet-and-online	
 humans/technology	用户	0	2	N	用户				jʊŋ4xu4	用户							používateľ	yònghù	个			humans/technology/internet-and-online	
@@ -16482,7 +16277,6 @@ humans/transport-travel	单车	0	2	N	单车				tan1tʂʰɤ1	单车							bicykel
 humans/transport-travel	摩托车	0	2	N	摩托车				mwo2tʰwo1tʂʰɤ1	摩托车							motocykel	mótuōchē	辆			humans/transport-travel/vehicles	
 humans/transport-travel	手推车	0	2	N	手推车				ʂoʊ3tʰweɪ1tʂʰɤ1	手推车							kára	shǒutuīchē	辆			humans/transport-travel/vehicles	
 humans/transport-travel	马车	0	2	N	马车				ma3tʂʰɤ1	马车							koč	mǎchē	辆			humans/transport-travel/vehicles	
-humans/transport-travel	在船上	0	2	PHR	在船上				tsaɪ4 tʂʰwan2ʂaŋ5	在船上							na palube	zài chuánshang				humans/transport-travel/vehicles	
 humans/transport-travel	货船	0	2	N	货船				xwo4tʂʰwan2	货船							nákladný čln	huòchuán	艘			humans/transport-travel/vehicles	
 humans/transport-travel	直升机	0	2	N	直升机				tʂɨ2ʂɤŋ1tɕi1	直升机							vrtuľník	zhíshēngjī	架			humans/transport-travel/vehicles	
 humans/transport-travel	直升机	0	2	N	直升机				tʂɨ2ʂɤŋ1tɕi1	直升机							helikoptéra	zhíshēngjī	架			humans/transport-travel/vehicles	
@@ -16910,7 +16704,6 @@ humans/transport-travel	行李	0	1	N	行李				ɕiŋ2li5	行李							batožina	
 humans/transport-travel	行李箱	0	1	N	行李箱				ɕiŋ2li5ɕjaŋ1	行李箱							kufor	xínglixiāng	个			humans/transport-travel/tickets-and-luggage	
 humans/transport-travel	箱子	0	1	N	箱子				ɕjaŋ1tsɨ5	箱子							kufor	xiāngzi	个			humans/transport-travel/tickets-and-luggage	
 humans/transport-travel	国外	0	1	N	国外				kwo2waɪ4	国外							zahraničie	guówài		N rodná krajina | N vlasť | N tuzemsko		humans/transport-travel/tickets-and-luggage	
-humans/transport-travel	在国外	0	1	PHR	在国外				tsaɪ4 kwo2waɪ4	在国外							v zahraničí	zài guówài		AV doma		humans/transport-travel/tickets-and-luggage	
 humans/transport-travel	护照	0	1	N	护照				xu4tʂaʊ4	护照							pas	hùzhào	本			humans/transport-travel/tickets-and-luggage	
 humans/transport-travel	身份证	0	1	N	身份证				ʂən1fən4tʂɤŋ4	身份证							občiansky preukaz	shēnfènzhèng	张			humans/transport-travel/tickets-and-luggage	
 humans/transport-travel	地图	0	1	N	地图				ti4tʰu2	地图							mapa	dìtú	张			humans/transport-travel/tickets-and-luggage	
@@ -17240,7 +17033,6 @@ humans/war-military	盾	0	3	N	盾				twən4	盾							štít	dùn	面			humans/w
 humans/war-military	长矛	0	3	N	长矛				tʂʰaŋ2maʊ2	长矛							oštep	chángmáo	根			humans/war-military/blades-and-armour	
 humans/war-military	矛	0	3	N	矛				maʊ2	矛							oštep	máo	支			humans/war-military/blades-and-armour	
 humans/war-military	标枪	0	3	N	标枪				pjaʊ1tɕʰjaŋ1	标枪							oštep	biāoqiāng	支			humans/war-military/blades-and-armour	
-humans/war-military	弓箭	0	3	PHR	弓箭				kʊŋ1tɕjɛn4	弓箭							luk a šípy	gōngjiàn				humans/war-military/blades-and-armour	
 humans/war-military	坦克	0	3	N	坦克				tʰan3kʰɤ4	坦克							tank	tǎnkè	辆			humans/war-military/blades-and-armour	
 humans/war-military	瞄准器	0	3	N	瞄准器				mjaʊ2tʂwən3tɕʰi4	瞄准器							mieridlo	miáozhǔnqì	个			humans/war-military/blades-and-armour	
 humans/war-military	准星	0	3	N	准星				tʂwən3ɕiŋ1	准星							mieridlo	zhǔnxīng	个			humans/war-military/blades-and-armour	
@@ -17401,13 +17193,11 @@ humans/work-industry	聘用	0	3	V	聘用				pʰin4jʊŋ4	聘用							najať	pì
 humans/work-industry	苦干	0	3	V	苦干				kʰu3kan4	苦干							drieť	kǔgàn				humans/work-industry/work-career	
 humans/work-industry	卖苦力	0	3	V	卖苦力				maɪ4kʰu3li4	卖|苦力							drieť	màikǔlì				humans/work-industry/work-career	
 humans/work-industry	苦活	0	3	N	苦活				kʰu3xwo2	苦活							drina	kǔhuó	件			humans/work-industry/work-career	
-humans/work-industry	退休	0	1	PHR	退休				tʰweɪ4ɕjoʊ1	退休							odísť do dôchodku	tuìxiū				humans/work-industry/hiring-leaving	
 humans/work-industry	退休	0	1	N	退休				tʰweɪ4ɕjoʊ1	退休							odpočinok	tuìxiū		N námaha | N práca		humans/work-industry/hiring-leaving	
 humans/work-industry	假期	0	1	N	假期				tɕja4tɕʰi1	假期							dovolenka	jiàqī	个			humans/work-industry/hiring-leaving	
 humans/work-industry	假	0	1	N	假				tɕja4	假							dovolenka	jià	个			humans/work-industry/hiring-leaving	
 humans/work-industry	招聘	0	2	V	招聘				tʂaʊ1pʰin4	招聘							zamestnať	zhāopìn		V prepustiť (z práce)		humans/work-industry/hiring-leaving	
 humans/work-industry	开除	0	2	V	开除				kʰaɪ1tʂʰu2	开除							prepustiť (z práce)	kāichú		V zamestnať		humans/work-industry/hiring-leaving	
-humans/work-industry	退下来	0	2	PHR	退下来				tʰweɪ4 ɕja4laɪ2	退下来							odísť do dôchodku	tuì xiàlái				humans/work-industry/hiring-leaving	
 humans/work-industry	退休人员	0	2	N	退休人员				tʰweɪ4ɕjoʊ1 ɻən2ɥɛn2	退休人员							dôchodca	tuìxiū rényuán	名	N pracujúci		humans/work-industry/hiring-leaving	
 humans/work-industry	年假	0	2	N	年假				njɛn2tɕja4	年假							dovolenka	niánjià				humans/work-industry/hiring-leaving	
 humans/work-industry	面试	0	2	N	面试				mjɛn4ʂɨ4	面试							pracovný pohovor	miànshì	次			humans/work-industry/hiring-leaving	
@@ -18529,7 +18319,6 @@ life/body-actions	延伸	0	2	V	延伸				jɛn2ʂən1	延伸							rozprestierať
 life/body-actions	保持平衡	0	2	V	保持平衡				paʊ3tʂʰɨ2 pʰiŋ2xɤŋ2	保持平衡							balansovať	bǎochí pínghéng				life/body-actions/posture	
 life/body-actions	平衡	0	2	N	平衡				pʰiŋ2xɤŋ2	平衡							rovnováha	pínghéng				life/body-actions/posture	
 life/body-actions	挺直	0	2	V	挺直				tʰiŋ3tʂɨ2	挺直							vzpriamiť	tǐngzhí				life/body-actions/posture	
-life/body-actions	踮着脚走	0	2	PHR	踮着脚走				tjɛn3tʂɤ5 tɕjaʊ3 tsoʊ3	踮着脚走							chodiť po špičkách	diǎnzhe jiǎo zǒu				life/body-actions/posture	
 life/body-actions	停下	0	2	V	停下				tʰiŋ2ɕja4	停下							zastaviť sa	tíngxià		V pokračovať | V ísť ďalej		life/body-actions/posture	
 life/body-actions	远离	0	2	V	远离				ɥɛn3li2	远离							vzďaľovať sa	yuǎnlí		V blížiť sa		life/body-actions/posture	
 life/body-actions	跪下	0	2	V	跪下				kweɪ4ɕja4	跪下							kľaknúť si	guìxià				life/body-actions/posture	
@@ -18550,7 +18339,6 @@ life/body-actions	鞠躬	0	3	V	鞠躬				tɕy1kʊŋ1	鞠|躬							pokloniť sa	
 life/body-actions	伸懒腰	0	3	V	伸懒腰				ʂən1lan3jaʊ1	伸|懒腰							vystierať sa	shēnlǎnyāo				life/body-actions/posture	
 life/body-actions	跨坐着	0	3	AV	跨坐着				kʰwa4tswo4tʂɤ5	跨坐着							obkročmo	kuàzuòzhe				life/body-actions/posture	
 life/body-actions	趴	0	3	V	趴				pʰa1	趴							ležať na bruchu	pā				life/body-actions/posture	
-life/body-actions	低着头	0	3	PHR	低着头				ti1tʂɤ5tʰoʊ2	低着头							so sklonenou hlavou	dīzhetóu				life/body-actions/posture	
 life/body-actions	蜷缩	0	3	AN	蜷缩				tɕʰɥɛn2swo1	蜷缩							skrčený	quánsuō				life/body-actions/posture	
 life/body-actions	起	0	3	V	起				tɕʰi3	起							vstať	qǐ		V sadnúť si | V padnúť | V pokľaknúť		life/body-actions/posture	
 life/body-actions	站立	0	3	V	站立				tʂan4li4	站立							stáť (v stoji)	zhànlì		V sedieť | V ležať		life/body-actions/posture	
@@ -18916,6 +18704,7 @@ life/body-actions	剪掉	0	2	V	剪掉				tɕjɛn3tjaʊ4	剪掉							odrezať	ji
 life/body-actions	剪下	0	2	V	剪下				tɕjɛn3ɕja4	剪下							vystrihnúť	jiǎnxià				life/body-actions/rub-scratch-dig	
 life/body-actions	剪出	0	2	V	剪出				tɕjɛn3tʂʰu1	剪出							vystrihnúť	jiǎnchū				life/body-actions/rub-scratch-dig	
 life/body-actions	刺	0	2	V	刺				tsʰɨ4	刺							bodať	cì				life/body-actions/rub-scratch-dig	
+life/body-actions	扎	0	2	V	扎				tʂa1	扎							pichnúť	zhā				life/body-actions/rub-scratch-dig	
 life/body-actions	擦亮	0	2	V	擦亮				tsʰa1ljaŋ4	擦亮							leštiť	cāliàng				life/body-actions/rub-scratch-dig	
 life/body-actions	涂	0	2	V	涂				tʰu2	涂							mazať	tú				life/body-actions/rub-scratch-dig	
 life/body-actions	抹	0	2	V	抹				mwo3	抹							mazať	mǒ				life/body-actions/rub-scratch-dig	
@@ -19035,7 +18824,6 @@ life/body-actions	转动	0	2	V	转动				tʂwan3tʊŋ4	转动							otáčať	zh
 life/body-actions	旋转	0	2	V	旋转				ɕɥɛn2tʂwan3	旋转							otáčať	xuánzhuǎn				life/body-actions/gestures-shaking	
 life/body-actions	扭	0	2	V	扭				njoʊ3	扭							skrútiť	niǔ				life/body-actions/gestures-shaking	
 life/body-actions	转	0	2	V	转				tʂwan3	转							pootočiť	zhuǎn				life/body-actions/gestures-shaking	
-life/body-actions	耸肩	0	2	PHR	耸肩				sʊŋ3tɕjɛn1	耸|肩							pokrčiť plecami	sǒngjiān				life/body-actions/gestures-shaking	
 life/body-actions	眨眼	0	2	V	眨眼				tʂa3jɛn3	眨|眼							žmurkať	zhǎyǎn				life/body-actions/gestures-shaking	
 life/body-actions	拍	0	2	V	拍				pʰaɪ1	拍							potľapkať	pāi				life/body-actions/gestures-shaking	
 life/body-actions	敲	0	2	V	敲				tɕʰjaʊ1	敲							ťukať	qiāo				life/body-actions/gestures-shaking	
@@ -19078,7 +18866,6 @@ life/body	鸡皮疙瘩	0	3	N	鸡皮疙瘩				tɕi1pʰi2kɤ1ta5	鸡皮疙瘩					
 life/body	消瘦	0	3	AN	消瘦				ɕjaʊ1ʂoʊ4	消瘦							vychudnutý	xiāoshòu				life/body/whole	
 life/body	骨感	0	3	AN	骨感				ku3kan3	骨感							kostnatý	gǔgǎn				life/body/whole	
 life/body	汗毛	0	3	N	汗毛				xan4maʊ2	汗毛							chlp	hànmáo	根			life/body/whole	
-life/body	浑身	0	3	PHR	浑身				xwən2ʂən1	浑身							po celom tele	húnshēn				life/body/whole	
 life/body	头	0	1	N	头				tʰoʊ2	头							hlava	tóu	个			life/body/face-and-senses	
 life/body	脸	0	1	N	脸				ljɛn3	脸							tvár	liǎn	张			life/body/face-and-senses	
 life/body	眼睛	0	1	N	眼睛				jɛn3tɕiŋ5	眼睛							oko	yǎnjing	只			life/body/face-and-senses	
@@ -19547,7 +19334,6 @@ life/life-processes	打呼噜	0	2	V	打呼噜				ta3xu1lu5	打|呼噜							chr�
 life/life-processes	脸红	0	2	V	脸红				ljɛn3xʊŋ2	脸红							začervenať sa	liǎnhóng				life/life-processes/sleep-and-rest	
 life/life-processes	打瞌睡	0	2	V	打瞌睡				ta3kʰɤ1ʂweɪ4	打|瞌睡							driemať	dǎkēshuì				life/life-processes/sleep-and-rest	
 life/life-processes	清醒	0	2	N	清醒				tɕʰiŋ1ɕiŋ3	清醒							bdenie	qīngxǐng		N spánok (stav)		life/life-processes/sleep-and-rest	
-life/life-processes	冬眠	0	3	PHR	冬眠				tʊŋ1mjɛn2	冬眠							prezimovať	dōngmián				life/life-processes/sleep-and-rest	
 life/life-processes	觉醒	0	3	V	觉醒				tɕɥɛ2ɕiŋ3	觉醒							prebudiť sa	juéxǐng		V zaspať		life/life-processes/sleep-and-rest	
 life/life-processes	唤醒	0	3	V	唤醒				xwan4ɕiŋ3	唤醒							budiť	huànxǐng		V uspať		life/life-processes/sleep-and-rest	
 life/life-processes	疲倦	0	3	N	疲倦				pʰi2tɕɥɛn4	疲倦							únava	píjuàn				life/life-processes/sleep-and-rest	
@@ -19648,7 +19434,6 @@ life/life-processes	喝完	0	1	V	喝完				xɤ1wan2	喝完							vypiť	hēwán	
 life/life-processes	饿	0	1	AN	饿				ɤ4	饿							hladný	è		AN sýty		life/life-processes/nourishment	
 life/life-processes	渴	0	1	AN	渴				kʰɤ3	渴							smädný	kě				life/life-processes/nourishment	
 life/life-processes	口渴	0	1	AN	口渴				kʰoʊ3kʰɤ3	口渴							smädný	kǒukě				life/life-processes/nourishment	
-life/life-processes	慢慢吃	0	1	PHR	慢慢吃				man4man4 tʂʰɨ1	慢慢吃							dobrú chuť	mànmàn chī				life/life-processes/nourishment	
 life/life-processes	喂	0	1	V	喂				weɪ4	喂							kŕmiť	wèi				life/life-processes/nourishment	
 life/life-processes	食物	0	1	N	食物				ʂɨ2u4	食物							potrava	shíwù	种			life/life-processes/nourishment	
 life/life-processes	营养	0	1	N	营养				iŋ2jaŋ3	营养							výživa	yíngyǎng				life/life-processes/nourishment	
@@ -19660,7 +19445,6 @@ life/life-processes	口渴	0	2	N	口渴				kʰoʊ3kʰɤ3	口渴							smäd	kǒu
 life/life-processes	渴死	0	2	V	渴死				kʰɤ3sɨ3	渴死							zomrieť od smädu	kěsǐ				life/life-processes/nourishment	
 life/life-processes	食欲	0	2	N	食欲				ʂɨ2y4	食欲							chuť do jedla	shíyù				life/life-processes/nourishment	
 life/life-processes	胃口	0	2	N	胃口				weɪ4kʰoʊ3	胃口							chuť do jedla	wèikǒu				life/life-processes/nourishment	
-life/life-processes	请慢用	0	2	PHR	请慢用				tɕʰiŋ3 man4jʊŋ4	请慢用							dobrú chuť	qǐng mànyòng				life/life-processes/nourishment	
 life/life-processes	吸	0	2	V	吸				ɕi1	吸							sať	xī				life/life-processes/nourishment	
 life/life-processes	喂奶	0	2	V	喂奶				weɪ4naɪ3	喂|奶							dojčiť	wèinǎi				life/life-processes/nourishment	
 life/life-processes	喂养	0	2	V	喂养				weɪ4jaŋ3	喂养							živiť	wèiyǎng				life/life-processes/nourishment	
@@ -20540,7 +20324,6 @@ natural-world/sky-celestial	流星	0	2	N	流星				ljoʊ2ɕiŋ1	流星							met
 natural-world/sky-celestial	星系	0	2	N	星系				ɕiŋ1ɕi4	星系							galaxia	xīngxì	个			natural-world/sky-celestial/celestial-bodies	
 natural-world/sky-celestial	轨道	0	2	N	轨道				kweɪ3taʊ4	轨道							obežná dráha	guǐdào	条			natural-world/sky-celestial/celestial-bodies	
 natural-world/sky-celestial	银河	0	2	N	银河				in2xɤ2	银河							Mliečna cesta	Yínhé				natural-world/sky-celestial/celestial-bodies	
-natural-world/sky-celestial	黑洞	0	2	PHR	黑洞				xeɪ1tʊŋ4	黑洞							čierna diera	hēidòng				natural-world/sky-celestial/celestial-bodies	
 natural-world/sky-celestial	宇宙	0	2	N	宇宙				y3tʂoʊ4	宇宙							vesmír	yǔzhòu	个			natural-world/sky-celestial/celestial-bodies	
 natural-world/sky-celestial	太空	0	2	N	太空				tʰaɪ4kʰʊŋ1	太空							vesmír	tàikōng				natural-world/sky-celestial/celestial-bodies	
 natural-world/sky-celestial	月球	0	2	N	月球				ɥɛ4tɕʰjoʊ2	月球							mesiac (na oblohe)	yuèqiú	个			natural-world/sky-celestial/celestial-bodies	
@@ -20550,7 +20333,6 @@ natural-world/sky-celestial	繁星密布	0	3	AN	繁星密布				fan2ɕiŋ1mi4pu4
 natural-world/sky-celestial	矮行星	0	3	N	矮行星				aɪ3ɕiŋ2ɕiŋ1	矮行星							trpasličia planéta	ǎixíngxīng	颗			natural-world/sky-celestial/celestial-bodies	
 natural-world/sky-celestial	陨石	0	3	N	陨石				yn3ʂɨ2	陨石							meteorit	yǔnshí	块			natural-world/sky-celestial/celestial-bodies	
 natural-world/sky-celestial	小行星	0	3	N	小行星				ɕjaʊ3ɕiŋ2ɕiŋ1	小行星							asteroid	xiǎoxíngxīng	颗			natural-world/sky-celestial/celestial-bodies	
-natural-world/sky-celestial	星云	0	3	PHR	星云				ɕiŋ1yn2	星云							hmlovina	xīngyún				natural-world/sky-celestial/celestial-bodies	
 natural-world/sky-celestial	月落	0	3	N	月落				ɥɛ4lwo4	月落							západ mesiaca	yuèluò		N východ mesiaca		natural-world/sky-celestial/celestial-bodies	
 natural-world/sky-celestial	日食	0	3	N	日食				ɻɨ4ʂɨ2	日食							zatmenie	rìshí	次			natural-world/sky-celestial/celestial-bodies	
 natural-world/sky-celestial	月食	0	3	N	月食				ɥɛ4ʂɨ2	月食							zatmenie	yuèshí	次			natural-world/sky-celestial/celestial-bodies	
@@ -20905,3 +20687,318 @@ natural-world/weather-climate	亚热带的	0	3	AN	亚热带的				ja4ɻɤ4taɪ4t
 natural-world/weather-climate	极地的	0	3	AN	极地的				tɕi2ti4tɤ5	极地的							polárny	jídìde		AN tropický		natural-world/weather-climate/seasons-climate	
 natural-world/weather-climate	气象的	0	3	AN	气象的				tɕʰi4ɕjaŋ4tɤ5	气象的							meteorologický	qìxiàngde				natural-world/weather-climate/seasons-climate	
 natural-world/weather-climate	季	0	3	N	季				tɕi4	季							ročné obdobie	jì	个			natural-world/weather-climate/seasons-climate	
+abstract/quality-property	简单明了	0	2	PHR	简单明了				tɕjɛn3tan1 miŋ2ljaʊ3	简单明了							stručne a jasne	jiǎndān míngliǎo				abstract/quality-property/size	
+abstract/quality-property	简明扼要	0	2	PHR	简明扼要				tɕjɛn3miŋ2 ɤ4jaʊ4	简明扼要							stručne a jasne	jiǎnmíng èyào				abstract/quality-property/size	
+abstract/quality-property	小小的	0	2	PHR	小小的				ɕjaʊ3ɕjaʊ3 tɤ5	小小的							drobnučký	xiǎoxiǎo de				abstract/quality-property/size	
+abstract/quality-property	勉勉强强	0	2	PHR	勉勉强强				mjɛn3mjɛn3 tɕʰjaŋ3tɕʰjaŋ3	勉勉强强							ako-tak	miǎnmiǎn qiǎngqiǎng				abstract/quality-property/bad-and-unpleasant	
+abstract/quality-property	马马虎虎	0	1	PHR	马马虎虎				ma3ma3 xu1xu1	马马虎虎							ako-tak	mǎmǎ hūhū				abstract/quality-property/bad-and-unpleasant	
+abstract/quality-property	重中之重	0	2	PHR	重中之重				tʂʊŋ4 tʂʊŋ1 tʂɨ1 tʂʊŋ4	重中之重							alfa a omega	zhòng zhōng zhī zhòng				abstract/quality-property/importance-and-rank	
+abstract/quality-property	毫不费力	0	2	PHR	毫不费力				xaʊ2pu4 feɪ4li4	毫不费力							bez problémov	háobù fèilì				abstract/quality-property/difficulty-and-risk	
+abstract/quality-property	轻而易举	0	2	PHR	轻而易举				tɕʰiŋ1ɐɹ2 i4tɕy3	轻而易举							bez problémov	qīng'ér yìjǔ				abstract/quality-property/difficulty-and-risk	
+abstract/quality-property	直到另行通知	0	3	PHR	直到另行通知				tʂɨ2taʊ4 liŋ4ɕiŋ2 tʰʊŋ1tʂɨ1	直到另行通知							až do odvolania	zhídào lìngxíng tōngzhī				abstract/quality-property/time-and-change	
+abstract/quality-property	一般而言	0	2	PHR	一般而言				i1pan1 ɐɹ2 jɛn2	一般而言							vo všeobecnosti	yībān ér yán				abstract/quality-property/field-and-domain	
+abstract/quality-property	一般来说	0	1	PHR	一般来说				i1pan1 laɪ2ʂwo1	一般来说							vo všeobecnosti	yībān láishuō				abstract/quality-property/field-and-domain	
+abstract/quality-property	司空见惯	0	3	PHR	司空见惯				sɨ1kʰʊŋ1 tɕjɛn4kwan4	司空见惯							bežné	sīkōng jiànguàn				abstract/quality-property/speed-and-duration	
+abstract/quality-property	习以为常	0	2	PHR	习以为常				ɕi2i3 weɪ2tʂʰaŋ2	习以为常							bežné	xíyǐ wéicháng				abstract/quality-property/speed-and-duration	
+abstract/quality-property	不声不响	0	2	PHR	不声不响				pu4 ʂɤŋ1 pu4 ɕjaŋ3	不声不响							potichu	bù shēng bù xiǎng				abstract/quality-property/looks-and-style	
+abstract/quality-property	悄无声息	0	2	PHR	悄无声息				tɕʰjaʊ3u2 ʂɤŋ1ɕi1	悄无声息							potichu	qiǎowú shēngxī				abstract/quality-property/looks-and-style	
+abstract/quality-property	明明白白	0	2	PHR	明明白白				miŋ2miŋ2 paɪ2paɪ2	明明白白							jasne a zreteľne	míngmíng báibái				abstract/quality-property/truth-and-possibility	
+abstract/quality-property	清清楚楚	0	1	PHR	清清楚楚				tɕʰiŋ1tɕʰiŋ1 tʂʰu3tʂʰu3	清清楚楚							jasne a zreteľne	qīngqīng chǔchǔ				abstract/quality-property/truth-and-possibility	
+abstract/quality-property	没问题	0	1	PHR	没问题				meɪ2 wən4tʰi2	没问题							v poriadku	méi wèntí				abstract/quality-property/value-and-skill	
+abstract/quality-property	好的	0	1	PHR	好的				xaʊ3 tɤ5	好的							v poriadku	hǎo de				abstract/quality-property/value-and-skill	
+abstract/quality-property	行	0	1	PHR	行				ɕiŋ2	行							v poriadku	xíng				abstract/quality-property/value-and-skill	
+abstract/quality-property	彻头彻尾	0	3	PHR	彻头彻尾				tʂʰɤ4tʰoʊ2 tʂʰɤ4weɪ3	彻头彻尾							úplne	chètóu chèwěi				abstract/quality-property/amount-and-scope	
+abstract/quality-property	完完全全	0	1	PHR	完完全全				wan2wan2 tɕʰɥɛn2tɕʰɥɛn2	完完全全							úplne	wánwán quánquán				abstract/quality-property/amount-and-scope	
+abstract/quality-property	地地道道	0	2	PHR	地地道道				ti4ti4 taʊ4taʊ4	地地道道							skrz-naskrz	dìdì dàodào				abstract/quality-property/amount-and-scope	
+abstract/quality-property	彻头彻尾	0	2	PHR	彻头彻尾				tʂʰɤ4tʰoʊ2 tʂʰɤ4weɪ3	彻头彻尾							skrz-naskrz	chètóu chèwěi				abstract/quality-property/amount-and-scope	
+abstract/quality-property	大体上	0	2	PHR	大体上				ta4tʰi3 ʂaŋ5	大体上							celkovo	dàtǐ shang				abstract/quality-property/amount-and-scope	
+abstract/quality-property	总的来说	0	1	PHR	总的来说				tsʊŋ3tɤ5 laɪ2ʂwo1	总的来说							celkovo	zǒngde láishuō				abstract/quality-property/amount-and-scope	
+abstract/quality-property	一团糟	0	2	PHR	一团糟				i1 tʰwan2 tsaʊ1	一团糟							hore nohami	yī tuán zāo				abstract/quality-property/domains-and-fields	
+abstract/quality-property	乱七八糟	0	1	PHR	乱七八糟				lwan4tɕʰi1 pa1tsaʊ1	乱七八糟							hore nohami	luànqī bāzāo				abstract/quality-property/domains-and-fields	
+abstract/quantity-number	大多数	0	1	PHR	大多数				ta4two1ʂu4	大多数							väčšina	dàduōshù		N menšina		abstract/quantity-number/quantifiers	
+abstract/quantity-number	大部分	0	1	PHR	大部分				ta4pu4fən5	大部分							väčšina	dàbùfen		N menšina		abstract/quantity-number/quantifiers	
+abstract/quantity-number	或多或少	0	2	PHR	或多或少				xwo4two1 xwo4ʂaʊ3	或多或少							viac-menej	huòduō huòshǎo				abstract/quantity-number/quantifiers	
+abstract/quantity-number	多多少少	0	1	PHR	多多少少				two1two1 ʂaʊ3ʂaʊ3	多多少少							viac-menej	duōduō shǎoshǎo				abstract/quantity-number/quantifiers	
+abstract/quantity-number	最少	0	1	PHR	最少				tsweɪ4ʂaʊ3	最少							najmenej	zuìshǎo		AV najviac		abstract/quantity-number/quantifiers	
+abstract/quantity-number	几个	0	1	PHR	几个				tɕi3 kɤ4	几个							niekoľko	jǐ gè				abstract/quantity-number/sums-and-parts	
+abstract/quantity-number	两三个	0	1	PHR	两三个				ljaŋ3 san1 kɤ4	两三个							niekoľko	liǎng sān gè				abstract/quantity-number/sums-and-parts	
+abstract/quantity-number	平均来说	0	2	PHR	平均来说				pʰiŋ2tɕyn1 laɪ2 ʂwo1	平均来说							v priemere	píngjūn lái shuō				abstract/quantity-number/sums-and-parts	
+abstract/quantity-number	平均下来	0	2	PHR	平均下来				pʰiŋ2tɕyn1 ɕja4laɪ2	平均下来							v priemere	píngjūn xiàlái				abstract/quantity-number/sums-and-parts	
+abstract/quantity-number	一点一滴	0	2	PHR	一点一滴				i1tjɛn3 i1ti1	一点一滴							kúsok po kúsku	yīdiǎn yīdī				abstract/quantity-number/counting-measuring	
+abstract/quantity-number	一点一点	0	1	PHR	一点一点				i1tjɛn3 i1tjɛn3	一点一点							kúsok po kúsku	yīdiǎn yīdiǎn				abstract/quantity-number/counting-measuring	
+abstract/relation-change	尤其是	0	2	PHR	尤其是				joʊ2tɕʰi2ʂɨ4	尤其是							predovšetkým	yóuqíshì				abstract/relation-change/existence-being	
+abstract/relation-change	在某些情况下	0	2	PHR	在某些情况下				tsaɪ4 moʊ3ɕjɛ1 tɕʰiŋ2kʰwaŋ4 ɕja4	在某些情况下							za určitých okolností	zài mǒuxiē qíngkuàng xià				abstract/relation-change/existence-being	
+abstract/relation-change	反正	0	2	PHR	反正				fan3tʂɤŋ4	反正							v každom prípade	fǎnzhèng		PHR v žiadnom prípade		abstract/relation-change/existence-being	
+abstract/relation-change	绝不	0	2	PHR	绝不				tɕɥɛ2pu4	绝不							v žiadnom prípade	juébù		PHR v každom prípade		abstract/relation-change/existence-being	
+abstract/relation-change	绝对不	0	2	PHR	绝对不				tɕɥɛ2tweɪ4 pu4	绝对不							v žiadnom prípade	juéduì bù		PHR v každom prípade		abstract/relation-change/existence-being	
+abstract/relation-change	得以实现	0	3	PHR	得以实现				tɤ2i3 ʂɨ2ɕjɛn4	得以实现							uskutočniť sa	déyǐ shíxiàn				abstract/relation-change/existence-being	
+abstract/relation-change	撤销	0	2	PHR	撤销				tʂʰɤ4ɕjaʊ1	撤销							zrušiť	chèxiāo				abstract/relation-change/change-transform	
+abstract/relation-change	不像	0	1	PHR	不像				pu4 ɕjaŋ4	不像							na rozdiel od	bù xiàng				abstract/relation-change/sameness-difference	
+abstract/relation-change	等等	0	2	PHR	等等				tɤŋ3tɤŋ3	等等							okrem iného	děngděng				abstract/relation-change/sameness-difference	
+abstract/relation-change	正相反	0	2	PHR	正相反				tʂɤŋ4 ɕjaŋ1fan3	正相反							naopak	zhèng xiāngfǎn				abstract/relation-change/sameness-difference	
+abstract/relation-change	恰恰相反	0	2	PHR	恰恰相反				tɕʰja4tɕʰja4 ɕjaŋ1fan3	恰恰相反							naopak	qiàqià xiāngfǎn				abstract/relation-change/sameness-difference	
+abstract/relation-change	相比	0	2	PHR	相比				ɕjaŋ1pi3	相比							v porovnaní s	xiāngbǐ				abstract/relation-change/sameness-difference	
+abstract/relation-change	比起	0	2	PHR	比起				pi3tɕʰi3	比起							v porovnaní s	bǐqǐ				abstract/relation-change/sameness-difference	
+abstract/relation-change	不同于	0	2	PHR	不同于				pu4tʰʊŋ2y2	不同于							na rozdiel od	bùtóngyú				abstract/relation-change/sameness-difference	
+abstract/relation-change	其中包括	0	3	PHR	其中包括				tɕʰi2tʂʊŋ1 paʊ1kʰwo4	其中包括							okrem iného	qízhōng bāokuò				abstract/relation-change/sameness-difference	
+abstract/relation-change	这样	0	1	PHR	这样				tʂɤ4jaŋ4	这样							takto	zhèyàng				abstract/relation-change/kinds-and-order	
+abstract/relation-change	比如	0	1	PHR	比如				pi3ɻu2	比如							napríklad	bǐrú				abstract/relation-change/kinds-and-order	
+abstract/relation-change	例如	0	1	PHR	例如				li4ɻu2	例如							napríklad	lìrú				abstract/relation-change/kinds-and-order	
+abstract/relation-change	方式	0	2	PHR	方式				faŋ1ʂɨ4	方式							spôsob	fāngshì				abstract/relation-change/kinds-and-order	
+abstract/relation-change	这样一来	0	2	PHR	这样一来				tʂɤ4jaŋ4 i1laɪ2	这样一来							takto	zhèyàng yīlái				abstract/relation-change/kinds-and-order	
+abstract/relation-change	如下	0	2	PHR	如下				ɻu2ɕja4	如下							takto	rúxià				abstract/relation-change/kinds-and-order	
+abstract/relation-change	方式方法	0	3	PHR	方式方法				faŋ1ʂɨ4 faŋ1fa3	方式方法							spôsob	fāngshì fāngfǎ				abstract/relation-change/kinds-and-order	
+abstract/relation-change	关于	0	1	PHR	关于				kwan1y2	关于							vzhľadom na	guānyú				abstract/relation-change/joining-and-splitting	
+abstract/relation-change	对于	0	1	PHR	对于				tweɪ4y2	对于							vzhľadom na	duìyú				abstract/relation-change/joining-and-splitting	
+abstract/relation-change	可用	0	2	PHR	可用				kʰɤ3jʊŋ4	可用							k dispozícii	kěyòng				abstract/relation-change/claims-and-chances	
+abstract/relation-change	可供使用	0	3	PHR	可供使用				kʰɤ3 kʊŋ1 ʂɨ3jʊŋ4	可供使用							k dispozícii	kě gōng shǐyòng				abstract/relation-change/claims-and-chances	
+abstract/relation-change	有	0	1	PHR	有				joʊ3	有							je	yǒu				abstract/relation-change/transfer-basic-verbs	
+abstract/relation-change	一般来说	0	2	PHR	一般来说				i1pan1 laɪ2ʂwo1	一般来说							spravidla	yībān láishuō				abstract/relation-change/control-and-rules	
+abstract/relation-change	通常	0	2	PHR	通常				tʰʊŋ1tʂʰaŋ2	通常							spravidla	tōngcháng				abstract/relation-change/control-and-rules	
+abstract/space-position	能够	0	1	PHR	能够				nɤŋ2koʊ4	能够							byť schopný	nénggòu				abstract/space-position/place-and-area	
+abstract/space-position	在现场	0	2	PHR	在现场				tsaɪ4 ɕjɛn4tʂʰaŋ3	在现场							na mieste	zài xiànchǎng				abstract/space-position/place-and-area	
+abstract/space-position	有能力	0	2	PHR	有能力				joʊ3 nɤŋ2li4	有能力							byť schopný	yǒu nénglì				abstract/space-position/place-and-area	
+abstract/space-position	当场	0	2	PHR	当场				taŋ1tʂʰaŋ3	当场							na mieste	dāngchǎng				abstract/space-position/place-and-area	
+abstract/space-position	就在旁边	0	1	PHR	就在旁边				tɕjoʊ4 tsaɪ4 pʰaŋ2pjɛn1	就在旁边							hneď vedľa	jiù zài pángbiān				abstract/space-position/relative-position	
+abstract/space-position	在附近	0	1	PHR	在附近				tsaɪ4 fu4tɕin4	在附近							v blízkosti	zài fùjìn				abstract/space-position/direction-distance	
+abstract/space-position	经过	0	1	PHR	经过				tɕiŋ1kwo4	经过							okolo	jīngguò				abstract/space-position/direction-distance	
+abstract/space-position	在外面	0	1	PHR	在外面				tsaɪ4 waɪ4mjɛn4	在外面							vonku	zài wàimiàn		AV vnútri		abstract/space-position/direction-distance	
+abstract/space-position	身边	0	1	PHR	身边				ʂən1pjɛn1	身边							v blízkosti	shēnbiān				abstract/space-position/direction-distance	
+abstract/space-position	朝着	0	2	PHR	朝着				tʂʰaʊ2tʂɤ5	朝着							smerom k	cháozhe				abstract/space-position/direction-distance	
+abstract/space-position	向着	0	2	PHR	向着				ɕjaŋ4tʂɤ5	向着							smerom k	xiàngzhe				abstract/space-position/direction-distance	
+abstract/space-position	路过	0	2	PHR	路过				lu4kwo4	路过							okolo	lùguò				abstract/space-position/direction-distance	
+abstract/space-position	提前	0	2	PHR	提前				tʰi2tɕʰjɛn2	提前							vopred	tíqián				abstract/space-position/direction-distance	
+abstract/space-position	事先	0	2	PHR	事先				ʂɨ4ɕjɛn1	事先							vopred	shìxiān				abstract/space-position/direction-distance	
+abstract/space-position	在户外	0	2	PHR	在户外				tsaɪ4 xu4waɪ4	在户外							vonku	zài hùwài		AV vnútri		abstract/space-position/direction-distance	
+abstract/space-position	朝	0	2	PHR	朝				tʂʰaʊ2	朝							smerom k	cháo				abstract/space-position/direction-distance	
+abstract/space-position	四面八方	0	2	PHR	四面八方				sɨ4mjɛn4 pa1faŋ1	四面八方							široko-ďaleko	sìmiàn bāfāng				abstract/space-position/direction-distance	
+abstract/space-position	顺时针	0	3	PHR	顺时针				ʂwən4ʂɨ2tʂən1	顺时针							v smere hodinových ručičiek	shùnshízhēn		PHR proti smeru hodinových ručičiek		abstract/space-position/direction-distance	
+abstract/space-position	逆时针	0	3	PHR	逆时针				ni4ʂɨ2tʂən1	逆时针							proti smeru hodinových ručičiek	nìshízhēn		PHR v smere hodinových ručičiek		abstract/space-position/direction-distance	
+abstract/space-position	急急忙忙	0	1	PHR	急急忙忙				tɕi2tɕi2 maŋ2maŋ2	急急忙忙							v zhone	jíjí mángmáng				abstract/space-position/going-and-arriving	
+abstract/space-position	匆匆忙忙	0	1	PHR	匆匆忙忙				tsʰʊŋ1tsʰʊŋ1 maŋ2maŋ2	匆匆忙忙							v zhone	cōngcōng mángmáng				abstract/space-position/going-and-arriving	
+abstract/space-position	放下	0	1	PHR	放下				faŋ4ɕja4	放下							pustiť	fàngxià		V držať		abstract/space-position/falling-and-swaying	
+abstract/space-position	松手	0	2	PHR	松手				sʊŋ1ʂoʊ3	松手							pustiť	sōngshǒu		V držať		abstract/space-position/falling-and-swaying	
+abstract/space-position	任何地方	0	1	PHR	任何地方				ɻən4xɤ2 ti4faŋ5	任何地方							kdekoľvek	rènhé dìfang				abstract/space-position/more	
+abstract/space-position	无论哪里	0	2	PHR	无论哪里				u2lwən4 na3li3	无论哪里							kdekoľvek	wúlùn nǎlǐ				abstract/space-position/more	
+abstract/time	现在	0	1	PHR	现在				ɕjɛn4tsaɪ4	现在							práve teraz	xiànzài				abstract/time/units	
+abstract/time	有一天	0	1	PHR	有一天				joʊ3 i1tʰjɛn1	有一天							jedného dňa	yǒu yītiān				abstract/time/units	
+abstract/time	这时候	0	1	PHR	这时候				tʂɤ4ʂɨ2xoʊ5	这时候							práve teraz	zhèshíhou				abstract/time/units	
+abstract/time	总有一天	0	2	PHR	总有一天				tsʊŋ3joʊ3 i1tʰjɛn1	总有一天							jedného dňa	zǒngyǒu yītiān				abstract/time/units	
+abstract/time	过夜	0	2	PHR	过夜				kwo4jɛ4	过夜							cez noc	guòyè				abstract/time/units	
+abstract/time	一夜之间	0	2	PHR	一夜之间				i1jɛ4 tʂɨ1tɕjɛn1	一夜之间							cez noc	yīyè zhījiān				abstract/time/units	
+abstract/time	一年又一年	0	1	PHR	一年又一年				i1 njɛn2 joʊ4 i1 njɛn2	一年又一年							rok čo rok	yī nián yòu yī nián				abstract/time/units	
+abstract/time	年复一年	0	2	PHR	年复一年				njɛn2 fu4 i1 njɛn2	年复一年							rok čo rok	nián fù yī nián				abstract/time/units	
+abstract/time	夜以继日	0	3	PHR	夜以继日				jɛ4i3 tɕi4ɻɨ4	夜以继日							vo dne v noci	yèyǐ jìrì				abstract/time/units	
+abstract/time	日日夜夜	0	2	PHR	日日夜夜				ɻɨ4ɻɨ4 jɛ4jɛ4	日日夜夜							vo dne v noci	rìrì yèyè				abstract/time/units	
+abstract/time	一天又一天	0	1	PHR	一天又一天				i1 tʰjɛn1 joʊ4 i1 tʰjɛn1	一天又一天							deň čo deň	yī tiān yòu yī tiān				abstract/time/units	
+abstract/time	日复一日	0	2	PHR	日复一日				ɻɨ4 fu4 i1 ɻɨ4	日复一日							deň čo deň	rì fù yī rì				abstract/time/units	
+abstract/time	全天候	0	2	PHR	全天候				tɕʰɥɛn2tʰjɛn1xoʊ4	全天候							nepretržite	quántiānhòu				abstract/time/units	
+abstract/time	此刻	0	3	PHR	此刻				tsʰɨ3kʰɤ4	此刻							práve teraz	cǐkè				abstract/time/units	
+abstract/time	今天晚上	0	1	PHR	今天晚上				tɕin1tʰjɛn1 wan3ʂaŋ5	今天晚上							dnes večer	jīntiān wǎnshang		PHR dnes ráno		abstract/time/day-parts	
+abstract/time	今晚	0	1	PHR	今晚				tɕin1wan3	今晚							dnes večer	jīnwǎn		PHR dnes ráno		abstract/time/day-parts	
+abstract/time	不久以后	0	1	PHR	不久以后				pu4tɕjoʊ3 i3xoʊ4	不久以后							krátko nato	bùjiǔ yǐhòu				abstract/time/day-parts	
+abstract/time	今天早上	0	1	PHR	今天早上				tɕin1tʰjɛn1 tsaʊ3ʂaŋ5	今天早上							dnes ráno	jīntiān zǎoshang		PHR dnes večer		abstract/time/day-parts	
+abstract/time	今天夜里	0	1	PHR	今天夜里				tɕin1tʰjɛn1 jɛ4li3	今天夜里							dnes v noci	jīntiān yèlǐ				abstract/time/day-parts	
+abstract/time	今晚	0	1	PHR	今晚				tɕin1wan3	今晚							dnes v noci	jīnwǎn				abstract/time/day-parts	
+abstract/time	昨天晚上	0	1	PHR	昨天晚上				tswo2tʰjɛn1 wan3ʂaŋ5	昨天晚上							včera večer	zuótiān wǎnshang				abstract/time/day-parts	
+abstract/time	昨晚	0	1	PHR	昨晚				tswo2wan3	昨晚							včera večer	zuówǎn				abstract/time/day-parts	
+abstract/time	再一次	0	1	PHR	再一次				tsaɪ4 i1 tsʰɨ4	再一次							ešte raz	zài yī cì				abstract/time/timing-adverbs	
+abstract/time	仍然	0	1	PHR	仍然				ɻɤŋ2ɻan2	仍然							stále	réngrán		PHR už nie		abstract/time/timing-adverbs	
+abstract/time	还是	0	1	PHR	还是				xaɪ2ʂɨ5	还是							stále	háishi		PHR už nie		abstract/time/timing-adverbs	
+abstract/time	一次又一次	0	1	PHR	一次又一次				i1 tsʰɨ4 joʊ4 i1 tsʰɨ4	一次又一次							stále znova	yī cì yòu yī cì				abstract/time/timing-adverbs	
+abstract/time	永远	0	1	PHR	永远				jʊŋ3ɥɛn3	永远							navždy	yǒngyuǎn				abstract/time/timing-adverbs	
+abstract/time	无论什么时候	0	1	PHR	无论什么时候				u2lwən4 ʂən2mɤ5 ʂɨ2xoʊ5	无论什么时候							kedykoľvek	wúlùn shénme shíhou				abstract/time/timing-adverbs	
+abstract/time	不久前	0	1	PHR	不久前				pu4tɕjoʊ3 tɕʰjɛn2	不久前							nedávno	bùjiǔ qián				abstract/time/timing-adverbs	
+abstract/time	不久	0	1	PHR	不久				pu4tɕjoʊ3	不久							čoskoro	bùjiǔ				abstract/time/timing-adverbs	
+abstract/time	很快	0	1	PHR	很快				xən3 kʰwaɪ4	很快							čoskoro	hěn kuài				abstract/time/timing-adverbs	
+abstract/time	最近	0	1	PHR	最近				tsweɪ4tɕin4	最近							v poslednom čase	zuìjìn				abstract/time/timing-adverbs	
+abstract/time	依然	0	2	PHR	依然				i1ɻan2	依然							stále	yīrán		PHR už nie		abstract/time/timing-adverbs	
+abstract/time	随时	0	2	PHR	随时				sweɪ2ʂɨ2	随时							kedykoľvek	suíshí				abstract/time/timing-adverbs	
+abstract/time	从现在开始	0	1	PHR	从现在开始				tsʰʊŋ2 ɕjɛn4tsaɪ4 kʰaɪ1ʂɨ3	从现在开始							odteraz	cóng xiànzài kāishǐ				abstract/time/timing-adverbs	
+abstract/time	从现在起	0	1	PHR	从现在起				tsʰʊŋ2 ɕjɛn4tsaɪ4 tɕʰi3	从现在起							odteraz	cóng xiànzài qǐ				abstract/time/timing-adverbs	
+abstract/time	渐渐	0	2	PHR	渐渐				tɕjɛn4tɕjɛn4	渐渐							postupne	jiànjiàn				abstract/time/timing-adverbs	
+abstract/time	一点一点地	0	2	PHR	一点一点地				i1tjɛn3 i1tjɛn3 tɤ5	一点一点地							postupne	yīdiǎn yīdiǎn de				abstract/time/timing-adverbs	
+abstract/time	随着时间的推移	0	2	PHR	随着时间的推移				sweɪ2tʂɤ5 ʂɨ2tɕjɛn1 tɤ5 tʰweɪ1i2	随着时间的推移							časom	suízhe shíjiān de tuīyí				abstract/time/timing-adverbs	
+abstract/time	久而久之	0	2	PHR	久而久之				tɕjoʊ3 ɐɹ2 tɕjoʊ3 tʂɨ1	久而久之							časom	jiǔ ér jiǔ zhī				abstract/time/timing-adverbs	
+abstract/time	随着时间的推移	0	2	PHR	随着时间的推移				sweɪ2tʂɤ5 ʂɨ2tɕjɛn1 tɤ5 tʰweɪ1i2	随着时间的推移							v priebehu času	suízhe shíjiān de tuīyí				abstract/time/timing-adverbs	
+abstract/time	前不久	0	2	PHR	前不久				tɕʰjɛn2pu4tɕjoʊ3	前不久							nedávno	qiánbùjiǔ				abstract/time/timing-adverbs	
+abstract/time	近来	0	2	PHR	近来				tɕin4laɪ2	近来							v poslednom čase	jìnlái				abstract/time/timing-adverbs	
+abstract/time	总而言之	0	2	PHR	总而言之				tsʊŋ3 ɐɹ2 jɛn2 tʂɨ1	总而言之							na záver	zǒng ér yán zhī				abstract/time/timing-adverbs	
+abstract/time	到最后	0	1	PHR	到最后				taʊ4 tsweɪ4xoʊ4	到最后							na záver	dào zuìhòu				abstract/time/timing-adverbs	
+abstract/time	归根结底	0	2	PHR	归根结底				kweɪ1kən1 tɕjɛ2ti3	归根结底							koniec koncov	guīgēn jiédǐ				abstract/time/timing-adverbs	
+abstract/time	说到底	0	1	PHR	说到底				ʂwo1 taʊ4ti3	说到底							koniec koncov	shuō dàodǐ				abstract/time/timing-adverbs	
+abstract/time	一再	0	2	PHR	一再				i2tsaɪ4	一再							stále znova	yízài				abstract/time/timing-adverbs	
+abstract/time	再三	0	2	PHR	再三				tsaɪ4san1	再三							stále znova	zàisān				abstract/time/timing-adverbs	
+abstract/time	冷不防	0	2	PHR	冷不防				lɤŋ3pu4faŋ2	冷不防							zrazu	lěngbùfáng				abstract/time/timing-adverbs	
+abstract/time	从一开始	0	1	PHR	从一开始				tsʰʊŋ2 i1 kʰaɪ1ʂɨ3	从一开始							od začiatku	cóng yī kāishǐ				abstract/time/timing-adverbs	
+abstract/time	无论如何也不	0	2	PHR	无论如何也不				u2lwən4 ɻu2xɤ2 jɛ3 pu4	无论如何也不							nikdy a za nič na svete	wúlùn rúhé yě bù				abstract/time/timing-adverbs	
+abstract/time	说什么也不	0	1	PHR	说什么也不				ʂwo1 ʂən2mɤ5 jɛ3 pu4	说什么也不							nikdy a za nič na svete	shuō shénme yě bù				abstract/time/timing-adverbs	
+abstract/time	时不时	0	1	PHR	时不时				ʂɨ2pu4ʂɨ2	时不时							občas	shíbùshí				abstract/time/timing-adverbs	
+abstract/time	隔三差五	0	2	PHR	隔三差五				kɤ2 san1 tʂʰa4 u3	隔三差五							z času na čas	gé sān chà wǔ				abstract/time/timing-adverbs	
+abstract/time	时不时	0	1	PHR	时不时				ʂɨ2pu4ʂɨ2	时不时							z času na čas	shíbùshí				abstract/time/timing-adverbs	
+abstract/time	零零星星	0	3	PHR	零零星星				liŋ2liŋ2 ɕiŋ1ɕiŋ1	零零星星							tu a tam	línglíng xīngxīng				abstract/time/timing-adverbs	
+abstract/time	一辈子	0	2	PHR	一辈子				i1peɪ4tsɨ5	一辈子							za celý život	yībèizi				abstract/time/time-spans-periods	
+cognitive/emotion	祝你好运	0	1	PHR	祝你好运				tʂu4 ni3 xaʊ3yn4	祝你好运							veľa šťastia	zhù nǐ hǎoyùn				cognitive/emotion/joy-and-delight	
+cognitive/emotion	在最好的情况下	0	1	PHR	在最好的情况下				tsaɪ4 tsweɪ4 xaʊ3 tɤ5 tɕʰiŋ2kʰwaŋ4 ɕja4	在最好的情况下							v najlepšom prípade	zài zuì hǎo de qíngkuàng xià		PHR v najhoršom prípade		cognitive/emotion/joy-and-delight	
+cognitive/emotion	幸运的是	0	2	PHR	幸运的是				ɕiŋ4yn4 tɤ5 ʂɨ4	幸运的是							našťastie	xìngyùn de shì				cognitive/emotion/joy-and-delight	
+cognitive/emotion	满腔热情	0	3	PHR	满腔热情				man3tɕʰjaŋ1 ɻɤ4tɕʰiŋ2	满腔热情							byť celý nadšený	mǎnqiāng rèqíng				cognitive/emotion/joy-and-delight	
+cognitive/emotion	兴致勃勃	0	2	PHR	兴致勃勃				ɕiŋ4tʂɨ4 pwo2pwo2	兴致勃勃							byť celý nadšený	xìngzhì bóbó				cognitive/emotion/joy-and-delight	
+cognitive/emotion	在最坏的情况下	0	1	PHR	在最坏的情况下				tsaɪ4 tsweɪ4 xwaɪ4 tɤ5 tɕʰiŋ2kʰwaŋ4 ɕja4	在最坏的情况下							v najhoršom prípade	zài zuì huài de qíngkuàng xià		PHR v najlepšom prípade		cognitive/emotion/sadness-and-suffering	
+cognitive/emotion	对不起	0	1	PHR	对不起				tweɪ4pu5tɕʰi3	对不起							je mi ľúto	duìbuqǐ				cognitive/emotion/sadness-and-suffering	
+cognitive/emotion	很抱歉	0	2	PHR	很抱歉				xən3 paʊ4tɕʰjɛn4	很抱歉							je mi ľúto	hěn bàoqiàn				cognitive/emotion/sadness-and-suffering	
+cognitive/emotion	大不了	0	3	PHR	大不了				ta4pu5ljaʊ3	大不了							v najhoršom prípade	dàbuliǎo		PHR v najlepšom prípade		cognitive/emotion/sadness-and-suffering	
+cognitive/emotion	皱眉	0	2	PHR	皱眉				tʂoʊ4meɪ2	皱|眉							zamračiť sa	zhòuméi				cognitive/emotion/expressions	
+cognitive/emotion	皱眉头	0	2	PHR	皱眉头				tʂoʊ4meɪ2tʰoʊ2	皱|眉头							zamračiť sa	zhòuméitóu				cognitive/emotion/expressions	
+cognitive/mind-thought	正要	0	2	PHR	正要				tʂɤŋ4jaʊ4	正要							byť na pochode	zhèngyào				cognitive/mind-thought/argument-and-logic	
+cognitive/mind-thought	可以考虑	0	2	PHR	可以考虑				kʰɤ3i3 kʰaʊ3ly4	可以考虑							prichádzať do úvahy	kěyǐ kǎolǜ				cognitive/mind-thought/argument-and-logic	
+cognitive/mind-thought	提出质疑	0	3	PHR	提出质疑				tʰi2tʂʰu1 tʂɨ4i2	提出质疑							spochybniť	tíchū zhìyí				cognitive/mind-thought/argument-and-logic	
+cognitive/mind-thought	我认为	0	1	PHR	我认为				wo3 ɻən4weɪ2	我认为							podľa môjho názoru	wǒ rènwéi				cognitive/mind-thought/thinking-and-ideas	
+cognitive/mind-thought	在我看来	0	2	PHR	在我看来				tsaɪ4 wo3 kʰan4laɪ2	在我看来							podľa môjho názoru	zài wǒ kànlái				cognitive/mind-thought/thinking-and-ideas	
+cognitive/mind-thought	痴迷于	0	3	PHR	痴迷于				tʂʰɨ1mi2y2	痴迷于							byť posadnutý	chīmíyú				cognitive/mind-thought/belief-and-doubt	
+cognitive/mind-thought	着迷	0	3	PHR	着迷				tʂaʊ2mi2	着迷							byť posadnutý	zháomí				cognitive/mind-thought/belief-and-doubt	
+cognitive/mind-thought	我不知道	0	1	PHR	我不知道				wo3 pu4 tʂɨ1taʊ4	我不知道							neviem	wǒ bù zhīdào				cognitive/mind-thought/reasoning-and-forecasting	
+cognitive/mind-thought	不知道	0	1	PHR	不知道				pu4 tʂɨ1taʊ4	不知道							neviem	bù zhīdào				cognitive/mind-thought/reasoning-and-forecasting	
+cognitive/will-character	一不小心	0	1	PHR	一不小心				i1 pu4 ɕjaʊ3ɕin1	一不小心							omylom	yī bù xiǎoxīn				cognitive/will-character/plans-and-decisions	
+cognitive/will-character	不小心	0	1	PHR	不小心				pu4 ɕjaʊ3ɕin1	不小心							omylom	bù xiǎoxīn				cognitive/will-character/plans-and-decisions	
+grammar/conjunctions	等等	0	1	PHR	等等				tɤŋ3tɤŋ3	等等							a tak ďalej	děngděng				grammar/conjunctions/coordinating	
+grammar/conjunctions	之类	0	2	PHR	之类				tʂɨ1leɪ4	之类							a tak ďalej	zhīlèi				grammar/conjunctions/coordinating	
+grammar/conjunctions	等	0	2	PHR	等				tɤŋ3	等							a tak ďalej	děng				grammar/conjunctions/coordinating	
+grammar/conjunctions	好像	0	1	PHR	好像				xaʊ3ɕjaŋ4	好像							akoby	hǎoxiàng				grammar/conjunctions/subordinating	
+grammar/conjunctions	为了	0	1	PHR	为了				weɪ4lɤ5	为了							aby	wèile				grammar/conjunctions/subordinating	
+grammar/conjunctions	似乎	0	2	PHR	似乎				sɨ4xu1	似乎							akoby	sìhū				grammar/conjunctions/subordinating	
+grammar/conjunctions	以便	0	2	PHR	以便				i3pjɛn4	以便							aby	yǐbiàn				grammar/conjunctions/subordinating	
+grammar/particles-adverbs	没问题	0	1	PHR	没问题				meɪ2 wən4tʰi2	没问题							žiadny problém	méi wèntí				grammar/particles-adverbs/modal-particles	
+grammar/particles-adverbs	没关系	0	1	PHR	没关系				meɪ2kwan1ɕi5	没关系							to nevadí	méiguānxi				grammar/particles-adverbs/modal-particles	
+grammar/particles-adverbs	没事	0	1	PHR	没事				meɪ2ʂɨ4	没事							to nevadí	méishì				grammar/particles-adverbs/modal-particles	
+grammar/particles-adverbs	没什么	0	1	PHR	没什么				meɪ2ʂən2mɤ5	没什么							to nevadí	méishénme				grammar/particles-adverbs/modal-particles	
+grammar/particles-adverbs	糟糕	0	2	PHR	糟糕				tsaʊ1kaʊ1	糟糕							do kelu	zāogāo				grammar/particles-adverbs/modal-particles	
+grammar/particles-adverbs	不要紧	0	2	PHR	不要紧				pu4jaʊ4tɕin3	不要紧							to nevadí	bùyàojǐn				grammar/particles-adverbs/modal-particles	
+grammar/particles-adverbs	说起来	0	2	PHR	说起来				ʂwo1 tɕʰi3laɪ2	说起来							vlastne	shuō qǐlái				grammar/particles-adverbs/modal-particles	
+grammar/particles-adverbs	本质上	0	2	PHR	本质上				pən3tʂɨ4 ʂaŋ5	本质上							v podstate	běnzhì shang				grammar/particles-adverbs/modal-particles	
+grammar/particles-adverbs	从根本上说	0	2	PHR	从根本上说				tsʰʊŋ2 kən1pən3 ʂaŋ5 ʂwo1	从根本上说							v podstate	cóng gēnběn shang shuō				grammar/particles-adverbs/modal-particles	
+grammar/particles-adverbs	见鬼	0	3	PHR	见鬼				tɕjɛn4kweɪ3	见|鬼							do kelu	jiàn'guǐ				grammar/particles-adverbs/modal-particles	
+grammar/particles-adverbs	不再	0	1	PHR	不再				pu4 tsaɪ4	不再							už nie	bù zài		PHR stále		grammar/particles-adverbs/negation	
+grammar/particles-adverbs	还没有	0	1	PHR	还没有				xaɪ2 meɪ2joʊ3	还没有							ešte nie	hái méiyǒu				grammar/particles-adverbs/negation	
+grammar/particles-adverbs	一点也不	0	1	PHR	一点也不				i1tjɛn3 jɛ3 pu4	一点也不							vôbec nie	yīdiǎn yě bù				grammar/particles-adverbs/negation	
+grammar/particles-adverbs	不但	0	1	PHR	不但				pu4tan4	不但							nielen	bùdàn				grammar/particles-adverbs/negation	
+grammar/particles-adverbs	不光	0	1	PHR	不光				pu4kwaŋ1	不光							nielen	bùguāng				grammar/particles-adverbs/negation	
+grammar/particles-adverbs	再也不	0	2	PHR	再也不				tsaɪ4 jɛ3 pu4	再也不							už nie	zài yě bù		PHR stále		grammar/particles-adverbs/negation	
+grammar/particles-adverbs	根本不	0	2	PHR	根本不				kən1pən3 pu4	根本不							vôbec nie	gēnběn bù				grammar/particles-adverbs/negation	
+grammar/particles-adverbs	不仅	0	2	PHR	不仅				pu4tɕin3	不仅							nielen	bùjǐn				grammar/particles-adverbs/negation	
+grammar/particles-adverbs	勉勉强强	0	2	PHR	勉勉强强				mjɛn3mjɛn3 tɕʰjaŋ3tɕʰjaŋ3	勉勉强强							s odretými ušami	miǎnmiǎn qiǎngqiǎng				grammar/particles-adverbs/negation	
+grammar/particles-adverbs	好不容易	0	1	PHR	好不容易				xaʊ3pu4 ɻʊŋ2i4	好不容易							s odretými ušami	hǎobù róngyì				grammar/particles-adverbs/negation	
+grammar/particles-adverbs	未	0	2	PHR	未				weɪ4	未							ešte nie	wèi				grammar/particles-adverbs/negation	
+grammar/particles-adverbs	不止	0	2	PHR	不止				pu4tʂɨ3	不止							nielen	bùzhǐ				grammar/particles-adverbs/negation	
+grammar/particles-adverbs	再也	0	2	PHR	再也				tsaɪ4jɛ3	再也							už nie	zàiyě		PHR stále		grammar/particles-adverbs/negation	
+grammar/particles-adverbs	不仅仅	0	2	PHR	不仅仅				pu4tɕin3tɕin3	不仅仅							nielen	bùjǐnjǐn				grammar/particles-adverbs/negation	
+grammar/particles-adverbs	尚未	0	3	PHR	尚未				ʂaŋ4weɪ4	尚未							ešte nie	shàngwèi				grammar/particles-adverbs/negation	
+grammar/particles-adverbs	未免	0	2	PHR	未免				weɪ4mjɛn3	未免							trochu moc	wèimiǎn				grammar/particles-adverbs/degree-and-focus	
+grammar/particles-adverbs	或早或晚	0	3	PHR	或早或晚				xwo4 tsaʊ3 xwo4 wan3	或早或晚							skôr či neskôr	huò zǎo huò wǎn				grammar/particles-adverbs/time	
+grammar/particles-adverbs	早晚有一天	0	2	PHR	早晚有一天				tsaʊ3wan3 joʊ3 i1 tʰjɛn1	早晚有一天							skôr či neskôr	zǎowǎn yǒu yī tiān				grammar/particles-adverbs/time	
+grammar/particles-adverbs	无条件地	0	2	PHR	无条件地				u2 tʰjaʊ2tɕjɛn4 tɤ5	无条件地							bez výhrad	wú tiáojiàn de				grammar/particles-adverbs/attitude-and-manner	
+grammar/particles-adverbs	毫无保留	0	2	PHR	毫无保留				xaʊ2u2 paʊ3ljoʊ2	毫无保留							bez výhrad	háowú bǎoliú				grammar/particles-adverbs/attitude-and-manner	
+grammar/particles-adverbs	走来走去	0	1	PHR	走来走去				tsoʊ3 laɪ2 tsoʊ3 tɕʰy4	走来走去							sem a tam	zǒu lái zǒu qù				grammar/particles-adverbs/place-direction	
+grammar/particles-adverbs	来来回回	0	1	PHR	来来回回				laɪ2laɪ2 xweɪ2xweɪ2	来来回回							sem a tam	láilái huíhuí				grammar/particles-adverbs/place-direction	
+grammar/particles-adverbs	起起伏伏	0	2	PHR	起起伏伏				tɕʰi3tɕʰi3 fu2fu2	起起伏伏							hore-dolu	qǐqǐ fúfú				grammar/particles-adverbs/place-direction	
+grammar/particles-adverbs	上上下下	0	1	PHR	上上下下				ʂaŋ4ʂaŋ4 ɕja4ɕja4	上上下下							hore-dolu	shàngshàng xiàxià				grammar/particles-adverbs/place-direction	
+grammar/particles-adverbs	纵横交错	0	3	PHR	纵横交错				tsʊŋ4xɤŋ2 tɕjaʊ1tsʰwo4	纵横交错							krížom-krážom	zònghéng jiāocuò				grammar/particles-adverbs/place-direction	
+grammar/particles-adverbs	横七竖八	0	2	PHR	横七竖八				xɤŋ2tɕʰi1 ʂu4pa1	横七竖八							krížom-krážom	héngqī shùbā				grammar/particles-adverbs/place-direction	
+grammar/particles-adverbs	多少	0	1	PHR	多少				two1ʂaʊ5	多少							koľko	duōshao				grammar/particles-adverbs/question-words	
+grammar/particles-adverbs	几	0	1	PHR	几				tɕi3	几							koľko	jǐ				grammar/particles-adverbs/question-words	
+grammar/particles-adverbs	不要	0	1	PHR	不要				pu4jaʊ4	不要							zákaz konania (不要)	bùyào				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	别	0	1	PHR	别				pjɛ2	别							zákaz konania (不要)	bié				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	不客气	0	1	PHR	不客气				pu2kʰɤ4tɕʰi5	不客气							niet za čo	búkèqi				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	不用	0	1	PHR	不用				pu2jʊŋ4	不用							netreba	búyòng		PHR treba		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	请进	0	1	PHR	请进				tɕʰiŋ3tɕin4	请进							poďte ďalej	qǐngjìn				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	请坐	0	1	PHR	请坐				tɕʰiŋ3tswo4	请坐							posaďte sa	qǐngzuò				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	请问	0	1	PHR	请问				tɕʰiŋ3wən4	请问							dovoľte otázku	qǐngwèn				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	不太	0	1	PHR	不太				pu2tʰaɪ4	不太							nie veľmi	bútài				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	不如	0	1	PHR	不如				pu4ɻu2	不如							nie taký dobrý ako	bùrú				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	不如	0	1	PHR	不如				pu4ɻu2	不如							lepšie by bolo	bùrú				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	不行	0	1	PHR	不行				pu4ɕiŋ2	不行							nejde to	bùxíng		PHR dá sa		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	不一定	0	1	PHR	不一定				pu4i1tiŋ4	不一定							nie nevyhnutne	bùyīdìng				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	零下	0	1	PHR	零下				liŋ2ɕja4	零下							pod nulou	língxià		PHR nad nulou		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	晚安	0	1	PHR	晚安				wan3an1	晚安							dobrú noc	wǎn'ān		PHR dobré ráno		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	怎么办	0	1	PHR	怎么办				tsən3mɤ5pan4	怎么办							čo robiť	zěnmebàn				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	只能	0	1	PHR	只能				tʂɨ3nɤŋ2	只能							nemať inú možnosť	zhǐnéng				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	不必	0	1	PHR	不必				pu2pi4	不必							netreba	búbì		PHR treba		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	不得不	0	1	PHR	不得不				pu4tɤ2pu4	不得不							nemať inú možnosť	bùdébù				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	眼前	0	1	PHR	眼前				jɛn3tɕʰjɛn2	眼前							pred očami	yǎnqián				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	有的是	0	1	PHR	有的是				joʊ3tɤ5ʂɨ4	有的是							je toho dosť	yǒudeshì				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	零上	0	1	PHR	零上				liŋ2ʂaŋ4	零上							nad nulou	língshàng		PHR pod nulou		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	早上好	0	1	PHR	早上好				tsaʊ3ʂaŋ5 xaʊ3	早上好							dobré ráno	zǎoshang hǎo		PHR dobrú noc		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	早	0	1	PHR	早				tsaʊ3	早							dobré ráno	zǎo		PHR dobrú noc		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	之一	0	2	PHR	之一				tʂɨ1i1	之一							jeden z (之一)	zhīyī				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	越	0	2	PHR	越				ɥɛ4	越							čím… tým (越…越)	yuè				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	无法	0	2	PHR	无法				u2fa3	无法							nemožnosť konania (无法)	wúfǎ				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	不在乎	0	2	PHR	不在乎				pu4tsaɪ4xu5	不在乎							je mi to jedno	bùzàihu				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	公元	0	2	PHR	公元				kʊŋ1ɥɛn2	公元							po Kristovi	gōngyuán				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	没法	0	2	PHR	没法				meɪ2fa3	没法							nedá sa nič robiť	méifǎ				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	没想到	0	2	PHR	没想到				meɪ2ɕjaŋ3taʊ4	没想到							nečakal som	méixiǎngdào				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	善于	0	2	PHR	善于				ʂan4y2	善于							byť dobrý v	shànyú				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	不敢当	0	2	PHR	不敢当				pu4kan3taŋ1	不敢当							to je priveľa cti	bùgǎndāng				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	一句话	0	2	PHR	一句话				i1tɕy4xwa4	一句话							skrátka	yījùhuà				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	用不着	0	2	PHR	用不着				jʊŋ4pu5tʂaʊ2	用不着							netreba	yòngbuzháo		PHR treba		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	不怎么	0	2	PHR	不怎么				pu4tsən3mɤ5	不怎么							nie veľmi	bùzěnme				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	不怎么样	0	2	PHR	不怎么样				pu4tsən3mɤ5jaŋ4	不怎么样							nič moc	bùzěnmeyàng				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	很难说	0	2	PHR	很难说				xən3nan2ʂwo1	很难说							ťažko povedať	hěnnánshuō				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	算了	0	2	PHR	算了				swan4lɤ5	算了							nechaj tak	suànle				grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	早安	0	2	PHR	早安				tsaʊ3an1	早安							dobré ráno	zǎo'ān		PHR dobrú noc		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/prepositions	不管	0	1	PHR	不管				pu4kwan3	不管							bez ohľadu na	bùguǎn				grammar/prepositions/more	
+grammar/prepositions	不论	0	1	PHR	不论				pu2lwən4	不论							bez ohľadu na	búlùn				grammar/prepositions/more	
+grammar/prepositions	无论	0	2	PHR	无论				u2lwən4	无论							bez ohľadu na	wúlùn				grammar/prepositions/more	
+grammar/pronouns	这么一个	0	1	PHR	这么一个				tʂɤ4mɤ5 i1 kɤ4	这么一个							taký	zhème yī gè				grammar/pronouns/demonstrative	
+grammar/pronouns	这样一个	0	2	PHR	这样一个				tʂɤ4jaŋ4 i1 kɤ4	这样一个							taký	zhèyàng yī gè				grammar/pronouns/demonstrative	
+grammar/pronouns	什么样的	0	1	PHR	什么样的				ʂən2mɤ5jaŋ4 tɤ5	什么样的							aký	shénmeyàng de				grammar/pronouns/interrogative-and-relative	
+grammar/pronouns	哪种	0	1	PHR	哪种				na3tʂʊŋ3	哪种							aký	nǎzhǒng				grammar/pronouns/interrogative-and-relative	
+grammar/pronouns	什么样	0	1	PHR	什么样				ʂən2mɤ5jaŋ4	什么样							aký	shénmeyàng				grammar/pronouns/interrogative-and-relative	
+grammar/pronouns	一点	0	1	PHR	一点				i1tjɛn3	一点							trochu	yīdiǎn				grammar/pronouns/indefinite	
+grammar/pronouns	一点点	0	1	PHR	一点点				i1tjɛn3tjɛn3	一点点							trochu	yīdiǎndiǎn				grammar/pronouns/indefinite	
+grammar/pronouns	有点儿	0	1	PHR	有点儿				joʊ3tjɛnɹ3	有点儿							trochu	yǒudiǎnr				grammar/pronouns/indefinite	
+grammar/pronouns	稍微	0	2	PHR	稍微				ʂaʊ1weɪ1	稍微							trochu	shāowēi				grammar/pronouns/indefinite	
+humans/art-entertainment	奥运会	0	2	PHR	奥运会				aʊ4yn4xweɪ4	奥运会							olympijské hry	àoyùnhuì				humans/art-entertainment/sports-and-fitness	
+humans/art-entertainment	奥林匹克运动会	0	3	PHR	奥林匹克运动会				aʊ4lin2pʰi3kʰɤ4 yn4tʊŋ4xweɪ4	奥林匹克运动会							olympijské hry	àolínpǐkè yùndònghuì				humans/art-entertainment/sports-and-fitness	
+humans/family-social	离婚	0	1	PHR	离婚				li2xwən1	离|婚							rozviesť sa	líhūn		V oženiť sa		humans/family-social/marriage-social-bonds	
+humans/family-social	求婚	0	2	PHR	求婚				tɕʰjoʊ2xwən1	求|婚							požiadať o ruku	qiúhūn				humans/family-social/marriage-social-bonds	
+humans/family-social	表示欢迎	0	2	PHR	表示欢迎				pjaʊ3ʂɨ4 xwan1iŋ2	表示欢迎							privítať	biǎoshì huānyíng		V rozlúčiť sa		humans/family-social/meeting-and-greeting	
+humans/health-medicine	淤青	0	2	PHR	淤青				y1tɕʰiŋ1	淤青							modrina	yūqīng				humans/health-medicine/injuries-and-wounds	
+humans/health-medicine	瘀伤	0	3	PHR	瘀伤				y1ʂaŋ1	瘀伤							modrina	yūshāng				humans/health-medicine/injuries-and-wounds	
+humans/health-medicine	晕倒	0	2	PHR	晕倒				yn1taʊ3	晕倒							omdlieť	yūndǎo		PHR prebrať sa		humans/health-medicine/symptoms-and-feelings	
+humans/health-medicine	活蹦乱跳	0	2	PHR	活蹦乱跳				xwo2pɤŋ4 lwan4tʰjaʊ4	活蹦乱跳							živý a zdravý	huóbèng luàntiào				humans/health-medicine/symptoms-and-feelings	
+humans/health-medicine	安然无恙	0	2	PHR	安然无恙				an1ɻan2 u2jaŋ4	安然无恙							živý a zdravý	ānrán wúyàng				humans/health-medicine/symptoms-and-feelings	
+humans/health-medicine	昏倒	0	3	PHR	昏倒				xwən1taʊ3	昏倒							omdlieť	hūndǎo		PHR prebrať sa		humans/health-medicine/symptoms-and-feelings	
+humans/health-medicine	醒过来	0	1	PHR	醒过来				ɕiŋ3kwo4laɪ5	醒过来							prebrať sa	xǐngguòlai		PHR omdlieť		humans/health-medicine/medical-care	
+humans/health-medicine	苏醒	0	3	PHR	苏醒				su1ɕiŋ3	苏醒							prebrať sa	sūxǐng		PHR omdlieť		humans/health-medicine/medical-care	
+humans/home-dwelling	在家里	0	1	PHR	在家里				tsaɪ4 tɕja1li3	在家里							doma	zài jiālǐ				humans/home-dwelling/house-and-property	
+humans/home-dwelling	回家去	0	1	PHR	回家去				xweɪ2 tɕja1 tɕʰy4	回家去							domov	huí jiā qù				humans/home-dwelling/house-and-property	
+humans/language-communication	一字一句	0	2	PHR	一字一句				i1 tsɨ4 i1 tɕy4	一字一句							slovo za slovom	yī zì yī jù				humans/language-communication/words-texts	
+humans/language-communication	逐字逐句	0	2	PHR	逐字逐句				tʂu2 tsɨ4 tʂu2 tɕy4	逐字逐句							slovo za slovom	zhú zì zhú jù				humans/language-communication/words-texts	
+humans/religion-custom	圣经	0	2	PHR	圣经				ʂɤŋ4tɕiŋ1	圣经							Sväté písmo	shèngjīng				humans/religion-custom/god-and-spirit	
+humans/society-law-politics	全部家当	0	2	PHR	全部家当				tɕʰɥɛn2pu4 tɕja1taŋ4	全部家当							všetok majetok	quánbù jiādàng				humans/society-law-politics/property-contracts	
+humans/technology	人工智能	0	2	PHR	人工智能				ɻən2kʊŋ1 tʂɨ4nɤŋ2	人工智能							umelá inteligencia	réngōng zhìnéng				humans/technology/internet-and-online	
+humans/transport-travel	在船上	0	2	PHR	在船上				tsaɪ4 tʂʰwan2ʂaŋ5	在船上							na palube	zài chuánshang				humans/transport-travel/vehicles	
+humans/transport-travel	在国外	0	1	PHR	在国外				tsaɪ4 kwo2waɪ4	在国外							v zahraničí	zài guówài		AV doma		humans/transport-travel/tickets-and-luggage	
+humans/war-military	弓箭	0	3	PHR	弓箭				kʊŋ1tɕjɛn4	弓箭							luk a šípy	gōngjiàn				humans/war-military/blades-and-armour	
+humans/work-industry	退休	0	1	PHR	退休				tʰweɪ4ɕjoʊ1	退休							odísť do dôchodku	tuìxiū				humans/work-industry/hiring-leaving	
+humans/work-industry	退下来	0	2	PHR	退下来				tʰweɪ4 ɕja4laɪ2	退下来							odísť do dôchodku	tuì xiàlái				humans/work-industry/hiring-leaving	
+life/body-actions	踮着脚走	0	2	PHR	踮着脚走				tjɛn3tʂɤ5 tɕjaʊ3 tsoʊ3	踮着脚走							chodiť po špičkách	diǎnzhe jiǎo zǒu				life/body-actions/posture	
+life/body-actions	低着头	0	3	PHR	低着头				ti1tʂɤ5tʰoʊ2	低着头							so sklonenou hlavou	dīzhetóu				life/body-actions/posture	
+life/body-actions	循序渐进	0	2	PHR	循序渐进				ɕyn2ɕy4 tɕjɛn4tɕin4	循序渐进							krok za krokom	xúnxù jiànjìn				life/body-actions/walking-and-stumbling	
+life/body-actions	一步一步	0	1	PHR	一步一步				i1 pu4 i1 pu4	一步一步							krok za krokom	yī bù yī bù				life/body-actions/walking-and-stumbling	
+life/body-actions	耸肩	0	2	PHR	耸肩				sʊŋ3tɕjɛn1	耸|肩							pokrčiť plecami	sǒngjiān				life/body-actions/gestures-shaking	
+life/body	浑身	0	3	PHR	浑身				xwən2ʂən1	浑身							po celom tele	húnshēn				life/body/whole	
+life/body	私下里	0	2	PHR	私下里				sɨ1ɕja4 li3	私下里							medzi štyrmi očami	sīxià lǐ				life/body/face-and-senses	
+life/body	浑身上下	0	2	PHR	浑身上下				xwən2ʂən1 ʂaŋ4ɕja4	浑身上下							od hlavy po päty	húnshēn shàngxià				life/body/face-and-senses	
+life/body	从头到脚	0	1	PHR	从头到脚				tsʰʊŋ2 tʰoʊ2 taʊ4 tɕjaʊ3	从头到脚							od hlavy po päty	cóng tóu dào jiǎo				life/body/face-and-senses	
+life/body	不顾一切	0	2	PHR	不顾一切				pu4ku4 i1tɕʰjɛ4	不顾一切							bezhlavo	bùgù yīqiè				life/body/face-and-senses	
+life/body	慌慌张张	0	2	PHR	慌慌张张				xwaŋ1xwaŋ1 tʂaŋ1tʂaŋ1	慌慌张张							bezhlavo	huānghuāng zhāngzhāng				life/body/face-and-senses	
+life/body	携手并进	0	3	PHR	携手并进				ɕjɛ2ʂoʊ3 piŋ4tɕin4	携手并进							ruka v ruke	xiéshǒu bìngjìn				life/body/arms-and-hands	
+life/body	手拉手	0	1	PHR	手拉手				ʂoʊ3 la1 ʂoʊ3	手拉手							ruka v ruke	shǒu lā shǒu				life/body/arms-and-hands	
+life/body	并肩作战	0	3	PHR	并肩作战				piŋ4tɕjɛn1 tswo4tʂan4	并肩作战							plece pri pleci	bìngjiān zuòzhàn				life/body/arms-and-hands	
+life/body	肩并肩	0	1	PHR	肩并肩				tɕjɛn1 piŋ4 tɕjɛn1	肩并肩							plece pri pleci	jiān bìng jiān				life/body/arms-and-hands	
+life/body	走着去	0	1	PHR	走着去				tsoʊ3tʂɤ5 tɕʰy4	走着去							pešo	zǒuzhe qù				life/body/legs-and-feet	
+life/life-processes	冬眠	0	3	PHR	冬眠				tʊŋ1mjɛn2	冬眠							prezimovať	dōngmián				life/life-processes/sleep-and-rest	
+life/life-processes	慢慢吃	0	1	PHR	慢慢吃				man4man4 tʂʰɨ1	慢慢吃							dobrú chuť	mànmàn chī				life/life-processes/nourishment	
+life/life-processes	请慢用	0	2	PHR	请慢用				tɕʰiŋ3 man4jʊŋ4	请慢用							dobrú chuť	qǐng mànyòng				life/life-processes/nourishment	
+natural-world/sky-celestial	黑洞	0	2	PHR	黑洞				xeɪ1tʊŋ4	黑洞							čierna diera	hēidòng				natural-world/sky-celestial/celestial-bodies	
+natural-world/sky-celestial	星云	0	3	PHR	星云				ɕiŋ1yn2	星云							hmlovina	xīngyún				natural-world/sky-celestial/celestial-bodies	

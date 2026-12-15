@@ -24,7 +24,6 @@
 3 N deity [ˈdeɪəti], deities = božstvo
 3 N idol [ˈaɪdəl], idols = modla
 3 N sanctuary [ˈsæŋktʃuəri], sanctuaries = svätyňa
-3 PHR Holy Scripture [ˌhəʊli ˈskrɪptʃə] = Sväté písmo
 3 N clergy|man [ˈklɜːdʒimən], clergymen = duchovný
 3 V marvel [ˈmɑːvəl] (at) = čudovať sa
 3 AN marvellous [ˈmɑːvələs] = podivuhodný

@@ -1,9 +1,62 @@
 # THE ORDER OF ADJECTIVES IN GERMAN (engine/adjorder.js): where two or more adjectives of different kinds (world/
 # adjorder.txt) stand around one noun. A list of one kind keeps its order and its comma (the realizer's).
-#   NEAR kinds ...    the kinds by their distance from the noun, the nearest first -- before the noun the farthest comes
-#                     first, after it the nearest (one ranking, both sides: the mirror order of the Romance languages)
-#   AFTER kinds ...   the kinds that follow the noun (the rest precede it; a language with a word list of its own --
-#                     <lang>/rules/neutral.txt `list before` -- keeps that list before)
-#   BARE kinds ...    (Chinese) the kinds said without 的, right before the noun, after those with 的
-NEAR material origin colour shape age quality size opinion       -- ein schöner großer alter roter deutscher Holztisch
-AFTER
+#
+# THE ORDER as the words stand in the sentence, a kind a line -- `noun` the noun's place: the kinds above it come before
+# the noun (the top one the farthest from it), those below it after the noun (the first the nearest). Each line: the
+# kind, after `--` a word of it (krásny, veľký ... stôl in this language) for reading only.
+#
+opinion      -- schön
+size         -- groß
+quality      -- warm
+age          -- alt
+shape        -- rund
+colour       -- rot
+origin       -- deutsch
+material     -- hölzern
+noun         -- Tisch
+#   e.g. ein schöner großer alter roter deutscher Holztisch
+
+# ---- THE FORMS (js/deutsch/de/morph.js, with morphology.txt -- its notation) ------------------------------------------
+# ---- adjectives: the endings after a der-word (weak), an ein-word (mixed) or nothing (strong), case x gender ---------
+ENDING.ADJ.WEAK:
+nom = e | e | e | en
+acc = en | e | e | en
+dat = en | en | en | en
+gen = en | en | en | en
+
+ENDING.ADJ.MIXED:
+nom = er | e | es | en
+acc = en | e | es | en
+dat = en | en | en | en
+gen = en | en | en | en
+
+ENDING.ADJ.STRONG:
+nom = er | e | es | e
+acc = en | e | es | e
+dat = em | er | em | en
+gen = en | er | en | er
+
+# a stem that loses its e before an ending: rule.adj-stem; the few irregular ones:
+# adjectives with no endings at all (ein lila Kleid)
+# the DEGREES whose sounds no rule makes (gut: besser, am besten; viel: mehr, am meisten)
+ADJ:
+degree-ipa = besser [ˈbɛsɐ] | best [bɛst] | mehr [meːɐ] | meist [maɪst] | lieber [ˈliːbɐ] | liebst [liːpst] | höher [ˈhøːɐ] | höchst [høːçst] | näher [ˈnɛːɐ] | nächst [nɛːçst]
+invariant  = lila | rosa | orange | beige | prima | super | klasse
+stem.hoch  = hoh [hoː]
+stem.fit   = fitt [fɪt]
+
+# named PATTERNS (morphology.txt), here:
+#   sup-est    an adjective whose superlative takes -est (am ältesten, am frischesten, am neuesten, am frühesten; am
+#              schönsten)
+PATTERN:
+sup-est  = ([dt]|{sibilant}|{vowel})
+
+# an ADJECTIVE's stem before an ending (no standard: the adjective as it is)
+RULE.ADJ-STEM:
+*e /ə/         = -e -> -
+*el /əl/       = -el -> -l
+*(au|eu)er /ɐ/ = -er -> -r
+#   (leise: leise; dunkel: dunkle -- not parallel [eːl], viel; teuer: teure, sauer: saure)
+
+# ORDINALS' stems (der dritte Mai, am ersten Tag): declined as adjectives
+ordinal = erst [eːɐst] | zweit [tsvaɪt] | dritt [dʁɪt] | viert [fiːɐt] | fünft [fʏnft] | sechst [zɛkst] | siebt [ziːpt] | acht [axt] | neunt [nɔʏnt] | zehnt [tseːnt] | elft [ɛlft] | zwölft [tsvœlft] | zwanzigst [ˈtsvantsɪçst]

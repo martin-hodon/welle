@@ -1,10 +1,36 @@
 # THE ORDER OF ADJECTIVES IN CHINESE (engine/adjorder.js): where two or more adjectives of different kinds (world/
 # adjorder.txt) stand around one noun. A list of one kind keeps its order and its comma (the realizer's).
-#   NEAR kinds ...    the kinds by their distance from the noun, the nearest first -- before the noun the farthest comes
-#                     first, after it the nearest (one ranking, both sides: the mirror order of the Romance languages)
-#   AFTER kinds ...   the kinds that follow the noun (the rest precede it; a language with a word list of its own --
-#                     <lang>/rules/neutral.txt `list before` -- keeps that list before)
-#   BARE kinds ...    (Chinese) the kinds said without 的, right before the noun, after those with 的
-NEAR material origin colour shape age quality size opinion       -- 漂亮的大黑狗; 一辆新的德国汽车
-AFTER
-BARE material origin                                              -- 德国汽车, 木头桌子: a kind of thing, no 的
+#
+# THE ORDER as the words stand in the sentence, a kind a line -- `noun` the noun's place: the kinds above it come before
+# the noun (the top one the farthest from it), those below it after the noun (the first the nearest). Each line: the
+# kind, after `--` a word of it (krásny, veľký ... stôl in this language) for reading only.
+#   BARE kinds ...    the kinds said without 的, right before the noun, after those with 的
+#
+opinion      -- 美丽
+size         -- 大
+quality      -- 暖和
+age          -- 老
+shape        -- 圆
+colour       -- 红
+origin       -- 德国的
+material     -- 木制
+noun         -- 桌子
+#   e.g. 漂亮的大黑狗; 一辆新的德国汽车
+
+BARE material origin                               -- 德国汽车, 木头桌子: a kind of thing, no 的
+
+# ---- how an adjective is used ------------------------------------------------------------------------------------------
+# as the predicate with no 是, usually with 很 (a plain 很 means just "is", not "very"); before a noun with 的 (一个很大的房
+# 子), a short one without it (大房子, 好人)
+adj.use:
+predicate = 他很高。 · 今天很冷。 · 这本书很有意思。
+before a noun = 大房子 · 好朋友 · 很漂亮的花 · 新买的车
+very = 非常好 · 太好了 · 好极了
+
+# the comparison: A 比 B + adjective (+ how much); 没有 = not as; 最 = the most; 更 = even more
+adj.comparison:
+比 = 他比我高。 · 他比我高一点。 · 今天比昨天冷多了。
+没有 = 我没有他高。
+一样 = 我跟他一样高。
+更 = 今天更冷。
+最 = 他最高。 · 最好的朋友

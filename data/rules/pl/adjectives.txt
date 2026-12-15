@@ -1,10 +1,39 @@
 # THE ORDER OF ADJECTIVES IN POLISH (engine/adjorder.js): where two or more adjectives of different kinds (world/
 # adjorder.txt) stand around one noun. A list of one kind keeps its order and its comma (the realizer's).
-#   NEAR kinds ...    the kinds by their distance from the noun, the nearest first -- before the noun the farthest comes
-#                     first, after it the nearest (one ranking, both sides: the mirror order of the Romance languages)
-#   AFTER kinds ...   the kinds that follow the noun (the rest precede it; a language with a word list of its own --
-#                     <lang>/rules/neutral.txt `list before` -- keeps that list before)
-#   BARE kinds ...    (Chinese) the kinds said without 的, right before the noun, after those with 的
-NEAR material origin colour shape age quality size opinion       -- duży stary czarny pies
-# (a classifying adjective -- of origin, of material -- follows the noun: samochód niemiecki, stół drewniany)
-AFTER origin material
+#
+# THE ORDER as the words stand in the sentence, a kind a line -- `noun` the noun's place: the kinds above it come before
+# the noun (the top one the farthest from it), those below it after the noun (the first the nearest). Each line: the
+# kind, after `--` a word of it (krásny, veľký ... stôl in this language) for reading only.
+#
+opinion      -- piękny
+size         -- duży
+quality      -- ciepły
+age          -- stary
+shape        -- okrągły
+colour       -- czerwony
+noun         -- stół
+material     -- drewniany
+origin       -- niemiecki
+#   e.g. duży stary czarny pies
+
+# ---- the forms (js/deutsch/pl/morph.js adj; every `@` row is what it makes: tools/deutsch/grammarcheck.mjs) ------------
+# an adjective agrees with its noun in gender, number and case; it usually stands before it (nowy dom), after it in a
+# name or a kind (język polski)
+adj.declension:
+columns = mian. | dop. | cel. | bier. | narz. | miejsc.
+m. @adj:nowy.m = nowy | nowego | nowemu | nowy | nowym | nowym
+f. @adj:nowy.f = nowa | nowej | nowej | nową | nową | nowej
+n. @adj:nowy.n = nowe | nowego | nowemu | nowe | nowym | nowym
+pl. @adj:nowy.pl = nowe | nowych | nowym | nowe | nowymi | nowych
+# a group with a man
+virile @adj:nowy.vir = nowi | nowych | nowym | nowych | nowymi | nowych
+# a soft stem: -i
+tani @adj:tani.m = tani | taniego | taniemu | tani | tanim | tanim
+
+# -szy (nowszy), or bardziej + the adjective (bardziej interesujący); the superlative naj- (najnowszy)
+adj.comparison:
+columns = wyższy | najwyższy
+dobry @comp:dobry = lepszy | najlepszy
+tani @comp:tani = tańszy | najtańszy
+drogi @comp:drogi = droższy | najdroższy
+bardziej = bardziej interesujący | najbardziej interesujący

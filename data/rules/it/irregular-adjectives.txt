@@ -1,0 +1,12 @@
+# ITALIAN ADJECTIVES WITH A COMPARISON OF THEIR OWN (the Rules view's list: js/deutsch/engine/lists.js) -- `word =
+# comparative / superlative`; most also by rule (più buono, buonissimo). The rest: più alto, il più alto (adjectives.txt).
+
+another word:
+buono = migliore / il migliore
+cattivo = peggiore / il peggiore
+grande = maggiore / il maggiore
+piccolo = minore / il minore
+bene = meglio / -
+male = peggio / -
+molto = più / -
+poco = meno / -

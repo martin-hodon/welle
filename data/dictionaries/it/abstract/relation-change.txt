@@ -9,13 +9,10 @@
 1 P qualcosa [kwalˈkɔːza] = niečo
 1 P qualcosa [kwalˈkɔːza] = čosi
 1 P tutto [ˈtutːo] = všetko
-1 PHR soprattutto [sopraˈtːutːo] = predovšetkým
 1 N la situazione [situatˈtsjoːne], situazioni = situácia
 1 N lo stato [ˈstaːto], stati = stav
 1 N la condizione [konditˈtsjoːne], condizioni = podmienka
 1 N il caso [ˈkaːzo], casi = prípad
-1 PHR in ogni caso [in ˈoɲːi ˈkaːzo] = v každom prípade
-1 PHR in nessun caso [in neˈsːun ˈkaːzo] = v žiadnom prípade
 1 N il caso [ˈkaːzo], casi = náhoda
 1 V chiamarsi [kjaˈmarsi] = volať sa
 1 V nascere [ˈnaʃːere], nato, essere = vzniknúť
@@ -41,10 +38,8 @@
 2 P qualsiasi cosa [kwalˈsjaːzi ˈkɔːza] = čokoľvek
 2 P qualunque cosa [kwaˈluŋkwe ˈkɔːza] = čokoľvek
 2 N la condizione [konditˈtsjoːne], condizioni = stav
-2 PHR aver luogo [aˈver ˈlwɔːɡo] = uskutočniť sa
 2 V condizionare [kondittsjoˈnaːre] = podmieňovať
 2 N la circostanza [tʃirkosˈtantsa], circostanze = okolnosť
-2 PHR in certe circostanze [in ˈtʃɛrte tʃirkosˈtantse] = za určitých okolností
 2 N la coincidenza [kointʃiˈdɛntsa], coincidenze = náhoda
 2 AN casuale [kaˈzwaːle] = náhodný
 2 V valere [vaˈleːre], irr, valso, essere = platiť
@@ -230,7 +225,6 @@
 2 N il rinnovo [riˈnːɔːvo], rinnovi = obnova
 2 N il rinnovamento [rinːovaˈmento], rinnovamenti = obnova
 2 AN rinnovabile [rinːoˈvaːbile] = obnoviteľný
-2 PHR annullare [anːuˈlːaːre] = zrušiť
 2 AN variabile [vaˈrjaːbile] = premenlivý
 2 V scambiare [skamˈbjaːre] = vymeniť
 2 AN mutevole [muˈteːvole] = meniaci sa
@@ -423,13 +417,9 @@
 1 AN simile [ˈsiːmile] (a) = podobný
 1 AN altro [ˈaltro], altra = iný
 1 AV altrimenti [altriˈmenti] = inak (iným spôsobom)
-1 PHR tra l'altro [tra ˈlaltro] = okrem iného
 1 N il contrario [konˈtraːrjo], contrari = opak
 1 AN contrario [konˈtraːrjo], contraria = opačný
 1 N il confronto [konˈfronto], confronti = porovnanie
-1 PHR in confronto a [in konˈfronto a] = v porovnaní s
-1 PHR rispetto a [risˈpɛtːo a] = v porovnaní s
-1 PHR a differenza di [a difːeˈrɛntsa di] = na rozdiel od
 1 N l'accordo (m) [aˈkːɔrdo], accordi = zhoda
 2 N l'uguaglianza (f) [uɡwaˈʎːantsa], uguaglianze = rovnosť
 2 AN indifferente [indifːeˈrɛnte] = ľahostajný
@@ -468,11 +458,8 @@
 1 AN moderno [moˈdɛrno], moderna = novodobý
 1 N il tipo [ˈtiːpo], tipi = typ
 1 N il modo [ˈmɔːdo], modi = spôsob
-1 PHR così [koˈzi] = takto
-1 PHR in questo modo [in ˈkwesto ˈmɔːdo] = takto
 1 N il mezzo [ˈmɛddzo], mezzi = prostriedok
 1 N l'esempio (m) [eˈzɛmpjo], esempi = príklad
-1 PHR per esempio [per eˈzɛmpjo] = napríklad
 1 AV ad esempio [ad eˈzɛmpjo] = napríklad
 1 N l'ordine (m) [ˈɔrdine], ordini = poradie
 1 N la serie [ˈsɛːrje], serie = séria
@@ -495,7 +482,6 @@
 2 AN nuovo [ˈnwɔːvo], nuova = novodobý
 2 N la categoria [kateɡoˈriːa], categorie = kategória
 2 N la maniera [maˈnjɛːra], maniere = spôsob
-2 PHR modo e maniera [ˈmɔːdo e maˈnjɛːra] = spôsob
 2 N lo strumento [struˈmento], strumenti = prostriedok
 2 V trasmettere [trazˈmetːere], irr, trasmesso = sprostredkovať
 2 AN senza precedenti [ˈsɛntsa pretʃeˈdɛnti] = bezprecedentný
@@ -542,7 +528,6 @@
 1 N il rapporto [raˈpːɔrto], rapporti = vzťah
 1 N la relazione [relatˈtsjoːne], relazioni = vzťah
 1 V ricevere [riˈtʃeːvere] = odoberať
-1 PHR rispetto a [risˈpɛtːo a] = vzhľadom na
 2 N la quota [ˈkwɔːta], quote = podiel
 2 N il collegamento [kolːeɡaˈmento], collegamenti = spojenie
 2 N la connessione [konːeˈsːjoːne], connessioni = spojenie
@@ -555,7 +540,6 @@
 2 AN dipendente [dipenˈdɛnte] (da) = závislý (od niečoho)
 2 N la dipendenza [dipenˈdɛntsa], dipendenze (da) = závislosť (vzťah)
 2 V abbonarsi [abːoˈnarsi] (a) = odoberať
-2 PHR in relazione a [in relatˈtsjoːne a] = vzhľadom na
 2 N il nesso [ˈnesːo], nessi = súvislosť
 2 N la connessione [konːeˈsːjoːne], connessioni = súvislosť
 2 N il collegamento [kolːeɡaˈmento], collegamenti = pripojenie
@@ -714,7 +698,6 @@
 1 N l'interesse (m) [inteˈrɛsːe], interessi = záujem
 1 N la possibilità [posːibiliˈta], possibilità = šanca
 1 N la crisi [ˈkriːzi], crisi = kríza
-1 PHR a disposizione [a dispozitˈtsjoːne] = k dispozícii
 1 V riguardare [riɡwarˈdaːre] = týkať sa
 1 N il ritardo [riˈtardo], ritardi = zaostávanie
 2 AV d'altro canto [ˈdaltro ˈkanto] = na druhej strane
@@ -767,7 +750,6 @@
 
 # transfer-basic-verbs
 1 V dare [ˈdaːre], irr = dať
-1 PHR c'è [tʃɛ] = je
 1 N il risultato [rizulˈtaːto], risultati = výsledok
 1 V consegnare [konseˈɲːaːre] = odovzdať
 1 V prendere [ˈprɛndere], irr, preso = vziať
@@ -1010,7 +992,6 @@
 2 V rispondere [risˈpondere], risposto (di) = niesť zodpovednosť za
 2 V regolare [reɡoˈlaːre] = regulovať
 2 N la regolazione [reɡolatˈtsjoːne], regolazioni = úprava
-2 PHR di regola [di ˈrɛːɡola] = spravidla
 2 V presentare [prezenˈtaːre] = predložiť
 2 V proporre [proˈporːe], irr, proposto = predložiť
 2 V integrare [inteˈɡraːre] = začleniť

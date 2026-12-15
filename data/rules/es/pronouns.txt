@@ -1,0 +1,64 @@
+# THE PRONOUNS. Every `@pron:` row is the realizer's own (rules/es/neutral.txt `pron`, tools/deutsch/grammarcheck.mjs).
+# A table a group, as the Rules view shows it.
+
+# the subject is usually left out: the verb's ending tells it (hablo = I speak); said for stress or contrast (yo hablo)
+pron.personal:
+columns = sujeto | objeto directo | objeto indirecto | posesivo | tras preposición | reflexivo
+yo @pron:1sg = yo | me | me | mi | mí | me
+tú @pron:2sg = tú | te | te | tu | ti | te
+él @pron:3sg.m = él | lo | le | su | él | se
+ella @pron:3sg.f = ella | la | le | su | ella | se
+usted @pron:formal = usted | lo | le | su | usted | se
+nosotros @pron:1pl = nosotros | nos | nos | nuestro | nosotros | nos
+vosotros @pron:2pl = vosotros | os | os | vuestro | vosotros | os
+ellos @pron:3pl = ellos | los | les | su | ellos | se
+ellas @pron:3pl.f = ellas | las | les | su | ellas | se
+# con + mí, ti, sí: one word
+con = conmigo · contigo · consigo
+
+# the object pronouns: before a finite verb (lo veo), after an infinitive, a gerund or an affirmative imperative and
+# written with it (verlo, viéndolo, ¡míralo!); the indirect before the direct; le, les before lo, la, los, las: se
+pron.object:
+order = me lo da · te la doy · se lo digo · dámelo · quiero verlo / lo quiero ver
+# gustar and its kind: the one who likes it is the indirect object, the thing liked the subject
+gustar = me gusta el libro · me gustan los libros · a Juan le gusta bailar
+
+# after the noun, and alone (es mío); they agree with the thing owned
+pron.possessive:
+columns = m. sg. | f. sg. | m. pl. | f. pl.
+yo = mío | mía | míos | mías
+tú = tuyo | tuya | tuyos | tuyas
+él, ella, usted, ellos = suyo | suya | suyos | suyas
+nosotros = nuestro | nuestra | nuestros | nuestras
+vosotros = vuestro | vuestra | vuestros | vuestras
+
+pron.other:
+alguien @pron:someone = alguien
+nadie @pron:noone = nadie
+algo @pron:something = algo
+nada @pron:nothing = nada
+todo @pron:everything = todo
+# a negative after the verb needs no before it: no veo a nadie (nadie viene: no no)
+no ... nada = no veo nada · no viene nadie · nunca dice nada
+
+# que for people and things; quien after a preposition for people; lo que = what, that which
+pron.relative:
+que = el libro que leo · la mujer que vive aquí
+quien = la mujer con quien hablo
+el que, la que = la casa en la que vivo
+lo que = no entiendo lo que dices
+cuyo = el hombre cuyo hijo conozco
+
+# written with an accent in a question, direct or not (no sé dónde está)
+pron.wh:
+quién = ¿Quién es?
+qué = ¿Qué quieres?
+cuál, cuáles = ¿Cuál prefieres?
+dónde = ¿Dónde vives?
+adónde = ¿Adónde vas?
+de dónde = ¿De dónde eres?
+cuándo = ¿Cuándo llega?
+cómo = ¿Cómo estás?
+# the answer: porque
+por qué = ¿Por qué no vienes?
+cuánto = ¿Cuánto cuesta? · ¿Cuántos años tienes?

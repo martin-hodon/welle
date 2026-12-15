@@ -76,10 +76,6 @@
 1 PRE w [v] (B, Ms) = v
 2 PRE we [vɛ] (B, Ms) = v
 
-# more
-2 PHR bez względu na [bɛz ˈvzɡlɛndu na] (B) = bez ohľadu na
-2 PHR niezależnie od [ɲɛzaˈlɛʐɲɛ ɔt] (D) = bez ohľadu na
-
 # language-specific closed words (no Slovak word: a description)
 1 PRE o [ɔ] (B, Ms) = o
 1 PRE w razie [v ˈraʑɛ] (D) = v prípade

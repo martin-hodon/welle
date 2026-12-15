@@ -8,7 +8,6 @@
 1 P nada [ˈnaða] = nič
 1 P algo [ˈalɡo] = niečo
 1 P todo [ˈtoðo] = všetko
-1 PHR sobre todo [ˈsoβɾe ˈtoðo] = predovšetkým
 1 N la situación [sitwaˈθjon], situaciones = situácia
 1 N el estado [esˈtaðo], estados = stav
 1 N la condición [kondiˈθjon], condiciones = podmienka
@@ -31,11 +30,8 @@
 2 N la ausencia [awˈsenθja], ausencias = neprítomnosť
 2 P cualquier cosa [kwalˈkjeɾ ˈkosa] = čokoľvek
 2 P algo [ˈalɡo] = čosi
-2 PHR llevarse a cabo [ʎeˈβaɾse a ˈkaβo] = uskutočniť sa
 2 V condicionar [kondiθjoˈnaɾ] = podmieňovať
 2 N la circunstancia [θiɾkunsˈtanθja], circunstancias = okolnosť
-2 PHR en cualquier caso [eŋ kwalˈkjeɾ ˈkaso] = v každom prípade
-2 PHR en ningún caso [en niŋˈɡun ˈkaso] = v žiadnom prípade
 2 N el azar [aˈθaɾ], azares = náhoda
 2 N la casualidad [kaswaliˈðað], casualidades = náhoda
 2 AN casual [kaˈswal] = náhodný
@@ -56,7 +52,6 @@
 3 N la nada [ˈnaða], - = nič
 3 AN condicionado [kondiθjoˈnaðo], condicionada = podmienený
 3 AN incondicional [iŋkondiθjoˈnal] = bezpodmienečný
-3 PHR en determinadas circunstancias [en deteɾmiˈnaðas θiɾkunsˈtanθjas] = za určitých okolností
 3 AN aleatorio [aleaˈtoɾjo], aleatoria = náhodný
 3 AN vigente [biˈxente] = platný
 3 V ascender [asθenˈdeɾ], e>ie (a) = činiť
@@ -205,8 +200,6 @@
 2 V convertir [kombeɾˈtiɾ], e>ie = premeniť
 2 V mezclar [meθˈklaɾ] = zmiešať
 2 V renovar [renoˈβaɾ], o>ue = obnoviť (nahradiť novým)
-2 PHR anular [anuˈlaɾ] = zrušiť
-2 PHR cancelar [kanθeˈlaɾ] = zrušiť
 2 AN variable [baˈɾjaβle] = premenlivý
 2 N la transformación [tɾansfoɾmaˈθjon], transformaciones = premena
 2 N el giro [ˈxiɾo], giros = zvrat
@@ -344,7 +337,7 @@
 # causing-shaping
 1 AN cierto [ˈθjeɾto], cierta = určitý
 1 V tratar [tɾaˈtaɾ] = spracovať
-1 V cortar [koɾˈtaɾ], o>ue = odseknúť
+1 V cortar [koɾˈtaɾ] = odseknúť
 2 V determinar [deteɾmiˈnaɾ] = určiť
 2 V fijar [fiˈxaɾ] = určiť
 2 AN determinado [deteɾmiˈnaðo], determinada = určitý
@@ -405,15 +398,12 @@
 2 AN distinto [disˈtinto], distinta = iný
 2 AV de otra manera [de ˈotɾa maˈneɾa] = inak (iným spôsobom)
 2 AV de otro modo [de ˈotɾo ˈmoðo] = inak (iným spôsobom)
-2 PHR entre otras cosas [ˈentɾe ˈotɾas ˈkosas] = okrem iného
 2 N el contrario [konˈtɾaɾjo], contrarios = opak
 2 AN contrario [konˈtɾaɾjo], contraria = opačný
 2 AN opuesto [oˈpwesto], opuesta = opačný
 2 N la comparación [kompaɾaˈθjon], comparaciones = porovnanie
-2 PHR en comparación con [eŋ kompaɾaˈθjon kon] = v porovnaní s
 2 V corresponder [koresponˈdeɾ] (a) = zodpovedať
 2 AN correspondiente [koresponˈdjente] = zodpovedajúci
-2 PHR a diferencia de [a difeˈɾenθja de] = na rozdiel od
 2 AN opuesto [oˈpwesto], opuesta = protichodný
 2 N el acuerdo [aˈkweɾðo], acuerdos = zhoda
 2 N la coincidencia [koinθiˈðenθja], coincidencias = zhoda
@@ -439,10 +429,8 @@
 1 N el tipo [ˈtipo], tipos = typ
 1 N la manera [maˈneɾa], maneras = spôsob
 1 N la forma [ˈfoɾma], formas = spôsob
-1 PHR así [aˈsi] = takto
 1 N el medio [ˈmeðjo], medios = prostriedok
 1 N el ejemplo [eˈxemplo], ejemplos = príklad
-1 PHR por ejemplo [poɾ eˈxemplo] = napríklad
 1 AV por ejemplo [poɾ eˈxemplo] = napríklad
 1 N el orden [ˈoɾðen], órdenes = poradie
 1 N el grupo [ˈɡɾupo], grupos = skupina
@@ -459,7 +447,6 @@
 2 V dividir [diβiˈðiɾ] = rozdeliť
 2 V repartir [repaɾˈtiɾ] = rozdeliť
 2 N la categoría [kateɣoˈɾia], categorías = kategória
-2 PHR de esta manera [de ˈesta maˈneɾa] = takto
 2 V transmitir [tɾansmiˈtiɾ] = sprostredkovať
 2 AN sin precedentes [sim pɾeθeˈðentes] = bezprecedentný
 2 N la serie [ˈseɾje], series = séria
@@ -487,7 +474,6 @@
 3 AN proporcional [pɾopoɾθjoˈnal] = pomerný
 3 AN ajeno [aˈxeno], ajena = nezúčastnený
 3 AN novedoso [noβeˈðoso], novedosa = novodobý
-3 PHR modo y manera [ˈmoðo i maˈneɾa] = spôsob
 3 V mediar [meˈðjaɾ] = sprostredkovať
 3 AN ejemplar [exemˈplaɾ] = vzorový
 3 AN modélico [moˈðeliko], modélica = vzorový
@@ -507,7 +493,7 @@
 # joining-and-splitting
 1 V compartir [kompaɾˈtiɾ] = deliť
 1 N la parte [ˈpaɾte], partes = podiel
-1 V cortar [koɾˈtaɾ], o>ue = prerezať
+1 V cortar [koɾˈtaɾ] = prerezať
 1 N la relación [relaˈθjon], relaciones = vzťah
 1 V recibir [reθiˈβiɾ] = odoberať
 1 N la relación [relaˈθjon], relaciones = súvislosť
@@ -525,8 +511,6 @@
 2 V contener [konteˈneɾ], irr = obsahovať
 2 V depender [depenˈdeɾ] (de) = závisieť
 2 N la dependencia [depenˈdenθja], dependencias = závislosť (vzťah)
-2 PHR con respecto a [kon resˈpekto a] = vzhľadom na
-2 PHR en relación con [en relaˈθjon kon] = vzhľadom na
 2 N la conexión [koneˈksjon], conexiones = pripojenie
 2 N la cohesión [koeˈsjon], - = súdržnosť
 2 N la unidad [uniˈðað], unidades = súdržnosť
@@ -640,7 +624,7 @@
 2 V participar [paɾtiθiˈpaɾ] (en) = zúčastniť sa
 2 V asistir [asisˈtiɾ] (a) = zúčastniť sa
 2 V aprovechar [apɾoβeˈtʃaɾ] = profitovať
-2 V colocar [koloˈkaɾ], o>ue = rozostaviť
+2 V colocar [koloˈkaɾ] = rozostaviť
 2 V situar [siˈtwaɾ] = rozostaviť
 2 V registrar [rexisˈtɾaɾ] = zaregistrovať
 2 V notar [noˈtaɾ] = zaregistrovať
@@ -702,7 +686,6 @@
 2 N la crisis [ˈkɾisis], crisis = kríza
 2 N la disposición [disposiˈθjon], disposiciones = dispozícia
 2 V disponer [dispoˈneɾ], irr (de) = disponovať
-2 PHR a disposición [a disposiˈθjon] = k dispozícii
 2 V afectar [afekˈtaɾ] = týkať sa
 2 N el entorno [enˈtoɾno], entornos = okolie
 2 N los alrededores [alreðeˈðoɾes], PL = okolie
@@ -736,7 +719,6 @@
 
 # transfer-basic-verbs
 1 V dar [daɾ], irr = dať
-1 PHR hay [ai] = je
 1 N el resultado [resulˈtaðo], resultados = výsledok
 1 V entregar [entɾeˈɣaɾ] = odovzdať
 1 V publicar [publiˈkaɾ] = vydať
@@ -984,8 +966,6 @@
 2 V ajustar [axusˈtaɾ] = regulovať
 2 N el ajuste [aˈxuste], ajustes = úprava
 2 N la regulación [reɣulaˈθjon], regulaciones = úprava
-2 PHR por regla general [poɾ ˈreɣla xeneˈɾal] = spravidla
-2 PHR generalmente [xeneɾalˈmente] = spravidla
 2 V presentar [pɾesenˈtaɾ] = predložiť
 2 V mostrar [mosˈtɾaɾ], o>ue = predložiť
 2 N el modelo [moˈðelo], modelos = predloha

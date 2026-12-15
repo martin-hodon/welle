@@ -117,6 +117,47 @@ function texAnchor() {
   const p = c && isFinite(c[0]) ? S.proj([Math.round(c[0] / step) * step, Math.round(c[1] / step) * step]) : null;
   return { x: p ? p[0] : 0, y: p ? p[1] : 0, dpr: S.dpr || 1 };
 }
+// the colour of the water an island lies in, on the geographical map: the deepest sea area round its label (a sea has no
+// holes for its islands), as geoFill paints it -- kept on the island for the frames after (FOCUS hides it so)
+function islandWater(L, i, dep) {
+  const f = L.land[i], key = dark() ? "waterDark" : "waterLight";
+  if (f[key]) return f[key];
+  const ll = f.properties.label || d3.geoCentroid(f);
+  let best = -1, c = css("--sea");
+  for (const j of query(trees.areas, [[ll[0], ll[1], ll[0], ll[1]]])) {
+    const p = L.areas[j].properties;
+    if (p.mask === "water" && GEO[p.kind] && dep[j] > best && d3.geoContains(L.areas[j], ll)) { best = dep[j]; c = shade(geoColour(p.kind), DEPTH_SHADE[Math.min(dep[j], DEPTH_SHADE.length - 1)]); }
+  }
+  return (f[key] = c);
+}
+// FOCUS: is this piece of land an island left out of islands.main.csv? A named island by its own row; a piece of no name
+// (Borneo's land: its name is a row of the areas -- "areas 775") kept when a point inside it lies in an island that is in
+// the main file -- worked out once, kept on the piece
+function landOut(L, i) {
+  const f = L.land[i], p = f.properties;
+  if (!p.unfocused) return false;
+  if (p.name) return true;
+  if (f.focusKeep === undefined) {
+    const ll = inside(f);
+    f.focusKeep = !!ll && query(trees.areas, [[ll[0], ll[1], ll[0], ll[1]]]).some((j) => { const q = L.areas[j].properties;
+      return q.kind === "island" && !q.unfocused && d3.geoContains(L.areas[j], ll); });
+  }
+  return !f.focusKeep;
+}
+// a point inside a piece of land: its centroid, else the middle of a chord across its outer ring that lies inside
+function inside(f) {
+  const c = d3.geoCentroid(f);
+  if (d3.geoContains(f, c)) return c;
+  const g = f.geometry, ring = g && (g.type === "Polygon" ? g.coordinates[0] : g.type === "MultiPolygon" ? g.coordinates[0][0] : null);
+  if (!ring || ring.length < 4) return null;
+  const n = ring.length - 1;
+  for (let k = 0; k < n; k += Math.max(1, n >> 4)) for (const d of [n >> 1, n >> 2, n >> 3]) {
+    const a = ring[k], b = ring[(k + d) % n], m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+    if (d3.geoContains(f, m)) return m;
+  }
+  return null;
+}
+const FOCUSED = new Set(["rivers", "lakes", "land", "areas"]);   // (the shapes the F key hides when their list's main file leaves them out: an island is land and an area)
 export function drawMap(fast) {
   const t0 = performance.now();
   if (S.proj) { syncProj(); drawScale(); }
@@ -141,7 +182,7 @@ export function drawMap(fast) {
   main(() => { ctx.beginPath(); S.path({ type: "Sphere" }); ctx.fillStyle = css("--sea"); ctx.fill(); });
   if (!S.src) return compose(F);
   const L = Map0, boxes = viewBoxes(), dk = dark();
-  const v = (k) => query(trees[k], boxes);
+  const v = (k) => { const ids = query(trees[k], boxes); return S.focus && FOCUSED.has(k) ? ids.filter((i) => !(k === "land" ? landOut(L, i) : L[k][i].properties.unfocused)) : ids; };   // (FOCUS: a river, a lake, an island not in its list's main file not drawn -- data.js outOfFocus)
   const m = mode(), geo = m === "geographical", political = m === "political", rk = rankMap(), tz = m === "timezones" && !rk;
   const themed = (m === "language" || m === "density") && !rk;     // (a ranking shown: its colours the only ones)
   const rankFill = (alpha) => {                                    // (ranks.js: what the list ranks, in its shades)
@@ -216,6 +257,12 @@ export function drawMap(fast) {
   const lc = geo && on("areas") ? geoColour("lake") : css("--sea");
   if (on("land")) { F.water.ink.push(lc); fillAll(L.lakes, v("lakes"), lc);   // (a lake as blue as the seas: on the geographical map theirs)
     const c = coastAt(lv); stroke(c.lines, query(c.tree, boxes), css("--line"), 0.6); }
+  if (S.focus && on("land")) {                                      // (FOCUS: an island not in islands.main.csv not drawn -- painted over as
+    const hid = query(trees.land, boxes).filter((i) => landOut(L, i) && L.land[i].has(lv));   // the water round it, its
+    const dep = geo && on("areas") ? areaDepths(L.areas) : null, by = {};                                     // country's colour and coast under)
+    for (const i of hid) (by[dep ? islandWater(L, i, dep) : css("--sea")] ??= []).push(i);
+    for (const c in by) { fillAll(L.land, by[c], c); stroke(L.land, by[c], c, 1.5); }
+  }
   // (a city's detail map, zoomed in close on it -- city.js: not in a game, nor on the historical or biogeographic map)
   const C = on("citymaps") && !game.open && m !== "history" && m !== "bio" && !rk ? cityShown(fast, redraw) : null;
   if (C) cityAreas(C, boxes, fillAll, stroke, fast);

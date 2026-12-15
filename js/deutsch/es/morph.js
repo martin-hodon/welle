@@ -55,9 +55,15 @@ export async function loadMorphology(url) {
   const own = (verb) => {
     const v = irr.get(verb);
     if (!v?.like) return v ?? null;
-    const base = own(v.like), pre = verb.slice(0, verb.length - v.like.length);
+    const base = own(v.like);
+    // (the two words' differing beginnings: what is the same at their ends stays -- tradurre like produrre: tra- for
+    //  pro- (traduco); inscribir like escribir: ins- for es- (inscrito); a plain prefix: mantener like tener)
+    let k = 0;
+    while (k < verb.length && k < v.like.length && verb[verb.length - 1 - k] === v.like[v.like.length - 1 - k]) k++;
+    const pre = verb.slice(0, verb.length - k), old = v.like.slice(0, v.like.length - k);
     if (!base) return v;
-    const add = (x) => (Array.isArray(x) ? x.map((f) => (f === "-" ? f : pre + f)) : typeof x === "string" ? pre + x : x);
+    const swap = (f) => pre + (f.startsWith(old) ? f.slice(old.length) : f);
+    const add = (x) => (Array.isArray(x) ? x.map((f) => (f === "-" ? f : swap(f))) : typeof x === "string" ? swap(x) : x);
     return { ...Object.fromEntries(Object.entries(base).map(([k, x]) => [k, k === "model" ? x : add(x)])), ...Object.fromEntries(Object.entries(v).filter(([k]) => k !== "like")) };
   };
 
@@ -100,7 +106,7 @@ export async function loadMorphology(url) {
     const stressed = p === 0 || p === 1 || p === 2 || p === 5;
     if ((tense === "pres" || tense === "subj") && stressed) {
       if (model === "e>ie") st = change(stem, "e", "ie");
-      else if (model === "o>ue") st = /^o/.test(stem) ? "hue" + stem.slice(1) : change(stem, "o", "ue");
+      else if (model === "o>ue") st = /^o/.test(stem) ? "hue" + stem.slice(1) : change(stem, "o", "ue").replace(/gue(?=[^e]*$)/, "güe");   // (avergüenzo, agüero: the u heard)
       else if (model === "u>ue") st = change(stem, "u", "ue");
       else if (model === "i>ie") st = change(stem, "i", "ie");
       else if (model === "e>i") st = change(stem, "e", "i");
@@ -117,5 +123,7 @@ export async function loadMorphology(url) {
     if (tense === "pret" && /[aeo]$/.test(st) && cls !== "ar") return st + ["í", "íste", "yó", "ímos", "ísteis", "yeron"][p];   // (leí, leíste, leyó)
     return spell(st, e[p], cls);
   }
-  return { conj, irregular: (v) => own(v.replace(/se$/, "")) };
+  // (after ñ and ll the ending's unstressed i is not written: tiñó, tiñeron, tiñendo, bulló -- not tiñió)
+  const after = (f, tense) => (typeof f === "string" && /^(pret|ger|subjimpf)$/.test(tense) ? f.replace(/(ñ|ll)i(?=[eéó])/g, "$1") : f);
+  return { conj: (verb, tense, p, o) => after(conj(verb, tense, p, o), tense), irregular: (v) => own(v.replace(/se$/, "")) };
 }

@@ -41,7 +41,7 @@ export async function loadDictionary(dictionaryUrl, orderUrl, lang = "de") {
     entry.cid = entry.concept.replace(/ /g, "_");             // ... as a token of the world's data (tešiť_sa)
     entry.order = order;                                      // file order: a main word, then its family
     entry.sense = (senses[`${entry.word}|${entry.pos}`] = (senses[`${entry.word}|${entry.pos}`] ?? -1) + 1);   // 0 its word's first sense, 1 another (schlagen: biť, rozbiť ...)
-    entry.rank = rankOf.get(`${entry.word}|${entry.pos}`) ?? Infinity;   // 1 = the commonest word
+    entry.rank = rankOf.get(`${entry.word}|${entry.pos}`) ?? (entry.pos === "AV" ? rankOf.get(`${entry.word}|AN`) : undefined) ?? Infinity;   // 1 = the commonest word (an adverb made of an adjective, langsam: the adjective's -- one word, counted once)
     entry.lang = lang;
     return entry;
   });

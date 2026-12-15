@@ -27,7 +27,6 @@
 2 N равновесие [rəvnɐˈvʲesʲɪjə], с, равновесия = rovnováha
 2 N баланс [bɐˈlans], м, балансы = rovnováha
 2 V выпрямлять [vɨprʲɪmˈlʲatʲ], выпрямить = vzpriamiť
-2 PHR ходить на цыпочках [xɐˈdʲitʲ nə ˈtsɨpətɕkəx] = chodiť po špičkách
 2 V отдаляться [ɐdːɐˈlʲatsə], отдалиться = vzďaľovať sa
 2 V на|гибаться [nəɡʲɪˈbatsə], нагнуться = zohnúť sa
 2 V кланяться [ˈklanʲətsə], поклониться (Д) = pokloniť sa
@@ -46,9 +45,7 @@
 3 V потягиваться [pɐˈtʲaɡʲɪvətsə], потянуться = vystierať sa
 3 AV верхом [vʲɪrˈxom] = obkročmo
 3 V лежать на животе [lʲɪˈʐatʲ nə ʐɨvɐˈtʲe], - = ležať na bruchu
-3 PHR с опущенной головой [s ɐˈpuɕːɪnːəj ɡəlɐˈvoj] = so sklonenou hlavou
 3 AN согнутый [ˈsoɡnutɨj] = skrčený
-3 PHR на цыпочках [nə ˈtsɨpətɕkəx] = chodiť po špičkách
 
 # running-and-jumping
 1 V прыгать [ˈprɨɡətʲ], прыгнуть = skákať
@@ -313,6 +310,7 @@
 2 V отрезать [ɐtrʲɪˈzatʲ], отрезать = odrezať
 2 V вырезать [vɨrʲɪˈzatʲ], вырезать = vystrihnúť
 2 V колоть [kɐˈlotʲ], уколоть = bodať
+2 V колоть [kɐˈlotʲ], уколоть = pichnúť
 2 V жалить [ˈʐalʲɪtʲ], ужалить = bodať
 2 V полировать [pəlʲɪˈrovətʲ], отполировать = leštiť
 2 V мазать [ˈmazətʲ], намазать = mazať
@@ -386,7 +384,6 @@
 2 V вращать [vrɐˈɕːatʲ], - = otáčať
 2 V скручивать [ˈskrutɕɪvətʲ], скрутить = skrútiť
 2 V вздрагивать [ˈvzdraɡʲɪvətʲ], вздрогнуть = trhnúť sa
-2 PHR пожать плечами [pɐˈʐatʲ plʲɪˈtɕamʲɪ] = pokrčiť plecami
 2 V вздрагивать [ˈvzdraɡʲɪvətʲ], вздрогнуть = striasť sa
 2 V моргать [mɐrˈɡatʲ], моргнуть = žmurkať
 2 V подмигивать [pədˈmʲiɡʲɪvətʲ], подмигнуть (Д) = žmurkať

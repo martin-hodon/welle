@@ -85,8 +85,6 @@
 2 V employer [ɑ̃plwaˈje] = zamestnať
 2 V licencier [lisɑ̃ˈsje] = prepustiť (z práce)
 2 N le licenciement [lisɑ̃siˈmɑ̃], licenciements = prepustenie
-2 PHR partir à la retraite [paʁˈtiʁ a la ʁəˈtʁɛt] = odísť do dôchodku
-2 PHR prendre sa retraite [pʁɑ̃dʁ sa ʁəˈtʁɛt] = odísť do dôchodku
 2 N le retraité [ʁətʁɛˈte], retraités = dôchodca
 2 N la retraite [ʁəˈtʁɛt], retraites = odpočinok
 2 N l'entretien d'embauche (m) [ɑ̃tʁəˈtjɛ̃ dɑ̃ˈboʃ], entretiens d'embauche = pracovný pohovor

@@ -63,7 +63,6 @@
 2 V 弄伤 [nòngshāng] = zraniť
 2 N 伤 [shāng], 处 = zranenie
 2 AN 受|伤 [shòushāng] = zranený
-2 PHR 淤青 [yūqīng] = modrina
 2 N 伤疤 [shāngbā], 道 = jazva
 2 V 肿 [zhǒng] = napúchať
 2 N 出血 [chūxuè], - = krvácanie
@@ -71,7 +70,6 @@
 2 N 伤员 [shāngyuán], 名 = zranený
 3 N 伤者 [shāngzhě], 名 = zranený
 3 AN 脆弱 [cuìruò] = zraniteľný
-3 PHR 瘀伤 [yūshāng] = modrina
 3 N 挫伤 [cuòshāng], 处 = pomliaždenina
 3 N 疤痕 [bāhén], 道 = jazva
 3 N 肿胀 [zhǒngzhàng], - = opuch
@@ -138,7 +136,6 @@
 2 AN 恶心 [ěxin] = nevoľný
 2 N 恶心 [ěxin], - = nevoľnosť
 2 V 吐 [tù] = zvracať
-2 PHR 晕倒 [yūndǎo] = omdlieť
 2 AN 失眠 [shīmián] = nespavý
 2 N 失眠 [shīmián], - = nespavosť
 2 N 障碍 [zhàng'ài], 种 = porucha
@@ -185,10 +182,8 @@
 3 AN 松弛 [sōngchí] = ochabnutý
 3 AN 微醺 [wēixūn] = podnapitý
 3 N 宫缩 [gōngsuō], 次 = kontrakcia
-3 PHR 昏倒 [hūndǎo] = omdlieť
 
 # medical-care
-1 PHR 醒过来 [xǐngguòlai] = prebrať sa
 2 AN 瞎 [xiā] = slepý
 2 AN 残疾 [cánjí] = zdravotne postihnutý
 2 N 残疾 [cánjí], - = postihnutie
@@ -216,7 +211,6 @@
 3 V 施用 [shīyòng] = aplikovať
 3 V 重创 [zhòngchuāng] = zdecimovať
 3 AN 看得见 [kàndejiàn] = vidiaci
-3 PHR 苏醒 [sūxǐng] = prebrať sa
 3 AN 独眼 [dúyǎn] = jednooký
 3 AN 癞皮 [làipí] = prašivý
 

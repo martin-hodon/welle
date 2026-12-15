@@ -171,7 +171,7 @@ ks-seal-brown            #532   # ia-arms, il-seal, ks-seal, mb-arms
 wv-brown                 #531   # PN, wv-arms
 me-brown                 #432   # de-arms, me-arms
 chocolate                #520   # fk-mast, fk-ship
-ks-flower-brown          #420   # ks-flower, sk-petal
+ks-flower-brown          #420   # ks-flower
 mid-brown                #321   # 6 uses
 mb-brown                 #210   # mb-arms
 

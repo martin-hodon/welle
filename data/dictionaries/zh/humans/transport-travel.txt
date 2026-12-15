@@ -23,7 +23,6 @@
 2 N 摩托车 [mótuōchē], 辆 = motocykel
 2 N 手推车 [shǒutuīchē], 辆 = kára
 2 N 马车 [mǎchē], 辆 = koč
-2 PHR 在船上 [zài chuánshang] = na palube
 2 N 货船 [huòchuán], 艘 = nákladný čln
 2 N 直升机 [zhíshēngjī], 架 = vrtuľník
 2 N 直升机 [zhíshēngjī], 架 = helikoptéra
@@ -465,7 +464,6 @@
 1 N 行李箱 [xínglixiāng], 个 = kufor
 1 N 箱子 [xiāngzi], 个 = kufor
 1 N 国外 [guówài], - = zahraničie
-1 PHR 在国外 [zài guówài] = v zahraničí
 1 N 护照 [hùzhào], 本 = pas
 1 N 身份证 [shēnfènzhèng], 张 = občiansky preukaz
 1 N 地图 [dìtú], 张 = mapa

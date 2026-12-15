@@ -101,7 +101,6 @@
 2 AN assonnato [asːoˈnːaːto], assonnata = ospalý
 2 V dormire troppo [dorˈmiːre ˈtrɔpːo] = prespať
 2 V fare una bella dormita [ˈfaːre ˈuːna ˈbɛlːa dorˈmiːta], irr, fatto = vyspať sa
-2 PHR andare in letargo [anˈdaːre in leˈtarɡo] = prezimovať
 2 V risvegliarsi [rizveˈʎːarsi] = prebudiť sa
 2 V riposare [ripoˈzaːre] = odpočívať
 2 V rilassarsi [rilaˈsːarsi] = oddýchnuť si
@@ -119,7 +118,6 @@
 2 N il pisolino [pizoˈliːno], pisolini = zdriemnutie
 2 N lo sbadiglio [zbaˈdiʎʎo], sbadigli = zívnutie
 3 AN sonnolento [sonːoˈlɛnto], sonnolenta = ospalý
-3 PHR ibernare [iberˈnaːre] = prezimovať
 3 AN instancabile [instaŋˈkaːbile] = neúnavný
 3 AN sfinito [sfiˈniːto], sfinita = vyčerpaný
 3 V sfinire [sfiˈniːre], isc = vysiliť
@@ -227,7 +225,6 @@
 1 V finire di bere [fiˈniːre di ˈbeːre] = vypiť
 1 N la fame [ˈfaːme], - = hlad
 1 N la sete [ˈseːte], - = smäd
-1 PHR buon appetito [bwɔn apːeˈtiːto] = dobrú chuť
 1 V dare da mangiare [ˈdaːre da manˈdʒaːre], irr (a) = kŕmiť
 1 N il cibo [ˈtʃiːbo], cibi = potrava
 1 V mangiare troppo [manˈdʒaːre ˈtropːo] = prejesť sa

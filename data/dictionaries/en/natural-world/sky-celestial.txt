@@ -27,7 +27,6 @@
 2 N galaxy [ˈɡæləksi], galaxies = galaxia
 2 N orbit [ˈɔːbɪt], orbits = obežná dráha
 2 N Milky Way [ˌmɪlki ˈweɪ], - = Mliečna cesta
-2 PHR black hole [ˌblæk ˈhəʊl] = čierna diera
 2 N universe [ˈjuːnɪvɜːs], universes = vesmír
 3 N sun|beam [ˈsʌnbiːm], sunbeams = slnečný lúč
 3 N ray of sunshine [ˈreɪ əv ˈsʌnʃaɪn], rays of sunshine = slnečný lúč
@@ -43,7 +42,6 @@
 3 N meteor [ˈmiːtiə], meteors = meteor
 3 N meteorite [ˈmiːtiəraɪt], meteorites = meteorit
 3 N asteroid [ˈæstərɔɪd], asteroids = asteroid
-3 PHR nebula [ˈnebjələ] = hmlovina
 3 N moon|set [ˈmuːnset], moonsets = západ mesiaca
 3 N eclipse [ɪˈklɪps], eclipses = zatmenie
 

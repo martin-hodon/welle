@@ -172,14 +172,10 @@
 1 AN dobrowolny [dɔbrɔˈvɔlnɨ] = dobrovoľný
 2 V pobierać się [pɔˈbʲɛratɕ ɕɛ], pobrać się = oženiť sa
 2 N wesele [vɛˈsɛlɛ], n, wesela = sobáš
-2 PHR prosić o rękę [ˈprɔɕitɕ ɔ ˈrɛŋkɛ] = požiadať o ruku
-2 PHR oświadczyć się [ɔɕˈfʲattʂɨtɕ ɕɛ] = požiadať o ruku
 2 N małżonek [mawˈʐɔnɛk], m, małżonkowie = manželský partner
 2 N para małżeńska [ˈpara mawˈʐɛɲska], ż, pary małżeńskie = manželský pár
 2 N małżeństwo [mawˈʐɛɲstfɔ], n, małżeństwa = manželský pár
 2 N rozwód [ˈrɔzvut], m, rozwody = rozvod
-2 PHR rozwieść się [ˈrɔzvʲɛɕtɕ ɕɛ] = rozviesť sa
-2 PHR wziąć rozwód [vʑɔɲtɕ ˈrɔzvut] = rozviesť sa
 2 V zaręczać się [zaˈrɛntʂatɕ ɕɛ], zaręczyć się (z + N) = zasnúbiť sa
 2 N zaręczyny [zarɛnˈtʂɨnɨ], lm, zaręczyny = zásnuby
 2 N narzeczony [naʐɛˈtʂɔnɨ], m, narzeczeni = snúbenec
@@ -258,7 +254,6 @@
 2 V witać się [ˈvʲitatɕ ɕɛ], przywitać się = pozdraviť
 2 N pozdrowienie [pɔzdrɔˈvʲɛɲɛ], n, pozdrowienia = pozdrav
 2 N powitanie [pɔvʲiˈtaɲɛ], n, powitania = pozdrav
-2 PHR serdecznie powitać [sɛrˈdɛtɕɲɛ pɔˈvʲitatɕ] = privítať
 2 V towarzyszyć [tɔvaˈʐɨʂɨtɕ], - (C) = sprevádzať
 2 V odprowadzać [ɔtprɔˈvadzatɕ], odprowadzić = sprevádzať
 2 N towarzysz [tɔˈvaʐɨʂ], m, towarzysze = spoločník

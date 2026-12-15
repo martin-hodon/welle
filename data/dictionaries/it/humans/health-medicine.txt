@@ -63,7 +63,6 @@
 1 N la ferita [feˈriːta], ferite = zranenie
 1 AN ferito [feˈriːto], ferita = zranený
 1 N il ferito [feˈriːto], feriti = zranený
-1 PHR il livido [il ˈliːvido] = modrina
 1 V gonfiarsi [ɡonˈfjarsi] = napúchať
 1 N il gonfiore [ɡonˈfjoːre], gonfiori = opuch
 1 N la frattura [fraˈtːuːra], fratture = zlom
@@ -128,7 +127,6 @@
 1 N l'antidolorifico (m) [antidoloˈriːfiko], antidolorifici = liek proti bolesti
 1 N il sintomo [ˈsintomo], sintomi = symptóm
 1 V vomitare [vomiˈtaːre] = zvracať
-1 PHR svenire [zveˈniːre] = omdlieť
 1 V soffrire [soˈfːriːre], sofferto (di) = trpieť
 1 N il disturbo [disˈturbo], disturbi = porucha
 1 AN senza problemi [ˈsɛntsa proˈbleːmi] = bez porúch
@@ -158,7 +156,6 @@
 2 N la nausea [ˈnauzea], nausee = nevoľnosť
 2 N lo svenimento [zveniˈmento], svenimenti = mdloba
 2 AN svenuto [zveˈnuːto], svenuta = v mdlobách
-2 PHR perdere i sensi [ˈpɛrdere i ˈsɛnsi] = omdlieť
 2 AN incosciente [inkoˈʃːɛnte] = v bezvedomí
 2 V subire [suˈbiːre], isc = utrpieť
 2 V soffrire [soˈfːriːre], sofferto = utrpieť
@@ -211,8 +208,6 @@
 2 V compromettere [komproˈmetːere], irr, compromesso = narušiť
 2 V pregiudicare [predʒudiˈkaːre] = narušiť
 2 V somministrare [somːiniˈstraːre] = aplikovať
-2 PHR riprendere i sensi [riˈprɛndere i ˈsɛnsi] = prebrať sa
-2 PHR rinvenire [rinveˈniːre] = prebrať sa
 3 V intralciare [intralˈtʃaːre] = prekážať
 3 AN invalido [inˈvaːlido], invalida = zdravotne postihnutý
 3 V decimare [detʃiˈmaːre] = zdecimovať

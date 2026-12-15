@@ -9,13 +9,10 @@
 1 P что угодно [ʂto uˈɡodnə] = čokoľvek
 1 P что-то [ˈʂtotə] = čosi
 1 P всё [fsʲo] = všetko
-1 PHR прежде всего [ˈprʲeʐdʲɪ fsʲɪˈvo] = predovšetkým
 1 N ситуация [sʲɪtuˈatsɨjə], ж, ситуации = situácia
 1 N состояние [səstɐˈjanʲɪjə], с, состояния = stav
 1 N условие [uˈslovʲɪjə], с, условия = podmienka
 1 N случай [ˈslutɕɪj], м, случаи = prípad
-1 PHR в любом случае [v lʲuˈbom ˈslutɕɪjɪ] = v každom prípade
-1 PHR ни в коем случае [nʲi f ˈkojɪm ˈslutɕɪjɪ] = v žiadnom prípade
 1 V происходить [prəɪsxɐˈdʲitʲ], произойти = uskutočniť sa
 1 V работать [rɐˈbotətʲ], - = fungovať
 1 AV случайно [sluˈtɕajnə] = náhodne
@@ -35,10 +32,8 @@
 2 N отсутствие [ɐtˈsutstvʲɪjə], с, - = neprítomnosť
 2 P ничто [nʲɪˈʂto] = nič
 2 P что-нибудь [ʂtənʲɪˈbutʲ] = čokoľvek
-2 PHR состояться [səstɐˈjatsə] = uskutočniť sa
 2 AN условный [uˈslovnɨj] = podmienený
 2 N обстоятельство [ɐpstɐˈjatʲɪlʲstvə], с, обстоятельства = okolnosť
-2 PHR при определённых обстоятельствах [prʲɪ ɐprʲɪdʲɪˈlʲonːɨx ɐpstɐˈjatʲɪlʲstvəx] = za určitých okolností
 2 N случайность [sluˈtɕajnəstʲ], ж, случайности = náhoda
 2 N совпадение [səfpɐˈdʲenʲɪjə], с, совпадения = náhoda
 2 AN случайный [sluˈtɕajnɨj] = náhodný
@@ -208,7 +203,6 @@
 2 N восстановление [vəstənɐˈvlʲenʲɪjə], с, восстановления = obnovenie
 2 V обновлять [ɐbnɐˈvlʲatʲ], обновить (В) = obnoviť (nahradiť novým)
 2 N обновление [ɐbnɐˈvlʲenʲɪjə], с, обновления = obnova
-2 PHR отменить [ɐtmʲɪˈnʲitʲ] = zrušiť
 2 AN изменчивый [ɪzˈmʲentɕɪvɨj] = premenlivý
 2 V за|менять [zəmʲɪˈnʲatʲ], заменить (В) = vymeniť
 2 V обменивать [ɐbˈmʲenʲɪvətʲ], обменять (В) = vymeniť
@@ -380,7 +374,6 @@
 1 AV иначе [ˈinətɕɪ] = inak (iným spôsobom)
 1 AV по-другому [pədruˈɡomu] = inak (iným spôsobom)
 1 N сравнение [srɐˈvnʲenʲɪjə], с, сравнения = porovnanie
-1 PHR по сравнению с [pə srɐˈvnʲenʲɪju s] (Т) = v porovnaní s
 1 AV похоже [pɐˈxoʐɨ] = podobne
 1 AV наоборот [nəɐbɐˈrot] = opačne
 2 AN равный [ˈravnɨj] = rovnaký
@@ -396,14 +389,12 @@
 2 AN подобный [pɐˈdobnɨj] (Д) = podobný
 2 N сходство [ˈsxotstvə], с, сходства = podobnosť
 2 N контраст [kɐnˈtrast], м, контрасты = kontrast
-2 PHR среди прочего [srʲɪˈdʲi ˈprotɕɪvə] = okrem iného
 2 N противоположность [prətʲɪvəpɐˈloʐnəstʲ], ж, противоположности = opak
 2 AN противоположный [prətʲɪvəpɐˈloʐnɨj] = opačný
 2 AN обратный [ɐbˈratnɨj] = opačný
 2 V соответствовать [səɐtˈvʲetstvəvətʲ], - (Д) = zodpovedať
 2 AN соответствующий [səɐtˈvʲetstvujuɕːɪj] = zodpovedajúci
 2 N противоположность [prətʲɪvəpɐˈloʐnəstʲ], ж, противоположности = protiklad
-2 PHR в отличие от [v ɐtˈlʲitɕɪjɪ ɐt] (Р) = na rozdiel od
 2 AN противоположный [prətʲɪvəpɐˈloʐnɨj] = protichodný
 2 AN противоречивый [prətʲɪvərʲɪˈtɕivɨj] = protichodný
 2 N согласие [sɐˈɡlasʲɪjə], с, - = zhoda
@@ -429,9 +420,7 @@
 1 AN новый [ˈnovɨj] = novodobý
 1 N тип [tʲip], м, типы = typ
 1 N способ [ˈsposəp], м, способы = spôsob
-1 PHR таким образом [tɐˈkʲim ˈobrəzəm] = takto
 1 N пример [prʲɪˈmʲer], м, примеры = príklad
-1 PHR например [nəprʲɪˈmʲer] = napríklad
 1 AV например [nəprʲɪˈmʲer] = napríklad
 1 N порядок [pɐˈrʲadək], м, порядки = poradie
 1 N группа [ˈɡrupə], ж, группы = skupina
@@ -449,7 +438,6 @@
 2 N сорт [sort], м, сорта = druh
 2 AN современный [səvrʲɪˈmʲenːɨj] = novodobý
 2 N категория [kətʲɪˈɡorʲɪjə], ж, категории = kategória
-2 PHR манера [mɐˈnʲerə] = spôsob
 2 N средство [ˈsrʲetstvə], с, средства = prostriedok
 2 AN образцовый [ɐbrɐˈtsovɨj] = vzorový
 2 N серия [ˈsʲerʲɪjə], ж, серии = séria
@@ -509,8 +497,6 @@
 2 N сочетание [sətɕɪˈtanʲɪjə], с, сочетания = kombinácia
 2 AN зависимый [zɐˈvʲisʲɪmɨj] (от + Р) = závislý (od niečoho)
 2 N зависимость [zɐˈvʲisʲɪməstʲ], ж, зависимости (от + Р) = závislosť (vzťah)
-2 PHR в отношении [v ɐtnɐˈʂɛnʲɪɪ] (Р) = vzhľadom na
-2 PHR относительно [ɐtnɐˈsʲitʲɪlʲnə] (Р) = vzhľadom na
 2 N под|ключение [pətklʲuˈtɕenʲɪjə], с, подключения = pripojenie
 2 N при|соединение [prʲɪsəjɪdʲɪˈnʲenʲɪjə], с, присоединения = pripojenie
 2 V присоединяться [prʲɪsəjɪdʲɪˈnʲatsə], присоединиться (к + Д) = pripojiť sa
@@ -674,7 +660,6 @@
 2 N сопротивление [səprətʲɪˈvlʲenʲɪjə], с, сопротивления = odpor
 2 AN устойчивый [uˈstojtɕɪvɨj] (к + Д) = odolný
 2 N распоряжение [rəspərʲɪˈʐɛnʲɪjə], с, распоряжения = dispozícia
-2 PHR в распоряжении [v rəspərʲɪˈʐɛnʲɪɪ] (Р) = k dispozícii
 2 V затрагивать [zɐˈtraɡʲɪvətʲ], затронуть (В) = týkať sa
 2 N доступ [ˈdostup], м, - = prístup
 2 N расстояние [rəsːtɐˈjanʲɪjə], с, расстояния = odstup
@@ -706,7 +691,6 @@
 
 # transfer-basic-verbs
 1 V давать [dɐˈvatʲ], дать (Д) = dať
-1 PHR есть [jestʲ] = je
 1 N результат [rʲɪzulʲˈtat], м, результаты = výsledok
 1 V сдавать [zdɐˈvatʲ], сдать = odovzdať
 1 V передавать [pʲɪrʲɪdɐˈvatʲ], передать (Д) = odovzdať
@@ -914,7 +898,6 @@
 2 V нести ответственность [nʲɪˈstʲi ɐˈtvʲetstvʲɪnːəstʲ], - (за + В) = niesť zodpovednosť za
 2 V регулировать [rʲɪɡuˈlʲirəvətʲ], отрегулировать = regulovať
 2 N регулировка [rʲɪɡulʲɪˈrofkə], ж, регулировки = úprava
-2 PHR как правило [kak ˈpravʲɪlə] = spravidla
 2 V представлять [prʲɪtstɐvˈlʲatʲ], представить = predložiť
 2 N образец [ɐbrɐˈzʲets], м, образцы = predloha
 2 N шаблон [ʂɐˈblon], м, шаблоны = predloha

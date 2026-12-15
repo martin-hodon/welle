@@ -108,9 +108,9 @@
 1 N das Öl [øːl], Öle = olej
 - 2 N das Oliven|öl [oˈliːvənøːl], Olivenöle = olivový olej
 1 N das Salz [zalts], Salze = soľ
-- 2 V salzen [ˈzaltsən], salzt/salzte/gesalzen [zaltst/ˈzaltstə/ɡəˈzaltsən], hat = soliť, osoliť
+- 2 V salzen [ˈzaltsən], hat = soliť, osoliť
 - 2 AN salzig [ˈzaltsɪç] = slaný
-- 3 V ver|salzen [fɛɐˈzaltsən], versalzt/versalzte/versalzen [fɛɐˈzaltst/fɛɐˈzaltstə/fɛɐˈzaltsən], hat (A) = presoliť
+- 3 V ver|salzen [fɛɐˈzaltsən], hat (A) = presoliť
 1 N der Zucker [ˈtsʊkɐ], - = cukor
 2 N das Müsli [ˈmyːsli], Müslis = müsli
 2 N der Quark [kvaʁk], - = tvaroh
@@ -439,11 +439,11 @@
 3 V stampfen [ˈʃtampfən], hat/ist = tĺcť, dupať
 3 V ver|zehren [fɛɐˈtseːʁən], hat (A) = skonzumovať, zjesť
 3 V garnieren [ɡaʁˈniːʁən], hat (A) = garnírovať, ozdobiť
-3 V gerinnen [ɡəˈʁɪnən], gerinnt/gerann/geronnen [ɡəˈʁɪnt/ɡəˈʁan/ɡəˈʁɔnən], ist = zraziť sa (mlieko)
+3 V ge|rinnen [ɡəˈʁɪnən], gerinnt/gerann/geronnen [ɡəˈʁɪnt/ɡəˈʁan/ɡəˈʁɔnən], ist = zraziť sa (mlieko)
 3 V an_sengen [ˈanzɛŋən], hat (A) = pripáliť
 3 V zer|lassen [tsɛɐˈlasən], zerlässt/zerließ/zerlassen [tsɛɐˈlɛst/tsɛɐˈliːs/tsɛɐˈlasən], hat (A) = roztopiť
 3 V ent|saften [ɛntˈzaftən], hat (A) = odšťaviť
-3 V gären [ˈɡɛːʁən], gärt/gor/gegoren [ɡɛːɐ̯t/ɡoːɐ̯/ɡəˈɡoːʁən], hat/ist = kvasiť
+3 V gären [ˈɡɛːʁən], hat/ist = kvasiť
 3 N die Gärung [ˈɡɛːʁʊŋ], Gärungen = kvasenie
 3 V sättigen [ˈzɛtɪɡən], hat (A) = zasýtiť
 3 V aus_nehmen [ˈaʊsneːmən], nimmt aus/nahm aus/ausgenommen [nɪmt aʊs/naːm aʊs/ˈaʊsɡənɔmən], hat (A) = vyvrhnúť

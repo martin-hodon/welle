@@ -1,0 +1,32 @@
+# THE ARTICLES AND DETERMINERS: they agree with the noun in gender and number. Every `@det:` row is the realizer's own
+# (rules/es/neutral.txt `det`, tools/deutsch/grammarcheck.mjs). A table a group, as the Rules view shows it.
+
+art.articles:
+columns = m. sg. | f. sg. | m. pl. | f. pl.
+definido @det:def = el | la | los | las
+indefinido @det:indef = un | una | unos | unas
+
+# a, de and el make one word; not with la, los, las, nor with a name (de El Salvador)
+prep.contractions:
+a + el = al · voy al cine
+de + el = del · el libro del profesor
+
+art.determiners:
+columns = m. sg. | f. sg. | m. pl. | f. pl.
+este @det:this = este | esta | estos | estas
+# near the one spoken to; far from both
+ese = ese | esa | esos | esas
+aquel = aquel | aquella | aquellos | aquellas
+algún @det:some = algún | alguna | algunos | algunas
+ningún @det:no = ningún | ninguna | ningunos | ningunas
+mucho @det:many = mucho | mucha | muchos | muchas
+poco @det:little = poco | poca | pocos | pocas
+todo el @det:all = todo el | toda la | todos los | todas las
+varios @det:several = varios | varias | varios | varias
+cada @det:every = cada | cada | todos los | todas las
+
+# no article: a job or nationality after ser (es médico), an amount of a mass noun (bebo agua), a noun after con / sin
+# of a kind (con azúcar); el before a day (el lunes = on Monday), a title in speech about someone (el señor García)
+art.use:
+sin artículo = es médico · bebo agua · sin azúcar · tengo coche
+el = el lunes · los lunes · el señor García · me gusta el café

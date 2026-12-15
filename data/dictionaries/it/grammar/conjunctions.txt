@@ -1,6 +1,5 @@
 # coordinating
 1 CON e [e] = a
-1 PHR e così via [e koˈzi ˈviːa] = a tak ďalej
 1 CON o [o] = alebo
 1 CON oppure [oˈpːuːre] = alebo
 1 CON o [o] = buď
@@ -10,7 +9,6 @@
 1 CON ma [ma] = ale skôr
 1 CON sia… sia [ˈsiːa ˈsiːa] = ako… tak aj
 1 CON né [ne] = ani
-2 PHR eccetera [etˈtʃɛːtera] = a tak ďalej
 2 CON poiché [pojˈke] = lebo
 2 CON tanto… quanto [ˈtanto ˈkwanto] = ako… tak aj
 2 CON ovvero [oˈvːeːro] = respektíve
@@ -34,7 +32,6 @@
 1 CON ogni volta che [ˈoɲːi ˈvɔlta ke] = vždy keď
 1 CON se [se] = či
 1 CON anche se [ˈaŋke se] = hoci
-1 PHR come se [ˈkoːme se] = akoby
 1 CON quando [ˈkwando] = keď
 1 CON come [ˈkoːme] = ako
 1 CON prima che [ˈpriːma ke] = predtým než
@@ -52,13 +49,11 @@
 2 CON sebbene [seˈbːeːne] = hoci
 2 CON benché [benˈke] = hoci
 2 CON per il fatto che [per il ˈfatːo ke] = tým že
-2 PHR per [per] (+ inf) = aby
 2 CON tanto più che [ˈtanto ˈpju ke] = tým skôr že
 2 CON tanto.. quanto.. [ˈtanto ˈkwanto] = tak… ako
 2 CON così.. come.. [koˈzi ˈkoːme] = tak… ako
 3 CON tanto più che [ˈtanto ˈpju ke] = najmä keďže
 3 CON fintanto che [finˈtanto ke] = dokiaľ
-3 PHR al fine di [al ˈfiːne di] (+ inf) = aby
 
 # connecting-adverbs
 1 AV perciò [perˈtʃɔ] = preto

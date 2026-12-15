@@ -1,0 +1,41 @@
+# THE PREPOSITIONS (the words that take one: the Rules view's list, from the dictionary). A table a group, as the
+# Rules view shows it (js/deutsch/engine/grammarfile.js).
+
+# where something is, where it goes
+prep.place:
+en = en casa · en la mesa · en Madrid
+a = voy a Madrid · llego a casa
+de = soy de España · salgo de casa
+desde ... hasta = desde Madrid hasta Sevilla
+sobre, encima de = el libro está sobre la mesa · encima del armario
+debajo de = debajo de la cama
+delante de, detrás de = delante de la casa · detrás de la puerta
+al lado de, junto a = al lado del banco
+entre = entre la casa y el río
+hacia = camina hacia el mar
+por = paseo por el parque
+
+prep.time:
+a = a las tres · a mediodía
+en = en enero · en verano · en 2020
+el + day = el lunes · el 5 de mayo
+desde = desde ayer · desde hace dos años
+hace = hace dos años
+durante = durante la cena
+antes de, después de = antes de comer · después de la clase
+hasta = hasta mañana
+dentro de = dentro de una hora
+
+# A before a person that is a direct object (veo a María; not veo la casa)
+prep.personal-a:
+a = veo a María · busco a mi hermano · quiero a mis padres
+
+# POR: through, by, because of, in exchange for; PARA: for, in order to, toward, by (a deadline)
+prep.por-para:
+por = paseo por el parque · gracias por todo · lo hizo por amor · por la mañana · dos veces por semana
+para = es para ti · estudio para aprender · salgo para Madrid · para mañana
+
+prep.contractions:
+a + el = al
+de + el = del
+con + mí, ti, sí = conmigo · contigo · consigo

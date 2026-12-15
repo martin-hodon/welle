@@ -1,0 +1,107 @@
+# CHINESE CONJUNCTIONS (the Rules view's list: js/deutsch/engine/lists.js) -- by what they join, each with an example:
+# `word = what it joins, the comma: example`. Every conjunction of the dictionary is here (tools/deutsch/grammarcheck.mjs). Many come in pairs: 因为……所以,
+# 虽然……但是, 如果……就.
+# After the =, a use of the word a part, `|`-separated: what it joins -- `clauses` whole clauses, `members` sentence
+# members, words and phrases --, then the comma at the joint -- `comma`, `no comma`, `comma optional`, `comma if first`
+# (only when the subordinate clause comes first) --, then `:` and an example; a word that does both: two parts.
+
+joining:
+和 = members, no comma: 我和他是朋友。
+跟 = members, no comma: 我跟你一起去。
+与 = members, no comma: 老师与学生
+及 = members, no comma: 老师及学生
+以及 = members, no comma: 中国、日本以及韩国
+并 = clauses, no comma: 他同意并签了字。
+并且 = clauses, comma: 他会说英语，并且会说法语。
+而且 = clauses, comma: 他很聪明，而且很努力。 | members, no comma: 他聪明而且努力。
+而 = clauses, comma: 他很年轻，而经验丰富。 | members, no comma: 简单而有效的方法
+加 = members, no comma: 二加二等于四。
+加上 = clauses, comma: 天很冷，加上下雨，我们没出去。 | members, no comma: 三加上五是八。
+或 = clauses, no comma: 你去或我去都行。 | members, no comma: 今天或明天
+或者 = clauses, no comma: 你可以今天来或者明天来。 | members, no comma: 今天或者明天
+或是 = clauses, no comma: 喝茶或是喝咖啡 | members, no comma: 茶或是咖啡
+或者说 = clauses, comma: 明天，或者说后天。
+还是 = clauses, no comma: 你喝茶还是喝咖啡？ | members, no comma: 茶还是咖啡？
+要么 = clauses, comma: 要么你来，要么我去。 | members, comma: 要么今天，要么明天。
+但 = clauses, comma: 很贵，但很好。
+但是 = clauses, comma: 很贵，但是很好。
+可是 = clauses, comma: 我想去，可是没有时间。
+可 = clauses, comma: 我想去，可没时间。
+只是 = clauses, comma: 很好，只是有点贵。
+而是 = clauses, comma: 他不是不想去，而是没时间。 | members, comma: 不是红的，而是蓝的。
+也不 = clauses, comma: 他不吃，也不喝。
+都不 = clauses, no comma: 他和她都不来。
+何况 = clauses, comma: 大人都不懂，何况孩子。
+况且 = clauses, comma: 太晚了，况且下雨。
+就是说 = clauses, comma: 他是我妈妈的哥哥，就是说，我舅舅。
+这就是说 = clauses, comma: 这就是说，我们要早点走。
+所以 = clauses, comma: 下雨了，所以我没出去。
+因而 = clauses, comma: 他病了，因而没来。
+从而 = clauses, comma: 他努力学习，从而通过了考试。
+以致 = clauses, comma: 他太累，以致睡着了。
+说 = clauses, no comma: 他说明天来。
+
+because:
+因为 = clauses, comma: 因为下雨，所以我没出去。
+由于 = clauses, comma: 由于下雨，比赛取消了。
+既然 = clauses, comma: 既然你来了，就帮帮我吧。
+既 = members, no comma: 他既聪明又努力。
+尤其是因为 = clauses, comma: 我喜欢它，尤其是因为它便宜。
+为了 = clauses, comma: 为了学中文，他去了北京。 | members, no comma: 他为了孩子工作。
+以便 = clauses, comma: 早点走，以便赶上车。
+免得 = clauses, comma: 带上伞，免得淋雨。
+
+if:
+如果 = clauses, comma: 如果下雨，我就不去。
+要是 = clauses, comma: 要是你来，我很高兴。
+假如 = clauses, comma: 假如我有钱，我就买房子。
+若 = clauses, comma: 若有问题，请问我。
+的话 = clauses, comma: 下雨的话，我就不去。
+只要 = clauses, comma: 只要你来，我就高兴。
+只有 = clauses, comma: 只有努力，才能成功。
+除非 = clauses, comma: 除非下雨，我就去。
+万一 = clauses, comma: 万一下雨，怎么办？
+一旦 = clauses, comma: 一旦开始，就不能停。
+是否 = clauses, no comma: 我不知道他是否会来。
+凡是 = members, no comma: 凡是学生都可以参加。
+
+although:
+虽然 = clauses, comma: 虽然下雨，但是我还是去了。
+尽管 = clauses, comma: 尽管很累，他还在工作。
+即使 = clauses, comma: 即使下雨，我也去。
+就算 = clauses, comma: 就算你不来，我也去。
+哪怕 = clauses, comma: 哪怕很难，我也要试试。
+纵使 = clauses, comma: 纵使失败，也不放弃。
+纵然 = clauses, comma: 纵然很难，也要坚持。
+固然 = clauses, comma: 这固然好，但太贵了。
+
+when:
+当 = clauses, comma: 当我回家的时候，他在睡觉。
+的时候 = clauses, comma: 吃饭的时候，不要说话。
+时 = clauses, comma: 下课时，我们去吃饭。
+每当 = clauses, comma: 每当他来，就带花。
+每逢 = clauses, comma: 每逢春节，我们都回家。
+之前 = clauses, comma: 吃饭之前，先洗手。
+以前 = clauses, comma: 来中国以前，我不会说中文。
+之后 = clauses, comma: 下课之后，我们去吃饭。
+以后 = clauses, comma: 来中国以后，我学了中文。
+自从 = clauses, comma: 自从来了北京，我很高兴。
+直到 = clauses, comma: 直到昨天，我才知道。
+等到 = clauses, comma: 等到他来，我们再吃饭。
+刚一 = clauses, comma: 他刚一到，就下雨了。
+一边 = clauses, comma: 他一边吃饭，一边看电视。
+
+like:
+像 = members, no comma: 他像他爸爸一样高。
+如 = members, no comma: 如你所说
+如同 = members, no comma: 如同兄弟
+正如 = clauses, no comma: 正如他说的
+作为 = members, comma: 作为老师，他很好。
+据 = members, comma: 据他说，明天下雨。
+通过 = members, comma: 通过学习，他进步了。
+
+paired:
+一方面 = clauses, comma: 一方面很贵，另一方面很好。
+一部分 = clauses, comma: 一部分人同意，一部分人反对。
+有时 = clauses, comma: 有时笑，有时哭。
+时而 = clauses, comma: 时而晴，时而雨。

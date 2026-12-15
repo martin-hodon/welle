@@ -36,7 +36,6 @@
 3 N back|rest [ˈbækrest], backrests = operadlo
 3 V squat [skwɒt] = čupieť
 3 V sprawl [sprɔːl] = rozvaliť sa
-3 PHR walk on tiptoe [wɔːk ɒn ˈtɪptəʊ] = chodiť po špičkách
 3 V duck [dʌk] = skrčiť sa
 3 V recede [rɪˈsiːd] = vzďaľovať sa
 3 N curtsy [ˈkɜːtsi], curtsies = poklona
@@ -49,7 +48,6 @@
 3 V stretch_out [stretʃ ˈaʊt] = vystierať sa
 3 AV astride [əˈstraɪd] = obkročmo
 3 V lie face down [laɪ ˌfeɪs ˈdaʊn], lay face down/lain face down = ležať na bruchu
-3 PHR with head bowed [wɪð ˌhed ˈbaʊd] = so sklonenou hlavou
 3 AN crouched [kraʊtʃt] = skrčený
 3 AN lying [ˈlaɪɪŋ] = ležiaci
 
@@ -358,6 +356,7 @@
 2 N blade [bleɪd], blades = ostrie
 2 N edge [edʒ], edges = ostrie
 2 V stab [stæb] (sb, sth) = bodať
+2 V prick [prɪk] (sb, sth) = pichnúť
 2 V sting [stɪŋ], stung/stung (sb) = bodať
 2 V tat|too [tæˈtuː] (sb, sth) = tetovať
 2 V pol|ish [ˈpɒlɪʃ] (sth) = leštiť
@@ -447,7 +446,6 @@
 2 V twist [twɪst] (sth) = skrútiť
 2 V twist [twɪst] (sth) = prekrúcať
 2 V nod [nɒd] = prikývnuť
-2 PHR shrug one's shoulders [ʃrʌɡ wʌnz ˈʃəʊldəz] = pokrčiť plecami
 2 N shrug [ʃrʌɡ], shrugs = pokrčenie plecami
 2 V wink [wɪŋk] = žmurkať
 2 V blink [blɪŋk] = žmurkať

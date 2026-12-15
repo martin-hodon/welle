@@ -188,7 +188,6 @@
 2 N shield [ʃiːld], shields = štít
 2 N spear [spɪə], spears = oštep
 2 N arrow [ˈærəʊ], arrows = šíp
-2 PHR bow and arrow [ˌbəʊ ən ˈærəʊ] = luk a šípy
 2 N helmet [ˈhelmɪt], helmets = prilba
 2 N tank [tæŋk], tanks = tank
 2 N sight [saɪt], sights = mieridlo

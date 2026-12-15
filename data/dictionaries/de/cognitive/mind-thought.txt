@@ -51,7 +51,6 @@
 2 N der Be|griff [bəˈɡʁɪf], Begriffe = pojem
 - 2 V be|greifen [bəˈɡʁaɪfən], begreift/begriff/begriffen [bəˈɡʁaɪft/bəˈɡʁɪf/bəˈɡʁɪfən], hat = pochopiť, chápať
 - 3 AN be|greif|lich [bəˈɡʁaɪflɪç] = pochopiteľný
-- 3 PHR im Begriff sein [ɪm bəˈɡʁɪf zaɪn] = byť na pochode, chystať sa
 2 N die Logik [ˈloːɡɪk], - = logika
 - 2 AN logisch [ˈloːɡɪʃ] = logický
 - 3 AN un|logisch [ˈʊnloːɡɪʃ] = nelogický
@@ -67,8 +66,6 @@
 2 V interessieren [ɪntəʁɛˈsiːʁən], hat (sich für A) = zaujímať sa
 - 2 AN interessiert [ɪntəʁɛˈsiːɐt] (an D) = zainteresovaný
 - 2 N der/die Interessierte [ɪntəʁɛˈsiːɐtə], Interessierte = záujemca, záujemkyňa
-2 PHR infrage stellen [ɪnˈfʁaːɡə ˈʃtɛlən] = spochybniť, dať do otázky
-2 PHR infrage kommen [ɪnˈfʁaːɡə ˈkɔmən] = prichádzať do úvahy
 2 N der Kern [kɛʁn], Kerne = podstata
 3 N die Prämisse [pʁɛˈmɪsə], Prämissen = premisa, predpoklad
 3 N der Ein|spruch [ˈaɪnʃpʁʊx], Einsprüche = námietka, protest
@@ -137,7 +134,6 @@
 - 2 AN ideal [ideˈaːl] = ideálny
 1 N die Meinung [ˈmaɪnʊŋ], Meinungen = názor, mienka
 - 1 V meinen [ˈmaɪnən], hat = myslieť si, mať na mysli
-- 2 PHR meiner Meinung nach [ˈmaɪnɐ ˈmaɪnʊŋ naːx] = podľa môjho názoru
 1 V sich vor_stellen [zɪç ˈfoːɐʃtɛlən], hat (D A) = predstaviť si, predstaviť sa
 - 2 N die Vor|stellung [ˈfoːɐʃtɛlʊŋ], Vorstellungen = predstava, názor, predstavenie
 - 3 N die Vor|stellungs|kraft [ˈfoːɐʃtɛlʊŋskʁaft], - = predstavivosť
@@ -165,7 +161,7 @@
 2 V sich ein_bilden [zɪç ˈaɪnbɪldən], hat (D) = predstaviť si
 3 V er|wägen [ɛɐˈvɛːɡən], erwägt/erwog/erwogen [ɛɐˈvɛːkt/ɛɐˈvoːk/ɛɐˈvoːɡən], hat = zvažovať, uvažovať o
 - 3 N die Er|wägung [ɛɐˈvɛːɡʊŋ], Erwägungen = zváženie, úvaha
-- 3 V ab_wägen [ˈapvɛːɡən], wägt ab/wog ab/abgewogen [vɛːkt ap/voːk ap/ˈapɡəvoːɡən], hat = zvážiť, posúdiť
+- 3 V ab_wägen [ˈapvɛːɡən], hat = zvážiť, posúdiť
 3 N die Intuition [ɪntuiˈtsjoːn], Intuitionen = intuícia
 - 3 AN intuitiv [ɪntuiˈtiːf] = intuitívny
 3 V spekulieren [ʃpekuˈliːʁən], hat (über A, auf A) = špekulovať
@@ -224,10 +220,10 @@
 2 V er|kennen [ɛɐˈkɛnən], erkennt/erkannte/erkannt [ɛɐˈkɛnt/ɛɐˈkantə/ɛɐˈkant], hat = rozpoznať, spoznať, uvedomiť si
 - 2 N die Erkenntnis [ɛɐˈkɛntnɪs], Erkenntnisse = poznatok, poznanie
 - 2 AN er|kenn|bar [ɛɐˈkɛnbaːɐ] = rozpoznateľný
-- 2 V an_erkennen [ˈanɛɐkɛnən], erkennt an/erkannte an/anerkannt [ɛɐˈkɛnt an/ɛɐˈkantə an/ˈanɛɐkant], hat = uznať
+- 2 V an_er|kennen [ˈanɛɐkɛnən], erkennt an/erkannte an/anerkannt [ɛɐˈkɛnt an/ɛɐˈkantə an/ˈanɛɐkant], hat = uznať
 - 2 N die Anerkennung [ˈanɐkɛnʊŋ], - = uznanie, ocenenie
 - 3 V wieder_er|kennen [ˈviːdɐɛɐkɛnən], erkennt wieder/erkannte wieder/wiedererkannt [ɛɐˈkɛnt ˈviːdɐ/ɛɐˈkantə ˈviːdɐ/ˈviːdɐɛɐkant], hat = rozpoznať, spoznať, poznať znova
-- 3 V ab_erkennen [ˈapɛɐkɛnən], erkennt ab/erkannte ab/aberkannt [ɛɐˈkɛnt ap/ɛɐˈkantə ap/ˈapɛɐkant], hat (D A) = odňať, uznať za neplatné
+- 3 V ab_er|kennen [ˈapɛɐkɛnən], erkennt ab/erkannte ab/aberkannt [ɛɐˈkɛnt ap/ɛɐˈkantə ap/ˈapɛɐkant], hat (D A) = odňať, uznať za neplatné
 2 AN ver|traut [fɛɐˈtʁaʊt] (mit D) = oboznámený, známy, dôverný
 2 V unter|scheiden [ʊntɐˈʃaɪdən], unterscheidet/unterschied/unterschieden, hat (A, von D) = rozoznať
 3 V ent|ziffern [ɛntˈtsɪfɐn], hat = rozlúštiť, dešifrovať
@@ -294,9 +290,8 @@
 - 3 N der Zyniker [ˈtsyːnɪkɐ], Zyniker = cynik
 3 V validieren [valiˈdiːʁən], hat = validovať, overiť platnosť
 3 V widerlegen [viːdɐˈleːɡən], hat = vyvrátiť
-3 PHR besessen sein [bəˈzɛsən zaɪn] (von D) = byť posadnutý
-- 3 AN besessen [bəˈzɛsən] (von D) = posadnutý
-- 3 N die Besessen|heit [bəˈzɛsənhaɪt], - = posadnutosť
+3 AN besessen [bəˈzɛsən] (von D) = posadnutý
+3 N die Besessen|heit [bəˈzɛsənhaɪt], - = posadnutosť
 3 V würdigen [ˈvʏʁdɪɡən], hat (A) = uznať
 3 V be|gut|achten [bəˈɡuːtaxtən], hat (A) = posúdiť
 3 V ver|zagen [fɛɐˈtsaːɡən], hat = zúfalieť
@@ -329,7 +324,6 @@
 2 V voraus_sehen [foˈʁaʊszeːən], sieht voraus/sah voraus/vorausgesehen [ziːt foˈʁaʊs/zaː foˈʁaʊs/foˈʁaʊsɡəzeːən], hat = predvídať
 - 2 AN voraus|sicht|lich [foˈʁaʊszɪçtlɪç] = predpokladaný, pravdepodobný
 2 N die Ahnung [ˈaːnʊŋ], Ahnungen = tušenie, poňatie
-- 1 PHR keine Ahnung [ˈkaɪnə ˈaːnʊŋ] = neviem, nemám páru
 - 2 V ahnen [ˈaːnən], hat = tušiť
 - 3 AN ahnungs|los [ˈaːnʊŋsloːs] = nič netušiaci
 - 3 V er|ahnen [ɛɐˈaːnən], hat (A) = tušiť

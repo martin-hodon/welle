@@ -129,7 +129,6 @@
 1 V heiraten [ˈhaɪʁaːtən], hat (A) = oženiť sa, vydať sa, zobrať sa
 - 2 N die Heirat [ˈhaɪʁaːt], Heiraten = sobáš, svadba
 - 2 AN verheiratet [fɛɐˈhaɪʁaːtət] (mit D) = ženatý, vydatá
-- 3 PHR einen Heirats|an|trag machen [ˈaɪnən ˈhaɪʁaːtsantʁaːk ˈmaxən] (D) = požiadať o ruku
 1 N der Freund [fʁɔʏnt], Freunde = priateľ, kamarát
 - 1 N die Freundin [ˈfʁɔʏndɪn], Freundinnen = priateľka, kamarátka
 - 1 AN freund|lich [ˈfʁɔʏntlɪç] = priateľský, milý
@@ -154,7 +153,6 @@
 - 3 N der Ehe|bruch [ˈeːəbʁʊx], Ehebrüche = cudzoložstvo
 2 N die Scheidung [ˈʃaɪdʊŋ], Scheidungen = rozvod
 - 2 AN geschieden [ɡəˈʃiːdən] = rozvedený
-- 2 PHR sich scheiden lassen [zɪç ˈʃaɪdən ˈlasən] (von D) = rozviesť sa
 2 V sich ver|ab|reden [zɪç fɛɐˈapʁeːdən], hat (mit D) = dohodnúť si stretnutie
 - 3 N die Ver|ab|redung [fɛɐˈapʁeːdʊŋ], Verabredungen = dohodnuté stretnutie, rande
 2 N der Kumpel [ˈkʊmpəl], Kumpel = kamarát, kámoš, kolega
@@ -204,7 +202,6 @@
 1 V ein_laden [ˈaɪnlaːdən], lädt ein/lud ein/eingeladen [lɛːt aɪn/luːt aɪn/ˈaɪnɡəlaːdən], hat (A, zu D) = pozvať
 - 1 N die Ein|ladung [ˈaɪnlaːdʊŋ], Einladungen = pozvanie, pozvánka
 1 INT willkommen [vɪlˈkɔmən] = vitajte, vitaj
-- 2 PHR willkommen heißen [vɪlˈkɔmən ˈhaɪsən] (A) = privítať
 1 V vor_stellen [ˈfoːɐʃtɛlən], hat (A, sich A, sich D) = predstaviť, predstaviť si
 1 N die Party [ˈpaːɐti], Partys = večierok, oslava
 1 AV zusammen [tsuˈzamən] = spolu

@@ -64,7 +64,6 @@
 # quantifiers
 1 AN viel [fiːl], mehr/am meisten = veľa, mnoho
 - 1 P viele [ˈfiːlə] = mnohí, veľa
-- 1 PHR die meisten [diː ˈmaɪstən] = väčšina, najviac
 - 3 V ver|vielfachen [fɛɐˈfiːlfaxən], hat (A, sich A) = znásobiť
 1 AV mehr [meːɐ] = viac
 - 2 P mehrere [ˈmeːʁəʁə] = niekoľko, viaceré
@@ -75,7 +74,6 @@
 1 AN wenig [ˈveːnɪç], weniger/am wenigsten = málo
 - 1 AV weniger [ˈveːnɪɡɐ] = menej
 - 2 P wenige [ˈveːnɪɡə] = málo, niekoľkí
-- 2 PHR am wenigsten [am ˈveːnɪçstən] = najmenej
 - 2 N die Minder|heit [ˈmɪndɐhaɪt], Minderheiten = menšina
 1 P alle [ˈalə] = všetci, všetky
 - 2 P all [al] = všetok, všetko
@@ -102,13 +100,11 @@
 
 # sums-and-parts
 1 N das Paar [ˈpaːɐ], Paare = pár, dvojica
-- 1 PHR ein paar [aɪn ˈpaːɐ] = niekoľko, pár
 - 3 N das Pär|chen [ˈpɛːɐçən], Pärchen = párik, dvojica
 2 N das Dutzend [ˈdʊtsənt], Dutzende = tucet
 2 N die Summe [ˈzʊmə], Summen = súčet, suma
 2 N der Durch|schnitt [ˈdʊʁçʃnɪt], Durchschnitte = priemer (priemerná hodnota)
 - 2 AN durch|schnitt|lich [ˈdʊʁçʃnɪtlɪç] = priemerný
-- 2 PHR im Durch|schnitt [ɪm ˈdʊʁçʃnɪt] = v priemere
 - 3 AN über|durch|schnitt|lich [ˈyːbɐdʊʁçʃnɪtlɪç] = nadpriemerný
 2 AN zu|sätz|lich [ˈtsuːzɛtslɪç] = prídavný, dodatočný, navyše
 - 3 N der Zu|satz [ˈtsuːzats], Zusätze = prísada, dodatok

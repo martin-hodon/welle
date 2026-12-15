@@ -1,0 +1,283 @@
+# PHRASES: the fixed expressions of several words (ab und zu, Schritt für Schritt), in a file of their own, apart from the
+# dictionary's words. A line is a dictionary line with POS PHR (data/dictionaries/es/README.md); a `- ` line is a variant
+# of the phrase above it (a region's). A `# folder/file` heading names the topic of the phrases under it; their concepts
+# stand in that topic's file of data/concepts.
+
+# abstract/quality-property
+2 PHR en pocas palabras [em ˈpokas paˈlaβɾas] = stručne a jasne
+2 PHR muy pequeño [mwi peˈkeɲo] = drobnučký
+3 PHR minúsculo [miˈnuskulo] = drobnučký
+3 PHR mal que bien [mal ke ˈβjen] = ako-tak
+3 PHR el alfa y la omega [el ˈalfa i la oˈmeɣa] = alfa a omega
+2 PHR sin más [sim mas] = bez problémov
+1 PHR sin problemas [sim pɾoˈβlemas] = bez problémov
+2 PHR hasta nuevo aviso [ˈasta ˈnweβo aˈβiso] = až do odvolania
+1 PHR por lo general [poɾ lo xeneˈɾal] = vo všeobecnosti
+1 PHR en general [en xeneˈɾal] = vo všeobecnosti
+2 PHR a la orden del día [a la ˈoɾðen del ˈdia] = bežné
+2 PHR sin hacer ruido [sin aˈθeɾ ˈrwiðo] = potichu
+1 PHR en silencio [en siˈlenθjo] = potichu
+2 PHR sin rodeos [sin roˈðeos] = jasne a zreteľne
+2 PHR alto y claro [ˈalto i ˈklaɾo] = jasne a zreteľne
+1 PHR está bien [esˈta ˈβjen] = v poriadku
+- 1 PHR vale [ˈbale] = v poriadku REG_ES
+1 PHR por completo [poɾ komˈpleto] = úplne
+1 PHR del todo [del ˈtoðo] = úplne
+3 PHR hasta la médula [ˈasta la ˈmeðula] = skrz-naskrz
+2 PHR en cuerpo y alma [eŋ ˈkweɾpo i ˈalma] = s kožou aj chlpmi
+2 PHR a grandes rasgos [a ˈɣɾandes ˈrasɣos] = celkovo
+2 PHR en líneas generales [en ˈlineas xeneˈɾales] = celkovo
+3 PHR manga por hombro [ˈmaŋga poɾ ˈombɾo] = hore nohami
+1 PHR patas arriba [ˈpatas aˈriβa] = hore nohami
+
+# abstract/quantity-number
+1 PHR la mayoría de [la majoˈɾia de] = väčšina
+1 PHR más o menos [mas o ˈmenos] = viac-menej
+2 PHR lo menos [lo ˈmenos] = najmenej
+3 PHR única y exclusivamente [ˈunika i eksklusiβaˈmente] = jedine
+2 PHR un par de [um paɾ de] = niekoľko
+2 PHR de media [de ˈmeðja] = v priemere
+2 PHR en promedio [en pɾoˈmeðjo] = v priemere
+3 PHR pedazo a pedazo [peˈðaθo a peˈðaθo] = kúsok po kúsku
+1 PHR poco a poco [ˈpoko a ˈpoko] = kúsok po kúsku
+
+# abstract/relation-change
+1 PHR sobre todo [ˈsoβɾe ˈtoðo] = predovšetkým
+2 PHR llevarse a cabo [ʎeˈβaɾse a ˈkaβo] = uskutočniť sa
+2 PHR en cualquier caso [eŋ kwalˈkjeɾ ˈkaso] = v každom prípade
+2 PHR en ningún caso [en niŋˈɡun ˈkaso] = v žiadnom prípade
+3 PHR en determinadas circunstancias [en deteɾmiˈnaðas θiɾkunsˈtanθjas] = za určitých okolností
+2 PHR anular [anuˈlaɾ] = zrušiť
+2 PHR cancelar [kanθeˈlaɾ] = zrušiť
+2 PHR entre otras cosas [ˈentɾe ˈotɾas ˈkosas] = okrem iného
+2 PHR en comparación con [eŋ kompaɾaˈθjon kon] = v porovnaní s
+2 PHR a diferencia de [a difeˈɾenθja de] = na rozdiel od
+1 PHR al contrario [al konˈtɾaɾjo] = naopak
+1 PHR así [aˈsi] = takto
+1 PHR por ejemplo [poɾ eˈxemplo] = napríklad
+2 PHR de esta manera [de ˈesta maˈneɾa] = takto
+3 PHR modo y manera [ˈmoðo i maˈneɾa] = spôsob
+2 PHR con respecto a [kon resˈpekto a] = vzhľadom na
+2 PHR en relación con [en relaˈθjon kon] = vzhľadom na
+2 PHR a disposición [a disposiˈθjon] = k dispozícii
+1 PHR hay [ai] = je
+2 PHR por regla general [poɾ ˈreɣla xeneˈɾal] = spravidla
+2 PHR generalmente [xeneɾalˈmente] = spravidla
+
+# abstract/space-position
+2 PHR en el lugar [en el luˈɣaɾ] = na mieste
+2 PHR ser capaz [seɾ kaˈpaθ] (de) = byť schopný
+2 PHR justo al lado [ˈxusto al ˈlaðo] = hneď vedľa
+1 PHR hacia [ˈaθja] = smerom k
+1 PHR cerca [ˈθeɾka] (de) = v blízkosti
+2 PHR en dirección a [en diɾekˈθjon a] = smerom k
+2 PHR a la redonda [a la reˈðonda] = široko-ďaleko
+2 PHR a lo largo y ancho [a lo ˈlaɾɣo i ˈantʃo] = široko-ďaleko
+2 PHR por delante de [poɾ deˈlante de] = okolo
+2 PHR de antemano [de anˈtemano] = vopred
+2 PHR por adelantado [poɾ aðelanˈtaðo] = vopred
+2 PHR al aire libre [al ˈaiɾe ˈliβɾe] = vonku
+2 PHR en el sentido de las agujas del reloj [en el senˈtiðo de las aˈɣuxas del reˈlox] = v smere hodinových ručičiek
+2 PHR en sentido contrario a las agujas del reloj [en senˈtiðo konˈtɾaɾjo a las aˈɣuxas del reˈlox] = proti smeru hodinových ručičiek
+2 PHR deprisa y corriendo [deˈpɾisa i koˈrjendo] = v zhone
+1 PHR a toda prisa [a ˈtoða ˈpɾisa] = v zhone
+2 PHR dejar caer [deˈxaɾ kaˈeɾ] = pustiť
+1 PHR donde sea [ˈdonde ˈsea] = kdekoľvek
+2 PHR en cualquier parte [en kwalˈkjeɾ ˈpaɾte] = kdekoľvek
+
+# abstract/time
+1 PHR ahora mismo [aˈoɾa ˈmismo] = práve teraz
+1 PHR en este momento [en ˈeste moˈmento] = práve teraz
+1 PHR día y noche [ˈdia i ˈnotʃe] = vo dne v noci
+1 PHR día tras día [ˈdia tɾas ˈdia] = deň čo deň
+1 PHR las veinticuatro horas [las bejntiˈkwatɾo ˈoɾas] = nepretržite
+1 PHR un día [un ˈdia] = jedného dňa
+1 PHR algún día [alˈɣun ˈdia] = jedného dňa
+1 PHR durante la noche [duˈɾante la ˈnotʃe] = cez noc
+1 PHR año tras año [ˈaɲo tɾas ˈaɲo] = rok čo rok
+2 PHR de la noche a la mañana [de la ˈnotʃe a la maˈɲana] = cez noc
+1 PHR esta noche [ˈesta ˈnotʃe] = dnes večer
+1 PHR poco después [ˈpoko desˈpwes] = krátko nato
+1 PHR esta mañana [ˈesta maˈɲana] = dnes ráno
+1 PHR esta noche [ˈesta ˈnotʃe] = dnes v noci
+1 PHR anoche [aˈnotʃe] = včera večer
+1 PHR una vez más [ˈuna βeθ mas] = ešte raz
+1 PHR todavía [toðaˈβia] = stále
+1 PHR para siempre [ˈpaɾa ˈsjempɾe] = navždy
+1 PHR en cualquier momento [eŋ kwalˈkjeɾ moˈmento] = kedykoľvek
+2 PHR de tanto en tanto [de ˈtanto en ˈtanto] = občas
+2 PHR de cuando en cuando [de ˈkwando eŋ ˈkwando] = občas
+2 PHR cada cierto tiempo [ˈkaða ˈθjeɾto ˈtjempo] = z času na čas
+1 PHR de vez en cuando [de βeθ eŋ ˈkwando] = z času na čas
+1 PHR aquí y allá [aˈki i aˈʎa] = tu a tam
+2 PHR de golpe [de ˈɣolpe] = zrazu
+1 PHR de repente [de reˈpente] = zrazu
+1 PHR poco a poco [ˈpoko a ˈpoko] = postupne
+1 PHR con el tiempo [kon el ˈtjempo] = časom
+2 PHR a lo largo del tiempo [a lo ˈlaɾɣo ðel ˈtjempo] = v priebehu času
+2 PHR con el paso del tiempo [kon el ˈpaso ðel ˈtjempo] = v priebehu času
+1 PHR hace poco [ˈaθe ˈpoko] = nedávno
+1 PHR dentro de poco [ˈdentɾo de ˈpoko] = čoskoro
+2 PHR de entrada [de enˈtɾaða] = od začiatku
+1 PHR desde el principio [ˈdesðe el pɾinˈθipjo] = od začiatku
+3 PHR jamás de los jamases [xaˈmas de los xaˈmases] = nikdy a za nič na svete
+2 PHR nunca jamás [ˈnuŋka xaˈmas] = nikdy a za nič na svete
+2 PHR una y otra vez [ˈuna i ˈotɾa βeθ] = stále znova
+2 PHR cuando sea [ˈkwando ˈsea] = kedykoľvek
+3 PHR con efecto inmediato [kon eˈfekto inmeˈðjato] = odteraz
+2 PHR al instante [al insˈtante] = okamžite
+2 PHR en el acto [en el ˈakto] = okamžite
+1 PHR a la primera [a la pɾiˈmeɾa] = hneď na prvý raz
+2 PHR en breve [em ˈbɾeβe] = čoskoro
+2 PHR últimamente [ultimaˈmente] = v poslednom čase
+2 PHR en los últimos tiempos [en los ˈultimos ˈtjempos] = v poslednom čase
+2 PHR para terminar [ˈpaɾa teɾmiˈnaɾ] = na záver
+1 PHR al final [al fiˈnal] = na záver
+2 PHR a fin de cuentas [a fin de ˈkwentas] = koniec koncov
+1 PHR al fin y al cabo [al fin i al ˈkaβo] = koniec koncov
+2 PHR en toda la vida [en ˈtoða la ˈβiða] = za celý život
+
+# cognitive/emotion
+1 PHR menos mal [ˈmenos mal] = našťastie
+1 PHR mucha suerte [ˈmutʃa ˈsweɾte] = veľa šťastia
+2 PHR en el mejor de los casos [en el meˈxoɾ de los ˈkasos] = v najlepšom prípade
+1 PHR en el peor de los casos [en el peˈoɾ de los ˈkasos] = v najhoršom prípade
+1 PHR lo siento [lo ˈsjento] = je mi ľúto
+2 PHR en caso de necesidad [eŋ ˈkaso de neθesiˈðað] = v najhoršom prípade
+2 PHR fruncir el ceño [fɾunˈθiɾ el ˈθeɲo] = zamračiť sa
+
+# cognitive/mind-thought
+2 PHR estar a punto de [esˈtaɾ a ˈpunto ðe] = byť na pochode
+2 PHR cuestionar [kwestjoˈnaɾ] = spochybniť
+2 PHR entrar en consideración [enˈtɾaɾ en konsiðeɾaˈθjon] = prichádzať do úvahy
+2 PHR ser una opción [ˈseɾ ˈuna opˈθjon] = prichádzať do úvahy
+1 PHR en mi opinión [en mi opiˈnjon] = podľa môjho názoru
+2 PHR estar obsesionado [esˈtaɾ oβsesjoˈnaðo] = byť posadnutý
+1 PHR no sé [no ˈse] = neviem
+2 PHR ni idea [ni iˈðea] = neviem
+
+# cognitive/will-character
+2 PHR con intención [kon intenˈθjon] = úmyselne
+1 PHR a propósito [a pɾoˈposito] = úmyselne
+1 PHR por error [poɾ eˈror] = omylom
+1 PHR sin querer [siŋ keˈɾeɾ] = omylom
+
+# grammar/conjunctions
+1 PHR etcétera [etˈθeteɾa] = a tak ďalej
+2 PHR y así sucesivamente [i aˈsi suθesiβaˈmente] = a tak ďalej
+1 PHR como si [ˈkomo si] (+ subj) = akoby
+1 PHR para [ˈpaɾa] (+ inf) = aby
+
+# grammar/particles-adverbs
+2 PHR en sí mismo [en si ˈmismo] = vlastne
+2 PHR de por sí [de poɾ ˈsi] = vlastne
+2 PHR en esencia [en eˈsenθja] = v podstate
+1 PHR en el fondo [en el ˈfondo] = v podstate
+1 PHR no hay problema [no ˈai pɾoˈβlema] = žiadny problém
+1 PHR no importa [no imˈpoɾta] = to nevadí
+1 PHR no pasa nada [no ˈpasa ˈnaða] = to nevadí
+2 PHR qué lata [ke ˈlata] = do kelu
+1 PHR ya no [ʝa no] = už nie
+1 PHR todavía no [toðaˈβia no] = ešte nie
+1 PHR aún no [aˈun no] = ešte nie
+1 PHR para nada [ˈpaɾa ˈnaða] = vôbec nie
+1 PHR no solo [no ˈsolo] = nielen
+2 PHR en absoluto [en aβsoˈluto] = vôbec nie
+2 PHR por los pelos [poɾ los ˈpelos] = s odretými ušami
+2 PHR a duras penas [a ˈðuɾas ˈpenas] = s odretými ušami
+1 PHR ni siquiera [ni siˈkjeɾa] = ani len
+3 PHR poco menos que [ˈpoko ˈmenos ke] = takmer
+3 PHR un poco demasiado [un ˈpoko demaˈsjaðo] = trochu moc
+1 PHR tarde o temprano [ˈtaɾðe o temˈpɾano] = skôr či neskôr
+2 PHR sin condiciones [siŋ kondiˈθjones] = bez výhrad
+2 PHR sin reservas [sin reˈseɾβas] = bez výhrad
+2 PHR de aquí para allá [de aˈki ˈpaɾa aˈʎa] = sem a tam
+1 PHR de un lado a otro [de un ˈlaðo a ˈotɾo] = sem a tam
+2 PHR arriba y abajo [aˈriβa i aˈβaxo] = hore-dolu
+3 PHR a diestro y siniestro [a ˈðjestɾo i siˈnjestɾo] = krížom-krážom
+2 PHR en todas direcciones [en ˈtoðas ðiɾekˈθjones] = krížom-krážom
+1 PHR cuánto [ˈkwanto] = koľko
+1 PHR miles de [ˈmiles ðe] = tisíce (miles de)
+1 PHR buenos días [ˈbwenos ˈdias] = dobré ráno
+2 PHR sobre cero [ˈsoβɾe ˈθeɾo] = nad nulou
+2 PHR por encima de cero [poɾ enˈθima de ˈθeɾo] = nad nulou
+
+# grammar/prepositions
+2 PHR independientemente de [independjenteˈmente ðe] = bez ohľadu na
+
+# grammar/pronouns
+1 PHR tal [tal] = taký
+2 PHR semejante [semeˈxante] = taký
+1 PHR qué tipo de [ke ˈtipo ðe] = aký
+2 PHR qué clase de [ke ˈklase ðe] = aký
+1 PHR un poco [um ˈpoko] = trochu
+
+# humans/art-entertainment
+3 PHR los Juegos Olímpicos [los ˈxweɣos oˈlimpikos] = olympijské hry
+
+# humans/family-social
+2 PHR pedir la mano [peˈðiɾ la ˈmano] = požiadať o ruku
+2 PHR divorciarse [diβoɾˈθjaɾse] = rozviesť sa
+2 PHR dar la bienvenida [daɾ la bjembeˈniða] = privítať
+
+# humans/health-medicine
+2 PHR un cardenal [kaɾðeˈnal] = modrina
+- 2 PHR un moratón [moɾaˈton] = modrina REG_ES
+3 PHR vivito y coleando [biˈβito i koleˈando] = živý a zdravý
+1 PHR sano y salvo [ˈsano i ˈsalβo] = živý a zdravý
+2 PHR desmayarse [desmaˈjaɾse] = omdlieť
+2 PHR volver en sí [bolˈβeɾ en si] = prebrať sa
+2 PHR recobrar el conocimiento [rekoˈβɾaɾ el konoθiˈmjento] = prebrať sa
+
+# humans/home-dwelling
+1 PHR en casa [eŋ ˈkasa] = doma
+1 PHR a casa [a ˈkasa] = domov
+
+# humans/language-communication
+1 PHR palabra por palabra [paˈlaβɾa poɾ paˈlaβɾa] = slovo za slovom
+
+# humans/religion-custom
+3 PHR la Sagrada Escritura [la saˈɣɾaða eskɾiˈtuɾa] = Sväté písmo
+
+# humans/society-law-politics
+2 PHR todas sus pertenencias [ˈtoðas sus peɾteˈnenθjas] = všetok majetok
+
+# humans/technology
+2 PHR inteligencia artificial [inteliˈxenθja aɾtifiˈθjal] = umelá inteligencia
+
+# humans/transport-travel
+2 PHR a bordo [a ˈβoɾðo] = na palube
+2 PHR en el extranjero [en el ekstɾaŋˈxeɾo] = v zahraničí
+
+# humans/war-military
+2 PHR arco y flechas [ˈaɾko i ˈfletʃas] = luk a šípy
+
+# humans/work-industry
+2 PHR jubilarse [xuβiˈlaɾse] = odísť do dôchodku
+
+# life/body-actions
+2 PHR andar de puntillas [anˈdaɾ de punˈtiʎas] = chodiť po špičkách
+3 PHR con la cabeza gacha [kon la kaˈβeθa ˈɡatʃa] = so sklonenou hlavou
+3 PHR cabizbajo [kaβiθˈβaxo] = so sklonenou hlavou
+1 PHR paso a paso [ˈpaso a ˈpaso] = krok za krokom
+2 PHR encogerse de hombros [eŋkoˈxeɾse de ˈombɾos] = pokrčiť plecami
+
+# life/body
+2 PHR por todo el cuerpo [poɾ ˈtoðo el ˈkweɾpo] = po celom tele
+1 PHR de pies a cabeza [de ˈpjes a kaˈβeθa] = od hlavy po päty
+2 PHR a lo loco [a lo ˈloko] = bezhlavo
+2 PHR de cabeza [de kaˈβeθa] = bezhlavo
+1 PHR en privado [em pɾiˈβaðo] = medzi štyrmi očami
+1 PHR a solas [a ˈsolas] = medzi štyrmi očami
+2 PHR hombro con hombro [ˈombɾo koŋ ˈombɾo] = plece pri pleci
+2 PHR codo con codo [ˈkoðo koŋ ˈkoðo] = plece pri pleci
+1 PHR de la mano [de la ˈmano] = ruka v ruke
+1 PHR a pie [a ˈpje] = pešo
+
+# life/life-processes
+2 PHR hibernar [iβeɾˈnaɾ] = prezimovať
+1 PHR buen provecho [ˈbwem pɾoˈβetʃo] = dobrú chuť
+
+# natural-world/sky-celestial
+2 PHR agujero negro [aɣuˈxeɾo ˈneɣɾo] = čierna diera
+3 PHR nebulosa [neβuˈlosa] = hmlovina

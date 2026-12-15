@@ -55,11 +55,9 @@
 # argument-and-logic
 1 N il termine [ˈtɛrmine], termini = pojem
 1 V capire [kaˈpiːre], isc = pochopiť
-1 PHR stare per [ˈstaːre per] = byť na pochode
 1 N l'argomento (m) [arɡoˈmento], argomenti = argument
 2 N il concetto [konˈtʃɛtːo], concetti = pojem
 2 V comprendere [komˈprɛndere], irr, compreso = pochopiť
-2 PHR essere sul punto di [ˈɛsːere sul ˈpunto di] = byť na pochode
 2 N la logica [ˈlɔːdʒika], logiche = logika
 2 AN logico [ˈlɔːdʒiko], logica, logici/logiche = logický
 2 V dedurre [deˈdurːe], irr, dedotto = usudzovať
@@ -71,9 +69,6 @@
 2 N la prospettiva [prospeˈtːiːva], prospettive = perspektíva
 2 V interessarsi [intereˈsːarsi] (di) = zaujímať sa
 2 AN interessato [intereˈsːaːto], interessata (a) = zainteresovaný
-2 PHR mettere in dubbio [ˈmetːere in ˈdubːjo] = spochybniť
-2 PHR entrare in considerazione [enˈtraːre in konsideratˈtsjoːne] = prichádzať do úvahy
-2 PHR essere un'opzione [ˈɛsːere un opˈtsjoːne] = prichádzať do úvahy
 2 N la tesi [ˈteːzi], tesi = téza
 2 N l'obiezione (f) [objetˈtsjoːne], obiezioni = námietka
 2 V suggerire [suddʒeˈriːre], isc = naznačovať
@@ -146,8 +141,6 @@
 1 N il parere [paˈreːre], pareri = názor
 1 V pensare [penˈsaːre] (che + cong) = myslieť si
 1 V credere [ˈkreːdere] (che + cong) = myslieť si
-1 PHR secondo me [seˈkondo me] = podľa môjho názoru
-1 PHR per me [per me] = podľa môjho názoru
 1 V considerare [konsideˈraːre] = zvažovať
 1 V valutare [valuˈtaːre] = zvážiť
 1 N l'attenzione (f) [atːentˈtsjoːne], attenzioni = pozornosť
@@ -175,7 +168,6 @@
 2 N il ragionamento [radʒonaˈmento], ragionamenti = myslenie
 2 N la trovata [troˈvaːta], trovate = nápad
 2 V ritenere [riteˈneːre], irr (che + cong) = myslieť si
-2 PHR a mio parere [a ˈmiːo paˈreːre] = podľa môjho názoru
 2 V valutare [valuˈtaːre] = zvažovať
 2 N la considerazione [konsideratˈtsjoːne], considerazioni = zváženie
 2 N la valutazione [valutatˈtsjoːne], valutazioni = zváženie
@@ -328,7 +320,6 @@
 2 V condannare [kondaˈnːaːre] = odsúdiť
 2 N il giudizio [dʒuˈdiːtsjo], giudizi = úsudok
 2 V smentire [zmenˈtiːre], isc = vyvrátiť
-2 PHR essere ossessionato [ˈɛsːere osːesːjoˈnaːto] = byť posadnutý
 2 AN ossessionato [osːesːjoˈnaːto], ossessionata (da) = posadnutý
 2 N l'ossessione (f) [osːeˈsːjoːne], ossessioni = posadnutosť
 3 AN subcosciente [subkoˈʃːɛnte] = podvedomý
@@ -361,7 +352,6 @@
 1 V indovinare [indoviˈnaːre] = hádať
 1 V indovinare [indoviˈnaːre] = uhádnuť
 1 V finire [fiˈniːre], isc, essere (in) = dostať sa
-1 PHR non lo so [non lo so] = neviem
 2 V supporre [suˈpːorːe], irr, supposto = domnievať sa
 2 V ritenere [riteˈneːre], irr = domnievať sa
 2 V escludere [esˈkluːdere], escluso = vylúčiť

@@ -1,0 +1,68 @@
+# POLISH CONJUNCTIONS (the Rules view's list: js/deutsch/engine/lists.js) -- by what they join, each with an example:
+# `word = what it joins, the comma: example`. Every conjunction of the dictionary is here (tools/deutsch/grammarcheck.mjs). A comma before a subordinate
+# clause, always.
+# After the =, a use of the word a part, `|`-separated: what it joins -- `clauses` whole clauses, `members` sentence
+# members, words and phrases --, then the comma at the joint -- `comma`, `no comma`, `comma optional`, `comma if first`
+# (only when the subordinate clause comes first) --, then `:` and an example; a word that does both: two parts.
+
+joining:
+i = clauses, no comma: Ja gotuję i ty nakrywasz do stołu. | members, no comma: chleb i mleko
+oraz = members, no comma: Mówi po angielsku oraz po niemiecku.
+a = clauses, comma: Ja pracuję, a on śpi. | members, comma: Nie dziś, a jutro.
+ale = clauses, comma: Jest drogi, ale jest dobry. | members, comma: drogi, ale dobry
+lecz = clauses, comma: Nie śpi, lecz pracuje. | members, comma: Nie jest czerwony, lecz niebieski.
+zaś = clauses, comma: On pracuje, ona zaś śpi.
+natomiast = clauses, comma: Ja pracuję, natomiast on śpi.
+albo = clauses, no comma: Przyjdziesz albo zostaniesz? | members, no comma: Herbata albo kawa?
+lub = clauses, no comma: Zadzwoń lub napisz. | members, no comma: Dziś lub jutro.
+bądź = clauses, no comma: Zadzwonię bądź napiszę. | members, no comma: Dziś bądź jutro.
+względnie = clauses, no comma: Zadzwonię względnie napiszę. | members, no comma: Telefonicznie względnie mailem.
+ani = clauses, no comma: Nie je ani nie pije. | members, no comma: Nie lubię kawy ani herbaty.
+czyli = clauses, comma: Spóźnił się, czyli nie zdąży. | members, comma: Brat mojej matki, czyli mój wujek.
+jak również = members, comma: Dzieci, jak również dorośli.
+plus = members, no comma: Dwa plus dwa to cztery.
+tak że = clauses, comma: Padało, tak że zostałem w domu.
+
+subordinate:
+że = clauses, comma: Mówi, że przyjdzie jutro.
+iż = clauses, comma: Powiedział, iż przyjdzie.
+żeby = clauses, comma: Mówię to, żebyś wiedział.
+aby = clauses, comma: Uczę się, aby zdać egzamin.
+bo = clauses, comma: Zostaję w domu, bo pada.
+ponieważ = clauses, comma: Zostaję w domu, ponieważ pada.
+gdyż = clauses, comma: Został, gdyż padało.
+skoro = clauses, comma: Skoro tu jesteś, pomóż mi.
+zwłaszcza że = clauses, comma: Jest przydatne, zwłaszcza że darmowe.
+tym bardziej że = clauses, comma: Zostanę, tym bardziej że pada.
+przez to, że = clauses, comma: Spóźnił się przez to, że zaspał.
+jeśli = clauses, comma: Jeśli będzie padać, zostanę w domu.
+jeżeli = clauses, comma: Jeżeli chcesz, przyjdź.
+o ile = clauses, comma: Przyjdę, o ile zdążę.
+gdyby = clauses, comma: Gdybym miał czas, przyszedłbym.
+chyba że = clauses, comma: Przyjdę, chyba że będzie padać.
+kiedy = clauses, comma: Kiedy wracam do domu, jem.
+gdy = clauses, comma: Gdy przyszedł, jedliśmy.
+gdy tylko = clauses, comma: Gdy tylko przyjdzie, pojedziemy.
+jak tylko = clauses, comma: Jak tylko skończę, zadzwonię.
+zawsze gdy = clauses, comma: Zawsze gdy przychodzi, przynosi kwiaty.
+ilekroć = clauses, comma: Ilekroć przychodzi, przynosi kwiaty.
+podczas gdy = clauses, comma: Ja pracuję, podczas gdy on śpi.
+odkąd = clauses, comma: Odkąd tu mieszkam, jestem szczęśliwy.
+po tym, jak = clauses, comma: Po tym, jak wyszedł, zjedliśmy.
+zanim = clauses, comma: Pomyśl, zanim powiesz.
+dopóki = clauses, comma: Czekaj, dopóki nie wrócę.
+aż = clauses, comma: Czekaj, aż wrócę.
+choć = clauses, comma: Choć pada, idę na spacer.
+chociaż = clauses, comma: Chociaż jest zmęczony, pracuje.
+jak = clauses, comma: Rób, jak chcesz. | members, no comma: biały jak śnieg
+jako = members, no comma: Pracuje jako lekarz.
+niż = clauses, comma: Jest starszy, niż myślałem. | members, no comma: Jest starszy niż ja.
+czy = clauses, comma: Nie wiem, czy przyjdzie. | members, no comma: Kawa czy herbata?
+
+paired:
+zarówno = members, comma: Zarówno on, jak i ona mówią po angielsku.
+tak… jak = members, comma: Tak dzieci, jak dorośli.
+z jednej strony… z drugiej strony = clauses, comma: Z jednej strony drogo, z drugiej strony dobrze.
+czasem… czasem = clauses, comma: Czasem się śmieje, czasem płacze. | members, comma: Jest czasem wesoły, czasem smutny.
+po części… po części = clauses, comma: Po części się bał, po części był leniwy. | members, comma: Po części ze strachu, po części z lenistwa.
+wprawdzie… ale = clauses, comma: Wprawdzie drogo, ale dobrze.

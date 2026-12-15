@@ -4,7 +4,6 @@
 2 N 女神 [nǚshén], 位 = bohyňa
 2 AN 神的 [shén de] = božský
 2 N 偶像 [ǒuxiàng], 个 = modla
-2 PHR 圣经 [shèngjīng] = Sväté písmo
 2 AN 精神的 [jīngshén de] = duševný
 2 AN 心理的 [xīnlǐ de] = duševný
 2 V 惊讶 [jīngyà] = čudovať sa

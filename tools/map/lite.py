@@ -844,8 +844,73 @@ def lighten(name, height_km, tri_km2, base=None):
 # the river, the lake; mouth_id: that water's Wikidata item, the river's `river` id) and the lakes it flows through
 # (tools/map/riverlevels.py) -- in data/map/rivers.main.csv and .more.csv (tools/map/lists.py: the main file the rows moved
 # there by hand); rivers.txt keeps only each river's id and its lines; js/map/data.js puts the rest back on them.
-RIVER_COLS = ["river", "name", "names_local", "river_km", "drawn_km", "show_km", "lvl", "width_m", "width_max_m", "wikidata",
-              "wikipedias", "mouth_lon", "mouth_lat", "mouth", "mouth_kind", "mouth_id", "lakes"]
+RIVER_COLS = ["river", "name", "names_local", "river_km", "drawn_km", "show_km", "lvl", "width_m", "width_max_m",
+              "mouth_lon", "mouth_lat", "mouth", "mouth_kind", "mouth_id", "lakes"]
+
+
+# A RIVER'S ID (2026-12-14, the user's: "couldn't we use the Wikidata ID as ID"): its Wikidata item; a river with none
+# its name and its mouth, `Jutaí@-66.76_-2.73` (the build's own ids -- r109594, a way's number in water.py's walk;
+# w:Amazon@-10_0, rivernet.py's stretch of another OSM name -- change with every build). One river a row: the rows of
+# one item made one -- the Amazon and the 12 km of it OSM names apart, flowing into it -- where a row has the river's
+# name or flows into one of them; a row of another name and course that has the item (Río Mazaruní tagged as the
+# Merume) loses it. The merged row: the downstream row's facts, the lengths drawn added, the longest and widest kept,
+# the names and lakes of all. -> (rows, {old id: new id})
+def _listed(v):
+    return [x for x in (v.split("|") if isinstance(v, str) else v or []) if x]
+
+
+def river_ids(rows):
+    ids = {r["river"] for r in rows}
+    by_item = collections.defaultdict(list)
+    for r in rows:
+        if r.get("wikidata"):
+            by_item[r["wikidata"]].append(r)
+    into, gone = {}, set()                                # (old id -> the old id of the row it is merged into)
+    for q, rs in by_item.items():
+        if len(rs) < 2:
+            continue
+        own = {r["river"] for r in rs}
+        head = max(rs, key=lambda r: (r.get("mouth_id") not in own, r.get("drawn_km") or 0))   # (downstream: not flowing into one of them)
+        names = lambda r: {r.get("name"), *_listed(r.get("names_local"))[:1]} - {None, ""}
+        for r in rs:
+            if r is head:
+                continue
+            if names(r) & names(head) or r.get("mouth_id") in own:
+                into[r["river"]] = head["river"]
+            else:
+                r["wikidata"] = None                      # (another river with this item: not this one)
+    for old, h in into.items():
+        r, H = next(x for x in rows if x["river"] == old), next(x for x in rows if x["river"] == h)
+        H["drawn_km"] = (H.get("drawn_km") or 0) + (r.get("drawn_km") or 0)
+        for k in ("river_km", "show_km", "width_max_m"):
+            if (r.get(k) or 0) > (H.get(k) or 0):
+                H[k] = r[k]
+        if r.get("lvl") and (not H.get("lvl") or r["lvl"] < H["lvl"]):
+            H["lvl"] = r["lvl"]
+        for k in ("names_local", "lakes"):
+            v = [x for x in dict.fromkeys(_listed(H.get(k)) + _listed(r.get(k))) if x != H.get("name")]   # (not its name again)
+            H[k] = v or None
+        gone.add(old)
+    rows = [r for r in rows if r["river"] not in gone]
+    new, used = {}, set()
+    for r in rows:
+        if r.get("wikidata"):
+            nid = r["wikidata"]
+        else:
+            nm = (r.get("name") or (_listed(r.get("names_local")) or ["river"])[0]).replace(",", "").replace('"', "")
+            lo, la = r.get("mouth_lon"), r.get("mouth_lat")
+            nid = f"{nm}@{lo:.2f}_{la:.2f}" if isinstance(lo, (int, float)) and isinstance(la, (int, float)) else nm
+        base, n = nid, 2
+        while nid in used:
+            nid = f"{base}~{n}"; n += 1
+        used.add(nid); new[r["river"]] = nid
+    for old, h in into.items():
+        new[old] = new[h]
+    for r in rows:
+        r["river"] = new[r["river"]]
+        if r.get("mouth_kind") == "river" and r.get("mouth_id") in new:
+            r["mouth_id"] = new[r["mouth_id"]]
+    return rows, {o: n for o, n in new.items() if o in ids}
 
 
 def river_list(t):
@@ -855,9 +920,17 @@ def river_list(t):
         r = by.setdefault(p["river"], {**p, "drawn_km": 0.0})
         r["drawn_km"] += p.get("length_km") or 0
         g["properties"] = {"river": p["river"]}
-    rows = sorted(by.values(), key=lambda r: (-(r.get("river_km") or 0), r.get("name") or ""))
+    rows, new = river_ids(list(by.values()))
+    for g in t["objects"]["rivers"]["geometries"]:      # (the lines by the new ids: a merged river's pieces one river)
+        g["properties"]["river"] = new[g["properties"]["river"]]
+    write_river_list(rows)
+
+
+def write_river_list(rows):
+    rows = sorted(rows, key=lambda r: (-(r.get("river_km") or 0), r.get("name") or ""))
     out = io.StringIO()
     out.write("# data/map/rivers.csv -- the rivers (tools/map/lite.py, from local/map/full/rivers.topo.json): a row a river, the longest first;\n"
+              "# river: its id -- its Wikidata item (Q...), else its name@its mouth (lon_lat);\n"
               "# river_km: its whole length (Wikidata's, else drawn_km: what the map draws); lvl 1-3 how thick (tools/map/riverlevels.py);\n"
               "# mouth: where it ends (lon/lat) and what into: mouth_kind sea, ocean, gulf..., river (mouth_id its `river`), lake, reservoir, inland;\n"
               "# lakes: the lakes it flows through (Wikidata items, else names); lengths and widths in two digits, k / M\n")
@@ -870,7 +943,8 @@ def river_list(t):
         if c in SHORT:
             return lists.short(v)
         return "|".join(v) if isinstance(v, list) else v
-    w.writerows([[val(r, c) for c in RIVER_COLS] for r in rows])
+    for line, grs in by_continent([[val(r, c) for c in RIVER_COLS] for r in rows], RIVER_COLS.index("mouth_lon"), RIVER_COLS.index("mouth_lat")):
+        out.write(line + "\n"); w.writerows(grs)              # (by continent: by_continent)
     lists.save("rivers", out.getvalue())
     print(f"data/map/rivers.<main|more>.csv: {len(rows):,} rivers", flush=True)
 
@@ -894,6 +968,78 @@ NAMED = [("islands", "the islands: the landmasses Wikidata or Natural Earth name
          ("areas", "the other named areas: oceans, seas, gulfs, straits; plateaus, plains, basins, valleys...", None)]
 NAMED_COLS = ["name", "kind", "area_km2", "countries", "lon", "lat", "part_of", "name_en", "name_local", "wikidata", "wikipedias",
               "rank", "mask", "src", "shapes"]
+
+
+# (2026-12-15, the user's: "organize islands in files by countries (if shared, pick larger country by area)") the islands'
+# rows grouped as the cities' are -- "[DK] Denmark", the countries by name, each one's islands the largest first; an island
+# of several countries under the largest of them (Borneo: Indonesia; Ireland: the United Kingdom); of none, "[ZZ]"
+def country_info(t):
+    """iso -> (name, km2) of the world's countries (world.topo.json's @countries)"""
+    out = {}
+    for g in t["objects"]["countries"]["geometries"]:
+        p = g.get("properties") or {}
+        if p.get("iso"): out[p["iso"]] = (p.get("name") or p["iso"], float(p.get("area_km2") or 0))
+    return out
+
+
+def by_country(rows, ci, info):
+    """rows (lists; `ci` the index of their `countries`) -> [(group line, [rows])], the groups by name, each in the rows' order"""
+    groups = collections.defaultdict(list)
+    for r in rows:
+        isos = [x for x in str(r[ci]).split("|") if x]
+        groups[max(isos, key=lambda c: info.get(c, ("", 0))[1]) if isos else "ZZ"].append(r)
+    name = lambda c: info.get(c, ("no country",))[0]
+    return [(f"[{c}] {name(c)}", groups[c]) for c in sorted(groups, key=lambda c: (c == "ZZ", name(c).lower()))]
+
+
+# (2026-12-15, the user's: "rivers and lakes organize by continents") the rivers' and the lakes' rows grouped by
+# continent -- "<Europe>", the continents by name, each one's rows in the list's order (the longest, the largest first);
+# where: a lake's label point, a river's mouth -- in which region (Russia's, Turkey's, Egypt's split between continents),
+# else which country (Antarctica), else the nearest of them; the continent the map's own (world.topo.json: `continent`)
+_CONTINENT = []
+def continent_at():
+    """-> f(lon, lat): the continent there (world.topo.json's regions and countries), or "" """
+    if _CONTINENT:
+        return _CONTINENT[0]
+    import shapely
+    t = load("world")
+    sc, tr = np.array(t["transform"]["scale"]), np.array(t["transform"]["translate"])
+    def shape(g):
+        polys = [g["arcs"]] if g["type"] == "Polygon" else g["arcs"] if g["type"] == "MultiPolygon" else []
+        ps = []
+        for poly in polys:
+            rs = [np.vstack([(t["arcs"][a] if a >= 0 else t["arcs"][~a][::-1])[(1 if k else 0):] for k, a in enumerate(ring)]) * sc + tr
+                  for ring in poly]
+            if len(rs[0]) >= 4:
+                ps.append(shapely.Polygon(rs[0], [h for h in rs[1:] if len(h) >= 4]))
+        return shapely.make_valid(shapely.simplify(shapely.MultiPolygon(ps), 0.01)) if ps else None
+    sets = []
+    for obj in ("regions", "countries"):
+        P = [(g["properties"]["continent"], shape(g)) for g in t["objects"][obj]["geometries"] if (g.get("properties") or {}).get("continent")]
+        P = [(c, G) for c, G in P if G is not None and not G.is_empty]
+        sets.append((P, shapely.STRtree([G for _, G in P])))
+    def at(lon, lat):
+        pt = shapely.Point(lon, lat)
+        for P, tree in sets:
+            hit = tree.query(pt, predicate="intersects")
+            if len(hit):
+                return P[hit[0]][0]
+        best = min(((P[i][0], P[i][1].distance(pt)) for P, tree in sets for i in tree.query_nearest(pt)[:1]), key=lambda x: x[1], default=("", 0))
+        return best[0]
+    _CONTINENT.append(at)
+    return at
+
+
+def by_continent(rows, lon, lat):
+    """rows (lists; `lon`, `lat` the indexes of the point that places them) -> [(group line, [rows])], by name, each in the rows' order"""
+    at, groups = continent_at(), collections.defaultdict(list)
+    for r in rows:
+        try:
+            c = at(float(r[lon]), float(r[lat]))
+        except (TypeError, ValueError):
+            c = ""
+        groups[c or "no continent"].append(r)
+    return [(f"<{c}>", groups[c]) for c in sorted(groups, key=lambda c: (c == "no continent", c))]
 
 
 def named_files(t, sc, tr):
@@ -985,7 +1131,8 @@ def named_files(t, sc, tr):
               "# area_km2 in two digits, k / M; countries: the one its label point is in; shapes: its row in generated/map/world.txt (\"lakes 12\")\n")
     w = csv.writer(out, lineterminator="\n")
     w.writerow(["name", "kind", "area_km2", "countries", "lon", "lat", "name_local", "wikidata", "shapes"])
-    w.writerows([[r[0], r[1], lists.short(r[2]) if r[2] != "" else "", *r[3:]] for r in lake_rows])
+    for line, grs in by_continent([[r[0], r[1], lists.short(r[2]) if r[2] != "" else "", *r[3:]] for r in lake_rows], 4, 5):
+        out.write(line + "\n"); w.writerows(grs)              # (by continent: by_continent)
     lists.save("lakes", out.getvalue())
     print(f"data/map/lakes.<main|more>.csv: {len(lake_rows):,} lakes", flush=True)
     # (2026-12-12: one item in several outlines under several names -- Natural Earth's North and South Pacific, both
@@ -1038,7 +1185,11 @@ def named_files(t, sc, tr):
         keep = [k for k, c in enumerate(cols) if c not in same]
         w = csv.writer(out, lineterminator="\n")
         w.writerow([cols[k] for k in keep])
-        w.writerows([[r[k] for k in keep] for r in rs])
+        if f == "islands":                                   # (by country: by_country)
+            for line, grs in by_country(rs, cols.index("countries"), country_info(t)):
+                out.write(line + "\n"); w.writerows([[r[k] for k in keep] for r in grs])
+        else:
+            w.writerows([[r[k] for k in keep] for r in rs])
         lists.save(f, out.getvalue())
         print(f"data/map/{f}.<main|more>.csv: {len(rs):,} items", flush=True)
 

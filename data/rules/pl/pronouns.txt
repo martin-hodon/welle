@@ -1,0 +1,51 @@
+# THE PRONOUNS. Every `@pron:` row is the realizer's own (rules/pl/neutral.txt `pron`, tools/deutsch/grammarcheck.mjs).
+# Short forms (mi, cię, go, mu) unstressed; after a preposition the long forms with n- (do niego, z nią, o nim).
+
+pron.personal:
+columns = mian. | dop. | cel. | bier. | narz. | miejsc. | dzierż.
+ja @pron:1sg = ja | mnie | mi | mnie | mną | mnie | mój
+ty @pron:2sg = ty | cię | ci | cię | tobą | tobie | twój
+on @pron:3sg.m = on | go | mu | go | nim | nim | jego
+ona @pron:3sg.f = ona | jej | jej | ją | nią | niej | jej
+ono @pron:3sg.n = ono | go | mu | je | nim | nim | jego
+my @pron:1pl = my | nas | nam | nas | nami | nas | nasz
+wy @pron:2pl = wy | was | wam | was | wami | was | wasz
+oni @pron:3pl = oni | ich | im | ich | nimi | nich | ich
+one @pron:3pl.f = one | ich | im | je | nimi | nich | ich
+# polite: pan (a man), pani (a woman), państwo -- with the verb in the 3rd person (Czy pan mówi po polsku?)
+pan @pron:formal = pan | pana | panu | pana | panem | panu | pański
+# the subject's own: swój (Kocha swoją żonę.)
+się = - | siebie | sobie | siebie | sobą | sobie | swój
+
+pron.possessive:
+columns = m. | f. | n. | pl.
+mój = mój | moja | moje | moje
+twój = twój | twoja | twoje | twoje
+nasz = nasz | nasza | nasze | nasze
+wasz = wasz | wasza | wasze | wasze
+jego, jej, ich = jego · jej · ich | jego · jej · ich | jego · jej · ich | jego · jej · ich
+
+pron.other:
+ktoś @pron:someone = ktoś | kogoś | komuś | kogoś | kimś | kimś
+# with nie before the verb: Nikogo nie widzę. Nic nie wiem.
+nikt, nic = Nikt nie przyszedł. · Nic nie wiem. · Nigdy nie spóźnia się.
+
+pron.relative:
+który = książka, którą czytam · człowiek, który tu mieszka
+kto, co = ten, kto wie · wszystko, co mówisz
+
+pron.wh:
+kto = Kto to jest?
+co = Co to jest?
+jaki = Jaki dom?
+który = Który wolisz?
+czyj = Czyj to dom?
+gdzie = Gdzie mieszkasz?
+dokąd = Dokąd idziesz?
+skąd = Skąd jesteś?
+kiedy = Kiedy przyjdziesz?
+jak = Jak się masz?
+dlaczego = Dlaczego nie?
+ile = Ile to kosztuje?
+# a yes / no question: czy first
+czy = Czy mówisz po polsku?

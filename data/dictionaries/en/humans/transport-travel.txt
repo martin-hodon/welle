@@ -23,7 +23,6 @@
 2 N carriage [ˈkærɪdʒ], carriages = koč
 2 N sledge [sledʒ], sledges = sánky REG_UK
 2 N space|ship [ˈspeɪsʃɪp], spaceships = vesmírna loď
-2 PHR on board [ɒn ˈbɔːd] = na palube
 2 N sailing boat [ˈseɪlɪŋ bəʊt], sailing boats = plachetnica
 2 N sub|marine [ˌsʌbməˈriːn], submarines = ponorka
 2 N ferry [ˈferi], ferries = trajekt
@@ -338,7 +337,6 @@
 2 N compass [ˈkʌmpəs], compasses = kompas
 2 N cabin [ˈkæbɪn], cabins = kabína
 2 N foreign countries [ˈfɒrən ˈkʌntrɪz], PL = zahraničie
-2 PHR abroad [əˈbrɔːd] = v zahraničí
 2 N pass|port [ˈpɑːspɔːt], passports = pas
 2 N sleeping bag [ˈsliːpɪŋ bæɡ], sleeping bags = spací vak
 2 N ID card [ˌaɪ ˈdiː kɑːd], ID cards = preukaz

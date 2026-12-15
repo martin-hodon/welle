@@ -1,6 +1,5 @@
 # coordinating
 1 CON 和 [hé] = a
-1 PHR 等等 [děngděng] = a tak ďalej
 1 CON 或者 [huòzhě] = alebo
 1 CON 还是 [háishi] = alebo
 1 CON 但是 [dànshì] = ale
@@ -28,8 +27,6 @@
 2 CON 既 [jì] = ako… tak aj
 2 CON 可 [kě] = ale
 2 CON 或是 [huòshì] = alebo
-2 PHR 之类 [zhīlèi] = a tak ďalej
-2 PHR 等 [děng] = a tak ďalej
 2 CON 一部分 [yībùfen] = sčasti… sčasti
 3 CON 固然 [gùrán] = síce… ale
 3 CON 时而 [shí'ér] = niekedy… niekedy
@@ -42,7 +39,6 @@
 1 CON 如果 [rúguǒ] = ak
 1 CON 要是 [yàoshi] = ak
 1 CON 虽然 [suīrán] = hoci
-1 PHR 好像 [hǎoxiàng] = akoby
 1 CON 的时候 [de shíhou] = keď
 1 CON 像 [xiàng] = ako
 1 CON 之前 [zhīqián] = predtým než
@@ -51,7 +47,6 @@
 1 CON 之后 [zhīhòu] = potom čo
 1 CON 以后 [yǐhòu] = potom čo
 1 CON 通过 [tōngguò] = tým že
-1 PHR 为了 [wèile] = aby
 1 CON 的话 [dehuà] = ak
 1 CON 像 [xiàng] = tak… ako
 2 CON 以便 [yǐbiàn] = aby
@@ -62,9 +57,7 @@
 2 CON 每当 [měidāng] = vždy keď
 2 CON 是否 [shìfǒu] = či
 2 CON 尽管 [jǐn'guǎn] = hoci
-2 PHR 似乎 [sìhū] = akoby
 2 CON 当 [dāng] = keď
-2 PHR 以便 [yǐbiàn] = aby
 2 CON 时 [shí] = keď
 2 CON 作为 [zuòwéi] = ako
 2 CON 如 [rú] = ako

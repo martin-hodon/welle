@@ -1,0 +1,39 @@
+# THE PRONOUNS. Every `@pron:` row is the realizer's own (rules/en/neutral.txt `pron`, tools/deutsch/grammarcheck.mjs).
+
+pron.personal:
+columns = subject | object | possessive | possessive pronoun | reflexive
+I @pron:1sg = I | me | my | mine | myself
+you @pron:2sg = you | you | your | yours | yourself
+he @pron:3sg.m = he | him | his | his | himself
+she @pron:3sg.f = she | her | her | hers | herself
+it @pron:3sg.n = it | it | its | its | itself
+we @pron:1pl = we | us | our | ours | ourselves
+you (pl.) @pron:2pl = you | you | your | yours | yourselves
+they @pron:3pl = they | them | their | theirs | themselves
+
+pron.other:
+someone @pron:someone = someone | someone | someone's
+no one @pron:noone = no one | no one | no one's
+something @pron:something = something
+nothing @pron:nothing = nothing
+everything @pron:everything = everything
+# in a question or a negative: anyone, anything (Did you see anyone? I didn't see anything.)
+any- = anyone · anything · anywhere
+
+# who for people, which for things, that for both; whose; the object's relative pronoun can be left out (the book I read)
+pron.relative:
+who = the man who lives here
+which = the book which I read
+that = the car that he bought
+whose = the woman whose son I know
+- = the book I read
+
+pron.wh:
+who = Who is that?
+what = What do you want?
+which = Which one do you prefer?
+whose = Whose is this?
+where = Where do you live?
+when = When does it start?
+why = Why not?
+how = How are you? · How much is it? · How many?

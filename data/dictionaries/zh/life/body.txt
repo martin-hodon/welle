@@ -10,7 +10,6 @@
 3 AN 消瘦 [xiāoshòu] = vychudnutý
 3 AN 骨感 [gǔgǎn] = kostnatý
 3 N 汗毛 [hànmáo], 根 = chlp
-3 PHR 浑身 [húnshēn] = po celom tele
 
 # face-and-senses
 1 N 头 [tóu], 个 = hlava

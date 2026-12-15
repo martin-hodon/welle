@@ -13,15 +13,11 @@
 1 PAR en realidad [en realiˈðað] = vlastne
 1 PAR por favor [poɾ faˈβoɾ] = prosím
 1 PAR gracias [ˈɡɾaθjas] = ďakujem
-1 PHR no hay problema [no ˈai pɾoˈβlema] = žiadny problém
-1 PHR no importa [no imˈpoɾta] = to nevadí
-1 PHR no pasa nada [no ˈpasa ˈnaða] = to nevadí
 2 PAR un poco [um ˈpoko] = raz (častica)
 2 PAR al fin y al cabo [al fin i al ˈkaβo] = veď
 2 PAR probablemente [pɾoβaβleˈmente] = asi
 2 PAR pues [pwes] = teda
 2 PAR en absoluto [en aβsoˈluto] = vôbec
-2 PHR qué lata [ke ˈlata] = do kelu
 2 PAR que [ke] = nech
 2 PAR verdad [beɾˈðað] = všakže
 3 PAR acaso [aˈkaso] = azda
@@ -29,12 +25,6 @@
 
 # negation
 1 AV no [no] = nie
-1 PHR ya no [ʝa no] = už nie
-1 PHR todavía no [toðaˈβia no] = ešte nie
-1 PHR aún no [aˈun no] = ešte nie
-1 PHR para nada [ˈpaɾa ˈnaða] = vôbec nie
-1 PHR no solo [no ˈsolo] = nielen
-2 PHR en absoluto [en aβsoˈluto] = vôbec nie
 2 AV apenas [aˈpenas] = sotva
 
 # degree-and-focus
@@ -75,7 +65,6 @@
 3 AV a lo sumo [a lo ˈsumo] = najviac
 3 AV sumamente [sumaˈmente] = nanajvýš
 3 AV mayormente [maʝoɾˈmente] = prevažne
-3 PHR un poco demasiado [un ˈpoko demaˈsjaðo] = trochu moc
 
 # time
 1 AV ahora [aˈoɾa] = teraz
@@ -199,7 +188,6 @@
 
 # question-words
 1 AV cómo [ˈkomo] = ako
-1 PHR cuánto [ˈkwanto] = koľko
 1 AV por qué [poɾ ˈke] = prečo
 1 AV cuándo [ˈkwando] = kedy
 1 AV alguna vez [alˈɣuna βeθ] = niekedy
@@ -218,13 +206,9 @@
 3 AV por qué medio [poɾ ˈke ˈmeðjo] = čím
 
 # language-specific closed words (no Slovak word: a description)
-1 PHR miles de [ˈmiles ðe] = tisíce (miles de)
 1 AV tampoco [tamˈpoko] = tiež nie (záporné aj)
 1 N la vez [beθ], veces = raz (príležitosť)
-1 PHR buenos días [ˈbwenos ˈdias] = dobré ráno
 2 AV por casualidad [poɾ kaswaliˈðað] = náhodou
 2 AV en último lugar [en ˈultimo luˈɣaɾ] = ako posledný
 2 AV por último [poɾ ˈultimo] = ako posledný
-2 PHR sobre cero [ˈsoβɾe ˈθeɾo] = nad nulou
-2 PHR por encima de cero [poɾ enˈθima de ˈθeɾo] = nad nulou
 3 AV por azar [poɾ aˈθaɾ] = náhodou

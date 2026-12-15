@@ -30,7 +30,6 @@
 2 N la galaxia [ɡaˈlaksja], galaxias = galaxia
 2 N la órbita [ˈoɾβita], órbitas = obežná dráha
 2 N la Vía Láctea [ˈbia ˈlaktea], - = Mliečna cesta
-2 PHR agujero negro [aɣuˈxeɾo ˈneɣɾo] = čierna diera
 2 N el espacio [esˈpaθjo], espacios = vesmír
 3 N la media luna [ˈmeðja ˈluna], medias lunas = polmesiac
 3 N el claro de luna [ˈklaɾo de ˈluna], claros de luna = mesačný svit
@@ -42,7 +41,6 @@
 3 N el meteoro [meteˈoɾo], meteoros = meteor
 3 N el meteorito [meteoˈɾito], meteoritos = meteorit
 3 N el asteroide [asteˈɾoiðe], asteroides = asteroid
-3 PHR nebulosa [neβuˈlosa] = hmlovina
 3 N la puesta de la luna [ˈpwesta de la ˈluna], puestas de la luna = západ mesiaca
 3 N el eclipse [eˈklipse], eclipses = zatmenie
 

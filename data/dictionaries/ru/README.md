@@ -37,6 +37,8 @@ stressed syllable of every word of more than one syllable. ё is always stressed
 | `AN` | `MASCULINE […]`, then its COMPARATIVE only when irregular (больше, лучше, меньше, хуже, старше, выше, дешевле) | `1 AN большой [bɐlʲˈʂoj], больше = veľký` · `1 AN красный [ˈkrasnɨj] = červený` |
 | `PRE` `AV` `P` `CON` `NUM` `PAR` `INT` `PHR` | `word […]` (a preposition with its case in parentheses) | `1 PRE в [v] (В, П) = v` · `1 PHR до свидания [də svʲɪˈdanʲɪjə] = dovidenia` |
 
+A phrase (`PHR`) does not stand among the words: it is in `data/phrases/ru.txt`, under its topic's `# folder/file` heading (as German).
+
 The trainer drills a concept in any pair of languages (Slovak included), and the Russian forms (cases, the verb's
 persons and past, the aspect pair) in sentences. The concept index and the world: `../DESIGN.md`. Checked and
 compiled by `python3 tools/words.py ru [--compile]`.

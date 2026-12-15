@@ -14,13 +14,10 @@
 1 N la zone [zon], zones = oblasť
 2 N le site [sit], sites = lokalita
 2 N l'em|place|ment (m) [ɑ̃plasˈmɑ̃], emplacements = lokalita
-2 PHR sur place [syʁ plas] = na mieste
 2 N l'em|place|ment (m) [ɑ̃plasˈmɑ̃], emplacements = poloha
 2 N la position [poziˈsjɔ̃], positions = poloha
 2 V stocker [stɔˈke] = skladovať
 2 V entre|poser [ɑ̃tʁəpoˈze] = skladovať
-2 PHR être capable de [ɛtʁ kaˈpabl də] = byť schopný
-2 PHR être en mesure de [ɛtʁ ɑ̃ məˈzyʁ də] = byť schopný
 2 V dé|placer [deplaˈse] = presunúť
 2 V dé|ménager [demenaˈʒe] = presunúť
 2 N le point [pwɛ̃], points = miesto (bod)
@@ -142,7 +139,6 @@
 2 AV à côté [a koˈte] = odvedľa
 2 AV d'à côté [da koˈte] = odvedľa
 2 AV en passant [ɑ̃ paˈsɑ̃] = popri tom
-2 PHR juste à côté de [ʒyst a koˈte də] = hneď vedľa
 2 PRE face à [fas a] = oproti
 2 N le vis-à-vis [vizaˈvi], vis-à-vis = protistrana
 2 N le côté opposé [koˈte ɔpoˈze], côtés opposés = protistrana
@@ -187,7 +183,6 @@
 1 N la direction [diʁɛkˈsjɔ̃], directions = smer
 1 N le sens [sɑ̃s], sens = smer
 1 AN proche [pʁɔʃ] = blízky
-1 PHR à proximité [a pʁɔksimiˈte] = v blízkosti
 1 AN prochain [pʁɔˈʃɛ̃], prochaine = najbližší
 1 V s'approcher [sapʁɔˈʃe] = približovať sa
 1 AN loin [lwɛ̃] = ďaleký
@@ -204,15 +199,12 @@
 1 PRE par [paʁ] = cez
 1 AV complète|ment [kɔ̃plɛtˈmɑ̃] = úplne
 1 AV tout à fait [tut a fɛ] = úplne
-1 PHR devant [dəˈvɑ̃] = okolo
 1 AV ailleurs [aˈjœʁ] = inde
 1 N la distance [disˈtɑ̃s], distances = vzdialenosť
 1 AV près [pʁɛ] = blízko
 1 AV loin [lwɛ̃] = ďaleko
 2 V diriger [diʁiˈʒe] = nasmerovať
 2 V orienter [ɔʁjɑ̃ˈte] = nasmerovať
-2 PHR en direction de [ɑ̃ diʁɛkˈsjɔ̃ də] = smerom k
-2 PHR vers [vɛʁ] = smerom k
 2 V aligner [aliˈɲe] = zarovnať
 2 AN éloigné [elwaˈɲe], éloignée = vzdialený
 2 AN lointain [lwɛ̃ˈtɛ̃], lointaine = vzdialený
@@ -221,7 +213,6 @@
 2 AN voisin [vwaˈzɛ̃], voisine = blízky
 2 N la proximité [pʁɔksimiˈte], proximités = blízkosť
 2 N le voisinage [vwaziˈnaʒ], voisinages = blízkosť
-2 PHR près d'ici [pʁɛ diˈsi] = v blízkosti
 2 AN le plus proche [lə ply pʁɔʃ] = najbližší
 2 V se rapprocher [sə ʁapʁɔˈʃe] = približovať sa
 2 N l'approche (f) [aˈpʁɔʃ], approches = priblíženie
@@ -249,24 +240,17 @@
 2 PRE le long de [lə lɔ̃ də] = pozdĺž
 2 AV à travers [a tʁaˈvɛʁ] = skrz
 2 AV de part en part [də paʁ ɑ̃ paʁ] = skrz
-2 PHR passer devant [paˈse dəˈvɑ̃] = okolo
 2 PRE au-delà de [odəˈla də] = na druhej strane
 2 PRE de l'autre côté de [də lotʁ koˈte də] = na druhej strane
 2 N l'au-delà (m) [odəˈla], au-delà = onen svet
-2 PHR d'avance [daˈvɑ̃s] = vopred
-2 PHR à l'avance [a laˈvɑ̃s] = vopred
 2 AN séparé [sepaˈʁe], séparée = oddelený
 2 AN distinct [disˈtɛ̃], distincte = oddelený
-2 PHR en plein air [ɑ̃ plɛn ɛʁ] = vonku
-2 PHR dehors [dəˈɔʁ] = vonku
 2 AN isolé [izɔˈle], isolée = odľahlý
 2 AN reculé [ʁəkyˈle], reculée = odľahlý
 2 AN perpendiculaire [pɛʁpɑ̃dikyˈlɛʁ] = kolmý
 2 AN vertical [vɛʁtiˈkal], verticale, verticaux/verticales = kolmý
 2 AN parallèle [paʁaˈlɛl] = rovnobežný
 2 N la parallèle [paʁaˈlɛl], parallèles = rovnobežka
-2 PHR dans le sens des aiguilles d'une montre [dɑ̃ lə sɑ̃s dez egɥij dyn mɔ̃tʁ] = v smere hodinových ručičiek
-2 PHR dans le sens inverse des aiguilles d'une montre [dɑ̃ lə sɑ̃s ɛ̃vɛʁs dez egɥij dyn mɔ̃tʁ] = proti smeru hodinových ručičiek
 2 N l'éloigne|ment (m) [elwaɲˈmɑ̃], éloignements = vzdialenosť
 2 N la course [kuʁs], courses = beh
 2 N la trace [tʁas], traces = stopa
@@ -441,7 +425,6 @@
 1 V bouger [buˈʒe] = hýbať
 1 N le mouve|ment [muvˈmɑ̃], mouvements = pohyb
 1 V tomber [tɔ̃ˈbe], être = padnúť
-1 PHR laisser tomber [leˈse tɔ̃ˈbe] = pustiť
 1 V monter [mɔ̃ˈte], être = stúpať
 1 V descendre [deˈsɑ̃dʁ], être = zostúpiť
 1 V sortir [sɔʁˈtiʁ], irr, être = vystúpiť
@@ -460,7 +443,6 @@
 2 V s'échapper [seʃaˈpe] = uniknúť
 2 V se débrouiller [sə debʁuˈje] = zaobísť sa
 2 V se passer de [sə paˈse də] = zaobísť sa
-2 PHR lâcher [lɑˈʃe] = pustiť
 2 V frapper [fʁaˈpe] = upútať
 2 V se remarquer [sə ʁəmaʁˈke] = upútať
 2 V venir à l'esprit [vəˈniʁ a lɛsˈpʁi], irr, venu, être = napadnúť
@@ -570,6 +552,3 @@
 2 V em|mener [ɑ̃mˈne] = vyviesť
 2 V attraper [atʁaˈpe] = stihnúť
 2 V arriver à temps [aʁiˈve a tɑ̃], être = stihnúť
-
-# more
-2 PHR n'importe où [nɛ̃pɔʁtˈu] = kdekoľvek

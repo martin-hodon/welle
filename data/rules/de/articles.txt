@@ -1,0 +1,45 @@
+# THE ARTICLES (js/deutsch/de/morph.js, with morphology.txt -- its notation): der die das, the der-words and the
+# ein-words -- a stem and its endings by case x gender. Cells as in morphology.txt: cases nom | acc | dat | gen,
+# genders m | f | n | pl.
+
+# ---- the definite article and the der-words -------------------------------------------------------------------------
+DET.DEF:
+nom = der [deːɐ] | die [diː] | das [das] | die [diː]
+acc = den [deːn] | die [diː] | das [das] | die [diː]
+dat = dem [deːm] | der [deːɐ] | dem [deːm] | den [deːn]
+gen = des [dɛs] | der [deːɐ] | des [dɛs] | der [deːɐ]
+
+# der-words (dieser, jeder, welcher): a stem and these endings, by case x gender; the adjective after them: weak
+ENDING.DER:
+nom = er | e | es | e
+acc = en | e | es | e
+dat = em | er | em | en
+gen = es | er | es | er
+
+DERWORD:
+dies  = dies [diːz]
+jed   = jed [jeːd]
+welch = welch [vɛlç]
+# ... quantifiers with these endings, the adjective after them weak (alle großen Häuser, manche Leute, beide Kinder)
+all   = all [al]
+manch = manch [manç]
+beid  = beid [baɪd]
+
+# ---- ein, kein and the possessives: a stem and these endings (- none); the adjective after them: mixed --------------
+ENDING.EIN:
+nom = - | e | - | e
+acc = en | e | - | e
+dat = em | er | em | en
+gen = es | er | es | er
+
+# a stem's sound before an ending that begins with a vowel, where it changes (ihr [iːɐ] -> ihre [ˈiːʁə])
+EINWORD:
+ein   = ein [aɪn]
+kein  = kein [kaɪn]
+mein  = mein [maɪn]
+dein  = dein [daɪn]
+sein  = sein [zaɪn]
+ihr   = ihr [iːɐ] / ihr [iːʁ]
+unser = unser [ˈʊnzɐ] / unser [ˈʊnzəʁ]
+euer  = euer [ˈɔʏɐ] / eur [ˈɔʏʁ]
+Ihr   = Ihr [iːɐ] / Ihr [iːʁ]

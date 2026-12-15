@@ -92,7 +92,6 @@
 - 2 V ver|schlafen [fɛɐˈʃlaːfən], verschläft/verschlief/verschlafen [fɛɐˈʃlɛːft/fɛɐˈʃliːf/fɛɐˈʃlaːfən], hat = prespať, zaspať
 - 3 AN schläfrig [ˈʃlɛːfʁɪç] = ospalý
 - 3 V aus_schlafen [ˈaʊsʃlaːfən], schläft aus/schlief aus/ausgeschlafen [ʃlɛːft aʊs/ʃliːf aʊs/ˈaʊsɡəʃlaːfən], hat (sich A) = vyspať sa
-- 3 PHR Winter|schlaf halten [ˈvɪntɐʃlaːf ˈhaltən] = prezimovať, spať zimným spánkom
 - 3 N das Schläfchen [ˈʃlɛːfçən], Schläfchen = zdriemnutie
 - 3 N die Schläfrig|keit [ˈʃlɛːfʁɪçkaɪt], - = ospalosť
 1 AN müde [ˈmyːdə] = unavený
@@ -221,7 +220,6 @@
 - 2 AN durstig [ˈdʊʁstɪç] = smädný, žíznivý
 - 3 V ver|dursten [fɛɐˈdʊʁstən], ist = zomrieť od smädu
 2 N der Appetit [apeˈtiːt], - = chuť do jedla
-- 1 PHR guten Appetit [ˈɡuːtən apeˈtiːt] = dobrú chuť
 - 3 AN appetit|lich [apeˈtiːtlɪç] = lákavý, chutný
 2 V füttern [ˈfʏtɐn], hat (mit D) = kŕmiť
 - 3 N die Fütterung [ˈfʏtəʁʊŋ], Fütterungen = kŕmenie

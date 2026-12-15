@@ -726,6 +726,7 @@ V zdediť po niekom
 N vlastníctvo
 N vlastník
 N majetok
+PHR všetok majetok
 N majiteľ
 N závet
 N výživné

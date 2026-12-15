@@ -44,7 +44,19 @@ import config, wdnames, citiescsv
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 RAW = os.path.join(ROOT, "local/map/raw")
 MIN_POP = 100_000
-ALSO_CITIES = {"Q4011", "Q4074", "Q6226", "Q783210", "Q646225",
+ALSO_CITIES = {"Q326956", "Q4011", "Q4074", "Q6226", "Q783210", "Q646225",
+    "Q648696", "Q18651998", "Q10565907",   # (2026-12-15, user: Xinjiang's Tacheng, Kokdala, Khorgas -- the border towns by Kazakhstan, 60-71k)
+    "Q701651", "Q680842", "node/60655645",   # (2026-12-15, user: Taiwan's Miaoli, Yilan, Magong -- 62-96k; Magong's node names no item)
+    "Q185940", "Q699125", "Q713323", "Q594843", "Q1016720",   # (2026-12-15, user: Jilin's Fuyu, Helong, Tumen, Linjiang, Ji'an -- 56-170k)
+    "Q163094", "Q1362976", "Q1332600", "Q1333360", "Q1022983", "Q1241426", "Q117542", "Q1321612",   # (2026-12-15, user: Heilongjiang's Mohe, Wudalianchi, Nehe, Fuyuan, Tongjiang, Dongning, Hailin, Ning'an -- 37-89k)
+    "Q1209710", "Q1001036", "Q1354108",   # (2026-12-15, user: Inner Mongolia's Ergun, Erenhot, Genhe -- 53-77k)
+    "Q319114", "Q729562",   # (2026-12-15, user: Gansu's Dunhuang, Yumen -- on the Hexi Corridor's west end)
+    "Q893092", "Q1017223",   # (2026-12-14, user: Borama -- Somaliland, Awdal -- and Las Anod -- Sool, held by SSC-Khatumo since 2023)
+    "Q693237",   # (2026-12-14, user: Chitose, Hokkaido -- 98k, New Chitose Airport's city)
+    "Q838666", "Q873578", "Q485583",   # (2026-12-14, user: Shikoku -- Shikokuchuo, Ehime; Mitoyo, Kagawa; Anan, Tokushima)
+    "Q305640", "Q820496", "Q1011145", "Q15720", "Q496479", "Q817273", "Q390792", "Q317827", "Q841129", "Q841125", "Q819689", "Q328610",   # (2026-12-13, user: Japan's Abashiri, Kōnan, Itoshima,
+    # Satsumasendai, Yokote, Sanjō, Kanuma, Hanamaki, Iida, Tsuyama, Tajimi, Ikoma -- 35-119k; Ikoma, Tajimi, Kōnan kept out of Osaka's and Nagoya's rounds)
+    "Q42092", "Q42093", "Q42077", "Q42087", "Q42109", "Q42095", "Q42102",   # (2026-12-13, user: South Korea's Dongducheon, Donghae, Gimje, Namwon, Sokcho, Mungyeong, Samcheok -- 69-97k)
     "Q208750", "Q192904", "Q146363", "Q156080", "Q48194", "Q146342", "Q191793", "Q191805", "Q146307", "Q146356",   # (2026-12-10, user: Prievidza;
     # Czechia's Havířov, Most, Opava, Frýdek-Místek, Teplice, Karviná, Mladá Boleslav, Děčín, Chomutov -- 42-69k)
     "Q3634988", "Q7187342", "Q3695618", "Q2592708", "Q3075413", "Q4518335", "Q2449537", "Q2657702", "Q99735485", "Q3049021", "Q3696367",   # (2026-12-10, user: Pakistan's
@@ -157,11 +169,14 @@ ALSO_CITIES = {"Q4011", "Q4074", "Q6226", "Q783210", "Q646225",
                "node/688986898", "node/626639326", "node/29215168", "node/252217933",
                "Q4190", "Q4045", "Q33581", "Q2751", "Q155993", "Q483522", "Q178582", "Q82500", "Q29303", "Q6454", "Q157032", "Q9125", "Q7024", "Q133315", "Q183551", "Q179815", "Q209055", "Q776662", "Q204720", "Q549761", "Q180918", "Q5420", "Q3617", "Q4686", "Q205905", "Q27168", "Q190235", "Q27119", "Q27116", "Q102158", "Q194452", "Q230628", "Q235571", "Q1722", "Q542678", "Q225376", "Q737270", "Q2320876", "Q27176", "Q27274", "Q7672929", "Q276747", "Q1683958", "Q867586"}   # (2026-11-28: Mafraq, 60,000, Madaba, 65,000, As-Salt, 89,000 -- Jordan; Dubrovnik, 42,000; Rustaq, 56,000, Ibri, 98,000, Sur, 120,000 -- Oman; Seiyun, Yemen, 120,000; Al-Baha, 95,000, Rabigh, 92,000, Tabarjal, 49,000 -- Saudi Arabia) (2026-11-27: Erdenet, 87,000, Darkhan, 75,000 -- Mongolia; Karakol, Kyrgyzstan, 84,000; Narva, 53,000; Randers, Horsens, Kolding, Vejle, 59-63,000; Lancaster, 46,000; Varaždin, 36,000; Karlovac, 42,000; Slavonski Brod, 45,000; Paphos; Canterbury, 43,000; Durham, 42,000; Hereford, 59,000; Warwick, 31,000; Torquay, 65,000; Paignton, 50,000; Calais, 67,000; Prilep, 63,000; Lugano, 67,000; Limerick, 58,000; Waterford, 60,000; Sloviansk, 40,000 by OSM now, 106,000 before the war; Siena, 54,000; Kladno, 67,000; Villach, Wels, St. Pölten -- Lower Austria's capital --, 60,000 each) (2026-11-26: Fujairah, OSM's 94,000 -- an emirate's capital; Zamora, Ávila, Segovia, Mérida -- Spanish provincial and regional capitals of 50-60,000, by OSM node: Zamora's and Ávila's items there are their towns'; Passau, 54,000)   # (2026-11-09: Kalamata, Serres, Katerini, Xanthi, Rhodes, Chania, Trikala, Alexandroupolis -- Greek cities of 45-62,000 wanted on the map)   # (under the floor, wanted all the same, by Wikidata item -- or by OSM node, where the node names none: Zadar, Pula, Martin, Trnava, Trenčín, Poprad, Chalcis, Nizwa, Karlovy Vary, Jihlava, Pisa, Fulda)
 MONUMENT_NAMES = {"Q3491338": "Bohemian Switzerland National Park"}   # (the English name wanted, over Wikidata's label: České Švýcarsko)
-CITY_ALIAS = {"Q2427450": "Talesh", "Q720750": "Khomein", "Q572366": "Sverdlovsk", "Q955359": "Svetlogorsk", "Q200905": "Zhodino", "Q909612": "Rechitsa", "Q4702167": "Hofuf", "Q487689": "Jalal-Abad", "Q2773": "Braunschweig", "Q4062": "Hameln", "Q1822804": "Al-Thawrah", "Q75621": "Salamiyya"}   # (2026-11-28) other names a city goes by, written after a slash in data/map/cities.csv ("Al Ahsa/Hofuf"): in its tooltip, matched by search and the games
-CITY_ITEM = {"node/290392914": "Q4726830", "node/4089248793": "Q3696284", "node/89383797": "Q3250492", "node/4307674400": "Q3321393", "node/1932752713": "Q61072313", "node/2992443535": "Q2580372", "node/895554359": "Q3694562", "node/290394056": "Q86001810", "node/89420944": "Q5519605", "node/2980368195": "Q3243495", "node/2487039858": "Q13641386", "node/8488590709": "Q2579936", "node/3105923429": "Q7399661", "node/2756053459": "Q13139064", "node/89460058": "Q7876431", "node/2517865351": "Q21854871", "node/1932752691": "Q28105395",   # (2026-12-10, user: Pakistan's 50 more -- their nodes untagged or tagged otherwise: Sahiwal's with the tehsil)
+CITY_ALIAS = {"Q1001036": "Erlianhaote", "Q10565907": "Korgas", "Q2427450": "Talesh", "Q720750": "Khomein", "Q572366": "Sverdlovsk", "Q955359": "Svetlogorsk", "Q200905": "Zhodino", "Q909612": "Rechitsa", "Q4702167": "Hofuf", "Q487689": "Jalal-Abad", "Q2773": "Braunschweig", "Q4062": "Hameln", "Q1822804": "Al-Thawrah", "Q75621": "Salamiyya"}   # (2026-11-28) other names a city goes by, written after a slash in data/map/cities.csv ("Al Ahsa/Hofuf"): in its tooltip, matched by search and the games
+CITY_ITEM = {"node/10136749369": "Q224908",   # (2026-12-13, user: North Korea's Chollima -- Chollima-guyok, a ward of Nampho; its node names no item)
+    "node/290392914": "Q4726830", "node/4089248793": "Q3696284", "node/89383797": "Q3250492", "node/4307674400": "Q3321393", "node/1932752713": "Q61072313", "node/2992443535": "Q2580372", "node/895554359": "Q3694562", "node/290394056": "Q86001810", "node/89420944": "Q5519605", "node/2980368195": "Q3243495", "node/2487039858": "Q13641386", "node/8488590709": "Q2579936", "node/3105923429": "Q7399661", "node/2756053459": "Q13139064", "node/89460058": "Q7876431", "node/2517865351": "Q21854871", "node/1932752691": "Q28105395",   # (2026-12-10, user: Pakistan's 50 more -- their nodes untagged or tagged otherwise: Sahiwal's with the tehsil)
     "node/2992365369": "Q2580112", "node/867737724": "Q130329704", "node/251156411": "Q3695300", "node/282302998": "Q3776565", "node/89437566": "Q33687", "node/3962599957": "Q7798734", "node/89404097": "Q64181", "node/279654090": "Q6138129", "node/8660800791": "Q141592159", "node/66319295": "Q5555250", "node/3315115680": "Q56304924", "node/2936255027": "Q250478", "node/2571130930": "Q268353", "node/2771687204": "Q7124531", "node/256824759": "Q4460662", "node/2907888325": "Q7267726",   # (2026-12-10, user: Pakistan's 42 -- their nodes untagged or tagged otherwise)
     "node/3070502506": "Q3634988", "node/251316988": "Q7187342", "node/3467286705": "Q3695618", "node/2421644170": "Q4518335", "node/271909324": "Q2449537", "node/603555700": "Q99735485", "node/282300023": "Q3243452", "node/8455746340": "Q1251249", "node/253185684": "Q2580069", "node/9325952207": "Q5445217", "node/1129900561": "Q1247205", "node/163298513": "Q12164", "node/11092959754": "Q488869", "node/240126519": "Q3994", "node/240047795": "Q3942", "node/246974873": "Q4178", "node/572557865": "Q173545"}   # (2026-11-29) the Wikidata item a node should name: Kempten's and Aschaffenburg's name their inner towns' items, Wetzlar's none (its population then Wikidata's); 2026-12-01: Arroyo de la Miel-Benalmádena Costa's node is Benalmádena's, Ponferrada's its municipality's (63,186; the town item 38,961)
-CITY_NAMES = {"Q10280269": "Fatehpur", "Q61072313": "Mehar", "Q580533": "Gwadar", "Q6540185": "Liaqatpur", "Q71037": "Hasan Abdal", "Q6076674": "Pir Jo Goth", "Q4494956": "Khalabat",   # (2026-12-10, user: OSM's Mehar Taluka, Gwādar, Liaquatpur, Pir jo Goth, Fateh Pur, Khalabat Township; Hasan Abdal's name begins with a mark)
+CITY_NAMES = {"Q680842": "Yilan", "node/60655645": "Magong",   # (2026-12-15, user: OSM's Yilan City, Magong City)
+    "Q1001036": "Erenhot",   # (2026-12-15, user: OSM's English name is the pinyin, Erlianhaote)
+    "Q10280269": "Fatehpur", "Q61072313": "Mehar", "Q580533": "Gwadar", "Q6540185": "Liaqatpur", "Q71037": "Hasan Abdal", "Q6076674": "Pir Jo Goth", "Q4494956": "Khalabat",   # (2026-12-10, user: OSM's Mehar Taluka, Gwādar, Liaquatpur, Pir jo Goth, Fateh Pur, Khalabat Township; Hasan Abdal's name begins with a mark)
     "Q532244": "Uch", "Q6138129": "Takht-i-Bahi", "Q1069835": "Chenab Nagar", "Q268353": "Alipur Chatha", "Q3249151": "Bahrain",   # (2026-12-10, user: OSM's Uch Sharif, Takht Bhai, Rabwah, Ali Pur Chatha, Behrain)
     "Q238217": "Daraa", "Q175923": "Jableh",   # (2026-12-07: OSM's Dar'a, Jable)
     "Q1014375": "Khulm", "Q1247205": "Khan Abad",
@@ -209,10 +224,16 @@ PARTS_KM = 15
 PROPER_UNDER = 0.95
 # A METRO FIGURE OVER A BORDER (2026-11-26): Ciudad Juárez's (with El Paso), Matamoros's (with Brownsville), Nuevo
 # Laredo's (with Laredo) -- the city keeps its own. (The US side's urban figures are the Census's: one side only.)
-METRO_NOT = {"Q26590", "Q738353", "Q328846"}
+METRO_NOT = {"Q26590", "Q738353", "Q328846",
+             "Q200589"}   # (2026-12-13, user: Utsunomiya -- its metro figure, 1.1 million, is the region's; the city keeps its own, 519,000)
 # OSM places that are no towns, without a Wikidata item (hidden till 2026-11-26 by a filter's slip, view.js): a node named
 # CAPITAL RIFT on Bouvet Island, Chinese development zones, Indian villages with a district's count
-NOT_CITIES = {"node/1141791875", "node/918147526",   # (2026-12-12, user: Zambia's Mumbwa and Serenje -- small towns, OSM's counts their districts')
+NOT_CITIES = {"node/427554448", "node/678337697", "node/13695462013", "node/6071918568",   # (2026-12-15, user: Nirgi, Jiagedaqi, Zhaozhou County; Dongshan -- a district of Hegang, taken for the city)
+    "node/4881465630", "node/5110427825", "node/2289219894", "node/5110371378", "node/244075714", "node/2288701952", "node/2289263602", "node/244080538", "node/2199770184", "node/3303910347", "node/5110354041",   # (2026-12-15, user: Inner Mongolia's banners -- Dalad, Ongniud, Aohan, Tumed Right Banner, Alxa Left Banner, Ar Horqin Banner, Bairin Left Banner, Hangjinhou, Jarud, Naiman Banner, Urad Front Banner: not wanted)
+    "node/2952157008",   # (2026-12-15, user: Shaanxi's Caijiapo -- a town, not wanted)
+    "node/3409842155",   # (2026-12-15, user: Gansu's Liulin -- a township; its OSM count, 100,000, is not its own)
+    "node/1108891177", "node/820110092", "node/1012320253", "node/551363275", "node/343731139", "node/264045740", "node/1946483224", "node/2097342990", "node/264047428", "node/256631749", "node/3706928752",   # (2026-12-13, user: Tochigi, Kazo, Sakaide; Izumisano, node/551363275; North Korea's Sukchon-up, Ongjin-eup, Pukchang-up, Musan-eup, Pyeongsan-eup, Gyeongseong-eup, Unjeon-eup -- not wanted)
+    "node/1141791875", "node/918147526",   # (2026-12-12, user: Zambia's Mumbwa and Serenje -- small towns, OSM's counts their districts')
     "node/253748822",   # (2026-12-10: OSM's untagged "Joharabad" -- Jauharabad's second node, EXTRA_PLACES has it)
     "node/2091003080", "node/4029819717", "node/2676932805",   # (2026-12-10, user: Pakistan's Naushehra -- Punjab's, not Nowshera --, Skardu, Dadyal)
     "node/2674313017",   # (2026-12-10, user: Forward Kahuta, Azad Kashmir -- its tehsil's count; Kahuta by Rawalpindi instead)
@@ -312,9 +333,15 @@ GREATER_KEPT = {"Q3616": {"Q518985", "Q862519", "Q7135454", "Q2629400", "Q243863
 # (2.6, Metro Vancouver: Surrey, Burnaby, Richmond, Langley; Abbotsford stays).)
 # (2026-12-06, user: Moscow's satellite cities on the map after all, their counts off its 19 million -- Podolsk, Domodedovo,
 # Zhukovsky, Korolyov, Pushkino, Mytishchi, Lobnya, Lytkarino, Shchyolkovo, Lyubertsy, Khimki)
+SEOUL_KEPT = {"Q20934", "Q20714",   # (Incheon, Suwon -- the state capitals)
+    "Q42061", "Q18459", "Q42099", "Q42108", "Q42117", "Q42120", "Q42160", "Q42153", "Q42135", "Q42080", "Q42113", "Q42069", "Q42066", "Q42075", "Q42084", "Q42092"}
+    # (2026-12-13, user: Seoul's satellite cities on the map, their counts off the Capital Area's -- Goyang, Yongin, Bucheon, Seongnam, Ansan,
+    #  Anyang, Hwaseong, Paju, Uijeongbu, Gimpo, Siheung, Gwangju (Gyeonggi's), Gwangmyeong, Gunpo, Namyangju, and Dongducheon; the
+    #  conurbation {Greater Seoul} in data/map/cities.more.csv)
 MOSCOW_KEPT = {"Q19520", "Q135410", "Q136435", "Q155309", "Q184322", "Q23185", "Q157666", "Q157779", "Q198369", "Q141358", "Q197582"}
-GREATER_ROUND = {"Q1490": (50, {"Q164234", "Q209779", "Q134635", "Q38283", "Q170616"}), "Q2807": (35, set()), "Q1492": (30, {"Q13939", "Q12258", "Q11492"}),
-                 "Q8684": (50, {"Q20934", "Q20714"}), "Q3630": (65, set()), "Q1861": (30, set()),
+GREATER_ROUND = {"Q1490": (50, {"Q164234", "Q209779", "Q134635", "Q38283", "Q170616", "Q271417", "Q208863", "Q387136", "Q498011", "Q200267", "Q328651", "Q163888", "Q386697", "Q389711", "Q376023", "Q734442", "Q207881", "Q497952", "Q319740", "Q165857", "Q319743", "Q209785", "Q200578", "Q320943"}),   # (2026-12-13, user: + Yachiyo, Ageo, Yamato, Atsugi, Kasukabe, Sōka, Ichihara, Koshigaya, Kawagoe, Tokorozawa, Kashiwa, Ichikawa, Yokosuka, Matsudo; 2026-12-13, user: + Funabashi, Hachiōji, Kawaguchi kept; + Sakura, Kamakura)
+                 "Q2807": (35, set()), "Q1492": (30, {"Q13939", "Q12258", "Q11492"}),
+                 "Q8684": (50, SEOUL_KEPT), "Q3630": (65, set()), "Q1861": (30, set()),
                  "Q16556": (55, set()), "Q16557": (55, {"Q16558"}),
                  "Q81033": (35, set()), "Q36947": (40, set()), "Q48344": (43, set()), "Q2933": (25, set()),
                  "Q90": (30, set()), "Q239": (10, set()), "Q1754": (20, set()), "Q649": (40, MOSCOW_KEPT),
@@ -324,7 +351,9 @@ GREATER_ROUND = {"Q1490": (50, {"Q164234", "Q209779", "Q134635", "Q38283", "Q170
                  # (2026-11-26, the worldwide pass: every city of a million whose figure is its urban area or metro, and the
                  #  places of its country around it that figure covers; a state's capital, a famous or a big city of its own
                  #  kept, its count off the area's -- Kobe, Kyoto's Nara, Giza, Newark, Delft, Bonn, Shah Alam)
-                 "Q35765": (30, {"Q193428", "Q48320", "Q169134"}), "Q11751": (30, {"Q45798", "Q201117"}), "Q55741": (23, {"Q55740"}),
+                 "Q35765": (30, {"Q193428", "Q48320", "Q169134", "Q243853", "Q213318", "Q328610", "Q609350", "Q696412", "Q326956", "Q335444", "Q740456", "Q823967", "Q389633", "Q502403", "Q490872", "Q653510", "Q335423", "Q467479", "Q270912", "Q243863"}),   # (2026-12-13, user: + Izumi, Uji, Itami, Kishiwada, Takarazuka, Neyagawa, Ibaraki, Yao, Suita, Takatsuki, Toyonaka, Hirakata, Higashiōsaka; 2026-12-13, user: + Nishinomiya, Amagasaki, Ikoma kept; + Kawanishi)
+                 "Q11751": (30, {"Q45798", "Q201117", "Q819689", "Q820496", "Q496472", "Q641491", "Q26101", "Q270810"}),   # (2026-12-13, user: + Kasugai, Ichinomiya; 2026-12-13, user: + Tajimi, Kōnan kept; + Kuwana, Kakamigahara)
+                 "Q55741": (23, {"Q55740"}),
                  "Q85": (30, {"Q81788"}), "Q3110": (17, {"Q723246"}), "Q4361": (27, set()), "Q60": (45, {"Q25395"}),
                  "Q10389": (30, set()), "Q33935": (14, set()), "Q34370": (14, {"Q690"}), "Q171617": (26, set()), "Q727": (16, {"Q9920", "Q9954"}),
                  "Q3718": (20, set()), "Q365": (20, {"Q586", "Q2938"}), "Q597": (17, set()), "Q1718": (10, {"Q2948"}), "Q490": (16, set()),
@@ -398,7 +427,10 @@ EXTRA_PLACES = [{"type": "wikidata", "id": "Q4494956", "lat": 34.0201, "lon": 72
     {"type": "wikidata", "id": "Q18572348", "lat": 25.3167, "lon": 68.2167, "tags": {"name": "بھولاری", "name:en": "Bholari", "place": "town", "wikidata": "Q18572348"}},   # (2026-12-10, user: Sindh's Bholari -- no place in OSM, only its station; at Wikidata's point)
     {"type": "way", "id": 287897721, "lat": 34.0013, "lon": 44.1528, "tags": {"name": "بلد", "name:en": "Balad", "place": "town", "wikidata": "Q1029645"}}]   # (2026-12-07, user: Iraq's Balad)
 SHARED_KM = 50   # (one round urban figure of two cities this near: their common area -- the urban figures, below)
-CITY_POPULATION = {"Q3808": 5_027_120,   # (2026-12-12, user: Yaoundé: 2026 projection -- OSM's count a district's or region's)
+CITY_POPULATION = {"Q10565907": 71_466,   # (2026-12-15, user: Khorgas -- 2020 census, citypopulation.de; OSM's 20,600 is old)
+    "node/10136749369": 139_489,   # (2026-12-13, user: Chollima -- Chollima-guyok, 2008 census, citypopulation.de via Wikipedia)
+    "Q893092": 398_609, "Q1017223": 156_438,   # (2026-12-14, user: Borama, Las Anod -- UN/UNFPA 2014 district estimates, as Burao's; via Wikipedia)
+    "Q3808": 5_027_120,   # (2026-12-12, user: Yaoundé: 2026 projection -- OSM's count a district's or region's)
     "Q528432": 657_875,   # (2026-12-12, user: Bamenda: 2026 projection -- OSM's count a district's or region's)
     "Q157915": 402_371,   # (2026-12-12, user: Garoua: 2026 projection -- OSM's count a district's or region's)
     "Q312209": 90_090,   # (2026-12-12, user: Buea: 2005 census (the projection, 47k, below it) -- OSM's count a district's or region's)

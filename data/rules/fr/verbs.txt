@@ -1,0 +1,153 @@
+# THE VERBS (js/deutsch/fr/morph.js makes the forms; the irregular verbs' own: irregular.txt). A table a group, as the
+# Rules view shows it (js/deutsch/engine/grammarfile.js); every row with `@` is what the engine makes
+# (tools/deutsch/grammarcheck.mjs). The persons: je, tu, il / elle / on, nous, vous, ils / elles. Three groups: -er
+# (parler, the most), -ir with -iss- (finir), and the rest (vendre, and the irregular verbs).
+
+# ---- the simple tenses -------------------------------------------------------------------------------------------------
+# the stem (the infinitive without -er, -ir, -re) and these endings; -e, -es, -ent are not said (parle, parles, parlent
+# sound alike)
+tense.present:
+columns = je | tu | il | nous | vous | ils
+-er @parler.pres = -e ~ parle | -es ~ parles | -e ~ parle | -ons ~ parlons | -ez ~ parlez | -ent ~ parlent
+-ir @finir.pres = -is ~ finis | -is ~ finis | -it ~ finit | -issons ~ finissons | -issez ~ finissez | -issent ~ finissent
+-re @vendre.pres = -s ~ vends | -s ~ vends | - ~ vend | -ons ~ vendons | -ez ~ vendez | -ent ~ vendent
+
+# an -er verb's stem before a silent ending (je, tu, il, ils): an e or é becomes è, or the consonant doubles; y becomes i
+verb.stem-change:
+columns = je | tu | il | nous | vous | ils
+e > è @acheter.pres = achète | achètes | achète | achetons | achetez | achètent
+é > è @préférer.pres = préfère | préfères | préfère | préférons | préférez | préfèrent
+l > ll @appeler.pres = appelle | appelles | appelle | appelons | appelez | appellent
+t > tt @jeter.pres = jette | jettes | jette | jetons | jetez | jettent
+y > i @employer.pres = emploie | emploies | emploie | employons | employez | emploient
+# the spelling keeps the soft g, c before a, o: mangeons, commençons
+g > ge @manger.pres = mange | manges | mange | mangeons | mangez | mangent
+c > ç @commencer.pres = commence | commences | commence | commençons | commencez | commencent
+
+# the IMPARFAIT: what was going on, what used to be; the nous form of the present without -ons, and these endings
+tense.imperfect:
+columns = je | tu | il | nous | vous | ils
+parlons @parler.impf = -ais ~ parlais | -ais ~ parlais | -ait ~ parlait | -ions ~ parlions | -iez ~ parliez | -aient ~ parlaient
+finissons @finir.impf = finissais | finissais | finissait | finissions | finissiez | finissaient
+# the only one of its own
+être @être.impf = étais | étais | était | étions | étiez | étaient
+
+# the infinitive (-re without its e) and the endings of avoir's present; a few verbs a stem of their own
+tense.future:
+columns = je | tu | il | nous | vous | ils
+infinitive @parler.fut = -ai ~ parlerai | -as ~ parleras | -a ~ parlera | -ons ~ parlerons | -ez ~ parlerez | -ont ~ parleront
+aur- @avoir.fut = aurai | auras | aura | aurons | aurez | auront
+ser- @être.fut = serai | seras | sera | serons | serez | seront
+ir- @aller.fut = irai | iras | ira | irons | irez | iront
+fer- @faire.fut = ferai | feras | fera | ferons | ferez | feront
+viendr- @venir.fut = viendrai | viendras | viendra | viendrons | viendrez | viendront
+pourr- @pouvoir.fut = pourrai | pourras | pourra | pourrons | pourrez | pourront
+voudr- @vouloir.fut = voudrai | voudras | voudra | voudrons | voudrez | voudront
+saur- @savoir.fut = saurai | sauras | saura | saurons | saurez | sauront
+verr- @voir.fut = verrai | verras | verra | verrons | verrez | verront
+
+# the future's stem and the imparfait's endings (si j'avais le temps, je parlerais)
+tense.conditional:
+columns = je | tu | il | nous | vous | ils
+infinitive @parler.cond = -ais ~ parlerais | -ais ~ parlerais | -ait ~ parlerait | -ions ~ parlerions | -iez ~ parleriez | -aient ~ parleraient
+aur- @avoir.cond = aurais | aurais | aurait | aurions | auriez | auraient
+
+# ---- the subjunctive and the imperative --------------------------------------------------------------------------------
+# the SUBJONCTIF: after que of a wish, a doubt, a feeling, a necessity (il faut que tu viennes), after pour que, avant que,
+# bien que. The ils form of the present without -ent, and these endings
+tense.subjunctive:
+columns = que je | que tu | qu'il | que nous | que vous | qu'ils
+parlent @parler.subj = -e ~ parle | -es ~ parles | -e ~ parle | -ions ~ parlions | -iez ~ parliez | -ent ~ parlent
+finissent @finir.subj = finisse | finisses | finisse | finissions | finissiez | finissent
+vendent @vendre.subj = vende | vendes | vende | vendions | vendiez | vendent
+avoir @avoir.subj = aie | aies | ait | ayons | ayez | aient
+être @être.subj = sois | sois | soit | soyons | soyez | soient
+aller @aller.subj = aille | ailles | aille | allions | alliez | aillent
+faire @faire.subj = fasse | fasses | fasse | fassions | fassiez | fassent
+pouvoir @pouvoir.subj = puisse | puisses | puisse | puissions | puissiez | puissent
+savoir @savoir.subj = sache | saches | sache | sachions | sachiez | sachent
+
+# the IMPÉRATIF: the present's tu, nous, vous without the subject; an -er verb's tu loses its -s (parle !, va !)
+tense.imperative:
+columns = - | tu | - | nous | vous | -
+parler @parler.imp = - | parle | - | parlons | parlez | -
+finir @finir.imp = - | finis | - | finissons | finissez | -
+aller @aller.imp = - | va | - | allons | allez | -
+avoir @avoir.imp = - | aie | - | ayons | ayez | -
+être @être.imp = - | sois | - | soyons | soyez | -
+
+# ---- the compound tenses -----------------------------------------------------------------------------------------------
+# avoir (or être) and the participle
+tense.compound:
+columns = je | tu | il | nous | vous | ils
+# the PASSÉ COMPOSÉ: what happened, finished -- the past of speech
+passé composé @avoir.pres+parler.pp = ai parlé | as parlé | a parlé | avons parlé | avez parlé | ont parlé
+plus-que-parfait @avoir.impf+parler.pp = avais parlé | avais parlé | avait parlé | avions parlé | aviez parlé | avaient parlé
+futur antérieur @avoir.fut+parler.pp = aurai parlé | auras parlé | aura parlé | aurons parlé | aurez parlé | auront parlé
+conditionnel passé @avoir.cond+parler.pp = aurais parlé | aurais parlé | aurait parlé | aurions parlé | auriez parlé | auraient parlé
+subjonctif passé @avoir.subj+parler.pp = aie parlé | aies parlé | ait parlé | ayons parlé | ayez parlé | aient parlé
+
+# ÊTRE, not avoir: the verbs of coming and going (aller, venir, arriver, partir, entrer, sortir, monter, descendre,
+# naître, mourir, rester, tomber, retourner, devenir) and every reflexive one; the participle agrees with the subject
+# (elle est allée, ils sont venus)
+verb.etre:
+columns = je | tu | il | nous | vous | ils
+aller = suis allé(e) | es allé(e) | est allé · elle est allée | sommes allé(e)s | êtes allé(e)(s) | sont allés · elles sont allées
+se laver = me suis lavé(e) | t'es lavé(e) | s'est lavé · s'est lavée | nous sommes lavé(e)s | vous êtes lavé(e)(s) | se sont lavés · se sont lavées
+
+# a verb and an infinitive for when it happens
+verb.periphrasis:
+columns = je | tu | il | nous | vous | ils
+# the near future
+aller + infinitif @aller.pres+parler.inf = vais parler | vas parler | va parler | allons parler | allez parler | vont parler
+# just done
+venir de + infinitif @venir.pres+de+parler.inf = viens de parler | viens de parler | vient de parler | venons de parler | venez de parler | viennent de parler
+# going on now
+être en train de @être.pres+en+train+de+parler.inf = suis en train de parler | es en train de parler | est en train de parler | sommes en train de parler | êtes en train de parler | sont en train de parler
+
+# the PASSIVE: être and the participle, which agrees with the subject (la maison a été construite par ...); more
+# common: on (on parle français ici)
+tense.passive:
+être + participe = la lettre est écrite · la maison a été construite
+on = on parle français ici · on m'a volé mon vélo
+
+# ---- the forms that do not change by person ----------------------------------------------------------------------------
+# the participle: -é, -i, -u; the participe présent (and the gérondif en ...-ant): the nous form without -ons + -ant
+verb.nonfinite:
+participe @parler.pp = parlé
+participe @finir.pp = fini
+participe @vendre.pp = vendu
+participe présent @parler.ger = parlant
+participe présent @finir.ger = finissant
+participe présent @avoir.ger = ayant
+participe présent @être.ger = étant
+participe présent @savoir.ger = sachant
+
+verb.participles:
+avoir @avoir.pp = eu
+être @être.pp = été
+faire @faire.pp = fait
+dire @dire.pp = dit
+mettre @mettre.pp = mis
+prendre @prendre.pp = pris
+venir @venir.pp = venu
+ouvrir @ouvrir.pp = ouvert
+écrire @écrire.pp = écrit
+voir @voir.pp = vu
+naître @naître.pp = né
+mourir @mourir.pp = mort
+
+# the commonest verbs with forms of their own in the present
+verb.own:
+columns = je | tu | il | nous | vous | ils
+être @être.pres = suis | es | est | sommes | êtes | sont
+avoir @avoir.pres = ai | as | a | avons | avez | ont
+aller @aller.pres = vais | vas | va | allons | allez | vont
+faire @faire.pres = fais | fais | fait | faisons | faites | font
+dire @dire.pres = dis | dis | dit | disons | dites | disent
+venir @venir.pres = viens | viens | vient | venons | venez | viennent
+prendre @prendre.pres = prends | prends | prend | prenons | prenez | prennent
+pouvoir @pouvoir.pres = peux | peux | peut | pouvons | pouvez | peuvent
+vouloir @vouloir.pres = veux | veux | veut | voulons | voulez | veulent
+devoir @devoir.pres = dois | dois | doit | devons | devez | doivent
+mettre @mettre.pres = mets | mets | met | mettons | mettez | mettent

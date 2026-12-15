@@ -24,7 +24,6 @@
 2 N el trineo [tɾiˈneo], trineos = sánky
 2 N el buque [ˈbuke], buques = loď
 2 N la nave espacial [ˈnaβe espaˈθjal], naves espaciales = vesmírna loď
-2 PHR a bordo [a ˈβoɾðo] = na palube
 2 N el bote [ˈbote], botes = čln
 2 N la barca [ˈbaɾka], barcas = čln
 2 N el velero [beˈleɾo], veleros = plachetnica
@@ -354,7 +353,6 @@
 2 N la brújula [ˈbɾuxula], brújulas = kompas
 2 N la cabina [kaˈβina], cabinas = kabína
 2 N el extranjero [ekstɾaŋˈxeɾo], - = zahraničie
-2 PHR en el extranjero [en el ekstɾaŋˈxeɾo] = v zahraničí
 2 N el para|caídas [paɾakaˈiðas], paracaídas = padák
 2 N el saco de dormir [ˈsako de doɾˈmiɾ], sacos de dormir = spací vak
 2 N el carné [kaɾˈne], carnés = preukaz

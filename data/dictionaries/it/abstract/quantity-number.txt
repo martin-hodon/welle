@@ -68,7 +68,6 @@
 # quantifiers
 1 AN molto [ˈmolto], molta = veľa
 1 P molti [ˈmolti] = mnohí
-1 PHR la maggior parte [la madˈdʒor ˈparte] = väčšina
 1 AV più [ˈpju] = viac
 1 AV più volte [ˈpju ˈvɔlte] = niekoľkokrát
 1 N la maggioranza [maddʒoˈrantsa], maggioranze = väčšina
@@ -97,7 +96,6 @@
 2 AV diverse volte [diˈvɛrse ˈvɔlte] = niekoľkokrát
 2 V riprodurre [riproˈdurːe], irr, riprodotto = rozmnožiť
 2 V moltiplicare [moltipliˈkaːre] = rozmnožiť
-2 PHR il meno [il ˈmeːno] = najmenej
 2 N la minoranza [minoˈrantsa], minoranze = menšina
 2 V dimezzare [dimedˈdzaːre] = rozpoliť
 2 V raddoppiare [radːoˈpːjaːre] = zdvojnásobiť
@@ -120,11 +118,9 @@
 1 N il resto [ˈrɛsto], resti = zvyšok
 1 V riempire [rjemˈpiːre] (di) = naplniť
 2 N il paio [ˈpaːjo], paia = pár
-2 PHR un paio di [un ˈpaːjo di] = niekoľko
 2 N la somma [ˈsomːa], somme = súčet
 2 N la media [ˈmɛːdja], medie = priemer (priemerná hodnota)
 2 AN medio [ˈmɛːdjo], media = priemerný
-2 PHR in media [in ˈmɛːdja] = v priemere
 2 AN supplementare [supːlemenˈtaːre] = prídavný
 2 AN extra [ˈɛkstra] = prídavný
 2 N l'ingrediente (m) [iŋɡreˈdjɛnte], ingredienti = prísada

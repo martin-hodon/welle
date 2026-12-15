@@ -286,7 +286,6 @@
 2 AV 在线 [zàixiàn] = online
 2 AN 数字 [shùzì] = digitálny
 2 AN 数码 [shùmǎ] = digitálny
-2 PHR 人工智能 [réngōng zhìnéng] = umelá inteligencia
 2 N 人工智能 [réngōng zhìnéng], - = umelá inteligencia
 2 N 信号 [xìnhào], 个 = signál
 2 N 用户 [yònghù], 个 = používateľ

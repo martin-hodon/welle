@@ -37,6 +37,8 @@ IPA without its article.
 | `AN` | `masculine […]`, then its FEMININE when it differs (*rosso …, rossa*; *verde* nothing), then `MASC-PL/FEM-PL` when the plural is not by the rule (-o → -i, -a → -e, -e → -i; -co/-go → -chi/-ghi): *amico … amici* is for nouns; adjectives: *lungo …, lunga, lunghi/lunghe* needs nothing, *simpatico …, simpatica, simpatici/simpatiche* does | `1 AN rosso [ˈrosːo], rossa = červený` · `1 AN grande [ˈɡrande] = veľký` |
 | `PRE` `AV` `P` `CON` `ART` `NUM` `PAR` `INT` `PHR` | `word […]` | `1 PHR di nuovo [di ˈnwɔːvo] = znova` |
 
+A phrase (`PHR`) does not stand among the words: it is in `data/phrases/it.txt`, under its topic's `# folder/file` heading (as German).
+
 The trainer drills a concept in any pair of languages (Slovak included), the articles, and the Italian forms (the
 verb's persons and tenses, the plural, the agreement) in sentences. The concept index and the world: `../DESIGN.md`.
 Checked and compiled by `python3 tools/words.py it [--compile]`.

@@ -1,0 +1,8 @@
+# ENGLISH ADJECTIVES WITH A COMPARISON OF THEIR OWN (the Rules view's list: js/deutsch/engine/lists.js) -- `word =
+# comparative / superlative`; the engine's (the dictionary's comparison: tools/deutsch/grammarcheck.mjs). The rest:
+# taller, more beautiful (adjectives.txt).
+
+another word:
+good = better / best
+bad = worse / worst
+far = farther / farthest

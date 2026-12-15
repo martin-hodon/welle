@@ -75,6 +75,7 @@ V prekoprcnúť sa
 
 # walking-and-stumbling
 V kráčať
+PHR krok za krokom
 N krok
 V vykračovať
 V prekročiť
@@ -287,6 +288,7 @@ N ostrie
 V odrezať
 V vystrihnúť
 V bodať
+V pichnúť
 V tetovať
 V leštiť
 V mazať

@@ -15,18 +15,11 @@
 1 PAR please [pliːz] = prosím
 1 PAR thank you [ˈθæŋk juː] = ďakujem
 1 PAR thanks [θæŋks] = ďakujem
-1 PHR no problem [nəʊ ˈprɒbləm] = žiadny problém
-1 PHR never mind [ˈnevə ˈmaɪnd] = to nevadí
 2 PAR after all [ɑːftər ˈɔːl] = veď
 2 PAR perhaps [pəˈhæps] = azda
-2 PHR what a nuisance [ˈwɒt ə ˈnjuːsəns] = do kelu
 
 # negation
 1 AV not [nɒt] = nie
-1 PHR no longer [nəʊ ˈlɒŋɡə] = už nie
-1 PHR not yet [nɒt ˈjet] = ešte nie
-1 PHR not at all [nɒt ət ˈɔːl] = vôbec nie
-1 PHR not only [nɒt ˈəʊnlɪ] = nielen
 1 AV hardly [ˈhɑːdlɪ] = sotva
 
 # degree-and-focus
@@ -62,7 +55,6 @@
 2 AV increasingly [ɪnˈkriːsɪŋlɪ] = čoraz viac
 2 AV less and less [ˈles ən ˈles] = čoraz menej
 2 AV far [fɑː] = oveľa
-3 PHR a_bit_too_much [ə bɪt tuː ˈmʌtʃ] = trochu moc
 
 # time
 1 AV now [naʊ] = teraz
@@ -163,7 +155,6 @@
 
 # question-words
 1 AV how [haʊ] = ako
-1 PHR how much [haʊ ˈmʌtʃ] = koľko
 1 AV why [waɪ] = prečo
 1 AV when [wen] = kedy
 1 AV ever [ˈevə] = niekedy
@@ -183,7 +174,5 @@
 # language-specific closed words (no Slovak word: a description)
 1 PAR would [wʊd] = by
 1 AV by chance [baɪ ˈtʃɑːns] = náhodou
-1 PHR good morning [ɡʊd ˈmɔːnɪŋ] = dobré ráno
 2 AV accidental|ly [ˌæksɪˈdentəlɪ] = náhodou
 2 AV last [lɑːst] = ako posledný
-2 PHR above zero [əˈbʌv ˈzɪərəʊ] = nad nulou

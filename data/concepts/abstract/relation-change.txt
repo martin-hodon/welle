@@ -291,6 +291,7 @@ AN iný : adverb inak (iným spôsobom)
 AV inak (iným spôsobom)
 PHR okrem iného
 N opak
+PHR naopak
 AN opačný : adverb opačne
 N porovnanie
 PHR v porovnaní s

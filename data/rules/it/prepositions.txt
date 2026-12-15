@@ -1,0 +1,32 @@
+# THE PREPOSITIONS (the words that take one: the Rules view's list, from the dictionary). With the article: del, al,
+# nel ... (articles.txt). A table a group, as the Rules view shows it (js/deutsch/engine/grammarfile.js).
+
+prep.place:
+a = a Roma · a casa · a scuola
+in = in Italia · in città · in macchina · in centro
+da = vado dal medico · vengo da Roma
+di = sono di Milano
+su = sul tavolo
+sotto, sopra = sotto la sedia · sopra il tavolo
+davanti a, dietro = davanti alla casa · dietro la porta
+tra, fra = tra la stazione e la chiesa
+vicino a, lontano da = vicino al mare · lontano da qui
+per = passo per il parco · parto per Roma
+
+prep.time:
+a = alle tre · a mezzogiorno · a maggio
+in = in estate · in gennaio · nel 2020
+# since
+da = da ieri · da due anni
+fa = due anni fa
+per = per due ore
+durante = durante la cena
+prima di, dopo = prima di mangiare · dopo la lezione
+fino a = fino a domani
+tra, fra = tra un'ora
+
+# a city a, a country or region in (a Roma, in Italia); a person's home da (dal medico, da Maria)
+prep.cities:
+a = a Roma · a Parigi
+in = in Italia · in Toscana · in Francia
+da = da Maria · dal dentista

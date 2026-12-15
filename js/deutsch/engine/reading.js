@@ -27,7 +27,7 @@ let lang = "de", dict = null;
 async function loadLang(l) {
   if (dicts[l]) return dicts[l];
   const d = await loadLanguage(l);
-  if (l === "de") await DE.loadMorphology("data/rules/de/morphology.txt");
+  if (l === "de") await DE.loadMorphology("data/rules/de/");
   d.ipaOf = await loadSounds(`data/rules/${l}/sounds.txt`, new Map(d.entries.map((e) => [e.word, e])));
   await formsIndex(d, l);   // (every form -> its entries: engine/wordforms.js, shared with the dictionary)
   d.derive = (await loadDerivations(l)).derive;   // (a word it has not: a known word + a regular derivation -- roughly)

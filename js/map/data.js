@@ -48,7 +48,7 @@ export function mergeList(main, more) {
 }
 // a list's text as points, by its own reader
 export const LIST_READ = { cities: (t) => citiesOf(t), mines: (t) => minesOf(t), dams: (t) => pointsOf(minesRows(t)), nuclear: (t) => pointsOf(minesRows(t)), caves: (t) => pointsOf(minesRows(t)), ports: (t) => pointsOf(minesRows(t)), bridges: (t) => pointsOf(minesRows(t)), airports: (t) => pointsOf(airportsRows(t)) };
-export const csvRows = (t) => d3.csvParse(t.split("\n").filter((l) => l[0] !== "#").join("\n"));   // (a flat list: its comments left out)
+export const csvRows = (t) => d3.csvParse(t.split("\n").filter((l) => l && l[0] !== "#" && l[0] !== "[" && l[0] !== "<").join("\n"));   // (a flat list: its comments, empty lines and group lines -- "[DK] Denmark", the islands'; "<Europe>", the rivers' and lakes' -- left out)
 export const readList = (name, t) => t == null ? null : (LIST_READ[name] ?? ((t) => pointsOf(csvRows(t))))(t);
 // both files of a list: (main) once it comes, if it has rows -- then (all) the two as one
 export async function getList(name, main) {
@@ -65,6 +65,15 @@ export async function getList(name, main) {
   const k = (f) => f.properties.wikidata || `${f.properties.name}|${f.geometry.coordinates}`, inMain = new Set(mains.map(k));
   if (all) { for (const f of all.features) f.properties.main = inMain.has(k(f)); all.mainless = !inMain.size; }
   return all;
+}
+// FOCUS ON THE LISTS OF SHAPES (2026-12-15, the user's: "focus should work also on other lists" -- islands, lakes, rivers ...):
+// of a list whose main file has rows, (key) -> true for a row NOT among them -- `unfocused` on its row, hidden in focus
+// (a river's line and name, a lake, an island's or a sea's name: view.js, labels.js); null for a list with none (all shown)
+export function outOfFocus(mainText, key = "shapes") {
+  const rows = mainText ? csvRows(mainText) : [];
+  if (!rows.length) return null;
+  const inMain = new Set(rows.map((r) => r[key]));
+  return (k) => !inMain.has(k);
 }
 // data/map/cities.csv, grouped (tools/map/citiescsv.py, 2026-11-27): "# " comments, the header, "[CZ] Czechia" a country, "[US-CA]
 // California" a state (GB, US, DE, IN, CN: its rows' `region` empty), then its cities -- the counts short, 1.4M, 65k, 4.2k.
@@ -203,7 +212,7 @@ export function readCopy(name, lv) {
 // which its pieces take theirs from
 const LISTED = (v) => v ? v.split("|") : undefined;
 async function riverFacts(heads) {
-  const t = mergeList(await listText("rivers", "main"), await listText("rivers", "more"));
+  const main = await listText("rivers", "main"), t = mergeList(main, await listText("rivers", "more")), out = outOfFocus(main, "river");
   if (t == null) return;
   const by = new Map();
   for (const r of csvRows(t)) {
@@ -211,8 +220,10 @@ async function riverFacts(heads) {
     for (const k in r) {
       const v = r[k];
       if (v === "" || v == null) continue;
-      p[k] = k === "names_local" || k === "lakes" ? LISTED(v) : /^(river_km|drawn_km|show_km|lvl|width_m|width_max_m|wikipedias|mouth_lon|mouth_lat)$/.test(k) ? +long(v) : v;
+      p[k] = k === "names_local" || k === "lakes" ? LISTED(v) : /^(river_km|drawn_km|show_km|lvl|width_m|width_max_m|mouth_lon|mouth_lat)$/.test(k) ? +long(v) : v;
     }
+    if (/^Q\d+$/.test(p.river)) p.wikidata = p.river;
+    if (out?.(p.river)) p.unfocused = true;   // (a river's id is its Wikidata item where it has one: tools/map/lite.py river_ids)
     by.set(p.river, p);
   }
   for (const h of heads) Object.assign(h, by.get(h.river));
@@ -299,26 +310,28 @@ function startHere() {
 // back on those rows (an item in parts: the same names on each). A world.txt of the old kind, its names its own, is kept.
 const NAMED = ["islands", "ranges", "deserts", "peninsulas", "seas", "areas"];
 async function namesOn(O) {
-  const texts = await Promise.all(NAMED.map((n) => Promise.all([listText(n, "main"), listText(n, "more")]).then(([a, b]) => mergeList(a, b))));
+  const pairs = await Promise.all(NAMED.map((n) => Promise.all([listText(n, "main"), listText(n, "more")])));
+  const texts = pairs.map(([a, b]) => mergeList(a, b)), outs = pairs.map(([a]) => outOfFocus(a));
   if (texts.some((t) => t == null) || O.areas?.rows || O.islands?.rows) return;
   const rows = { areas: Array.from({ length: O.areas?.n || 0 }, () => ({})), islands: Array.from({ length: O.islands?.n || 0 }, () => ({})), lakes: Array.from({ length: O.lakes?.n || 0 }, () => ({})) };
   const num = (v) => v === "" ? undefined : +long(v), str = (v) => v || undefined, list = (v) => v ? v.split("|") : undefined;
-  for (const t of texts) {
+  for (const [ti, t] of texts.entries()) {
    const every = Object.fromEntries((/^# every row: (.*)$/m.exec(t)?.[1] || "").split(", ").filter(Boolean).map((kv) => [kv.slice(0, kv.indexOf(" ")), kv.slice(kv.indexOf(" ") + 1)]));   // (said once: "kind desert, mask land")
-   for (const r0 of d3.csvParse(t.replace(/^#.*\n/gm, ""))) {
+   for (const r0 of csvRows(t)) {
     const r = new Proxy(r0, { get: (o, k) => o[k] ?? every[k] ?? "" });
     const p = { name: r.name, kind: r.kind, mask: r.mask, rank: num(r.rank), wikidata: str(r.wikidata), wikipedias: num(r.wikipedias), label: [+r.lon, +r.lat],
-                name_en: str(r.name_en), name_local: list(r.name_local), part_of: str(r.part_of), src: str(r.src), area_km2: num(r.area_km2), area_all_km2: num(r.area_all_km2), countries: list(r.countries) || [] };
+                name_en: str(r.name_en), name_local: list(r.name_local), part_of: str(r.part_of), src: str(r.src), area_km2: num(r.area_km2), area_all_km2: num(r.area_all_km2), countries: list(r.countries) || [], unfocused: outs[ti]?.(r.shapes) };
     for (const sh of r.shapes.split("|")) { const [o, i] = sh.split(" "); if (rows[o]?.[+i]) rows[o][+i] = p; }
    }
   }
+  if (outs[NAMED.indexOf("islands")]) for (const r of rows.islands) if (!r.name) r.unfocused = true;   // (FOCUS: an island of no row is in no main file either)
   if (O.areas) O.areas.rows = rows.areas;
   if (O.islands) O.islands.rows = rows.islands;
-  const lakes = mergeList(await listText("lakes", "main"), await listText("lakes", "more"));   // (the lakes: world.txt's rows their shapes only)
+  const lakesMain = await listText("lakes", "main"), lakes = mergeList(lakesMain, await listText("lakes", "more")), lakeOut = outOfFocus(lakesMain);   // (the lakes: world.txt's rows their shapes only)
   if (lakes != null && O.lakes) {
     for (const r of csvRows(lakes)) {
       const p = { name: r.name || undefined, type: r.kind || "lake", area_km2: num(r.area_km2), countries: list(r.countries) || [], label: [+r.lon, +r.lat],
-                  name_local: str(r.name_local), wikidata: str(r.wikidata) };
+                  name_local: str(r.name_local), wikidata: str(r.wikidata), unfocused: lakeOut?.(r.shapes) };
       for (const sh of r.shapes.split("|")) { const [o, i] = sh.split(" "); if (rows[o]?.[+i]) rows[o][+i] = p; }
     }
     O.lakes.rows = rows.lakes;

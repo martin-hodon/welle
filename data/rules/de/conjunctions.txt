@@ -1,0 +1,94 @@
+# THE CONJUNCTIONS and where the verb goes after them (the grammar page, engine/rules.js) -- by group: a line `name:`,
+# then a word a line, `word = what it joins, the comma: an example`; an empty line ends a group. Each word is the dictionary's (a conjunction:
+# every one of them is here -- tools/deutsch/check.py); a pair written `entweder … oder`. The groups:
+#   coordinating   joins two main clauses -- the word before the second, its order unchanged, the verb second --
+#                  or, most of them, two sentence members (Brot und Milch)
+#   subordinating  starts a subordinate clause: the finite verb at its end, a comma before it; the clause in front,
+#                  the main clause starts with its verb (Weil es regnet, bleibe ich zu Hause.)
+#   infinitive     with zu and an infinitive at the end, no subject of its own (um ... zu)
+#   adverb         an adverb that joins: it takes the first place, the verb comes right after it
+#   paired         two words, around the two parts they join
+# (the sentences use the words of rules/de/neutral.txt -- coord, link: every one of them here too)
+#   (after the =, a use of the word a part, `|`-separated: what it joins -- `clauses` whole clauses, `members`
+#    sentence members, words and phrases --, then the comma at the joint -- `comma`, `no comma`, `comma optional` --,
+#    then `:` and an example: `und = clauses, comma optional: Ich koche, und du deckst den Tisch. | members, no comma: ...`)
+
+coordinating:
+und              = clauses, comma optional: Ich koche, und du deckst den Tisch. | members, no comma: Wir kaufen Brot und Milch.
+aber             = clauses, comma: Das Auto ist alt, aber es fährt gut. | members, comma: Das Auto ist alt, aber gut.
+oder             = clauses, comma optional: Kommst du mit, oder bleibst du hier? | members, no comma: Möchtest du Tee oder Kaffee?
+denn             = clauses, comma: Ich bleibe zu Hause, denn ich bin krank.
+sondern          = clauses, comma: Er fährt nicht mit dem Auto, sondern er geht zu Fuß. | members, comma: Er kommt nicht heute, sondern morgen.
+sowie            = members, no comma: Wir brauchen Brot sowie Milch.
+beziehungsweise  = clauses, comma optional: Ich rufe dich an, beziehungsweise ich schreibe dir. | members, no comma: Er wohnt in Wien beziehungsweise in der Nähe.
+plus             = members, no comma: Das kostet zehn Euro plus Porto.
+es sei denn      = clauses, comma: Wir gehen spazieren, es sei denn, es regnet.
+
+subordinating:
+dass             = clauses, comma: Ich weiß, dass du recht hast.
+ob               = clauses, comma: Ich frage, ob er kommt.
+weil             = clauses, comma: Ich bleibe zu Hause, weil es regnet.
+da               = clauses, comma: Da es regnet, bleibe ich zu Hause.
+wenn             = clauses, comma: Wenn du Zeit hast, rufe mich an.
+falls            = clauses, comma: Falls es regnet, nehmen wir den Bus.
+sofern           = clauses, comma: Sofern nichts dazwischenkommt, sehen wir uns morgen.
+als              = clauses, comma: Als ich ein Kind war, wohnten wir am Meer. | members, no comma: Er ist älter als ich.
+wie              = clauses, comma: Ich habe gesehen, wie er gegangen ist. | members, no comma: Er ist so groß wie sein Vater.
+bevor            = clauses, comma: Bevor ich gehe, trinke ich einen Kaffee.
+ehe              = clauses, comma: Ehe er antworten konnte, war sie weg.
+nachdem          = clauses, comma: Nachdem er gegessen hatte, ging er schlafen.
+sobald           = clauses, comma: Sobald ich zu Hause bin, rufe ich dich an.
+solange          = clauses, comma: Solange es hell ist, spielen die Kinder draußen.
+seit             = clauses, comma: Seit er hier wohnt, ist er glücklich.
+seitdem          = clauses, comma: Seitdem sie arbeitet, hat sie wenig Zeit.
+während          = clauses, comma: Während ich koche, liest er die Zeitung.
+bis              = clauses, comma: Ich warte, bis du kommst.
+damit            = clauses, comma: Ich spreche langsam, damit du mich verstehst.
+sodass           = clauses, comma: Es regnete stark, sodass wir zu Hause blieben.
+indem            = clauses, comma: Man lernt eine Sprache, indem man sie spricht.
+obwohl           = clauses, comma: Er arbeitet, obwohl er müde ist.
+obgleich         = clauses, comma: Obgleich es spät war, blieb er noch.
+obschon          = clauses, comma: Obschon er krank war, kam er zur Arbeit.
+obzwar           = clauses, comma: Obzwar sie wenig Geld hat, hilft sie allen.
+wiewohl          = clauses, comma: Wiewohl er es wusste, sagte er nichts.
+wenngleich       = clauses, comma: Wenngleich es schwer ist, versuchen wir es.
+wenn auch        = clauses, comma: Das Essen war gut, wenn auch etwas kalt.
+zumal            = clauses, comma: Ich bleibe hier, zumal es draußen regnet.
+soweit           = clauses, comma: Soweit ich weiß, kommt er morgen.
+sooft            = clauses, comma: Sooft ich ihn besuche, ist er nicht zu Hause.
+wohingegen       = clauses, comma: Er liebt den Sommer, wohingegen sie den Winter liebt.
+
+infinitive:
+um … zu          = clauses, comma: Ich spare, um ein Auto zu kaufen.
+ohne … zu        = clauses, comma: Er geht, ohne zu grüßen.
+anstatt … zu     = clauses, comma: Anstatt zu lernen, sieht er fern.
+
+adverb:
+deshalb          = clauses, comma: Es regnet, deshalb bleibe ich zu Hause.
+deswegen         = clauses, comma: Er war krank, deswegen kam er nicht.
+also             = clauses, comma: Ich denke, also bin ich.
+trotzdem         = clauses, comma: Es regnet, trotzdem gehen wir spazieren.
+sonst            = clauses, comma: Beeil dich, sonst verpasst du den Zug.
+außerdem         = clauses, comma: Das Hotel ist billig, außerdem liegt es zentral.
+zudem            = clauses, comma: Die Wohnung ist groß, zudem hat sie einen Balkon.
+jedoch           = clauses, comma: Er wollte kommen, jedoch hatte er keine Zeit.
+dann             = clauses, comma: Zuerst essen wir, dann gehen wir ins Kino.
+danach           = clauses, comma: Wir arbeiten bis fünf, danach gehen wir nach Hause.
+stattdessen      = clauses, comma: Er hat nicht gelernt, stattdessen hat er gespielt.
+
+paired:
+entweder … oder          = clauses, comma optional: Entweder kommst du mit, oder du bleibst hier. | members, no comma: Entweder heute oder morgen.
+weder … noch             = clauses, comma optional: Weder hat er angerufen, noch hat er geschrieben. | members, no comma: Er trinkt weder Kaffee noch Tee.
+sowohl … als auch        = members, no comma: Sie spricht sowohl Deutsch als auch Englisch.
+nicht … sondern          = clauses, comma: Er arbeitet nicht, sondern er schläft. | members, comma: Er kommt nicht heute, sondern morgen.
+nicht nur … sondern auch = clauses, comma: Sie singt nicht nur, sondern sie tanzt auch. | members, comma: Sie spricht nicht nur Deutsch, sondern auch Englisch.
+je … desto               = clauses, comma: Je länger er arbeitet, desto müder wird er.
+zwar … aber              = clauses, comma: Das Auto ist zwar alt, aber es fährt gut.
+einerseits … andererseits = clauses, comma: Einerseits ist es teuer, andererseits ist es gut.
+bald … bald              = clauses, comma: Bald lacht er, bald weint er. | members, comma: Er war bald hier, bald dort.
+teils … teils            = clauses, comma: Teils regnete es, teils schien die Sonne. | members, comma: Das Wetter war teils sonnig, teils regnerisch.
+ebenso … wie             = members, no comma: Er ist ebenso groß wie sein Bruder.
+so … wie                 = members, no comma: Sie ist so alt wie ich.
+wenn … dann              = clauses, comma: Wenn es regnet, dann bleiben wir zu Hause.
+umso … als               = clauses, comma: Das ist umso schöner, als wir es nicht erwartet haben.
+umso … weil              = clauses, comma: Ich freue mich umso mehr, weil du auch kommst.

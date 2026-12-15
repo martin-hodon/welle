@@ -7,7 +7,6 @@
 # modal-particles
 1 PAR bitte [ˈbɪtə] = prosím
 1 PAR danke [ˈdaŋkə] = ďakujem
-1 PHR kein Problem [kaɪn pʁoˈbleːm] = žiadny problém
 2 PAR mal [maːl] = raz (častica), len, no
 - 2 AV noch|mal [ˈnɔxmaːl] = ešte raz, znova
 2 PAR halt [halt] = veď, jednoducho, proste
@@ -18,17 +17,11 @@
 2 PAR etwa [ˈɛtva] = azda, približne, napríklad
 2 PAR über|haupt [yːbɐˈhaʊpt] = vôbec, vlastne
 2 PAR gar [ˈɡaːɐ] = vôbec, celkom
-2 PHR nicht schlimm [nɪçt ˈʃlɪm] = to nevadí
-2 PHR so ein Mist [zoː aɪn ˈmɪst] = do kelu
 2 PAR na [na] = no
 3 PAR gell [ɡɛl] = všakže REG_DE-S REG_AT
 
 # negation
 1 AV nicht [nɪçt] = nie, ne-
-- 1 PHR nicht mehr [nɪçt meːɐ] = už nie, viac nie
-- 1 PHR noch nicht [nɔx nɪçt] = ešte nie
-- 2 PHR gar nicht [ɡaːɐ nɪçt] = vôbec nie
-- 2 PHR nicht nur [nɪçt nuːɐ] = nielen
 2 AV kaum [kaʊm] = sotva, takmer nie
 2 AV niemals [ˈniːmaːls] = nikdy, nikdy viac
 
@@ -69,7 +62,6 @@
 2 AV vermehrt [fɛɐˈmeːɐt] = čoraz viac, vo zvýšenej miere
 2 AV circa [ˈtsɪʁka] = približne, asi
 2 AV desto [ˈdɛsto] = tým viac, tým (viac), o to
-- 2 PHR je … desto [jeː … ˈdɛstoː] = čím… tým (越…越)
 2 AV immer weniger [ˈɪmɐ ˈveːnɪɡɐ] = čoraz menej
 3 AV all|zu [ˈaltsuː] = príliš
 3 AV weit|aus [ˈvaɪtaʊs] = oveľa
@@ -116,7 +108,7 @@
 # attitude-and-manner
 1 AV vielleicht [fiˈlaɪçt] = možno, snáď
 1 AV leider [ˈlaɪdɐ] = bohužiaľ, žiaľ
-1 AV gern [ɡɛʁn] = rád, ochotne
+1 AV gern [ɡɛʁn], lieber/am liebsten = rád, ochotne
 1 AV wirklich [ˈvɪʁklɪç] = naozaj, skutočne
 2 AV bestimmt [bəˈʃtɪmt] = určite, iste
 2 AV tatsächlich [ˈtaːtzɛçlɪç] = skutočne, naozaj
@@ -199,7 +191,6 @@
 
 # question-words
 1 AV wie [viː] = ako
-- 1 PHR wie viel [viː ˈfiːl] = koľko
 - 2 AV wieso [viˈzoː] = prečo, ako to
 1 AV warum [vaˈʁʊm] = prečo
 - 2 AV wes|halb [vɛsˈhalp] = prečo, z akého dôvodu
@@ -219,9 +210,5 @@
 - 3 AV wodurch [voˈdʊʁç] = čím, cez čo
 
 # language-specific closed words (no Slovak word: a description)
-1 PHR im Rahmen [ɪm ˈʁaːmən] (G, von D) = v rámci (im Rahmen)
-1 PHR guten Morgen [ˈɡuːtən ˈmɔʁɡən] = dobré ráno
 2 AV zu|fällig [ˈtsuːfɛlɪç] = náhodou
-2 PHR über null [ˈyːbɐ nʊl] = nad nulou
-2 PHR je … umso [jeː … ˈʊmzoː] = čím… tým (越…越)
 3 AV als Letzter [als ˈlɛtstɐ] = ako posledný

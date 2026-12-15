@@ -224,8 +224,7 @@
 2 AN digital [diɡiˈtaːl] = digitálny
 - 3 N die Digitalisierung [diɡitaliˈziːʁʊŋ], - = digitalizácia
 - 3 V digitalisieren [diɡitaliˈziːʁən], hat (A) = digitalizovať
-2 PHR künst|liche Intelligenz [ˈkʏnstlɪçə ɪntɛliˈɡɛnts] = umelá inteligencia
-- 2 N die KI [kaːˈiː], - = umelá inteligencia, UI
+2 N die KI [kaːˈiː], - = umelá inteligencia, UI
 2 N das Signal [zɪɡˈnaːl], Signale = signál
 2 N das Profil [pʁoˈfiːl], Profile = profil
 - 3 V sich profilieren [zɪç pʁofiˈliːʁən], hat (als N) = vyprofilovať sa, presadiť sa

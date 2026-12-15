@@ -236,7 +236,6 @@
 2 N имейл [ɪˈmʲejl], м, имейлы = e-mail
 2 AV онлайн [ɐnˈlajn] = online
 2 AN цифровой [tsɨfrɐˈvoj] = digitálny
-2 PHR искусственный интеллект [ɪsˈkustvʲɪnːɨj ɪntʲɪˈlʲekt] = umelá inteligencia
 2 N искусственный интеллект [ɪsˈkustvʲɪnːɨj ɪntʲɪˈlʲekt], м, - = umelá inteligencia
 2 N сигнал [sʲɪɡˈnal], м, сигналы = signál
 2 N профиль [ˈprofʲɪlʲ], м, профили = profil

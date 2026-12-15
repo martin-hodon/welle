@@ -1,0 +1,39 @@
+# THE PREPOSITIONS (the words that take one: the Rules view's list, from the dictionary). A table a group, as the
+# Rules view shows it (js/deutsch/engine/grammarfile.js).
+
+prep.place:
+à = à Paris · à la maison · à l'école
+en = en France · en ville · en voiture
+au, aux = au Canada · aux États-Unis
+de = je viens de Paris · du Japon
+chez = chez moi · chez le médecin
+dans = dans la boîte · dans la rue
+sur, sous = sur la table · sous la chaise
+devant, derrière = devant la maison · derrière la porte
+entre = entre la gare et l'église
+à côté de, près de, loin de = à côté de l'école · près de la mer · loin d'ici
+en face de = en face de la banque
+par = par la fenêtre
+
+prep.time:
+à = à trois heures · à midi
+en = en janvier · en été · en 2020 · en une heure
+le + day = le lundi · le 5 mai
+depuis = depuis hier · depuis deux ans
+il y a = il y a deux ans
+pendant = pendant le dîner
+avant, après = avant le repas · après l'école
+jusqu'à = jusqu'à demain
+dans = dans une heure
+
+# countries: en before a feminine one (and any with a vowel), au before a masculine, aux before a plural
+prep.countries:
+en = en France · en Espagne · en Iran
+au = au Canada · au Japon
+aux = aux États-Unis · aux Pays-Bas
+
+prep.contractions:
+à + le = au
+à + les = aux
+de + le = du
+de + les = des

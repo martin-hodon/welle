@@ -69,7 +69,6 @@
 # hiring-leaving
 2 V hire [ˈhaɪə] (sb) = zamestnať
 2 V fire [ˈfaɪə] (sb) = prepustiť (z práce)
-2 PHR retire [rɪˈtaɪə] = odísť do dôchodku
 2 N pensioner [ˈpenʃənə], pensioners = dôchodca
 2 N retirement [rɪˈtaɪəmənt], - = odpočinok
 2 N leave [liːv], - = dovolenka

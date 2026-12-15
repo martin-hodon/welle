@@ -75,9 +75,6 @@
 1 PRE en [en] = v
 2 PRE encima de [enˈθima ðe] = na (navrchu)
 
-# more
-2 PHR independientemente de [independjenteˈmente ðe] = bez ohľadu na
-
 # language-specific closed words (no Slovak word: a description)
 1 PRE más de [mas de] = viac ako
 1 PRE más que [mas ke] = viac ako

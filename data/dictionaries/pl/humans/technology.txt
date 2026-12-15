@@ -249,7 +249,6 @@
 2 AN cyfrowy [tsɨˈfrɔvɨ] = digitálny
 2 N cyfryzacja [tsɨfrɨˈzatsja], ż, cyfryzacje = digitalizácia
 2 V cyfryzować [tsɨfrɨˈzɔvatɕ], zcyfryzować (B) = digitalizovať
-2 PHR sztuczna inteligencja [ˈʂtutʂna intɛliˈɡɛntsja] = umelá inteligencia
 2 N sztuczna inteligencja [ˈʂtutʂna intɛliˈɡɛntsja], ż, - = umelá inteligencia
 2 N sygnał [ˈsɨɡnaw], m, sygnały = signál
 2 N serwer [ˈsɛrvɛr], m, serwery = server

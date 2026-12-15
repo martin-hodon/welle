@@ -1,6 +1,5 @@
 # coordinating
 1 CON und [ʊnt] = a, i
-- 2 PHR und so weiter [ʊnt zoː ˈvaɪtɐ] = a tak ďalej
 1 CON oder [ˈoːdɐ] = alebo, či
 - 2 CON entweder [ˈɛntveːdɐ] = buď
 1 CON aber [ˈaːbɐ] = ale, však
@@ -27,7 +26,6 @@
 - 3 CON wenn|gleich [vɛnˈɡlaɪç] = hoci, aj keď
 1 CON ob [ɔp] = či
 - 1 CON ob|wohl [ɔpˈvoːl] = hoci, aj keď
-- 2 PHR als ob [als ɔp] = akoby
 - 3 CON ob|gleich [ɔpˈɡlaɪç] = hoci, aj keď
 - 3 CON ob|schon [ɔpˈʃoːn] = hoci
 1 CON als [als] = keď, ako, než
@@ -42,7 +40,6 @@
 2 CON in|dem [ɪnˈdeːm] = tým že, pričom
 2 CON seit|dem [zaɪtˈdeːm] = odkedy, odvtedy čo
 2 CON wo|hin|gegen [vohɪnˈɡeːɡən] = zatiaľ čo, kdežto
-2 PHR um zu [ʊm tsuː] = aby, na to aby
 2 CON ebenso … wie [ˈeːbənzoː … viː] = tak… ako
 2 CON so … wie [zoː … viː] = tak… ako
 2 CON wenn … dann [vɛn … dan] = ak

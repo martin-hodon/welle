@@ -87,9 +87,8 @@
 2 V ein_stellen [ˈaɪnʃtɛlən], hat (A) = zamestnať, nastaviť
 2 V ent|lassen [ɛntˈlasən], entlässt/entließ/entlassen [ɛntˈlɛst/ɛntˈliːs/ɛntˈlasən], hat (A) = prepustiť (z práce), vyhodiť
 - 2 N die Ent|lassung [ɛntˈlasʊŋ], Entlassungen = prepustenie
-2 PHR in Rente gehen [ɪn ˈʁɛntə ˈɡeːən] = odísť do dôchodku
-- 2 N der Rentner [ˈʁɛntnɐ], Rentner = dôchodca
-- 3 N der Ruhe|stand [ˈʁuːəʃtant], - = odpočinok, dôchodok
+2 N der Rentner [ˈʁɛntnɐ], Rentner = dôchodca
+3 N der Ruhe|stand [ˈʁuːəʃtant], - = odpočinok, dôchodok
 2 N das Vor|stellungs|ge|spräch [ˈfoːɐʃtɛlʊŋsɡəʃpʁɛːç], Vorstellungsgespräche = pracovný pohovor
 2 V sich be|werben [zɪç bəˈvɛʁbən], bewirbt/bewarb/beworben [bəˈvɪʁpt/bəˈvaʁp/bəˈvɔʁbən], hat (um A, bei D) = uchádzať sa
 - 2 N die Be|werbung [bəˈvɛʁbʊŋ], Bewerbungen (um A) = žiadosť o prácu, uchádzanie sa

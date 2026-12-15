@@ -77,8 +77,6 @@
 1 AN 许多 [xǔduō] = veľa
 1 P 许多人 [xǔduō rén] = mnohí
 1 P 很多人 [hěn duō rén] = mnohí
-1 PHR 大多数 [dàduōshù] = väčšina
-1 PHR 大部分 [dàbùfen] = väčšina
 1 AV 更多 [gèngduō] = viac
 1 AV 更 [gèng] = viac
 1 P 几个 [jǐ gè] = niekoľko
@@ -90,7 +88,6 @@
 1 P 少数 [shǎoshù] = málo
 1 P 很少 [hěn shǎo] = málo
 1 AV 更少 [gèngshǎo] = menej
-1 PHR 最少 [zuìshǎo] = najmenej
 1 N 少数 [shǎoshù], - = menšina
 1 P 大家 [dàjiā] = všetci
 1 P 所有人 [suǒyǒu rén] = všetci
@@ -158,8 +155,6 @@
 # sums-and-parts
 1 N 对 [duì], - = pár
 1 N 双 [shuāng], - = pár
-1 PHR 几个 [jǐ gè] = niekoľko
-1 PHR 两三个 [liǎng sān gè] = niekoľko
 1 AN 一般 [yībān] = priemerný
 2 N 情侣 [qínglǚ], 对 = párik
 2 N 总和 [zǒnghé], - = súčet
@@ -167,8 +162,6 @@
 2 N 平均值 [píngjūnzhí], - = priemer (priemerná hodnota)
 2 N 平均数 [píngjūnshù], - = priemer (priemerná hodnota)
 2 AN 平均 [píngjūn] = priemerný
-2 PHR 平均来说 [píngjūn lái shuō] = v priemere
-2 PHR 平均下来 [píngjūn xiàlái] = v priemere
 2 AN 高于平均水平 [gāoyú píngjūn shuǐpíng] = nadpriemerný
 2 AN 附加 [fùjiā] = prídavný
 2 N 配料 [pèiliào], 种 = prísada

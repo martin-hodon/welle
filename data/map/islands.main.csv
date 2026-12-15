@@ -4,3 +4,107 @@
 # every row: kind island, mask land
 # main: the rows moved here by hand from the .more.csv beside it -- the most important; the page reads this file first
 name,area_km2,countries,lon,lat,name_en,name_local,wikidata,wikipedias,rank,src,shapes
+
+[AR] Argentina
+Tierra del Fuego,60k,CL|AR,-68.408,-54.127,,,Q82601,,3,,areas 651
+
+[AU] Australia
+Mainland Tasmania,64k,AU,146.509,-42.16,,,Q3593416,,2,,islands 14370
+
+[CA] Canada
+Baffin Island,520k,CA,-70.798,65.678,,,Q81178,,3,,areas 657
+Victoria Island,220k,CA,-109.738,70.572,,,Q158129,,3,,areas 654
+Ellesmere Island,200k,CA,-74.586,81.398,,,Q146841,,3,,areas 656
+Newfoundland,110k,CA,-57.043,48.61,,,Q48335,,3,,areas 658
+Banks Island,71k,CA,-122.477,72.878,,,Q200226,,4,,islands 19628
+Devon Island,56k,CA,-91.369,75.416,,,Q186841,,5,,areas 346
+Vancouver Island,32k,CA,-125.678,49.808,,,Q170479,,3,,areas 653
+
+[CN] China
+Hainan Island,34k,CN,109.741,19.187,,,Q1081204,,4,,islands 15841
+
+[CU] Cuba
+Cuba,110k,CU,-76.484,20.616,,,Q586657,,4,,areas 533
+
+[CY] Cyprus
+Cyprus,9.3k,CY,33.199,35.028,,,Q644636,,4,,islands 10176
+
+[DK] Denmark
+Zealand,7.1k,DK,11.494,55.501,,,Q25535,,5,,islands 14885
+Funen,3k,DK,10.221,55.371,,Fyn,Q26503,72,6,wikidata,islands 75
+
+[DO] Dominican Republic
+Hispaniola,74k,DO|HT,-71.563,18.901,,,Q25277,,4,,areas 532
+
+[FR] France
+Corse,8.7k,FR,9.099,42.242,Corsica,,Q14112,,3,,islands 9964
+
+[GR] Greece
+Crete,8.3k,GR,24.94,35.171,,,Q34374,,5,,areas 338
+
+[GL] Greenland
+Greenland,2.1M,GL,-41.882,73.866,,,Q223,,1,,areas 829
+
+[IS] Iceland
+Iceland,100k,IS,-18.803,64.668,,,Q3740828,,1,,areas 780
+
+[ID] Indonesia
+New Guinea,780k,PG|ID,141.504,-5.619,,,Q40285,,2,,areas 774
+Borneo,730k,ID|MY,114.173,0.451,,,Q36117,,2,,areas 775
+Sumatra,430k,ID,102.751,-2.167,,,Q3492,,2,,areas 776
+Sulawesi,170k,ID,120.146,-2.011,,,Q3812,,3,,areas 659
+Java,130k,ID,111.474,-7.506,,,Q3757,,3,,areas 660
+Timor,29k,TL|ID,124.234,-9.73,,,Q83067,,4,,areas 527
+Halmahera,18k,ID,128.456,1.239,Halmahera Island,,Q201398,,4,,islands 16939
+Flores,14k,ID,120.413,-8.533,,,Q148440,,5,,areas 332|islands 13131
+Sumbawa,14k,ID,117.206,-8.719,,,Q186367,,5,,islands 6310
+Sumba,11k,ID,120.368,-9.962,,,Q206368,,5,,islands 6764
+Bali,5.4k,ID,115.221,-8.361,,,Q4648,,5,,islands 8926
+Lombok,4.5k,ID,116.357,-8.545,,,Q7564,,5,,islands 9144
+
+[IT] Italy
+Sicilia,25k,IT,14.554,37.511,Sicily,,Q4951156,,3,,islands 10146
+Sardegna,24k,IT,9.057,40.404,Sardinia,,Q1462,,3,,areas 666
+
+[JM] Jamaica
+Jamaica,11k,JM,-77.59,18.166,,,Q27508031,,4,,islands 7582
+
+[JP] Japan
+Honshu,230k,JP,139.521,36.759,,,Q13989,,2,,areas 777
+Hokkaidō,78k,JP,142.713,43.431,,,Q35581,,3,,islands 10660
+Kyushu,37k,JP,131.193,32.824,,,Q13987,,3,,areas 663
+Shikoku,18k,JP,134.046,33.908,,,Q13991,,3,,areas 664
+
+[MG] Madagascar
+Madagascar,590k,MG,46.682,-18.377,,,Q7463928,,1,,areas 830
+
+[NZ] New Zealand
+South Island,150k,NZ,169.129,-45.267,,,Q120755,,2,,islands 10130
+North Island,110k,NZ,175.789,-38.974,,,Q118863,,2,,areas 946
+
+[PH] Philippines
+Luzon,110k,PH,121.397,16.95,,,Q125384,,3,,areas 661
+Mindanao,94k,PH,125.458,8.082,,,Q124873,,3,,islands 9820
+Palawan,11k,PH,119.488,10.543,Palawan Island,,Q1061269,,4,,islands 9775
+
+[PR] Puerto Rico
+Puerto Rico,8.7k,PR,-66.896,18.236,,,Q2076337,,4,,islands 12102
+
+[RU] Russia
+Sakhalin,75k,RU,142.972,50.216,,,Q7792,,3,,areas 665
+
+[LK] Sri Lanka
+Sri Lanka,66k,LK,80.838,7.142,,,Q4526612,,2,,areas 773
+
+[SJ] Svalbard
+Spitsbergen,37k,SJ,18.036,78.67,,,Q21162,,5,,areas 341
+
+[TW] Taiwan
+Taiwan,36k,TW,120.811,23.516,,,Q22502,,3,,areas 662
+
+[GB] United Kingdom
+Great Britain,220k,GB,-1.216,52.414,,,Q23666,,2,,areas 779
+Ireland,84k,IE|GB,-7.565,53.401,,,Q22890,,2,,areas 778
+
+[YE] Yemen
+Socotra,3.6k,YE,53.675,12.494,,,Q82859,,5,,islands 844

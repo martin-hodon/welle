@@ -186,7 +186,6 @@
 2 N el escudo [esˈkuðo], escudos = štít
 2 N la lanza [ˈlanθa], lanzas = oštep
 2 N la flecha [ˈfletʃa], flechas = šíp
-2 PHR arco y flechas [ˈaɾko i ˈfletʃas] = luk a šípy
 2 N el casco [ˈkasko], cascos = prilba
 2 N el tanque [ˈtanke], tanques = tank
 2 N la lanza [ˈlanθa], lanzas = kopija

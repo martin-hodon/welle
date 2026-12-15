@@ -1,0 +1,32 @@
+# THE PREPOSITIONS (the words that take one: the Rules view's list, from the dictionary). A table a group, as the
+# Rules view shows it (js/deutsch/engine/grammarfile.js).
+
+# IN an area or a space, ON a surface or a line, AT a point
+prep.place:
+in = in the box · in London · in the street · in bed
+on = on the table · on the wall · on the second floor · on the bus
+at = at the station · at home · at school · at the door
+to = I go to London. · Come to me.
+from = I'm from Spain.
+under, over = under the table · over the river
+in front of, behind = in front of the house · behind the door
+next to, near = next to the bank · near the sea
+between = between the station and the church
+through, across, along = through the park · across the street · along the river
+
+# AT a time of the clock, ON a day, IN a longer time
+prep.time:
+at = at three o'clock · at noon · at night · at the weekend
+on = on Monday · on 5 May · on my birthday
+in = in January · in summer · in 2020 · in the morning · in an hour
+for = for two hours (how long)
+since = since Monday (from when)
+ago = two years ago
+during = during the dinner
+before, after = before lunch · after school
+until, by = until tomorrow · by Friday (at the latest)
+
+# a preposition at the end of a question or a relative clause (Where are you from? the man I spoke to)
+prep.end:
+question = Where are you from? · Who are you waiting for?
+relative = the man I spoke to · the house we live in

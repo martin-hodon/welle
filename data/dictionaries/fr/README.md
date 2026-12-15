@@ -34,6 +34,8 @@ two or more); a noun's IPA without its article.
 | `AN` | `masculine […]`, then its FEMININE when it differs (*petit …, petite*; *rouge* nothing), then `MASC-PL/FEM-PL` when a plural is not the word + s | `1 AN beau [bo], belle, beaux/belles = pekný` |
 | `PRE` `AV` `P` `CON` `ART` `NUM` `PAR` `INT` `PHR` | `word […]` | `1 PHR de nouveau [də nuˈvo] = znova` |
 
+A phrase (`PHR`) does not stand among the words: it is in `data/phrases/fr.txt`, under its topic's `# folder/file` heading (as German).
+
 The trainer drills a concept in any pair of languages (Slovak included), and French irregular verbs. The concept index
 and the world: `../DESIGN.md`. Checked and compiled by `python3 tools/words.py fr [--compile]`.
 

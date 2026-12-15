@@ -4,7 +4,6 @@
 1 AN 快乐 [kuàilè] = šťastný
 1 AN 幸福 [xìngfú] = šťastný
 1 AN 不开心 [bù kāixīn] = nešťastný
-1 PHR 祝你好运 [zhù nǐ hǎoyùn] = veľa šťastia
 1 N 快乐 [kuàilè], - = radosť
 1 V 高兴 [gāoxìng] = tešiť sa
 1 AN 高兴 [gāoxìng] = potešený
@@ -29,7 +28,6 @@
 1 V 使高兴 [shǐ gāoxìng] = potešiť
 1 AV 高兴地 [gāoxìngde] = rado
 1 AV 开心地 [kāixīnde] = veselo
-1 PHR 在最好的情况下 [zài zuì hǎo de qíngkuàng xià] = v najlepšom prípade
 2 AN 幸运 [xìngyùn] = šťastný
 2 AN 不幸 [bùxìng] = nešťastný
 2 AV 幸好 [xìnghǎo] = našťastie
@@ -262,8 +260,6 @@
 # sadness-and-suffering
 1 AN 难过 [nánguò] = smutný
 1 AN 伤心 [shāngxīn] = smutný
-1 PHR 在最坏的情况下 [zài zuì huài de qíngkuàng xià] = v najhoršom prípade
-1 PHR 对不起 [duìbuqǐ] = je mi ľúto
 2 AN 悲伤 [bēishāng] = smutný
 2 N 悲伤 [bēishāng], - = smútok
 2 V 悲伤 [bēishāng] = smútiť
@@ -273,7 +269,6 @@
 2 AN 可怜 [kělián] = biedny
 2 N 贫穷 [pínqióng], - = bieda
 2 N 痛苦 [tòngkǔ], - = utrpenie
-2 PHR 很抱歉 [hěn bàoqiàn] = je mi ľúto
 2 AV 伤心地 [shāngxīnde] = smutno
 2 AV 绝望地 [juéwàngde] = zúfalo
 3 N 悲痛 [bēitòng], - = smútok
@@ -282,7 +277,6 @@
 3 N 忧愁 [yōuchóu], - = žiaľ
 3 N 困境 [kùnjìng], 个 = núdza
 3 N 贫困 [pínkùn], - = núdza
-3 PHR 大不了 [dàbuliǎo] = v najhoršom prípade
 3 N 折磨 [zhémó], - = trápenie
 3 AN 悲惨 [bēicǎn] = biedny
 3 N 苦难 [kǔnàn], - = bieda
@@ -590,8 +584,6 @@
 2 N 微笑 [wēixiào], 个 = úsmev
 2 N 笑容 [xiàoróng], 个 = úsmev
 2 V 叹|气 [tànqì] = vzdychať
-2 PHR 皱|眉 [zhòuméi] = zamračiť sa
-2 PHR 皱|眉头 [zhòuméitóu] = zamračiť sa
 2 N 玩笑 [wánxiào], 个 = žart
 2 N 期待 [qīdài], - = radosť z očakávania
 2 V 斗争 [dòuzhēng] = sporiť sa

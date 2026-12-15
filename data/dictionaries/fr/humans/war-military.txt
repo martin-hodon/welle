@@ -201,7 +201,6 @@
 2 N le bouclier [bukliˈje], boucliers = štít
 2 N la lance [lɑ̃s], lances = oštep
 2 N la flèche [flɛʃ], flèches = šíp
-2 PHR l'arc et les flèches [aʁk e le flɛʃ] = luk a šípy
 2 N le casque [kask], casques = prilba
 2 N le char [ʃaʁ], chars = tank
 2 N le viseur [viˈzœʁ], viseurs = mieridlo

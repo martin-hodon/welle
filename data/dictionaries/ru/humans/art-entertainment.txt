@@ -258,7 +258,6 @@
 1 V кататься на лыжах [kɐˈtatsə nɐ ˈlɨʐəx], покататься = lyžovať
 2 AN спортивный [spɐrˈtʲivnɨj] = športový
 2 N спортсмен [spɐrtsˈmʲen], м, спортсмены = športovec
-2 PHR Олимпийские игры [ɐlʲɪmˈpʲijskʲɪjə ˈiɡrɨ] = olympijské hry
 2 N баскетбол [bəskʲɪdˈbol], м, - = basketbal
 2 N теннис [ˈtʲenʲɪs], м, - = tenis
 2 N хоккей [xɐˈkʲej], м, - = hokej

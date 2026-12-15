@@ -1,0 +1,22 @@
+# THE PREPOSITIONS (coverbs): before the verb, with their noun -- 我在家吃饭 (at home I eat); where something is: a noun
+# and a place word after it (在桌子上, 在房子里). The words that take one: the Rules view's list, from the dictionary.
+
+prep.place:
+在 = 我在家。 · 他在学校学习。
+从 = 我从北京来。
+到 = 我到北京去。 · 从八点到十点
+往 = 往前走。 · 往左拐。
+离 = 我家离学校很远。
+跟, 和 = 我跟他一起去。
+给 = 我给你打电话。
+对 = 他对我很好。
+为 = 我为你高兴。
+
+# a place word after the noun: on, in, under ...
+prep.place-words:
+上 = 桌子上 · 墙上
+里 = 房子里 · 书包里
+下 = 桌子下
+前, 后 = 房子前 · 门后
+旁边 = 银行旁边
+中间 = 两个房子中间

@@ -202,7 +202,6 @@
 # marriage-social-bonds
 1 V 结|婚 [jiéhūn] = oženiť sa
 1 N 离婚 [líhūn], 次 = rozvod
-1 PHR 离|婚 [líhūn] = rozviesť sa
 1 N 朋友 [péngyou], 个 = priateľ
 1 N 男朋友 [nánpéngyou], 个 = priateľ
 1 N 女朋友 [nǚpéngyou], 个 = priateľka
@@ -220,7 +219,6 @@
 1 AN 志愿 [zhìyuàn] = dobrovoľný
 2 N 婚礼 [hūnlǐ], 场 = sobáš
 2 AN 已婚 [yǐhūn] = ženatý
-2 PHR 求|婚 [qiúhūn] = požiadať o ruku
 2 N 丈夫 [zhàngfu], 个 = manžel
 2 N 老公 [lǎogong], 个 = manžel
 2 N 妻子 [qīzi], 个 = manželka
@@ -317,7 +315,6 @@
 2 V 问|好 [wènhǎo] = pozdraviť
 2 N 问候 [wènhòu], 句 = pozdrav
 2 INT 欢迎光临 [huānyíng guānglín] = vitajte
-2 PHR 表示欢迎 [biǎoshì huānyíng] = privítať
 2 N 告别 [gàobié], 次 = rozlúčka
 2 V 告别 [gàobié] = rozlúčiť sa
 2 V 道|别 [dàobié] = rozlúčiť sa

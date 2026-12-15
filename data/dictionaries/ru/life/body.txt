@@ -8,7 +8,6 @@
 3 AN измождённый [ɪzmɐʐˈdʲonːɨj] = vychudnutý
 3 AN костлявый [kɐstˈlʲavɨj] = kostnatý
 3 N волосок [vəlɐˈsok], м, волоски = chlp
-3 PHR по всему телу [pə fsʲɪˈmu ˈtʲelu] = po celom tele
 
 # face-and-senses
 1 N голова [ɡəlɐˈva], ж, головы = hlava

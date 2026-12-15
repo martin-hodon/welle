@@ -1,13 +1,11 @@
 # coordinating
 1 CON y [i] = a
-1 PHR etcétera [etˈθeteɾa] = a tak ďalej
 1 CON o [o] = alebo
 1 CON pero [ˈpeɾo] = ale
 1 CON pues [pwes] = lebo
 1 CON sino [ˈsino] = ale skôr
 1 CON ni [ni] = ani
 1 CON e [e] = a
-2 PHR y así sucesivamente [i aˈsi suθesiβaˈmente] = a tak ďalej
 2 CON o bien [o ˈβjen] = buď
 2 CON así como [aˈsi ˈkomo] = ako aj
 2 CON tanto como [ˈtanto ˈkomo] = ako… tak aj
@@ -28,11 +26,9 @@
 1 CON siempre que [ˈsjempɾe ke] = vždy keď
 1 CON si [si] = či
 1 CON aunque [ˈawŋke] = hoci
-1 PHR como si [ˈkomo si] (+ subj) = akoby
 1 CON cuando [ˈkwando] = keď
 1 CON como [ˈkomo] = ako
 1 CON antes de que [ˈantes ðe ke] (+ subj) = predtým než
-1 PHR para [ˈpaɾa] (+ inf) = aby
 2 CON puesto que [ˈpwesto ke] = keďže
 2 CON en cuanto [en ˈkwanto] = len čo
 2 CON apenas [aˈpenas] = len čo

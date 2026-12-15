@@ -28,16 +28,11 @@
 2 N object [ˈɒbdʒɪkt], objects = predmet
 2 N stuff [stʌf], - = veci
 2 P something [ˈsʌmθɪŋ] = čosi
-2 PHR above all [əˈbʌv ˈɔːl] = predovšetkým
 2 N state [steɪt], states = stav
 2 N condition [kənˈdɪʃən], conditions = stav
-2 PHR take place [teɪk ˈpleɪs] = uskutočniť sa
 2 N condition [kənˈdɪʃən], conditions = podmienka
 2 AN condition|al [kənˈdɪʃənəl] (on) = podmienený
 2 N circumstance [ˈsɜːkəmstəns], circumstances = okolnosť
-2 PHR under certain circumstances [ˌʌndə ˌsɜːtən ˈsɜːkəmstənsɪz] = za určitých okolností
-2 PHR in any case [ɪn ˈeni ˈkeɪs] = v každom prípade
-2 PHR under no circumstances [ˌʌndə ˈnəʊ ˈsɜːkəmstənsɪz] = v žiadnom prípade
 2 N chance [tʃɑːns], chances = náhoda
 2 AN random [ˈrændəm] = náhodný
 2 V apply [əˈplaɪ] (to) = platiť
@@ -199,7 +194,6 @@
 3 N restoration [ˌrestəˈreɪʃən], - = obnovenie
 3 N renew|al [rɪˈnjuːəl], renewals = obnova
 3 AN renew|able [rɪˈnjuːəbəl] = obnoviteľný
-3 PHR undo [ʌnˈduː] = zrušiť
 3 AN change|able [ˈtʃeɪndʒəbəl] = premenlivý
 3 N transformation [ˌtrænsfəˈmeɪʃən], transformations = premena
 3 N turn|around [ˈtɜːnəraʊnd], turnarounds = zvrat
@@ -332,19 +326,15 @@
 2 N similarity [ˌsɪmɪˈlærəti], similarities = podobnosť
 2 AV different|ly [ˈdɪfrəntli] = inak (iným spôsobom)
 2 AV other|wise [ˈʌðəwaɪz] = inak (iným spôsobom)
-2 PHR among other things [əˈmʌŋ ˈʌðə ˈθɪŋz] = okrem iného
 2 N opposite [ˈɒpəzɪt], opposites = opak
 2 AN opposite [ˈɒpəzɪt] = opačný
 2 N comparison [kəmˈpærɪsən], comparisons (with) = porovnanie
-2 PHR compared with [kəmˈpeəd wɪð] = v porovnaní s
 2 N opposite [ˈɒpəzɪt], opposites = protiklad
-2 PHR in contrast to [ɪn ˈkɒntrɑːst tə] = na rozdiel od
 2 AN op|pos|ing [əˈpəʊzɪŋ] = protichodný
 2 N agree|ment [əˈɡriːmənt], agreements = zhoda
 2 N common feature [ˈkɒmən ˈfiːtʃə], common features = spoločná črta
 2 V match [mætʃ] (with) = zhodovať sa
 2 V be|long [bɪˈlɒŋ] (to) = patriť k tomu
-2 PHR compared to [kəmˈpeəd tuː] = v porovnaní s
 3 N equality [ɪˈkwɒləti], - = rovnosť
 3 AN in|different [ɪnˈdɪfrənt] (to) = ľahostajný
 3 V resemble [rɪˈzembəl] (sth) = podobať sa
@@ -367,16 +357,13 @@
 1 N sort [sɔːt], sorts (of) = druh
 1 N type [taɪp], types = typ
 1 N way [weɪ], ways = spôsob
-1 PHR in this way [ɪn ðɪs ˈweɪ] = takto
 1 N example [ɪɡˈzɑːmpəl], examples = príklad
-1 PHR for example [fər ɪɡˈzɑːmpəl] = napríklad
 1 N order [ˈɔːdə], - = poradie
 1 N group [ɡruːp], groups = skupina
 1 N sentence [ˈsentəns], sentences = veta
 1 N system [ˈsɪstəm], systems = systém
 1 N level [ˈlevəl], levels = úroveň
 1 V join [dʒɔɪn] (sth, to) = spojiť
-1 PHR such as [ˈsʌtʃ əz] = napríklad
 2 V distribute [dɪˈstrɪbjuːt] (sth) = rozdať
 2 V divide [dɪˈvaɪd] (sth, into) = rozdeliť
 2 V split_up [splɪt ˈʌp], split up/split up (sth) = rozdeliť
@@ -400,7 +387,6 @@
 3 AN proportion|al [prəˈpɔːʃənəl] = pomerný
 3 AN un|involved [ˌʌnɪnˈvɒlvd] = nezúčastnený
 3 AN novel [ˈnɒvəl] = novodobý
-3 PHR manner [ˈmænə] = spôsob
 3 V mediate [ˈmiːdieɪt] = sprostredkovať
 3 V convey [kənˈveɪ] (sth) = sprostredkovať
 3 AN exemplary [ɪɡˈzempləri] = vzorový
@@ -438,7 +424,6 @@
 2 AN depend|ent [dɪˈpendənt] (on) = závislý (od niečoho)
 2 N relation [rɪˈleɪʃən], relations (to, between) = vzťah
 2 V receive [rɪˈsiːv] (sth) = odoberať
-2 PHR in relation to [ɪn rɪˈleɪʃən tə] = vzhľadom na
 2 N connection [kəˈnekʃən], connections (between, with) = súvislosť
 2 N connection [kəˈnekʃən], connections (to) = pripojenie
 2 N upper limit [ˈʌpə ˈlɪmɪt], upper limits = horná hranica
@@ -571,7 +556,6 @@
 2 AN hope|less [ˈhəʊpləs] = bez šance
 2 N resistance [rɪˈzɪstəns], - (to) = odpor
 2 N crisis [ˈkraɪsɪs], crises = kríza
-2 PHR at one's disposal [ət wʌnz dɪˈspəʊzəl] = k dispozícii
 2 V concern [kənˈsɜːn] (sth) = týkať sa
 2 N access [ˈækses], - (to) = prístup
 2 N sur|round|ings [səˈraʊndɪŋz], PL = okolie
@@ -608,7 +592,6 @@
 
 # transfer-basic-verbs
 1 V give [ɡɪv], gave/given (sb sth) = dať
-1 PHR there is [ðər ˈɪz] = je
 1 N re|sult [rɪˈzʌlt], results = výsledok
 1 V take [teɪk], took/taken = vziať
 1 V take [teɪk], took/taken (sth) = užívať
@@ -831,7 +814,6 @@
 2 V ad|just [əˈdʒʌst] (sth) = regulovať
 2 N ad|just|ment [əˈdʒʌstmənt], adjustments = úprava
 2 N reg|u|la|tion [ˌreɡjʊˈleɪʃən], regulations = úprava
-2 PHR as a rule [əz ə ˈruːl] = spravidla
 2 V pre|sent [prɪˈzent] (sth) = predložiť
 2 V put_forward [pʊt ˈfɔːwəd], put forward/put forward (sth) = predložiť
 2 N mod|el [ˈmɒdəl], models = predloha

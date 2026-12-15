@@ -1,0 +1,85 @@
+# THE VERBS (js/deutsch/en/morph.js makes the regular forms; the irregular ones are the dictionary's: went/gone). A
+# table a group, as the Rules view shows it (js/deutsch/engine/grammarfile.js); every row with `@` is what the engine
+# makes (tools/deutsch/grammarcheck.mjs). A verb has five forms: work, works, worked (past), worked (participle),
+# working; the tenses are made of them and the helping verbs be, have, do, will.
+
+# ---- the forms ---------------------------------------------------------------------------------------------------------
+# the PRESENT SIMPLE: the base, -s in the third person singular (he, she, it)
+tense.present:
+columns = I | you | he | we | you (pl.) | they
+-s @work.s = work | work | -s ~ works | work | work | work
+# -es after s, x, z, ch, sh, o; a consonant + y: -ies
+-es @watch.s = watch | watch | -es ~ watches | watch | watch | watch
+-ies @try.s = try | try | -ies ~ tries | try | try | try
+be @be.s = am | are | is | are | are | are
+have @have.s = have | have | has | have | have | have
+do @do.s = do | do | does | do | do | do
+
+# the PAST SIMPLE: -ed (-d after e; a consonant + y: -ied; a stressed short vowel doubles the consonant), the same for
+# every person; the irregular verbs their own (the Rules view's irregular verbs)
+tense.past:
+columns = I | you | he | we | you (pl.) | they
+-ed @work.past = -ed ~ worked | -ed ~ worked | -ed ~ worked | -ed ~ worked | -ed ~ worked | -ed ~ worked
+-ied @try.past = tried | tried | tried | tried | tried | tried
+doubled @stop.past = stopped | stopped | stopped | stopped | stopped | stopped
+irregular @go.past = went | went | went | went | went | went
+be @be.past = was | were | was | were | were | were
+
+verb.nonfinite:
+participle @work.pp = worked
+participle @go.pp = gone
+-ing @work.ing = working
+# a silent e drops, a stressed short vowel doubles the consonant, ie > y
+-ing @stop.ing = stopping
+-ing @try.ing = trying
+
+# ---- the tenses --------------------------------------------------------------------------------------------------------
+# the PRESENT: simple for what is true, usual, repeated (I work here); progressive for what is going on now (I am
+# working); the perfect for a past with a link to now (I have worked here for years, I have seen it)
+tense.compound:
+columns = I | you | he | we | you (pl.) | they
+present progressive @be.s+work.ing = am working | are working | is working | are working | are working | are working
+present perfect @have.s+work.pp = have worked | have worked | has worked | have worked | have worked | have worked
+past progressive @be.past+work.ing = was working | were working | was working | were working | were working | were working
+past perfect @had+work.pp = had worked | had worked | had worked | had worked | had worked | had worked
+present perfect progressive @have.s+been+work.ing = have been working | have been working | has been working | have been working | have been working | have been working
+
+# the FUTURE: will (a decision now, a prediction), going to (a plan, something about to happen), the present progressive
+# (an arrangement: I'm meeting him tomorrow)
+tense.future:
+columns = I | you | he | we | you (pl.) | they
+will @will+work.base = will work | will work | will work | will work | will work | will work
+going to @be.s+going+to+work.base = am going to work | are going to work | is going to work | are going to work | are going to work | are going to work
+future perfect @will+have+work.pp = will have worked | will have worked | will have worked | will have worked | will have worked | will have worked
+
+# questions and negatives of the simple tenses with do / does / did and the base form; of the others, the helping verb
+# first or with not (Are you working? I haven't seen it.)
+verb.do:
+columns = statement | question | negative
+present = You work. | Do you work? · Does he work? | I don't work. · He doesn't work.
+past = You worked. | Did you work? | I didn't work.
+be = You are tired. | Are you tired? | I'm not tired.
+perfect = You have seen it. | Have you seen it? | I haven't seen it.
+
+# the CONDITIONALS: if + present, will (real); if + past, would (unreal now); if + past perfect, would have (unreal past)
+tense.conditional:
+real = If it rains, I will stay at home.
+unreal = If I had time, I would come. · If I were you, ...
+unreal past = If I had known, I would have come.
+
+# the PASSIVE: be and the participle; the doer with by (The house was built by my grandfather.)
+tense.passive:
+columns = I | you | he | we | you (pl.) | they
+present @be.s+build.pp = am built | are built | is built | are built | are built | are built
+past @be.past+build.pp = was built | were built | was built | were built | were built | were built
+perfect @have.s+been+build.pp = have been built | have been built | has been built | have been built | have been built | have been built
+
+# the MODAL verbs: no -s, no to before the infinitive after them, no do in questions (Can you swim? You mustn't go.)
+verb.modal:
+can = I can swim. · Can you help me? · I can't come.
+could = I could swim when I was five. · Could you help me?
+must = You must stop. · You mustn't smoke here.
+have to = I have to work. · Do you have to go?
+should = You should rest.
+may, might = It may rain. · It might be true.
+would = I would like a coffee. · Would you help me?

@@ -1,0 +1,28 @@
+# THE WORD ORDER (the realizer's: js/deutsch/zh/realize.js). Fixed: subject, TIME, PLACE, verb, object -- when and where
+# before the verb. A table a group, as the Rules view shows it; the order of adjectives: adjectives.txt.
+
+order.sentence:
+columns = 主语 | 时间 | 地点 | 动词 + 宾语
+statement = 我 | 明天 | 在家 | 看书
+time first = 明天 我 | - | 在家 | 看书
+manner = 他 | - | - | 慢慢地走
+
+# a question: 吗 at the end; or the verb and its negative (你去不去？); a question word where the answer stands
+order.question:
+吗 = 你是学生吗？ · 你喜欢吗？
+verb 不 verb = 你去不去？ · 你是不是学生？
+question word = 你去哪儿？ · 他是谁？
+呢 = 我很好，你呢？
+还是 = 你喝茶还是喝咖啡？
+
+# 不 for the present, the future, a habit, an adjective; 没 (有) for the past and for 有; before the verb
+order.negation:
+不 = 我不去。 · 他不喜欢咖啡。 · 今天不冷。
+没 = 我没去。 · 我没有钱。
+# don't
+别 = 别走！
+
+# the DURATION after the verb (我学了两年中文); how often after it too (我去过三次)
+order.duration:
+duration = 我学了两年中文。 · 他睡了八个小时。
+frequency = 我去过三次北京。

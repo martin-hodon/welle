@@ -125,7 +125,6 @@
 2 V stay awake [steɪ əˈweɪk] = bdieť
 2 N nap [næp], naps = zdriemnutie
 3 V over|sleep [ˌəʊvəˈsliːp], overslept/overslept = prespať
-3 PHR hiber|nate [ˈhaɪbəneɪt] = prezimovať
 3 AN tire|less [ˈtaɪələs] = neúnavný
 3 AN weary [ˈwɪərɪ], wearier/weariest = vyčerpaný
 3 N exhaust|ion [ɪɡˈzɔːstʃən], - = vyčerpanie
@@ -236,7 +235,6 @@
 2 N thirst [θɜːst], - = smäd
 2 AN thirst|y [ˈθɜːstɪ], thirstier/thirstiest = smädný
 2 N ap|pe|tite [ˈæpɪtaɪt], appetites = chuť do jedla
-2 PHR enjoy your meal [ɪnˈdʒɔɪ jɔː ˈmiːl] = dobrú chuť
 2 V feed [fiːd], fed/fed (sb, on, with) = kŕmiť
 2 V suck [sʌk] (on) = sať
 2 V breast|feed [ˈbrestfiːd], breastfed/breastfed = dojčiť

@@ -80,6 +80,10 @@ pronunciation in square brackets, with the stress mark. Then, by part of speech:
 | `ART` `NUM` `PAR` `INT` | article, numeral, particle, interjection | `word […]` | `NUM zwanzig [ˈtsvantsɪç]` |
 | `PHR` | fixed phrase (several words, one meaning) | `words […]` | `PHR zu Hause [tsuː ˈhaʊzə]` |
 
+A PHRASE (`PHR`) does not stand among the words: every phrase is in `data/phrases/de.txt`, under the `# folder/file`
+heading of its topic (`# abstract/time`), a region's variant as a `- ` line under the common one. The topic files hold
+no phrase, and that file holds nothing else (check.py).
+
 **COMBINATIONS** — `(…)` at the end of the German side: what the word typically goes with, each item a German piece
 with its CASE in capitals — `N` nominative, `A` accusative, `D` dative, `G` genitive — items separated by `, `:
 - a preposition and its case: `(auf A)` *stolz auf A*, *warten auf A*; `(mit D, über A)`;

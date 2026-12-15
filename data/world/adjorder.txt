@@ -9,11 +9,11 @@
 # The grammar ladder (engine/build.js) draws a second adjective from these lists only: one of another kind than the
 # first, so the language's order shows.
 
-KIND opinion: krásny | pekný | škaredý | dobrý | zlý | príjemný | nepríjemný | zaujímavý | úžasný | skvelý | strašný | nádherný | čudný | výborný
+KIND opinion: krásny | pekný | škaredý | dobrý | zlý | príjemný | nepríjemný | zaujímavý | úžasný | skvelý | strašný | nádherný | čudný | výborný | drahý | lacný
 KIND size: veľký | malý | obrovský | maličký | dlhý | krátky | vysoký | nízky | široký | úzky | tenký | hrubý_(hrúbka)
-KIND quality: ľahký | teplý | studený | horúci | chladný | mokrý | suchý | čistý_(bez_špiny) | špinavý | mäkký | tvrdý | plný | prázdny | čerstvý | zrelý | sladký | kyslý | slaný | silný | slabý | drahý | lacný | pokazený | tmavý | svetlý | rýchly | pomalý | hlasný | tichý_(nehlučný)
+KIND quality: ľahký | teplý | studený | horúci | chladný | mokrý | suchý | čistý_(bez_špiny) | špinavý | mäkký | tvrdý | plný | prázdny | čerstvý | zrelý | sladký | kyslý | slaný | silný | slabý | pokazený | rýchly | pomalý | hlasný | tichý_(nehlučný)
 KIND age: starý | nový | mladý | moderný
 KIND shape: okrúhly | hranatý | štvorcový | plochý | oválny | rovný
-KIND colour: červený | modrý | zelený | žltý | čierny | biely | hnedý | sivý | pestrý | ružový | oranžový | fialový
+KIND colour: červený | modrý | zelený | žltý | čierny | biely | hnedý | sivý | pestrý | ružový | oranžový | fialový | tmavý | svetlý
 KIND origin: nemecký | anglický | francúzsky | taliansky | španielsky | poľský | ruský | čínsky | slovenský | americký | japonský
 KIND material: drevený | zlatý | strieborný | železný

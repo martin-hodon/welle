@@ -109,7 +109,6 @@
 3 AN somnolent [sɔmnɔˈlɑ̃], somnolente = ospalý
 3 V dormir trop longtemps [dɔʁmiʁ tʁo lɔ̃ˈtɑ̃] = prespať
 3 V dormir tout son soûl [dɔʁmiʁ tu sɔ̃ ˈsu] = vyspať sa
-3 PHR hiberner [ibɛʁˈne] = prezimovať
 3 V s'éveiller [seveˈje] = prebudiť sa
 3 AN in|fatigable [ɛ̃fatiˈɡabl] = neúnavný
 3 N la rougeur [ʁuˈʒœʁ], rougeurs = červeň
@@ -195,7 +194,6 @@
 1 V boire [bwaʁ], irr, bu = piť
 1 N la faim [fɛ̃], - = hlad
 1 N la soif [swaf], - = smäd
-1 PHR bon appétit [bɔn apeˈti] = dobrú chuť
 1 N la nourriture [nuʁiˈtyʁ], nourritures = potrava
 2 V se noyer [sə nwaˈje] = utopiť sa
 2 V vider [viˈde] = vypiť

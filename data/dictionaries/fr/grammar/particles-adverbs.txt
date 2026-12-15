@@ -15,27 +15,18 @@
 1 PAR s'il vous plaît [sil vu ˈplɛ] = prosím
 1 PAR s'il te plaît [sil tə ˈplɛ] = prosím
 1 PAR merci [mɛʁˈsi] = ďakujem
-1 PHR pas de problème [pa də pʁɔˈblɛm] = žiadny problém
-1 PHR ce n'est pas grave [sə nɛ pa ˈɡʁav] = to nevadí
 2 PAR un peu [œ̃ ˈpø] = raz (častica)
 2 PAR enfin [ɑ̃ˈfɛ̃] = veď
 2 PAR sûrement [syʁˈmɑ̃] = asi
 2 PAR probablement [pʁɔbabləˈmɑ̃] = asi
 2 PAR en fait [ɑ̃ ˈfɛt] = vlastne
-2 PHR ça ne fait rien [sa nə fɛ ˈʁjɛ̃] = to nevadí
-2 PHR zut alors [zyt aˈlɔʁ] = do kelu
-2 PHR mince alors [mɛ̃s aˈlɔʁ] = do kelu
 2 PAR eh bien [e ˈbjɛ̃] = no
 2 PAR que [kə] (+ subj) = nech
 2 PAR n'est-ce pas [nɛs ˈpa] = všakže
 
 # negation
 1 AV pas [pa] = nie
-1 PHR ne plus [nə ˈplys] = už nie
-1 PHR pas encore [pa ɑ̃ˈkɔʁ] = ešte nie
-1 PHR pas du tout [pa dy ˈtu] = vôbec nie
 1 AV à peine [a ˈpɛn] = sotva
-2 PHR non seulement [nɔ̃ sœlˈmɑ̃] = nielen
 3 AV guère [ɡɛʁ] = sotva
 
 # degree-and-focus
@@ -78,7 +69,6 @@
 2 AV autant [oˈtɑ̃] = rovnako
 2 AV tant [tɑ̃] = tak
 2 AV de moins en moins [də mwɛ̃z ɑ̃ ˈmwɛ̃] = čoraz menej
-2 PHR un peu trop [œ̃ pø ˈtʁo] = trochu moc
 3 AV pareillement [paʁɛjˈmɑ̃] = rovnako
 3 AV voire [vwaʁ] = dokonca
 3 AV exclusivement [ɛksklyzivˈmɑ̃] = výlučne
@@ -209,7 +199,6 @@
 
 # question-words
 1 AV comment [kɔˈmɑ̃] = ako
-1 PHR combien [kɔ̃ˈbjɛ̃] = koľko
 1 AV pourquoi [puʁˈkwa] = prečo
 1 AV quand [kɑ̃] = kedy
 1 AV un jour [œ̃ ˈʒuʁ] = niekedy
@@ -229,10 +218,6 @@
 2 AV par quoi [paʁ ˈkwa] = čím
 
 # language-specific closed words (no Slovak word: a description)
-1 PHR c'est [sɛ] = to je (c'est)
-1 PHR il s'agit de [il saʒi ˈdə] = ide o
 1 PAR ne [nə] = záporová častica (ne)
 1 AV par hasard [paʁ aˈzaʁ] = náhodou
-1 PHR bonjour [bɔ̃ˈʒuʁ] = dobré ráno
 2 AV en dernier [ɑ̃ dɛʁˈnje] = ako posledný
-2 PHR au-dessus de zéro [odsy də zeˈʁo] = nad nulou

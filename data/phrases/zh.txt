@@ -1,0 +1,373 @@
+# PHRASES: the fixed expressions of several words (ab und zu, Schritt für Schritt), in a file of their own, apart from the
+# dictionary's words. A line is a dictionary line with POS PHR (data/dictionaries/zh/README.md); a `- ` line is a variant
+# of the phrase above it (a region's). A `# folder/file` heading names the topic of the phrases under it; their concepts
+# stand in that topic's file of data/concepts.
+
+# abstract/quality-property
+2 PHR 简单明了 [jiǎndān míngliǎo] = stručne a jasne
+2 PHR 简明扼要 [jiǎnmíng èyào] = stručne a jasne
+2 PHR 小小的 [xiǎoxiǎo de] = drobnučký
+2 PHR 勉勉强强 [miǎnmiǎn qiǎngqiǎng] = ako-tak
+1 PHR 马马虎虎 [mǎmǎ hūhū] = ako-tak
+2 PHR 重中之重 [zhòng zhōng zhī zhòng] = alfa a omega
+2 PHR 毫不费力 [háobù fèilì] = bez problémov
+2 PHR 轻而易举 [qīng'ér yìjǔ] = bez problémov
+3 PHR 直到另行通知 [zhídào lìngxíng tōngzhī] = až do odvolania
+2 PHR 一般而言 [yībān ér yán] = vo všeobecnosti
+1 PHR 一般来说 [yībān láishuō] = vo všeobecnosti
+3 PHR 司空见惯 [sīkōng jiànguàn] = bežné
+2 PHR 习以为常 [xíyǐ wéicháng] = bežné
+2 PHR 不声不响 [bù shēng bù xiǎng] = potichu
+2 PHR 悄无声息 [qiǎowú shēngxī] = potichu
+2 PHR 明明白白 [míngmíng báibái] = jasne a zreteľne
+1 PHR 清清楚楚 [qīngqīng chǔchǔ] = jasne a zreteľne
+1 PHR 没问题 [méi wèntí] = v poriadku
+1 PHR 好的 [hǎo de] = v poriadku
+1 PHR 行 [xíng] = v poriadku
+3 PHR 彻头彻尾 [chètóu chèwěi] = úplne
+1 PHR 完完全全 [wánwán quánquán] = úplne
+2 PHR 地地道道 [dìdì dàodào] = skrz-naskrz
+2 PHR 彻头彻尾 [chètóu chèwěi] = skrz-naskrz
+2 PHR 大体上 [dàtǐ shang] = celkovo
+1 PHR 总的来说 [zǒngde láishuō] = celkovo
+2 PHR 一团糟 [yī tuán zāo] = hore nohami
+1 PHR 乱七八糟 [luànqī bāzāo] = hore nohami
+
+# abstract/quantity-number
+1 PHR 大多数 [dàduōshù] = väčšina
+1 PHR 大部分 [dàbùfen] = väčšina
+2 PHR 或多或少 [huòduō huòshǎo] = viac-menej
+1 PHR 多多少少 [duōduō shǎoshǎo] = viac-menej
+1 PHR 最少 [zuìshǎo] = najmenej
+1 PHR 几个 [jǐ gè] = niekoľko
+1 PHR 两三个 [liǎng sān gè] = niekoľko
+2 PHR 平均来说 [píngjūn lái shuō] = v priemere
+2 PHR 平均下来 [píngjūn xiàlái] = v priemere
+2 PHR 一点一滴 [yīdiǎn yīdī] = kúsok po kúsku
+1 PHR 一点一点 [yīdiǎn yīdiǎn] = kúsok po kúsku
+
+# abstract/relation-change
+2 PHR 尤其是 [yóuqíshì] = predovšetkým
+2 PHR 在某些情况下 [zài mǒuxiē qíngkuàng xià] = za určitých okolností
+2 PHR 反正 [fǎnzhèng] = v každom prípade
+2 PHR 绝不 [juébù] = v žiadnom prípade
+2 PHR 绝对不 [juéduì bù] = v žiadnom prípade
+3 PHR 得以实现 [déyǐ shíxiàn] = uskutočniť sa
+2 PHR 撤销 [chèxiāo] = zrušiť
+1 PHR 不像 [bù xiàng] = na rozdiel od
+2 PHR 等等 [děngděng] = okrem iného
+2 PHR 正相反 [zhèng xiāngfǎn] = naopak
+2 PHR 恰恰相反 [qiàqià xiāngfǎn] = naopak
+2 PHR 相比 [xiāngbǐ] = v porovnaní s
+2 PHR 比起 [bǐqǐ] = v porovnaní s
+2 PHR 不同于 [bùtóngyú] = na rozdiel od
+3 PHR 其中包括 [qízhōng bāokuò] = okrem iného
+1 PHR 这样 [zhèyàng] = takto
+1 PHR 比如 [bǐrú] = napríklad
+1 PHR 例如 [lìrú] = napríklad
+2 PHR 方式 [fāngshì] = spôsob
+2 PHR 这样一来 [zhèyàng yīlái] = takto
+2 PHR 如下 [rúxià] = takto
+3 PHR 方式方法 [fāngshì fāngfǎ] = spôsob
+1 PHR 关于 [guānyú] = vzhľadom na
+1 PHR 对于 [duìyú] = vzhľadom na
+2 PHR 可用 [kěyòng] = k dispozícii
+3 PHR 可供使用 [kě gōng shǐyòng] = k dispozícii
+1 PHR 有 [yǒu] = je
+2 PHR 一般来说 [yībān láishuō] = spravidla
+2 PHR 通常 [tōngcháng] = spravidla
+
+# abstract/space-position
+1 PHR 能够 [nénggòu] = byť schopný
+2 PHR 在现场 [zài xiànchǎng] = na mieste
+2 PHR 有能力 [yǒu nénglì] = byť schopný
+2 PHR 当场 [dāngchǎng] = na mieste
+1 PHR 就在旁边 [jiù zài pángbiān] = hneď vedľa
+1 PHR 在附近 [zài fùjìn] = v blízkosti
+1 PHR 经过 [jīngguò] = okolo
+1 PHR 在外面 [zài wàimiàn] = vonku
+1 PHR 身边 [shēnbiān] = v blízkosti
+2 PHR 朝着 [cháozhe] = smerom k
+2 PHR 向着 [xiàngzhe] = smerom k
+2 PHR 路过 [lùguò] = okolo
+2 PHR 提前 [tíqián] = vopred
+2 PHR 事先 [shìxiān] = vopred
+2 PHR 在户外 [zài hùwài] = vonku
+2 PHR 朝 [cháo] = smerom k
+2 PHR 四面八方 [sìmiàn bāfāng] = široko-ďaleko
+3 PHR 顺时针 [shùnshízhēn] = v smere hodinových ručičiek
+3 PHR 逆时针 [nìshízhēn] = proti smeru hodinových ručičiek
+1 PHR 急急忙忙 [jíjí mángmáng] = v zhone
+1 PHR 匆匆忙忙 [cōngcōng mángmáng] = v zhone
+1 PHR 放下 [fàngxià] = pustiť
+2 PHR 松手 [sōngshǒu] = pustiť
+1 PHR 任何地方 [rènhé dìfang] = kdekoľvek
+2 PHR 无论哪里 [wúlùn nǎlǐ] = kdekoľvek
+
+# abstract/time
+1 PHR 现在 [xiànzài] = práve teraz
+1 PHR 有一天 [yǒu yītiān] = jedného dňa
+1 PHR 这时候 [zhèshíhou] = práve teraz
+2 PHR 总有一天 [zǒngyǒu yītiān] = jedného dňa
+2 PHR 过夜 [guòyè] = cez noc
+2 PHR 一夜之间 [yīyè zhījiān] = cez noc
+1 PHR 一年又一年 [yī nián yòu yī nián] = rok čo rok
+2 PHR 年复一年 [nián fù yī nián] = rok čo rok
+3 PHR 夜以继日 [yèyǐ jìrì] = vo dne v noci
+2 PHR 日日夜夜 [rìrì yèyè] = vo dne v noci
+1 PHR 一天又一天 [yī tiān yòu yī tiān] = deň čo deň
+2 PHR 日复一日 [rì fù yī rì] = deň čo deň
+2 PHR 全天候 [quántiānhòu] = nepretržite
+3 PHR 此刻 [cǐkè] = práve teraz
+1 PHR 今天晚上 [jīntiān wǎnshang] = dnes večer
+1 PHR 今晚 [jīnwǎn] = dnes večer
+1 PHR 不久以后 [bùjiǔ yǐhòu] = krátko nato
+1 PHR 今天早上 [jīntiān zǎoshang] = dnes ráno
+1 PHR 今天夜里 [jīntiān yèlǐ] = dnes v noci
+1 PHR 今晚 [jīnwǎn] = dnes v noci
+1 PHR 昨天晚上 [zuótiān wǎnshang] = včera večer
+1 PHR 昨晚 [zuówǎn] = včera večer
+1 PHR 再一次 [zài yī cì] = ešte raz
+1 PHR 仍然 [réngrán] = stále
+1 PHR 还是 [háishi] = stále
+1 PHR 一次又一次 [yī cì yòu yī cì] = stále znova
+1 PHR 永远 [yǒngyuǎn] = navždy
+1 PHR 无论什么时候 [wúlùn shénme shíhou] = kedykoľvek
+1 PHR 不久前 [bùjiǔ qián] = nedávno
+1 PHR 不久 [bùjiǔ] = čoskoro
+1 PHR 很快 [hěn kuài] = čoskoro
+1 PHR 最近 [zuìjìn] = v poslednom čase
+2 PHR 依然 [yīrán] = stále
+2 PHR 随时 [suíshí] = kedykoľvek
+1 PHR 从现在开始 [cóng xiànzài kāishǐ] = odteraz
+1 PHR 从现在起 [cóng xiànzài qǐ] = odteraz
+2 PHR 渐渐 [jiànjiàn] = postupne
+2 PHR 一点一点地 [yīdiǎn yīdiǎn de] = postupne
+2 PHR 随着时间的推移 [suízhe shíjiān de tuīyí] = časom
+2 PHR 久而久之 [jiǔ ér jiǔ zhī] = časom
+2 PHR 随着时间的推移 [suízhe shíjiān de tuīyí] = v priebehu času
+2 PHR 前不久 [qiánbùjiǔ] = nedávno
+2 PHR 近来 [jìnlái] = v poslednom čase
+2 PHR 总而言之 [zǒng ér yán zhī] = na záver
+1 PHR 到最后 [dào zuìhòu] = na záver
+2 PHR 归根结底 [guīgēn jiédǐ] = koniec koncov
+1 PHR 说到底 [shuō dàodǐ] = koniec koncov
+2 PHR 一再 [yízài] = stále znova
+2 PHR 再三 [zàisān] = stále znova
+2 PHR 冷不防 [lěngbùfáng] = zrazu
+1 PHR 从一开始 [cóng yī kāishǐ] = od začiatku
+2 PHR 无论如何也不 [wúlùn rúhé yě bù] = nikdy a za nič na svete
+1 PHR 说什么也不 [shuō shénme yě bù] = nikdy a za nič na svete
+1 PHR 时不时 [shíbùshí] = občas
+2 PHR 隔三差五 [gé sān chà wǔ] = z času na čas
+1 PHR 时不时 [shíbùshí] = z času na čas
+3 PHR 零零星星 [línglíng xīngxīng] = tu a tam
+2 PHR 一辈子 [yībèizi] = za celý život
+
+# cognitive/emotion
+1 PHR 祝你好运 [zhù nǐ hǎoyùn] = veľa šťastia
+1 PHR 在最好的情况下 [zài zuì hǎo de qíngkuàng xià] = v najlepšom prípade
+2 PHR 幸运的是 [xìngyùn de shì] = našťastie
+3 PHR 满腔热情 [mǎnqiāng rèqíng] = byť celý nadšený
+2 PHR 兴致勃勃 [xìngzhì bóbó] = byť celý nadšený
+1 PHR 在最坏的情况下 [zài zuì huài de qíngkuàng xià] = v najhoršom prípade
+1 PHR 对不起 [duìbuqǐ] = je mi ľúto
+2 PHR 很抱歉 [hěn bàoqiàn] = je mi ľúto
+3 PHR 大不了 [dàbuliǎo] = v najhoršom prípade
+2 PHR 皱|眉 [zhòuméi] = zamračiť sa
+2 PHR 皱|眉头 [zhòuméitóu] = zamračiť sa
+
+# cognitive/mind-thought
+2 PHR 正要 [zhèngyào] = byť na pochode
+2 PHR 可以考虑 [kěyǐ kǎolǜ] = prichádzať do úvahy
+3 PHR 提出质疑 [tíchū zhìyí] = spochybniť
+1 PHR 我认为 [wǒ rènwéi] = podľa môjho názoru
+2 PHR 在我看来 [zài wǒ kànlái] = podľa môjho názoru
+3 PHR 痴迷于 [chīmíyú] = byť posadnutý
+3 PHR 着迷 [zháomí] = byť posadnutý
+1 PHR 我不知道 [wǒ bù zhīdào] = neviem
+1 PHR 不知道 [bù zhīdào] = neviem
+
+# cognitive/will-character
+1 PHR 一不小心 [yī bù xiǎoxīn] = omylom
+1 PHR 不小心 [bù xiǎoxīn] = omylom
+
+# grammar/conjunctions
+1 PHR 等等 [děngděng] = a tak ďalej
+2 PHR 之类 [zhīlèi] = a tak ďalej
+2 PHR 等 [děng] = a tak ďalej
+1 PHR 好像 [hǎoxiàng] = akoby
+1 PHR 为了 [wèile] = aby
+2 PHR 似乎 [sìhū] = akoby
+2 PHR 以便 [yǐbiàn] = aby
+
+# grammar/particles-adverbs
+1 PHR 没问题 [méi wèntí] = žiadny problém
+1 PHR 没关系 [méiguānxi] = to nevadí
+1 PHR 没事 [méishì] = to nevadí
+1 PHR 没什么 [méishénme] = to nevadí
+2 PHR 糟糕 [zāogāo] = do kelu
+2 PHR 不要紧 [bùyàojǐn] = to nevadí
+2 PHR 说起来 [shuō qǐlái] = vlastne
+2 PHR 本质上 [běnzhì shang] = v podstate
+2 PHR 从根本上说 [cóng gēnběn shang shuō] = v podstate
+3 PHR 见|鬼 [jiàn'guǐ] = do kelu
+1 PHR 不再 [bù zài] = už nie
+1 PHR 还没有 [hái méiyǒu] = ešte nie
+1 PHR 一点也不 [yīdiǎn yě bù] = vôbec nie
+1 PHR 不但 [bùdàn] = nielen
+1 PHR 不光 [bùguāng] = nielen
+2 PHR 再也不 [zài yě bù] = už nie
+2 PHR 根本不 [gēnběn bù] = vôbec nie
+2 PHR 不仅 [bùjǐn] = nielen
+2 PHR 勉勉强强 [miǎnmiǎn qiǎngqiǎng] = s odretými ušami
+1 PHR 好不容易 [hǎobù róngyì] = s odretými ušami
+2 PHR 未 [wèi] = ešte nie
+2 PHR 不止 [bùzhǐ] = nielen
+2 PHR 再也 [zàiyě] = už nie
+2 PHR 不仅仅 [bùjǐnjǐn] = nielen
+3 PHR 尚未 [shàngwèi] = ešte nie
+2 PHR 未免 [wèimiǎn] = trochu moc
+3 PHR 或早或晚 [huò zǎo huò wǎn] = skôr či neskôr
+2 PHR 早晚有一天 [zǎowǎn yǒu yī tiān] = skôr či neskôr
+2 PHR 无条件地 [wú tiáojiàn de] = bez výhrad
+2 PHR 毫无保留 [háowú bǎoliú] = bez výhrad
+1 PHR 走来走去 [zǒu lái zǒu qù] = sem a tam
+1 PHR 来来回回 [láilái huíhuí] = sem a tam
+2 PHR 起起伏伏 [qǐqǐ fúfú] = hore-dolu
+1 PHR 上上下下 [shàngshàng xiàxià] = hore-dolu
+3 PHR 纵横交错 [zònghéng jiāocuò] = krížom-krážom
+2 PHR 横七竖八 [héngqī shùbā] = krížom-krážom
+1 PHR 多少 [duōshao] = koľko
+1 PHR 几 [jǐ] = koľko
+1 PHR 不要 [bùyào] = zákaz konania (不要)
+1 PHR 别 [bié] = zákaz konania (不要)
+1 PHR 不客气 [búkèqi] = niet za čo
+1 PHR 不用 [búyòng] = netreba
+1 PHR 请进 [qǐngjìn] = poďte ďalej
+1 PHR 请坐 [qǐngzuò] = posaďte sa
+1 PHR 请问 [qǐngwèn] = dovoľte otázku
+1 PHR 不太 [bútài] = nie veľmi
+1 PHR 不如 [bùrú] = nie taký dobrý ako
+1 PHR 不如 [bùrú] = lepšie by bolo
+1 PHR 不行 [bùxíng] = nejde to
+1 PHR 不一定 [bùyīdìng] = nie nevyhnutne
+1 PHR 零下 [língxià] = pod nulou
+1 PHR 晚安 [wǎn'ān] = dobrú noc
+1 PHR 怎么办 [zěnmebàn] = čo robiť
+1 PHR 只能 [zhǐnéng] = nemať inú možnosť
+1 PHR 不必 [búbì] = netreba
+1 PHR 不得不 [bùdébù] = nemať inú možnosť
+1 PHR 眼前 [yǎnqián] = pred očami
+1 PHR 有的是 [yǒudeshì] = je toho dosť
+1 PHR 零上 [língshàng] = nad nulou
+1 PHR 早上好 [zǎoshang hǎo] = dobré ráno
+1 PHR 早 [zǎo] = dobré ráno
+2 PHR 之一 [zhīyī] = jeden z (之一)
+2 PHR 越 [yuè] = čím… tým (越…越)
+2 PHR 无法 [wúfǎ] = nemožnosť konania (无法)
+2 PHR 不在乎 [bùzàihu] = je mi to jedno
+2 PHR 公元 [gōngyuán] = po Kristovi
+2 PHR 没法 [méifǎ] = nedá sa nič robiť
+2 PHR 没想到 [méixiǎngdào] = nečakal som
+2 PHR 善于 [shànyú] = byť dobrý v
+2 PHR 不敢当 [bùgǎndāng] = to je priveľa cti
+2 PHR 一句话 [yījùhuà] = skrátka
+2 PHR 用不着 [yòngbuzháo] = netreba
+2 PHR 不怎么 [bùzěnme] = nie veľmi
+2 PHR 不怎么样 [bùzěnmeyàng] = nič moc
+2 PHR 很难说 [hěnnánshuō] = ťažko povedať
+2 PHR 算了 [suànle] = nechaj tak
+2 PHR 早安 [zǎo'ān] = dobré ráno
+
+# grammar/prepositions
+1 PHR 不管 [bùguǎn] = bez ohľadu na
+1 PHR 不论 [búlùn] = bez ohľadu na
+2 PHR 无论 [wúlùn] = bez ohľadu na
+
+# grammar/pronouns
+1 PHR 这么一个 [zhème yī gè] = taký
+2 PHR 这样一个 [zhèyàng yī gè] = taký
+1 PHR 什么样的 [shénmeyàng de] = aký
+1 PHR 哪种 [nǎzhǒng] = aký
+1 PHR 什么样 [shénmeyàng] = aký
+1 PHR 一点 [yīdiǎn] = trochu
+1 PHR 一点点 [yīdiǎndiǎn] = trochu
+1 PHR 有点儿 [yǒudiǎnr] = trochu
+2 PHR 稍微 [shāowēi] = trochu
+
+# humans/art-entertainment
+2 PHR 奥运会 [àoyùnhuì] = olympijské hry
+3 PHR 奥林匹克运动会 [àolínpǐkè yùndònghuì] = olympijské hry
+
+# humans/family-social
+1 PHR 离|婚 [líhūn] = rozviesť sa
+2 PHR 求|婚 [qiúhūn] = požiadať o ruku
+2 PHR 表示欢迎 [biǎoshì huānyíng] = privítať
+
+# humans/health-medicine
+2 PHR 淤青 [yūqīng] = modrina
+3 PHR 瘀伤 [yūshāng] = modrina
+2 PHR 晕倒 [yūndǎo] = omdlieť
+2 PHR 活蹦乱跳 [huóbèng luàntiào] = živý a zdravý
+2 PHR 安然无恙 [ānrán wúyàng] = živý a zdravý
+3 PHR 昏倒 [hūndǎo] = omdlieť
+1 PHR 醒过来 [xǐngguòlai] = prebrať sa
+3 PHR 苏醒 [sūxǐng] = prebrať sa
+
+# humans/home-dwelling
+1 PHR 在家里 [zài jiālǐ] = doma
+1 PHR 回家去 [huí jiā qù] = domov
+
+# humans/language-communication
+2 PHR 一字一句 [yī zì yī jù] = slovo za slovom
+2 PHR 逐字逐句 [zhú zì zhú jù] = slovo za slovom
+
+# humans/religion-custom
+2 PHR 圣经 [shèngjīng] = Sväté písmo
+
+# humans/society-law-politics
+2 PHR 全部家当 [quánbù jiādàng] = všetok majetok
+
+# humans/technology
+2 PHR 人工智能 [réngōng zhìnéng] = umelá inteligencia
+
+# humans/transport-travel
+2 PHR 在船上 [zài chuánshang] = na palube
+1 PHR 在国外 [zài guówài] = v zahraničí
+
+# humans/war-military
+3 PHR 弓箭 [gōngjiàn] = luk a šípy
+
+# humans/work-industry
+1 PHR 退休 [tuìxiū] = odísť do dôchodku
+2 PHR 退下来 [tuì xiàlái] = odísť do dôchodku
+
+# life/body-actions
+2 PHR 踮着脚走 [diǎnzhe jiǎo zǒu] = chodiť po špičkách
+3 PHR 低着头 [dīzhetóu] = so sklonenou hlavou
+2 PHR 循序渐进 [xúnxù jiànjìn] = krok za krokom
+1 PHR 一步一步 [yī bù yī bù] = krok za krokom
+2 PHR 耸|肩 [sǒngjiān] = pokrčiť plecami
+
+# life/body
+3 PHR 浑身 [húnshēn] = po celom tele
+2 PHR 私下里 [sīxià lǐ] = medzi štyrmi očami
+2 PHR 浑身上下 [húnshēn shàngxià] = od hlavy po päty
+1 PHR 从头到脚 [cóng tóu dào jiǎo] = od hlavy po päty
+2 PHR 不顾一切 [bùgù yīqiè] = bezhlavo
+2 PHR 慌慌张张 [huānghuāng zhāngzhāng] = bezhlavo
+3 PHR 携手并进 [xiéshǒu bìngjìn] = ruka v ruke
+1 PHR 手拉手 [shǒu lā shǒu] = ruka v ruke
+3 PHR 并肩作战 [bìngjiān zuòzhàn] = plece pri pleci
+1 PHR 肩并肩 [jiān bìng jiān] = plece pri pleci
+1 PHR 走着去 [zǒuzhe qù] = pešo
+
+# life/life-processes
+3 PHR 冬眠 [dōngmián] = prezimovať
+1 PHR 慢慢吃 [mànmàn chī] = dobrú chuť
+2 PHR 请慢用 [qǐng mànyòng] = dobrú chuť
+
+# natural-world/sky-celestial
+2 PHR 黑洞 [hēidòng] = čierna diera
+3 PHR 星云 [xīngyún] = hmlovina

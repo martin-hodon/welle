@@ -9,7 +9,6 @@
 3 AN emaciated [ɪˈmeɪsieɪtɪd] = vychudnutý
 3 AN bon|y [ˈbəʊni] = kostnatý
 3 N hair [heə], hairs = chlp
-3 PHR all over the body [ˌɔːl əʊvə ðə ˈbɒdi] = po celom tele
 
 # face-and-senses
 1 N head [hed], heads = hlava

@@ -1,0 +1,46 @@
+# THE NOUNS: no gender, no plural, no case. A number or 这 / 那 / 哪 needs a MEASURE WORD before the noun (一本书, 这个人);
+# each noun has its own (the dictionary's; the measure-word exercise: zh/morph.js, classifiers.txt). A table a group, as
+# the Rules view shows it (js/deutsch/engine/grammarfile.js).
+
+noun.classifiers:
+# people, many things -- the most common
+个 = 一个人 · 两个苹果
+# books
+本 = 一本书 · 一本词典
+# flat things
+张 = 一张纸 · 一张桌子 · 一张票
+# animals, one of a pair
+只 = 一只猫 · 一只鸟
+# long, winding things
+条 = 一条河 · 一条路 · 一条鱼 · 一条裤子
+# things with a handle
+把 = 一把椅子 · 一把伞 · 一把刀
+# clothes for the upper body, matters
+件 = 一件衣服 · 一件事
+# vehicles
+辆 = 一辆车 · 一辆自行车
+# a cup of
+杯 = 一杯水 · 一杯茶
+# a bottle of
+瓶 = 一瓶啤酒
+# people, polite
+位 = 一位老师
+# shops, firms
+家 = 一家商店 · 一家公司
+# pairs
+双 = 一双鞋 · 一双筷子
+# pieces; money
+块 = 一块面包 · 一块钱
+# mountains, buildings, bridges
+座 = 一座山 · 一座桥
+
+# 两, not 二, before a measure word (两个人); 们 after a pronoun or a person noun for more than one (我们, 朋友们)
+noun.number:
+两 = 两个人 · 两本书 · 第二本书
+们 = 我们 · 他们 · 朋友们 · 同学们
+
+# the POSSESSIVE and every modifier: 的 before the noun (我的书, 妈妈的车); left out for close family and one's own
+# group (我妈妈, 我们学校)
+noun.possessive:
+的 = 我的书 · 妈妈的车 · 中国的首都
+- = 我妈妈 · 我们学校 · 他家

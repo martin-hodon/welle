@@ -285,7 +285,6 @@
 3 N 长矛 [chángmáo], 根 = oštep
 3 N 矛 [máo], 支 = oštep
 3 N 标枪 [biāoqiāng], 支 = oštep
-3 PHR 弓箭 [gōngjiàn] = luk a šípy
 3 N 坦克 [tǎnkè], 辆 = tank
 3 N 瞄准器 [miáozhǔnqì], 个 = mieridlo
 3 N 准星 [zhǔnxīng], 个 = mieridlo

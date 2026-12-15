@@ -315,6 +315,7 @@ N lomítko
 
 # words-texts
 N slovo
+PHR slovo za slovom
 N slovná zásoba
 N príslovie
 N fráza

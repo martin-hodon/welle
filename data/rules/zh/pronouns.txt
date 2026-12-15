@@ -1,0 +1,37 @@
+# THE PRONOUNS: one form for every use (我 = I, me); 的 for the possessive. Every `@pron:` row is the realizer's own
+# (rules/zh/neutral.txt `pron`, tools/deutsch/grammarcheck.mjs).
+
+pron.personal:
+columns = 代词 | 所有格
+我 @pron:1sg = 我 | 我的
+你 @pron:2sg = 你 | 你的
+# 您: polite
+您 @pron:formal = 您 | 您的
+他 @pron:3sg.m = 他 | 他的
+她 @pron:3sg.f = 她 | 她的
+它 @pron:3sg.n = 它 | 它的
+我们 @pron:1pl = 我们 | 我们的
+你们 @pron:2pl = 你们 | 你们的
+他们 @pron:3pl = 他们 | 他们的
+# 咱们: we, the one spoken to too
+咱们 = 咱们 | 咱们的
+# oneself
+自己 = 自己 | 自己的
+
+pron.demonstrative:
+这 = 这个 · 这本书 · 这里 · 这儿 · 这么
+那 = 那个 · 那本书 · 那里 · 那儿 · 那么
+
+# question words stay where the answer would stand (你去哪儿？ -- 我去北京。); with 都 / 也 they mean every- or no-
+# (谁都知道 = everyone knows, 什么都不要 = want nothing)
+pron.wh:
+谁 = 他是谁？
+什么 = 你要什么？
+哪 = 你要哪个？
+哪儿, 哪里 = 你去哪儿？
+什么时候 = 你什么时候来？
+怎么 = 怎么走？
+为什么 = 你为什么不来？
+多少, 几 = 多少钱？ · 你几岁？
+怎么样 = 你怎么样？
+都 = 谁都知道。 · 我什么都不要。

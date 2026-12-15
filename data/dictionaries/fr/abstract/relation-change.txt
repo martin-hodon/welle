@@ -12,12 +12,8 @@
 1 P tout [tu] = všetko
 1 N la situation [sitɥaˈsjɔ̃], situations = situácia
 1 N l'état (m) [eˈta], états = stav
-1 PHR avoir lieu [aˈvwaʁ ˈljø] = uskutočniť sa
 1 N la condition [kɔ̃diˈsjɔ̃], conditions = podmienka
 1 N le cas [ka], cas = prípad
-1 PHR en tout cas [ɑ̃ tu ˈka] = v každom prípade
-1 PHR de toute façon [də tut faˈsɔ̃] = v každom prípade
-1 PHR en aucun cas [ɑ̃n okœ̃ ˈka] = v žiadnom prípade
 1 V s'appeler [sapˈle] = volať sa
 1 V fonction|ner [fɔ̃ksjɔˈne] = fungovať
 1 V marcher [maʁˈʃe] = fungovať
@@ -36,11 +32,8 @@
 2 N les trucs (m) [tʁyk], PL = veci
 2 P n'importe quoi [nɛ̃pɔʁt ˈkwa] = čokoľvek
 2 P quelque chose [kɛlkəˈʃoz] = čosi
-2 PHR surtout [syʁˈtu] = predovšetkým
-2 PHR avant tout [avɑ̃ ˈtu] = predovšetkým
 2 AN condition|nel [kɔ̃disjɔˈnɛl], conditionnelle = podmienený
 2 N la circonstance [siʁkɔ̃sˈtɑ̃s], circonstances = okolnosť
-2 PHR dans certains cas [dɑ̃ sɛʁtɛ̃ ˈka] = za určitých okolností
 2 N le hasard [aˈzaʁ], hasards = náhoda
 2 AN aléatoire [aleaˈtwaʁ] = náhodný
 2 AN fortuit [fɔʁˈtɥi], fortuite = náhodný
@@ -192,7 +185,6 @@
 1 N le change|ment [ʃɑ̃ʒəˈmɑ̃], changements = zmena
 1 V changer [ʃɑ̃ˈʒe] = zmeniť
 1 V rem|placer [ʁɑ̃plaˈse] = nahradiť
-1 PHR annuler [anyˈle] = zrušiť
 1 V changer [ʃɑ̃ˈʒe] = vymeniť
 2 AN inchangé [ɛ̃ʃɑ̃ˈʒe], inchangée = nezmenený
 2 V modifier [mɔdiˈfje] = pozmeniť
@@ -392,7 +384,6 @@
 1 AN autre [otʁ] = iný
 1 AV autre|ment [otʁəˈmɑ̃] = inak (iným spôsobom)
 1 N le contraire [kɔ̃ˈtʁɛʁ], contraires = opak
-1 PHR par rapport à [paʁ ʁaˈpɔʁ a] = v porovnaní s
 1 V correspondre [kɔʁɛsˈpɔ̃dʁ] (à) = zodpovedať
 1 N le contraire [kɔ̃ˈtʁɛʁ], contraires = protiklad
 1 AV de même [də ˈmɛm] = podobne
@@ -408,16 +399,12 @@
 2 N la ressemblance [ʁəsɑ̃ˈblɑ̃s], ressemblances = podobnosť
 2 N le contraste [kɔ̃ˈtʁast], contrastes = kontrast
 2 AV différem|ment [difeʁaˈmɑ̃] = inak (iným spôsobom)
-2 PHR entre autres [ɑ̃tʁ ˈotʁ] = okrem iného
-2 PHR notamment [nɔtaˈmɑ̃] = okrem iného
 2 N l'opposé (m) [ɔpoˈze], opposés = opak
 2 AN contraire [kɔ̃ˈtʁɛʁ] = opačný
 2 AN opposé [ɔpoˈze], opposée = opačný
 2 N la comparaison [kɔ̃paʁɛˈzɔ̃], comparaisons = porovnanie
-2 PHR comparé à [kɔ̃paˈʁe a] = v porovnaní s
 2 AN correspondant [kɔʁɛspɔ̃ˈdɑ̃], correspondante = zodpovedajúci
 2 N l'opposition (f) [ɔpozisˈjɔ̃], oppositions = protiklad
-2 PHR contraire|ment à [kɔ̃tʁɛʁˈmɑ̃ a] = na rozdiel od
 2 AN opposé [ɔpoˈze], opposée = protichodný
 2 N l'accord (m) [aˈkɔʁ], accords = zhoda
 2 N le point commun [pwɛ̃ kɔˈmœ̃], points communs = spoločná črta
@@ -443,13 +430,8 @@
 1 N le type [tip], types = typ
 1 N la façon [faˈsɔ̃], façons = spôsob
 1 N la manière [maˈnjɛʁ], manières = spôsob
-1 PHR la manière [la maˈnjɛʁ] = spôsob
-1 PHR la façon [la faˈsɔ̃] = spôsob
-1 PHR ainsi [ɛ̃ˈsi] = takto
-1 PHR de cette façon [də sɛt faˈsɔ̃] = takto
 1 N le moyen [mwaˈjɛ̃], moyens = prostriedok
 1 N l'exemple (m) [ɛɡˈzɑ̃pl], exemples = príklad
-1 PHR par exemple [paʁ ɛɡˈzɑ̃pl] = napríklad
 1 AV par exemple [paʁ ɛɡˈzɑ̃pl] = napríklad
 1 N l'ordre (m) [ɔʁdʁ], ordres = poradie
 1 N le groupe [ɡʁup], groupes = skupina
@@ -515,7 +497,6 @@
 1 V dépendre [deˈpɑ̃dʁ] (de) = závisieť
 1 N la relation [ʁəlaˈsjɔ̃], relations = vzťah
 1 N le rapport [ʁaˈpɔʁ], rapports = vzťah
-1 PHR en ce qui concerne [ɑ̃ sə ki kɔ̃ˈsɛʁn] = vzhľadom na
 1 N le rapport [ʁaˈpɔʁ], rapports = súvislosť
 1 N le lien [ljɛ̃], liens = súvislosť
 2 V diviser [diviˈze] = deliť
@@ -529,7 +510,6 @@
 2 AN dépendant [depɑ̃ˈdɑ̃], dépendante = závislý (od niečoho)
 2 N la dépendance [depɑ̃ˈdɑ̃s], dépendances = závislosť (vzťah)
 2 V s'abonner [sabɔˈne] (à) = odoberať
-2 PHR compte tenu de [kɔ̃t təˈny də] = vzhľadom na
 2 N la connexion [kɔnɛkˈsjɔ̃], connexions = pripojenie
 2 N le plafond [plaˈfɔ̃], plafonds = horná hranica
 2 V se joindre [sə ʒwɛ̃dʁ], irr, joint (à) = pripojiť sa
@@ -684,7 +664,6 @@
 2 N le potentiel [pɔtɑ̃ˈsjɛl], potentiels = potenciál
 2 N la résistance [ʁezisˈtɑ̃s], résistances = odpor
 2 N la crise [kʁiz], crises = kríza
-2 PHR à disposition [a dispɔziˈsjɔ̃] = k dispozícii
 2 N la distance [disˈtɑ̃s], distances = odstup
 2 N les environs (m) [ɑ̃viˈʁɔ̃], PL = okolie
 2 N l'avance (f) [aˈvɑ̃s], avances = náskok
@@ -721,7 +700,6 @@
 
 # transfer-basic-verbs
 1 V donner [dɔˈne] = dať
-1 PHR il y a [il ja] = je
 1 N le résultat [ʁezylˈta], résultats = výsledok
 1 V prendre [pʁɑ̃dʁ], irr, pris = vziať
 1 V prendre [pʁɑ̃dʁ], irr, pris = užívať
@@ -923,7 +901,6 @@
 1 V prendre en compte [pʁɑ̃dʁ ɑ̃ kɔ̃t] = zohľadniť
 1 V être responsable de [ɛtʁ ʁɛspɔ̃ˈsabl də] = niesť zodpovednosť za
 1 N la règle [ʁɛɡl], règles = pravidlo
-1 PHR d'habitude [dabiˈtyd] = spravidla
 1 V présenter [pʁezɑ̃ˈte] = predložiť
 1 N le modèle [mɔˈdɛl], modèles = predloha
 1 V prévoir [pʁeˈvwaʁ], irr, prévu = naplánovať
@@ -940,7 +917,6 @@
 2 V considérer [kɔ̃sideˈʁe] = zohľadniť
 2 V assumer [asyˈme] = niesť zodpovednosť za
 2 V régler [ʁeˈɡle] = regulovať
-2 PHR en règle générale [ɑ̃ ʁɛɡl ʒeneˈʁal] = spravidla
 2 V soumettre [suˈmɛtʁ], irr, soumis = predložiť
 2 V accepter [aksɛpˈte] = akceptovať
 2 V intégrer [ɛ̃teˈɡʁe] = začleniť

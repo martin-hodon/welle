@@ -1,0 +1,52 @@
+# ENGLISH CONJUNCTIONS (the Rules view's list: js/deutsch/engine/lists.js) -- by what they join, each with an example:
+# `word = what it joins, the comma: example`. Every conjunction of the dictionary is here (tools/deutsch/grammarcheck.mjs).
+# After the =, a use of the word a part, `|`-separated: what it joins -- `clauses` whole clauses, `members` sentence
+# members, words and phrases --, then the comma at the joint -- `comma`, `no comma`, `comma optional`, `comma if first`
+# (only when the subordinate clause comes first) --, then `:` and an example; a word that does both: two parts.
+
+joining:
+and = clauses, comma optional: I'm cooking, and you're setting the table. | members, no comma: bread and milk
+or = clauses, comma optional: Are you coming, or are you staying? | members, no comma: Tea or coffee?
+or rather = clauses, comma: I'll call you, or rather I'll write. | members, comma: Tomorrow, or rather the day after.
+but = clauses, comma: It's expensive, but it's good. | members, no comma: small but strong
+but rather = clauses, comma: He didn't walk, but rather he ran. | members, comma: Not red, but rather blue.
+for = clauses, comma: He stayed, for it was raining.
+plus = members, no comma: Two plus two is four.
+as well as = members, no comma: He speaks English as well as French.
+that is = clauses, comma: We leave early, that is, we leave at six. | members, comma: My mother's brother, that is, my uncle.
+whereas = clauses, comma: I work, whereas he sleeps.
+admittedly = clauses, comma: Admittedly, it's expensive, but it's good.
+
+subordinate:
+that = clauses, no comma: He says that he will come.
+because = clauses, comma if first: I'm staying home because it's raining.
+as = clauses, comma if first: As it's raining, I'm staying home. | members, no comma: He works as a teacher.
+since = clauses, comma if first: Since you're here, help me.
+especially since = clauses, comma: It's useful, especially since it's free.
+all the more so as = clauses, comma: I'm glad, all the more so as I didn't expect it.
+if = clauses, comma if first: If it rains, I'll stay home.
+whether = clauses, no comma: I don't know whether he'll come.
+unless = clauses, comma if first: I'll come unless it rains.
+when = clauses, comma if first: When I get home, I eat.
+whenever = clauses, comma if first: Whenever he comes, he brings flowers.
+while = clauses, comma if first: While I cook, I listen to music.
+as soon as = clauses, comma if first: I'll call you as soon as I arrive.
+as long as = clauses, comma if first: You can stay as long as you like.
+as far as = clauses, comma if first: As far as I know, it's true.
+before = clauses, comma if first: Think before you speak.
+after = clauses, comma if first: We ate after he left.
+until = clauses, comma if first: Wait until I come back.
+although = clauses, comma: Although it's raining, I'm going out.
+though = clauses, comma: It's good, though expensive.
+so that = clauses, comma if first: I'm telling you so that you know.
+in order that = clauses, comma if first: He spoke slowly in order that we understood.
+than = clauses, no comma: He is older than I am. | members, no comma: He is older than me.
+by = clauses, comma if first: By working hard, he succeeded.
+
+paired:
+both = members, no comma: Both he and she speak English.
+either = clauses, no comma: Either you come with me or you stay here. | members, no comma: Either today or tomorrow.
+neither = clauses, no comma: Neither did he call nor did he write. | members, no comma: Neither he nor she came.
+on the one hand = clauses, comma: On the one hand it's expensive, on the other it's good.
+partly = clauses, comma: Partly he was afraid, partly he was lazy. | members, comma: Partly out of fear, partly out of laziness.
+sometimes = clauses, comma: Sometimes he laughs, sometimes he cries. | members, comma: He is sometimes happy, sometimes sad.

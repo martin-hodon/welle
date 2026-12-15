@@ -1,6 +1,5 @@
 # place-and-area
 1 N место [ˈmʲestə], с, места = miesto (v priestore)
-1 PHR на месте [nɐ ˈmʲestʲɪ] = na mieste
 1 V ставить [ˈstavʲɪtʲ], поставить (В) = postaviť
 1 V узнавать [uznɐˈvatʲ], узнать (В) = zistiť
 1 V показывать [pɐˈkazɨvətʲ], показать (В) = znázorniť
@@ -17,8 +16,6 @@
 2 N положение [pəlɐˈʐenʲɪjə], с, положения = pozícia
 2 N позиция [pɐˈzʲitsɨjə], ж, позиции = pozícia
 2 V хранить [xrɐˈnʲitʲ], сохранить (В) = skladovať
-2 PHR быть в состоянии [bɨtʲ f səstɐˈjanʲɪɪ] (+ inf) = byť schopný
-2 PHR быть способным [bɨtʲ spɐˈsobnɨm] (+ inf) = byť schopný
 2 V пере|мещать [pʲɪrʲɪmʲɪˈɕːatʲ], переместить (В) = presunúť
 2 V пере|носить [pʲɪrʲɪnɐˈsʲitʲ], перенести (В) = presunúť
 2 N место [ˈmʲestə], с, места = miesto (bod)
@@ -113,7 +110,6 @@
 2 N фон [fon], м, фоны = pozadie
 2 N задний план [ˈzadnʲɪj plan], м, задние планы = pozadie
 2 AV по соседству [pə sɐˈsʲetstvu] = odvedľa
-2 PHR прямо рядом с [ˈprʲamə ˈrʲadəm s] (Т) = hneď vedľa
 2 N противоположная сторона [prətʲɪvəpɐˈloʐnəjə stərɐˈna], ж, противоположные стороны = protistrana
 2 V стоять [stɐˈjatʲ], - (напротив + Р) = stáť oproti
 2 AV по кругу [pə ˈkruɡu] = dokola
@@ -172,10 +168,8 @@
 
 # direction-distance
 1 N направление [nəprɐˈvlʲenʲɪjə], с, направления = smer
-1 PHR в сторону [f ˈstorənu] (Р) = smerom k
 1 AN далёкий [dɐˈlʲokʲɪj] = vzdialený
 1 AN близкий [ˈblʲiskʲɪj] = blízky
-1 PHR недалеко [nʲɪdəlʲɪˈko] = v blízkosti
 1 V приближаться [prʲɪblʲɪˈʐatsə], приблизиться (к + Д) = približovať sa
 1 AN далёкий [dɐˈlʲokʲɪj] = ďaleký
 1 AN главный [ˈɡlavnɨj] = prevažný
@@ -199,19 +193,15 @@
 1 PRE через [ˈtɕerʲɪs] (В) = cez
 1 AV полностью [ˈpolnəsʲtʲju] = úplne
 1 AV совершенно [səvʲɪrˈʂenːə] = úplne
-1 PHR мимо [ˈmʲimə] (Р) = okolo
 1 AN отдельный [ɐdˈdʲelʲnɨj] = oddelený
 1 AV в другом месте [v druˈɡom ˈmʲestʲɪ] = inde
-1 PHR на улице [nɐ ˈulʲɪtsɨ] = vonku
 1 N расстояние [rəsstɐˈjanʲɪjə], с, расстояния = vzdialenosť
 1 N след [slʲet], м, следы = stopa
 1 AV далеко [dɐlʲɪˈko] = ďaleko
 1 AV близко [ˈblʲiskə] = blízko
 2 V направлять [nəprɐˈvlʲatʲ], направить (на + В) = nasmerovať
-2 PHR по направлению к [pə nəprɐˈvlʲenʲɪju k] (Д) = smerom k
 2 V выравнивать [vɨˈravnʲɪvətʲ], выровнять (В) = zarovnať
 2 N близость [ˈblʲizəsʲtʲ], ж, близости = blízkosť
-2 PHR поблизости [pɐˈblʲizəsʲtʲɪ] = v blízkosti
 2 AN ближайший [blʲɪˈʐajʂɨj] = najbližší
 2 N приближение [prʲɪblʲɪˈʐenʲɪjə], с, приближения = priblíženie
 2 AN дальний [ˈdalʲnʲɪj] = ďaleký
@@ -224,14 +214,9 @@
 2 AV вполне [fpɐlˈnʲe] = úplne
 2 PRE по ту сторону [pɐ tu ˈstorənu] (Р) = na druhej strane
 2 PRE за пределами [zɐ prʲɪˈdʲeləmʲɪ] (Р) = na druhej strane
-2 PHR заранее [zɐˈranʲɪjɪ] = vopred
-2 PHR вперёд [fpʲɪˈrʲot] = vopred
 2 AN раздельный [rɐzˈdʲelʲnɨj] = oddelený
-2 PHR на открытом воздухе [nɐ ɐtˈkrɨtəm ˈvozduxʲɪ] = vonku
 2 AN вертикальный [vʲɪrtʲɪˈkalʲnɨj] = kolmý
 2 AN параллельный [pərɐˈlʲelʲnɨj] = rovnobežný
-2 PHR по часовой стрелке [pə tɕɪsɐˈvoj ˈstrʲelkʲɪ] = v smere hodinových ručičiek
-2 PHR против часовой стрелки [ˈprotʲɪf tɕɪsɐˈvoj ˈstrʲelkʲɪ] = proti smeru hodinových ručičiek
 2 N дистанция [dʲɪˈstantsɨjə], ж, дистанции = vzdialenosť
 2 N бег [bʲek], м, - = beh
 2 AV далеко [dɐlʲɪˈko] = vzdialene
@@ -407,8 +392,6 @@
 2 AN подвижный [pɐdˈvʲiʐnɨj] = pohyblivý
 2 AN мобильный [mɐˈbʲilʲnɨj] = pohyblivý
 2 V обходиться [ɐbxɐˈdʲitsə], обойтись (без + Р) = zaobísť sa
-2 PHR уронить [urɐˈnʲitʲ] = pustiť
-2 PHR выпустить из рук [ˈvɨpustʲɪtʲ ɪz ruk] = pustiť
 2 V выделяться [vɨdʲɪˈlʲatsə], выделиться = upútať
 2 V привлекать [prʲɪvlʲɪˈkatʲ], привлечь (В) = upútať
 2 V отменяться [ɐtmʲɪˈnʲatsə], отмениться = zrušiť sa
@@ -465,7 +448,6 @@
 2 V от|талкиваться [ɐtˈtalkʲɪvətsə], оттолкнуться (от + Р) = odraziť sa
 2 V на|клонять [nəklɐˈnʲatʲ], наклонить (В) = nakloniť
 2 V на|езжать [nəjɪˈʐːatʲ], наехать (на + В) = naraziť
-2 PHR пустить [pʊˈsʲtʲitʲ] = pustiť
 3 V принуждать [prʲɪnuʐˈdatʲ], принудить (к + Д) = prinútiť
 3 V ускользать [uskɐlʲˈzatʲ], ускользнуть (от + Р) = uniknúť
 3 V выбывать [vɨbɨˈvatʲ], выбыть = vypadnúť
@@ -497,6 +479,3 @@
 3 AN проходимый [prəxɐˈdʲimɨj] = priechodný
 3 V пере|селяться [pʲɪrʲɪsʲɪˈlʲatsə], переселиться = presťahovať sa
 3 V блуждать [bluʐˈdatʲ], - = blúdiť
-
-# more
-2 PHR где угодно [ɡdʲe uˈɡodnə] = kdekoľvek

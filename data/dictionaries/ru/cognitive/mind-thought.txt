@@ -46,7 +46,6 @@
 # argument-and-logic
 1 V понимать [pənʲɪˈmatʲ], понять = pochopiť
 2 N понятие [pɐˈnʲatʲɪjɪ], с, понятия = pojem
-2 PHR собираться [səbʲɪˈratsə] (+ inf) = byť na pochode
 2 N логика [ˈloɡʲɪkə], ж, - = logika
 2 AN логичный [lɐˈɡʲitɕnɨj] = logický
 2 N разум [ˈrazum], м, - = rozumnosť
@@ -70,8 +69,6 @@
 3 AN не|разумный [nʲɪrɐˈzumnɨj] = nerozumný
 3 N пред|посылка [prʲɪtpɐˈsɨlkə], ж, предпосылки = premisa
 3 N заинтересованное лицо [zəɪntʲɪrʲɪˈsovənnəjə lʲɪˈtso], с, заинтересованные лица = záujemca
-3 PHR ставить под сомнение [ˈstavʲɪtʲ pɐt sɐmˈnʲenʲɪjɪ] = spochybniť
-3 PHR рассматриваться как вариант [rɐsˈmatrʲɪvətsə kak vərʲɪˈant] = prichádzať do úvahy
 3 N тезис [ˈtʲezʲɪs], м, тезисы = téza
 3 V ассоциировать [ɐsətsɨˈirəvətʲ], - (с + Т) = asociovať
 3 AV логически [lɐˈɡʲitɕɪskʲɪ] = logicky
@@ -139,7 +136,6 @@
 1 N взгляд [vzɡlʲat], м, взгляды = názor
 1 V думать [ˈdumətʲ], подумать (что) = myslieť si
 1 V считать [ɕːɪˈtatʲ], посчитать (что) = myslieť si
-1 PHR по-моему [pɐˈmoɪmu] = podľa môjho názoru
 1 N внимание [vnʲɪˈmanʲɪjə], с, - = pozornosť
 1 AN внимательный [vnʲɪˈmatʲɪlʲnɨj] = pozorný
 1 V представлять [prʲɪtstɐˈvlʲatʲ], представить = predstaviť si
@@ -157,7 +153,6 @@
 2 V обдумывать [ɐbˈdumɨvətʲ], обдумать = premyslieť
 2 N мышление [mɨˈʂlʲenʲɪjə], с, - = myslenie
 2 AN идеальный [ɪdʲɪˈalʲnɨj] = ideálny
-2 PHR по моему мнению [pə məjɪˈmu ˈmnʲenʲɪju] = podľa môjho názoru
 2 V рас|сматривать [rɐˈsːmatrʲɪvətʲ], рассмотреть = zvažovať
 2 V обдумывать [ɐbˈdumɨvətʲ], обдумать = zvažovať
 2 N соображение [səbrɐˈʐenʲɪjə], с, соображения = zváženie
@@ -332,7 +327,6 @@
 3 N рассудок [rɐˈsudək], м, - = úsudok
 3 V валидировать [vəlʲɪˈdʲirəvətʲ], - = validovať
 3 V опровергать [ɐprəvʲɪrˈɡatʲ], опровергнуть = vyvrátiť
-3 PHR быть одержимым [bɨtʲ ɐdʲɪrˈʐɨmɨm] (Т) = byť posadnutý
 3 AN одержимый [ɐdʲɪrˈʐɨmɨj] (Т) = posadnutý
 3 AN помешанный [pɐˈmʲeʂənnɨj] (на + П) = posadnutý
 3 N одержимость [ɐdʲɪrˈʐɨməstʲ], ж, - (Т) = posadnutosť
@@ -351,7 +345,6 @@
 1 V открывать [ɐtkrɨˈvatʲ], открыть = odomknúť
 1 V угадывать [uˈɡadɨvətʲ], угадать = hádať
 1 V советовать [sɐˈvʲetəvətʲ], посоветовать (Д) = poradiť
-1 PHR не знаю [nʲɪ ˈznaju] = neviem
 2 V полагать [pəlɐˈɡatʲ], - (что) = domnievať sa
 2 V пред|полагать [prʲɪtpəlɐˈɡatʲ], предположить (что) = domnievať sa
 2 N вывод [ˈvɨvət], м, выводы = záver
@@ -373,7 +366,6 @@
 2 AN пред|полагаемый [prʲɪtpəlɐˈɡajɪmɨj] = predpokladaný
 2 AN ожидаемый [ɐʐɨˈdajɪmɨj] = predpokladaný
 2 N пред|чувствие [prʲɪtˈtɕustvʲɪjɪ], с, предчувствия = tušenie
-2 PHR понятия не имею [pɐˈnʲatʲɪjə nʲɪ ɪˈmʲeju] = neviem
 2 V подозревать [pədəzrʲɪˈvatʲ], заподозрить = tušiť
 2 V отвлекать [ɐtvlʲɪˈkatʲ], отвлечь = rozptýliť
 2 N развлечение [rəzvlʲɪˈtɕenʲɪjɪ], с, развлечения = rozptýlenie

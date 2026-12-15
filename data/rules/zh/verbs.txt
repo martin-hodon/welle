@@ -1,0 +1,55 @@
+# THE VERBS: a verb never changes -- 我去, 他去, 昨天去, 明天去. When and how an action happens: time words (昨天, 明天),
+# the aspect particles after the verb (zh/morph.js PARTICLES: 了 过 着) and helping words before it. A table a group, as
+# the Rules view shows it (js/deutsch/engine/grammarfile.js).
+
+# the ASPECT: 了 done (a change, a result), 过 ever done (an experience), 着 a lasting state; 在 going on now
+verb.aspect:
+columns = 句子 | 否定
+了 = 我吃了饭。 | 我没吃饭。
+过 = 我去过中国。 | 我没去过中国。
+着 = 门开着。 | 门没开着。
+在 = 他在看书。 | 他没在看书。
+# 了 at the end of a sentence: a new situation (下雨了 = it has started raining)
+句末 了 = 下雨了。 · 我饿了。 | -
+
+# the FUTURE: a time word, or 会 (will, likely), 要 (going to, about to), 打算 (plan to)
+tense.future:
+会 = 明天会下雨。
+要 = 我要去北京。 · 快要下雨了。
+打算 = 我打算明年学中文。
+
+# the MODAL verbs: before the verb
+verb.modal:
+# learned
+会 = 我会游泳。
+# able, allowed
+能 = 我能来。
+# may
+可以 = 我可以进来吗？
+# want
+要 = 我要喝水。
+# would like
+想 = 我想去中国。
+# should
+应该 = 你应该休息。
+# must
+得 = 我得走了。
+
+# a verb and its RESULT or DIRECTION: 看完 (read to the end), 听懂 (hear and understand), 走进来 (walk in)
+verb.complement:
+result = 看完 · 听懂 · 找到 · 洗干净 · 学会
+direction = 进来 · 出去 · 走上去 · 拿过来
+potential = 听得懂 · 听不懂 · 看得见 · 看不见
+degree = 他跑得很快。 · 她说得很好。
+
+# 把 brings the object before the verb (what is done to it); 被 the PASSIVE (the doer after it)
+verb.ba-bei:
+把 = 我把书放在桌子上。 · 请把门关上。
+被 = 书被他拿走了。 · 我的自行车被偷了。
+
+# 是 links nouns (我是学生), never an adjective (我很高兴, not 我是高兴); 有 = have, there is; 是……的 stresses when,
+# where, how a past action happened
+verb.shi-you:
+是 = 我是学生。 · 这是我的书。
+有 = 我有一个哥哥。 · 桌子上有一本书。
+是……的 = 我是昨天来的。 · 他是坐飞机来的。

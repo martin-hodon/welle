@@ -24,7 +24,6 @@
 - 3 N die Rad|kappe [ˈʁaːtkapə], Radkappen = puklica
 - 3 N das Riesen|rad [ˈʁiːzənʁaːt], Riesenräder = ruské koleso
 1 N das Schiff [ʃɪf], Schiffe = loď
-- 2 PHR an Bord [an ˈbɔʁt] = na palube
 - 3 N das Raum|schiff [ˈʁaʊmʃɪf], Raumschiffe = vesmírna loď
 - 3 N das Luft|schiff [ˈlʊftʃɪf], Luftschiffe = vzducholoď
 - 3 N der Schiff|bruch [ˈʃɪfbʁʊx], Schiffbrüche = stroskotanie
@@ -356,7 +355,6 @@
 2 N das Visum [ˈviːzʊm], Visa = vízum
 2 N die Kabine [kaˈbiːnə], Kabinen = kabína
 2 N das Aus|land [ˈaʊslant], - = zahraničie, cudzina
-- 2 PHR im Aus|land [ɪm ˈaʊslant] = v zahraničí, v cudzine
 2 N der Pass [pas], Pässe = pas, priesmyk
 2 N der Aus|weis [ˈaʊsvaɪs], Ausweise = preukaz, občiansky preukaz
 - 2 N der Personal|ausweis [pɛʁzoˈnaːlaʊsvaɪs], Personalausweise = občiansky preukaz

@@ -1,0 +1,46 @@
+# THE ARTICLES: by gender, number and the next word's first sound (js/deutsch/it/morph.js article, contract; every `@`
+# row is what it makes: tools/deutsch/grammarcheck.mjs). lo, gli, uno before s + consonant, z, gn, ps, x, y; l' before a
+# vowel.
+
+art.def:
+columns = singolare | plurale
+m. + consonant @art:def.m.libro = il ~ il libro | i ~ i libri
+m. + s + consonant, z @art:def.m.studente = lo ~ lo studente | gli ~ gli studenti
+m. + vowel @art:def.m.amico = l' ~ l'amico | gli ~ gli amici
+f. + consonant @art:def.f.casa = la ~ la casa | le ~ le case
+f. + vowel @art:def.f.amica = l' ~ l'amica | le ~ le amiche
+
+# the indefinite (plural: the partitive dei, degli, delle -- some)
+art.indef:
+columns = singolare | plurale
+m. + consonant @art:indef.m.libro = un ~ un libro | -
+m. + s + consonant, z @art:indef.m.studente = uno ~ uno studente | -
+m. + vowel @art:indef.m.amico = un ~ un amico | -
+f. + consonant @art:indef.f.casa = una ~ una casa | -
+f. + vowel @art:indef.f.amica = un' ~ un'amica | -
+
+# di, a, da, in, su with the definite article make one word
+prep.contractions:
+columns = il | lo | l' | la | i | gli | le
+di @contract:di = del | dello | dell' | della | dei | degli | delle
+a @contract:a = al | allo | all' | alla | ai | agli | alle
+da @contract:da = dal | dallo | dall' | dalla | dai | dagli | dalle
+in @contract:in = nel | nello | nell' | nella | nei | negli | nelle
+su @contract:su = sul | sullo | sull' | sulla | sui | sugli | sulle
+
+art.determiners:
+columns = m. sg. | f. sg. | m. pl. | f. pl.
+# before a vowel quest', and before s + consonant quello follows the article (quello studente, quegli amici)
+questo @det:this = questo | questa | questi | queste
+tutto il @det:all = tutto il | tutta la | tutti i | tutte le
+molto @det:many = molto | molta | molti | molte
+poco @det:little = poco | poca | pochi | poche
+diversi @det:several = diversi | diverse | diversi | diverse
+quale @det:which = quale | quale | quali | quali
+ogni @det:every = ogni | ogni | tutti i | tutte le
+
+# the possessive with the article (la mia casa), but not with one relative in the singular (mia madre, mio fratello)
+art.use:
+il mio = la mia casa · il mio libro · i miei amici
+mia madre = mia madre · mio padre · mia sorella · le mie sorelle
+- = è medico · in Italia · a casa

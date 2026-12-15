@@ -1,0 +1,24 @@
+# THE NOUNS: no gender, no cases (but the possessive 's); the plural (the dictionary gives each noun's own: children).
+# A table a group, as the Rules view shows it (js/deutsch/engine/grammarfile.js).
+
+noun.plural:
+columns = singular | plural
+-s = book · car · day | books · cars · days
+-es = bus · box · watch · dish · potato | buses · boxes · watches · dishes · potatoes
+-ies = city · baby | cities · babies
+-ves = knife · leaf · wife | knives · leaves · wives
+own = man · woman · child · person · foot · tooth · mouse | men · women · children · people · feet · teeth · mice
+unchanged = sheep · fish · deer | sheep · fish · deer
+
+# COUNTABLE nouns (a book, two books, many books) and UNCOUNTABLE ones (water, information, advice: no a, no plural,
+# much, a little, some)
+noun.count:
+columns = countable | uncountable
+- = a book · two books · many books · a few books | water · some water · much water · a little water
+measure = - | a glass of water · a piece of advice · two kilos of rice
+
+# the POSSESSIVE: 's for a person or an animal (Tom's car, the children's toys), ' after a plural -s (my parents' house);
+# of for a thing (the end of the film)
+noun.possessive:
+'s = Tom's car · the children's toys · my parents' house
+of = the end of the film · the roof of the house

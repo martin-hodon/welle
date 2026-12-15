@@ -61,7 +61,6 @@
 1 N le blessé [blɛˈse], blessés = zranený
 2 N la plaie [plɛ], plaies = rana
 2 AN vulnérable [vylneˈʁabl] = zraniteľný
-2 PHR un bleu [œ̃ ˈblø] = modrina
 2 N la cicatrice [sikaˈtʁis], cicatrices = jazva
 2 V enfler [ɑ̃ˈfle] = napúchať
 2 V gonfler [ɡɔ̃ˈfle] = napúchať
@@ -136,7 +135,6 @@
 2 V vomir [vɔˈmiʁ] = zvracať
 2 N le malaise [maˈlɛz], malaises = mdloba
 2 AN évanoui [evaˈnwi], évanouie = v mdlobách
-2 PHR s'évanouir [sevanˈwiʁ] = omdlieť
 2 AN inconscient [ɛ̃kɔ̃ˈsjɑ̃], inconsciente = v bezvedomí
 2 V souffrir [suˈfʁiʁ], irr, souffert (de) = trpieť
 2 V subir [syˈbiʁ] = utrpieť
@@ -199,8 +197,6 @@
 2 V affecter [afɛkˈte] = narušiť
 2 V perturber [pɛʁtyʁˈbe] = narušiť
 2 AN voyant [vwaˈjɑ̃], voyante = vidiaci
-2 PHR reprendre connaissance [ʁəpʁɑ̃dʁ kɔnɛˈsɑ̃s] = prebrať sa
-2 PHR revenir à soi [ʁəvəniʁ a ˈswa] = prebrať sa
 3 V entraver [ɑ̃tʁaˈve] = prekážať
 3 AN ambulatoire [ɑ̃bylaˈtwaʁ] = ambulantný
 3 AN hospitalier [ɔspitaˈlje], hospitalière = stacionárny

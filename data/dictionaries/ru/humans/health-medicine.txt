@@ -64,7 +64,6 @@
 2 N травма [ˈtravmə], ж, травмы = zranenie
 2 AN раненый [ˈranʲɪnɨj] = zranený
 2 N раненый [ˈranʲɪnɨj], м, раненые = zranený
-2 PHR синяк [sʲɪˈnʲak] = modrina
 2 N ушиб [uˈʂɨp], м, ушибы = pomliaždenina
 2 N шрам [ʂram], м, шрамы = jazva
 2 V опухать [ɐpuˈxatʲ], опухнуть = napúchať
@@ -115,7 +114,6 @@
 1 N мед|сестра [mʲɪtsɨˈstra], ж, медсёстры = zdravotná sestra
 1 N боль [bolʲ], ж, боли = bolesť
 1 V чихать [tɕɪˈxatʲ], чихнуть = kýchať
-1 PHR потерять сознание [pətʲɪˈrʲatʲ səˈznanʲɪjə] = omdlieť
 1 V страдать [strɐˈdatʲ], пострадать (от + Р) = trpieť
 1 N трудности [ˈtrudnəsʲtʲɪ], мн, трудности = ťažkosti
 2 AN не|здоровый [nʲɪzdɐˈrovɨj] = nezdravý
@@ -140,7 +138,6 @@
 2 N тошнота [təʂnɐˈta], ж, - = nevoľnosť
 2 V рвать [rvatʲ], вырвать = zvracať
 2 N обморок [ˈobmərək], м, обмороки = mdloba
-2 PHR упасть в обморок [uˈpastʲ v ˈobmərək] = omdlieť
 2 AN без сознания [bʲɪs səˈznanʲɪjə] = v bezvedomí
 2 V терпеть [tʲɪrˈpʲetʲ], потерпеть (В) = utrpieť
 2 N бес|сонница [bʲɪsˈsonʲɪtsə], ж, бессонницы = nespavosť
@@ -180,7 +177,6 @@
 # medical-care
 1 AN слепой [slʲɪˈpoj] = slepý
 1 V мешать [mʲɪˈʂatʲ], помешать (Д) = prekážať
-1 PHR прийти в себя [prʲɪjˈtʲi f sʲɪˈbʲa] = prebrať sa
 2 AN с инвалидностью [s ɪnvɐˈlʲidnəstʲju] = zdravotne postihnutý
 2 N инвалидность [ɪnvɐˈlʲidnəsʲtʲ], ж, - = postihnutie
 2 N изоляция [ɪzɐˈlʲatsɨjə], ж, изоляции = izolácia (oddelenie)
@@ -200,7 +196,6 @@
 2 V на|рушать [nəruˈʂatʲ], нарушить (В) = narušiť
 2 V в|водить [vvɐˈdʲitʲ], ввести (В) = aplikovať
 2 V при|менять [prʲɪmʲɪˈnʲatʲ], применить (В) = aplikovať
-2 PHR прийти в сознание [prʲɪjˈtʲi f səˈznanʲɪjə] = prebrať sa
 3 N взятие крови [ˈvzʲatʲɪjə ˈkrovʲɪ], с, взятия крови = odber krvi
 3 N диарея [dʲɪɐˈrʲejə], ж, диареи = hnačka
 3 AN амбулаторный [ɐmbulɐˈtornɨj] = ambulantný

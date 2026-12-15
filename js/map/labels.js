@@ -76,6 +76,7 @@ export function areaLabels(boxes, land = true) {
   for (const f of A) {
     const p = f.properties;
     if ((p.rank ?? 9) > maxRank || !p.label || !visible(p.label) || split.has(p.name) || (S.sel && S.sel.feats.includes(f))) continue;
+    if (S.focus && p.unfocused) continue;   // (FOCUS: only the names of the rows of the lists' main files -- data.js outOfFocus)
     const water = p.mask === "water", big = p.kind === "ocean" || p.kind === "continent";
     if (!water && !land) continue;
     const size = big ? 14 : p.rank <= 1 ? 12 : 11;

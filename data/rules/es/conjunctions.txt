@@ -1,0 +1,59 @@
+# SPANISH CONJUNCTIONS (the Rules view's list: js/deutsch/engine/lists.js) -- by what they join, each with an
+# example: `word = what it joins, the comma: example`. Every conjunction of the dictionary is here (tools/deutsch/grammarcheck.mjs). The word order does
+# not change after them; a few take the subjunctive (para que vengas: subj in the group's name).
+# After the =, a use of the word a part, `|`-separated: what it joins -- `clauses` whole clauses, `members` sentence
+# members, words and phrases --, then the comma at the joint -- `comma`, `no comma`, `comma optional`, `comma if first`
+# (only when the subordinate clause comes first) --, then `:` and an example; a word that does both: two parts.
+
+joining:
+y = clauses, no comma: Como pan y bebo agua. | members, no comma: pan y agua
+e = clauses, no comma: Él lee e Inés escribe. | members, no comma: Padres e hijos.
+o = clauses, no comma: ¿Vienes o te quedas? | members, no comma: ¿Quieres té o café?
+o bien = clauses, comma: O bien vienes, o bien te quedas. | members, no comma: Puedes llamar o bien escribir.
+pero = clauses, comma: Es caro, pero es bueno. | members, comma: Es caro, pero bueno.
+sino = clauses, comma optional: No lo compró, sino que lo robó. | members, comma optional: No es rojo, sino azul.
+ni = clauses, no comma: No come ni bebe. | members, no comma: No tengo ni tiempo ni dinero.
+pues = clauses, comma: No vino, pues estaba enfermo.
+así como = members, no comma: Habla inglés así como francés.
+más = members, no comma: Dos más dos son cuatro.
+o sea = clauses, comma: No vino, o sea, que está enfermo. | members, comma: Es el hermano de mi madre, o sea, mi tío.
+así que = clauses, comma: Llovía, así que me quedé en casa.
+
+subordinate:
+que = clauses, no comma: Dice que viene mañana.
+porque = clauses, comma if first: No salgo porque llueve.
+como = clauses, comma if first: Como llueve, no salgo. | members, no comma: Es blanco como la nieve.
+ya que = clauses, comma if first: Ya que estás aquí, ayúdame.
+puesto que = clauses, comma if first: Puesto que no hay tiempo, empezamos.
+por el hecho de que = clauses, comma if first: Lo despidieron por el hecho de que llegaba tarde.
+sobre todo porque = clauses, comma: Me gusta, sobre todo porque es barato.
+si = clauses, comma if first: Si llueve, me quedo en casa.
+cuando = clauses, comma if first: Cuando llego a casa, como.
+mientras = clauses, comma if first: Mientras cocino, escucho música.
+mientras que = clauses, comma: Yo trabajo, mientras que él duerme.
+desde que = clauses, comma if first: Desde que vivo aquí, estoy feliz.
+cada vez que = clauses, comma if first: Cada vez que viene, trae flores.
+siempre que = clauses, comma if first: Siempre que puedo, leo.
+aunque = clauses, comma: Aunque llueve, salgo.
+si bien = clauses, comma: Si bien es caro, lo compro.
+a pesar de que = clauses, comma: A pesar de que está cansado, trabaja.
+apenas = clauses, comma if first: Apenas llegó, se durmió.
+en la medida en que = clauses, comma if first: Ayudo en la medida en que puedo.
+tanto más cuanto que = clauses, comma: Me alegra, tanto más cuanto que no lo esperaba.
+
+subjunctive:
+para que = clauses, comma if first: Te lo digo para que lo sepas.
+antes de que = clauses, comma if first: Vete antes de que llueva.
+antes que = clauses, comma if first: Prefiero esperar antes que salir con lluvia.
+después de que = clauses, comma if first: Comemos después de que lleguen.
+hasta que = clauses, comma if first: Espera hasta que vuelva.
+en cuanto = clauses, comma if first: Te llamo en cuanto llegue.
+a menos que = clauses, comma if first: Iré, a menos que llueva.
+salvo que = clauses, comma if first: Vendré, salvo que esté enfermo.
+
+paired:
+tanto como = members, no comma: Tanto él como ella hablan inglés.
+tan como = members, no comma: Es tan alto como su padre.
+por un lado por otro = clauses, comma: Por un lado es caro, por otro es bueno.
+a veces a veces = clauses, comma: A veces ríe, a veces llora. | members, comma: Está a veces alegre, a veces triste.
+en parte en parte = clauses, comma: En parte tenía miedo, en parte era perezoso. | members, comma: En parte por miedo, en parte por pereza.

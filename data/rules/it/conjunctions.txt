@@ -1,0 +1,64 @@
+# ITALIAN CONJUNCTIONS (the Rules view's list: js/deutsch/engine/lists.js) -- by what they join, each with an
+# example: `word = what it joins, the comma: example`. Every conjunction of the dictionary is here (tools/deutsch/grammarcheck.mjs). A few take the
+# congiuntivo (perché tu venga: subj in the group's name).
+# After the =, a use of the word a part, `|`-separated: what it joins -- `clauses` whole clauses, `members` sentence
+# members, words and phrases --, then the comma at the joint -- `comma`, `no comma`, `comma optional`, `comma if first`
+# (only when the subordinate clause comes first) --, then `:` and an example; a word that does both: two parts.
+
+joining:
+e = clauses, no comma: Mangio e bevo. | members, no comma: pane e vino
+ed = clauses, no comma: Lui legge ed Anna scrive. | members, no comma: Io ed Anna.
+o = clauses, no comma: Vieni o resti? | members, no comma: Tè o caffè?
+oppure = clauses, no comma: Puoi chiamare oppure puoi scrivere. | members, no comma: Vieni oggi oppure domani?
+ma = clauses, comma: È caro, ma è buono. | members, no comma: piccolo ma forte
+però = clauses, comma: È caro, però è buono.
+bensì = clauses, comma: Non dorme, bensì lavora. | members, comma: Non è rosso, bensì blu.
+né = clauses, no comma: Non mangia né beve. | members, no comma: Non ho né tempo né soldi.
+nonché = members, no comma: Parla inglese nonché francese.
+ossia = clauses, comma: Non è venuto, ossia non ha potuto. | members, comma: Il fratello di mia madre, ossia mio zio.
+ovvero = clauses, comma: Non ha risposto, ovvero non vuole. | members, comma: Domani, ovvero sabato.
+più = members, no comma: Due più due fa quattro.
+sicché = clauses, comma: Pioveva, sicché sono rimasto a casa.
+cosicché = clauses, comma: Ha piovuto, cosicché siamo rimasti.
+
+subordinate:
+che = clauses, no comma: Dice che viene domani.
+perché = clauses, comma if first: Resto a casa perché piove.
+poiché = clauses, comma if first: Poiché piove, resto a casa.
+siccome = clauses, comma if first: Siccome piove, resto a casa.
+dato che = clauses, comma if first: Dato che sei qui, aiutami.
+per il fatto che = clauses, comma if first: È assente per il fatto che è malato.
+soprattutto perché = clauses, comma if first: Mi piace, soprattutto perché è economico.
+se = clauses, comma if first: Se piove, resto a casa.
+come = clauses, no comma: Fai come vuoi. | members, no comma: bianco come la neve
+quando = clauses, comma if first: Quando arrivo, mangio.
+mentre = clauses, comma if first: Mentre cucino, ascolto musica.
+da quando = clauses, comma if first: Da quando abito qui, sono felice.
+dopo che = clauses, comma if first: Dopo che è partito, abbiamo cenato.
+appena = clauses, comma if first: Appena arriva, partiamo.
+non appena = clauses, comma if first: Non appena lo vedo, te lo dico.
+finché = clauses, comma if first: Aspetta finché torno.
+fintanto che = clauses, comma if first: Resto fintanto che piove.
+ogni volta che = clauses, comma if first: Ogni volta che viene, porta fiori.
+tutte le volte che = clauses, comma if first: Tutte le volte che lo vedo, sorride.
+anche se = clauses, comma if first: Anche se piove, esco.
+tanto più che = clauses, comma: È utile, tanto più che è gratis.
+per quanto = clauses, comma if first: Per quanto ne so, è vero.
+
+subjunctive:
+affinché = clauses, comma if first: Te lo dico affinché tu lo sappia.
+prima che = clauses, comma if first: Vai prima che piova.
+benché = clauses, comma if first: Benché sia stanco, lavora.
+sebbene = clauses, comma if first: Sebbene sia ricco, vive semplicemente.
+a meno che = clauses, comma if first: Verrò, a meno che non piova.
+salvo che = clauses, comma if first: Verrò, salvo che non sia malato.
+
+paired:
+sia… sia = members, no comma: Sia lui sia lei parlano inglese.
+tanto… quanto = members, no comma: Tanto lui quanto lei.
+tanto.. quanto.. = members, no comma: È tanto bello quanto caro.
+così.. come.. = members, no comma: È così alto come suo padre.
+da un lato.. dall'altro.. = clauses, comma: Da un lato è caro, dall'altro è buono.
+ora.. ora.. = clauses, comma: Ora ride, ora piange. | members, comma: È ora allegro, ora triste.
+a volte.. a volte.. = clauses, comma: A volte ride, a volte piange. | members, comma: È a volte allegro, a volte triste.
+in parte.. in parte.. = clauses, comma: In parte aveva paura, in parte era pigro. | members, comma: In parte per paura, in parte per pigrizia.

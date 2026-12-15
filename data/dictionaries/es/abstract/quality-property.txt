@@ -36,7 +36,6 @@
 2 AN inmenso [imˈmenso], inmensa = nesmierny
 2 AN diminuto [dimiˈnuto], diminuta = maličký
 2 AN chiquito [tʃiˈkito], chiquita = maličký
-2 PHR muy pequeño [mwi peˈkeɲo] = drobnučký
 2 N la longitud [lonxiˈtuð], longitudes = dĺžka
 2 N el largo [ˈlaɾɣo], largos = dĺžka
 2 N la anchura [anˈtʃuɾa], anchuras = šírka
@@ -74,7 +73,6 @@
 3 N la nimiedad [nimjeˈðað], nimiedades = maličkosť
 3 AN colosal [koloˈsal] = obrovitý
 3 AN descomunal [deskomuˈnal] = enormný
-3 PHR minúsculo [miˈnuskulo] = drobnučký
 3 AN prolongado [pɾolonˈɡaðo], prolongada = zdĺhavý
 3 AN interminable [inteɾmiˈnaβle] = zdĺhavý
 3 AN vitalicio [bitaˈliθjo], vitalicia = doživotný
@@ -945,8 +943,6 @@
 1 AN fiable [ˈfjaβle] = spoľahlivý
 1 N el orden [ˈoɾðen], órdenes = poriadok
 1 V ordenar [oɾðeˈnaɾ] = zoradiť
-1 PHR está bien [esˈta ˈβjen] = v poriadku
-- 1 PHR vale [ˈbale] = v poriadku REG_ES
 1 AN genial [xeˈnjal] = super
 1 AN interesante [inteɾeˈsante] = zaujímavý
 2 AN confiable [komˈfjaβle] = spoľahlivý

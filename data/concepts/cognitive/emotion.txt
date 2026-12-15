@@ -1,5 +1,6 @@
 # joy-and-delight
 N šťastie
+PHR našťastie
 AN šťastný : adverb šťastne
 AN nešťastný : adverb nešťastne
 AV našťastie
@@ -20,6 +21,7 @@ V dúfať
 AV dúfajme
 AN plný nádeje
 N nadšenie
+PHR byť celý nadšený
 V nadchnúť
 AN nadšený
 N potešenie

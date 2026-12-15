@@ -55,7 +55,6 @@
 2 V injure [ˈɪndʒə] (sb) = zraniť
 2 N injury [ˈɪndʒərɪ], injuries = zranenie
 2 AN injured [ˈɪndʒəd] = zranený
-2 PHR bruise [bruːz] = modrina
 2 N scar [skɑː], scars = jazva
 2 V swell_up [swel ˈʌp], swelled up/swollen up = napúchať
 2 N swell|ing [ˈswelɪŋ], swellings = opuch
@@ -121,7 +120,6 @@
 2 AN dizzy [ˈdɪzɪ] = so závratom
 2 AN sick [sɪk] = nevoľný
 2 V vomit [ˈvɒmɪt] = zvracať
-2 PHR pass out [pɑːs ˈaʊt] = omdlieť
 2 AN un|conscious [ʌnˈkɒnʃəs] = v bezvedomí
 2 V suffer [ˈsʌfə] (from) = trpieť
 2 V suffer [ˈsʌfə] (sth) = utrpieť
@@ -169,7 +167,6 @@
 2 N test result [ˈtest rɪˈzʌlt], test results = výsledok vyšetrenia
 2 AN sex|ual [ˈsekʃuəl] = sexuálny
 2 AN mental [ˈmentəl] = psychický
-2 PHR come round [kʌm ˈraʊnd] = prebrať sa
 3 V hinder [ˈhɪndə] (sb, sth) = prekážať
 3 N isolation [aɪsəˈleɪʃən], - = izolácia (oddelenie)
 3 N blood group [ˈblʌd ɡruːp], blood groups = krvná skupina

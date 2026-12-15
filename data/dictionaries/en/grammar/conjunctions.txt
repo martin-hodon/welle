@@ -1,6 +1,5 @@
 # coordinating
 1 CON and [ænd] = a
-1 PHR and so on [ænd ˈsəʊ ˈɒn] = a tak ďalej
 1 CON or [ɔː] = alebo
 1 CON either [ˈaɪðə] = buď
 1 CON but [bʌt] = ale
@@ -25,13 +24,11 @@
 1 CON whether [ˈweðə] = či
 1 CON although [ɔːlˈðəʊ] = hoci
 1 CON though [ðəʊ] = hoci
-1 PHR as if [əz ˈɪf] = akoby
 1 CON when [wen] = keď
 1 CON as [æz] = ako
 1 CON than [ðæn] = ako
 1 CON before [bɪˈfɔː] = predtým než
 1 CON after [ˈɑːftə] = potom čo
-1 PHR in order to [ɪn ˈɔːdə tə] = aby
 2 CON so that [ˈsəʊ ðæt] = takže
 2 CON in order that [ɪn ˈɔːdə ðæt] = aby
 2 CON especially since [ɪˈspeʃəlɪ sɪns] = najmä keďže

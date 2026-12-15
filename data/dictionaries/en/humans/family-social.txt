@@ -142,11 +142,9 @@
 1 N neigh|bour [ˈneɪbə], neighbours = sused
 1 N neigh|bour [ˈneɪbə], neighbours = susedka
 2 N wed|ding [ˈwedɪŋ], weddings = sobáš
-2 PHR propose [prəˈpəʊz] (to sb) = požiadať o ruku
 2 N married couple [ˈmærɪd ˈkʌpəl], married couples = manželský pár
 2 N divorce [dɪˈvɔːs], divorces = rozvod
 2 AN divorced [dɪˈvɔːst] = rozvedený
-2 PHR get divorced [ɡet dɪˈvɔːst] = rozviesť sa
 2 V get engaged [ɡet ɪnˈɡeɪdʒd] (to) = zasnúbiť sa
 2 N engage|ment [ɪnˈɡeɪdʒmənt], engagements = zásnuby
 2 V arrange [əˈreɪndʒ] (to meet) = dohodnúť si stretnutie
@@ -216,7 +214,6 @@
 2 N greet|ing [ˈɡriːtɪŋ], greetings = pozdrav
 2 V welcome [ˈwelkəm] (sb) = privítať
 2 N welcome [ˈwelkəm], welcomes = privítanie
-2 PHR make welcome [meɪk ˈwelkəm] = privítať
 2 N fare|well [ˌfeəˈwel], farewells = rozlúčka
 2 V say goodbye [seɪ ɡʊdˈbaɪ] (to) = rozlúčiť sa
 2 V accompany [əˈkʌmpənɪ] (sb) = sprevádzať

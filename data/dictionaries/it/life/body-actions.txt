@@ -13,7 +13,6 @@
 1 V stendere [ˈstɛndere], irr, steso = vystrieť
 1 N l'equilibrio (m) [ekwiˈliːbrjo], equilibri = rovnováha
 1 AN dritto [ˈdritːo], dritta = vzpriamený
-1 PHR camminare in punta di piedi [kamːiˈnaːre in ˈpunta di ˈpjɛːdi] = chodiť po špičkách
 1 V allontanarsi [alːontaˈnarsi] (da) = vzďaľovať sa
 1 AV in piedi [in ˈpjɛːdi] = postojačky
 2 V superare [supeˈraːre] = prestáť
@@ -44,8 +43,6 @@
 2 V piegarsi [pjeˈɡarsi] = zohnúť sa
 2 V inchinarsi [inkiˈnarsi] (a) = pokloniť sa
 2 V stare a pancia in giù [ˈstaːre a ˈpantʃa in ˈdʒu], irr, essere = ležať na bruchu
-2 PHR a capo chino [a ˈkaːpo ˈkiːno] = so sklonenou hlavou
-2 PHR a testa bassa [a ˈtɛsta ˈbasːa] = so sklonenou hlavou
 2 AN sdraiato [zdraˈjaːto], sdraiata = ležiaci
 2 AN disteso [diˈsteːzo], distesa = ležiaci
 3 V giacere [dʒaˈtʃeːre], irr, giaciuto, essere = ležať
@@ -370,6 +367,7 @@
 2 V tagliare via [taˈʎːaːre ˈviːa] = odrezať
 2 V ritagliare [ritaˈʎːaːre] = vystrihnúť
 2 V pungere [ˈpundʒere], irr, punto = bodať
+2 V pungere [ˈpundʒere], irr, punto = pichnúť
 2 V tatuare [tatuˈaːre] = tetovať
 2 V lucidare [lutʃiˈdaːre] = leštiť
 2 V spalmare [spalˈmaːre] = mazať
@@ -428,7 +426,6 @@
 1 V scuotere [ˈskwɔːtere], irr, scosso = triasť
 1 V girare [dʒiˈraːre] = otáčať
 1 V annuire [anːuˈiːre], isc = prikývnuť
-1 PHR alzare le spalle [alˈtsaːre le ˈspalːe] = pokrčiť plecami
 2 V scuotere [ˈskwɔːtere], irr, scosso = otriasť
 2 V sconvolgere [skonˈvɔldʒere], irr, sconvolto = otriasť
 2 N lo shock [ʃɔk], shock = otras

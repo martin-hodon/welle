@@ -25,29 +25,9 @@ export function withArticleColor(text, on = true) {
 // the page's fixed words, in the learner's own language (after loadText, and again when the language changes)
 export const showText = (lang) => { applyText(); document.documentElement.lang = lang; };
 
-export function showLoading() {
-  $("welcome-title").textContent = t("welcome");
-  $("welcome-text").replaceChildren(element("span", "loading", t("loading")));
-  $("welcome-stats").hidden = true; $("start").hidden = true;
-}
-// The welcome (once a browsing session): the totals (all modes), `onStart()` on the button -- no name asked, none shown
-export function showWelcome(today, overall, onStart) {
-  const line = row => row ? t("stats-line", { n: row.answers, answers: tn("answers", row.answers), p: percentCorrect(row), s: averageSeconds(row) }) : "–";
-  $("welcome-title").textContent = t("welcome");
-  // a first visit: what the trainer is, and the other two views a click away -- no rows of "–"
-  const fresh = !overall?.answers;
-  $("welcome-text").replaceChildren(...(fresh ? [t("welcome-new"), " ",
-    element("span", "welcome-links", Object.assign(element("a", "", t("welcome-dictionary")), { href: "#dictionary" }),
-      Object.assign(element("a", "", t("welcome-books")), { href: "#reading/books" }))] : []));
-  $("welcome-stats").replaceChildren(
-    element("div", "", element("span", "label", t("today")), line(today)),
-    element("div", "", element("span", "label", t("overall")), line(overall)));
-  $("welcome-stats").hidden = fresh;
-  $("start").hidden = false;
-  $("start").focus();
-  $("start").onclick = onStart;
-}
-
+// THE LOADING LINE while the dictionary comes; what failed, if it did
+export function showLoading() { $("loading").replaceChildren(element("span", "loading", t("loading"))); }
+export function showFailed(message) { $("loading").replaceChildren(message); }
 // THE VERSION (engine/offline.js: `check()` -> the online version, null with no network; `update()` fetches it and
 // reloads): in the ☰ settings, with a check for a newer one -- and the trainer checks by itself
 // once at the start (with a network): a newer one online shows a line over whatever is on screen, its Update beside it.
@@ -84,7 +64,7 @@ export function showVersion(kept, { check, update }) {
 }
 
 export function showTrainer() {
-  $("welcome").hidden = true;
+  $("loading").hidden = true;
   $("trainer").hidden = false;
 }
 
@@ -149,7 +129,7 @@ export function showTitle(name) {
 export const entryMeta = (entry) => `${entry.category} · ${entry.pos} · FREQ ${entry.freq}`;
 
 function clearCard() {
-  $("card").hidden = false; $("overview").hidden = true; $("overview").classList.remove("ladder");   // (the overview -- a ladder too -- stands in the card's place)
+  $("card").hidden = false; $("overview").hidden = true; $("overview").classList.remove("ladder", "rules");   // (the overview -- a ladder, the rules too -- stands in the card's place)
   $("card").classList.remove("was-right", "was-wrong");
   $("order").hidden = true;
   $("options").replaceChildren();
@@ -258,6 +238,15 @@ export function showOrderResult(correct, rightText, onNext) {
     ...(correct ? [element("div", "details", rightText)] : []), next);
 }
 
+// the box in the card's place (the overview, the ladder, the rules: engine/rules.js), emptied and shown, of class `cls`
+export function overviewBox(cls = "") {
+  clearCard();
+  $("card").hidden = true;
+  const box = $("overview"); box.hidden = false; box.className = "card overview" + (cls ? " " + cls : "");
+  box.replaceChildren();
+  return box;
+}
+
 // THE OVERVIEW (engine/practice.js overview): in the card's place, the language's grammar structures by stage, each with
 // its example sentence -- every word in the colour of its part of speech (a legend above) --, then the rule sets of forms,
 // each with a sentence where the form asked is marked. A structure or rule set clicked opens its exercise: `onStructure(name)`,
@@ -303,7 +292,9 @@ export function showLadder(title, rungs, { onSay, onNext, onAnalyse, typed = "",
   const rows = rungs.map((r, i) => {
     // (a space before a word -- not before a mark, nor between Chinese characters --, outside the word's own marking)
     const words = r.words.flatMap((w, k) => [k && /^[\p{L}\p{N}¿¡„“(]/u.test(w.w) && !/^[\u4e00-\u9fff]/u.test(w.w) ? " " : null, element("span", [w.pos ? `pos pos-${w.pos}` : "", w.changed ? "new" : ""].join(" ").trim(), w.w)]);
-    const rules = r.shows.filter((s) => s.note).map((s) => element("li", "", element("b", "", s.label), ": ", s.note));
+    // (a rule with LINES -- the adjective order --: its prose, then the order a line each, the noun among them)
+    const lined = (s) => element("ol", "rule-lines", ...s.lines.map((x) => element("li", x.kind ? "" : "noun", x.kind ? `${t("adjkind." + x.kind)}${x.word ? " – " + x.word : ""}` : `${t("pos.N")}${x.word ? " – " + x.word : ""}`)));
+    const rules = r.shows.filter((s) => s.note).map((s) => element("li", "", element("b", "", s.label), ": ", s.note, s.lines ? lined(s) : null));
     const row = element("li", "rung", element("div", "rung-head", element("span", "rung-step", `${i + 1}. ${t(`step.${r.step}`)}`), element("span", "rung-say", "🔊")),
       element("div", "rung-text", ...words), rules.length ? element("ul", "rung-rules", ...rules) : null);
     row.onclick = () => onSay(r);

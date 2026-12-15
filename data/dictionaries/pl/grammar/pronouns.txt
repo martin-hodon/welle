@@ -32,13 +32,11 @@
 1 AV tym razem [tɨm ˈrazɛm] = tentoraz
 1 P tamten [ˈtamtɛn] = tamten
 1 P taki [ˈtaki] = taký
-1 PHR taki [ˈtaki] = taký
 
 # interrogative-and-relative
 1 P kto [ktɔ] = kto
 1 P co [tsɔ] = čo
 1 P który [ˈkturɨ] = ktorý
-1 PHR jaki [ˈjaki] = aký
 
 # indefinite
 1 P się [ɕɛ] = sa (neurčitý podmet)
@@ -47,13 +45,11 @@
 1 P każdy [ˈkaʐdɨ] = každý človek
 1 P niektóry [ɲɛˈkturɨ] = niektorý
 1 P kilka [ˈkilka] = niekoľkí
-1 PHR trochę [ˈtrɔxɛ] = trochu
 1 P żaden [ˈʐadɛn] = žiadny
 2 P obaj [ˈɔbaj] = obaja
 2 P oba [ˈɔba] = obaja
 2 P jakikolwiek [jakiˈkɔlvʲɛk] = akýkoľvek
 2 P parę [ˈparɛ] = niekoľkí
-2 PHR nieco [ˈɲɛtsɔ] = trochu
 2 P jeden z nas [ˈjɛdɛn z nas] = jeden z nás
 
 # language-specific closed words (no Slovak word: a description)

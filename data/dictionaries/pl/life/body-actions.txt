@@ -31,7 +31,6 @@
 2 V prostować [prɔˈstɔvatɕ], wyprostować (B) = vzpriamiť
 2 AN wyprostowany [vɨprɔstɔˈvanɨ] = vzpriamený
 2 V rozwalać się [rɔzˈvalatɕ ɕɛ], rozwalić się = rozvaliť sa
-2 PHR chodzić na palcach [ˈxɔdʑitɕ na ˈpaltsax] = chodiť po špičkách
 2 V oddalać się [ɔdˈdalatɕ ɕɛ], oddalić się = vzďaľovať sa
 3 V mieć miejsce w przeszłości [mʲɛtɕ ˈmʲɛjstsɛ f pʂɛʂˈwɔɕtɕi], - = ležať v minulosti
 3 V klękać [ˈklɛŋkatɕ], uklęknąć = kľaknúť si
@@ -44,7 +43,6 @@
 3 V prze|ciągać się [pʂɛˈtɕɔŋɡatɕ ɕɛ], przeciągnąć się = vystierať sa
 3 AV okrakiem [ɔˈkrakʲɛm] = obkročmo
 3 V leżeć na brzuchu [ˈlɛʐɛtɕ na ˈbʐuxu], - = ležať na bruchu
-3 PHR ze spuszczoną głową [zɛ spuˈʂtʂɔnɔ̃ ˈɡwɔvɔ̃] = so sklonenou hlavou
 3 AN skulony [skuˈlɔnɨ] = skrčený
 3 AN leżący [lɛˈʐɔntsɨ] = ležiaci
 3 V przy|kucnąć [pʂɨˈkutsnɔɲtɕ], dk = skrčiť sa
@@ -313,6 +311,7 @@
 1 V odcinać [ɔtˈtɕinatɕ], odciąć (B) = odrezať
 1 V wycinać [vɨˈtɕinatɕ], wyciąć (B) = vystrihnúť
 1 V kłuć [kwutɕ], ukłuć (B) = bodať
+2 V kłuć [kwutɕ], ukłuć (B) = pichnúť
 1 V smarować [smaˈrɔvatɕ], posmarować (N) = mazať
 1 V smarować [smaˈrɔvatɕ], posmarować (N) = natrieť
 1 V malować [maˈlɔvatɕ], pomalować (B) = natrieť
@@ -388,7 +387,6 @@
 1 V obracać [ɔˈbratsatɕ], obrócić (B) = otáčať
 1 V kręcić [ˈkrɛɲtɕitɕ], pokręcić (B) = otáčať
 1 V kiwać głową [ˈkivatɕ ˈɡwɔvɔ̃], kiwnąć głową = prikývnuť
-1 PHR wzruszać ramionami [ˈvzruʂatɕ ramʲɔˈnamʲi] = pokrčiť plecami
 1 V mrugać [ˈmruɡatɕ], mrugnąć = žmurkať
 1 N wskazówka [fskaˈzufka], ż, wskazówki = tip
 2 V trząść [tʂɔ̃ɕtɕ], - (N) = triasť

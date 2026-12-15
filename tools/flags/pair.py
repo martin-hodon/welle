@@ -15,7 +15,7 @@ OFFICIAL = os.path.join(ROOT, "local/map/raw/flags_official/svg")
 OUT = os.path.join(ROOT, "temp", "flags")
 JS = """const fs=require('fs'),F=require(process.argv[1]+'/js/flags/flags.js');
 const lib=F.library(F.FILES.map(f=>fs.readFileSync(process.argv[1]+'/data/flags/'+f+'.txt','utf8')).join('\\n'));
-if(lib.errors?.length) console.error(lib.errors.slice(0,5).join('\\n'));
+if(lib.errors?.length) console.error(lib.errors.slice(0,5).map(e=>'line '+e.line+' '+e.code+': '+e.msg).join('\\n'));
 for(const c of process.argv.slice(3)) if(lib.has(c)) fs.writeFileSync(process.argv[2]+'/'+c+'.ours.svg',lib.svg(c,{outline:'none'}));
   else console.error('no such code: '+c);"""
 
@@ -37,6 +37,8 @@ def main():
     ap.add_argument("--crop", type=lambda s: [float(v) for v in s.split(",")])
     a = ap.parse_args()
     os.makedirs(OUT, exist_ok=True)
+    for c in a.codes:   # (a stale drawing must not stand in for a code that no longer parses)
+        if os.path.exists(os.path.join(OUT, c + ".ours.svg")): os.remove(os.path.join(OUT, c + ".ours.svg"))
     subprocess.run(["node", "-e", JS, ROOT, OUT, *a.codes], check=True)
     for c in a.codes:
         mine = os.path.join(OUT, c + ".ours.svg")

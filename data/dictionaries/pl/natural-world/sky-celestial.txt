@@ -27,7 +27,6 @@
 2 N galaktyka [ɡalakˈtɨka], ż, galaktyki = galaxia
 2 N orbita [ɔrˈbʲita], ż, orbity = obežná dráha
 2 N Droga Mleczna [ˈdrɔɡa ˈmlɛtʂna], ż, - = Mliečna cesta
-2 PHR czarna dziura [ˈtʂarna ˈdʑura] = čierna diera
 2 N wszech|świat [ˈfʂɛxɕfʲat], m, wszechświaty = vesmír
 2 N kosmos [ˈkɔsmɔs], m, - = vesmír
 2 N zaćmienie [zatɕˈmʲɛɲɛ], n, zaćmienia = zatmenie
@@ -42,7 +41,6 @@
 3 N planeta karłowata [plaˈnɛta karwɔˈvata], ż, planety karłowate = trpasličia planéta
 3 N meteoryt [mɛtɛˈɔrɨt], m, meteoryty = meteorit
 3 N asteroida [astɛrɔˈida], ż, asteroidy = asteroid
-3 PHR mgławica [mɡwaˈvʲitsa] = hmlovina
 3 N zachód księżyca [ˈzaxut kɕɛ̃ˈʐɨtsa], m, zachody księżyca = západ mesiaca
 
 # sky-phenomena

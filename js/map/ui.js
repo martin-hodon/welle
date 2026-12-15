@@ -309,6 +309,8 @@ export function init() {
 }
 // (2026-12-12, the user's) FOCUS, the F key: only the points of the lists' main files (data/map/<list>.main.csv, the rows
 // moved there by hand) -- what is only in .more.csv hidden (labels.js shownFrom); a list with no main rows shown whole.
+// (2026-12-15, the user's: the other lists too -- a river, a lake, an island left out not drawn at all, an island painted
+//  over as the water round it; a sea's, a range's, a desert's name left out: data.js outOfFocus, view.js landOut, labels.js)
 // Kept between visits; a badge says it is on (a click on it: off)
 export function setFocus(on) {
   S.focus = on; try { localStorage.mapFocus = on ? "1" : "0"; } catch (e) { }

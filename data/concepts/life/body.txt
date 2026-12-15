@@ -11,10 +11,13 @@ PHR po celom tele
 
 # face-and-senses
 N hlava
+PHR od hlavy po päty
+PHR bezhlavo
 N pokožka hlavy
 N tvár
 N výraz tváre
 N oko
+PHR medzi štyrmi očami
 N obočie
 N očné viečko
 N očná guľa
@@ -85,12 +88,14 @@ V kučeraviť -- krútiť do kučier
 
 # arms-and-hands
 N plece
+PHR plece pri pleci
 V vziať na plecia
 N paža
 N predlaktie
 N nadlaktie
 N lakeť
 N ruka
+PHR ruka v ruke
 N zápästie
 N dlaň
 N chrbát ruky
@@ -125,6 +130,7 @@ N koleno
 N jabĺčko
 N lýtko
 N noha (chodidlo)
+PHR pešo
 N chodidlo
 AN v dosahu pešo
 N päta

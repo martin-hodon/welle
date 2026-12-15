@@ -1,0 +1,23 @@
+# POLISH ADJECTIVES WITH A COMPARISON OF THEIR OWN (the Rules view's list: js/deutsch/engine/lists.js) -- `word =
+# comparative / superlative`; the engine's (irregular.txt `comp`, tools/deutsch/grammarcheck.mjs). The rest: nowszy,
+# bardziej interesujący (adjectives.txt).
+
+another word:
+dobry = lepszy / najlepszy
+zły = gorszy / najgorszy
+duży = większy / największy
+mały = mniejszy / najmniejszy
+
+own stem:
+wysoki = wyższy / najwyższy
+niski = niższy / najniższy
+lekki = lżejszy / najlżejszy
+ciężki = cięższy / najcięższy
+długi = dłuższy / najdłuższy
+krótki = krótszy / najkrótszy
+drogi = droższy / najdroższy
+tani = tańszy / najtańszy
+szeroki = szerszy / najszerszy
+wąski = węższy / najwęższy
+bliski = bliższy / najbliższy
+daleki = dalszy / najdalszy

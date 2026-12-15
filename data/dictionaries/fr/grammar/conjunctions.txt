@@ -3,8 +3,6 @@
 1 CON ou [u] = alebo
 1 CON mais [mɛ] = ale
 1 CON mais [mɛ] = ale skôr
-2 PHR et cetera [ɛt sɛteˈʁa] = a tak ďalej
-2 PHR et ainsi de suite [e ɛ̃si də ˈsɥit] = a tak ďalej
 2 CON soit [swa] = buď
 2 CON car [kaʁ] = lebo
 2 CON ainsi que [ɛ̃si ˈkə] = ako aj
@@ -32,12 +30,10 @@
 2 CON dès que [dɛ ˈkə] = len čo
 2 CON chaque fois que [ʃak fwa ˈkə] = vždy keď
 2 CON bien que [bjɛ̃ ˈkə] (+ subj) = hoci
-2 PHR comme si [kɔm ˈsi] = akoby
 2 CON lorsque [lɔʁsk] = keď
 2 CON avant que [avɑ̃ ˈkə] (+ subj) = predtým než
 2 CON avant que [avɑ̃ ˈkə] (+ subj) = skôr než
 2 CON après que [apʁɛ ˈkə] = potom čo
-2 PHR afin de [afɛ̃ ˈdə] = aby
 2 CON afin que [afɛ̃ ˈkə] (+ subj) = aby
 2 CON d'autant plus que [dotɑ̃ ply ˈkə] = tým skôr že
 2 CON aussi… que [osi ˈkə] = tak… ako

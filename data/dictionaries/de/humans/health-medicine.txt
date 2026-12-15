@@ -65,8 +65,7 @@
 - 2 N der/die Ver|letzte [fɛɐˈlɛtstə], Verletzte = zranený, zranená
 - 3 AN verletz|lich [fɛɐˈlɛtslɪç] = zraniteľný
 - 3 AN un|verletzt [ˈʊnfɛɐlɛtst] = nezranený
-2 PHR blauer Fleck [ˈblaʊɐ flɛk] = modrina
-- 3 N die Prellung [ˈpʁɛlʊŋ], Prellungen = pomliaždenina
+3 N die Prellung [ˈpʁɛlʊŋ], Prellungen = pomliaždenina
 2 N der Bruch [bʁʊx], Brüche = zlom, zlomenina, porušenie
 - 3 AN brüch|ig [ˈbʁʏçɪç] = krehký, lámavý
 2 N der Krampf [kʁampf], Krämpfe = kŕč
@@ -161,7 +160,6 @@
 - 3 AN schwindelig [ˈʃvɪndəlɪç] (D) = so závratom, závratný
 3 V er|brechen [ɛɐˈbʁɛçən], erbricht/erbrach/erbrochen [ɛɐˈbʁɪçt/ɛɐˈbʁaːx/ɛɐˈbʁɔxən], hat (sich A) = zvracať, vracať
 3 N die Ohnmacht [ˈoːnmaxt], Ohnmächte = mdloba, bezmocnosť
-- 2 PHR ohnmächtig werden [ˈoːnmɛçtɪç ˈveːɐdən] = omdlieť
 - 3 AN ohnmächtig [ˈoːnmɛçtɪç] = v mdlobách, bezmocný
 3 AN schlaf|los [ˈʃlaːfloːs] = nespavý, bezsenný
 - 3 N die Schlaf|losigkeit [ˈʃlaːfloːzɪçkaɪt], - = nespavosť
@@ -173,7 +171,8 @@
 3 AN beschwipst [bəˈʃvɪpst] = podnapitý
 3 N die Wehe [ˈveːə], Wehen = kontrakcia
 3 V kotzen [ˈkɔtsn̩], hat = zvracať
-3 V aus_speien [ˈaʊsʃpaɪən], speit aus/spie aus/ausgespien [ʃpaɪt aʊs/ʃpiː aʊs/ˈaʊsɡəʃpiːn], hat (A) = zvracať
+3 V speien [ˈʃpaɪən], speit/spie/gespien [ʃpaɪt/ʃpiː/ɡəˈʃpiːn], hat (A) = chrliť, pľuť, zvracať
+- 3 V aus_speien [ˈaʊsʃpaɪən], speit aus/spie aus/ausgespien [ʃpaɪt aʊs/ʃpiː aʊs/ˈaʊsɡəʃpiːn], hat (A) = zvracať
 3 AN weh [veː] = bolestivý
 3 N der Taumel [ˈtaʊml̩], - = závrat
 
@@ -199,7 +198,6 @@
 3 N die Neben|wirkung [ˈneːbənvɪʁkʊŋ], Nebenwirkungen = vedľajší účinok
 3 V dezimieren [detsiˈmiːʁən], hat (A) = zdecimovať, výrazne znížiť počet
 3 AN sehend [ˈzeːənt] = vidiaci
-3 PHR zu sich kommen [tsuː zɪç ˈkɔmən] = prebrať sa
 3 AN ein|äugig [ˈaɪnʔɔʏɡɪç] = jednooký
 3 AN räudig [ˈʁɔʏdɪç] = prašivý
 

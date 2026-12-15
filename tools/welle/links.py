@@ -237,12 +237,16 @@ def map_things():
     rt = json.load(open(os.path.join(MAP_FULL, "rivers.topo.json")))
     river_arcs = topo_decode(rt); pieces = defaultdict(list)
     for g in rt["objects"]["rivers"]["geometries"]:
-        if props(g).get("name"): pieces[(props(g)["name"], props(g).get("river"))].append(g)
-    for (name, rid), gs in pieces.items():
+        # (one river an item -- the map's id: tools/map/lite.py river_ids --, so the map opens that one; else the build's id)
+        if props(g).get("name"): pieces[props(g).get("wikidata") or props(g).get("river")].append(g)
+    for rid, gs in pieces.items():
+        name = props(max(gs, key=lambda g: props(g).get("river_km") or 0))["name"]
+        also = sorted({props(g)["name"] for g in gs} - {name})   # (its pieces' other names: the Amazon's last 12 km, OSM's `Amazon`)
         km = max(props(g).get("river_km") or 0 for g in gs)
         lines = [r for g in gs for r in rings_of(g, river_arcs)]
         mid = max(lines, key=len); lon, lat = mid[len(mid) // 2]
-        add(name, "river", BASE["river"] + min(25, km / 200), "v:" + str(rid), lon, lat, f"river, {km:,.0f} km", ("line", lines))
+        for n in [name, *also]:
+            add(n, "river", BASE["river"] + min(25, km / 200), "v:" + str(rid), lon, lat, f"river, {km:,.0f} km", ("line", lines), shown=name)
     for r in read_csv("cities.csv"):
         pop = int(float(r["population"] or 0))
         add(r["name"], "city", BASE["city"] + min(40, pop / 250000), "p:" + (r["wikidata"] or r["name"]), float(r["lon"]), float(r["lat"]),

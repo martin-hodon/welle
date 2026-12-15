@@ -4,8 +4,6 @@
 1 AN infelice [infeˈliːtʃe] = nešťastný
 1 AV per fortuna [per forˈtuːna] = našťastie
 1 AV fortunata|mente [fortunataˈmente] = našťastie
-1 PHR buona fortuna [ˈbwɔːna forˈtuːna] = veľa šťastia
-1 PHR in bocca al lupo [in ˈbokːa al ˈluːpo] = veľa šťastia
 1 N la gioia [ˈdʒɔːja], gioie = radosť
 1 V non vedere l'ora [non veˈdeːre ˈloːra], irr, visto (di + inf) = tešiť sa
 1 AN contento [konˈtɛnto], contenta = potešený
@@ -75,7 +73,6 @@
 2 V spronare [sproˈnaːre] = okrídliť
 2 AN euforico [euˈfɔːriko], euforica, euforici/euforiche = eufórický
 2 N la disperazione [disperaˈtsjoːne], - = beznádej
-2 PHR nel migliore dei casi [nel miˈʎːoːre dei ˈkaːzi] = v najlepšom prípade
 3 N la beatitudine [beatiˈtuːdine], beatitudini = blaženosť
 3 V gioire [dʒoˈiːre], isc (di) = tešiť sa
 3 AN gaio [ˈɡaːjo], gaia, gai/gaie = veselý
@@ -242,13 +239,11 @@
 1 AN triste [ˈtriste] = smutný
 1 N la tristezza [trisˈtettsa], tristezze = smútok
 1 AN disperato [dispeˈraːto], disperata = zúfalý
-1 PHR nel peggiore dei casi [nel pedˈdʒoːre dei ˈkaːzi] = v najhoršom prípade
 1 AN povero [ˈpɔːvero], povera = biedny
 1 N la miseria [miˈzɛːrja], miserie = bieda
 1 N la povertà [poverˈta], povertà = bieda
 1 AN cupo [ˈkuːpo], cupa = pochmúrny
 1 AN sentimentale [sentimenˈtaːle] = sentimentálny
-1 PHR mi dispiace [mi disˈpjaːtʃe] = je mi ľúto
 2 N il lutto [ˈlutːo], lutti = smútok
 2 V essere in lutto [ˈɛsːere in ˈlutːo], irr, stato, essere = smútiť
 2 N il dolore [doˈloːre], dolori = žiaľ
@@ -258,7 +253,6 @@
 2 N il bisogno [biˈzoɲːo], bisogni = núdza
 2 N la miseria [miˈzɛːrja], miserie = núdza
 2 N la necessità [netʃesːiˈta], necessità = núdza
-2 PHR alla peggio [ˈalːa ˈpɛddʒo] = v najhoršom prípade
 2 N il tormento [torˈmento], tormenti = trápenie
 2 N l'angoscia (f) [aŋˈɡɔʃːa], angosce = trápenie
 2 AN misero [ˈmiːzero], misera = biedny
@@ -523,7 +517,6 @@
 1 V piangere [ˈpjandʒere], pianto = plakať
 1 V sospirare [sospiˈraːre] = vzdychať
 1 N il sospiro [sosˈpiːro], sospiri = vzdych
-1 PHR aggrottare la fronte [aɡroˈtːaːre la ˈfronte] = zamračiť sa
 1 N lo scherzo [ˈskɛrtso], scherzi = žart
 1 N la battuta [baˈtːuːta], battute = žart
 1 N la frustrazione [frustratˈtsjoːne], frustrazioni = frustrácia

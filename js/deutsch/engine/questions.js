@@ -137,6 +137,7 @@ export function modesFor(learn, other, dicts) {
     [`ladder:${learn}`]: { label: "ladder", group: "sentences", kind: "ladder", filter: "structure" },   // (a sentence built up a rule a step: no question)
     [`forms:${learn}`]: { label: "morphology", group: "sentences", kind: "forms", filter: "rule" },
     [`overview:${learn}`]: { label: "overview", group: "sentences", kind: "overview", filter: null },   // (every structure and form with an example: no question)
+    [`rules:${learn}`]: { label: "rules", group: "sentences", kind: "rules", filter: "rules" },   // (the rules to look up -- word forms, irregular verbs, prepositions: engine/rules.js)
   };
 }
 

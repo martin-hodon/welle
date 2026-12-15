@@ -33,7 +33,6 @@
 2 N la carrozza [kaˈrːɔttsa], carrozze = koč
 2 N la slitta [ˈslitːa], slitte = sánky
 2 N l'astronave (f) [astroˈnaːve], astronavi = vesmírna loď
-2 PHR a bordo [a ˈbordo] = na palube
 2 N il veliero [veˈljɛːro], velieri = plachetnica
 2 N il sottomarino [sotːomaˈriːno], sottomarini = ponorka
 2 N il traghetto [traˈɡetːo], traghetti = trajekt
@@ -373,7 +372,6 @@
 1 N il bagaglio [baˈɡaʎːo], bagagli = batožina
 1 N la valigia [vaˈliːdʒa], valigie = kufor
 1 N l'estero (m) [ˈɛstero], - = zahraničie
-1 PHR all'estero [aˈlːɛstero] = v zahraničí
 1 N il passaporto [pasːaˈpɔrto], passaporti = pas
 1 N il documento [dokuˈmento], documenti = preukaz
 1 N la carta d'identità [ˈkarta didentiˈta], carte d'identità = občiansky preukaz

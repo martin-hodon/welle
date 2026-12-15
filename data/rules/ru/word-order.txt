@@ -1,0 +1,28 @@
+# THE WORD ORDER (the realizer's: js/deutsch/ru/realize.js). The cases tell who does what, so the order is free: the
+# new, the important comes last. A table a group, as the Rules view shows it; the order of adjectives: adjectives.txt.
+
+order.sentence:
+columns = подлежащее | сказуемое | дополнение | остальное
+statement = Мама | читает | книгу | в парке
+new last = Книгу | читает | - | мама
+time first = Завтра я | поеду | - | в Москву
+
+# no verb "to be" in the present: Он врач. Это мой дом. (у меня есть = I have)
+order.no-verb:
+no быть = Он врач. · Это мой дом. · Мой брат дома.
+у ... есть = У меня есть машина. · У неё нет машины.
+
+# a question: the same words and the voice; a question word first; ли after the word asked about
+order.question:
+yes / no = Ты придёшь завтра?
+question word = Где ты живёшь? · Что ты читаешь?
+ли = Знаешь ли ты его?
+
+# не right before the word it denies; a negative pronoun needs не too
+order.negation:
+не = Я не знаю. · Не я это сделал.
+ни- ... не = Я никого не вижу. · Он никогда не опаздывает.
+нет + род. = У меня нет времени. · Его нет дома.
+
+order.adverbs:
+before the verb = Он хорошо говорит. · Я часто читаю.

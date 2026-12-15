@@ -49,7 +49,6 @@
 2 AN gigantisch [ɡiˈɡantɪʃ] = gigantický, obrovský
 2 AN enorm [eˈnɔʁm] = enormný, obrovský
 2 AN winzig [ˈvɪntsɪç] = maličký, drobný
-- 3 PHR winzig klein [ˈvɪntsɪç klaɪn] = drobnučký, malinký
 2 AN schmal [ʃmaːl] = úzky
 2 AN dick [dɪk], dicker/am dicksten = hrubý (hrúbka), tučný
 - 3 V ein_dicken [ˈaɪndɪkən], hat (A) = zhustiť
@@ -818,7 +817,6 @@
 
 # value-and-skill
 1 N die Ordnung [ˈɔʁdnʊŋ], Ordnungen = poriadok
-- 1 PHR in Ordnung [ɪn ˈɔʁdnʊŋ] = v poriadku
 - 2 AN ordentlich [ˈɔʁdəntlɪç] = poriadny, slušný
 - 2 V ordnen [ˈɔʁdnən], hat = zoradiť, usporiadať
 - 3 AN un|ordent|lich [ˈʊnɔʁdəntlɪç] = neporiadny

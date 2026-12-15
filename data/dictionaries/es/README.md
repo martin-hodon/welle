@@ -34,6 +34,8 @@ word of more than one syllable); a noun's IPA without its article.
 | `AN` | `masculine […]`, then its FEMININE when it differs (*rojo …, roja*; *verde* nothing) | `1 AN rojo [ˈroxo], roja = červený` |
 | `PRE` `AV` `P` `CON` `ART` `NUM` `PAR` `INT` `PHR` | `word […]` | `1 PHR de nuevo [de ˈnweβo] = znova` |
 
+A phrase (`PHR`) does not stand among the words: it is in `data/phrases/es.txt`, under its topic's `# folder/file` heading (as German).
+
 The trainer drills a concept in any pair of languages (Slovak included), and Spanish irregular verbs. The concept
 index and the world: `../DESIGN.md`. Checked and compiled by `python3 tools/words.py es [--compile]`.
 

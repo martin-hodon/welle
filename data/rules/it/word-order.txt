@@ -1,0 +1,28 @@
+# THE WORD ORDER (the realizer's: js/deutsch/it/realize.js). A table a group, as the Rules view shows it
+# (js/deutsch/engine/grammarfile.js); the order of adjectives: adjectives.txt.
+
+order.sentence:
+columns = soggetto | verbo | oggetto | resto
+statement = Maria | legge | un libro | nel parco
+no subject = - | Leggo | un libro | stasera
+time first = Domani | parto | - | presto
+
+# a question: the same order and the voice rising; a question word first, the subject after the verb
+order.question:
+yes / no = Vieni domani? · Parli italiano?
+question word = Dove abiti? · Che cosa vuole tuo fratello?
+
+order.negation:
+non = Non parlo inglese. · Non lo so.
+non ... mai / niente / nessuno / più = Non viene mai. · Non vedo niente. · Non c'è nessuno. · Non fumo più.
+mai first = Mai l'ho visto.
+
+order.pronouns:
+finite verb = Lo vedo. · Me lo dà. · Non te lo dico.
+infinitive = Voglio vederlo. · Lo voglio vedere.
+gerund = Sto leggendolo. · Lo sto leggendo.
+imperative = Dammelo! · Non darmelo!
+
+order.adverbs:
+after the verb = Parla bene. · Mangia molto.
+compound = Ho già mangiato. · Non ho mai visto Roma.

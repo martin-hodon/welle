@@ -1,0 +1,85 @@
+# THE VERBS (js/deutsch/pl/morph.js makes the forms; what its rules get wrong: irregular.txt). A table a group, as the
+# Rules view shows it (js/deutsch/engine/grammarfile.js); every row with `@` is what the engine makes
+# (tools/deutsch/grammarcheck.mjs). Persons: ja, ty, on / ona / ono, my, wy, oni / one. Every verb is imperfective (the
+# action going on, repeated: czytać) or perfective (done, once: przeczytać) -- the dictionary pairs them.
+
+# ---- the present -------------------------------------------------------------------------------------------------------
+# three patterns by the ja and ty forms: -am -asz, -ę -isz / -ysz, -ę -esz; the subject is usually left out
+tense.present:
+columns = ja | ty | on | my | wy | oni
+-am, -asz @czytać.pres = -am ~ czytam | -asz ~ czytasz | -a ~ czyta | -amy ~ czytamy | -acie ~ czytacie | -ają ~ czytają
+-ę, -isz @robić.pres = -ę ~ robię | -isz ~ robisz | -i ~ robi | -imy ~ robimy | -icie ~ robicie | -ą ~ robią
+-ę, -esz @pisać.pres = -ę ~ piszę | -esz ~ piszesz | -e ~ pisze | -emy ~ piszemy | -ecie ~ piszecie | -ą ~ piszą
+# -ować, -ywać: -uję
+-ować @kupować.pres = kupuję | kupujesz | kupuje | kupujemy | kupujecie | kupują
+-em, -esz @umieć.pres = umiem | umiesz | umie | umiemy | umiecie | umieją
+
+verb.own:
+columns = ja | ty | on | my | wy | oni
+być @być.pres = jestem | jesteś | jest | jesteśmy | jesteście | są
+mieć @mieć.pres = mam | masz | ma | mamy | macie | mają
+iść @iść.pres = idę | idziesz | idzie | idziemy | idziecie | idą
+móc @móc.pres = mogę | możesz | może | możemy | możecie | mogą
+chcieć @chcieć.pres = chcę | chcesz | chce | chcemy | chcecie | chcą
+wziąć @wziąć.pres = wezmę | weźmiesz | weźmie | weźmiemy | weźmiecie | wezmą
+
+# ---- the past and the future -------------------------------------------------------------------------------------------
+# the PAST: the infinitive's stem, -ł- with the gender, and the person's ending (-em, -eś, -, -iśmy / -yśmy ...); in the
+# plural -li- for a group with a man (virile), -ły- for the rest
+tense.past:
+columns = ja | ty | on, ona | my | wy | oni, one
+masculine, virile @czytać.past.m = -łem ~ czytałem | -łeś ~ czytałeś | -ł ~ czytał | -liśmy ~ czytaliśmy | -liście ~ czytaliście | -li ~ czytali
+feminine, non-virile @czytać.past.f = -łam ~ czytałam | -łaś ~ czytałaś | -ła ~ czytała | -łyśmy ~ czytałyśmy | -łyście ~ czytałyście | -ły ~ czytały
+robić @robić.past.m = robiłem | robiłeś | robił | robiliśmy | robiliście | robili
+
+# the FUTURE: an imperfective verb with będę and the infinitive (or the past's -ł form: będę czytał); a perfective verb's
+# present is its future (przeczytam = I will have read)
+tense.future:
+columns = ja | ty | on | my | wy | oni
+być @być.fut = będę | będziesz | będzie | będziemy | będziecie | będą
+będę + inf @być.fut+czytać.inf = będę czytać | będziesz czytać | będzie czytać | będziemy czytać | będziecie czytać | będą czytać
+perfective @przeczytać.pres = przeczytam | przeczytasz | przeczyta | przeczytamy | przeczytacie | przeczytają
+perfective @zrobić.pres = zrobię | zrobisz | zrobi | zrobimy | zrobicie | zrobią
+perfective @napisać.pres = napiszę | napiszesz | napisze | napiszemy | napiszecie | napiszą
+
+# the ASPECT: the imperfective for an action going on or repeated, the perfective for one done once, with its result
+verb.aspect:
+columns = niedokonany | dokonany
+prefix = czytać · robić · pisać | przeczytać · zrobić · napisać
+suffix = kupować · dawać · zapominać | kupić · dać · zapomnieć
+other = brać · mówić · oglądać | wziąć · powiedzieć · obejrzeć
+in a sentence = Czytałem książkę przez dwie godziny. | Przeczytałem książkę.
+
+# the verbs of motion: one way, now (iść) and back and forth, as a habit (chodzić)
+verb.motion:
+columns = jednokierunkowe | wielokierunkowe
+on foot = iść: idę, idziesz | chodzić: chodzę, chodzisz
+by vehicle = jechać: jadę, jedziesz | jeździć: jeżdżę, jeździsz
+flying = lecieć: lecę, lecisz | latać: latam, latasz
+carrying = nieść: niosę, niesiesz | nosić: noszę, nosisz
+in a sentence = Idę do szkoły. | Chodzę do szkoły codziennie.
+
+# ---- moods and the passive ---------------------------------------------------------------------------------------------
+# the CONDITIONAL: the past's -ł form, by and the person's ending (gdybym miał czas, czytałbym)
+tense.conditional:
+columns = ja | ty | on, ona | my | wy | oni, one
+masculine, virile @czytać.cond.m = czytałbym | czytałbyś | czytałby | czytalibyśmy | czytalibyście | czytaliby
+feminine, non-virile @czytać.cond.f = czytałabym | czytałabyś | czytałaby | czytałybyśmy | czytałybyście | czytałyby
+
+# the IMPERATIVE: ty -- the present's stem; wy -cie; my -my (let us)
+tense.imperative:
+columns = ty | wy | my
+czytać @czytać.imp = czytaj | czytajcie | czytajmy
+pisać @pisać.imp = pisz | piszcie | piszmy
+robić @robić.imp = rób | róbcie | róbmy
+
+# the PASSIVE: być or zostać and the passive participle, which agrees (książka została przeczytana)
+tense.passive:
+columns = m. | f. | n. | virile
+participle @przeczytać.ppp = przeczytany | przeczytana | przeczytane | przeczytani
+być = dom jest budowany · dom został zbudowany
+
+# the forms that do not change: the adverbial participle while (czytając), after (przeczytawszy)
+verb.nonfinite:
+while @czytać.ger = czytając
+after @przeczytać.gerp = przeczytawszy

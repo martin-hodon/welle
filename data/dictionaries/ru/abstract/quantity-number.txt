@@ -75,7 +75,6 @@
 # quantifiers
 1 AN много [ˈmnoɡə] = veľa
 1 P многие [ˈmnoɡʲɪjə] = mnohí
-1 PHR большинство [bəlʲʂɨnˈstvo] = väčšina
 1 AV больше [ˈbolʲʂɨ] = viac
 1 P несколько [ˈnʲeskəlʲkə] = niekoľko
 1 AV несколько раз [ˈnʲeskəlʲkə ras] = niekoľkokrát
@@ -83,7 +82,6 @@
 1 P мало [ˈmalə] = málo
 1 P немного [nʲɪmˈnoɡə] = málo
 1 AV меньше [ˈmʲenʲʂɨ] = menej
-1 PHR меньше всего [ˈmʲenʲʂɨ fsʲɪˈvo] = najmenej
 1 P все [fsʲe] = všetci
 1 P весь [vʲesʲ] = všetok
 1 P всё [fsʲo] = všetok
@@ -102,7 +100,6 @@
 1 AV по-разному [pɐˈraznɨmu] = rôzne
 1 AV более [ˈbolʲɪjɪ] = viac
 1 AV менее [ˈmʲenʲɪjɪ] = menej
-1 PHR не менее [nʲɪ ˈmʲenʲɪjɪ] = najmenej
 2 N большинство [bəlʲʂɨnˈstvo], с, - = väčšina
 2 N меньшинство [mʲɪnʲʂɨnˈstvo], с, - = menšina
 2 P никакой [nʲɪkɐˈkoj] = žiaden
@@ -127,12 +124,9 @@
 
 # sums-and-parts
 1 N пара [ˈparə], ж, пары = pár
-1 PHR несколько [ˈnʲeskəlʲkə] = niekoľko
 1 N сумма [ˈsumːə], ж, суммы = súčet
 1 AN средний [ˈsrʲednʲɪj] = priemerný
-1 PHR в среднем [f ˈsrʲednʲɪm] = v priemere
 1 N остальное [ɐstɐlʲˈnojə], с, - = zvyšok
-2 PHR пара [ˈparə] = niekoľko
 2 N итог [ɪˈtok], м, итоги = súčet
 2 N среднее значение [ˈsrʲednʲɪjə znɐˈtɕenʲɪjə], с, средние значения = priemer (priemerná hodnota)
 2 AN выше среднего [ˈvɨʂɨ ˈsrʲednʲɪvə] = nadpriemerný

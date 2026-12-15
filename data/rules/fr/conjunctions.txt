@@ -1,0 +1,58 @@
+# FRENCH CONJUNCTIONS (the Rules view's list: js/deutsch/engine/lists.js) -- by what they join, each with an
+# example: `word = what it joins, the comma: example`. Every conjunction of the dictionary is here (tools/deutsch/grammarcheck.mjs). A few take the
+# subjonctif (pour que tu viennes: subj in the group's name).
+# After the =, a use of the word a part, `|`-separated: what it joins -- `clauses` whole clauses, `members` sentence
+# members, words and phrases --, then the comma at the joint -- `comma`, `no comma`, `comma optional`, `comma if first`
+# (only when the subordinate clause comes first) --, then `:` and an example; a word that does both: two parts.
+
+joining:
+et = clauses, no comma: Je mange et je bois. | members, no comma: du pain et du vin
+ou = clauses, no comma: Tu viens ou tu restes ? | members, no comma: Du thé ou du café ?
+ou plutôt = clauses, comma: Je t'appelle, ou plutôt je t'écris. | members, comma: Demain, ou plutôt après-demain.
+mais = clauses, comma: C'est cher, mais c'est bon. | members, no comma: Il est petit mais fort.
+ni = clauses, no comma: Il ne mange ni ne boit. | members, no comma: Je n'ai ni temps ni argent.
+car = clauses, comma: Il reste, car il pleut.
+soit = clauses, comma: Soit tu viens, soit tu restes. | members, comma: Soit aujourd'hui, soit demain.
+plus = members, no comma: Deux plus deux font quatre.
+ainsi que = members, no comma: Il parle anglais ainsi que l'allemand.
+aussi bien que = members, no comma: Les enfants aussi bien que les adultes.
+
+subordinate:
+que = clauses, no comma: Il dit qu'il vient.
+parce que = clauses, comma if first: Je reste parce qu'il pleut.
+puisque = clauses, comma if first: Puisque tu es là, aide-moi.
+comme = clauses, comma if first: Comme il pleut, je reste. | members, no comma: blanc comme la neige
+du fait que = clauses, comma if first: Il est absent du fait qu'il est malade.
+si = clauses, comma if first: S'il pleut, je reste à la maison.
+quand = clauses, comma if first: Quand j'arrive, je mange.
+lorsque = clauses, comma if first: Lorsqu'il est arrivé, nous dînions.
+pendant que = clauses, comma if first: Pendant que je cuisine, il lit.
+tandis que = clauses, comma optional: Il dort tandis que je travaille.
+alors que = clauses, comma optional: Il travaille alors que je dors.
+depuis que = clauses, comma if first: Depuis qu'il habite ici, il est heureux.
+dès que = clauses, comma if first: Dès que je le vois, je te le dis.
+aussitôt que = clauses, comma if first: Aussitôt qu'il arrive, on part.
+chaque fois que = clauses, comma if first: Chaque fois qu'il vient, il apporte des fleurs.
+tant que = clauses, comma if first: Tant qu'il pleut, on reste.
+après que = clauses, comma if first: Après qu'il est parti, on a dîné.
+si bien que = clauses, comma: Il a plu, si bien que nous sommes restés.
+de sorte que = clauses, comma optional: Il parle fort de sorte que tout le monde l'entend.
+dans la mesure où = clauses, comma if first: J'aide dans la mesure où je peux.
+d'autant que = clauses, comma: Je reste, d'autant qu'il pleut.
+d'autant plus que = clauses, comma: C'est utile, d'autant plus que c'est gratuit.
+
+subjunctive:
+pour que = clauses, comma if first: Je te le dis pour que tu le saches.
+afin que = clauses, comma if first: Je parle lentement afin que tu comprennes.
+avant que = clauses, comma if first: Pars avant qu'il pleuve.
+jusqu'à ce que = clauses, comma if first: Attends jusqu'à ce qu'il revienne.
+bien que = clauses, comma if first: Bien qu'il soit fatigué, il travaille.
+quoique = clauses, comma if first: Quoiqu'il soit riche, il est simple.
+à moins que = clauses, comma if first: Je viendrai, à moins qu'il pleuve.
+
+paired:
+aussi… que = members, no comma: Il est aussi grand que son père.
+d'une part… d'autre part = clauses, comma: D'une part c'est cher, d'autre part c'est bon.
+tantôt… tantôt = clauses, comma: Tantôt il rit, tantôt il pleure. | members, comma: Il est tantôt gai, tantôt triste.
+en partie… en partie = clauses, comma: En partie il avait peur, en partie il était paresseux. | members, comma: En partie par peur, en partie par paresse.
+certes… mais = clauses, comma: Certes c'est cher, mais c'est beau.

@@ -110,11 +110,6 @@
 2 PRE 靠 [kào] = na (v kontakte)
 2 PRE 于 [yú] = v
 
-# more
-1 PHR 不管 [bùguǎn] = bez ohľadu na
-1 PHR 不论 [búlùn] = bez ohľadu na
-2 PHR 无论 [wúlùn] = bez ohľadu na
-
 # language-specific closed words (no Slovak word: a description)
 1 PRE 比 [bǐ] = porovnávacia predložka (比)
 1 PRE 离 [lí] = od (vzdialenosť)

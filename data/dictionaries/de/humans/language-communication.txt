@@ -9,7 +9,7 @@
 - 2 V aus_sprechen [ˈaʊsʃpʁɛçən], spricht aus/sprach aus/ausgesprochen [ʃpʁɪçt aʊs/ʃpʁaːx aʊs/ˈaʊsɡəʃpʁɔxən], hat (sich A, für A) = vysloviť, vyjadriť
 - 2 N die Aus|sprache [ˈaʊsʃpʁaːxə], Aussprachen = výslovnosť
 - 2 V be|sprechen [bəˈʃpʁɛçən], bespricht/besprach/besprochen [bəˈʃpʁɪçt/bəˈʃpʁaːx/bəˈʃpʁɔxən], hat (A, mit D) = prebrať, prediskutovať
-- 2 V widersprechen [ˈviːdɐʃpʁɛçən], widerspricht/widersprach/widersprochen [viːdɐˈʃpʁɪçt/viːdɐˈʃpʁaːx/viːdɐˈʃpʁɔxən], hat (D) = protirečiť, odporovať
+- 2 V wider|sprechen [viːdɐˈʃpʁɛçən], widerspricht/widersprach/widersprochen [viːdɐˈʃpʁɪçt/viːdɐˈʃpʁaːx/viːdɐˈʃpʁɔxən], hat (D) = protirečiť, odporovať
 - 2 N der Widerspruch [ˈviːdɐʃpʁʊx], Widersprüche = rozpor, protirečenie, námietka
 - 2 N die Mutter|sprache [ˈmʊtɐʃpʁaːxə], Muttersprachen = materinský jazyk, materčina
 - 2 N die Fremd|sprache [ˈfʁɛmtʃpʁaːxə], Fremdsprachen = cudzí jazyk
@@ -323,7 +323,7 @@
 3 AN ein|silbig [ˈaɪnzɪlbɪç] = mlčanlivý
 3 N der Um|schweif [ˈʊmʃvaɪf], Umschweife = okolky
 3 V be|jahen [bəˈjaːən], hat (A) = pritakať
-3 V ein_wenden [ˈaɪnvɛndn̩], wendet ein/wandte ein/eingewandt [ˈvɛndət aɪn/ˈvantə aɪn/ˈaɪnɡəvant], hat (A) = namietať
+3 V ein_wenden [ˈaɪnvɛndn̩], hat (A) = namietať
 3 N das An|sinnen [ˈanzɪnən], Ansinnen = požiadavka (žiadanie)
 3 N das Er|fordernis [ɛɐˈfɔʁdɐnɪs], Erfordernisse = požiadavka (kritérium)
 3 N die Ge|bärde [ɡəˈbɛːɐ̯də], Gebärden = gesto

@@ -96,13 +96,11 @@
 3 N 苦活 [kǔhuó], 件 = drina
 
 # hiring-leaving
-1 PHR 退休 [tuìxiū] = odísť do dôchodku
 1 N 退休 [tuìxiū], - = odpočinok
 1 N 假期 [jiàqī], 个 = dovolenka
 1 N 假 [jià], 个 = dovolenka
 2 V 招聘 [zhāopìn] = zamestnať
 2 V 开除 [kāichú] = prepustiť (z práce)
-2 PHR 退下来 [tuì xiàlái] = odísť do dôchodku
 2 N 退休人员 [tuìxiū rényuán], 名 = dôchodca
 2 N 年假 [niánjià], - = dovolenka
 2 N 面试 [miànshì], 次 = pracovný pohovor

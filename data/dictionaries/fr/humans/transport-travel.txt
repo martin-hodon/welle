@@ -20,7 +20,6 @@
 2 N la luge [lyʒ], luges = sánky
 2 N le navire [naˈviʁ], navires = loď
 2 N le vaisseau spatial [vɛˈso spaˈsjal], vaisseaux spatiaux = vesmírna loď
-2 PHR à bord [a bɔʁ] = na palube
 2 N le voil|ier [vwaˈlje], voiliers = plachetnica
 2 N le sous-|marin [sumaˈʁɛ̃], sous-marins = ponorka
 2 N la barque [baʁk], barques = bárka
@@ -368,7 +367,6 @@
 2 N la boussole [buˈsɔl], boussoles = kompas
 2 N la cabine [kaˈbin], cabines = kabína
 2 N l'étranger (m) [etʁɑ̃ˈʒe], - = zahraničie
-2 PHR à l'étranger [a letʁɑ̃ˈʒe] = v zahraničí
 2 N le para|chute [paʁaˈʃyt], parachutes = padák
 2 N le sac de couchage [sak də kuˈʃaʒ], sacs de couchage = spací vak
 2 N la pièce d'identité [pjɛs didɑ̃tiˈte], pièces d'identité = preukaz

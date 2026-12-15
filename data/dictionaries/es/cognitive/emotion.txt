@@ -3,7 +3,6 @@
 1 N la suerte [ˈsweɾte], suertes = šťastie
 1 AN feliz [feˈliθ] = šťastný
 1 AV por suerte [poɾ ˈsweɾte] = našťastie
-1 PHR mucha suerte [ˈmutʃa ˈsweɾte] = veľa šťastia
 1 N la alegría [aleˈɣɾia], alegrías = radosť
 1 V alegrarse [aleˈɣɾaɾse] (de) = tešiť sa
 1 AN contento [konˈtento], contenta = potešený
@@ -54,7 +53,6 @@
 2 AV gustosamente [ɡustosaˈmente] = rado
 2 N la des|esperanza [desespeˈɾanθa], - = beznádej
 2 N la des|esperación [desespeɾaˈθjon], desesperaciones = beznádej
-2 PHR en el mejor de los casos [en el meˈxoɾ de los ˈkasos] = v najlepšom prípade
 2 V gozar [ɡoˈθaɾ] (de) = vychutnávať si
 3 N la dicha [ˈditʃa], dichas = blaženosť
 3 V ilusionarse [ilusjoˈnaɾse] (con) = tešiť sa
@@ -204,14 +202,11 @@
 1 N la tristeza [tɾisˈteθa], tristezas = smútok
 1 N la pena [ˈpena], penas = žiaľ
 1 N el dolor [doˈloɾ], dolores = žiaľ
-1 PHR en el peor de los casos [en el peˈoɾ de los ˈkasos] = v najhoršom prípade
-1 PHR lo siento [lo ˈsjento] = je mi ľúto
 2 N el duelo [ˈdwelo], duelos = smútok
 2 V guardar luto [ɡwaɾˈðaɾ ˈluto] = smútiť
 2 N la desesperación [desespeɾaˈθjon], desesperaciones = zúfalstvo
 2 AN desesperado [desespeˈɾaðo], desesperada = zúfalý
 2 N la necesidad [neθesiˈðað], necesidades = núdza
-2 PHR en caso de necesidad [eŋ ˈkaso de neθesiˈðað] = v najhoršom prípade
 2 N la angustia [aŋˈɡustja], angustias = trápenie
 2 AN miserable [miseˈɾaβle] = biedny
 2 N la miseria [miˈseɾja], miserias = bieda
@@ -434,7 +429,6 @@
 2 V burlarse [buɾˈlaɾse] (de) = posmievať sa
 2 V suspirar [suspiˈɾaɾ] = vzdychať
 2 N el suspiro [susˈpiɾo], suspiros = vzdych
-2 PHR fruncir el ceño [fɾunˈθiɾ el ˈθeɲo] = zamračiť sa
 2 N la burla [ˈbuɾla], burlas = výsmech
 2 N la frustración [fɾustɾaˈθjon], frustraciones = frustrácia
 2 AN frustrante [fɾusˈtɾante] = frustrujúci

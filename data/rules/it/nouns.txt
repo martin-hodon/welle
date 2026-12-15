@@ -1,0 +1,23 @@
+# THE NOUNS: their gender and their plural (the dictionary gives each noun's own). A table a group, as the Rules view
+# shows it (js/deutsch/engine/grammarfile.js).
+
+noun.gender:
+columns = maschile | femminile
+-o / -a = il libro · il ragazzo | la casa · la ragazza
+-e = il fiore · il cane · lo studente | la chiave · la notte · la nazione
+-ma (Greek) / -zione, -tà, -tù = il problema · il tema · il programma | la stazione · la città · la virtù
+own = il giorno · il papà | la mano · la foto · la radio · la moto
+
+# the plural changes the last vowel
+noun.plural:
+columns = singolare | plurale
+-o > -i = il libro · il ragazzo | i libri · i ragazzi
+-a > -e = la casa · la ragazza | le case · le ragazze
+-e > -i = il fiore · la chiave | i fiori · le chiavi
+-ma > -mi = il problema | i problemi
+# -co, -go: -chi, -ghi (h keeps the hard sound); after a stressed third-last syllable -ci (amico > amici, medico > medici)
+-co, -go = il gioco · il lago · l'amico | i giochi · i laghi · gli amici
+-ca, -ga > -che, -ghe = l'amica · la riga | le amiche · le righe
+# a stressed last vowel, a word from another language, a shortened one: the same
+unchanged = la città · il caffè · il film · il bar · la foto | le città · i caffè · i film · i bar · le foto
+own = l'uomo · l'uovo · la mano · il braccio | gli uomini · le uova · le mani · le braccia

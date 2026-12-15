@@ -149,12 +149,10 @@
 1 N le voisin [vwaˈzɛ̃], voisins = sused
 1 N la voisine [vwaˈzin], voisines = susedka
 1 AN étranger [etʁɑ̃ˈʒe], étrangère = cudzí
-2 PHR demander en mariage [dəmɑ̃ˈde ɑ̃ maˈʁjaʒ] = požiadať o ruku
 2 N le conjoint [kɔ̃ˈʒwɛ̃], conjoints = manželský partner
 2 N le couple marié [kupl maˈʁje], couples mariés = manželský pár
 2 N le divorce [diˈvɔʁs], divorces = rozvod
 2 AN divorcé [divɔʁˈse], divorcée = rozvedený
-2 PHR divorcer [divɔʁˈse] = rozviesť sa
 2 V se fiancer [sə fjɑ̃ˈse] = zasnúbiť sa
 2 N les fiançailles (f) [fjɑ̃ˈsaj], PL = zásnuby
 2 N le fiancé [fjɑ̃ˈse], fiancés = snúbenec
@@ -228,7 +226,6 @@
 2 N la visiteuse [viziˈtøz], visiteuses = návštevníčka
 2 V accueillir [akœˈjiʁ], irr = privítať
 2 N l'accueil (m) [aˈkœj], accueils = privítanie
-2 PHR souhaiter la bienvenue [swɛˈte la bjɛ̃vəˈny] = privítať
 2 N l'adieu (m) [aˈdjø], adieux = rozlúčka
 2 V accompagner [akɔ̃paˈɲe] (qn) = sprevádzať
 2 N le compagnon [kɔ̃paˈɲɔ̃], compagnons = spoločník

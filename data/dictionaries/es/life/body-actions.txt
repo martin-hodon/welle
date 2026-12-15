@@ -28,7 +28,6 @@
 2 V extenderse [eksteŋˈdeɾse], e>ie = rozprestierať sa
 2 V mantener el equilibrio [manteˈneɾ el ekiˈliβɾjo] = balansovať
 2 N el equilibrio [ekiˈliβɾjo], equilibrios = rovnováha
-2 PHR andar de puntillas [anˈdaɾ de punˈtiʎas] = chodiť po špičkách
 2 V distanciarse [distanˈθjaɾse] (de) = vzďaľovať sa
 2 V arrodillarse [aroðiˈʎaɾse] = kľaknúť si
 2 AV de pie [de ˈpje] = postojačky
@@ -47,8 +46,6 @@
 3 V desperezarse [desperθeˈθaɾse] = vystierať sa
 3 AV a horcajadas [a oɾkaˈxaðas] = obkročmo
 3 V estar tumbado boca abajo [esˈtaɾ tumˈbaðo ˈboka aˈβaxo] = ležať na bruchu REG_ES
-3 PHR con la cabeza gacha [kon la kaˈβeθa ˈɡatʃa] = so sklonenou hlavou
-3 PHR cabizbajo [kaβiθˈβaxo] = so sklonenou hlavou
 3 AN acurrucado [akuruˈkaðo], acurrucada = skrčený
 3 AN tumbado [tumˈbaðo], tumbada = ležiaci REG_ES
 
@@ -308,6 +305,7 @@
 2 V secar [seˈkaɾ] = poutierať
 2 V recortar [rekoɾˈtaɾ] = vystrihnúť
 2 V pinchar [pinˈtʃaɾ] = bodať
+2 V pinchar [pinˈtʃaɾ] = pichnúť
 2 V tatuar [tatuˈaɾ] = tetovať
 2 V pulir [puˈliɾ] = leštiť
 2 V untar [unˈtaɾ] = mazať
@@ -374,7 +372,6 @@
 2 V girar [xiˈɾaɾ] = otáčať
 2 V torcer [toɾˈθeɾ], o>ue = skrútiť
 2 V asentir [asenˈtiɾ], e>ie = prikývnuť
-2 PHR encogerse de hombros [eŋkoˈxeɾse de ˈombɾos] = pokrčiť plecami
 2 N el encogimiento de hombros [eŋkoxiˈmjento de ˈombɾos], encogimientos de hombros = pokrčenie plecami
 2 V parpadear [paɾpaðeˈaɾ] = žmurkať
 2 V pestañear [pestaɲeˈaɾ] = žmurkať

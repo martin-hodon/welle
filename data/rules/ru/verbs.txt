@@ -1,0 +1,93 @@
+# THE VERBS (js/deutsch/ru/morph.js makes the forms; what its rules get wrong: irregular.txt). A table a group, as the
+# Rules view shows it (js/deutsch/engine/grammarfile.js); every row with `@` is what the engine makes
+# (tools/deutsch/grammarcheck.mjs). Persons: я, ты, он / она / оно, мы, вы, они. Two conjugations: I (-ать, -ять,
+# -еть, -овать, -нуть: читать) and II (most -ить: говорить). Every verb is imperfective (the action going on, repeated:
+# читать) or perfective (done, once: прочитать) -- the dictionary pairs them.
+
+# ---- the present -------------------------------------------------------------------------------------------------------
+# the stem and these endings; after a consonant -у, -ут / -ат, after a vowel -ю, -ют / -ят; a stressed ending е > ё
+tense.present:
+columns = я | ты | он | мы | вы | они
+I @читать.pres = -ю ~ читаю | -ешь ~ читаешь | -ет ~ читает | -ем ~ читаем | -ете ~ читаете | -ют ~ читают
+II @говорить.pres = -ю ~ говорю | -ишь ~ говоришь | -ит ~ говорит | -им ~ говорим | -ите ~ говорите | -ят ~ говорят
+I (ё) @идти.pres = -у ~ иду | -ёшь ~ идёшь | -ёт ~ идёт | -ём ~ идём | -ёте ~ идёте | -ут ~ идут
+# -овать, -евать: -ую; -авать: -аю
+-овать @рисовать.pres = рисую | рисуешь | рисует | рисуем | рисуете | рисуют
+-авать @давать.pres = даю | даёшь | даёт | даём | даёте | дают
+# -ся after a consonant, -сь after a vowel
+-ся @заниматься.pres = занимаюсь | занимаешься | занимается | занимаемся | занимаетесь | занимаются
+
+# conjugation II: the last consonant of the stem changes in the я form (б > бл, д > ж, т > ч, с > ш, ст > щ)
+verb.mutation:
+columns = я | ты | он | мы | вы | они
+б > бл @любить.pres = люблю | любишь | любит | любим | любите | любят
+# conjugation I: in every person
+с > ш @писать.pres = пишу | пишешь | пишет | пишем | пишете | пишут
+г > ж @мочь.pres = могу | можешь | может | можем | можете | могут
+жить @жить.pres = живу | живёшь | живёт | живём | живёте | живут
+хотеть @хотеть.pres = хочу | хочешь | хочет | хотим | хотите | хотят
+есть @есть.pres = ем | ешь | ест | едим | едите | едят
+
+# ---- the past and the future -------------------------------------------------------------------------------------------
+# the PAST agrees with the subject's gender and number, not its person: the infinitive without -ть and -л, -ла, -ло, -ли
+# (я читал, она читала)
+tense.past:
+columns = он | она | оно | они
+-л @читать.past = -л ~ читал | -ла ~ читала | -ло ~ читало | -ли ~ читали
+II @говорить.past = говорил | говорила | говорило | говорили
+идти @идти.past = шёл | шла | шло | шли
+мочь @мочь.past = мог | могла | могло | могли
+
+# the FUTURE: an imperfective verb with буду (буду читать); a perfective verb's present is its future (прочитаю = I will
+# have read)
+tense.future:
+columns = я | ты | он | мы | вы | они
+быть + inf @быть.pres+читать.inf = буду читать | будешь читать | будет читать | будем читать | будете читать | будут читать
+perfective @прочитать.pres = прочитаю | прочитаешь | прочитает | прочитаем | прочитаете | прочитают
+perfective @сделать.pres = сделаю | сделаешь | сделает | сделаем | сделаете | сделают
+perfective @сказать.pres = скажу | скажешь | скажет | скажем | скажете | скажут
+perfective @купить.pres = куплю | купишь | купит | купим | купите | купят
+perfective @дать.pres = дам | дашь | даст | дадим | дадите | дадут
+
+# the ASPECT: the imperfective for an action going on or repeated, the perfective for one done once, with its result.
+# Mostly a prefix (читать > прочитать), or another stem (говорить > сказать, давать > дать)
+verb.aspect:
+columns = несовершенный вид | совершенный вид
+prefix = читать · делать · писать | прочитать · сделать · написать
+suffix = покупать · давать · решать | купить · дать · решить
+other = говорить · брать · класть | сказать · взять · положить
+in a sentence = Я читал книгу два часа. | Я прочитал книгу.
+
+# the verbs of motion: one way, now (идти) and many ways, back and forth, as a habit (ходить)
+verb.motion:
+columns = однонаправленные | разнонаправленные
+on foot = идти: иду, идёшь | ходить: хожу, ходишь
+by vehicle = ехать: еду, едешь | ездить: езжу, ездишь
+flying = лететь: лечу, летишь | летать: летаю, летаешь
+carrying = нести: несу, несёшь | носить: ношу, носишь
+in a sentence = Я иду в школу. | Я хожу в школу каждый день.
+
+# ---- moods and forms that do not change by person ---------------------------------------------------------------------
+# the IMPERATIVE: the present's stem and -й (after a vowel) or -и; вы adds -те
+tense.imperative:
+columns = ты | вы
+-й @читать.imp = -й ~ читай | -йте ~ читайте
+-и @говорить.imp = -и ~ говори | -ите ~ говорите
+писать @писать.imp = пиши | пишите
+
+# the CONDITIONAL: the past and бы (если бы я знал, я бы пришёл)
+tense.conditional:
+columns = он | она | оно | они
+бы @читать.past+бы = читал бы | читала бы | читало бы | читали бы
+
+# the PASSIVE: a perfective verb's participle, short, with быть (книга прочитана, дом был построен); or -ся with an
+# imperfective one (дом строится)
+tense.passive:
+columns = он | она | оно | они
+participle @прочитать.ppp = прочитан | прочитана | прочитано | прочитаны
+-ся = строится | строится | строится | строятся
+
+# the GERUND (деепричастие): while (imperfective: читая) or after (perfective: прочитав)
+verb.nonfinite:
+imperfective @читать.ger = читая
+perfective @прочитать.gerp = прочитав

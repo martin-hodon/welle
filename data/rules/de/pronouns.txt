@@ -1,0 +1,52 @@
+# THE PRONOUNS (js/deutsch/de/morph.js, with morphology.txt -- its notation): personal, indefinite and demonstrative,
+# reflexive, relative, possessive, the question words.
+
+# whose: the possessor -> the stem (person number / gender)
+possessive = 1sg mein | 2sg dein | 3sg.m sein | 3sg.f ihr | 3sg.n sein | 1pl unser | 2pl euer | 3pl ihr | formal Ihr
+
+# ---- pronouns --------------------------------------------------------------------------------------------------------
+# personal, by case (nom | acc | dat)
+PRON:
+1sg     = ich [ɪç] | mich [mɪç] | mir [miːɐ]
+2sg     = du [duː] | dich [dɪç] | dir [diːɐ]
+3sg.m   = er [eːɐ] | ihn [iːn] | ihm [iːm]
+3sg.f   = sie [ziː] | sie [ziː] | ihr [iːɐ]
+3sg.n   = es [ɛs] | es [ɛs] | ihm [iːm]
+1pl     = wir [viːɐ] | uns [ʊns] | uns [ʊns]
+2pl     = ihr [iːɐ] | euch [ɔʏç] | euch [ɔʏç]
+3pl     = sie [ziː] | sie [ziː] | ihnen [ˈiːnən]
+formal  = Sie [ziː] | Sie [ziː] | Ihnen [ˈiːnən]
+# INDEFINITE pronouns (the verb in the 3rd person singular): man, jemand, niemand; etwas, nichts, alles for things
+# DEMONSTRATIVE pronouns as subjects (Das ist mein Auto. Wer Hunger hat, der isst.)
+das     = das [das] | das [das] | dem [deːm]
+der     = der [deːɐ] | den [deːn] | dem [deːm]
+man     = man [man] | einen [ˈaɪnən] | einem [ˈaɪnəm]
+jemand  = jemand [ˈjeːmant] | jemanden [ˈjeːmandən] | jemandem [ˈjeːmandəm]
+niemand = niemand [ˈniːmant] | niemanden [ˈniːmandən] | niemandem [ˈniːmandəm]
+etwas   = etwas [ˈɛtvas] | etwas [ˈɛtvas] | etwas [ˈɛtvas]
+nichts  = nichts [nɪçts] | nichts [nɪçts] | nichts [nɪçts]
+alles   = alles [ˈaləs] | alles [ˈaləs] | allem [ˈaləm]
+
+# reflexive (acc | dat): the 3rd persons and the polite one `sich`
+REFLEXIVE:
+1sg = mich [mɪç] | mir [miːɐ]
+2sg = dich [dɪç] | dir [diːɐ]
+3   = sich [zɪç] | sich [zɪç]
+1pl = uns [ʊns] | uns [ʊns]
+2pl = euch [ɔʏç] | euch [ɔʏç]
+
+# relative pronouns (der, die, das ...): the definite article but for these
+RELATIVE:
+dat = dem [deːm] | der [deːɐ] | dem [deːm] | denen [ˈdeːnən]
+gen = dessen [ˈdɛsən] | deren [ˈdeːʁən] | dessen [ˈdɛsən] | deren [ˈdeːʁən]
+
+# question words for what a clause leaves open
+WH:
+person  = wer [veːɐ] | wen [veːn] | wem [veːm]
+thing   = was [vas] | was [vas] | -
+time    = wann [van]
+place   = wo [voː]
+reason  = warum [vaˈʁʊm]
+manner  = wie [viː]
+from    = woher [voˈheːɐ]
+whither = wohin [voˈhɪn]

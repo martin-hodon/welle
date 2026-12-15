@@ -1,7 +1,6 @@
 # place-and-area
 1 N place [pleɪs], places = miesto (v priestore)
 1 N position [pəˈzɪʃən], positions = pozícia
-1 PHR be able [bi ˈeɪbəl] (to do) = byť schopný
 1 N spot [spɒt], spots = miesto (bod)
 1 V put [pʊt], put/put (sth) = postaviť
 1 V find_out [faɪnd ˈaʊt], found out/found out (sth) = zistiť
@@ -16,7 +15,6 @@
 1 N room [ruːm], rooms = miestnosť
 1 N area [ˈeəriə], areas = oblasť
 2 N site [saɪt], sites = lokalita
-2 PHR on site [ɒn ˈsaɪt] = na mieste
 2 N location [ləʊˈkeɪʃən], locations = poloha
 2 V store [stɔː] (sth) = skladovať
 2 V move [muːv] (sth) = presunúť
@@ -81,7 +79,6 @@
 1 V leave_behind [liːv bɪˈhaɪnd], left behind/left behind (sth) = zanechať
 1 PRE beside [bɪˈsaɪd] = vedľa
 1 PRE next to [ˈnekst tə] = vedľa
-1 PHR right next to [ˌraɪt ˈnekst tə] = hneď vedľa
 1 PRE opposite [ˈɒpəzɪt] = oproti
 1 AV around [əˈraʊnd] = dokola
 2 AV side|ways [ˈsaɪdweɪz] = bokom
@@ -148,11 +145,8 @@
 
 # direction-distance
 1 N direction [dəˈrekʃən], directions = smer
-1 PHR towards [təˈwɔːdz] = smerom k
 1 AN near [nɪə], nearer/nearest = blízky
 1 AN close [kləʊs], closer/closest (to) = blízky
-1 PHR nearby [ˌnɪəˈbaɪ] = v blízkosti
-1 PHR in the vicinity [ɪn ðə vɪˈsɪnəti] = v blízkosti
 1 AN next [nekst] = najbližší
 1 AN nearest [ˈnɪərɪst] = najbližší
 1 AN far [fɑː], farther/farthest = ďaleký
@@ -171,7 +165,6 @@
 1 PRE along [əˈlɒŋ] = pozdĺž
 1 PRE through [θruː] = cez
 1 AV through [θruː] = skrz
-1 PHR past [pɑːst] = okolo
 1 PRE beyond [bɪˈjɒnd] = na druhej strane
 1 N distance [ˈdɪstəns], distances = vzdialenosť
 1 N run [rʌn], runs = beh
@@ -200,16 +193,12 @@
 2 AN west|ern [ˈwestən] = západný
 2 AV complete|ly [kəmˈpliːtli] = úplne
 2 N after|life [ˈɑːftəlaɪf], afterlives = onen svet
-2 PHR in advance [ɪn ədˈvɑːns] = vopred
 2 AN separate [ˈseprət] = oddelený
 2 AN apart [əˈpɑːt] = oddelený
 2 AV else|where [ˌelsˈweə] = inde
-2 PHR out|doors [ˌaʊtˈdɔːz] = vonku
 2 AN secluded [sɪˈkluːdɪd] = odľahlý
 2 AN vertical [ˈvɜːtɪkəl] = kolmý
 2 AN parallel [ˈpærəlel] (to) = rovnobežný
-2 PHR clock|wise [ˈklɒkwaɪz] = v smere hodinových ručičiek
-2 PHR anti|clockwise [ˌæntɪˈklɒkwaɪz] = proti smeru hodinových ručičiek REG_UK
 2 N track [træk], tracks = stopa
 2 N foot|print [ˈfʊtprɪnt], footprints = stopa
 2 AN single-lane [ˌsɪŋɡəl ˈleɪn] = jednopruhový
@@ -351,7 +340,6 @@
 1 N motion [ˈməʊʃən], motions = pohyb
 1 N move|ment [ˈmuːvmənt], movements = pohyb
 1 V fall [fɔːl], fell/fallen = padnúť
-1 PHR drop [drɒp] (sth) = pustiť
 1 V occur [əˈkɜː] (to) = napadnúť
 1 V rise [raɪz], rose/risen = stúpať
 1 V get_off [ɡet ˈɒf], got off/got off (sth) = vystúpiť
@@ -463,4 +451,3 @@
 
 # more
 2 AV entire|ly [ɪnˈtaɪəli] = úplne
-2 PHR any|where [ˈeniweə] = kdekoľvek

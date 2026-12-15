@@ -1,7 +1,7 @@
-// MORPHOLOGY: a word's forms, spelled and spoken -- the tables and rules of sentences/morphology.txt applied to the
+// MORPHOLOGY: a word's forms, spelled and spoken -- the tables and rules of data/rules/de/ (morphology.txt and a file a part of speech: MORPHOLOGY_FILES) applied to the
 // dictionary's entries (data.js). Every form is { w, ipa }: the spelling and the IPA (what speak.js says).
 //
-//   await loadMorphology("sentences/morphology.txt")
+//   await loadMorphology("data/rules/de/")
 //   noun(entry, "dat", "pl")              -> den Kindern's noun: { w: "Kindern", ipa: "ˈkɪndɐn" }
 //   det("def", "dat", "pl")               -> { w: "den", ipa: "deːn", decl: "weak" }
 //   adj(entry, "weak", "dat", "pl")       -> { w: "kleinen", ... }
@@ -13,8 +13,29 @@ const CASE = { nom: 0, acc: 1, dat: 2, gen: 3 }, GENDER = { m: 0, f: 1, n: 2, pl
 const PERSON = { "1sg": 0, "2sg": 1, "3sg": 2, "1pl": 3, "2pl": 4, "3pl": 5 };
 let M = null;
 
-export async function loadMorphology(url) {
-  const text = await (await fetch(url)).text();
+// (the file's GROUPS read as the keys they stand for: `NAME:` in capitals and its lines up to an empty line, `key =
+//  value` -- name.key = value; in a rule group `RULE.KIND:`, `pattern = ...` -- rule.KIND pattern = ..., `*` the
+//  standard; `->` as `>`)
+export function flatMorphology(text) {
+  let group = null;
+  return text.split("\n").map((line) => {
+    const s = line.trim();
+    if (!s) { group = null; return line; }   // (an empty line ends a group)
+    if (s.startsWith("#")) return line;
+    const head = s.match(/^([A-Z][A-Z0-9.-]*):$/);
+    if (head) { group = head[1].toLowerCase(); return ""; }
+    if (!group || !s.includes(" = ")) return s;   // (a line of its own; not a form's -- adjectives.txt's order: a kind a line)
+    const at = s.indexOf(" = "), key = s.slice(0, at).trim(), value = s.slice(at + 3).replace(/(^|\s)->(\s|$)/g, "$1>$2");
+    return group.startsWith("rule.") ? `${group}${key === "*" ? "" : " " + key} = ${value}` : `${group}.${key} = ${value}`;
+  }).join("\n");
+}
+
+// THE FILES of the forms, in data/rules/de/: the notation and what every part of speech shares first, then each part
+// of speech's own (one text: a group's name is the same in any of them)
+export const MORPHOLOGY_FILES = ["morphology", "articles", "pronouns", "adjectives", "nouns", "verbs", "prepositions"];
+export async function loadMorphology(dir) {
+  const texts = await Promise.all(MORPHOLOGY_FILES.map(async (f) => { const r = await fetch(`${dir}${f}.txt`); if (!r.ok) throw new Error(`${dir}${f}.txt: ${r.status}`); return r.text(); }));
+  const text = flatMorphology(texts.join("\n\n"));
   M = {};
   for (const line of text.split("\n")) {
     const s = line.trim();
@@ -27,40 +48,72 @@ export async function loadMorphology(url) {
   return M;
 }
 
-// ---- RULES: a form made by replacing a word's end (morphology.txt: group.*, pattern.*, rule.KIND pattern /sound/ =
-// -cut > ending | ...). The exceptions of a kind in their order, then its standard (no pattern): the first that fits
+// ---- RULES: a form made by replacing a word's end (morphology.txt: group.*, pattern.*, rule.KIND *pattern /sound/ =
+// -cut > -ending | ... -- as flatMorphology gives them; the file writes `->` under a group `RULE.KIND:`). The exceptions of a kind in their order, then its standard (no pattern): the first that fits
 // the word -- its pattern (a regular expression with {group} and {pattern}), its /sound/, its cut -- and does not say
 // `.` for the person, wins.
-let RULES = {}, GROUPS = {};
+let RULES = {}, GROUPS = {}, PATTERN = () => null, supEst = null, UNITS = [], NAMED = {};   // (PATTERN(name): a named pattern's test of a word's end)
+// A WORD IN UNITS: split from its start, each unit of several letters a group has (sch, ch, ie, ei, au, üh) taken
+// whole, the longest first, else a letter -- knien k·n·ie·n, schreien sch·r·ei·e·n, früh f·r·üh. A pattern is matched
+// against these: its letters are units too (ien: ie·n -- knien, not schreien), a {group} one unit of its members
+const unitsOf = (w) => { const out = []; for (let i = 0; i < w.length;) { const x = UNITS.find((u) => w.startsWith(u, i)) ?? w[i]; out.push(x); i += x.length; } return out; };
+const spelled = (w) => unitsOf(w).map((x) => "·" + x).join("");   // (·k·n·ie·n: what a pattern's expression reads)
 const soundOf = (x) => M["ipa." + x] ?? x.replace(/e/g, "ə").replace(/r/g, "ʁ");   // (an ending's IPA: its own, else its letters)
 function readRules(lines) {
   const patterns = {};
   RULES = {}; GROUPS = {};
-  const expand = (p) => p.replace(/\{([\w-]+)\}/g, (_, n) => {
-    if (GROUPS[n]) return `[${[...GROUPS[n]].join("")}]`;
-    if (patterns[n]) return `(?:${expand(patterns[n])})`;
-    throw new Error(`morphology: no group or pattern {${n}}`);
-  });
-  // a group: letters, or other groups and [letters] taken away ({consonant} - {liquid} - [hj])
-  const letters = (v) => v.split(/\s+-\s+/).map((part) => new Set(/^\{([\w-]+)\}$/.test(part) ? GROUPS[part.slice(1, -1)] : /^\[(.*)\]$/.test(part) ? [...part.slice(1, -1)] : part.split(/\s+/)))
-    .reduce((a, b) => new Set([...a].filter((x) => !b.has(x))));
+  const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const unit = (alts) => `·(?:${alts})(?=·|$)`;
+  // (a pattern as an expression over the units: {group} one of its members, [lru] one of those letters, ( | ) as
+  //  written, the letters between them split into units as a word is)
+  const expand = (p) => p.split(/(\{[\w-]+\}|\[[^\]]*\]|[()|])/).map((x) => {
+    if (!x) return "";
+    const g = x.match(/^\{([\w-]+)\}$/);
+    if (g && GROUPS[g[1]]) return unit([...GROUPS[g[1]]].sort((a, b) => b.length - a.length).map(esc).join("|"));
+    if (g && patterns[g[1]]) return `(?:${expand(patterns[g[1]])})`;
+    if (g) throw new Error(`morphology: no group or pattern {${g[1]}}`);
+    if (/^\[.*\]$/.test(x)) return unit(x);
+    if (/^[()|]$/.test(x)) return x === "(" ? "(?:" : x;
+    return unitsOf(x).map((u) => unit(esc(u))).join("");
+  }).join("");
+  // a group: members (letters, units of several letters, other groups' members: {s-sound} sch), with other groups and
+  // [letters] taken away ({consonant} - {liquid} - [hj])
+  const members = (part) => (/^\[(.*)\]$/.test(part) ? [...part.slice(1, -1)] : part.split(/\s+/).flatMap((x) => {
+    const g = x.match(/^\{([\w-]+)\}$/);
+    if (g && !GROUPS[g[1]]) throw new Error(`morphology: no group {${g[1]}}`);
+    return g ? [...GROUPS[g[1]]] : [x];
+  }));
+  const letters = (v) => v.split(/\s+-\s+/).map((part) => new Set(members(part.trim()))).reduce((a, b) => new Set([...a].filter((x) => !b.has(x))));
+  // (an ending is written as one, -st; `-` alone: none, `.`: the next rule's)
+  const ending = (c, line) => {
+    const x = c.trim();
+    if (x !== "-" && x !== "." && !x.startsWith("-")) throw new Error(`morphology: an ending "${x}" not written -${x} in "${line}"`);
+    return piece(x === "-" || x === "." ? x : x.slice(1));
+  };
   const piece = (c) => { const m = c.trim().match(/^(\S+)(?: \[([^\]]*)\])?$/); return !m || m[1] === "-" ? { w: "", ipa: "" } : m[1] === "." ? { next: true } : { w: m[1], ipa: m[2] ?? soundOf(m[1]) }; };
   for (const line of lines) {
     let m = line.match(/^group\.([\w-]+) = (.+)$/);
-    if (m) { GROUPS[m[1]] = letters(m[2].trim()); continue; }
+    if (m) { GROUPS[m[1]] = letters(m[2].trim()); UNITS = [...new Set(Object.values(GROUPS).flatMap((g) => [...g]).filter((x) => x.length > 1))].sort((a, b) => b.length - a.length); continue; }
     if ((m = line.match(/^pattern\.([\w-]+) = (.+)$/))) { patterns[m[1]] = m[2].trim(); continue; }
     if (!(m = line.match(/^rule\.([\w-]+)(.*?) = (.*)$/))) continue;
     const head = m[2].trim(), sound = head.match(/\/([^/]*)\/$/), pattern = head.replace(/\/[^/]*\/$/, "").trim();
     const body = m[3].match(/^(umlaut\s+)?(?:-(\S+(?: \[[^\]]*\])?)\s*)?>\s*(.*)$/);
     if (!body) throw new Error(`morphology: cannot read "${line}"`);
-    (RULES[m[1]] ??= []).push({ re: new RegExp(expand(pattern) + "$"), sound: sound ? new RegExp(sound[1] + "$") : null, standard: !pattern && !sound,
-      umlaut: !!body[1], cut: body[2] ? piece(body[2]) : { w: "", ipa: "" }, ends: body[3].split("|").map(piece) });
+    // (a pattern `*ien`: a word ending so; without its * the word itself; the standard `*` alone, every word)
+    const whole = pattern && !pattern.startsWith("*");
+    const bare = (c) => c.trim().replace(/ \[[^\]]*\]$/, "");   // (as written, without its IPA: for the rules' tables)
+    const text = { head: pattern || "*", sound: sound ? sound[1] : "", cut: (body[1] ? "umlaut " : "") + (body[2] ? "-" + bare(body[2]) : ""), ends: body[3].split("|").map(bare) };
+    (RULES[m[1]] ??= []).push({ text, re: new RegExp((whole ? "^" : "") + expand(pattern.replace(/^\*/, "")) + "$"), sound: sound ? new RegExp(sound[1] + "$") : null, standard: !pattern && !sound,
+      umlaut: !!body[1], cut: body[2] ? piece(body[2]) : { w: "", ipa: "" }, ends: body[3].split("|").map((c) => ending(c, line)) });
   }
   for (const k in RULES) RULES[k].sort((a, b) => a.standard - b.standard);   // (the standard last, wherever it is written)
+  supEst = null; NAMED = { ...Object.fromEntries(Object.entries(GROUPS).map(([k, v]) => [k, [...v].join(" ")])), ...patterns };
+  PATTERN = (name) => { if (!patterns[name]) return null; const re = new RegExp(`(?:${expand(patterns[name])})$`); return { test: (w) => re.test(spelled(w)) }; };
 }
 // the rule of a kind for a word ({ w, ipa }): the stem its cut leaves and the ending for person i (or the only one)
 function byRule(kind, word, i = 0) {
-  const fits = (x) => x.re.test(word.w) && (!x.sound || x.sound.test(word.ipa)) && word.w.endsWith(x.cut.w);
+  const units = spelled(word.w);
+  const fits = (x) => x.re.test(units) && (!x.sound || x.sound.test(word.ipa)) && word.w.endsWith(x.cut.w);
   const r = (RULES[kind] ?? []).find((x) => fits(x) && !x.ends[Math.min(i, x.ends.length - 1)].next);   // (`.`: the next that fits)
   if (!r) return null;
   if (r.umlaut) word = { w: umlautWord(word.w) ?? word.w, ipa: umlautIPA(word.ipa) ?? word.ipa };   // (kam -> käm; ging stays)
@@ -221,12 +274,13 @@ export const possessive = (who) => Object.fromEntries(cells("possessive").map((c
 // an adjective's DEGREE stems: comparative (größer), superlative (größt -- am größten, der größte): the entry's
 // comparison (größer/am größten) or the rule (schneller, am schnellsten; after -d, -t, -s, -z: am ältesten), spoken as
 // the positive's sounds with the umlaut the spelling shows (größer [ˈɡʁøːsɐ]); the suppletive ones from adj.degree-ipa
+const SUP_EST = () => (supEst ??= PATTERN("sup-est") ?? (() => { throw new Error("morphology: no pattern {sup-est}"); })());
 export function degree(e, which) {
   const [cw, sw] = (e.comparison ?? "").split("/");
   const form = which === "comp" ? cw : sw?.replace(/^am /, "").replace(/en$/, "");   // (am größten -> größt)
   if (!form) {
     if (which === "comp") return join(adjStem(e, "er"), "er");
-    return join({ w: e.word, ipa: e.ipa }, /([dtsßzxaeiouäöüy]|sch)$/.test(e.word) ? "est" : "st");   // (am ältesten, am neuesten)
+    return join({ w: e.word, ipa: e.ipa }, SUP_EST().test(e.word) ? "est" : "st");   // (am ältesten, am neuesten: adjectives.txt PATTERN sup-est)
   }
   const own = cells("adj.degree-ipa").map(cell).find((c) => c.w === form);
   if (own) return own;
@@ -406,3 +460,61 @@ export const separable = (e) => parts(e).prefix;
 export const isReflexive = (e) => parts(e).refl;
 // a finite form with its separable prefix joined to it (in a subordinate clause: ..., dass er anruft)
 export const joined = (f) => (f.prefix ? { w: f.prefix.w.replace(" ", "") + f.w, ipa: "ˈ" + f.prefix.ipa.replace(/ˈ/g, "") + f.ipa.replace(/ˈ/g, "") } : f);
+
+// ---- THE RULES AS TABLES (the grammar's Rules view): each kind of rule as the file writes it -- the standard first,
+// then its exceptions -- each rule with an EXAMPLE: the commonest word of `entries` (in their order) that takes it,
+// and the forms the rule makes of it, person by person (`.` -- the next rule's -- with the form that one makes).
+// -> [{ kind, persons, rules: [{ head, sound, cut, ends, standard, example: { word, from, forms } | null }] }], and
+// `named`: what a {group} or {pattern} stands for
+const RULE_INPUTS = {   // (what each kind is made from: the infinitive without its prefix, a past -- and which verbs)
+  present: (e, p) => !M[`paradigm.${p.core.w}.present`] && (!given(e, 0) || given(e, 0).w === verbForm("present", p.core, 2).w) && p.core,
+  past: (e, p) => !e.forms && !M[`paradigm.${p.core.w}.past`] && p.core,
+  participle: (e, p) => !e.forms && p.core,
+  subj1: (e, p) => !M[`paradigm.${p.core.w}.subj1`] && p.core,
+  imperative: (e, p) => !(given(e, 0) && /i/.test(given(e, 0).w) && !/i/.test(p.core.w)) && p.core,   // (not sprich!: the dictionary's)
+  "past-strong": (e) => given(e, 1) && !given(e, 1).w.endsWith("te") && given(e, 1),
+  "past-mixed": (e) => given(e, 1)?.w.endsWith("te") && given(e, 1),
+  subj2: (e, p) => list("verb.subj2-own").includes(p.core.w) && !given(e, 1)?.w.endsWith("te") && given(e, 1),
+  "subj2-mixed": (e, p) => list("verb.subj2-own").includes(p.core.w) && given(e, 1)?.w.endsWith("te") && given(e, 1),
+};
+export function ruleTables(entries) {
+  // (the verbs of the examples: no prefix, not reflexive, none of their own tables -- sein, können, wissen)
+  const own = new Set(Object.keys(M).filter((k) => k.startsWith("paradigm.")).map((k) => k.split(".")[1]));
+  const verbs = entries.filter((e) => e.pos === "V" && !e.word.includes(" ", e.word.startsWith("sich ") ? 5 : 0)).map((e) => ({ e, p: parts(e) }))
+    .filter((x) => !x.p.prefix && !x.p.refl && !own.has(x.p.core.w) && !["haben", "werden"].includes(x.p.core.w));
+  const adjs = entries.filter((e) => e.pos === "AN" && !e.word.includes(" "));
+  const used = (kind, w, i) => {   // (the rule a word takes for person i: its index)
+    const units = spelled(w.w);
+    return RULES[kind].findIndex((x) => x.re.test(units) && (!x.sound || x.sound.test(w.ipa)) && w.w.endsWith(x.cut.w) && !x.ends[Math.min(i, x.ends.length - 1)].next);
+  };
+  return { named: NAMED, tables: Object.entries(RULES).map(([kind, rules]) => {
+    const persons = Math.max(...rules.map((r) => r.ends.length));
+    const cands = kind === "adj-stem" ? adjs.map((e) => ({ e, w: { w: e.word, ipa: e.ipa } })) : verbs.map(({ e, p }) => ({ e, w: RULE_INPUTS[kind]?.(e, p) })).filter((x) => x.w);
+    const formOf = (e, w, i) => {
+      if (kind === "participle") return participle(e).w;   // (with its ge-: gesagt, gekniet)
+      if (kind !== "adj-stem") return verbForm(kind, w, i)?.w ?? "";
+      const x = byRule(kind, w); return x ? x.stem.w + x.end.w + "e" : w.w;   // (the stem before an ending: dunkl-e)
+    };
+    const order = [...rules.keys()].sort((a, b) => rules[b].standard - rules[a].standard);   // (the standard first)
+    return { kind, persons, rules: order.map((k) => {
+      const r = rules[k], ns = [...Array(persons).keys()];
+      const hit = cands.find(({ w }) => (r.standard ? ns.every((i) => used(kind, w, i) === k) : ns.some((i) => used(kind, w, i) === k)));
+      const example = hit ? { word: hit.e.word, from: hit.w.w, forms: ns.map((i) => formOf(hit.e, hit.w, i)) } : null;
+      return { ...r.text, standard: r.standard, example };
+    }) };
+  }) };
+}
+
+// (a line of the files as written: a tense's chain, with its alternatives -- verb.subj2 / werden.subj2 + inf)
+export const raw = (key) => M[key] ?? null;
+
+// ---- A TABLE AS WRITTEN (the grammar's Rules view): the lines of a group -- `det.def`, `pron`, `ending.adj.weak`,
+// `paradigm.sein.present` (one line) -- in the file's order, each its key and its cells' forms without their IPA
+export function table(prefix) {
+  const out = [];
+  for (const k of Object.keys(M)) {
+    if (k !== prefix && !k.startsWith(prefix + ".")) continue;
+    out.push({ key: k.slice(prefix.length + 1), cells: M[k].split("|").map((c) => c.trim().replace(/ \[[^\]]*\](?= \/|$)/g, "").replace(/ \/ .*$/, "")) });
+  }
+  return out;
+}

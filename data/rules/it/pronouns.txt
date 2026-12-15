@@ -1,0 +1,57 @@
+# THE PRONOUNS. Every `@pron:` row is the realizer's own (rules/it/neutral.txt `pron`, tools/deutsch/grammarcheck.mjs).
+
+# the subject is usually left out (parlo = I speak); the stressed form after a preposition, for stress (con me, a lui)
+pron.personal:
+columns = soggetto | oggetto diretto | oggetto indiretto | possessivo | dopo preposizione | riflessivo
+io @pron:1sg = io | mi | mi | mio | me | mi
+tu @pron:2sg = tu | ti | ti | tuo | te | ti
+lui @pron:3sg.m = lui | lo | gli | suo | lui | si
+lei @pron:3sg.f = lei | la | le | suo | lei | si
+Lei @pron:formal = Lei | La | Le | Suo | Lei | si
+noi @pron:1pl = noi | ci | ci | nostro | noi | ci
+voi @pron:2pl = voi | vi | vi | vostro | voi | vi
+loro @pron:3pl = loro | li | gli | loro | loro | si
+
+# the object pronouns before a finite verb (lo vedo), after an infinitive, a gerund or an imperative (vederlo,
+# guardalo); indirect + direct: me lo, te lo, glielo (gli/le + lo)
+pron.object:
+order = me lo dà · te la do · glielo dico · dammelo · voglio vederlo
+# about it
+# ci: there, about it; ne: of it
+ci = ci vado · ci penso
+ne = ne voglio due · ne parliamo
+
+pron.possessive:
+columns = m. sg. | f. sg. | m. pl. | f. pl.
+io = mio | mia | miei | mie
+tu = tuo | tua | tuoi | tue
+lui, lei = suo | sua | suoi | sue
+noi = nostro | nostra | nostri | nostre
+voi = vostro | vostra | vostri | vostre
+loro = loro | loro | loro | loro
+
+pron.other:
+qualcuno @pron:someone = qualcuno
+nessuno @pron:noone = nessuno
+qualcosa @pron:something = qualcosa
+niente @pron:nothing = niente
+tutto @pron:everything = tutto
+# after the verb with non before it: non vedo nessuno, non dice niente (nessuno viene: no non)
+non ... niente, nessuno, mai = non vedo niente · non viene nessuno · non viene mai
+
+pron.relative:
+che = il libro che leggo · la donna che parla
+cui = la città in cui vivo · l'amico a cui scrivo
+il quale = la casa nella quale vivo
+chi = chi cerca trova
+quello che, ciò che = non capisco quello che dici
+
+pron.wh:
+chi = Chi è?
+che cosa, cosa = Che cosa vuoi?
+quale = Quale preferisci?
+dove = Dove abiti?
+quando = Quando arrivi?
+come = Come stai?
+perché = Perché no?
+quanto = Quanto costa? · Quanti anni hai?

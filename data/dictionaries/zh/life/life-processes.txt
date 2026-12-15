@@ -145,7 +145,6 @@
 2 V 脸红 [liǎnhóng] = začervenať sa
 2 V 打|瞌睡 [dǎkēshuì] = driemať
 2 N 清醒 [qīngxǐng], - = bdenie
-3 PHR 冬眠 [dōngmián] = prezimovať
 3 V 觉醒 [juéxǐng] = prebudiť sa
 3 V 唤醒 [huànxǐng] = budiť
 3 N 疲倦 [píjuàn], - = únava
@@ -252,7 +251,6 @@
 1 AN 饿 [è] = hladný
 1 AN 渴 [kě] = smädný
 1 AN 口渴 [kǒukě] = smädný
-1 PHR 慢慢吃 [mànmàn chī] = dobrú chuť
 1 V 喂 [wèi] = kŕmiť
 1 N 食物 [shíwù], 种 = potrava
 1 N 营养 [yíngyǎng], - = výživa
@@ -264,7 +262,6 @@
 2 V 渴死 [kěsǐ] = zomrieť od smädu
 2 N 食欲 [shíyù], - = chuť do jedla
 2 N 胃口 [wèikǒu], - = chuť do jedla
-2 PHR 请慢用 [qǐng mànyòng] = dobrú chuť
 2 V 吸 [xī] = sať
 2 V 喂|奶 [wèinǎi] = dojčiť
 2 V 喂养 [wèiyǎng] = živiť

@@ -142,7 +142,8 @@ def parse_line(s, lang="en"):
 
 def files(lang):
     root = check.dict_dir(lang)
-    return sorted(os.path.join(dp, f) for dp, _, fs in os.walk(root) for f in fs if f.endswith(".txt") and "/_" not in dp and "/rules" not in dp and dp != root)   # (the topic folders only: not ui.txt, not the rules)
+    return sorted(os.path.join(dp, f) for dp, _, fs in os.walk(root) for f in fs if f.endswith(".txt") and "/_" not in dp and "/rules" not in dp and dp != root) + \
+        [p for p in [check.phrases_file(lang)] if os.path.exists(p)]   # (the topic folders only: not ui.txt, not the rules -- and the phrases, a file of their own)
 
 
 def derive_adverbs(lang, root, idx, rows, said, seen, cols):
@@ -195,12 +196,16 @@ def main(lang):
     idx, bad, n, said, seen, rows = concepts.read(), 0, 0, set(), {}, []
     for f in files(lang):
         rel = os.path.relpath(f, root); cat = os.path.splitext(rel)[0]; family = None; own = cat in OWN_TOPICS; heading = ""
+        phrases = f == check.phrases_file(lang)
         for i, s in enumerate(open(f, encoding="utf-8"), 1):
             s = s.rstrip("\n")
             if s.startswith("#"): heading = s[1:].strip()
             if not s.strip() or s.startswith("#"): continue
+            if phrases: cat = check.category(f, heading, root)
             try: d = parse_line(s, lang)
             except Bad as e: print(f"{lang}/{rel}:{i}: {e}\n    {s}"); bad += 1; continue
+            if phrases != (d["pos"] == "PHR") and not own: print(f"{lang}/{rel}:{i}: " + ("only phrases here" if phrases else f"a phrase belongs in data/phrases/{lang}.txt")); bad += 1
+            if phrases and not cat: print(f"{lang}/{rel}:{i}: a phrase under no `# folder/file` topic"); bad += 1
             k = (d["pos"], d["sk"])
             if k not in idx and not own: print(f"{lang}/{rel}:{i}: {d['pos']} {d['sk']} is no concept"); bad += 1
             dup = (d["word"], d["pos"], d["sk"])

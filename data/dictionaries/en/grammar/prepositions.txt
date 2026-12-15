@@ -56,9 +56,6 @@
 1 PRE on [ɒn] = na (navrchu)
 1 PRE in [ɪn] = v
 
-# more
-2 PHR regardless of [rɪˈɡɑːdləs əv] = bez ohľadu na
-
 # language-specific closed words (no Slovak word: a description)
 1 PRE into [ˈɪntuː] = do
 1 PRE more than [ˈmɔː ðən] = viac ako

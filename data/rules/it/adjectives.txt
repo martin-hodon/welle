@@ -1,9 +1,45 @@
 # THE ORDER OF ADJECTIVES IN ITALIAN (engine/adjorder.js): where two or more adjectives of different kinds (world/
 # adjorder.txt) stand around one noun. A list of one kind keeps its order and its comma (the realizer's).
-#   NEAR kinds ...    the kinds by their distance from the noun, the nearest first -- before the noun the farthest comes
-#                     first, after it the nearest (one ranking, both sides: the mirror order of the Romance languages)
-#   AFTER kinds ...   the kinds that follow the noun (the rest precede it; a language with a word list of its own --
-#                     <lang>/rules/neutral.txt `list before` -- keeps that list before)
-#   BARE kinds ...    (Chinese) the kinds said without 的, right before the noun, after those with 的
-NEAR material origin colour shape age quality size opinion       -- una macchina tedesca rossa (the most defining nearest)
-AFTER material origin colour shape age quality size opinion       -- (bello, vecchio, grande ... before: neutral.txt `list before`)
+#
+# THE ORDER as the words stand in the sentence, a kind a line -- `noun` the noun's place: the kinds above it come before
+# the noun (the top one the farthest from it), those below it after the noun (the first the nearest). Each line: the
+# kind, after `--` a word of it (krásny, veľký ... stôl in this language) for reading only.
+# (a word list of the language's own -- rules/neutral.txt `list before` -- puts those few before the noun, in the
+#  same order: the farthest first)
+#
+noun         -- tavolo
+material     -- di legno
+origin       -- tedesco
+colour       -- rosso
+shape        -- rotondo
+age          -- vecchio
+quality      -- caldo
+size         -- grande
+opinion      -- bello
+#   e.g. una macchina tedesca rossa (the most defining nearest)
+
+# ---- the forms (js/deutsch/it/morph.js adjForm; every `@` row is what it makes: tools/deutsch/grammarcheck.mjs) --------
+# an adjective agrees with its noun; most stand after it (una macchina rossa), a few common ones before (bello, buono,
+# grande, piccolo, nuovo, vecchio: una bella casa)
+adj.agreement:
+columns = m. sg. | f. sg. | m. pl. | f. pl.
+-o @agree:rosso = rosso | rossa | rossi | rosse
+-e @agree:verde = verde | verde | verdi | verdi
+-co @agree:bianco = bianco | bianca | bianchi | bianche
+-go @agree:lungo = lungo | lunga | lunghi | lunghe
+-io @agree:vecchio = vecchio | vecchia | vecchi | vecchie
+unchanged @agree:blu = blu | blu | blu | blu
+
+# before the noun bello and buono change like the article (bel libro, bello stile, begli occhi; buon giorno)
+adj.short:
+bello = un bel libro · un bello stile · un bell'uomo · dei bei libri · dei begli occhi
+buono = un buon amico · una buona idea · buon'idea
+grande = un gran piacere
+
+# più / meno ... di (che before an adjective, a verb, a phrase); the superlative: the article and più; -issimo: very
+adj.comparison:
+columns = comparativo | superlativo
+alto = più alto di | il più alto
+interessante = più interessante di | il più interessante
+uguale = alto come · tanto alto quanto | -
+molto = molto alto | altissimo

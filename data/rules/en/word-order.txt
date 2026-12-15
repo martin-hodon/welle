@@ -1,0 +1,23 @@
+# THE WORD ORDER (the realizer's: js/deutsch/en/realize.js). Fixed: subject, verb, object -- the order tells who does
+# what. A table a group, as the Rules view shows it; the order of adjectives: adjectives.txt.
+
+order.sentence:
+columns = subject | verb | object | place, time
+statement = Mary | reads | a book | in the park every evening
+two objects = I | gave | my brother a book | yesterday
+time first = Tomorrow I | am leaving | - | -
+
+# a question: the helping verb (or do) before the subject; a question word first
+order.question:
+yes / no = Do you live here? · Is she coming? · Have you seen it? · Can you swim?
+question word = Where do you live? · What is he doing? · Why did you go?
+subject question = Who lives here? · What happened?
+
+order.negation:
+not = I do not (don't) know. · He isn't here. · I haven't seen it. · I can't swim.
+never, nothing = I never smoke. · I saw nothing. · I didn't see anything.
+
+# adverbs of frequency before the main verb, after be and the helping verb; manner, place, time after the object
+order.adverbs:
+frequency = I often read. · She is always late. · I have never seen it.
+manner, place, time = He speaks English well. · I met him in London last year.

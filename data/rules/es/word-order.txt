@@ -1,0 +1,32 @@
+# THE WORD ORDER (the realizer's: js/deutsch/es/realize.js). A table a group, as the Rules view shows it
+# (js/deutsch/engine/grammarfile.js); the order of adjectives: adjectives.txt.
+
+# subject, verb, object; the subject is often left out (the verb tells it), and may follow the verb
+order.sentence:
+columns = sujeto | verbo | objeto | resto
+statement = María | lee | un libro | en el parque
+no subject = - | Leo | un libro | por la noche
+time first = Hoy | no trabajo | - | -
+
+# a question: the same order and the voice rising, or the verb before the subject; a question word first; ¿ at its start
+order.question:
+yes / no = ¿Vienes mañana? · ¿Habla usted español?
+question word = ¿Dónde vives? · ¿Qué quiere tu hermano?
+
+# no right before the verb (and its object pronouns); a second negative word after the verb
+order.negation:
+no = No hablo inglés. · No lo sé.
+no ... nada / nunca / nadie = No veo nada. · No viene nunca. · No conozco a nadie.
+nunca first = Nunca viene.
+
+# the object pronouns: before the finite verb, after (and written with) an infinitive, a gerund, an affirmative imperative
+order.pronouns:
+finite verb = Lo veo. · Me lo da. · No te lo digo.
+infinitive = Quiero verlo. · Lo quiero ver.
+gerund = Estoy leyéndolo. · Lo estoy leyendo.
+imperative = ¡Dámelo! · ¡No me lo des!
+
+# adverbs: often after the verb; también, nunca, ya before it
+order.adverbs:
+after the verb = Habla bien. · Come mucho.
+before the verb = Ya lo sé. · Nunca llega tarde. · También viene.

@@ -18,7 +18,6 @@
 - 3 N die Ur|zeit [ˈuːɐtsaɪt], Urzeiten = pravek
 1 N der Moment [moˈmɛnt], Momente = okamih, chvíľa
 - 2 AN momentan [momɛnˈtaːn] = momentálny, momentálne
-- 2 PHR im Moment [ɪm moˈmɛnt] = práve teraz
 1 N die Sekunde [zeˈkʊndə], Sekunden = sekunda
 1 N die Minute [miˈnuːtə], Minuten = minúta
 - 3 AN minuten|lang [miˈnuːtənlaŋ] = minútový, trvajúci minúty
@@ -28,7 +27,6 @@
 - 3 AN stünd|lich [ˈʃtʏntlɪç] = hodinový, každú hodinu
 1 N der Tag [taːk], Tage = deň
 - 2 AN täg|lich [ˈtɛːklɪç] = denný, každý deň
-- 2 PHR eines Tages [ˈaɪnəs ˈtaːɡəs] = jedného dňa, raz
 - 2 AV tags|über [ˈtaːksyːbɐ] = cez deň
 - 2 N der Folge|tag [ˈfɔlɡətaːk], Folgetage = nasledujúci deň
 - 3 N die Tages|zeit [ˈtaːɡəstsaɪt], Tageszeiten = denná doba
@@ -38,7 +36,6 @@
 - 3 N der Vor|tag [ˈfoːɐtaːk], Vortage = predchádzajúci deň
 1 N die Nacht [naxt], Nächte = noc
 - 2 N die Mitternacht [ˈmɪtɐnaxt], Mitternächte = polnoc
-- 2 PHR über Nacht [ˈyːbɐ naxt] = cez noc
 - 2 AV nachts [naxts] = v noci
 - 2 V über|nachten [yːbɐˈnaxtən], hat (bei D) = prenocovať
 - 2 N die Über|nachtung [yːbɐˈnaxtʊŋ], Übernachtungen = nocľah, ubytovanie
@@ -116,13 +113,9 @@
 - 2 AV abends [ˈaːbənts] = večer, podvečer
 - 2 N der Feier|abend [ˈfaɪɐaːbənt], Feierabende = koniec pracovnej doby, voľný večer
 1 AV heute [ˈhɔʏtə] = dnes
-- 1 PHR heute Abend [ˈhɔʏtə ˈaːbənt] = dnes večer
 - 2 AN heutig [ˈhɔʏtɪç] = dnešný
-- 2 PHR heute Morgen [ˈhɔʏtə ˈmɔʁɡən] = dnes ráno
-- 2 PHR heute Nacht [ˈhɔʏtə ˈnaxt] = dnes v noci
 - 2 AV heut|zu|tage [ˈhɔʏtsutaːɡə] = v dnešnej dobe, dnes
 1 AV gestern [ˈɡɛstɐn] = včera
-- 1 PHR gestern Abend [ˈɡɛstɐn ˈaːbənt] = včera večer
 - 2 AV vor|gestern [ˈfoːɐɡɛstɐn] = predvčerom
 1 AV morgen [ˈmɔʁɡən] = zajtra
 - 2 AV über|morgen [ˈyːbɐmɔʁɡən] = pozajtra
@@ -142,7 +135,7 @@
 # timing-adverbs
 1 AV jetzt [jɛtst] = teraz
 1 AV dann [dan] = potom, vtedy
-1 AV bald [balt] = čoskoro, skoro
+1 AV bald [balt], eher/am ehesten = čoskoro, skoro
 - 2 AV eher [ˈeːɐ] = skôr
 - 3 AN baldig [ˈbaldɪç] = skorý, nastávajúci
 1 AN spät [ʃpɛːt], später/am spätesten = neskorý, neskoro
@@ -156,18 +149,13 @@
 - 3 N die Pünktlich|keit [ˈpʏŋktlɪçkaɪt], - = dochvíľnosť, presnosť
 1 AV schon [ʃoːn] = už, predsa
 1 AV noch [nɔx] = ešte, stále
-- 1 PHR noch einmal [nɔx ˈaɪnmaːl] = ešte raz
 1 AV wieder [ˈviːdɐ] = znova, opäť
 - 3 AN wieder|kehrend [ˈviːdɐkeːʁənt] = opakujúci sa
 - 3 AV wiederum [ˈviːdəʁʊm] = opäť, zasa
 1 AV nie [niː] = nikdy
 1 AV immer [ˈɪmɐ] = vždy
-- 1 PHR immer noch [ˈɪmɐ nɔx] = stále, ešte stále
-- 1 PHR immer wieder [ˈɪmɐ ˈviːdɐ] = stále znova, opakovane
-- 1 PHR für immer [fyːɐ ˈɪmɐ] = navždy
 - 2 AV immer|hin [ˈɪmɐhɪn] = predsa len, aspoň
-- 3 PHR wann auch immer [van aʊx ˈɪmɐ] = kedykoľvek
-1 AV oft [ɔft] = často
+1 AV oft [ɔft], öfter/am häufigsten = často
 - 2 AV öfter [ˈœftɐ] = častejšie, viackrát
 - 3 AV oft|mals [ˈɔftmaːls] = často, mnohokrát
 1 AV manch|mal [ˈmançmaːl] = občas, niekedy
@@ -177,12 +165,8 @@
 - 2 N die Gelegen|heit [ɡəˈleːɡənhaɪt], Gelegenheiten = príležitosť
 2 AV normaler|weise [nɔʁˈmaːlɐvaɪzə] = zvyčajne, normálne
 2 AV allmählich [alˈmɛːlɪç] = postupne, pomaly
-- 2 PHR nach und nach [naːx ʊnt ˈnaːx] = postupne, pomaly
 2 AV inzwischen [ɪnˈtsvɪʃən] = medzitým, zatiaľ
 2 AV kürz|lich [ˈkʏʁtslɪç] = nedávno
-- 2 PHR vor Kurzem [foːɐ ˈkʊʁtsəm] = nedávno
-- 2 PHR in Kürze [ɪn ˈkʏʁtsə] = čoskoro, v krátkom čase
-- 2 PHR in letzter Zeit [ɪn ˈlɛtstɐ tsaɪt] = v poslednom čase
 2 AV an|fangs [ˈanfaŋs] = spočiatku, zo začiatku
 2 AV schließ|lich [ˈʃliːslɪç] = nakoniec, napokon
 2 AV am Ende [am ˈɛndə] = nakoniec
@@ -203,7 +187,6 @@
 - 2 AN vor|über|gehend [foˈʁyːbɐɡeːənt] = dočasný, prechodný
 1 PRE nach [naːx], D = po, do, podľa
 - 1 AV da|nach [daˈnaːx] = potom, po tom
-- 2 PHR kurz danach [kʊʁts daˈnaːx] = krátko nato
 1 PRE während [ˈvɛːʁənt], G = počas
 - 1 CON während [ˈvɛːʁənt] = zatiaľ čo, kým
 1 PRE bis [bɪs], A = do, až do
@@ -263,7 +246,6 @@
 - 3 AN periodisch [peʁiˈoːdɪʃ] = periodický, pravidelný
 3 N die Halb|zeit [ˈhalptsaɪt], Halbzeiten = polčas
 3 N die Kürze [ˈkʏʁtsə], - = krátkosť, stručnosť
-3 PHR ein Leben lang [aɪn ˈleːbən laŋ] = za celý život
 3 AN einstweilig [ˈaɪnstvaɪlɪç] = dočasný
 
 # months

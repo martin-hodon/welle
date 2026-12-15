@@ -16,13 +16,10 @@
 1 P cokolwiek [tsɔˈkɔlvʲɛk] = čokoľvek
 1 P coś [tsɔɕ] = čosi
 1 P wszystko [ˈfʂɨstkɔ] = všetko
-1 PHR przede wszystkim [ˈpʂɛdɛ ˈfʂɨstkim] = predovšetkým
 1 N sytuacja [sɨtuˈatsja], ż, sytuacje = situácia
 1 N stan [stan], m, stany = stav
 1 N warunek [vaˈrunɛk], m, warunki = podmienka
 1 N przypadek [pʂɨˈpadɛk], m, przypadki = prípad
-1 PHR w każdym razie [f ˈkaʐdɨm ˈraʑɛ] = v každom prípade
-1 PHR w żadnym wypadku [v ˈʐadnɨm vɨˈpatku] = v žiadnom prípade
 1 N przypadek [pʂɨˈpadɛk], m, przypadki = náhoda
 1 V nazywać się [naˈzɨvatɕ ɕɛ], nazwać się = volať sa
 1 AN ważny [ˈvaʐnɨ] = platný
@@ -33,10 +30,8 @@
 2 V chybiać [ˈxɨbʲatɕ], chybić (D) = netrafiť
 2 N istota [iˈstɔta], ż, istoty = bytosť
 2 N nie|obecność [ɲɛɔˈbɛtsnɔɕtɕ], ż, nieobecności = neprítomnosť
-2 PHR dochodzić do skutku [dɔˈxɔdʑitɕ dɔ ˈskutku] = uskutočniť sa
 2 AN warunkowy [varuŋˈkɔvɨ] = podmienený
 2 N okoliczność [ɔkɔˈlitʂnɔɕtɕ], ż, okoliczności = okolnosť
-2 PHR w pewnych okolicznościach [f ˈpɛvnɨx ɔkɔliˈtʂnɔɕtɕax] = za určitých okolností
 2 AN przypadkowy [pʂɨpatˈkɔvɨ] = náhodný
 2 AN losowy [lɔˈsɔvɨ] = náhodný
 2 V obowiązywać [ɔbɔvʲɔ̃ˈzɨvatɕ], - = platiť
@@ -189,7 +184,6 @@
 2 N przy|wrócenie [pʂɨvruˈtsɛɲɛ], n, przywrócenia = obnovenie
 2 V od|nawiać [ɔdˈnavʲatɕ], odnowić = obnoviť (nahradiť novým)
 2 N od|nowa [ɔdˈnɔva], ż, odnowy = obnova
-2 PHR cofnąć [ˈtsɔfnɔɲtɕ] = zrušiť
 2 AN zmienny [ˈzmʲɛnːɨ] = premenlivý
 2 AN zmieniający się [zmʲɛɲaˈjɔntsɨ ɕɛ] = meniaci sa
 2 N prze|miana [pʂɛˈmʲana], ż, przemiany = premena
@@ -342,7 +336,6 @@
 1 AN podobny [pɔˈdɔbnɨ] = podobný
 1 AN inny [ˈinːɨ] = iný
 1 AV inaczej [iˈnatʂɛj] = inak (iným spôsobom)
-1 PHR między innymi [ˈmʲɛndzɨ ˈinːɨmʲi] = okrem iného
 1 N przeciwieństwo [pʂɛtɕiˈvʲɛɲstfɔ], n, przeciwieństwa = opak
 1 AN od|powiedni [ɔtpɔˈvʲɛdɲi] = zodpovedajúci
 1 V zgadzać się [ˈzɡadzatɕ ɕɛ], zgodzić się (z + N) = zhodovať sa
@@ -359,11 +352,9 @@
 2 AN przeciwny [pʂɛˈtɕivnɨ] = opačný
 2 AN odwrotny [ɔdˈvrɔtnɨ] = opačný
 2 N po|równanie [pɔruvˈnaɲɛ], n, porównania = porovnanie
-2 PHR w porównaniu z [f pɔruvˈnaɲu z] = v porovnaní s
 2 V od|powiadać [ɔtpɔˈvʲadatɕ], odpowiedzieć (C) = zodpovedať
 2 AN odpowiadający [ɔtpɔvʲaˈdajɔntsɨ] = zodpovedajúci
 2 N przeciwieństwo [pʂɛtɕiˈvʲɛɲstfɔ], n, przeciwieństwa = protiklad
-2 PHR w przeciwieństwie do [f pʂɛtɕiˈvʲɛɲstfʲɛ dɔ] = na rozdiel od
 2 N zgoda [ˈzɡɔda], ż, zgody = zhoda
 2 N zgodność [ˈzɡɔdnɔɕtɕ], ż, zgodności = zhoda
 2 N wspólna cecha [ˈfspulna ˈtsɛxa], ż, wspólne cechy = spoločná črta
@@ -386,10 +377,8 @@
 1 N rodzaj [ˈrɔdzaj], m, rodzaje = druh
 1 N typ [tɨp], m, typy = typ
 1 N sposób [ˈspɔsup], m, sposoby = spôsob
-1 PHR w ten sposób [f tɛn ˈspɔsup] = takto
 1 N środek [ˈɕrɔdɛk], m, środki = prostriedok
 1 N przykład [ˈpʂɨkwat], m, przykłady = príklad
-1 PHR na przykład [na ˈpʂɨkwat] = napríklad
 1 AV na przykład [na ˈpʂɨkwat] = napríklad
 1 N grupa [ˈɡrupa], ż, grupy = skupina
 1 N zdanie [ˈzdaɲɛ], n, zdania = veta
@@ -402,7 +391,6 @@
 2 N gatunek [ɡaˈtunɛk], m, gatunki = druh
 2 AN nowoczesny [nɔvɔˈtʂɛsnɨ] = novodobý
 2 N kategoria [katɛˈɡɔrja], ż, kategorie = kategória
-2 PHR sposób [ˈspɔsup] = spôsob
 2 V prze|kazywać [pʂɛkaˈzɨvatɕ], przekazać = sprostredkovať
 2 AN nie|bywały [ɲɛbɨˈvawɨ] = bezprecedentný
 2 N kolejność [kɔˈlɛjnɔɕtɕ], ż, kolejności = poradie
@@ -462,8 +450,6 @@
 2 N za|leżność [zaˈlɛʐnɔɕtɕ], ż, zależności = závislosť (vzťah)
 2 N relacja [rɛˈlatsja], ż, relacje = vzťah
 2 V otrzymywać [ɔtʂɨˈmɨvatɕ], otrzymać = odoberať
-2 PHR ze względu na [zɛ ˈvzɡlɛndu na] = vzhľadom na
-2 PHR w odniesieniu do [v ɔdɲɛˈɕɛɲu dɔ] = vzhľadom na
 2 N związek [ˈzvʲɔ̃zɛk], m, związki = súvislosť
 2 N po|wiązanie [pɔvʲɔ̃ˈzaɲɛ], n, powiązania = súvislosť
 2 N pod|łączenie [pɔdwɔnˈtʂɛɲɛ], n, podłączenia = pripojenie
@@ -611,7 +597,6 @@
 2 N opór [ˈɔpur], m, opory = odpor
 2 AN od|porny [ɔtˈpɔrnɨ] (na + B) = odolný
 2 N kryzys [ˈkrɨzɨs], m, kryzysy = kríza
-2 PHR do dyspozycji [dɔ dɨspɔˈzɨtsji] = k dispozícii
 2 N dostęp [ˈdɔstɛmp], m, dostępy = prístup
 2 N odstęp [ˈɔtstɛmp], m, odstępy = odstup
 2 N otoczenie [ɔtɔˈtʂɛɲɛ], n, otoczenia = okolie
@@ -651,7 +636,6 @@
 
 # transfer-basic-verbs
 1 V dawać [ˈdavatɕ], dać (C) = dať
-1 PHR jest [jɛst] = je
 1 N wynik [ˈvɨɲik], m, wyniki = výsledok
 1 V oddawać [ɔdˈdavatɕ], oddać (C) = odovzdať
 1 V podawać [pɔˈdavatɕ], podać = udať
@@ -867,8 +851,6 @@
 2 N regulacja [rɛɡuˈlatsja], ż, regulacje = úprava
 2 N dostosowanie [dɔstɔsɔˈvaɲɛ], n, dostosowania = úprava
 2 N reguła [rɛˈɡuwa], ż, reguły = pravidlo
-2 PHR z reguły [z rɛˈɡuwɨ] = spravidla
-2 PHR zazwyczaj [zaˈzvɨtʂaj] = spravidla
 2 V przedstawiać [pʂɛtˈstavʲatɕ], przedstawić = predložiť
 2 V okazywać [ɔkaˈzɨvatɕ], okazać = predložiť
 2 N szablon [ˈʂablɔn], m, szablony = predloha

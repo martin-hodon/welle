@@ -27,11 +27,13 @@ COLS = ["category", "root", "derived", "freq", "pos", "article", "word", "plural
 def main():
     rows, root, said, seen = [], None, set(), {}
     for path in check.files([]):
-        cat = os.path.splitext(os.path.relpath(path, check.ROOT))[0].replace(os.sep, "/")
+        heading = ""
         for n, s in enumerate(open(path, encoding="utf-8"), 1):
             s = s.rstrip("\n")
+            if s.startswith("#"): heading = s[1:].strip()
             if not s.strip() or s.startswith("#"):
                 continue
+            cat = check.category(path, heading, check.ROOT)
             try:
                 d = check.parse_line(s)
             except check.Bad as e:

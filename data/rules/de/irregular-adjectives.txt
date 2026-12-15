@@ -1,0 +1,37 @@
+# THE IRREGULAR COMPARISON (the grammar page's list, engine/lists.js): the adjectives and adverbs whose comparative and
+# superlative no rule makes -- the rule: + -er, am + -sten (schnell, schneller, am schnellsten; am ältesten after -d,
+# -t, -s, -z: adjectives.txt PATTERN sup-est). By group: a line `name:`, then a word a line, `word = comparative /
+# am superlative` -- the dictionary's (tools/deutsch/check.py: the same); an empty line ends a group.
+
+another word:
+gut       = besser / am besten
+viel      = mehr / am meisten
+gern      = lieber / am liebsten
+bald      = eher / am ehesten
+hoch      = höher / am höchsten
+nah       = näher / am nächsten
+oft       = öfter / am häufigsten
+
+umlaut:
+groß      = größer / am größten
+alt       = älter / am ältesten
+jung      = jünger / am jüngsten
+lang      = länger / am längsten
+kurz      = kürzer / am kürzesten
+warm      = wärmer / am wärmsten
+kalt      = kälter / am kältesten
+stark     = stärker / am stärksten
+schwach   = schwächer / am schwächsten
+arm       = ärmer / am ärmsten
+krank     = kränker / am kränksten
+gesund    = gesünder / am gesündesten
+ungesund  = ungesünder / am ungesündesten
+hart      = härter / am härtesten
+scharf    = schärfer / am schärfsten
+klug      = klüger / am klügsten
+dumm      = dümmer / am dümmsten
+schwarz   = schwärzer / am schwärzesten
+grob      = gröber / am gröbsten
+fromm     = frömmer / am frömmsten
+arg       = ärger / am ärgsten
+bang      = bänger / am bängsten

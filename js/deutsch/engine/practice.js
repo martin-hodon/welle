@@ -36,6 +36,7 @@ import { loadSentences } from "./sentences.js";
 import { sayerFor } from "./say.js";
 import { structuresOf, structureList, loadStructures, IMPLIED, labelOf } from "./structures.js";
 import { createBuilder } from "./build.js";
+import { parseAdjOrder } from "./adjorder.js";
 import { createParser } from "./parse.js";
 import { treeOf, plainTree } from "./tree.js";
 import { parseForms, formsQuestion, locate, planWords } from "./forms.js";
@@ -270,7 +271,7 @@ export function createPractice({ loadLang }) {
     const target = structure === "all" ? null : structure;
     let rungs = !target || b.stepFor(target) ? b.ladder({ target }) : null;
     if (!rungs && target) { const L = await light(lang); for (const p of shuffled(await declared(lang, target))) if ((rungs = sayPlan(L, p) && b.unbuild({ seq: p.seq, clauses: p.clauses })) && rungs.length > 1) break; }
-    return rungs ? withTree(shown(rungs, d, await notes(lang)), rungs.at(-1), await light(lang)) : null;
+    return rungs ? withTree(shown(rungs, d, await notes(lang), await adjLines(lang, d)), rungs.at(-1), await light(lang)) : null;
   }
   // (the last rung's tree, engine/tree.js: its words joined, a rule a node -- the parts found by saying the plan again
   //  without each, with the exact realizer the rungs were said by)
@@ -281,13 +282,25 @@ export function createPractice({ loadLang }) {
     out.tree = tree ? { root: tree, words: out.at(-1).words } : null;
     return out;
   }
+  // (THE ADJECTIVE ORDER line by line, for its rule on the ladder: the kinds before the noun, the farthest first; the noun;
+//  the kinds after it, the nearest first -- <lang>/rules/adjectives.txt, its lines as they stand (engine/adjorder.js
+//  parseAdjOrder); each kind with a word of it in the language: krásny schön, stôl Tisch)
+  const ADJ_EXAMPLE = { opinion: "krásny", size: "veľký", quality: "teplý", age: "starý", shape: "okrúhly", colour: "červený", origin: "nemecký", material: "drevený" };
+  const adjLines = (lang, d) => cached(`adjlines|${lang}`, async () => {
+    const r = await fetch(`data/rules/${lang}/adjectives.txt`).catch(() => null);
+    const { before, after } = parseAdjOrder(r?.ok ? await r.text() : "");
+    if (!before.length && !after.length) return null;
+    const word = (pos, cid) => d.entries.filter((e) => e.pos === pos && [].concat(e.sk).includes(cid)).sort((a, b) => a.freq - b.freq)[0]?.word ?? "";
+    const of = (k) => ({ kind: k, word: word("AN", ADJ_EXAMPLE[k]) });
+    return [...before.map(of), { kind: null, word: word("N", "stôl") }, ...after.map(of)];
+  });
   // (the rungs as the page shows them: the words by part of speech, those a step brought marked, its rules)
-  function shown(rungs, d, ns) {
+  function shown(rungs, d, ns, al = null) {
     let before = [];
     return rungs.map((r) => {
       const words = tagged({ plan: r.plan, said: r.said }, d), now = words.map((x) => x.w.toLocaleLowerCase()), kept = common(before, now);
       before = now;
-      return { step: r.step, text: r.said.text, ipa: r.said.ipa, words: words.map((x, i) => ({ ...x, changed: r.step !== "base" && isWord(x) && !kept.has(i) })), shows: r.shows.map((name) => ({ name, label: labelOf(name), note: ns.get(name) ?? null })) };
+      return { step: r.step, text: r.said.text, ipa: r.said.ipa, words: words.map((x, i) => ({ ...x, changed: r.step !== "base" && isWord(x) && !kept.has(i) })), shows: r.shows.map((name) => ({ name, label: labelOf(name), note: ns.get(name) ?? null, lines: name === "adjective-order" ? al : null })) };
     });
   }
 
@@ -298,7 +311,7 @@ export function createPractice({ loadLang }) {
   async function analyze(lang, level, text) {
     const p = await parser(lang), b = await builder(lang, level, true), { d } = await paradigms(lang), ns = await notes(lang);
     const r = p.parse(text.trim());
-    if (r?.exact) { const rungs = b.unbuild(r.plan); if (rungs) { const out = withTree(shown(rungs, d, ns), rungs.at(-1), await light(lang)); return { exact: true, rungs: out, tree: out.tree }; } }
+    if (r?.exact) { const rungs = b.unbuild(r.plan); if (rungs) { const out = withTree(shown(rungs, d, ns, await adjLines(lang, d)), rungs.at(-1), await light(lang)); return { exact: true, rungs: out, tree: out.tree }; } }
     const rungs = leftOut(text.trim(), r?.plan ?? { clauses: {} }, d), top = rungs.at(-1);
     return { exact: false, rungs, tree: { root: plainTree(top.words), words: top.words } };
   }

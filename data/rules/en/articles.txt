@@ -1,0 +1,30 @@
+# THE ARTICLES: a / an (one of many, said for the first time), the (the one we know); none for a general plural or an
+# uncountable noun. Every `@det:` row is the realizer's own (rules/en/neutral.txt `det`, tools/deutsch/grammarcheck.mjs).
+
+art.articles:
+the @det:def = the
+a @det:indef = a
+# an before a vowel SOUND: an apple, an hour (h silent) -- but a university, a European
+an = an apple · an hour · an umbrella · a university
+
+art.use:
+a / an = I have a car. · She is a doctor. · twice a week
+the = The car is new. · the sun · the best · the Thames · the USA
+- = I like music. · Cats are clever. · in bed · at home · by bus · on Monday
+
+art.determiners:
+# these in the plural
+this @det:this = this
+every @det:every = every
+all @det:all = all
+some @det:some = some
+both @det:both = both
+# with a countable noun
+many @det:many = many
+# with an uncountable one
+much @det:much = much
+several @det:several = several
+few @det:few = few
+little @det:little = little
+which @det:which = which
+no @det:no = no

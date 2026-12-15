@@ -1,0 +1,33 @@
+# THE ARTICLES AND DETERMINERS: they agree with the noun; le, la before a vowel or a mute h: l' (l'ami, l'heure). Every
+# `@det:` row is the realizer's own (rules/fr/neutral.txt `det`, tools/deutsch/grammarcheck.mjs).
+
+art.articles:
+columns = m. sg. | f. sg. | m. pl. | f. pl.
+défini @det:def = le | la | les | les
+indéfini @det:indef = un | une | des | des
+# some of a mass, an amount not counted (je bois du lait, elle mange de la soupe)
+partitif @det:part = du | de la | des | des
+
+# à and de with le and les make one word; not with la, l'
+prep.contractions:
+à + le = au · je vais au cinéma
+à + les = aux · aux États-Unis
+de + le = du · le livre du professeur
+de + les = des · la voiture des voisins
+
+art.determiners:
+columns = m. sg. | f. sg. | m. pl. | f. pl.
+# cet before a vowel: cet ami
+ce @det:this = ce | cette | ces | ces
+quel @det:which = quel | quelle | quels | quelles
+tout le @det:all = tout le | toute la | tous les | toutes les
+chaque @det:every = chaque | chaque | tous les | toutes les
+aucun @det:no = aucun | aucune | aucuns | aucunes
+plusieurs @det:several = plusieurs | plusieurs | plusieurs | plusieurs
+
+# after a negation, an amount, and before an adjective in the plural: de (d'), not un, une, des, du, de la
+art.use:
+de = je n'ai pas de voiture · beaucoup de livres · un kilo de pommes · de grandes maisons
+# le lundi: every Monday
+le = j'aime le café · le lundi · la France
+- = il est médecin · en France · avec plaisir

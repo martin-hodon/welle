@@ -1,0 +1,273 @@
+# PHRASES: the fixed expressions of several words (ab und zu, Schritt für Schritt), in a file of their own, apart from the
+# dictionary's words. A line is a dictionary line with POS PHR (data/dictionaries/ru/README.md); a `- ` line is a variant
+# of the phrase above it (a region's). A `# folder/file` heading names the topic of the phrases under it; their concepts
+# stand in that topic's file of data/concepts.
+
+# abstract/quality-property
+2 PHR коротко и ясно [ˈkorətkə i ˈjasnə] = stručne a jasne
+3 PHR малюсенький [mɐˈlʲusʲɪnʲkʲɪj] = drobnučký
+2 PHR кое-как [kəjɪˈkak] = ako-tak
+2 PHR худо-бедно [ˈxudə ˈbʲednə] = ako-tak
+3 PHR альфа и омега [ˈalʲfə i ɐˈmʲeɡə] = alfa a omega
+1 PHR без проблем [bʲɪs prɐˈblʲem] = bez problémov
+3 PHR до дальнейшего уведомления [də dɐlʲˈnʲejʂɨvə uvʲɪdɐˈmlʲenʲɪjə] = až do odvolania
+3 PHR до особого распоряжения [də ɐˈsobəvə rəspərʲɪˈʐɛnʲɪjə] = až do odvolania
+1 PHR в общем [v ˈopɕːɪm] = vo všeobecnosti
+2 PHR в порядке вещей [f pɐˈrʲatkʲɪ vʲɪˈɕːej] = bežné
+3 PHR тихой сапой [ˈtʲixəj ˈsapəj] = potichu
+2 PHR без лишнего шума [bʲɪz ˈlʲiʂnʲɪvə ˈʂumə] = potichu
+3 PHR русским языком [ˈruskʲɪm jɪzɨˈkom] = jasne a zreteľne
+2 PHR чётко и ясно [ˈtɕotkə i ˈjasnə] = jasne a zreteľne
+1 PHR в порядке [f pɐˈrʲatkʲɪ] = v poriadku
+2 PHR целиком и полностью [tsɨlʲɪˈkom i ˈpolnəsʲtʲju] = úplne
+2 PHR до мозга костей [də ˈmozɡə kɐˈsʲtʲej] = skrz-naskrz
+3 PHR с потрохами [s pətrɐˈxamʲɪ] = s kožou aj chlpmi
+2 PHR в общем и целом [v ˈopɕːɪm i ˈtseləm] = celkovo
+3 PHR шиворот-навыворот [ˈʂɨvərət nɐˈvɨvərət] = hore nohami
+2 PHR вверх дном [vvʲerɣ dnom] = hore nohami
+
+# abstract/quantity-number
+1 PHR большинство [bəlʲʂɨnˈstvo] = väčšina
+1 PHR меньше всего [ˈmʲenʲʂɨ fsʲɪˈvo] = najmenej
+3 PHR плюс-минус [ˈplʲus ˈmʲinus] = viac-menej
+1 PHR более или менее [ˈbolʲɪjɪ ɪlʲɪ ˈmʲenʲɪjɪ] = viac-menej
+1 PHR не менее [nʲɪ ˈmʲenʲɪjɪ] = najmenej
+1 PHR несколько [ˈnʲeskəlʲkə] = niekoľko
+1 PHR в среднем [f ˈsrʲednʲɪm] = v priemere
+2 PHR пара [ˈparə] = niekoľko
+2 PHR по частям [pə tɕɪˈsʲtʲam] = kúsok po kúsku
+2 PHR кусочек за кусочком [kuˈsotɕɪk zə kuˈsotɕkəm] = kúsok po kúsku
+
+# abstract/relation-change
+1 PHR прежде всего [ˈprʲeʐdʲɪ fsʲɪˈvo] = predovšetkým
+1 PHR в любом случае [v lʲuˈbom ˈslutɕɪjɪ] = v každom prípade
+1 PHR ни в коем случае [nʲi f ˈkojɪm ˈslutɕɪjɪ] = v žiadnom prípade
+2 PHR состояться [səstɐˈjatsə] = uskutočniť sa
+2 PHR при определённых обстоятельствах [prʲɪ ɐprʲɪdʲɪˈlʲonːɨx ɐpstɐˈjatʲɪlʲstvəx] = za určitých okolností
+2 PHR отменить [ɐtmʲɪˈnʲitʲ] = zrušiť
+1 PHR по сравнению с [pə srɐˈvnʲenʲɪju s] (Т) = v porovnaní s
+2 PHR среди прочего [srʲɪˈdʲi ˈprotɕɪvə] = okrem iného
+2 PHR как раз наоборот [kak ras nəɐbɐˈrot] = naopak
+2 PHR в отличие от [v ɐtˈlʲitɕɪjɪ ɐt] (Р) = na rozdiel od
+1 PHR таким образом [tɐˈkʲim ˈobrəzəm] = takto
+1 PHR например [nəprʲɪˈmʲer] = napríklad
+2 PHR манера [mɐˈnʲerə] = spôsob
+2 PHR в отношении [v ɐtnɐˈʂɛnʲɪɪ] (Р) = vzhľadom na
+2 PHR относительно [ɐtnɐˈsʲitʲɪlʲnə] (Р) = vzhľadom na
+2 PHR в распоряжении [v rəspərʲɪˈʐɛnʲɪɪ] (Р) = k dispozícii
+1 PHR есть [jestʲ] = je
+2 PHR как правило [kak ˈpravʲɪlə] = spravidla
+
+# abstract/space-position
+1 PHR на месте [nɐ ˈmʲestʲɪ] = na mieste
+2 PHR быть в состоянии [bɨtʲ f səstɐˈjanʲɪɪ] (+ inf) = byť schopný
+2 PHR быть способным [bɨtʲ spɐˈsobnɨm] (+ inf) = byť schopný
+2 PHR прямо рядом с [ˈprʲamə ˈrʲadəm s] (Т) = hneď vedľa
+1 PHR в сторону [f ˈstorənu] (Р) = smerom k
+1 PHR недалеко [nʲɪdəlʲɪˈko] = v blízkosti
+1 PHR мимо [ˈmʲimə] (Р) = okolo
+1 PHR на улице [nɐ ˈulʲɪtsɨ] = vonku
+2 PHR по направлению к [pə nəprɐˈvlʲenʲɪju k] (Д) = smerom k
+2 PHR поблизости [pɐˈblʲizəsʲtʲɪ] = v blízkosti
+2 PHR куда ни глянь [kuˈda nʲɪ ɡlʲanʲ] = široko-ďaleko
+2 PHR заранее [zɐˈranʲɪjɪ] = vopred
+2 PHR вперёд [fpʲɪˈrʲot] = vopred
+2 PHR на открытом воздухе [nɐ ɐtˈkrɨtəm ˈvozduxʲɪ] = vonku
+2 PHR по часовой стрелке [pə tɕɪsɐˈvoj ˈstrʲelkʲɪ] = v smere hodinových ručičiek
+2 PHR против часовой стрелки [ˈprotʲɪf tɕɪsɐˈvoj ˈstrʲelkʲɪ] = proti smeru hodinových ručičiek
+2 PHR на скорую руку [nə ˈskoruju ˈruku] = v zhone
+1 PHR в спешке [f ˈsʲpʲeʂkʲɪ] = v zhone
+2 PHR уронить [urɐˈnʲitʲ] = pustiť
+2 PHR выпустить из рук [ˈvɨpustʲɪtʲ ɪz ruk] = pustiť
+2 PHR пустить [pʊˈsʲtʲitʲ] = pustiť
+2 PHR где угодно [ɡdʲe uˈɡodnə] = kdekoľvek
+
+# abstract/time
+1 PHR сейчас [sʲɪjˈtɕas] = práve teraz
+2 PHR день и ночь [dʲenʲ i notɕ] = vo dne v noci
+1 PHR днём и ночью [dnʲom i ˈnotɕju] = vo dne v noci
+2 PHR день за днём [dʲenʲ zə dnʲom] = deň čo deň
+1 PHR изо дня в день [ɪzə dnʲa v dʲenʲ] = deň čo deň
+2 PHR без перерыва [bʲɪs pʲɪrʲɪˈrɨvə] = nepretržite
+1 PHR круглые сутки [ˈkruɡlɨjɪ ˈsutkʲɪ] = nepretržite
+1 PHR однажды [ɐdˈnaʐdɨ] = jedného dňa
+1 PHR когда-нибудь [kɐɡˈdanʲɪbutʲ] = jedného dňa
+2 PHR год за годом [ɡod zə ˈɡodəm] = rok čo rok
+2 PHR из года в год [ɪz ˈɡodə v ɡot] = rok čo rok
+2 PHR в данный момент [v ˈdanːɨj mɐˈmʲent] = práve teraz
+2 PHR за ночь [za notɕ] = cez noc
+1 PHR сегодня вечером [sʲɪˈvodnʲə ˈvʲetɕɪrəm] = dnes večer
+1 PHR сегодня утром [sʲɪˈvodnʲə ˈutrəm] = dnes ráno
+1 PHR сегодня ночью [sʲɪˈvodnʲə ˈnotɕju] = dnes v noci
+1 PHR вчера вечером [ftɕɪˈra ˈvʲetɕɪrəm] = včera večer
+2 PHR вскоре после этого [ˈfskorʲɪ ˈposlʲɪ ˈɛtəvə] = krátko nato
+1 PHR ещё раз [jɪˈɕːo ras] = ešte raz
+2 PHR ни за что на свете [nʲi zə ˈʂto nə ˈsvʲetʲɪ] = nikdy a za nič na svete
+1 PHR ни за что [nʲi zə ˈʂto] = nikdy a za nič na svete
+1 PHR всё ещё [fsʲo jɪˈɕːo] = stále
+1 PHR навсегда [nəfsʲɪɡˈda] = navždy
+1 PHR в последнее время [f pɐˈslʲednʲɪjə ˈvrʲemʲə] = v poslednom čase
+2 PHR снова и снова [ˈsnovə i ˈsnovə] = stále znova
+2 PHR в любое время [v lʲuˈbojə ˈvrʲemʲə] = kedykoľvek
+2 PHR ни с того ни с сего [nʲɪ s tɐˈvo nʲɪ s sʲɪˈvo] = zrazu
+2 PHR в один миг [v ɐˈdʲin mʲik] = zrazu
+2 PHR с этого момента [s ˈɛtəvə mɐˈmʲentə] = odteraz
+2 PHR сию же минуту [sʲɪˈju ʐɨ mʲɪˈnutu] = okamžite
+2 PHR с первой попытки [s ˈpʲervəj pɐˈpɨtkʲɪ] = hneď na prvý raz
+1 PHR с первого раза [s ˈpʲervəvə ˈrazə] = hneď na prvý raz
+2 PHR мало-помалу [ˈmalə pɐˈmalu] = postupne
+1 PHR со временем [sɐ ˈvrʲemʲɪnʲɪm] = časom
+2 PHR с течением времени [s tʲɪˈtɕenʲɪjɪm ˈvrʲemʲɪnʲɪ] = v priebehu času
+2 PHR не так давно [nʲɪ tak dɐvˈno] = nedávno
+2 PHR вскоре [ˈfskorʲɪ] = čoskoro
+2 PHR под конец [pət kɐˈnʲets] = na záver
+2 PHR в заключение [v zəklʲuˈtɕenʲɪjɪ] = na záver
+2 PHR в конечном счёте [f kɐˈnʲetɕnəm ˈɕːotʲɪ] = koniec koncov
+1 PHR в конце концов [f kɐnˈtsɛ kɐnˈtsof] = koniec koncov
+2 PHR от случая к случаю [ɐt ˈslutɕɪjə k ˈslutɕɪju] = občas
+1 PHR время от времени [ˈvrʲemʲə ɐt ˈvrʲemʲɪnʲɪ] = občas
+1 PHR время от времени [ˈvrʲemʲə ɐt ˈvrʲemʲɪnʲɪ] = z času na čas
+3 PHR там и сям [tam i sʲam] = tu a tam
+1 PHR кое-где [kəjɪˈɡdʲe] = tu a tam
+1 PHR с самого начала [s ˈsaməvə nɐˈtɕalə] = od začiatku
+2 PHR за всю жизнь [zə fsʲu ʐɨznʲ] = za celý život
+
+# cognitive/emotion
+3 PHR по счастью [pə ˈɕːastʲju] = našťastie
+1 PHR удачи [uˈdatɕɪ] = veľa šťastia
+2 PHR в лучшем случае [v ˈlutɕʂɨm ˈslutɕəjɪ] = v najlepšom prípade
+2 PHR быть в восторге [bɨtʲ v vɐˈstorɡʲɪ] = byť celý nadšený
+1 PHR в худшем случае [v ˈxudʂɨm ˈslutɕəjɪ] = v najhoršom prípade
+1 PHR мне жаль [mnʲe ʐalʲ] = je mi ľúto
+2 PHR в крайнем случае [f ˈkrajnʲɪm ˈslutɕəjɪ] = v najhoršom prípade
+2 PHR на|хмуриться [nɐˈxmurʲɪtsə] = zamračiť sa
+3 PHR хмуриться [ˈxmurʲɪtsə] = zamračiť sa
+
+# cognitive/mind-thought
+2 PHR собираться [səbʲɪˈratsə] (+ inf) = byť na pochode
+3 PHR ставить под сомнение [ˈstavʲɪtʲ pɐt sɐmˈnʲenʲɪjɪ] = spochybniť
+3 PHR рассматриваться как вариант [rɐsˈmatrʲɪvətsə kak vərʲɪˈant] = prichádzať do úvahy
+1 PHR по-моему [pɐˈmoɪmu] = podľa môjho názoru
+2 PHR по моему мнению [pə məjɪˈmu ˈmnʲenʲɪju] = podľa môjho názoru
+3 PHR быть одержимым [bɨtʲ ɐdʲɪrˈʐɨmɨm] (Т) = byť posadnutý
+1 PHR не знаю [nʲɪ ˈznaju] = neviem
+2 PHR понятия не имею [pɐˈnʲatʲɪjə nʲɪ ɪˈmʲeju] = neviem
+
+# cognitive/will-character
+3 PHR с умыслом [s ˈumɨsləm] = úmyselne
+3 PHR по недосмотру [pə nʲɪdɐˈsmotru] = omylom
+1 PHR по ошибке [pə ɐˈʂɨpkʲɪ] = omylom
+
+# grammar/conjunctions
+2 PHR и так далее [i tak ˈdalʲɪjɪ] = a tak ďalej
+1 PHR как будто [kak ˈbutːə] = akoby
+1 PHR чтобы [ˈʂtobɨ] (+ inf) = aby
+2 PHR словно [ˈslovnə] = akoby
+
+# grammar/particles-adverbs
+1 PHR без проблем [bʲɪs prɐˈblʲem] = žiadny problém
+1 PHR ничего страшного [nʲɪtɕɪˈvo ˈstraʂnəvə] = to nevadí
+1 PHR ничего [nʲɪtɕɪˈvo] = to nevadí
+2 PHR само по себе [sɐˈmo pə sʲɪˈbʲe] = vlastne
+2 PHR в сущности [f ˈsuɕːnəsʲtʲɪ] = v podstate
+1 PHR по сути [pə ˈsutʲɪ] = v podstate
+2 PHR никаких проблем [nʲɪkɐˈkʲix prɐˈblʲem] = žiadny problém
+2 PHR чёрт возьми [tɕort vɐzˈmʲi] = do kelu
+2 PHR блин [blʲin] = do kelu
+1 PHR больше не [ˈbolʲʂɨ nʲe] = už nie
+1 PHR ещё не [jɪˈɕːo nʲe] = ešte nie
+1 PHR совсем не [sɐfˈsʲem nʲe] = vôbec nie
+1 PHR не только [nʲɪ ˈtolʲkə] = nielen
+2 PHR вовсе не [ˈvofsʲɪ nʲe] = vôbec nie
+2 PHR с грехом пополам [s ɡrʲɪˈxom pəpɐˈlam] = s odretými ušami
+1 PHR даже не [ˈdaʐɨ nʲe] = ani len
+2 PHR чуть ли не [tɕutʲ lʲɪ nʲe] = takmer
+1 PHR рано или поздно [ˈranə ɪlʲɪ ˈpoznə] = skôr či neskôr
+3 PHR без разговоров [bʲɪz rəzɡɐˈvorəf] = bez výhrad
+2 PHR без всяких оговорок [bʲɪs ˈfsʲakʲɪx əɡɐˈvorək] = bez výhrad
+2 PHR взад и вперёд [vzat i fpʲɪˈrʲot] = sem a tam
+1 PHR туда-сюда [tuˈda sʲuˈda] = sem a tam
+2 PHR вверх и вниз [vvʲerx i vnʲis] = hore-dolu
+2 PHR вдоль и поперёк [vdolʲ i pəpʲɪˈrʲok] = krížom-krážom
+1 PHR сколько [ˈskolʲkə] = koľko
+1 PHR нельзя [nʲɪlʲˈzʲa] (+ inf) = nemožno
+1 PHR не|возможно [nʲɪvɐzˈmoʐnə] (+ inf) = nemožno
+1 PHR доброе утро [ˈdobrəjə ˈutrə] = dobré ráno
+1 PHR спокойной ночи [spɐˈkojnəj ˈnotɕɪ] = dobrú noc
+2 PHR выше нуля [ˈvɨʂɨ nuˈlʲa] = nad nulou
+
+# grammar/prepositions
+2 PHR независимо от [nʲɪzɐˈvʲisʲɪmə ot] (Р) = bez ohľadu na
+
+# grammar/pronouns
+1 PHR такой [tɐˈkoj] = taký
+1 PHR какой [kɐˈkoj] = aký
+1 PHR не|много [nʲɪmˈnoɡə] = trochu
+
+# humans/art-entertainment
+2 PHR Олимпийские игры [ɐlʲɪmˈpʲijskʲɪjə ˈiɡrɨ] = olympijské hry
+
+# humans/family-social
+2 PHR сделать предложение [ˈzdʲelətʲ prʲɪdlɐˈʐenʲɪjə] = požiadať o ruku
+2 PHR развестись [rəzvʲɪsʲˈtʲisʲ] (с + Т) = rozviesť sa
+3 PHR просить руки [prɐˈsʲitʲ ˈrukʲɪ] = požiadať o ruku
+2 PHR тепло встретить [tʲɪpˈlo ˈfstrʲetʲɪtʲ] = privítať
+
+# humans/health-medicine
+2 PHR синяк [sʲɪˈnʲak] = modrina
+2 PHR цел и невредим [tsel i nʲɪvrʲɪˈdʲim] = živý a zdravý
+1 PHR жив и здоров [ʐɨf i zdɐˈrof] = živý a zdravý
+1 PHR потерять сознание [pətʲɪˈrʲatʲ səˈznanʲɪjə] = omdlieť
+2 PHR упасть в обморок [uˈpastʲ v ˈobmərək] = omdlieť
+1 PHR прийти в себя [prʲɪjˈtʲi f sʲɪˈbʲa] = prebrať sa
+2 PHR прийти в сознание [prʲɪjˈtʲi f səˈznanʲɪjə] = prebrať sa
+
+# humans/language-communication
+2 PHR слово в слово [ˈslovə f ˈslovə] = slovo za slovom
+2 PHR слово за словом [ˈslovə zə ˈslovəm] = slovo za slovom
+
+# humans/religion-custom
+2 PHR Священное Писание [svʲɪˈɕːenːəjə pʲɪˈsanʲɪjə] = Sväté písmo
+
+# humans/society-law-politics
+3 PHR всё нажитое [fsʲo ˈnaʐɨtəjə] = všetok majetok
+
+# humans/technology
+2 PHR искусственный интеллект [ɪsˈkustvʲɪnːɨj ɪntʲɪˈlʲekt] = umelá inteligencia
+
+# humans/transport-travel
+2 PHR на борту [nɐ bɐrˈtu] = na palube
+3 PHR на палубе [nɐ ˈpalubʲɪ] = na palube
+2 PHR за границей [zə ɡrɐˈnʲitsɪj] = v zahraničí
+
+# humans/war-military
+2 PHR лук и стрелы [luk i strʲɪˈlɨ] = luk a šípy
+
+# humans/work-industry
+2 PHR выходить на пенсию [vɨxɐˈdʲitʲ nə ˈpʲensʲɪju] = odísť do dôchodku
+
+# life/body-actions
+2 PHR ходить на цыпочках [xɐˈdʲitʲ nə ˈtsɨpətɕkəx] = chodiť po špičkách
+3 PHR с опущенной головой [s ɐˈpuɕːɪnːəj ɡəlɐˈvoj] = so sklonenou hlavou
+3 PHR на цыпочках [nə ˈtsɨpətɕkəx] = chodiť po špičkách
+1 PHR шаг за шагом [ʂaɡ zə ˈʂaɡəm] = krok za krokom
+2 PHR пожать плечами [pɐˈʐatʲ plʲɪˈtɕamʲɪ] = pokrčiť plecami
+
+# life/body
+3 PHR по всему телу [pə fsʲɪˈmu ˈtʲelu] = po celom tele
+2 PHR с ног до головы [s noɡ də ɡəlɐˈvɨ] = od hlavy po päty
+1 PHR с головы до ног [s ɡəlɐˈvɨ dɐ nok] = od hlavy po päty
+3 PHR очертя голову [ɐtɕɪrˈtʲa ˈɡoləvu] = bezhlavo
+2 PHR сломя голову [slɐˈmʲa ˈɡoləvu] = bezhlavo
+2 PHR с глазу на глаз [z ˈɡlazu nə ɡlas] = medzi štyrmi očami
+2 PHR плечом к плечу [plʲɪˈtɕom k plʲɪˈtɕu] = plece pri pleci
+2 PHR рука об руку [ruˈka ɐb ˈruku] = ruka v ruke
+3 PHR на своих двоих [nə svɐˈix dvɐˈix] = pešo
+
+# life/life-processes
+3 PHR впадать в спячку [fpɐˈdatʲ f ˈspʲatɕku] = prezimovať
+1 PHR приятного аппетита [prʲɪˈjatnəvə ɐpʲɪˈtʲitə] = dobrú chuť
+
+# natural-world/sky-celestial
+2 PHR чёрная дыра [ˈtɕornəjə dɨˈra] = čierna diera
+3 PHR туманность [tuˈmanːəstʲ] = hmlovina

@@ -3,7 +3,6 @@
 1 AN szczęśliwy [ʂtʂɛ̃ˈɕlivɨ] = šťastný
 1 AN nie|szczęśliwy [ɲɛʂtʂɛ̃ˈɕlivɨ] = nešťastný
 1 AV na szczęście [na ˈʂtʂɛ̃ɕtɕɛ] = našťastie
-1 PHR powodzenia [pɔvɔˈdzɛɲa] = veľa šťastia
 1 N radość [ˈradɔɕtɕ], ż, radości = radosť
 1 V cieszyć się [ˈtɕɛʂɨtɕ ɕɛ], ucieszyć się (z + D, na + B) = tešiť sa
 1 AN zadowolony [zadɔvɔˈlɔnɨ] = rád
@@ -56,8 +55,6 @@
 2 AV radośnie [raˈdɔɕɲɛ] = radostne
 2 AV wesoło [vɛˈsɔwɔ] = veselo
 2 N bez|nadzieja [bɛznaˈdʑɛja], ż, - = beznádej
-2 PHR w najlepszym razie [v najˈlɛpʂɨm ˈraʑɛ] = v najlepšom prípade
-2 PHR w najlepszym wypadku [v najˈlɛpʂɨm vɨˈpatku] = v najlepšom prípade
 3 N błogość [ˈbwɔɡɔɕtɕ], ż, - = blaženosť
 3 AN uradowany [uradɔˈvanɨ] = potešený
 3 AN rad [rat] (z + D) = rád
@@ -217,10 +214,7 @@
 1 AN smutny [ˈsmutnɨ] = smutný
 1 N smutek [ˈsmutɛk], m, smutki = smútok
 1 N bieda [ˈbʲɛda], ż, - = núdza
-1 PHR w najgorszym razie [v najˈɡɔrʂɨm ˈraʑɛ] = v najhoršom prípade
 1 N bieda [ˈbʲɛda], ż, - = bieda
-1 PHR przykro mi [ˈpʂɨkrɔ mʲi] = je mi ľúto
-1 PHR żal mi [ʐal mʲi] = je mi ľúto
 2 N żałoba [ʐaˈwɔba], ż, żałoby = smútok
 2 V smucić się [ˈsmutɕitɕ ɕɛ], zasmucić się = smútiť
 2 N żal [ʐal], m, żale = žiaľ
@@ -229,7 +223,6 @@
 2 AN zdesperowany [zdɛspɛrɔˈvanɨ] = zúfalý
 2 N nędza [ˈnɛndza], ż, - = núdza
 2 N potrzeba [pɔˈtʂɛba], ż, potrzeby = núdza
-2 PHR w najgorszym wypadku [v najˈɡɔrʂɨm vɨˈpatku] = v najhoršom prípade
 2 N męka [ˈmɛŋka], ż, męki = trápenie
 2 AN biedny [ˈbʲɛdnɨ] = biedny
 2 AN nędzny [ˈnɛndznɨ] = biedny
@@ -495,8 +488,6 @@
 2 V wy|śmiewać [vɨˈɕmʲɛvatɕ], wyśmiać (B) = vysmiať
 2 V naśmiewać się [naˈɕmʲɛvatɕ ɕɛ], - (z + D) = posmievať sa
 2 N westchnienie [vɛstˈxɲɛɲɛ], n, westchnienia = vzdych
-2 PHR marszczyć brwi [ˈmarʂtʂɨtɕ brvʲi] = zamračiť sa
-2 PHR zmarszczyć brwi [ˈzmarʂtʂɨtɕ brvʲi] = zamračiť sa
 2 N kpina [ˈkpina], ż, kpiny = výsmech
 2 N drwina [ˈdrfina], ż, drwiny = výsmech
 2 N frustracja [frusˈtratsja], ż, frustracje = frustrácia

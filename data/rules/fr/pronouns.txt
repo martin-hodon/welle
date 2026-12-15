@@ -1,0 +1,61 @@
+# THE PRONOUNS. Every `@pron:` row is the realizer's own (rules/fr/neutral.txt `pron`, tools/deutsch/grammarcheck.mjs).
+
+# the subject is always said (je parle, not *parle); the stressed form after a preposition, alone, and for stress
+# (moi, je ...; avec lui; c'est moi)
+pron.personal:
+columns = sujet | COD | COI | possessif | tonique | réfléchi
+je @pron:1sg = je | me | me | mon, ma, mes | moi | me
+tu @pron:2sg = tu | te | te | ton, ta, tes | toi | te
+il @pron:3sg.m = il | le | lui | son, sa, ses | lui | se
+elle @pron:3sg.f = elle | la | lui | son, sa, ses | elle | se
+on @pron:one = on | le | lui | son, sa, ses | soi | se
+nous @pron:1pl = nous | nous | nous | notre, notre, nos | nous | nous
+vous @pron:2pl = vous | vous | vous | votre, votre, vos | vous | vous
+ils @pron:3pl = ils | les | leur | leur, leur, leurs | eux | se
+elles @pron:3pl.f = elles | les | leur | leur, leur, leurs | elles | se
+
+# the object pronouns before the verb (je le vois), in this order; y = there, to it; en = of it, some (j'en veux deux);
+# after the verb only in an affirmative imperative (donne-le-moi)
+pron.object:
+columns = 1 | 2 | 3 | 4 | 5
+order = me, te, se, nous, vous | le, la, les | lui, leur | y | en
+examples = il me le donne | je la lui montre | je t'y emmène | il y en a | donne-le-moi
+
+# alone, with le, la, les (c'est le mien)
+pron.possessive:
+columns = m. sg. | f. sg. | m. pl. | f. pl.
+je = le mien | la mienne | les miens | les miennes
+tu = le tien | la tienne | les tiens | les tiennes
+il, elle = le sien | la sienne | les siens | les siennes
+nous = le nôtre | la nôtre | les nôtres | les nôtres
+vous = le vôtre | la vôtre | les vôtres | les vôtres
+ils, elles = le leur | la leur | les leurs | les leurs
+
+pron.other:
+quelqu'un @pron:someone = quelqu'un
+personne @pron:noone = personne
+quelque chose @pron:something = quelque chose
+rien @pron:nothing = rien
+tout @pron:everything = tout
+ça @pron:this = ça
+# with ne before the verb: je ne vois personne, il ne dit rien
+ne ... rien, personne, jamais = je ne vois rien · il n'y a personne · elle ne vient jamais
+
+# qui the subject, que the object; dont = of which, whose; où = where, when
+pron.relative:
+qui = l'homme qui parle
+que = le livre que je lis
+dont = le livre dont je parle
+où = la ville où j'habite · le jour où il est venu
+lequel = la table sur laquelle ...
+ce qui, ce que = ce qui me plaît · ce que tu dis
+
+pron.wh:
+qui = Qui est-ce ?
+que, quoi = Que veux-tu ? · Tu fais quoi ?
+quel = Quel livre ?
+où = Où habites-tu ?
+quand = Quand viens-tu ?
+comment = Comment vas-tu ?
+pourquoi = Pourquoi pas ?
+combien = Combien ça coûte ?

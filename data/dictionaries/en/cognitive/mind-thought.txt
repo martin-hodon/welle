@@ -45,7 +45,6 @@
 2 N concept [ˈkɒnsept], concepts = pojem
 2 N term [tɜːm], terms = pojem
 2 V grasp [ɡrɑːsp] = pochopiť
-2 PHR be about to [bi əˈbaʊt tuː] = byť na pochode
 2 N logic [ˈlɒdʒɪk], - = logika
 2 AN logical [ˈlɒdʒɪkəl] = logický
 2 V conclude [kənˈkluːd] (from) = usudzovať
@@ -53,8 +52,6 @@
 2 N perspective [pəˈspektɪv], perspectives = perspektíva
 2 V be interested [bi ˈɪntrəstɪd] (in) = zaujímať sa
 2 AN interested [ˈɪntrəstɪd] (in) = zainteresovaný
-2 PHR call into question [kɔːl ˈɪntə ˈkwestʃən] = spochybniť
-2 PHR be an option [bi ən ˈɒpʃən] = prichádzať do úvahy
 2 N objection [əbˈdʒekʃən], objections (to) = námietka
 2 V suggest [səˈdʒest] (sth, that) = naznačovať
 2 V deny [dɪˈnaɪ] (sth) = poprieť
@@ -119,7 +116,6 @@
 1 N opinion [əˈpɪnjən], opinions = názor
 1 N view [vjuː], views = názor
 1 V think [θɪŋk], thought/thought (that) = myslieť si
-1 PHR in my opinion [ɪn maɪ əˈpɪnjən] = podľa môjho názoru
 1 V consider [kənˈsɪdə] (sth, -ing) = zvažovať
 1 N attention [əˈtenʃən], - = pozornosť
 1 N idea [aɪˈdɪə], ideas = predstava
@@ -277,14 +273,12 @@
 3 N judgement [ˈdʒʌdʒmənt], - = úsudok
 3 V validate [ˈvælɪdeɪt] = validovať
 3 V refute [rɪˈfjuːt] = vyvrátiť
-3 PHR be obsessed [bi əbˈsest] (with, by) = byť posadnutý
 3 AN obsessed [əbˈsest] (with, by) = posadnutý
 3 N obsession [əbˈseʃən], obsessions = posadnutosť
 
 # reasoning-and-forecasting
 1 V guess [ɡes] (sth) = hádať
 1 V guess [ɡes] (sth) = uhádnuť
-1 PHR I don't know [aɪ dəʊnt ˈnəʊ] = neviem
 1 V copy [ˈkɒpɪ] = napodobňovať
 2 V suppose [səˈpəʊz] (that) = domnievať sa
 2 N conclusion [kənˈkluːʒən], conclusions = záver
@@ -302,7 +296,6 @@
 2 N puzzle [ˈpʌzəl], puzzles = hádanka
 2 V get_into [ɡet ˈɪntə], got into/got into (sth) = dostať sa
 2 AN expected [ɪkˈspektɪd] = predpokladaný
-2 PHR no idea [nəʊ aɪˈdɪə] = neviem
 2 V suspect [səˈspekt] (sth, that) = tušiť
 2 V distract [dɪˈstrækt] (sb from sth) = rozptýliť
 2 V scatter [ˈskætə] = rozptýliť

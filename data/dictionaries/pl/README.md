@@ -37,6 +37,8 @@ trill; the stress mark `ˈ` on the penultimate syllable of every word of more th
 | `AN` | `MASCULINE […]`, then its COMPARATIVE only when irregular (lepszy, gorszy, większy, mniejszy, starszy, wyższy, dłuższy, bliższy, lżejszy) | `1 AN duży [ˈduʐɨ], większy = veľký` · `1 AN czerwony [tʂɛrˈvɔnɨ] = červený` |
 | `PRE` `AV` `P` `CON` `NUM` `PAR` `INT` `PHR` | `word […]` (a preposition with its case in parentheses) | `1 PRE w [v] (B, Ms) = v` · `1 PHR do widzenia [dɔ viˈdzɛɲa] = dovidenia` |
 
+A phrase (`PHR`) does not stand among the words: it is in `data/phrases/pl.txt`, under its topic's `# folder/file` heading (as German).
+
 The trainer drills a concept in any pair of languages (Slovak included), and the Polish forms (cases, the verb's
 persons and past, the aspect pair) in sentences. The concept index and the world: `../DESIGN.md`. Checked and
 compiled by `python3 tools/words.py pl [--compile]`.

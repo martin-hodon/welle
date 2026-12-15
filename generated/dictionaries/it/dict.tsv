@@ -70,7 +70,6 @@ abstract/quality-property	immenso	0	2	AN	immenso				iˈmːɛnso	immenso			immens
 abstract/quality-property	immenso	1	2	AV	immensamente				iˈmːɛnsaˈmente	immensa|mente							nesmierne					abstract/quality-property/size	
 abstract/quality-property	minuscolo	0	2	AN	minuscolo				miˈnuskolo	minuscolo			minuscola				maličký			AN veľký | AN obrovský | AN gigantický		abstract/quality-property/size	
 abstract/quality-property	piccolino	0	2	AN	piccolino				pikːoˈliːno	piccolino			piccolina				maličký			AN veľký | AN obrovský | AN gigantický		abstract/quality-property/size	
-abstract/quality-property	piccolissimo	0	2	PHR	piccolissimo				pikːoˈlisːimo	piccolissimo							drobnučký					abstract/quality-property/size	
 abstract/quality-property	lunghezza	0	2	N	lunghezza	la	f	lunghezze	lunˈɡettsa	lunghezza							dĺžka			N krátkosť		abstract/quality-property/size	
 abstract/quality-property	interminabile	0	2	AN	interminabile				intermiˈnaːbile	interminabile							zdĺhavý			AN krátky		abstract/quality-property/size	
 abstract/quality-property	a vita	0	2	AN	a vita				a ˈviːta	a vita							doživotný			AN dočasný		abstract/quality-property/size	
@@ -109,7 +108,6 @@ abstract/quality-property	gigante	0	3	AN	gigante				dʒiˈɡante	gigante							g
 abstract/quality-property	smisurato	0	3	AN	smisurato				zmizuˈraːto	smisurato			smisurata				enormný			AN nepatrný		abstract/quality-property/size	
 abstract/quality-property	smisurato	1	3	AV	smisuratamente				zmizuˈraːtaˈmente	smisurata|mente							enormne			AV nepatrne		abstract/quality-property/size	
 abstract/quality-property	sconfinato	0	3	AN	sconfinato				skonfiˈnaːto	sconfinato			sconfinata				nesmierny					abstract/quality-property/size	
-abstract/quality-property	minuscolo	0	3	PHR	minuscolo				miˈnuskolo	minuscolo							drobnučký					abstract/quality-property/size	
 abstract/quality-property	laborioso	0	3	AN	laborioso				laboˈrjoːzo	laborioso			laboriosa				zdĺhavý			AN krátky		abstract/quality-property/size	
 abstract/quality-property	vitalizio	0	3	AN	vitalizio				vitaˈlittsjo	vitalizio			vitalizia				doživotný			AN dočasný		abstract/quality-property/size	
 abstract/quality-property	angusto	0	3	AN	angusto				anˈɡusto	angusto			angusta				úzky			AN široký		abstract/quality-property/size	
@@ -1289,7 +1287,6 @@ abstract/quality-property	ingannevole	0	3	AN	ingannevole				iŋɡaˈnːeːvole	i
 abstract/quality-property	nominale	0	3	AN	nominale				nomiˈnaːle	nominale							nominálny			AN reálny		abstract/quality-property/truth-and-possibility	
 abstract/quality-property	calcolabile	0	3	AN	calcolabile				kalkoˈlaːbile	calcolabile							vypočítateľný			AN nevyspytateľný | AN nepredvídateľný		abstract/quality-property/truth-and-possibility	
 abstract/quality-property	ordine	0	1	N	ordine	l'	m	ordini	ˈɔrdine	ordine							poriadok			N chaos | N neporiadok | N anarchia		abstract/quality-property/value-and-skill	
-abstract/quality-property	va bene	0	1	PHR	va bene				va ˈbɛːne	va bene							v poriadku					abstract/quality-property/value-and-skill	
 abstract/quality-property	complicato	0	1	AN	complicato				kompliˈkaːto	complicato			complicata				záludný					abstract/quality-property/value-and-skill	
 abstract/quality-property	negativo	0	1	AN	negativo				neɡaˈtiːvo	negativo			negativa				negatívny			AN pozitívny		abstract/quality-property/value-and-skill	
 abstract/quality-property	negativo	1	1	AV	negativamente				neɡaˈtiːvaˈmente	negativa|mente							negatívne			AV pozitívne		abstract/quality-property/value-and-skill	
@@ -1304,7 +1301,6 @@ abstract/quality-property	ordinato	0	2	AN	ordinato				ordiˈnaːto	ordinato			or
 abstract/quality-property	ordinato	1	2	AV	ordinatamente				ordiˈnaːtaˈmente	ordinata|mente							poriadne					abstract/quality-property/value-and-skill	
 abstract/quality-property	disordinato	0	2	AN	disordinato				dizordiˈnaːto	disordinato			disordinata				neporiadny			AN poriadny | AN upratný		abstract/quality-property/value-and-skill	
 abstract/quality-property	ordinare	0	2	V	ordinare				ordiˈnaːre	ordinare							zoradiť					abstract/quality-property/value-and-skill	
-abstract/quality-property	a posto	0	2	PHR	a posto				a ˈpɔsto	a posto							v poriadku					abstract/quality-property/value-and-skill	
 abstract/quality-property	abile	0	2	AN	abile				ˈaːbile	abile							šikovný			AN nemotorný		abstract/quality-property/value-and-skill	
 abstract/quality-property	abile	1	2	AV	abilmente				ˈaːbilˈmente	abil|mente							šikovne			AV nemotorne		abstract/quality-property/value-and-skill	
 abstract/quality-property	super	0	2	AN	super				ˈsuːper	super							super					abstract/quality-property/value-and-skill	
@@ -1863,7 +1859,6 @@ abstract/quantity-number	centesimo	0	3	NUM	centesimo				tʃenˈtɛːzimo	centesi
 abstract/quantity-number	milioni di volte	0	3	AN	milioni di volte				miˈljoːni di ˈvɔlte	milioni di volte							miliónkrát					abstract/quantity-number/numbers	
 abstract/quantity-number	molto	0	1	AN	molto				ˈmolto	molto			molta				veľa			AN málo | P málo		abstract/quantity-number/quantifiers	
 abstract/quantity-number	molti	0	1	P	molti				ˈmolti	molti							mnohí					abstract/quantity-number/quantifiers	
-abstract/quantity-number	la maggior parte	0	1	PHR	la maggior parte				la madˈdʒor ˈparte	la maggior parte							väčšina			N menšina		abstract/quantity-number/quantifiers	
 abstract/quantity-number	più	0	1	AV	più				ˈpju	più							viac			AV menej		abstract/quantity-number/quantifiers	
 abstract/quantity-number	più volte	0	1	AV	più volte				ˈpju ˈvɔlte	più volte							niekoľkokrát					abstract/quantity-number/quantifiers	
 abstract/quantity-number	maggioranza	0	1	N	maggioranza	la	f	maggioranze	maddʒoˈrantsa	maggioranza							väčšina			N menšina		abstract/quantity-number/quantifiers	
@@ -1894,7 +1889,6 @@ abstract/quantity-number	ripetuto	1	2	AV	ripetutamente				ripeˈtuːtaˈmente	ri
 abstract/quantity-number	diverse volte	0	2	AV	diverse volte				diˈvɛrse ˈvɔlte	diverse volte							niekoľkokrát					abstract/quantity-number/quantifiers	
 abstract/quantity-number	riprodurre	0	2	V	riprodurre				riproˈdurːe	riprodurre	riprodotto			irr			rozmnožiť					abstract/quantity-number/quantifiers	
 abstract/quantity-number	moltiplicare	0	2	V	moltiplicare				moltipliˈkaːre	moltiplicare							rozmnožiť					abstract/quantity-number/quantifiers	
-abstract/quantity-number	il meno	0	2	PHR	il meno				il ˈmeːno	il meno							najmenej			AV najviac		abstract/quantity-number/quantifiers	
 abstract/quantity-number	minoranza	0	2	N	minoranza	la	f	minoranze	minoˈrantsa	minoranza							menšina			N väčšina | PHR väčšina		abstract/quantity-number/quantifiers	
 abstract/quantity-number	dimezzare	0	2	V	dimezzare				dimedˈdzaːre	dimezzare							rozpoliť			V zdvojnásobiť		abstract/quantity-number/quantifiers	
 abstract/quantity-number	raddoppiare	0	2	V	raddoppiare				radːoˈpːjaːre	raddoppiare							zdvojnásobiť			V rozpoliť		abstract/quantity-number/quantifiers	
@@ -1920,12 +1914,10 @@ abstract/quantity-number	coppia	0	1	N	coppia	la	f	coppie	ˈkopːja	coppia							
 abstract/quantity-number	resto	0	1	N	resto	il	m	resti	ˈrɛsto	resto							zvyšok					abstract/quantity-number/sums-and-parts	
 abstract/quantity-number	riempire	0	1	V	riempire				rjemˈpiːre	riempire						di	naplniť			V vyprázdniť		abstract/quantity-number/sums-and-parts	
 abstract/quantity-number	paio	0	2	N	paio	il	m	paia	ˈpaːjo	paio							pár					abstract/quantity-number/sums-and-parts	
-abstract/quantity-number	un paio di	0	2	PHR	un paio di				un ˈpaːjo di	un paio di							niekoľko					abstract/quantity-number/sums-and-parts	
 abstract/quantity-number	somma	0	2	N	somma	la	f	somme	ˈsomːa	somma							súčet			N rozdiel (číselný)		abstract/quantity-number/sums-and-parts	
 abstract/quantity-number	media	0	2	N	media	la	f	medie	ˈmɛːdja	media							priemer (priemerná hodnota)					abstract/quantity-number/sums-and-parts	
 abstract/quantity-number	medio	0	2	AN	medio				ˈmɛːdjo	medio			media				priemerný			AN nadpriemerný | AN podpriemerný		abstract/quantity-number/sums-and-parts	
 abstract/quantity-number	medio	1	2	AV	mediamente				ˈmɛːdjaˈmente	media|mente							priemerne			AV nadpriemerne		abstract/quantity-number/sums-and-parts	
-abstract/quantity-number	in media	0	2	PHR	in media				in ˈmɛːdja	in media							v priemere					abstract/quantity-number/sums-and-parts	
 abstract/quantity-number	supplementare	0	2	AN	supplementare				supːlemenˈtaːre	supplementare							prídavný					abstract/quantity-number/sums-and-parts	
 abstract/quantity-number	extra	0	2	AN	extra				ˈɛkstra	extra							prídavný					abstract/quantity-number/sums-and-parts	
 abstract/quantity-number	ingrediente	0	2	N	ingrediente	l'	m	ingredienti	iŋɡreˈdjɛnte	ingrediente							prísada					abstract/quantity-number/sums-and-parts	
@@ -2051,13 +2043,10 @@ abstract/relation-change	nulla	0	1	P	nulla				ˈnulːa	nulla							nič			P nie�
 abstract/relation-change	qualcosa	0	1	P	qualcosa				kwalˈkɔːza	qualcosa							niečo			P nič		abstract/relation-change/existence-being	
 abstract/relation-change	qualcosa	0	1	P	qualcosa				kwalˈkɔːza	qualcosa							čosi					abstract/relation-change/existence-being	
 abstract/relation-change	tutto	0	1	P	tutto				ˈtutːo	tutto							všetko			P nič		abstract/relation-change/existence-being	
-abstract/relation-change	soprattutto	0	1	PHR	soprattutto				sopraˈtːutːo	soprattutto							predovšetkým					abstract/relation-change/existence-being	
 abstract/relation-change	situazione	0	1	N	situazione	la	f	situazioni	situatˈtsjoːne	situazione							situácia					abstract/relation-change/existence-being	
 abstract/relation-change	stato	0	1	N	stato	lo	m	stati	ˈstaːto	stato							stav					abstract/relation-change/existence-being	
 abstract/relation-change	condizione	0	1	N	condizione	la	f	condizioni	konditˈtsjoːne	condizione							podmienka					abstract/relation-change/existence-being	
 abstract/relation-change	caso	0	1	N	caso	il	m	casi	ˈkaːzo	caso							prípad					abstract/relation-change/existence-being	
-abstract/relation-change	in ogni caso	0	1	PHR	in ogni caso				in ˈoɲːi ˈkaːzo	in ogni caso							v každom prípade			PHR v žiadnom prípade		abstract/relation-change/existence-being	
-abstract/relation-change	in nessun caso	0	1	PHR	in nessun caso				in neˈsːun ˈkaːzo	in nessun caso							v žiadnom prípade			PHR v každom prípade		abstract/relation-change/existence-being	
 abstract/relation-change	caso	0	1	N	caso	il	m	casi	ˈkaːzo	caso							náhoda			N úmysel | N zákonitosť		abstract/relation-change/existence-being	
 abstract/relation-change	chiamarsi	0	1	V	chiamarsi				kjaˈmarsi	chiamarsi							volať sa					abstract/relation-change/existence-being	
 abstract/relation-change	nascere	0	1	V	nascere				ˈnaʃːere	nascere	nato				essere		vzniknúť			V zaniknúť		abstract/relation-change/existence-being	
@@ -2083,10 +2072,8 @@ abstract/relation-change	nulla	0	2	N	nulla	il	m	-	ˈnulːa	nulla							nič					
 abstract/relation-change	qualsiasi cosa	0	2	P	qualsiasi cosa				kwalˈsjaːzi ˈkɔːza	qualsiasi cosa							čokoľvek					abstract/relation-change/existence-being	
 abstract/relation-change	qualunque cosa	0	2	P	qualunque cosa				kwaˈluŋkwe ˈkɔːza	qualunque cosa							čokoľvek					abstract/relation-change/existence-being	
 abstract/relation-change	condizione	0	2	N	condizione	la	f	condizioni	konditˈtsjoːne	condizione							stav					abstract/relation-change/existence-being	
-abstract/relation-change	aver luogo	0	2	PHR	aver luogo				aˈver ˈlwɔːɡo	aver luogo							uskutočniť sa					abstract/relation-change/existence-being	
 abstract/relation-change	condizionare	0	2	V	condizionare				kondittsjoˈnaːre	condizionare							podmieňovať					abstract/relation-change/existence-being	
 abstract/relation-change	circostanza	0	2	N	circostanza	la	f	circostanze	tʃirkosˈtantsa	circostanza							okolnosť					abstract/relation-change/existence-being	
-abstract/relation-change	in certe circostanze	0	2	PHR	in certe circostanze				in ˈtʃɛrte tʃirkosˈtantse	in certe circostanze							za určitých okolností					abstract/relation-change/existence-being	
 abstract/relation-change	coincidenza	0	2	N	coincidenza	la	f	coincidenze	kointʃiˈdɛntsa	coincidenza							náhoda			N úmysel | N zákonitosť		abstract/relation-change/existence-being	
 abstract/relation-change	casuale	0	2	AN	casuale				kaˈzwaːle	casuale							náhodný			AN cielený | AN úmyselný | AN plánovaný		abstract/relation-change/existence-being	
 abstract/relation-change	casuale	1	2	AV	casualmente				kaˈzwaːlˈmente	casual|mente							náhodne			AV cielene | AV úmyselne		abstract/relation-change/existence-being	
@@ -2272,7 +2259,6 @@ abstract/relation-change	rinnovare	0	2	V	rinnovare				rinːoˈvaːre	rinnovare		
 abstract/relation-change	rinnovo	0	2	N	rinnovo	il	m	rinnovi	riˈnːɔːvo	rinnovo							obnova					abstract/relation-change/change-transform	
 abstract/relation-change	rinnovamento	0	2	N	rinnovamento	il	m	rinnovamenti	rinːovaˈmento	rinnovamento							obnova					abstract/relation-change/change-transform	
 abstract/relation-change	rinnovabile	0	2	AN	rinnovabile				rinːoˈvaːbile	rinnovabile							obnoviteľný			AN fosílny		abstract/relation-change/change-transform	
-abstract/relation-change	annullare	0	2	PHR	annullare				anːuˈlːaːre	annullare							zrušiť					abstract/relation-change/change-transform	
 abstract/relation-change	variabile	0	2	AN	variabile				vaˈrjaːbile	variabile							premenlivý			AN stály | AN konštantný		abstract/relation-change/change-transform	
 abstract/relation-change	scambiare	0	2	V	scambiare				skamˈbjaːre	scambiare							vymeniť					abstract/relation-change/change-transform	
 abstract/relation-change	mutevole	0	2	AN	mutevole				muˈteːvole	mutevole							meniaci sa			AN nezmenený		abstract/relation-change/change-transform	
@@ -2466,14 +2452,10 @@ abstract/relation-change	simile	0	1	AN	simile				ˈsiːmile	simile						a	podobn
 abstract/relation-change	simile	1	1	AV	similmente				ˈsiːmilˈmente	simil|mente							podobne					abstract/relation-change/sameness-difference	
 abstract/relation-change	altro	0	1	AN	altro				ˈaltro	altro			altra				iný			AN rovnaký		abstract/relation-change/sameness-difference	
 abstract/relation-change	altrimenti	0	1	AV	altrimenti				altriˈmenti	altrimenti							inak (iným spôsobom)			AV rovnako		abstract/relation-change/sameness-difference	
-abstract/relation-change	tra l'altro	0	1	PHR	tra l'altro				tra ˈlaltro	tra l'altro							okrem iného					abstract/relation-change/sameness-difference	
 abstract/relation-change	contrario	0	1	N	contrario	il	m	contrari	konˈtraːrjo	contrario							opak					abstract/relation-change/sameness-difference	
 abstract/relation-change	contrario	0	1	AN	contrario				konˈtraːrjo	contrario			contraria				opačný					abstract/relation-change/sameness-difference	
 abstract/relation-change	contrario	1	1	AV	contrariamente				konˈtraːrjaˈmente	contraria|mente							opačne					abstract/relation-change/sameness-difference	
 abstract/relation-change	confronto	0	1	N	confronto	il	m	confronti	konˈfronto	confronto							porovnanie					abstract/relation-change/sameness-difference	
-abstract/relation-change	in confronto a	0	1	PHR	in confronto a				in konˈfronto a	in confronto a							v porovnaní s					abstract/relation-change/sameness-difference	
-abstract/relation-change	rispetto a	0	1	PHR	rispetto a				risˈpɛtːo a	rispetto a							v porovnaní s					abstract/relation-change/sameness-difference	
-abstract/relation-change	a differenza di	0	1	PHR	a differenza di				a difːeˈrɛntsa di	a differenza di							na rozdiel od					abstract/relation-change/sameness-difference	
 abstract/relation-change	accordo	0	1	N	accordo	l'	m	accordi	aˈkːɔrdo	accordo							zhoda			N rozdiel (odlišnosť) | N protiklad | N nezhoda | N rozpor		abstract/relation-change/sameness-difference	
 abstract/relation-change	uguaglianza	0	2	N	uguaglianza	l'	f	uguaglianze	uɡwaˈʎːantsa	uguaglianza							rovnosť			N rozdiel (odlišnosť)		abstract/relation-change/sameness-difference	
 abstract/relation-change	indifferente	0	2	AN	indifferente				indifːeˈrɛnte	indifferente							ľahostajný			AN zainteresovaný | AN horlivý | AN nadšený | AN zvedavý | AN starostlivý		abstract/relation-change/sameness-difference	
@@ -2514,11 +2496,8 @@ abstract/relation-change	tipo	0	1	N	tipo	il	m	tipi	ˈtiːpo	tipo							druh					
 abstract/relation-change	moderno	0	1	AN	moderno				moˈdɛrno	moderno			moderna				novodobý					abstract/relation-change/kinds-and-order	
 abstract/relation-change	tipo	0	1	N	tipo	il	m	tipi	ˈtiːpo	tipo							typ					abstract/relation-change/kinds-and-order	
 abstract/relation-change	modo	0	1	N	modo	il	m	modi	ˈmɔːdo	modo							spôsob					abstract/relation-change/kinds-and-order	
-abstract/relation-change	così	0	1	PHR	così				koˈzi	così							takto					abstract/relation-change/kinds-and-order	
-abstract/relation-change	in questo modo	0	1	PHR	in questo modo				in ˈkwesto ˈmɔːdo	in questo modo							takto					abstract/relation-change/kinds-and-order	
 abstract/relation-change	mezzo	0	1	N	mezzo	il	m	mezzi	ˈmɛddzo	mezzo							prostriedok			N cieľ		abstract/relation-change/kinds-and-order	
 abstract/relation-change	esempio	0	1	N	esempio	l'	m	esempi	eˈzɛmpjo	esempio							príklad					abstract/relation-change/kinds-and-order	
-abstract/relation-change	per esempio	0	1	PHR	per esempio				per eˈzɛmpjo	per esempio							napríklad					abstract/relation-change/kinds-and-order	
 abstract/relation-change	ad esempio	0	1	AV	ad esempio				ad eˈzɛmpjo	ad esempio							napríklad					abstract/relation-change/kinds-and-order	
 abstract/relation-change	ordine	0	1	N	ordine	l'	m	ordini	ˈɔrdine	ordine							poradie					abstract/relation-change/kinds-and-order	
 abstract/relation-change	serie	0	1	N	serie	la	f	serie	ˈsɛːrje	serie							séria					abstract/relation-change/kinds-and-order	
@@ -2542,7 +2521,6 @@ abstract/relation-change	specie	0	2	N	specie	la	f	specie	ˈspɛːtʃe	specie				
 abstract/relation-change	nuovo	0	2	AN	nuovo				ˈnwɔːvo	nuovo			nuova				novodobý					abstract/relation-change/kinds-and-order	
 abstract/relation-change	categoria	0	2	N	categoria	la	f	categorie	kateɡoˈriːa	categoria							kategória					abstract/relation-change/kinds-and-order	
 abstract/relation-change	maniera	0	2	N	maniera	la	f	maniere	maˈnjɛːra	maniera							spôsob					abstract/relation-change/kinds-and-order	
-abstract/relation-change	modo e maniera	0	2	PHR	modo e maniera				ˈmɔːdo e maˈnjɛːra	modo e maniera							spôsob					abstract/relation-change/kinds-and-order	
 abstract/relation-change	strumento	0	2	N	strumento	lo	m	strumenti	struˈmento	strumento							prostriedok			N cieľ		abstract/relation-change/kinds-and-order	
 abstract/relation-change	trasmettere	0	2	V	trasmettere				trazˈmetːere	trasmettere	trasmesso			irr			sprostredkovať					abstract/relation-change/kinds-and-order	
 abstract/relation-change	senza precedenti	0	2	AN	senza precedenti				ˈsɛntsa pretʃeˈdɛnti	senza precedenti							bezprecedentný					abstract/relation-change/kinds-and-order	
@@ -2591,7 +2569,6 @@ abstract/relation-change	dipendere	0	1	V	dipendere				diˈpɛndere	dipendere	dip
 abstract/relation-change	rapporto	0	1	N	rapporto	il	m	rapporti	raˈpːɔrto	rapporto							vzťah					abstract/relation-change/joining-and-splitting	
 abstract/relation-change	relazione	0	1	N	relazione	la	f	relazioni	relatˈtsjoːne	relazione							vzťah					abstract/relation-change/joining-and-splitting	
 abstract/relation-change	ricevere	0	1	V	ricevere				riˈtʃeːvere	ricevere							odoberať					abstract/relation-change/joining-and-splitting	
-abstract/relation-change	rispetto a	0	1	PHR	rispetto a				risˈpɛtːo a	rispetto a							vzhľadom na					abstract/relation-change/joining-and-splitting	
 abstract/relation-change	quota	0	2	N	quota	la	f	quote	ˈkwɔːta	quota							podiel					abstract/relation-change/joining-and-splitting	
 abstract/relation-change	collegamento	0	2	N	collegamento	il	m	collegamenti	kolːeɡaˈmento	collegamento							spojenie			N rozdelenie		abstract/relation-change/joining-and-splitting	
 abstract/relation-change	connessione	0	2	N	connessione	la	f	connessioni	konːeˈsːjoːne	connessione							spojenie			N rozdelenie		abstract/relation-change/joining-and-splitting	
@@ -2604,7 +2581,6 @@ abstract/relation-change	combinazione	0	2	N	combinazione	la	f	combinazioni	kombi
 abstract/relation-change	dipendente	0	2	AN	dipendente				dipenˈdɛnte	dipendente						da	závislý (od niečoho)			AN autonómny | AN sebestačný | AN samostatný | AN nezávislý		abstract/relation-change/joining-and-splitting	
 abstract/relation-change	dipendenza	0	2	N	dipendenza	la	f	dipendenze	dipenˈdɛntsa	dipendenza						da	závislosť (vzťah)			N nezávislosť | N samostatnosť		abstract/relation-change/joining-and-splitting	
 abstract/relation-change	abbonarsi	0	2	V	abbonarsi				abːoˈnarsi	abbonarsi						a	odoberať					abstract/relation-change/joining-and-splitting	
-abstract/relation-change	in relazione a	0	2	PHR	in relazione a				in relatˈtsjoːne a	in relazione a							vzhľadom na					abstract/relation-change/joining-and-splitting	
 abstract/relation-change	nesso	0	2	N	nesso	il	m	nessi	ˈnesːo	nesso							súvislosť					abstract/relation-change/joining-and-splitting	
 abstract/relation-change	connessione	0	2	N	connessione	la	f	connessioni	konːeˈsːjoːne	connessione							súvislosť					abstract/relation-change/joining-and-splitting	
 abstract/relation-change	collegamento	0	2	N	collegamento	il	m	collegamenti	kolːeɡaˈmento	collegamento							pripojenie					abstract/relation-change/joining-and-splitting	
@@ -2759,7 +2735,6 @@ abstract/relation-change	cosa	0	1	N	cosa	la	f	cose	ˈkɔːza	cosa							vec					
 abstract/relation-change	interesse	0	1	N	interesse	l'	m	interessi	inteˈrɛsːe	interesse							záujem			N nezáujem		abstract/relation-change/claims-and-chances	
 abstract/relation-change	possibilità	0	1	N	possibilità	la	f	possibilità	posːibiliˈta	possibilità							šanca			N riziko		abstract/relation-change/claims-and-chances	
 abstract/relation-change	crisi	0	1	N	crisi	la	f	crisi	ˈkriːzi	crisi							kríza					abstract/relation-change/claims-and-chances	
-abstract/relation-change	a disposizione	0	1	PHR	a disposizione				a dispozitˈtsjoːne	a disposizione							k dispozícii					abstract/relation-change/claims-and-chances	
 abstract/relation-change	riguardare	0	1	V	riguardare				riɡwarˈdaːre	riguardare							týkať sa					abstract/relation-change/claims-and-chances	
 abstract/relation-change	ritardo	0	1	N	ritardo	il	m	ritardi	riˈtardo	ritardo							zaostávanie			N pokrok | N náskok		abstract/relation-change/claims-and-chances	
 abstract/relation-change	d'altro canto	0	2	AV	d'altro canto				ˈdaltro ˈkanto	d'altro canto							na druhej strane			AV na jednej strane		abstract/relation-change/claims-and-chances	
@@ -2812,7 +2787,6 @@ abstract/relation-change	smantellamento	0	3	N	smantellamento	lo	m	smantellamenti
 abstract/relation-change	biodegradabile	0	3	AN	biodegradabile				biodeɡraˈdaːbile	biodegradabile							rozložiteľný					abstract/relation-change/claims-and-chances	
 abstract/relation-change	pezzo forte	0	3	N	pezzo forte	il	m	pezzi forti	ˈpɛttso ˈfɔrte	pezzo forte							zlatý klinec					abstract/relation-change/claims-and-chances	
 abstract/relation-change	dare	0	1	V	dare				ˈdaːre	dare				irr			dať			V dostať | V vziať		abstract/relation-change/transfer-basic-verbs	
-abstract/relation-change	c'è	0	1	PHR	c'è				tʃɛ	c'è							je					abstract/relation-change/transfer-basic-verbs	
 abstract/relation-change	risultato	0	1	N	risultato	il	m	risultati	rizulˈtaːto	risultato							výsledok					abstract/relation-change/transfer-basic-verbs	
 abstract/relation-change	consegnare	0	1	V	consegnare				konseˈɲːaːre	consegnare							odovzdať			V prevziať		abstract/relation-change/transfer-basic-verbs	
 abstract/relation-change	prendere	0	1	V	prendere				ˈprɛndere	prendere	preso			irr			vziať			V dať | V vrátiť		abstract/relation-change/transfer-basic-verbs	
@@ -3056,7 +3030,6 @@ abstract/relation-change	essere responsabile	0	2	V	essere responsabile				ˈɛs�
 abstract/relation-change	rispondere	0	2	V	rispondere				risˈpondere	rispondere	risposto					di	niesť zodpovednosť za					abstract/relation-change/control-and-rules	
 abstract/relation-change	regolare	0	2	V	regolare				reɡoˈlaːre	regolare							regulovať					abstract/relation-change/control-and-rules	
 abstract/relation-change	regolazione	0	2	N	regolazione	la	f	regolazioni	reɡolatˈtsjoːne	regolazione							úprava					abstract/relation-change/control-and-rules	
-abstract/relation-change	di regola	0	2	PHR	di regola				di ˈrɛːɡola	di regola							spravidla					abstract/relation-change/control-and-rules	
 abstract/relation-change	presentare	0	2	V	presentare				prezenˈtaːre	presentare							predložiť					abstract/relation-change/control-and-rules	
 abstract/relation-change	proporre	0	2	V	proporre				proˈporːe	proporre	proposto			irr			predložiť					abstract/relation-change/control-and-rules	
 abstract/relation-change	integrare	0	2	V	integrare				inteˈɡraːre	integrare							začleniť			V vylúčiť		abstract/relation-change/control-and-rules	
@@ -3808,11 +3781,9 @@ abstract/space-position	stanza	0	1	N	stanza	la	f	stanze	ˈstantsa	stanza							m
 abstract/space-position	area	0	1	N	area	l'	f	aree	ˈaːrea	area							oblasť					abstract/space-position/place-and-area	
 abstract/space-position	località	0	2	N	località	la	f	località	lokaliˈta	località							lokalita					abstract/space-position/place-and-area	
 abstract/space-position	sito	0	2	N	sito	il	m	siti	ˈsiːto	sito							lokalita					abstract/space-position/place-and-area	
-abstract/space-position	sul posto	0	2	PHR	sul posto				sul ˈpɔsto	sul posto							na mieste					abstract/space-position/place-and-area	
 abstract/space-position	posizione	0	2	N	posizione	la	f	posizioni	poziˈtsjoːne	posizione							poloha					abstract/space-position/place-and-area	
 abstract/space-position	conservare	0	2	V	conservare				konserˈvaːre	conservare							skladovať					abstract/space-position/place-and-area	
 abstract/space-position	depositare	0	2	V	depositare				depoziˈtaːre	depositare							skladovať					abstract/space-position/place-and-area	
-abstract/space-position	essere in grado	0	2	PHR	essere in grado				ˈɛsːere in ˈɡraːdo	essere in grado						di + inf	byť schopný					abstract/space-position/place-and-area	
 abstract/space-position	trasferire	0	2	V	trasferire				trasfeˈriːre	trasferire				isc			presunúť					abstract/space-position/place-and-area	
 abstract/space-position	posare	0	2	V	posare				poˈzaːre	posare							postaviť			V zbúrať | V zdemolovať		abstract/space-position/place-and-area	
 abstract/space-position	constatare	0	2	V	constatare				konstaˈtaːre	constatare							zistiť					abstract/space-position/place-and-area	
@@ -3837,7 +3808,6 @@ abstract/space-position	settore	0	2	N	settore	il	m	settori	seˈtːoːre	settore	
 abstract/space-position	locale	0	2	N	locale	il	m	locali	loˈkaːle	locale							miestnosť					abstract/space-position/place-and-area	
 abstract/space-position	regione	0	2	N	regione	la	f	regioni	reˈdʒoːne	regione							oblasť					abstract/space-position/place-and-area	
 abstract/space-position	fuoco	0	2	N	fuoco	il	m	fuochi	ˈfwɔːko	fuoco							ohnisko					abstract/space-position/place-and-area	
-abstract/space-position	in loco	0	3	PHR	in loco				in ˈlɔːko	in loco							na mieste					abstract/space-position/place-and-area	
 abstract/space-position	ubicazione	0	3	N	ubicazione	l'	f	ubicazioni	ubikaˈtsjoːne	ubicazione							poloha					abstract/space-position/place-and-area	
 abstract/space-position	immagazzinare	0	3	V	immagazzinare				imːaɡaddziˈnaːre	immagazzinare							skladovať					abstract/space-position/place-and-area	
 abstract/space-position	status	0	3	N	status	lo	m	status	ˈstaːtus	status							postavenie					abstract/space-position/place-and-area	
@@ -3921,7 +3891,6 @@ abstract/space-position	di fianco	0	2	AV	di fianco				di ˈfjaŋko	di fianco				
 abstract/space-position	qui accanto	0	2	AV	qui accanto				kwi aˈkːanto	qui accanto							odvedľa					abstract/space-position/relative-position	
 abstract/space-position	lì accanto	0	2	AV	lì accanto				li aˈkːanto	lì accanto							odvedľa					abstract/space-position/relative-position	
 abstract/space-position	tra l'altro	0	2	AV	tra l'altro				tra ˈlaltro	tra l'altro							popri tom					abstract/space-position/relative-position	
-abstract/space-position	proprio accanto	0	2	PHR	proprio accanto				ˈprɔːprjo aˈkːanto	proprio accanto							hneď vedľa					abstract/space-position/relative-position	
 abstract/space-position	davanti a	0	2	PRE	davanti a				daˈvanti a	davanti a							oproti					abstract/space-position/relative-position	
 abstract/space-position	lato opposto	0	2	N	lato opposto	il	m	lati opposti	ˈlaːto oˈpːosto	lato opposto							protistrana					abstract/space-position/relative-position	
 abstract/space-position	attorno	0	2	AV	attorno				aˈtːorno	attorno							dokola					abstract/space-position/relative-position	
@@ -3942,7 +3911,6 @@ abstract/space-position	esteriore	0	3	AN	esteriore				esteˈrjoːre	esteriore			
 abstract/space-position	sottosuolo	0	3	N	sottosuolo	il	m	sottosuoli	sotːoˈswɔːlo	sotto|suolo							podložie					abstract/space-position/relative-position	
 abstract/space-position	sotterraneo	0	3	AN	sotterraneo				sotːeˈrːaːneo	sotterraneo			sotterranea				podzemný			AN nadzemný		abstract/space-position/relative-position	
 abstract/space-position	per inciso	0	3	AV	per inciso				per inˈtʃiːzo	per inciso							popri tom					abstract/space-position/relative-position	
-abstract/space-position	subito accanto	0	3	PHR	subito accanto				ˈsuːbito aˈkːanto	subito accanto							hneď vedľa					abstract/space-position/relative-position	
 abstract/space-position	fronteggiare	0	3	V	fronteggiare				frontedˈdʒaːre	fronteggiare							stáť oproti					abstract/space-position/relative-position	
 abstract/space-position	primo piano	0	3	N	primo piano	il	m	primi piani	ˈpriːmo ˈpjaːno	primo piano							popredie			N pozadie		abstract/space-position/relative-position	
 abstract/space-position	comprendere	0	1	V	comprendere				komˈprɛndere	comprendere	compreso			irr			zahŕňať					abstract/space-position/extent-and-arrangement	
@@ -3976,10 +3944,8 @@ abstract/space-position	fessura	0	3	N	fessura	la	f	fessure	feˈsːuːra	fessura	
 abstract/space-position	fenditura	0	3	N	fenditura	la	f	fenditure	fendiˈtuːra	fenditura							štrbina					abstract/space-position/extent-and-arrangement	
 abstract/space-position	pienezza	0	3	N	pienezza	la	f	-	pjeˈnettsa	pienezza							plnosť			N prázdnota		abstract/space-position/extent-and-arrangement	
 abstract/space-position	direzione	0	1	N	direzione	la	f	direzioni	direˈtsjoːne	direzione							smer					abstract/space-position/direction-distance	
-abstract/space-position	verso	0	1	PHR	verso				ˈvɛrso	verso							smerom k					abstract/space-position/direction-distance	
 abstract/space-position	lontano	0	1	AN	lontano				lonˈtaːno	lontano			lontana				vzdialený			AN blízky		abstract/space-position/direction-distance	
 abstract/space-position	vicino	0	1	AN	vicino				viˈtʃiːno	vicino			vicina				blízky			AN vzdialený | AN ďaleký | AN odľahlý		abstract/space-position/direction-distance	
-abstract/space-position	nelle vicinanze	0	1	PHR	nelle vicinanze				ˈnelːe vitʃiˈnantse	nelle vicinanze							v blízkosti					abstract/space-position/direction-distance	
 abstract/space-position	prossimo	0	1	AN	prossimo				ˈprɔsːimo	prossimo			prossima				najbližší					abstract/space-position/direction-distance	
 abstract/space-position	avvicinarsi	0	1	V	avvicinarsi				avːitʃiˈnarsi	avvicinarsi						a	približovať sa					abstract/space-position/direction-distance	
 abstract/space-position	lontano	0	1	AN	lontano				lonˈtaːno	lontano			lontana				ďaleký			AN blízky		abstract/space-position/direction-distance	
@@ -4006,13 +3972,11 @@ abstract/space-position	vicino	0	1	AV	vicino				viˈtʃiːno	vicino							blízk
 abstract/space-position	lontano	0	1	AV	lontano				lonˈtaːno	lontano							ďaleko			AV blízko		abstract/space-position/direction-distance	
 abstract/space-position	dirigere	0	2	V	dirigere				diˈriːdʒere	dirigere	diretto			irr			nasmerovať					abstract/space-position/direction-distance	
 abstract/space-position	puntare	0	2	V	puntare				punˈtaːre	puntare							nasmerovať					abstract/space-position/direction-distance	
-abstract/space-position	in direzione di	0	2	PHR	in direzione di				in direˈtsjoːne di	in direzione di							smerom k					abstract/space-position/direction-distance	
 abstract/space-position	allineare	0	2	V	allineare				alːineˈaːre	allineare							zarovnať					abstract/space-position/direction-distance	
 abstract/space-position	distante	0	2	AN	distante				disˈtante	distante							vzdialený			AN blízky		abstract/space-position/direction-distance	
 abstract/space-position	lontananza	0	2	N	lontananza	la	f	lontananze	lontaˈnantsa	lontananza							diaľka			N blízkosť		abstract/space-position/direction-distance	
 abstract/space-position	distanza	0	2	N	distanza	la	f	distanze	disˈtantsa	distanza							diaľka			N blízkosť		abstract/space-position/direction-distance	
 abstract/space-position	vicinanza	0	2	N	vicinanza	la	f	vicinanze	vitʃiˈnantsa	vicinanza							blízkosť			N diaľka | N vzdialenosť | N odstup		abstract/space-position/direction-distance	
-abstract/space-position	qui vicino	0	2	PHR	qui vicino				kwi viˈtʃiːno	qui vicino							v blízkosti					abstract/space-position/direction-distance	
 abstract/space-position	più vicino	0	2	AN	più vicino				pju viˈtʃiːno	più vicino							najbližší					abstract/space-position/direction-distance	
 abstract/space-position	successivo	0	2	AN	successivo				sutʃeˈsːiːvo	successivo			successiva				najbližší					abstract/space-position/direction-distance	
 abstract/space-position	approccio	0	2	N	approccio	l'	m	approcci	aˈprɔttʃo	approccio							priblíženie					abstract/space-position/direction-distance	
@@ -4034,24 +3998,17 @@ abstract/space-position	lontano	0	2	AV	lontano				lonˈtaːno	lontano							pre�
 abstract/space-position	da parte a parte	0	2	AV	da parte a parte				da ˈparte a ˈparte	da parte a parte							skrz					abstract/space-position/direction-distance	
 abstract/space-position	totalmente	0	2	AV	totalmente				totalˈmente	totalmente							úplne			AV neúplne | AV čiastočne | AV vôbec nie		abstract/space-position/direction-distance	
 abstract/space-position	del tutto	0	2	AV	del tutto				del ˈtutːo	del tutto							úplne			AV neúplne | AV čiastočne | AV vôbec nie		abstract/space-position/direction-distance	
-abstract/space-position	davanti a	0	2	PHR	davanti a				daˈvanti a	davanti a							okolo					abstract/space-position/direction-distance	
-abstract/space-position	oltre	0	2	PHR	oltre				ˈoltre	oltre							okolo					abstract/space-position/direction-distance	
 abstract/space-position	oltre	0	2	PRE	oltre				ˈoltre	oltre							na druhej strane			PRE na tejto strane		abstract/space-position/direction-distance	
 abstract/space-position	al di là di	0	2	PRE	al di là di				al di la di	al di là di							na druhej strane			PRE na tejto strane		abstract/space-position/direction-distance	
 abstract/space-position	aldilà	0	2	N	aldilà	l'	m	-	aldiˈla	aldilà							onen svet			N tento svet		abstract/space-position/direction-distance	
-abstract/space-position	in anticipo	0	2	PHR	in anticipo				in anˈtiːtʃipo	in anticipo							vopred					abstract/space-position/direction-distance	
 abstract/space-position	separato	0	2	AN	separato				sepaˈraːto	separato			separata				oddelený			AN spoločný		abstract/space-position/direction-distance	
 abstract/space-position	separato	1	2	AV	separatamente				sepaˈraːtaˈmente	separata|mente							oddelene			AV spoločne | AV spolu		abstract/space-position/direction-distance	
 abstract/space-position	altrove	0	2	AV	altrove				alˈtroːve	altrove							inde					abstract/space-position/direction-distance	
 abstract/space-position	da un'altra parte	0	2	AV	da un'altra parte				da un ˈaltra ˈparte	da un'altra parte							inde					abstract/space-position/direction-distance	
-abstract/space-position	all'aperto	0	2	PHR	all'aperto				alːaˈpɛrto	all'aperto							vonku			AV vnútri		abstract/space-position/direction-distance	
-abstract/space-position	all'aria aperta	0	2	PHR	all'aria aperta				aˈlːaːrja aˈpɛrta	all'aria aperta							vonku			AV vnútri		abstract/space-position/direction-distance	
 abstract/space-position	verticale	0	2	AN	verticale				vertiˈkaːle	verticale							kolmý			AN šikmý		abstract/space-position/direction-distance	
 abstract/space-position	verticale	1	2	AV	verticalmente				vertiˈkaːlˈmente	vertical|mente							kolmo			AV šikmo		abstract/space-position/direction-distance	
 abstract/space-position	parallelo	0	2	AN	parallelo				paraˈlːɛːlo	parallelo			parallela				rovnobežný					abstract/space-position/direction-distance	
 abstract/space-position	parallelo	1	2	AV	parallelamente				paraˈlːɛːlaˈmente	parallela|mente							rovnobežne					abstract/space-position/direction-distance	
-abstract/space-position	in senso orario	0	2	PHR	in senso orario				in ˈsɛnso oˈraːrjo	in senso orario							v smere hodinových ručičiek			PHR proti smeru hodinových ručičiek		abstract/space-position/direction-distance	
-abstract/space-position	in senso antiorario	0	2	PHR	in senso antiorario				in ˈsɛnso antjoˈraːrjo	in senso antiorario							proti smeru hodinových ručičiek			PHR v smere hodinových ručičiek		abstract/space-position/direction-distance	
 abstract/space-position	traccia	0	2	N	traccia	la	f	tracce	ˈtrattʃa	traccia							stopa					abstract/space-position/direction-distance	
 abstract/space-position	impronta	0	2	N	impronta	l'	f	impronte	imˈpronta	impronta							stopa					abstract/space-position/direction-distance	
 abstract/space-position	nordest	0	2	N	nordest	il	m	-	norˈdɛst	nordest							severovýchod			N juhozápad		abstract/space-position/direction-distance	
@@ -4237,8 +4194,6 @@ abstract/space-position	sfuggire	0	2	V	sfuggire				sfudˈdʒiːre	sfuggire					e
 abstract/space-position	scappare	0	2	V	scappare				skaˈpːaːre	scappare					essere		uniknúť					abstract/space-position/falling-and-swaying	
 abstract/space-position	arrangiarsi	0	2	V	arrangiarsi				arːanˈdʒarsi	arrangiarsi							zaobísť sa					abstract/space-position/falling-and-swaying	
 abstract/space-position	fare a meno	0	2	V	fare a meno				ˈfaːre a ˈmeːno	fare a meno	fatto			irr		di	zaobísť sa					abstract/space-position/falling-and-swaying	
-abstract/space-position	far cadere	0	2	PHR	far cadere				far kaˈdeːre	far cadere							pustiť			V držať		abstract/space-position/falling-and-swaying	
-abstract/space-position	lasciar cadere	0	2	PHR	lasciar cadere				laˈʃːar kaˈdeːre	lasciar cadere							pustiť			V držať		abstract/space-position/falling-and-swaying	
 abstract/space-position	colpire	0	2	V	colpire				kolˈpiːre	colpire				isc			upútať					abstract/space-position/falling-and-swaying	
 abstract/space-position	venire in mente	0	2	V	venire in mente				veˈniːre in ˈmente	venire in mente	venuto			irr	essere		napadnúť					abstract/space-position/falling-and-swaying	
 abstract/space-position	saltare	0	2	V	saltare				salˈtaːre	saltare					essere		zrušiť sa					abstract/space-position/falling-and-swaying	
@@ -4328,25 +4283,19 @@ abstract/space-position	transitabile	0	3	AN	transitabile				transiˈtaːbile	tra
 abstract/space-position	percorribile	0	3	AN	percorribile				perkoˈrːiːbile	percorribile							priechodný			AN neprechodný		abstract/space-position/position	
 abstract/space-position	vagare	0	3	V	vagare				vaˈɡaːre	vagare							blúdiť					abstract/space-position/position	
 abstract/space-position	errare	0	3	V	errare				eˈrːaːre	errare							blúdiť					abstract/space-position/position	
-abstract/space-position	ovunque	0	2	PHR	ovunque				oˈvuŋkwe	ovunque							kdekoľvek					abstract/space-position/more	
-abstract/space-position	dovunque	0	3	PHR	dovunque				doˈvuŋkwe	dovunque							kdekoľvek					abstract/space-position/more	
 abstract/time	tempo	0	1	N	tempo	il	m	tempi	ˈtɛmpo	tempo							čas (trvanie)					abstract/time/units	
 abstract/time	periodo	0	1	N	periodo	il	m	periodi	peˈriːodo	periodo							obdobie					abstract/time/units	
 abstract/time	momento	0	1	N	momento	il	m	momenti	moˈmento	momento							časový bod					abstract/time/units	
 abstract/time	momento	0	1	N	momento	il	m	momenti	moˈmento	momento							okamih			N večnosť		abstract/time/units	
 abstract/time	attuale	0	1	AN	attuale				atːuˈaːle	attuale							momentálny					abstract/time/units	
-abstract/time	in questo momento	0	1	PHR	in questo momento				in ˈkwesto moˈmento	in questo momento							práve teraz					abstract/time/units	
-abstract/time	al momento	0	1	PHR	al momento				al moˈmento	al momento							práve teraz					abstract/time/units	
 abstract/time	momento	0	1	N	momento	il	m	momenti	moˈmento	momento							chvíľa					abstract/time/units	
 abstract/time	secondo	0	1	N	secondo	il	m	secondi	seˈkondo	secondo							sekunda					abstract/time/units	
 abstract/time	minuto	0	1	N	minuto	il	m	minuti	miˈnuːto	minuto							minúta					abstract/time/units	
 abstract/time	ora	0	1	N	ora	l'	f	ore	ˈoːra	ora							hodina					abstract/time/units	
 abstract/time	giorno	0	1	N	giorno	il	m	giorni	ˈdʒorno	giorno							deň			N noc		abstract/time/units	
 abstract/time	giornata	0	1	N	giornata	la	f	giornate	dʒorˈnaːta	giornata							deň			N noc		abstract/time/units	
-abstract/time	un giorno	0	1	PHR	un giorno				un ˈdʒorno	un giorno							jedného dňa					abstract/time/units	
 abstract/time	di giorno	0	1	AV	di giorno				di ˈdʒorno	di giorno							cez deň			AV v noci		abstract/time/units	
 abstract/time	notte	0	1	N	notte	la	f	notti	ˈnɔtːe	notte							noc			N deň		abstract/time/units	
-abstract/time	durante la notte	0	1	PHR	durante la notte				duˈrante la ˈnɔtːe	durante la notte							cez noc					abstract/time/units	
 abstract/time	di notte	0	1	AV	di notte				di ˈnɔtːe	di notte							v noci			AV cez deň		abstract/time/units	
 abstract/time	settimana	0	1	N	settimana	la	f	settimane	setːiˈmaːna	settimana							týždeň					abstract/time/units	
 abstract/time	fine settimana	0	1	N	fine settimana	il	m	fine settimana	ˈfiːne setːiˈmaːna	fine settimana							víkend			N pracovný deň | N všedný deň		abstract/time/units	
@@ -4382,7 +4331,6 @@ abstract/time	momento della giornata	0	2	N	momento della giornata	il	m	momenti d
 abstract/time	aggiornato	0	2	AN	aggiornato				addʒorˈnaːto	aggiornato			aggiornata				denne aktuálny					abstract/time/units	
 abstract/time	notturno	0	2	AN	notturno				noˈtːurno	notturno			notturna				nočný			AN denný		abstract/time/units	
 abstract/time	mezzanotte	0	2	N	mezzanotte	la	f	mezzanotti	meddzaˈnɔtːe	mezzanotte							polnoc			N poludnie		abstract/time/units	
-abstract/time	nella notte	0	2	PHR	nella notte				ˈnelːa ˈnɔtːe	nella notte							cez noc					abstract/time/units	
 abstract/time	passare la notte	0	2	V	passare la notte				paˈsːaːre la ˈnɔtːe	passare la notte							prenocovať					abstract/time/units	
 abstract/time	alloggio	0	2	N	alloggio	l'	m	alloggi	aˈlːɔddʒo	alloggio							nocľah					abstract/time/units	
 abstract/time	settimanale	0	2	AN	settimanale				setːimaˈnaːle	settimanale							týždenný					abstract/time/units	
@@ -4464,14 +4412,9 @@ abstract/time	nel pomeriggio	0	1	AV	nel pomeriggio				nel pomeˈriddʒo	nel pome
 abstract/time	sera	0	1	N	sera	la	f	sere	ˈseːra	sera							večer			N ráno		abstract/time/day-parts	
 abstract/time	di sera	0	1	AV	di sera				di ˈseːra	di sera							večer			AV ráno		abstract/time/day-parts	
 abstract/time	oggi	0	1	AV	oggi				ˈɔddʒi	oggi							dnes					abstract/time/day-parts	
-abstract/time	stasera	0	1	PHR	stasera				staˈseːra	stasera							dnes večer			PHR dnes ráno		abstract/time/day-parts	
-abstract/time	poco dopo	0	1	PHR	poco dopo				ˈpɔːko ˈdoːpo	poco dopo							krátko nato					abstract/time/day-parts	
-abstract/time	stamattina	0	1	PHR	stamattina				stamaˈtːiːna	stamattina							dnes ráno			PHR dnes večer		abstract/time/day-parts	
-abstract/time	stanotte	0	1	PHR	stanotte				staˈnɔtːe	stanotte							dnes v noci					abstract/time/day-parts	
 abstract/time	oggigiorno	0	1	AV	oggigiorno				oddʒiˈdʒorno	oggigiorno							v dnešnej dobe			AV kedysi		abstract/time/day-parts	
 abstract/time	ieri	0	1	AV	ieri				ˈjɛːri	ieri							včera			AV zajtra		abstract/time/day-parts	
 abstract/time	l'altro ieri	0	1	AV	l'altro ieri				ˈlaltro ˈjɛːri	l'altro ieri							predvčerom			AV pozajtra		abstract/time/day-parts	
-abstract/time	ieri sera	0	1	PHR	ieri sera				ˈjɛːri ˈseːra	ieri sera							včera večer					abstract/time/day-parts	
 abstract/time	domani	0	1	AV	domani				doˈmaːni	domani							zajtra			AV včera		abstract/time/day-parts	
 abstract/time	dopodomani	0	1	AV	dopodomani				dopodoˈmaːni	dopo|domani							pozajtra			AV predvčerom		abstract/time/day-parts	
 abstract/time	stagione	0	1	N	stagione	la	f	stagioni	staˈdʒoːne	stagione							sezóna					abstract/time/day-parts	
@@ -4483,9 +4426,6 @@ abstract/time	mattinata	0	2	N	mattinata	la	f	mattinate	matːiˈnaːta	mattinata	
 abstract/time	di pomeriggio	0	2	AV	di pomeriggio				di pomeˈriddʒo	di pomeriggio							popoludní			AV predpoludním		abstract/time/day-parts	
 abstract/time	fine del lavoro	0	2	N	fine del lavoro	la	f	fini del lavoro	ˈfiːne del laˈvoːro	fine del lavoro							koniec pracovnej doby					abstract/time/day-parts	
 abstract/time	odierno	0	2	AN	odierno				oˈdjɛrno	odierno			odierna				dnešný					abstract/time/day-parts	
-abstract/time	questa sera	0	2	PHR	questa sera				ˈkwesta ˈseːra	questa sera							dnes večer			PHR dnes ráno		abstract/time/day-parts	
-abstract/time	questa mattina	0	2	PHR	questa mattina				ˈkwesta maˈtːiːna	questa mattina							dnes ráno			PHR dnes večer		abstract/time/day-parts	
-abstract/time	questa notte	0	2	PHR	questa notte				ˈkwesta ˈnɔtːe	questa notte							dnes v noci					abstract/time/day-parts	
 abstract/time	al giorno d'oggi	0	2	AV	al giorno d'oggi				al ˈdʒorno ˈdɔddʒi	al giorno d'oggi							v dnešnej dobe			AV kedysi		abstract/time/day-parts	
 abstract/time	stagionale	0	2	AN	stagionale				stadʒoˈnaːle	stagion|ale							sezónny			AN celoročný		abstract/time/day-parts	
 abstract/time	stagionale	1	2	AV	stagionalmente				stadʒoˈnaːlˈmente	stagional|mente							sezónne					abstract/time/day-parts	
@@ -4508,14 +4448,10 @@ abstract/time	presto	0	1	AN	presto				ˈprɛsto	presto							raný			AN neskorý
 abstract/time	una volta	0	1	AV	una volta				ˈuːna ˈvɔlta	una volta							kedysi			AV v dnešnej dobe		abstract/time/timing-adverbs	
 abstract/time	già	0	1	AV	già				ˈdʒa	già							už			AV ešte		abstract/time/timing-adverbs	
 abstract/time	ancora	0	1	AV	ancora				aŋˈkoːra	ancora							ešte			AV už		abstract/time/timing-adverbs	
-abstract/time	ancora una volta	0	1	PHR	ancora una volta				aŋˈkoːra ˈuːna ˈvɔlta	ancora una volta							ešte raz					abstract/time/timing-adverbs	
 abstract/time	di nuovo	0	1	AV	di nuovo				di ˈnwɔːvo	di nuovo							znova					abstract/time/timing-adverbs	
 abstract/time	di nuovo	0	1	AV	di nuovo				di ˈnwɔːvo	di nuovo							opäť					abstract/time/timing-adverbs	
 abstract/time	mai	0	1	AV	mai				ˈmai	mai							nikdy			AV vždy		abstract/time/timing-adverbs	
 abstract/time	sempre	0	1	AV	sempre				ˈsɛmpre	sempre							vždy			AV nikdy		abstract/time/timing-adverbs	
-abstract/time	ancora	0	1	PHR	ancora				aŋˈkoːra	ancora							stále			PHR už nie		abstract/time/timing-adverbs	
-abstract/time	per sempre	0	1	PHR	per sempre				per ˈsɛmpre	per sempre							navždy					abstract/time/timing-adverbs	
-abstract/time	in qualsiasi momento	0	1	PHR	in qualsiasi momento				in kwalˈsiːasi moˈmento	in qualsiasi momento							kedykoľvek					abstract/time/timing-adverbs	
 abstract/time	spesso	0	1	AV	spesso				ˈspesːo	spesso							často			AV zriedka | AV ojedinele		abstract/time/timing-adverbs	
 abstract/time	più spesso	0	1	AV	più spesso				pju ˈspesːo	più spesso							častejšie					abstract/time/timing-adverbs	
 abstract/time	a volte	0	1	AV	a volte				a ˈvɔlte	a volte							občas					abstract/time/timing-adverbs	
@@ -4525,12 +4461,8 @@ abstract/time	solitamente	0	1	AV	solitamente				solitaˈmente	solita|mente						
 abstract/time	improvvisamente	0	1	AV	improvvisamente				improvːizaˈmente	improvvisa|mente							náhle			AV postupne		abstract/time/timing-adverbs	
 abstract/time	all'improvviso	0	1	AV	all'improvviso				alːimproˈvːiːzo	all'improvviso							náhle			AV postupne		abstract/time/timing-adverbs	
 abstract/time	subito	0	1	AV	subito				ˈsuːbito	subito							hneď					abstract/time/timing-adverbs	
-abstract/time	a poco a poco	0	1	PHR	a poco a poco				a ˈpɔːko a ˈpɔːko	a poco a poco							postupne					abstract/time/timing-adverbs	
 abstract/time	nel frattempo	0	1	AV	nel frattempo				nel fraˈtːɛmpo	nel frattempo							medzitým					abstract/time/timing-adverbs	
 abstract/time	di recente	0	1	AV	di recente				di reˈtʃɛnte	di recente							nedávno			AV dávno		abstract/time/timing-adverbs	
-abstract/time	poco fa	0	1	PHR	poco fa				ˈpɔːko fa	poco fa							nedávno					abstract/time/timing-adverbs	
-abstract/time	tra poco	0	1	PHR	tra poco				tra ˈpɔːko	tra poco							čoskoro					abstract/time/timing-adverbs	
-abstract/time	ultimamente	0	1	PHR	ultimamente				ultimaˈmente	ultima|mente							v poslednom čase					abstract/time/timing-adverbs	
 abstract/time	d'ora in poi	0	1	AV	d'ora in poi				ˈdoːra in ˈpɔi	d'ora in poi							odteraz			AV doteraz		abstract/time/timing-adverbs	
 abstract/time	all'inizio	0	1	AV	all'inizio				alːiˈnittsjo	all'inizio							spočiatku			AV nakoniec		abstract/time/timing-adverbs	
 abstract/time	alla fine	0	1	AV	alla fine				ˈalːa ˈfiːne	alla fine							nakoniec			AV spočiatku | AV najprv		abstract/time/timing-adverbs	
@@ -4550,16 +4482,11 @@ abstract/time	un tempo	0	2	AV	un tempo				un ˈtɛmpo	un tempo							kedysi			AV
 abstract/time	puntuale	0	2	AN	puntuale				punˈtwaːle	puntuale							dochvíľny			AN oneskorený		abstract/time/timing-adverbs	
 abstract/time	puntuale	1	2	AV	puntualmente				punˈtwaːlˈmente	puntual|mente							dochvíľne					abstract/time/timing-adverbs	
 abstract/time	puntualità	0	2	N	puntualità	la	f	puntualità	puntwaliˈta	puntual|ità							dochvíľnosť			N oneskorenie | N meškanie		abstract/time/timing-adverbs	
-abstract/time	un'altra volta	0	2	PHR	un'altra volta				unˈaltra ˈvɔlta	un'altra volta							ešte raz					abstract/time/timing-adverbs	
 abstract/time	nuovamente	0	2	AV	nuovamente				nwovaˈmente	nuova|mente							znova					abstract/time/timing-adverbs	
 abstract/time	ricorrente	0	2	AN	ricorrente				rikoˈrːɛnte	ricorrente							opakujúci sa			AN jednorazový		abstract/time/timing-adverbs	
 abstract/time	ancora	0	2	AV	ancora				aŋˈkoːra	ancora							opäť					abstract/time/timing-adverbs	
-abstract/time	tuttora	0	2	PHR	tuttora				tuˈtːoːra	tuttora							stále			PHR už nie		abstract/time/timing-adverbs	
-abstract/time	di continuo	0	2	PHR	di continuo				di konˈtiːnwo	di continuo							stále znova					abstract/time/timing-adverbs	
-abstract/time	ancora e ancora	0	2	PHR	ancora e ancora				aŋˈkoːra e aŋˈkoːra	ancora e ancora							stále znova					abstract/time/timing-adverbs	
 abstract/time	dopotutto	0	2	AV	dopotutto				dopoˈtutːo	dopo|tutto							predsa len					abstract/time/timing-adverbs	
 abstract/time	comunque	0	2	AV	comunque				koˈmunkwe	comunque							predsa len					abstract/time/timing-adverbs	
-abstract/time	ogni volta che	0	2	PHR	ogni volta che				ˈoɲːi ˈvɔlta ke	ogni volta che							kedykoľvek					abstract/time/timing-adverbs	
 abstract/time	ogni tanto	0	2	AV	ogni tanto				ˈoɲːi ˈtanto	ogni tanto							občas					abstract/time/timing-adverbs	
 abstract/time	normalmente	0	2	AV	normalmente				normalˈmente	normal|mente							zvyčajne			AV výnimočne		abstract/time/timing-adverbs	
 abstract/time	di colpo	0	2	AV	di colpo				di ˈkolpo	di colpo							náhle			AV postupne		abstract/time/timing-adverbs	
@@ -4568,8 +4495,6 @@ abstract/time	gradualmente	0	2	AV	gradualmente				ɡradwalˈmente	gradual|mente	
 abstract/time	piano piano	0	2	AV	piano piano				ˈpjaːno ˈpjaːno	piano piano							postupne			AV prudko | AV náhle | AV naraz		abstract/time/timing-adverbs	
 abstract/time	intanto	0	2	AV	intanto				inˈtanto	intanto							medzitým					abstract/time/timing-adverbs	
 abstract/time	recentemente	0	2	AV	recentemente				retʃenteˈmente	recente|mente							nedávno			AV dávno		abstract/time/timing-adverbs	
-abstract/time	a breve	0	2	PHR	a breve				a ˈbrɛːve	a breve							čoskoro					abstract/time/timing-adverbs	
-abstract/time	negli ultimi tempi	0	2	PHR	negli ultimi tempi				ˈneʎːi ˈultimi ˈtɛmpi	negli ultimi tempi							v poslednom čase					abstract/time/timing-adverbs	
 abstract/time	inizialmente	0	2	AV	inizialmente				inittsjalˈmente	inizial|mente							spočiatku			AV nakoniec		abstract/time/timing-adverbs	
 abstract/time	infine	0	2	AV	infine				inˈfiːne	infine							nakoniec			AV spočiatku | AV najprv		abstract/time/timing-adverbs	
 abstract/time	sollecito	0	2	AN	sollecito				soˈlːɛːtʃito	sollecito			sollecita				promptný			AN oneskorený		abstract/time/timing-adverbs	
@@ -4678,7 +4603,6 @@ abstract/time	termine	0	2	N	termine	il	m	termini	ˈtɛrmine	termine							termí
 abstract/time	durata	0	2	N	durata	la	f	durate	duˈraːta	durata							doba platnosti					abstract/time/time-spans-periods	
 abstract/time	brevità	0	2	N	brevità	la	f	brevità	breviˈta	brev|ità							krátkosť			N dĺžka		abstract/time/time-spans-periods	
 abstract/time	giornalmente	0	2	AV	giornalmente				dʒornalˈmente	giornal|mente							každodenne			AV slávnostne | AV sviatočne		abstract/time/time-spans-periods	
-abstract/time	in tutta la vita	0	2	PHR	in tutta la vita				in ˈtutːa la ˈviːta	in tutta la vita							za celý život					abstract/time/time-spans-periods	
 abstract/time	opportunità	0	3	N	opportunità	l'	f	opportunità	opːortuniˈta	opportunità							príležitosť					abstract/time/time-spans-periods	
 abstract/time	ingiustificato	0	3	AN	ingiustificato				indʒustifiˈkaːto	ingiustificato			ingiustificata				bez príčiny					abstract/time/time-spans-periods	
 abstract/time	avvenire	0	3	N	avvenire	l'	m	-	avːeˈniːre	avvenire							budúcnosť			N minulosť | N súčasnosť		abstract/time/time-spans-periods	
@@ -4713,8 +4637,6 @@ cognitive/emotion	infelice	0	1	AN	infelice				infeˈliːtʃe	infelice							neš
 cognitive/emotion	infelice	1	1	AV	infelicemente				infeˈliːtʃeˈmente	infelice|mente							nešťastne			AV šťastne		cognitive/emotion/joy-and-delight	
 cognitive/emotion	per fortuna	0	1	AV	per fortuna				per forˈtuːna	per fortuna							našťastie			AV bohužiaľ		cognitive/emotion/joy-and-delight	
 cognitive/emotion	fortunatamente	0	1	AV	fortunatamente				fortunataˈmente	fortunata|mente							našťastie			AV bohužiaľ		cognitive/emotion/joy-and-delight	
-cognitive/emotion	buona fortuna	0	1	PHR	buona fortuna				ˈbwɔːna forˈtuːna	buona fortuna							veľa šťastia					cognitive/emotion/joy-and-delight	
-cognitive/emotion	in bocca al lupo	0	1	PHR	in bocca al lupo				in ˈbokːa al ˈluːpo	in bocca al lupo							veľa šťastia					cognitive/emotion/joy-and-delight	
 cognitive/emotion	gioia	0	1	N	gioia	la	f	gioie	ˈdʒɔːja	gioia							radosť			N smútok | N žiaľ		cognitive/emotion/joy-and-delight	
 cognitive/emotion	non vedere l'ora	0	1	V	non vedere l'ora				non veˈdeːre ˈloːra	non vedere l'ora	visto			irr		di + inf	tešiť sa			V smútiť		cognitive/emotion/joy-and-delight	
 cognitive/emotion	contento	0	1	AN	contento				konˈtɛnto	contento			contenta				potešený			AN sklamaný		cognitive/emotion/joy-and-delight	
@@ -4794,7 +4716,6 @@ cognitive/emotion	spronare	0	2	V	spronare				sproˈnaːre	spronare							okrídl
 cognitive/emotion	euforico	0	2	AN	euforico				euˈfɔːriko	euforico		euforici/euforiche	euforica				eufórický			AN depresívny		cognitive/emotion/joy-and-delight	
 cognitive/emotion	euforico	1	2	AV	euforicamente				euˈfɔːrikaˈmente	euforica|mente							euforicky					cognitive/emotion/joy-and-delight	
 cognitive/emotion	disperazione	0	2	N	disperazione	la	f	-	disperaˈtsjoːne	disperazione							beznádej			N nádej		cognitive/emotion/joy-and-delight	
-cognitive/emotion	nel migliore dei casi	0	2	PHR	nel migliore dei casi				nel miˈʎːoːre dei ˈkaːzi	nel migliore dei casi							v najlepšom prípade			PHR v najhoršom prípade		cognitive/emotion/joy-and-delight	
 cognitive/emotion	beatitudine	0	3	N	beatitudine	la	f	beatitudini	beatiˈtuːdine	beatitudine							blaženosť					cognitive/emotion/joy-and-delight	
 cognitive/emotion	gioire	0	3	V	gioire				dʒoˈiːre	gioire				isc		di	tešiť sa			V smútiť		cognitive/emotion/joy-and-delight	
 cognitive/emotion	gaio	0	3	AN	gaio				ˈɡaːjo	gaio		gai/gaie	gaia				veselý			AN smutný | AN mrzutý | AN skľúčený | AN pochmúrny | AN melancholický		cognitive/emotion/joy-and-delight	
@@ -4970,7 +4891,6 @@ cognitive/emotion	triste	1	1	AV	tristemente				ˈtristeˈmente	triste|mente					
 cognitive/emotion	tristezza	0	1	N	tristezza	la	f	tristezze	trisˈtettsa	tristezza							smútok			N šťastie | N radosť		cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	disperato	0	1	AN	disperato				dispeˈraːto	disperato			disperata				zúfalý			AN plný nádeje		cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	disperato	1	1	AV	disperatamente				dispeˈraːtaˈmente	disperata|mente							zúfalo					cognitive/emotion/sadness-and-suffering	
-cognitive/emotion	nel peggiore dei casi	0	1	PHR	nel peggiore dei casi				nel pedˈdʒoːre dei ˈkaːzi	nel peggiore dei casi							v najhoršom prípade			PHR v najlepšom prípade		cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	povero	0	1	AN	povero				ˈpɔːvero	povero			povera				biedny					cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	povero	1	1	AV	poveramente				ˈpɔːveraˈmente	povera|mente							biedne					cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	miseria	0	1	N	miseria	la	f	miserie	miˈzɛːrja	miseria							bieda			N bohatstvo | N blahobyt		cognitive/emotion/sadness-and-suffering	
@@ -4979,7 +4899,6 @@ cognitive/emotion	cupo	0	1	AN	cupo				ˈkuːpo	cupo			cupa				pochmúrny			AN ve
 cognitive/emotion	cupo	1	1	AV	cupamente				ˈkuːpaˈmente	cupa|mente							pochmúrne			AV veselo		cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	sentimentale	0	1	AN	sentimentale				sentimenˈtaːle	sentimentale							sentimentálny					cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	sentimentale	1	1	AV	sentimentalmente				sentimenˈtaːlˈmente	sentimental|mente							sentimentálne					cognitive/emotion/sadness-and-suffering	
-cognitive/emotion	mi dispiace	0	1	PHR	mi dispiace				mi disˈpjaːtʃe	mi dispiace							je mi ľúto					cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	lutto	0	2	N	lutto	il	m	lutti	ˈlutːo	lutto							smútok			N šťastie | N radosť		cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	essere in lutto	0	2	V	essere in lutto				ˈɛsːere in ˈlutːo	essere in lutto	stato			irr	essere		smútiť			V jasať | V tešiť sa		cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	dolore	0	2	N	dolore	il	m	dolori	doˈloːre	dolore							žiaľ			N radosť		cognitive/emotion/sadness-and-suffering	
@@ -4989,7 +4908,6 @@ cognitive/emotion	disperazione	0	2	N	disperazione	la	f	disperazioni	disperatˈts
 cognitive/emotion	bisogno	0	2	N	bisogno	il	m	bisogni	biˈzoɲːo	bisogno							núdza			N hojnosť | N blahobyt		cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	miseria	0	2	N	miseria	la	f	miserie	miˈzɛːrja	miseria							núdza			N hojnosť | N blahobyt		cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	necessità	0	2	N	necessità	la	f	necessità	netʃesːiˈta	necessità							núdza			N hojnosť | N blahobyt		cognitive/emotion/sadness-and-suffering	
-cognitive/emotion	alla peggio	0	2	PHR	alla peggio				ˈalːa ˈpɛddʒo	alla peggio							v najhoršom prípade			PHR v najlepšom prípade		cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	tormento	0	2	N	tormento	il	m	tormenti	torˈmento	tormento							trápenie					cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	angoscia	0	2	N	angoscia	l'	f	angosce	aŋˈɡɔʃːa	angoscia							trápenie					cognitive/emotion/sadness-and-suffering	
 cognitive/emotion	misero	0	2	AN	misero				ˈmiːzero	misero			misera				biedny					cognitive/emotion/sadness-and-suffering	
@@ -5281,7 +5199,6 @@ cognitive/emotion	prendere in giro	0	1	V	prendere in giro				ˈprɛndere in ˈd�
 cognitive/emotion	piangere	0	1	V	piangere				ˈpjandʒere	piangere	pianto						plakať			V smiať sa		cognitive/emotion/expressions	
 cognitive/emotion	sospirare	0	1	V	sospirare				sospiˈraːre	sospirare							vzdychať					cognitive/emotion/expressions	
 cognitive/emotion	sospiro	0	1	N	sospiro	il	m	sospiri	sosˈpiːro	sospiro							vzdych					cognitive/emotion/expressions	
-cognitive/emotion	aggrottare la fronte	0	1	PHR	aggrottare la fronte				aɡroˈtːaːre la ˈfronte	aggrottare la fronte							zamračiť sa					cognitive/emotion/expressions	
 cognitive/emotion	scherzo	0	1	N	scherzo	lo	m	scherzi	ˈskɛrtso	scherzo							žart			N vážnosť		cognitive/emotion/expressions	
 cognitive/emotion	battuta	0	1	N	battuta	la	f	battute	baˈtːuːta	battuta							žart			N vážnosť		cognitive/emotion/expressions	
 cognitive/emotion	frustrazione	0	1	N	frustrazione	la	f	frustrazioni	frustratˈtsjoːne	frustrazione							frustrácia			N spokojnosť		cognitive/emotion/expressions	
@@ -5472,11 +5389,9 @@ cognitive/mind-thought	ottimizzare	0	3	V	ottimizzare				otːimidˈdzaːre	ottimi
 cognitive/mind-thought	mettere in conto	0	3	V	mettere in conto				ˈmetːere in ˈkonto	mettere in conto	messo			irr			započítať					cognitive/mind-thought/judging-and-evaluating	
 cognitive/mind-thought	termine	0	1	N	termine	il	m	termini	ˈtɛrmine	termine							pojem					cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	capire	0	1	V	capire				kaˈpiːre	capire				isc			pochopiť			V nepochopiť		cognitive/mind-thought/argument-and-logic	
-cognitive/mind-thought	stare per	0	1	PHR	stare per				ˈstaːre per	stare per							byť na pochode					cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	argomento	0	1	N	argomento	l'	m	argomenti	arɡoˈmento	argomento							argument			N námietka		cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	concetto	0	2	N	concetto	il	m	concetti	konˈtʃɛtːo	concetto							pojem					cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	comprendere	0	2	V	comprendere				komˈprɛndere	comprendere	compreso			irr			pochopiť			V nepochopiť		cognitive/mind-thought/argument-and-logic	
-cognitive/mind-thought	essere sul punto di	0	2	PHR	essere sul punto di				ˈɛsːere sul ˈpunto di	essere sul punto di							byť na pochode					cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	logica	0	2	N	logica	la	f	logiche	ˈlɔːdʒika	logica							logika			N intuícia		cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	logico	0	2	AN	logico				ˈlɔːdʒiko	logico		logici/logiche	logica				logický			AN intuitívny | AN nelogický		cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	logico	1	2	AV	logicamente				ˈlɔːdʒikaˈmente	logica|mente							logicky			AV intuitívne		cognitive/mind-thought/argument-and-logic	
@@ -5491,9 +5406,6 @@ cognitive/mind-thought	premessa	0	2	N	premessa	la	f	premesse	preˈmesːa	premess
 cognitive/mind-thought	prospettiva	0	2	N	prospettiva	la	f	prospettive	prospeˈtːiːva	prospettiva							perspektíva					cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	interessarsi	0	2	V	interessarsi				intereˈsːarsi	interessarsi						di	zaujímať sa					cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	interessato	0	2	AN	interessato				intereˈsːaːto	interessato			interessata			a	zainteresovaný			AN ľahostajný | AN nezúčastnený		cognitive/mind-thought/argument-and-logic	
-cognitive/mind-thought	mettere in dubbio	0	2	PHR	mettere in dubbio				ˈmetːere in ˈdubːjo	mettere in dubbio							spochybniť					cognitive/mind-thought/argument-and-logic	
-cognitive/mind-thought	entrare in considerazione	0	2	PHR	entrare in considerazione				enˈtraːre in konsideratˈtsjoːne	entrare in considerazione							prichádzať do úvahy					cognitive/mind-thought/argument-and-logic	
-cognitive/mind-thought	essere un'opzione	0	2	PHR	essere un'opzione				ˈɛsːere un opˈtsjoːne	essere un'opzione							prichádzať do úvahy					cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	tesi	0	2	N	tesi	la	f	tesi	ˈteːzi	tesi							téza					cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	obiezione	0	2	N	obiezione	l'	f	obiezioni	objetˈtsjoːne	obiezione							námietka			N argument		cognitive/mind-thought/argument-and-logic	
 cognitive/mind-thought	suggerire	0	2	V	suggerire				suddʒeˈriːre	suggerire				isc			naznačovať					cognitive/mind-thought/argument-and-logic	
@@ -5574,8 +5486,6 @@ cognitive/mind-thought	opinione	0	1	N	opinione	l'	f	opinioni	opiˈnjoːne	opinio
 cognitive/mind-thought	parere	0	1	N	parere	il	m	pareri	paˈreːre	parere							názor					cognitive/mind-thought/thinking-and-ideas	
 cognitive/mind-thought	pensare	0	1	V	pensare				penˈsaːre	pensare						che + cong	myslieť si					cognitive/mind-thought/thinking-and-ideas	
 cognitive/mind-thought	credere	0	1	V	credere				ˈkreːdere	credere						che + cong	myslieť si					cognitive/mind-thought/thinking-and-ideas	
-cognitive/mind-thought	secondo me	0	1	PHR	secondo me				seˈkondo me	secondo me							podľa môjho názoru					cognitive/mind-thought/thinking-and-ideas	
-cognitive/mind-thought	per me	0	1	PHR	per me				per me	per me							podľa môjho názoru					cognitive/mind-thought/thinking-and-ideas	
 cognitive/mind-thought	considerare	0	1	V	considerare				konsideˈraːre	considerare							zvažovať					cognitive/mind-thought/thinking-and-ideas	
 cognitive/mind-thought	valutare	0	1	V	valutare				valuˈtaːre	valutare							zvážiť					cognitive/mind-thought/thinking-and-ideas	
 cognitive/mind-thought	attenzione	0	1	N	attenzione	l'	f	attenzioni	atːentˈtsjoːne	attenzione							pozornosť					cognitive/mind-thought/thinking-and-ideas	
@@ -5605,7 +5515,6 @@ cognitive/mind-thought	pensiero	0	2	N	pensiero	il	m	pensieri	penˈsjɛːro	pensi
 cognitive/mind-thought	ragionamento	0	2	N	ragionamento	il	m	ragionamenti	radʒonaˈmento	ragionamento							myslenie					cognitive/mind-thought/thinking-and-ideas	
 cognitive/mind-thought	trovata	0	2	N	trovata	la	f	trovate	troˈvaːta	trovata							nápad					cognitive/mind-thought/thinking-and-ideas	
 cognitive/mind-thought	ritenere	0	2	V	ritenere				riteˈneːre	ritenere				irr		che + cong	myslieť si					cognitive/mind-thought/thinking-and-ideas	
-cognitive/mind-thought	a mio parere	0	2	PHR	a mio parere				a ˈmiːo paˈreːre	a mio parere							podľa môjho názoru					cognitive/mind-thought/thinking-and-ideas	
 cognitive/mind-thought	valutare	0	2	V	valutare				valuˈtaːre	valutare							zvažovať					cognitive/mind-thought/thinking-and-ideas	
 cognitive/mind-thought	considerazione	0	2	N	considerazione	la	f	considerazioni	konsideratˈtsjoːne	considerazione							zváženie					cognitive/mind-thought/thinking-and-ideas	
 cognitive/mind-thought	valutazione	0	2	N	valutazione	la	f	valutazioni	valutatˈtsjoːne	valutazione							zváženie					cognitive/mind-thought/thinking-and-ideas	
@@ -5776,7 +5685,6 @@ cognitive/mind-thought	giudicare	0	2	V	giudicare				dʒudiˈkaːre	giudicare				
 cognitive/mind-thought	condannare	0	2	V	condannare				kondaˈnːaːre	condannare							odsúdiť			V oslobodiť		cognitive/mind-thought/belief-and-doubt	
 cognitive/mind-thought	giudizio	0	2	N	giudizio	il	m	giudizi	dʒuˈdiːtsjo	giudizio							úsudok					cognitive/mind-thought/belief-and-doubt	
 cognitive/mind-thought	smentire	0	2	V	smentire				zmenˈtiːre	smentire				isc			vyvrátiť			V potvrdiť | V dokázať		cognitive/mind-thought/belief-and-doubt	
-cognitive/mind-thought	essere ossessionato	0	2	PHR	essere ossessionato				ˈɛsːere osːesːjoˈnaːto	essere ossessionato							byť posadnutý					cognitive/mind-thought/belief-and-doubt	
 cognitive/mind-thought	ossessionato	0	2	AN	ossessionato				osːesːjoˈnaːto	ossessionato			ossessionata			da	posadnutý					cognitive/mind-thought/belief-and-doubt	
 cognitive/mind-thought	ossessione	0	2	N	ossessione	l'	f	ossessioni	osːeˈsːjoːne	ossessione							posadnutosť					cognitive/mind-thought/belief-and-doubt	
 cognitive/mind-thought	subcosciente	0	3	AN	subcosciente				subkoˈʃːɛnte	subcosciente							podvedomý			AN vedomý		cognitive/mind-thought/belief-and-doubt	
@@ -5809,7 +5717,6 @@ cognitive/mind-thought	supporre	0	1	V	supporre				suˈpːorːe	supporre	supposto
 cognitive/mind-thought	indovinare	0	1	V	indovinare				indoviˈnaːre	indovinare							hádať					cognitive/mind-thought/reasoning-and-forecasting	
 cognitive/mind-thought	indovinare	0	1	V	indovinare				indoviˈnaːre	indovinare							uhádnuť					cognitive/mind-thought/reasoning-and-forecasting	
 cognitive/mind-thought	finire	0	1	V	finire				fiˈniːre	finire				isc	essere	in	dostať sa					cognitive/mind-thought/reasoning-and-forecasting	
-cognitive/mind-thought	non lo so	0	1	PHR	non lo so				non lo so	non lo so							neviem					cognitive/mind-thought/reasoning-and-forecasting	
 cognitive/mind-thought	supporre	0	2	V	supporre				suˈpːorːe	supporre	supposto			irr			domnievať sa					cognitive/mind-thought/reasoning-and-forecasting	
 cognitive/mind-thought	ritenere	0	2	V	ritenere				riteˈneːre	ritenere				irr			domnievať sa					cognitive/mind-thought/reasoning-and-forecasting	
 cognitive/mind-thought	escludere	0	2	V	escludere				esˈkluːdere	escludere	escluso						vylúčiť			V prijať (do skupiny) | V začleniť | V zahrnúť		cognitive/mind-thought/reasoning-and-forecasting	
@@ -6916,7 +6823,6 @@ grammar/articles	nessuna	0	1	ART	nessuna				neˈsːuːna	nessuna							žiadny		
 grammar/articles	alcuni	0	2	ART	alcuni				alˈkuːni	alcuni							nejaký					grammar/articles/indefinite-article	
 grammar/articles	qualsiasi	0	2	ART	qualsiasi				kwalˈsiːasi	qualsiasi							nejaký					grammar/articles/indefinite-article	
 grammar/conjunctions	e	0	1	CON	e				e	e							a					grammar/conjunctions/coordinating	
-grammar/conjunctions	e così via	0	1	PHR	e così via				e koˈzi ˈviːa	e così via							a tak ďalej					grammar/conjunctions/coordinating	
 grammar/conjunctions	o	0	1	CON	o				o	o							alebo					grammar/conjunctions/coordinating	
 grammar/conjunctions	oppure	0	1	CON	oppure				oˈpːuːre	oppure							alebo					grammar/conjunctions/coordinating	
 grammar/conjunctions	o	0	1	CON	o				o	o							buď					grammar/conjunctions/coordinating	
@@ -6926,7 +6832,6 @@ grammar/conjunctions	perché	0	1	CON	perché				perˈke	perché							lebo					g
 grammar/conjunctions	ma	0	1	CON	ma				ma	ma							ale skôr					grammar/conjunctions/coordinating	
 grammar/conjunctions	sia… sia	0	1	CON	sia… sia				ˈsiːa ˈsiːa	sia… sia							ako… tak aj					grammar/conjunctions/coordinating	
 grammar/conjunctions	né	0	1	CON	né				ne	né							ani			AV aj		grammar/conjunctions/coordinating	
-grammar/conjunctions	eccetera	0	2	PHR	eccetera				etˈtʃɛːtera	eccetera							a tak ďalej					grammar/conjunctions/coordinating	
 grammar/conjunctions	poiché	0	2	CON	poiché				pojˈke	poiché							lebo					grammar/conjunctions/coordinating	
 grammar/conjunctions	tanto… quanto	0	2	CON	tanto… quanto				ˈtanto ˈkwanto	tanto… quanto							ako… tak aj					grammar/conjunctions/coordinating	
 grammar/conjunctions	ovvero	0	2	CON	ovvero				oˈvːeːro	ovvero							respektíve					grammar/conjunctions/coordinating	
@@ -6948,7 +6853,6 @@ grammar/conjunctions	appena	0	1	CON	appena				aˈpːeːna	appena							len čo		
 grammar/conjunctions	ogni volta che	0	1	CON	ogni volta che				ˈoɲːi ˈvɔlta ke	ogni volta che							vždy keď					grammar/conjunctions/subordinating	
 grammar/conjunctions	se	0	1	CON	se				se	se							či					grammar/conjunctions/subordinating	
 grammar/conjunctions	anche se	0	1	CON	anche se				ˈaŋke se	anche se							hoci					grammar/conjunctions/subordinating	
-grammar/conjunctions	come se	0	1	PHR	come se				ˈkoːme se	come se							akoby					grammar/conjunctions/subordinating	
 grammar/conjunctions	quando	0	1	CON	quando				ˈkwando	quando							keď					grammar/conjunctions/subordinating	
 grammar/conjunctions	come	0	1	CON	come				ˈkoːme	come							ako					grammar/conjunctions/subordinating	
 grammar/conjunctions	prima che	0	1	CON	prima che				ˈpriːma ke	prima che							predtým než			CON potom čo		grammar/conjunctions/subordinating	
@@ -6966,13 +6870,11 @@ grammar/conjunctions	tutte le volte che	0	2	CON	tutte le volte che				ˈtutːe l
 grammar/conjunctions	sebbene	0	2	CON	sebbene				seˈbːeːne	sebbene							hoci					grammar/conjunctions/subordinating	
 grammar/conjunctions	benché	0	2	CON	benché				benˈke	benché							hoci					grammar/conjunctions/subordinating	
 grammar/conjunctions	per il fatto che	0	2	CON	per il fatto che				per il ˈfatːo ke	per il fatto che							tým že					grammar/conjunctions/subordinating	
-grammar/conjunctions	per	0	2	PHR	per				per	per						+ inf	aby					grammar/conjunctions/subordinating	
 grammar/conjunctions	tanto più che	0	2	CON	tanto più che				ˈtanto ˈpju ke	tanto più che							tým skôr že					grammar/conjunctions/subordinating	
 grammar/conjunctions	tanto.. quanto..	0	2	CON	tanto.. quanto..				ˈtanto ˈkwanto	tanto.. quanto..							tak… ako					grammar/conjunctions/subordinating	
 grammar/conjunctions	così.. come..	0	2	CON	così.. come..				koˈzi ˈkoːme	così.. come..							tak… ako					grammar/conjunctions/subordinating	
 grammar/conjunctions	tanto più che	0	3	CON	tanto più che				ˈtanto ˈpju ke	tanto più che							najmä keďže					grammar/conjunctions/subordinating	
 grammar/conjunctions	fintanto che	0	3	CON	fintanto che				finˈtanto ke	fintanto che							dokiaľ					grammar/conjunctions/subordinating	
-grammar/conjunctions	al fine di	0	3	PHR	al fine di				al ˈfiːne di	al fine di						+ inf	aby					grammar/conjunctions/subordinating	
 grammar/conjunctions	perciò	0	1	AV	perciò				perˈtʃɔ	perciò							preto					grammar/conjunctions/connecting-adverbs	
 grammar/conjunctions	per questo	0	1	AV	per questo				per ˈkwesto	per questo							preto					grammar/conjunctions/connecting-adverbs	
 grammar/conjunctions	quindi	0	1	AV	quindi				ˈkwindi	quindi							preto					grammar/conjunctions/connecting-adverbs	
@@ -7019,10 +6921,6 @@ grammar/particles-adverbs	forse	0	1	PAR	forse				ˈforse	forse							azda					gr
 grammar/particles-adverbs	per favore	0	1	PAR	per favore				per faˈvoːre	per favore							prosím					grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	prego	0	1	PAR	prego				ˈprɛːɡo	prego							prosím					grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	grazie	0	1	PAR	grazie				ˈɡrattsje	grazie							ďakujem					grammar/particles-adverbs/modal-particles	
-grammar/particles-adverbs	nessun problema	0	1	PHR	nessun problema				neˈsːun proˈblɛːma	nessun problema							žiadny problém					grammar/particles-adverbs/modal-particles	
-grammar/particles-adverbs	non c'è problema	0	1	PHR	non c'è problema				non tʃɛ proˈblɛːma	non c'è problema							žiadny problém					grammar/particles-adverbs/modal-particles	
-grammar/particles-adverbs	non importa	0	1	PHR	non importa				non imˈporta	non importa							to nevadí					grammar/particles-adverbs/modal-particles	
-grammar/particles-adverbs	accidenti	0	1	PHR	accidenti				attʃiˈdɛnti	accidenti							do kelu					grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	dopotutto	0	2	PAR	dopotutto				dopoˈtutːo	dopotutto							veď					grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	del resto	0	2	PAR	del resto				del ˈrɛsto	del resto							veď					grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	probabilmente	0	2	PAR	probabilmente				probabilˈmente	probabilmente							asi					grammar/particles-adverbs/modal-particles	
@@ -7032,19 +6930,11 @@ grammar/particles-adverbs	veramente	0	2	PAR	veramente				veraˈmente	veramente		
 grammar/particles-adverbs	per caso	0	2	PAR	per caso				per ˈkaːzo	per caso							azda					grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	affatto	0	2	PAR	affatto				aˈfːatːo	affatto							vôbec					grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	in assoluto	0	2	PAR	in assoluto				in asːoˈluːto	in assoluto							vôbec					grammar/particles-adverbs/modal-particles	
-grammar/particles-adverbs	che seccatura	0	2	PHR	che seccatura				ke sekːaˈtuːra	che seccatura							do kelu					grammar/particles-adverbs/modal-particles	
-grammar/particles-adverbs	uffa	0	2	PHR	uffa				ˈufːa	uffa							do kelu					grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	beh	0	2	PAR	beh				bɛ	beh							no					grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	che	0	2	PAR	che				ke	che							nech					grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	vero	0	2	PAR	vero				ˈveːro	vero							všakže					grammar/particles-adverbs/modal-particles	
 grammar/particles-adverbs	non	0	1	AV	non				non	non							nie					grammar/particles-adverbs/negation	
-grammar/particles-adverbs	non più	0	1	PHR	non più				non ˈpju	non più							už nie			PHR stále		grammar/particles-adverbs/negation	
-grammar/particles-adverbs	non ancora	0	1	PHR	non ancora				non aŋˈkoːra	non ancora							ešte nie					grammar/particles-adverbs/negation	
-grammar/particles-adverbs	per niente	0	1	PHR	per niente				per ˈnjɛnte	per niente							vôbec nie					grammar/particles-adverbs/negation	
-grammar/particles-adverbs	assolutamente no	0	1	PHR	assolutamente no				asːolutaˈmente no	assolutamente no							vôbec nie					grammar/particles-adverbs/negation	
-grammar/particles-adverbs	non solo	0	1	PHR	non solo				non ˈsɔːlo	non solo							nielen					grammar/particles-adverbs/negation	
 grammar/particles-adverbs	appena	0	1	AV	appena				aˈpːeːna	appena							sotva					grammar/particles-adverbs/negation	
-grammar/particles-adverbs	niente affatto	0	2	PHR	niente affatto				ˈnjɛnte aˈfːatːo	niente affatto							vôbec nie					grammar/particles-adverbs/negation	
 grammar/particles-adverbs	a malapena	0	2	AV	a malapena				a malaˈpːeːna	a malapena							sotva					grammar/particles-adverbs/negation	
 grammar/particles-adverbs	anche	0	1	AV	anche				ˈaŋke	anche							aj			AV tiež nie (záporné aj) | CON ani		grammar/particles-adverbs/degree-and-focus	
 grammar/particles-adverbs	molto	0	1	AV	molto				ˈmolto	molto							veľmi					grammar/particles-adverbs/degree-and-focus	
@@ -7093,7 +6983,6 @@ grammar/particles-adverbs	estremamente	0	2	AV	estremamente				estremaˈmente	est
 grammar/particles-adverbs	per lo più	0	2	AV	per lo più				per lo ˈpju	per lo più							prevažne					grammar/particles-adverbs/degree-and-focus	
 grammar/particles-adverbs	principalmente	0	2	AV	principalmente				printʃipalˈmente	principalmente							prevažne					grammar/particles-adverbs/degree-and-focus	
 grammar/particles-adverbs	di gran lunga	0	2	AV	di gran lunga				di ɡran ˈluŋɡa	di gran lunga							oveľa					grammar/particles-adverbs/degree-and-focus	
-grammar/particles-adverbs	un po' troppo	0	2	PHR	un po' troppo				un pɔ ˈtrɔpːo	un po' troppo							trochu moc					grammar/particles-adverbs/degree-and-focus	
 grammar/particles-adverbs	pressoché	0	3	AV	pressoché				presːoˈke	pressoché							takmer					grammar/particles-adverbs/degree-and-focus	
 grammar/particles-adverbs	tutt'al più	0	3	AV	tutt'al più				ˈtutːal ˈpju	tutt'al più							najviac			PHR najmenej		grammar/particles-adverbs/degree-and-focus	
 grammar/particles-adverbs	reciprocamente	0	3	AV	reciprocamente				retʃiprokaˈmente	reciprocamente							navzájom					grammar/particles-adverbs/degree-and-focus	
@@ -7238,7 +7127,6 @@ grammar/particles-adverbs	al riguardo	0	2	AV	al riguardo				al riˈɡwardo	al ri
 grammar/particles-adverbs	davanti a questo	0	2	AV	davanti a questo				daˈvanti a ˈkwesto	davanti a questo							pred tým			AV za tým		grammar/particles-adverbs/da-compounds	
 grammar/particles-adverbs	al di sotto	0	2	AV	al di sotto				al di ˈsotːo	al di sotto							pod tým			AV nad tým		grammar/particles-adverbs/da-compounds	
 grammar/particles-adverbs	come	0	1	AV	come				ˈkoːme	come							ako					grammar/particles-adverbs/question-words	
-grammar/particles-adverbs	quanto	0	1	PHR	quanto				ˈkwanto	quanto							koľko					grammar/particles-adverbs/question-words	
 grammar/particles-adverbs	perché	0	1	AV	perché				perˈke	perché							prečo					grammar/particles-adverbs/question-words	
 grammar/particles-adverbs	quando	0	1	AV	quando				ˈkwando	quando							kedy					grammar/particles-adverbs/question-words	
 grammar/particles-adverbs	mai	0	1	AV	mai				ˈmaːi	mai							niekedy					grammar/particles-adverbs/question-words	
@@ -7260,15 +7148,12 @@ grammar/particles-adverbs	di dove	0	2	AV	di dove				di ˈdoːve	di dove							od
 grammar/particles-adverbs	a che scopo	0	2	AV	a che scopo				a ke ˈskɔːpo	a che scopo							načo					grammar/particles-adverbs/question-words	
 grammar/particles-adverbs	in che cosa	0	2	AV	in che cosa				in ke ˈkɔːza	in che cosa							pri čom					grammar/particles-adverbs/question-words	
 grammar/particles-adverbs	tramite che cosa	0	3	AV	tramite che cosa				ˈtraːmite ke ˈkɔːza	tramite che cosa							čím					grammar/particles-adverbs/question-words	
-grammar/particles-adverbs	bisogna	0	1	PHR	bisogna				biˈzoɲːa	bisogna						+ inf | che + cong	treba			PHR netreba		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	ecco	0	1	PAR	ecco				ˈɛkːo	ecco							hľa					grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	nemmeno	0	1	AV	nemmeno				neˈmːeːno	nemmeno							ani len					grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	neanche	0	1	AV	neanche				neˈaŋke	neanche							ani len					grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	per caso	0	1	AV	per caso				per ˈkaːzo	per caso							náhodou			AV zámerne		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	per ultimo	0	1	AV	per ultimo				per ˈultimo	per ultimo							ako posledný			AV ako prvý		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	buongiorno	0	1	PHR	buongiorno				bwɔnˈdʒorno	buongiorno							dobré ráno			PHR dobrú noc		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/particles-adverbs	neppure	0	2	AV	neppure				neˈpːuːre	neppure							ani len					grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
-grammar/particles-adverbs	sopra zero	0	2	PHR	sopra zero				ˈsoːpra ˈdzɛːro	sopra zero							nad nulou			PHR pod nulou		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
 grammar/prepositions	per	0	1	PRE	per				per	per							pre			PRE proti		grammar/prepositions/accusative	
 grammar/prepositions	tanto più	0	1	AV	tanto più				ˈtanto ˈpju	tanto più							tým viac					grammar/prepositions/accusative	
 grammar/prepositions	senza	0	1	PRE	senza				ˈsɛntsa	senza							bez			PRE s		grammar/prepositions/accusative	
@@ -7363,8 +7248,6 @@ grammar/prepositions	sopra	0	1	PRE	sopra				ˈsoːpra	sopra							na (navrchu)		
 grammar/prepositions	in	0	1	PRE	in				in	in							v					grammar/prepositions/two-way	
 grammar/prepositions	a	0	1	PRE	a				a	a							v					grammar/prepositions/two-way	
 grammar/prepositions	ad	0	3	PRE	ad				ad	ad							v					grammar/prepositions/two-way	
-grammar/prepositions	indipendentemente da	0	2	PHR	indipendentemente da				indipendenteˈmente da	indipendentemente da							bez ohľadu na					grammar/prepositions/more	
-grammar/prepositions	a prescindere da	0	2	PHR	a prescindere da				a preˈʃːindere da	a prescindere da							bez ohľadu na					grammar/prepositions/more	
 grammar/prepositions	più di	0	1	PRE	più di				pju di	più di							viac ako			PRE menej ako		grammar/prepositions/language-specific closed words (no Slovak word: a description)	
 grammar/pronouns	io	0	1	P	io				ˈiːo	io							ja					grammar/pronouns/personal	
 grammar/pronouns	tu	0	1	P	tu				tu	tu							ty					grammar/pronouns/personal	
@@ -7391,18 +7274,15 @@ grammar/pronouns	quello	0	1	P	quello				ˈkwɛlːo	quello							tamten			P tento
 grammar/pronouns	tale	0	1	P	tale				ˈtaːle	tale							taký					grammar/pronouns/demonstrative	
 grammar/pronouns	quel	0	1	P	quel				ˈkwel	quel							tamten			P tento		grammar/pronouns/demonstrative	
 grammar/pronouns	stavolta	0	2	AV	stavolta				ˈstaːvolta	stavolta							tentoraz					grammar/pronouns/demonstrative	
-grammar/pronouns	un tale	0	2	PHR	un tale				un ˈtaːle	un tale							taký					grammar/pronouns/demonstrative	
 grammar/pronouns	chi	0	1	P	chi				ki	chi							kto					grammar/pronouns/interrogative-and-relative	
 grammar/pronouns	che	0	1	P	che				ke	che							čo					grammar/pronouns/interrogative-and-relative	
 grammar/pronouns	quale	0	1	P	quale				ˈkwaːle	quale							ktorý					grammar/pronouns/interrogative-and-relative	
 grammar/pronouns	cui	0	1	P	cui				ˈkuːi	cui							ktorý					grammar/pronouns/interrogative-and-relative	
-grammar/pronouns	che tipo di	0	2	PHR	che tipo di				ke ˈtiːpo di	che tipo di							aký					grammar/pronouns/interrogative-and-relative	
 grammar/pronouns	si	0	1	P	si				si	si							sa (neurčitý podmet)					grammar/pronouns/indefinite	
 grammar/pronouns	qualcuno	0	1	P	qualcuno				kwalˈkuːno	qualcuno							niekto			P nikto		grammar/pronouns/indefinite	
 grammar/pronouns	nessuno	0	1	P	nessuno				neˈsːuːno	nessuno							nikto			P všetci | P niekto | P každý človek		grammar/pronouns/indefinite	
 grammar/pronouns	ognuno	0	1	P	ognuno				oɲˈɲuːno	ognuno							každý človek			P nikto		grammar/pronouns/indefinite	
 grammar/pronouns	alcuni	0	1	P	alcuni				alˈkuːni	alcuni							niektorý					grammar/pronouns/indefinite	
-grammar/pronouns	un po'	0	1	PHR	un po'				un ˈpɔ	un po'							trochu					grammar/pronouns/indefinite	
 grammar/pronouns	nessuno	0	1	P	nessuno				neˈsːuːno	nessuno							žiadny			P každý		grammar/pronouns/indefinite	
 grammar/pronouns	uno	0	2	P	uno				ˈuːno	uno							sa (neurčitý podmet)					grammar/pronouns/indefinite	
 grammar/pronouns	ciascuno	0	2	P	ciascuno				tʃasˈkuːno	ciascuno							každý človek			P nikto		grammar/pronouns/indefinite	
@@ -7413,7 +7293,6 @@ grammar/pronouns	qualunque	0	2	P	qualunque				kwaˈluŋkwe	qualunque							akýk
 grammar/pronouns	parecchi	0	2	P	parecchi				paˈrekːi	parecchi							niekoľkí					grammar/pronouns/indefinite	
 grammar/pronouns	diversi	0	2	P	diversi				diˈvɛrsi	diversi							niekoľkí					grammar/pronouns/indefinite	
 grammar/pronouns	ambedue	0	3	P	ambedue				ambeˈduːe	ambedue							obaja					grammar/pronouns/indefinite	
-grammar/pronouns	po'	0	3	PHR	po'				pɔ	po'							trochu					grammar/pronouns/indefinite	
 grammar/pronouns	uno come noi	0	3	P	uno come noi				ˈuːno ˈkoːme noi	uno come noi							jeden z nás					grammar/pronouns/indefinite	
 grammar/pronouns	ciò	0	1	P	ciò				ˈtʃɔ	ciò							to (ukazovacie zámeno)					grammar/pronouns/language-specific closed words (no Slovak word: a description)	
 grammar/pronouns	loro	0	1	P	loro				ˈloːro	loro							oni					grammar/pronouns/language-specific closed words (no Slovak word: a description)	
@@ -7853,8 +7732,6 @@ humans/art-entertainment	piscina	0	1	N	piscina	la	f	piscine	piʃˈʃiːna	piscin
 humans/art-entertainment	fare sport	0	1	V	fare sport				ˈfaːre sport	fare sport	fatto			irr			športovať					humans/art-entertainment/sports-and-fitness	
 humans/art-entertainment	sportivo	0	2	AN	sportivo				sporˈtiːvo	sportivo			sportiva				športový			AN nešportový		humans/art-entertainment/sports-and-fitness	
 humans/art-entertainment	sportivo	0	2	N	sportivo	lo	m	sportivi	sporˈtiːvo	sportivo							športovec					humans/art-entertainment/sports-and-fitness	
-humans/art-entertainment	le Olimpiadi	0	2	PHR	le Olimpiadi				le olimˈpiːadi	le Olimpiadi							olympijské hry					humans/art-entertainment/sports-and-fitness	
-humans/art-entertainment	i Giochi olimpici	0	2	PHR	i Giochi olimpici				i ˈdʒɔːki oˈlimpitʃi	i Giochi olimpici							olympijské hry					humans/art-entertainment/sports-and-fitness	
 humans/art-entertainment	basket	0	2	N	basket	il	m	-	ˈbaːsket	basket							basketbal					humans/art-entertainment/sports-and-fitness	
 humans/art-entertainment	tennis	0	2	N	tennis	il	m	-	ˈtɛnːis	tennis							tenis					humans/art-entertainment/sports-and-fitness	
 humans/art-entertainment	pugile	0	2	N	pugile	il	m	pugili	ˈpuːdʒile	pugile							boxer					humans/art-entertainment/sports-and-fitness	
@@ -8708,7 +8585,6 @@ humans/family-social	marito	0	1	N	marito	il	m	mariti	maˈriːto	marito							man
 humans/family-social	moglie	0	1	N	moglie	la	f	mogli	ˈmɔʎːe	moglie							manželka			N manžel		humans/family-social/marriage-social-bonds	
 humans/family-social	coppia	0	1	N	coppia	la	f	coppie	ˈkɔpːja	coppia							manželský pár					humans/family-social/marriage-social-bonds	
 humans/family-social	divorzio	0	1	N	divorzio	il	m	divorzi	diˈvɔrtsjo	divorzio							rozvod			N sobáš | N manželstvo | N svadba		humans/family-social/marriage-social-bonds	
-humans/family-social	divorziare	0	1	PHR	divorziare				divorˈtsjaːre	divorziare							rozviesť sa			V oženiť sa		humans/family-social/marriage-social-bonds	
 humans/family-social	fidanzato	0	1	N	fidanzato	il	m	fidanzati	fidanˈtsaːto	fidanzato							snúbenec					humans/family-social/marriage-social-bonds	
 humans/family-social	appuntamento	0	1	N	appuntamento	l'	m	appuntamenti	apːuntaˈmento	appuntamento							dohodnuté stretnutie					humans/family-social/marriage-social-bonds	
 humans/family-social	amico	0	1	N	amico	l'	m	amici	aˈmiːko	amico							priateľ			N nepriateľ | N priateľka		humans/family-social/marriage-social-bonds	
@@ -8723,7 +8599,6 @@ humans/family-social	vicino	0	1	N	vicino	il	m	vicini	viˈtʃiːno	vicino							s
 humans/family-social	vicina	0	1	N	vicina	la	f	vicine	viˈtʃiːna	vicina							susedka					humans/family-social/marriage-social-bonds	
 humans/family-social	nozze	0	2	N	nozze	le	m	PL	ˈnɔttse	nozze							sobáš			N rozvod		humans/family-social/marriage-social-bonds	
 humans/family-social	sposato	0	2	AN	sposato				spoˈzaːto	sposato			sposata				ženatý			AN slobodný (bez partnera) | AN rozvedený		humans/family-social/marriage-social-bonds	
-humans/family-social	chiedere la mano	0	2	PHR	chiedere la mano				ˈkjɛːdere la ˈmaːno	chiedere la mano							požiadať o ruku					humans/family-social/marriage-social-bonds	
 humans/family-social	divorziato	0	2	AN	divorziato				divorˈtsjaːto	divorziato			divorziata				rozvedený			AN ženatý		humans/family-social/marriage-social-bonds	
 humans/family-social	fidanzarsi	0	2	V	fidanzarsi				fidanˈtsarsi	fidanzarsi						con	zasnúbiť sa					humans/family-social/marriage-social-bonds	
 humans/family-social	fidanzamento	0	2	N	fidanzamento	il	m	fidanzamenti	fidantsaˈmento	fidanzamento							zásnuby					humans/family-social/marriage-social-bonds	
@@ -8807,7 +8682,6 @@ humans/family-social	visitatore	0	2	N	visitatore	il	m	visitatori	vizitaˈtoːre	
 humans/family-social	visitatrice	0	2	N	visitatrice	la	f	visitatrici	vizitaˈtriːtʃe	visitatrice							návštevníčka					humans/family-social/meeting-and-greeting	
 humans/family-social	accogliere	0	2	V	accogliere				aˈkːɔʎːere	accogliere	accolto			irr			privítať			V rozlúčiť sa		humans/family-social/meeting-and-greeting	
 humans/family-social	accoglienza	0	2	N	accoglienza	l'	f	accoglienze	akːoˈʎːɛntsa	accoglienza							privítanie			N rozlúčka		humans/family-social/meeting-and-greeting	
-humans/family-social	dare il benvenuto	0	2	PHR	dare il benvenuto				ˈdaːre il benveˈnuːto	dare il benvenuto							privítať			V rozlúčiť sa		humans/family-social/meeting-and-greeting	
 humans/family-social	addio	0	2	N	addio	l'	m	addii	aˈdːiːo	addio							rozlúčka			N stretnutie | N pozdrav | N privítanie		humans/family-social/meeting-and-greeting	
 humans/family-social	congedarsi	0	2	V	congedarsi				kondʒeˈdarsi	congedarsi						da	rozlúčiť sa			V pozdraviť | V privítať | V stretnúť sa | PHR privítať		humans/family-social/meeting-and-greeting	
 humans/family-social	scorta	0	2	N	scorta	la	f	scorte	ˈskɔrta	scorta							sprievod					humans/family-social/meeting-and-greeting	
@@ -9693,7 +9567,6 @@ humans/health-medicine	ferire	0	1	V	ferire				feˈriːre	ferire				isc			zraniť
 humans/health-medicine	ferita	0	1	N	ferita	la	f	ferite	feˈriːta	ferita							zranenie					humans/health-medicine/injuries-and-wounds	
 humans/health-medicine	ferito	0	1	AN	ferito				feˈriːto	ferito			ferita				zranený			AN nezranený		humans/health-medicine/injuries-and-wounds	
 humans/health-medicine	ferito	0	1	N	ferito	il	m	feriti	feˈriːto	ferito							zranený					humans/health-medicine/injuries-and-wounds	
-humans/health-medicine	il livido	0	1	PHR	il livido				il ˈliːvido	il livido							modrina					humans/health-medicine/injuries-and-wounds	
 humans/health-medicine	gonfiarsi	0	1	V	gonfiarsi				ɡonˈfjarsi	gonfiarsi							napúchať					humans/health-medicine/injuries-and-wounds	
 humans/health-medicine	gonfiore	0	1	N	gonfiore	il	m	gonfiori	ɡonˈfjoːre	gonfiore							opuch					humans/health-medicine/injuries-and-wounds	
 humans/health-medicine	frattura	0	1	N	frattura	la	f	fratture	fraˈtːuːra	frattura							zlom					humans/health-medicine/injuries-and-wounds	
@@ -9756,7 +9629,6 @@ humans/health-medicine	mal di gola	0	1	N	mal di gola	il	m	mal di gola	mal di ˈ�
 humans/health-medicine	antidolorifico	0	1	N	antidolorifico	l'	m	antidolorifici	antidoloˈriːfiko	antidolorifico							liek proti bolesti					humans/health-medicine/symptoms-and-feelings	
 humans/health-medicine	sintomo	0	1	N	sintomo	il	m	sintomi	ˈsintomo	sintomo							symptóm					humans/health-medicine/symptoms-and-feelings	
 humans/health-medicine	vomitare	0	1	V	vomitare				vomiˈtaːre	vomitare							zvracať					humans/health-medicine/symptoms-and-feelings	
-humans/health-medicine	svenire	0	1	PHR	svenire				zveˈniːre	svenire							omdlieť			PHR prebrať sa		humans/health-medicine/symptoms-and-feelings	
 humans/health-medicine	soffrire	0	1	V	soffrire				soˈfːriːre	soffrire	sofferto					di	trpieť					humans/health-medicine/symptoms-and-feelings	
 humans/health-medicine	disturbo	0	1	N	disturbo	il	m	disturbi	disˈturbo	disturbo							porucha					humans/health-medicine/symptoms-and-feelings	
 humans/health-medicine	senza problemi	0	1	AN	senza problemi				ˈsɛntsa proˈbleːmi	senza problemi							bez porúch					humans/health-medicine/symptoms-and-feelings	
@@ -9787,7 +9659,6 @@ humans/health-medicine	nauseato	0	2	AN	nauseato				nauzeˈaːto	nauseato			nause
 humans/health-medicine	nausea	0	2	N	nausea	la	f	nausee	ˈnauzea	nausea							nevoľnosť					humans/health-medicine/symptoms-and-feelings	
 humans/health-medicine	svenimento	0	2	N	svenimento	lo	m	svenimenti	zveniˈmento	svenimento							mdloba					humans/health-medicine/symptoms-and-feelings	
 humans/health-medicine	svenuto	0	2	AN	svenuto				zveˈnuːto	svenuto			svenuta				v mdlobách					humans/health-medicine/symptoms-and-feelings	
-humans/health-medicine	perdere i sensi	0	2	PHR	perdere i sensi				ˈpɛrdere i ˈsɛnsi	perdere i sensi							omdlieť			PHR prebrať sa		humans/health-medicine/symptoms-and-feelings	
 humans/health-medicine	incosciente	0	2	AN	incosciente				inkoˈʃːɛnte	incosciente							v bezvedomí					humans/health-medicine/symptoms-and-feelings	
 humans/health-medicine	subire	0	2	V	subire				suˈbiːre	subire				isc			utrpieť					humans/health-medicine/symptoms-and-feelings	
 humans/health-medicine	soffrire	0	2	V	soffrire				soˈfːriːre	soffrire	sofferto						utrpieť					humans/health-medicine/symptoms-and-feelings	
@@ -9838,8 +9709,6 @@ humans/health-medicine	sanitario	0	2	AN	sanitario				saniˈtaːrjo	sanitario			s
 humans/health-medicine	compromettere	0	2	V	compromettere				komproˈmetːere	compromettere	compromesso			irr			narušiť					humans/health-medicine/medical-care	
 humans/health-medicine	pregiudicare	0	2	V	pregiudicare				predʒudiˈkaːre	pregiudicare							narušiť					humans/health-medicine/medical-care	
 humans/health-medicine	somministrare	0	2	V	somministrare				somːiniˈstraːre	somministrare							aplikovať					humans/health-medicine/medical-care	
-humans/health-medicine	riprendere i sensi	0	2	PHR	riprendere i sensi				riˈprɛndere i ˈsɛnsi	riprendere i sensi							prebrať sa			PHR omdlieť		humans/health-medicine/medical-care	
-humans/health-medicine	rinvenire	0	2	PHR	rinvenire				rinveˈniːre	rinvenire							prebrať sa			PHR omdlieť		humans/health-medicine/medical-care	
 humans/health-medicine	intralciare	0	3	V	intralciare				intralˈtʃaːre	intralciare							prekážať			V pomôcť		humans/health-medicine/medical-care	
 humans/health-medicine	invalido	0	3	AN	invalido				inˈvaːlido	invalido			invalida				zdravotne postihnutý					humans/health-medicine/medical-care	
 humans/health-medicine	decimare	0	3	V	decimare				detʃiˈmaːre	decimare							zdecimovať					humans/health-medicine/medical-care	
@@ -11415,7 +11284,6 @@ humans/religion-custom	paradiso	0	2	N	paradiso	il	m	paradisi	paraˈdiːzo	paradi
 humans/religion-custom	mortalità	0	2	N	mortalità	la	f	mortalità	mortaliˈta	mortalità							smrteľnosť			N nesmrteľnosť		humans/religion-custom/god-and-spirit	
 humans/religion-custom	idolo	0	3	N	idolo	l'	m	idoli	ˈiːdolo	idolo							modla					humans/religion-custom/god-and-spirit	
 humans/religion-custom	santuario	0	3	N	santuario	il	m	santuari	santuˈaːrjo	santuario							svätyňa					humans/religion-custom/god-and-spirit	
-humans/religion-custom	le Sacre Scritture	0	3	PHR	le Sacre Scritture				le ˈsaːkre skriˈtːuːre	le Sacre Scritture							Sväté písmo					humans/religion-custom/god-and-spirit	
 humans/religion-custom	ecclesiastico	0	3	N	ecclesiastico	l'	m	ecclesiastici	ekːleˈzjastiko	ecclesiastico							duchovný					humans/religion-custom/god-and-spirit	
 humans/religion-custom	religioso	0	3	N	religioso	il	m	religiosi	reliˈdʒoːzo	religioso							duchovný					humans/religion-custom/god-and-spirit	
 humans/religion-custom	mirabile	0	3	AN	mirabile				miˈraːbile	mirabile							podivuhodný					humans/religion-custom/god-and-spirit	
@@ -13116,7 +12984,6 @@ humans/technology	digitale	0	2	AN	digitale				didʒiˈtaːle	digitale							digi
 humans/technology	digitale	1	2	AV	digitalmente				didʒiˈtaːlˈmente	digital|mente							digitálne					humans/technology/internet-and-online	
 humans/technology	digitalizzazione	0	2	N	digitalizzazione	la	f	digitalizzazioni	didʒitaliddzatˈtsjoːne	digitalizzazione							digitalizácia					humans/technology/internet-and-online	
 humans/technology	digitalizzare	0	2	V	digitalizzare				didʒitalidˈdzaːre	digitalizzare							digitalizovať					humans/technology/internet-and-online	
-humans/technology	intelligenza artificiale	0	2	PHR	intelligenza artificiale				intelːiˈdʒɛntsa artifiˈtʃaːle	intelligenza artificiale							umelá inteligencia					humans/technology/internet-and-online	
 humans/technology	intelligenza artificiale	0	2	N	intelligenza artificiale	l'	f	intelligenze artificiali	intelːiˈdʒɛntsa artifiˈtʃaːle	intelligenza artificiale							umelá inteligencia					humans/technology/internet-and-online	
 humans/technology	IA	0	2	N	IA	l'	f	IA	iˈa	IA							umelá inteligencia					humans/technology/internet-and-online	
 humans/technology	server	0	2	N	server	il	m	server	ˈsɛrver	server							server					humans/technology/internet-and-online	
@@ -13648,7 +13515,6 @@ humans/transport-travel	carro	0	2	N	carro	il	m	carri	ˈkarːo	carro							kára	
 humans/transport-travel	carrozza	0	2	N	carrozza	la	f	carrozze	kaˈrːɔttsa	carrozza							koč					humans/transport-travel/vehicles	
 humans/transport-travel	slitta	0	2	N	slitta	la	f	slitte	ˈslitːa	slitta							sánky					humans/transport-travel/vehicles	
 humans/transport-travel	astronave	0	2	N	astronave	l'	f	astronavi	astroˈnaːve	astronave							vesmírna loď					humans/transport-travel/vehicles	
-humans/transport-travel	a bordo	0	2	PHR	a bordo				a ˈbordo	a bordo							na palube					humans/transport-travel/vehicles	
 humans/transport-travel	veliero	0	2	N	veliero	il	m	velieri	veˈljɛːro	veliero							plachetnica					humans/transport-travel/vehicles	
 humans/transport-travel	sottomarino	0	2	N	sottomarino	il	m	sottomarini	sotːomaˈriːno	sottomarino							ponorka					humans/transport-travel/vehicles	
 humans/transport-travel	traghetto	0	2	N	traghetto	il	m	traghetti	traˈɡetːo	traghetto							trajekt					humans/transport-travel/vehicles	
@@ -13975,7 +13841,6 @@ humans/transport-travel	essere in ritardo	0	1	V	essere in ritardo				ˈɛsːere 
 humans/transport-travel	bagaglio	0	1	N	bagaglio	il	m	bagagli	baˈɡaʎːo	bagaglio							batožina					humans/transport-travel/tickets-and-luggage	
 humans/transport-travel	valigia	0	1	N	valigia	la	f	valigie	vaˈliːdʒa	valigia							kufor					humans/transport-travel/tickets-and-luggage	
 humans/transport-travel	estero	0	1	N	estero	l'	m	-	ˈɛstero	estero							zahraničie			N rodná krajina | N vlasť | N tuzemsko		humans/transport-travel/tickets-and-luggage	
-humans/transport-travel	all'estero	0	1	PHR	all'estero				aˈlːɛstero	all'estero							v zahraničí			AV doma		humans/transport-travel/tickets-and-luggage	
 humans/transport-travel	passaporto	0	1	N	passaporto	il	m	passaporti	pasːaˈpɔrto	passaporto							pas					humans/transport-travel/tickets-and-luggage	
 humans/transport-travel	documento	0	1	N	documento	il	m	documenti	dokuˈmento	documento							preukaz					humans/transport-travel/tickets-and-luggage	
 humans/transport-travel	carta d'identità	0	1	N	carta d'identità	la	f	carte d'identità	ˈkarta didentiˈta	carta d'identità							občiansky preukaz					humans/transport-travel/tickets-and-luggage	
@@ -14217,7 +14082,6 @@ humans/war-military	spada	0	2	N	spada	la	f	spade	ˈspaːda	spada							meč					
 humans/war-military	scudo	0	2	N	scudo	lo	m	scudi	ˈskuːdo	scudo							štít					humans/war-military/blades-and-armour	
 humans/war-military	lancia	0	2	N	lancia	la	f	lance	ˈlantʃa	lancia							oštep					humans/war-military/blades-and-armour	
 humans/war-military	freccia	0	2	N	freccia	la	f	frecce	ˈfrettʃa	freccia							šíp					humans/war-military/blades-and-armour	
-humans/war-military	arco e frecce	0	2	PHR	arco e frecce				ˈarko e ˈfrettʃe	arco e frecce							luk a šípy					humans/war-military/blades-and-armour	
 humans/war-military	casco	0	2	N	casco	il	m	caschi	ˈkasko	casco							prilba					humans/war-military/blades-and-armour	
 humans/war-military	carro armato	0	2	N	carro armato	il	m	carri armati	ˈkarːo arˈmaːto	carro armato							tank					humans/war-military/blades-and-armour	
 humans/war-military	lancia	0	2	N	lancia	la	f	lance	ˈlantʃa	lancia							kopija					humans/war-military/blades-and-armour	
@@ -14355,7 +14219,6 @@ humans/work-industry	vacanza	0	1	N	vacanza	la	f	vacanze	vaˈkantsa	vacanza						
 humans/work-industry	assumere	0	2	V	assumere				aˈsːuːmere	assumere	assunto						zamestnať			V prepustiť (z práce)		humans/work-industry/hiring-leaving	
 humans/work-industry	licenziare	0	2	V	licenziare				litʃenˈtsjaːre	licenziare							prepustiť (z práce)			V zamestnať		humans/work-industry/hiring-leaving	
 humans/work-industry	licenziamento	0	2	N	licenziamento	il	m	licenziamenti	litʃentsjaˈmento	licenziamento							prepustenie			N prijatie		humans/work-industry/hiring-leaving	
-humans/work-industry	andare in pensione	0	2	PHR	andare in pensione				anˈdaːre in penˈsjoːne	andare in pensione							odísť do dôchodku					humans/work-industry/hiring-leaving	
 humans/work-industry	pensionato	0	2	N	pensionato	il	m	pensionati	pensjoˈnaːto	pensionato							dôchodca			N pracujúci		humans/work-industry/hiring-leaving	
 humans/work-industry	pensionamento	0	2	N	pensionamento	il	m	pensionamenti	pensjonaˈmento	pensionamento							odpočinok			N námaha | N práca		humans/work-industry/hiring-leaving	
 humans/work-industry	colloquio di lavoro	0	2	N	colloquio di lavoro	il	m	colloqui di lavoro	kolˈlɔːkwjo di laˈvoːro	colloquio di lavoro							pracovný pohovor					humans/work-industry/hiring-leaving	
@@ -15333,7 +15196,6 @@ life/body-actions	appoggiare	0	1	V	appoggiare				apːodˈdʒaːre	appoggiare				
 life/body-actions	stendere	0	1	V	stendere				ˈstɛndere	stendere	steso			irr			vystrieť			V ohnúť		life/body-actions/posture	
 life/body-actions	equilibrio	0	1	N	equilibrio	l'	m	equilibri	ekwiˈliːbrjo	equilibrio							rovnováha					life/body-actions/posture	
 life/body-actions	dritto	0	1	AN	dritto				ˈdritːo	dritto			dritta				vzpriamený					life/body-actions/posture	
-life/body-actions	camminare in punta di piedi	0	1	PHR	camminare in punta di piedi				kamːiˈnaːre in ˈpunta di ˈpjɛːdi	camminare in punta di piedi							chodiť po špičkách					life/body-actions/posture	
 life/body-actions	allontanarsi	0	1	V	allontanarsi				alːontaˈnarsi	allontanarsi						da	vzďaľovať sa			V blížiť sa		life/body-actions/posture	
 life/body-actions	in piedi	0	1	AV	in piedi				in ˈpjɛːdi	in piedi							postojačky					life/body-actions/posture	
 life/body-actions	superare	0	2	V	superare				supeˈraːre	superare							prestáť					life/body-actions/posture	
@@ -15364,8 +15226,6 @@ life/body-actions	chinarsi	0	2	V	chinarsi				kiˈnarsi	chinarsi							zohnúť s
 life/body-actions	piegarsi	0	2	V	piegarsi				pjeˈɡarsi	piegarsi							zohnúť sa					life/body-actions/posture	
 life/body-actions	inchinarsi	0	2	V	inchinarsi				inkiˈnarsi	inchinarsi						a	pokloniť sa					life/body-actions/posture	
 life/body-actions	stare a pancia in giù	0	2	V	stare a pancia in giù				ˈstaːre a ˈpantʃa in ˈdʒu	stare a pancia in giù				irr	essere		ležať na bruchu					life/body-actions/posture	
-life/body-actions	a capo chino	0	2	PHR	a capo chino				a ˈkaːpo ˈkiːno	a capo chino							so sklonenou hlavou					life/body-actions/posture	
-life/body-actions	a testa bassa	0	2	PHR	a testa bassa				a ˈtɛsta ˈbasːa	a testa bassa							so sklonenou hlavou					life/body-actions/posture	
 life/body-actions	sdraiato	0	2	AN	sdraiato				zdraˈjaːto	sdraiato			sdraiata				ležiaci					life/body-actions/posture	
 life/body-actions	disteso	0	2	AN	disteso				diˈsteːzo	disteso			distesa				ležiaci					life/body-actions/posture	
 life/body-actions	giacere	0	3	V	giacere				dʒaˈtʃeːre	giacere	giaciuto			irr	essere		ležať			V stáť (v stoji) | V sedieť		life/body-actions/posture	
@@ -15679,6 +15539,7 @@ life/body-actions	lama	0	2	N	lama	la	f	lame	ˈlaːma	lama							ostrie					life/
 life/body-actions	tagliare via	0	2	V	tagliare via				taˈʎːaːre ˈviːa	tagliare via							odrezať					life/body-actions/rub-scratch-dig	
 life/body-actions	ritagliare	0	2	V	ritagliare				ritaˈʎːaːre	ritagliare							vystrihnúť					life/body-actions/rub-scratch-dig	
 life/body-actions	pungere	0	2	V	pungere				ˈpundʒere	pungere	punto			irr			bodať					life/body-actions/rub-scratch-dig	
+life/body-actions	pungere	0	2	V	pungere				ˈpundʒere	pungere	punto			irr			pichnúť					life/body-actions/rub-scratch-dig	
 life/body-actions	tatuare	0	2	V	tatuare				tatuˈaːre	tatuare							tetovať					life/body-actions/rub-scratch-dig	
 life/body-actions	lucidare	0	2	V	lucidare				lutʃiˈdaːre	lucidare							leštiť					life/body-actions/rub-scratch-dig	
 life/body-actions	spalmare	0	2	V	spalmare				spalˈmaːre	spalmare							mazať					life/body-actions/rub-scratch-dig	
@@ -15733,7 +15594,6 @@ life/body-actions	imbavagliare	0	3	V	imbavagliare				imbavaʎˈʎaːre	imbavagli
 life/body-actions	scuotere	0	1	V	scuotere				ˈskwɔːtere	scuotere	scosso			irr			triasť					life/body-actions/gestures-shaking	
 life/body-actions	girare	0	1	V	girare				dʒiˈraːre	girare							otáčať					life/body-actions/gestures-shaking	
 life/body-actions	annuire	0	1	V	annuire				anːuˈiːre	annuire				isc			prikývnuť			V krútiť hlavou		life/body-actions/gestures-shaking	
-life/body-actions	alzare le spalle	0	1	PHR	alzare le spalle				alˈtsaːre le ˈspalːe	alzare le spalle							pokrčiť plecami					life/body-actions/gestures-shaking	
 life/body-actions	scuotere	0	2	V	scuotere				ˈskwɔːtere	scuotere	scosso			irr			otriasť					life/body-actions/gestures-shaking	
 life/body-actions	sconvolgere	0	2	V	sconvolgere				skonˈvɔldʒere	sconvolgere	sconvolto			irr			otriasť					life/body-actions/gestures-shaking	
 life/body-actions	shock	0	2	N	shock	lo	m	shock	ʃɔk	shock							otras					life/body-actions/gestures-shaking	
@@ -15763,7 +15623,6 @@ life/body-actions	tirare fuori la lingua	0	2	V	tirare fuori la lingua				tiˈra�
 life/body	corpo	0	1	N	corpo	il	m	corpi	ˈkɔrpo	corpo							telo			N duša		life/body/whole	
 life/body	fisico	0	1	AN	fisico				ˈfiːziko	fisico		fisici/fisiche	fisica				telesný			AN duševný | AN duchovný		life/body/whole	
 life/body	parte del corpo	0	1	N	parte del corpo	la	f	parti del corpo	ˈparte del ˈkɔrpo	parte del corpo							časť tela					life/body/whole	
-life/body	in tutto il corpo	0	1	PHR	in tutto il corpo				in ˈtutːo il ˈkɔrpo	in tutto il corpo							po celom tele					life/body/whole	
 life/body	corporale	0	2	AN	corporale				korpoˈraːle	corporale							telesný			AN duševný | AN duchovný		life/body/whole	
 life/body	incarnare	0	2	V	incarnare				inkarˈnaːre	incarnare							stelesňovať					life/body/whole	
 life/body	pelo	0	2	N	pelo	il	m	peli	ˈpeːlo	pelo							chlp					life/body/whole	
@@ -16136,7 +15995,6 @@ life/life-processes	stanco	0	1	AN	stanco				ˈstaŋko	stanco			stanca				unaven�
 life/life-processes	assonnato	0	2	AN	assonnato				asːoˈnːaːto	assonnato			assonnata				ospalý			AN bdelý | AN čulý		life/life-processes/sleep-and-rest	
 life/life-processes	dormire troppo	0	2	V	dormire troppo				dorˈmiːre ˈtrɔpːo	dormire troppo							prespať					life/life-processes/sleep-and-rest	
 life/life-processes	fare una bella dormita	0	2	V	fare una bella dormita				ˈfaːre ˈuːna ˈbɛlːa dorˈmiːta	fare una bella dormita	fatto			irr			vyspať sa					life/life-processes/sleep-and-rest	
-life/life-processes	andare in letargo	0	2	PHR	andare in letargo				anˈdaːre in leˈtarɡo	andare in letargo							prezimovať					life/life-processes/sleep-and-rest	
 life/life-processes	risvegliarsi	0	2	V	risvegliarsi				rizveˈʎːarsi	risvegliarsi							prebudiť sa			V zaspať		life/life-processes/sleep-and-rest	
 life/life-processes	riposare	0	2	V	riposare				ripoˈzaːre	riposare							odpočívať			V pracovať		life/life-processes/sleep-and-rest	
 life/life-processes	rilassarsi	0	2	V	rilassarsi				rilaˈsːarsi	rilassarsi							oddýchnuť si					life/life-processes/sleep-and-rest	
@@ -16154,7 +16012,6 @@ life/life-processes	stare sveglio	0	2	V	stare sveglio				ˈstaːre ˈzveʎːo	st
 life/life-processes	pisolino	0	2	N	pisolino	il	m	pisolini	pizoˈliːno	pisolino							zdriemnutie					life/life-processes/sleep-and-rest	
 life/life-processes	sbadiglio	0	2	N	sbadiglio	lo	m	sbadigli	zbaˈdiʎʎo	sbadiglio							zívnutie					life/life-processes/sleep-and-rest	
 life/life-processes	sonnolento	0	3	AN	sonnolento				sonːoˈlɛnto	sonnolento			sonnolenta				ospalý			AN bdelý | AN čulý		life/life-processes/sleep-and-rest	
-life/life-processes	ibernare	0	3	PHR	ibernare				iberˈnaːre	ibernare							prezimovať					life/life-processes/sleep-and-rest	
 life/life-processes	instancabile	0	3	AN	instancabile				instaŋˈkaːbile	instancabile							neúnavný			AN unavený		life/life-processes/sleep-and-rest	
 life/life-processes	instancabile	1	3	AV	instancabilmente				instaŋˈkaːbilˈmente	instancabil|mente							neúnavne					life/life-processes/sleep-and-rest	
 life/life-processes	sfinito	0	3	AN	sfinito				sfiˈniːto	sfinito			sfinita				vyčerpaný					life/life-processes/sleep-and-rest	
@@ -16257,7 +16114,6 @@ life/life-processes	bere	0	1	V	bere				ˈbeːre	bere				irr			piť					life/life
 life/life-processes	finire di bere	0	1	V	finire di bere				fiˈniːre di ˈbeːre	finire di bere							vypiť					life/life-processes/nourishment	
 life/life-processes	fame	0	1	N	fame	la	f	-	ˈfaːme	fame							hlad			N sýtosť		life/life-processes/nourishment	
 life/life-processes	sete	0	1	N	sete	la	f	-	ˈseːte	sete							smäd					life/life-processes/nourishment	
-life/life-processes	buon appetito	0	1	PHR	buon appetito				bwɔn apːeˈtiːto	buon appetito							dobrú chuť					life/life-processes/nourishment	
 life/life-processes	dare da mangiare	0	1	V	dare da mangiare				ˈdaːre da manˈdʒaːre	dare da mangiare				irr		a	kŕmiť					life/life-processes/nourishment	
 life/life-processes	cibo	0	1	N	cibo	il	m	cibi	ˈtʃiːbo	cibo							potrava					life/life-processes/nourishment	
 life/life-processes	mangiare troppo	0	1	V	mangiare troppo				manˈdʒaːre ˈtropːo	mangiare troppo							prejesť sa					life/life-processes/nourishment	
@@ -17145,8 +17001,6 @@ natural-world/sky-celestial	cometa	0	2	N	cometa	la	f	comete	koˈmɛːta	cometa		
 natural-world/sky-celestial	galassia	0	2	N	galassia	la	f	galassie	ɡaˈlasːja	galassia							galaxia					natural-world/sky-celestial/celestial-bodies	
 natural-world/sky-celestial	orbita	0	2	N	orbita	l'	f	orbite	ˈɔrbita	orbita							obežná dráha					natural-world/sky-celestial/celestial-bodies	
 natural-world/sky-celestial	Via Lattea	0	2	N	Via Lattea	la	f	-	ˈviːa ˈlatːea	Via Lattea							Mliečna cesta					natural-world/sky-celestial/celestial-bodies	
-natural-world/sky-celestial	buco nero	0	2	PHR	buco nero				ˈbuːko ˈneːro	buco nero							čierna diera					natural-world/sky-celestial/celestial-bodies	
-natural-world/sky-celestial	nebulosa	0	2	PHR	nebulosa				nebuˈloːza	nebulosa							hmlovina					natural-world/sky-celestial/celestial-bodies	
 natural-world/sky-celestial	spazio	0	2	N	spazio	lo	m	spazi	ˈspattsjo	spazio							vesmír					natural-world/sky-celestial/celestial-bodies	
 natural-world/sky-celestial	tramonto della luna	0	2	N	tramonto della luna	il	m	tramonti della luna	traˈmonto ˈdelːa ˈluːna	tramonto della luna							západ mesiaca			N východ mesiaca		natural-world/sky-celestial/celestial-bodies	
 natural-world/sky-celestial	chiarore lunare	0	3	N	chiarore lunare	il	m	chiarori lunari	kjaˈroːre luˈnaːre	chiarore lunare							mesačný svit					natural-world/sky-celestial/celestial-bodies	
@@ -17550,3 +17404,244 @@ natural-world/weather-climate	meteorologia	0	3	N	meteorologia	la	f	meteorologie	
 natural-world/weather-climate	meteorologo	0	3	N	meteorologo	il	m	meteorologi	meteoˈrɔːloɡo	meteorologo							meteorológ					natural-world/weather-climate/seasons-climate	
 natural-world/weather-climate	meteorologico	0	3	AN	meteorologico				meteoroˈlɔːdʒiko	meteorologico		meteorologici/meteorologiche	meteorologica				meteorologický					natural-world/weather-climate/seasons-climate	
 natural-world/weather-climate	ecocompatibile	0	3	AN	ecocompatibile				ekokompaˈtiːbile	ecocompatibile							ekologický					natural-world/weather-climate/seasons-climate	
+abstract/quality-property	senza giri di parole	0	3	PHR	senza giri di parole				ˈsɛntsa ˈdʒiːri di paˈrɔːle	senza giri di parole							stručne a jasne					abstract/quality-property/size	
+abstract/quality-property	in poche parole	0	2	PHR	in poche parole				in ˈpɔke paˈrɔːle	in poche parole							stručne a jasne					abstract/quality-property/size	
+abstract/quality-property	piccolissimo	0	2	PHR	piccolissimo				pikːoˈlisːimo	piccolissimo							drobnučký					abstract/quality-property/size	
+abstract/quality-property	minuscolo	0	3	PHR	minuscolo				miˈnuskolo	minuscolo							drobnučký					abstract/quality-property/size	
+abstract/quality-property	bene o male	0	2	PHR	bene o male				ˈbɛːne o ˈmaːle	bene o male							ako-tak					abstract/quality-property/bad-and-unpleasant	
+abstract/quality-property	alla meno peggio	0	2	PHR	alla meno peggio				ˈalːa ˈmeːno ˈpɛddʒo	alla meno peggio							ako-tak					abstract/quality-property/bad-and-unpleasant	
+abstract/quality-property	l'alfa e l'omega	0	3	PHR	l'alfa e l'omega				ˈlalfa e ˈlɔːmeɡa	l'alfa e l'omega							alfa a omega					abstract/quality-property/importance-and-rank	
+abstract/quality-property	senza difficoltà	0	2	PHR	senza difficoltà				ˈsɛntsa difːikolˈta	senza difficoltà							bez problémov					abstract/quality-property/difficulty-and-risk	
+abstract/quality-property	senza problemi	0	1	PHR	senza problemi				ˈsɛntsa proˈblɛːmi	senza problemi							bez problémov					abstract/quality-property/difficulty-and-risk	
+abstract/quality-property	fino a nuovo ordine	0	2	PHR	fino a nuovo ordine				ˈfiːno a ˈnwɔːvo ˈordine	fino a nuovo ordine							až do odvolania					abstract/quality-property/time-and-change	
+abstract/quality-property	in linea di massima	0	2	PHR	in linea di massima				in ˈliːnea di ˈmasːima	in linea di massima							vo všeobecnosti					abstract/quality-property/field-and-domain	
+abstract/quality-property	in generale	0	1	PHR	in generale				in dʒeneˈraːle	in generale							vo všeobecnosti					abstract/quality-property/field-and-domain	
+abstract/quality-property	bell'e fatto	0	3	PHR	bell'e fatto				ˈbɛlːe ˈfatːo	bell'e fatto							celkom hotový					abstract/quality-property/condition-and-cleanliness	
+abstract/quality-property	bell'e pronto	0	2	PHR	bell'e pronto				ˈbɛlːe ˈpronto	bell'e pronto							celkom hotový					abstract/quality-property/condition-and-cleanliness	
+abstract/quality-property	all'ordine del giorno	0	2	PHR	all'ordine del giorno				aˈlːordine del ˈdʒorno	all'ordine del giorno							bežné					abstract/quality-property/speed-and-duration	
+abstract/quality-property	zitto zitto	0	3	PHR	zitto zitto				ˈtsitːo ˈtsitːo	zitto zitto							potichu					abstract/quality-property/looks-and-style	
+abstract/quality-property	in silenzio	0	1	PHR	in silenzio				in siˈlɛntsjo	in silenzio							potichu					abstract/quality-property/looks-and-style	
+abstract/quality-property	senza mezzi termini	0	2	PHR	senza mezzi termini				ˈsɛntsa ˈmɛddzi ˈtɛrmini	senza mezzi termini							jasne a zreteľne					abstract/quality-property/truth-and-possibility	
+abstract/quality-property	chiaro e tondo	0	2	PHR	chiaro e tondo				ˈkjaːro e ˈtondo	chiaro e tondo							jasne a zreteľne					abstract/quality-property/truth-and-possibility	
+abstract/quality-property	va bene	0	1	PHR	va bene				va ˈbɛːne	va bene							v poriadku					abstract/quality-property/value-and-skill	
+abstract/quality-property	a posto	0	2	PHR	a posto				a ˈpɔsto	a posto							v poriadku					abstract/quality-property/value-and-skill	
+abstract/quality-property	in tutto e per tutto	0	2	PHR	in tutto e per tutto				in ˈtutːo e per ˈtutːo	in tutto e per tutto							úplne					abstract/quality-property/amount-and-scope	
+abstract/quality-property	fino al midollo	0	2	PHR	fino al midollo				ˈfiːno al miˈdolːo	fino al midollo							skrz-naskrz					abstract/quality-property/amount-and-scope	
+abstract/quality-property	anima e corpo	0	2	PHR	anima e corpo				ˈaːnima e ˈkɔrpo	anima e corpo							s kožou aj chlpmi					abstract/quality-property/amount-and-scope	
+abstract/quality-property	nell'insieme	0	2	PHR	nell'insieme				nelːinˈsjɛːme	nell'insieme							celkovo					abstract/quality-property/amount-and-scope	
+abstract/quality-property	tutto sommato	0	1	PHR	tutto sommato				ˈtutːo soˈmːaːto	tutto sommato							celkovo					abstract/quality-property/amount-and-scope	
+abstract/quality-property	in subbuglio	0	3	PHR	in subbuglio				in suˈbːuʎːo	in subbuglio							hore nohami					abstract/quality-property/domains-and-fields	
+abstract/quality-property	a soqquadro	0	2	PHR	a soqquadro				a soˈkːwaːdro	a soqquadro							hore nohami					abstract/quality-property/domains-and-fields	
+abstract/quantity-number	la maggior parte	0	1	PHR	la maggior parte				la madˈdʒor ˈparte	la maggior parte							väčšina			N menšina		abstract/quantity-number/quantifiers	
+abstract/quantity-number	più o meno	0	1	PHR	più o meno				pju o ˈmeːno	più o meno							viac-menej					abstract/quantity-number/quantifiers	
+abstract/quantity-number	il meno	0	2	PHR	il meno				il ˈmeːno	il meno							najmenej			AV najviac		abstract/quantity-number/quantifiers	
+abstract/quantity-number	solo ed esclusivamente	0	2	PHR	solo ed esclusivamente				ˈsoːlo ed eskluzivaˈmente	solo ed esclusivamente							jedine					abstract/quantity-number/quantifiers	
+abstract/quantity-number	un paio di	0	2	PHR	un paio di				un ˈpaːjo di	un paio di							niekoľko					abstract/quantity-number/sums-and-parts	
+abstract/quantity-number	in media	0	2	PHR	in media				in ˈmɛːdja	in media							v priemere					abstract/quantity-number/sums-and-parts	
+abstract/quantity-number	pezzo per pezzo	0	2	PHR	pezzo per pezzo				ˈpɛttso per ˈpɛttso	pezzo per pezzo							kúsok po kúsku					abstract/quantity-number/counting-measuring	
+abstract/quantity-number	a poco a poco	0	1	PHR	a poco a poco				a ˈpɔːko a ˈpɔːko	a poco a poco							kúsok po kúsku					abstract/quantity-number/counting-measuring	
+abstract/relation-change	soprattutto	0	1	PHR	soprattutto				sopraˈtːutːo	soprattutto							predovšetkým					abstract/relation-change/existence-being	
+abstract/relation-change	in ogni caso	0	1	PHR	in ogni caso				in ˈoɲːi ˈkaːzo	in ogni caso							v každom prípade			PHR v žiadnom prípade		abstract/relation-change/existence-being	
+abstract/relation-change	in nessun caso	0	1	PHR	in nessun caso				in neˈsːun ˈkaːzo	in nessun caso							v žiadnom prípade			PHR v každom prípade		abstract/relation-change/existence-being	
+abstract/relation-change	aver luogo	0	2	PHR	aver luogo				aˈver ˈlwɔːɡo	aver luogo							uskutočniť sa					abstract/relation-change/existence-being	
+abstract/relation-change	in certe circostanze	0	2	PHR	in certe circostanze				in ˈtʃɛrte tʃirkosˈtantse	in certe circostanze							za určitých okolností					abstract/relation-change/existence-being	
+abstract/relation-change	annullare	0	2	PHR	annullare				anːuˈlːaːre	annullare							zrušiť					abstract/relation-change/change-transform	
+abstract/relation-change	tra l'altro	0	1	PHR	tra l'altro				tra ˈlaltro	tra l'altro							okrem iného					abstract/relation-change/sameness-difference	
+abstract/relation-change	in confronto a	0	1	PHR	in confronto a				in konˈfronto a	in confronto a							v porovnaní s					abstract/relation-change/sameness-difference	
+abstract/relation-change	rispetto a	0	1	PHR	rispetto a				risˈpɛtːo a	rispetto a							v porovnaní s					abstract/relation-change/sameness-difference	
+abstract/relation-change	a differenza di	0	1	PHR	a differenza di				a difːeˈrɛntsa di	a differenza di							na rozdiel od					abstract/relation-change/sameness-difference	
+abstract/relation-change	tutt'altro	0	2	PHR	tutt'altro				tuˈtːaltro	tutt'altro							naopak					abstract/relation-change/sameness-difference	
+abstract/relation-change	così	0	1	PHR	così				koˈzi	così							takto					abstract/relation-change/kinds-and-order	
+abstract/relation-change	in questo modo	0	1	PHR	in questo modo				in ˈkwesto ˈmɔːdo	in questo modo							takto					abstract/relation-change/kinds-and-order	
+abstract/relation-change	per esempio	0	1	PHR	per esempio				per eˈzɛmpjo	per esempio							napríklad					abstract/relation-change/kinds-and-order	
+abstract/relation-change	modo e maniera	0	2	PHR	modo e maniera				ˈmɔːdo e maˈnjɛːra	modo e maniera							spôsob					abstract/relation-change/kinds-and-order	
+abstract/relation-change	rispetto a	0	1	PHR	rispetto a				risˈpɛtːo a	rispetto a							vzhľadom na					abstract/relation-change/joining-and-splitting	
+abstract/relation-change	in relazione a	0	2	PHR	in relazione a				in relatˈtsjoːne a	in relazione a							vzhľadom na					abstract/relation-change/joining-and-splitting	
+abstract/relation-change	a disposizione	0	1	PHR	a disposizione				a dispozitˈtsjoːne	a disposizione							k dispozícii					abstract/relation-change/claims-and-chances	
+abstract/relation-change	c'è	0	1	PHR	c'è				tʃɛ	c'è							je					abstract/relation-change/transfer-basic-verbs	
+abstract/relation-change	di regola	0	2	PHR	di regola				di ˈrɛːɡola	di regola							spravidla					abstract/relation-change/control-and-rules	
+abstract/space-position	sul posto	0	2	PHR	sul posto				sul ˈpɔsto	sul posto							na mieste					abstract/space-position/place-and-area	
+abstract/space-position	essere in grado	0	2	PHR	essere in grado				ˈɛsːere in ˈɡraːdo	essere in grado						di + inf	byť schopný					abstract/space-position/place-and-area	
+abstract/space-position	in loco	0	3	PHR	in loco				in ˈlɔːko	in loco							na mieste					abstract/space-position/place-and-area	
+abstract/space-position	proprio accanto	0	2	PHR	proprio accanto				ˈprɔːprjo aˈkːanto	proprio accanto							hneď vedľa					abstract/space-position/relative-position	
+abstract/space-position	subito accanto	0	3	PHR	subito accanto				ˈsuːbito aˈkːanto	subito accanto							hneď vedľa					abstract/space-position/relative-position	
+abstract/space-position	verso	0	1	PHR	verso				ˈvɛrso	verso							smerom k					abstract/space-position/direction-distance	
+abstract/space-position	nelle vicinanze	0	1	PHR	nelle vicinanze				ˈnelːe vitʃiˈnantse	nelle vicinanze							v blízkosti					abstract/space-position/direction-distance	
+abstract/space-position	in direzione di	0	2	PHR	in direzione di				in direˈtsjoːne di	in direzione di							smerom k					abstract/space-position/direction-distance	
+abstract/space-position	qui vicino	0	2	PHR	qui vicino				kwi viˈtʃiːno	qui vicino							v blízkosti					abstract/space-position/direction-distance	
+abstract/space-position	in lungo e in largo	0	2	PHR	in lungo e in largo				in ˈluŋɡo e in ˈlarɡo	in lungo e in largo							široko-ďaleko					abstract/space-position/direction-distance	
+abstract/space-position	davanti a	0	2	PHR	davanti a				daˈvanti a	davanti a							okolo					abstract/space-position/direction-distance	
+abstract/space-position	oltre	0	2	PHR	oltre				ˈoltre	oltre							okolo					abstract/space-position/direction-distance	
+abstract/space-position	in anticipo	0	2	PHR	in anticipo				in anˈtiːtʃipo	in anticipo							vopred					abstract/space-position/direction-distance	
+abstract/space-position	all'aperto	0	2	PHR	all'aperto				alːaˈpɛrto	all'aperto							vonku			AV vnútri		abstract/space-position/direction-distance	
+abstract/space-position	all'aria aperta	0	2	PHR	all'aria aperta				aˈlːaːrja aˈpɛrta	all'aria aperta							vonku			AV vnútri		abstract/space-position/direction-distance	
+abstract/space-position	in senso orario	0	2	PHR	in senso orario				in ˈsɛnso oˈraːrjo	in senso orario							v smere hodinových ručičiek			PHR proti smeru hodinových ručičiek		abstract/space-position/direction-distance	
+abstract/space-position	in senso antiorario	0	2	PHR	in senso antiorario				in ˈsɛnso antjoˈraːrjo	in senso antiorario							proti smeru hodinových ručičiek			PHR v smere hodinových ručičiek		abstract/space-position/direction-distance	
+abstract/space-position	di corsa	0	1	PHR	di corsa				di ˈkorsa	di corsa							v zhone					abstract/space-position/going-and-arriving	
+abstract/space-position	in fretta	0	1	PHR	in fretta				in ˈfretːa	in fretta							v zhone					abstract/space-position/going-and-arriving	
+abstract/space-position	far cadere	0	2	PHR	far cadere				far kaˈdeːre	far cadere							pustiť			V držať		abstract/space-position/falling-and-swaying	
+abstract/space-position	lasciar cadere	0	2	PHR	lasciar cadere				laˈʃːar kaˈdeːre	lasciar cadere							pustiť			V držať		abstract/space-position/falling-and-swaying	
+abstract/space-position	ovunque	0	2	PHR	ovunque				oˈvuŋkwe	ovunque							kdekoľvek					abstract/space-position/more	
+abstract/space-position	dovunque	0	3	PHR	dovunque				doˈvuŋkwe	dovunque							kdekoľvek					abstract/space-position/more	
+abstract/time	in questo momento	0	1	PHR	in questo momento				in ˈkwesto moˈmento	in questo momento							práve teraz					abstract/time/units	
+abstract/time	al momento	0	1	PHR	al momento				al moˈmento	al momento							práve teraz					abstract/time/units	
+abstract/time	giorno e notte	0	1	PHR	giorno e notte				ˈdʒorno e ˈnɔtːe	giorno e notte							vo dne v noci					abstract/time/units	
+abstract/time	giorno per giorno	0	2	PHR	giorno per giorno				ˈdʒorno per ˈdʒorno	giorno per giorno							deň čo deň					abstract/time/units	
+abstract/time	giorno dopo giorno	0	1	PHR	giorno dopo giorno				ˈdʒorno ˈdoːpo ˈdʒorno	giorno dopo giorno							deň čo deň					abstract/time/units	
+abstract/time	ventiquattro ore su ventiquattro	0	2	PHR	ventiquattro ore su ventiquattro				ventiˈkwatːro ˈoːre su ventiˈkwatːro	ventiquattro ore su ventiquattro							nepretržite					abstract/time/units	
+abstract/time	un giorno	0	1	PHR	un giorno				un ˈdʒorno	un giorno							jedného dňa					abstract/time/units	
+abstract/time	durante la notte	0	1	PHR	durante la notte				duˈrante la ˈnɔtːe	durante la notte							cez noc					abstract/time/units	
+abstract/time	anno dopo anno	0	1	PHR	anno dopo anno				ˈanːo ˈdoːpo ˈanːo	anno dopo anno							rok čo rok					abstract/time/units	
+abstract/time	nella notte	0	2	PHR	nella notte				ˈnelːa ˈnɔtːe	nella notte							cez noc					abstract/time/units	
+abstract/time	stasera	0	1	PHR	stasera				staˈseːra	stasera							dnes večer			PHR dnes ráno		abstract/time/day-parts	
+abstract/time	poco dopo	0	1	PHR	poco dopo				ˈpɔːko ˈdoːpo	poco dopo							krátko nato					abstract/time/day-parts	
+abstract/time	stamattina	0	1	PHR	stamattina				stamaˈtːiːna	stamattina							dnes ráno			PHR dnes večer		abstract/time/day-parts	
+abstract/time	stanotte	0	1	PHR	stanotte				staˈnɔtːe	stanotte							dnes v noci					abstract/time/day-parts	
+abstract/time	ieri sera	0	1	PHR	ieri sera				ˈjɛːri ˈseːra	ieri sera							včera večer					abstract/time/day-parts	
+abstract/time	questa sera	0	2	PHR	questa sera				ˈkwesta ˈseːra	questa sera							dnes večer			PHR dnes ráno		abstract/time/day-parts	
+abstract/time	questa mattina	0	2	PHR	questa mattina				ˈkwesta maˈtːiːna	questa mattina							dnes ráno			PHR dnes večer		abstract/time/day-parts	
+abstract/time	questa notte	0	2	PHR	questa notte				ˈkwesta ˈnɔtːe	questa notte							dnes v noci					abstract/time/day-parts	
+abstract/time	ancora una volta	0	1	PHR	ancora una volta				aŋˈkoːra ˈuːna ˈvɔlta	ancora una volta							ešte raz					abstract/time/timing-adverbs	
+abstract/time	per nulla al mondo	0	2	PHR	per nulla al mondo				per ˈnulːa al ˈmondo	per nulla al mondo							nikdy a za nič na svete					abstract/time/timing-adverbs	
+abstract/time	mai e poi mai	0	2	PHR	mai e poi mai				ˈmai e ˈpɔi ˈmai	mai e poi mai							nikdy a za nič na svete					abstract/time/timing-adverbs	
+abstract/time	ancora	0	1	PHR	ancora				aŋˈkoːra	ancora							stále			PHR už nie		abstract/time/timing-adverbs	
+abstract/time	per sempre	0	1	PHR	per sempre				per ˈsɛmpre	per sempre							navždy					abstract/time/timing-adverbs	
+abstract/time	in qualsiasi momento	0	1	PHR	in qualsiasi momento				in kwalˈsiːasi moˈmento	in qualsiasi momento							kedykoľvek					abstract/time/timing-adverbs	
+abstract/time	a poco a poco	0	1	PHR	a poco a poco				a ˈpɔːko a ˈpɔːko	a poco a poco							postupne					abstract/time/timing-adverbs	
+abstract/time	col tempo	0	1	PHR	col tempo				kol ˈtɛmpo	col tempo							časom					abstract/time/timing-adverbs	
+abstract/time	con il passare del tempo	0	2	PHR	con il passare del tempo				kon il paˈsːaːre del ˈtɛmpo	con il passare del tempo							v priebehu času					abstract/time/timing-adverbs	
+abstract/time	nel corso del tempo	0	2	PHR	nel corso del tempo				nel ˈkorso del ˈtɛmpo	nel corso del tempo							v priebehu času					abstract/time/timing-adverbs	
+abstract/time	poco fa	0	1	PHR	poco fa				ˈpɔːko fa	poco fa							nedávno					abstract/time/timing-adverbs	
+abstract/time	tra poco	0	1	PHR	tra poco				tra ˈpɔːko	tra poco							čoskoro					abstract/time/timing-adverbs	
+abstract/time	ultimamente	0	1	PHR	ultimamente				ultimaˈmente	ultima|mente							v poslednom čase					abstract/time/timing-adverbs	
+abstract/time	un'altra volta	0	2	PHR	un'altra volta				unˈaltra ˈvɔlta	un'altra volta							ešte raz					abstract/time/timing-adverbs	
+abstract/time	tuttora	0	2	PHR	tuttora				tuˈtːoːra	tuttora							stále			PHR už nie		abstract/time/timing-adverbs	
+abstract/time	di continuo	0	2	PHR	di continuo				di konˈtiːnwo	di continuo							stále znova					abstract/time/timing-adverbs	
+abstract/time	ancora e ancora	0	2	PHR	ancora e ancora				aŋˈkoːra e aŋˈkoːra	ancora e ancora							stále znova					abstract/time/timing-adverbs	
+abstract/time	ogni volta che	0	2	PHR	ogni volta che				ˈoɲːi ˈvɔlta ke	ogni volta che							kedykoľvek					abstract/time/timing-adverbs	
+abstract/time	di tanto in tanto	0	2	PHR	di tanto in tanto				di ˈtanto in ˈtanto	di tanto in tanto							občas					abstract/time/timing-adverbs	
+abstract/time	di quando in quando	0	2	PHR	di quando in quando				di ˈkwando in ˈkwando	di quando in quando							z času na čas					abstract/time/timing-adverbs	
+abstract/time	di tanto in tanto	0	2	PHR	di tanto in tanto				di ˈtanto in ˈtanto	di tanto in tanto							z času na čas					abstract/time/timing-adverbs	
+abstract/time	qua e là	0	1	PHR	qua e là				kwa e ˈla	qua e là							tu a tam					abstract/time/timing-adverbs	
+abstract/time	tutto a un tratto	0	2	PHR	tutto a un tratto				ˈtutːo a un ˈtratːo	tutto a un tratto							zrazu					abstract/time/timing-adverbs	
+abstract/time	all'improvviso	0	1	PHR	all'improvviso				alːimproˈvːiːzo	all'improvviso							zrazu					abstract/time/timing-adverbs	
+abstract/time	da subito	0	2	PHR	da subito				da ˈsuːbito	da subito							odteraz					abstract/time/timing-adverbs	
+abstract/time	da adesso in poi	0	2	PHR	da adesso in poi				da aˈdɛsːo in ˈpɔi	da adesso in poi							odteraz					abstract/time/timing-adverbs	
+abstract/time	su due piedi	0	2	PHR	su due piedi				su ˈduːe ˈpjɛːdi	su due piedi							okamžite					abstract/time/timing-adverbs	
+abstract/time	all'istante	0	1	PHR	all'istante				alːisˈtante	all'istante							okamžite					abstract/time/timing-adverbs	
+abstract/time	al primo tentativo	0	2	PHR	al primo tentativo				al ˈpriːmo tentaˈtiːvo	al primo tentativo							hneď na prvý raz					abstract/time/timing-adverbs	
+abstract/time	al primo colpo	0	1	PHR	al primo colpo				al ˈpriːmo ˈkolpo	al primo colpo							hneď na prvý raz					abstract/time/timing-adverbs	
+abstract/time	a breve	0	2	PHR	a breve				a ˈbrɛːve	a breve							čoskoro					abstract/time/timing-adverbs	
+abstract/time	negli ultimi tempi	0	2	PHR	negli ultimi tempi				ˈneʎːi ˈultimi ˈtɛmpi	negli ultimi tempi							v poslednom čase					abstract/time/timing-adverbs	
+abstract/time	fin dal principio	0	2	PHR	fin dal principio				fin dal prinˈtʃiːpjo	fin dal principio							od začiatku					abstract/time/timing-adverbs	
+abstract/time	fin dall'inizio	0	1	PHR	fin dall'inizio				fin dalːiˈniːtsjo	fin dall'inizio							od začiatku					abstract/time/timing-adverbs	
+abstract/time	per finire	0	2	PHR	per finire				per fiˈniːre	per finire							na záver					abstract/time/timing-adverbs	
+abstract/time	alla fine	0	1	PHR	alla fine				ˈalːa ˈfiːne	alla fine							na záver					abstract/time/timing-adverbs	
+abstract/time	alla fin fine	0	2	PHR	alla fin fine				ˈalːa fin ˈfiːne	alla fin fine							koniec koncov					abstract/time/timing-adverbs	
+abstract/time	in fin dei conti	0	1	PHR	in fin dei conti				in fin dei ˈkonti	in fin dei conti							koniec koncov					abstract/time/timing-adverbs	
+abstract/time	in tutta la vita	0	2	PHR	in tutta la vita				in ˈtutːa la ˈviːta	in tutta la vita							za celý život					abstract/time/time-spans-periods	
+cognitive/emotion	buona fortuna	0	1	PHR	buona fortuna				ˈbwɔːna forˈtuːna	buona fortuna							veľa šťastia					cognitive/emotion/joy-and-delight	
+cognitive/emotion	in bocca al lupo	0	1	PHR	in bocca al lupo				in ˈbokːa al ˈluːpo	in bocca al lupo							veľa šťastia					cognitive/emotion/joy-and-delight	
+cognitive/emotion	andare matto	0	2	PHR	andare matto				anˈdaːre ˈmatːo	andare matto						per	byť celý nadšený					cognitive/emotion/joy-and-delight	
+cognitive/emotion	andare pazzo	0	2	PHR	andare pazzo				anˈdaːre ˈpattso	andare pazzo						per	byť celý nadšený					cognitive/emotion/joy-and-delight	
+cognitive/emotion	meno male	0	1	PHR	meno male				ˈmeːno ˈmaːle	meno male							našťastie					cognitive/emotion/joy-and-delight	
+cognitive/emotion	nel migliore dei casi	0	2	PHR	nel migliore dei casi				nel miˈʎːoːre dei ˈkaːzi	nel migliore dei casi							v najlepšom prípade			PHR v najhoršom prípade		cognitive/emotion/joy-and-delight	
+cognitive/emotion	nel peggiore dei casi	0	1	PHR	nel peggiore dei casi				nel pedˈdʒoːre dei ˈkaːzi	nel peggiore dei casi							v najhoršom prípade			PHR v najlepšom prípade		cognitive/emotion/sadness-and-suffering	
+cognitive/emotion	mi dispiace	0	1	PHR	mi dispiace				mi disˈpjaːtʃe	mi dispiace							je mi ľúto					cognitive/emotion/sadness-and-suffering	
+cognitive/emotion	alla peggio	0	2	PHR	alla peggio				ˈalːa ˈpɛddʒo	alla peggio							v najhoršom prípade			PHR v najlepšom prípade		cognitive/emotion/sadness-and-suffering	
+cognitive/emotion	aggrottare la fronte	0	1	PHR	aggrottare la fronte				aɡroˈtːaːre la ˈfronte	aggrottare la fronte							zamračiť sa					cognitive/emotion/expressions	
+cognitive/mind-thought	stare per	0	1	PHR	stare per				ˈstaːre per	stare per							byť na pochode					cognitive/mind-thought/argument-and-logic	
+cognitive/mind-thought	essere sul punto di	0	2	PHR	essere sul punto di				ˈɛsːere sul ˈpunto di	essere sul punto di							byť na pochode					cognitive/mind-thought/argument-and-logic	
+cognitive/mind-thought	mettere in dubbio	0	2	PHR	mettere in dubbio				ˈmetːere in ˈdubːjo	mettere in dubbio							spochybniť					cognitive/mind-thought/argument-and-logic	
+cognitive/mind-thought	entrare in considerazione	0	2	PHR	entrare in considerazione				enˈtraːre in konsideratˈtsjoːne	entrare in considerazione							prichádzať do úvahy					cognitive/mind-thought/argument-and-logic	
+cognitive/mind-thought	essere un'opzione	0	2	PHR	essere un'opzione				ˈɛsːere un opˈtsjoːne	essere un'opzione							prichádzať do úvahy					cognitive/mind-thought/argument-and-logic	
+cognitive/mind-thought	secondo me	0	1	PHR	secondo me				seˈkondo me	secondo me							podľa môjho názoru					cognitive/mind-thought/thinking-and-ideas	
+cognitive/mind-thought	per me	0	1	PHR	per me				per me	per me							podľa môjho názoru					cognitive/mind-thought/thinking-and-ideas	
+cognitive/mind-thought	a mio parere	0	2	PHR	a mio parere				a ˈmiːo paˈreːre	a mio parere							podľa môjho názoru					cognitive/mind-thought/thinking-and-ideas	
+cognitive/mind-thought	essere ossessionato	0	2	PHR	essere ossessionato				ˈɛsːere osːesːjoˈnaːto	essere ossessionato							byť posadnutý					cognitive/mind-thought/belief-and-doubt	
+cognitive/mind-thought	non lo so	0	1	PHR	non lo so				non lo so	non lo so							neviem					cognitive/mind-thought/reasoning-and-forecasting	
+cognitive/will-character	di proposito	0	1	PHR	di proposito				di proˈpɔːzito	di proposito							úmyselne					cognitive/will-character/plans-and-decisions	
+cognitive/will-character	per errore	0	2	PHR	per errore				per eˈrːoːre	per errore							omylom					cognitive/will-character/plans-and-decisions	
+cognitive/will-character	per sbaglio	0	1	PHR	per sbaglio				per ˈzbaʎːo	per sbaglio							omylom					cognitive/will-character/plans-and-decisions	
+grammar/conjunctions	e così via	0	1	PHR	e così via				e koˈzi ˈviːa	e così via							a tak ďalej					grammar/conjunctions/coordinating	
+grammar/conjunctions	eccetera	0	2	PHR	eccetera				etˈtʃɛːtera	eccetera							a tak ďalej					grammar/conjunctions/coordinating	
+grammar/conjunctions	come se	0	1	PHR	come se				ˈkoːme se	come se							akoby					grammar/conjunctions/subordinating	
+grammar/conjunctions	per	0	2	PHR	per				per	per						+ inf	aby					grammar/conjunctions/subordinating	
+grammar/conjunctions	al fine di	0	3	PHR	al fine di				al ˈfiːne di	al fine di						+ inf	aby					grammar/conjunctions/subordinating	
+grammar/particles-adverbs	nessun problema	0	1	PHR	nessun problema				neˈsːun proˈblɛːma	nessun problema							žiadny problém					grammar/particles-adverbs/modal-particles	
+grammar/particles-adverbs	non c'è problema	0	1	PHR	non c'è problema				non tʃɛ proˈblɛːma	non c'è problema							žiadny problém					grammar/particles-adverbs/modal-particles	
+grammar/particles-adverbs	non importa	0	1	PHR	non importa				non imˈporta	non importa							to nevadí					grammar/particles-adverbs/modal-particles	
+grammar/particles-adverbs	accidenti	0	1	PHR	accidenti				attʃiˈdɛnti	accidenti							do kelu					grammar/particles-adverbs/modal-particles	
+grammar/particles-adverbs	di per sé	0	2	PHR	di per sé				di per ˈse	di per sé							vlastne					grammar/particles-adverbs/modal-particles	
+grammar/particles-adverbs	in sostanza	0	2	PHR	in sostanza				in sosˈtantsa	in sostanza							v podstate					grammar/particles-adverbs/modal-particles	
+grammar/particles-adverbs	in fondo	0	1	PHR	in fondo				in ˈfondo	in fondo							v podstate					grammar/particles-adverbs/modal-particles	
+grammar/particles-adverbs	che seccatura	0	2	PHR	che seccatura				ke sekːaˈtuːra	che seccatura							do kelu					grammar/particles-adverbs/modal-particles	
+grammar/particles-adverbs	uffa	0	2	PHR	uffa				ˈufːa	uffa							do kelu					grammar/particles-adverbs/modal-particles	
+grammar/particles-adverbs	non più	0	1	PHR	non più				non ˈpju	non più							už nie			PHR stále		grammar/particles-adverbs/negation	
+grammar/particles-adverbs	non ancora	0	1	PHR	non ancora				non aŋˈkoːra	non ancora							ešte nie					grammar/particles-adverbs/negation	
+grammar/particles-adverbs	per niente	0	1	PHR	per niente				per ˈnjɛnte	per niente							vôbec nie					grammar/particles-adverbs/negation	
+grammar/particles-adverbs	assolutamente no	0	1	PHR	assolutamente no				asːolutaˈmente no	assolutamente no							vôbec nie					grammar/particles-adverbs/negation	
+grammar/particles-adverbs	non solo	0	1	PHR	non solo				non ˈsɔːlo	non solo							nielen					grammar/particles-adverbs/negation	
+grammar/particles-adverbs	niente affatto	0	2	PHR	niente affatto				ˈnjɛnte aˈfːatːo	niente affatto							vôbec nie					grammar/particles-adverbs/negation	
+grammar/particles-adverbs	a malapena	0	2	PHR	a malapena				a malaˈpeːna	a malapena							s odretými ušami					grammar/particles-adverbs/negation	
+grammar/particles-adverbs	per il rotto della cuffia	0	2	PHR	per il rotto della cuffia				per il ˈrotːo ˈdelːa ˈkufːja	per il rotto della cuffia							s odretými ušami					grammar/particles-adverbs/negation	
+grammar/particles-adverbs	un po' troppo	0	2	PHR	un po' troppo				un pɔ ˈtrɔpːo	un po' troppo							trochu moc					grammar/particles-adverbs/degree-and-focus	
+grammar/particles-adverbs	prima o poi	0	1	PHR	prima o poi				ˈpriːma o ˈpɔi	prima o poi							skôr či neskôr					grammar/particles-adverbs/time	
+grammar/particles-adverbs	senza riserve	0	2	PHR	senza riserve				ˈsɛntsa riˈsɛrve	senza riserve							bez výhrad					grammar/particles-adverbs/attitude-and-manner	
+grammar/particles-adverbs	senza se e senza ma	0	2	PHR	senza se e senza ma				ˈsɛntsa se e ˈsɛntsa ma	senza se e senza ma							bez výhrad					grammar/particles-adverbs/attitude-and-manner	
+grammar/particles-adverbs	avanti e indietro	0	1	PHR	avanti e indietro				aˈvanti e inˈdjɛːtro	avanti e indietro							sem a tam					grammar/particles-adverbs/place-direction	
+grammar/particles-adverbs	su e giù	0	1	PHR	su e giù				su e ˈdʒu	su e giù							hore-dolu					grammar/particles-adverbs/place-direction	
+grammar/particles-adverbs	in lungo e in largo	0	2	PHR	in lungo e in largo				in ˈluŋɡo e in ˈlarɡo	in lungo e in largo							krížom-krážom					grammar/particles-adverbs/place-direction	
+grammar/particles-adverbs	quanto	0	1	PHR	quanto				ˈkwanto	quanto							koľko					grammar/particles-adverbs/question-words	
+grammar/particles-adverbs	bisogna	0	1	PHR	bisogna				biˈzoɲːa	bisogna						+ inf | che + cong	treba			PHR netreba		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	buongiorno	0	1	PHR	buongiorno				bwɔnˈdʒorno	buongiorno							dobré ráno			PHR dobrú noc		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/particles-adverbs	sopra zero	0	2	PHR	sopra zero				ˈsoːpra ˈdzɛːro	sopra zero							nad nulou			PHR pod nulou		grammar/particles-adverbs/language-specific closed words (no Slovak word: a description)	
+grammar/prepositions	indipendentemente da	0	2	PHR	indipendentemente da				indipendenteˈmente da	indipendentemente da							bez ohľadu na					grammar/prepositions/more	
+grammar/prepositions	a prescindere da	0	2	PHR	a prescindere da				a preˈʃːindere da	a prescindere da							bez ohľadu na					grammar/prepositions/more	
+grammar/pronouns	un tale	0	2	PHR	un tale				un ˈtaːle	un tale							taký					grammar/pronouns/demonstrative	
+grammar/pronouns	che tipo di	0	2	PHR	che tipo di				ke ˈtiːpo di	che tipo di							aký					grammar/pronouns/interrogative-and-relative	
+grammar/pronouns	un po'	0	1	PHR	un po'				un ˈpɔ	un po'							trochu					grammar/pronouns/indefinite	
+grammar/pronouns	po'	0	3	PHR	po'				pɔ	po'							trochu					grammar/pronouns/indefinite	
+humans/art-entertainment	le Olimpiadi	0	2	PHR	le Olimpiadi				le olimˈpiːadi	le Olimpiadi							olympijské hry					humans/art-entertainment/sports-and-fitness	
+humans/art-entertainment	i Giochi olimpici	0	2	PHR	i Giochi olimpici				i ˈdʒɔːki oˈlimpitʃi	i Giochi olimpici							olympijské hry					humans/art-entertainment/sports-and-fitness	
+humans/family-social	divorziare	0	1	PHR	divorziare				divorˈtsjaːre	divorziare							rozviesť sa			V oženiť sa		humans/family-social/marriage-social-bonds	
+humans/family-social	chiedere la mano	0	2	PHR	chiedere la mano				ˈkjɛːdere la ˈmaːno	chiedere la mano							požiadať o ruku					humans/family-social/marriage-social-bonds	
+humans/family-social	dare il benvenuto	0	2	PHR	dare il benvenuto				ˈdaːre il benveˈnuːto	dare il benvenuto							privítať			V rozlúčiť sa		humans/family-social/meeting-and-greeting	
+humans/health-medicine	il livido	0	1	PHR	il livido				il ˈliːvido	il livido							modrina					humans/health-medicine/injuries-and-wounds	
+humans/health-medicine	sano e salvo	0	1	PHR	sano e salvo				ˈsaːno e ˈsalvo	sano e salvo							živý a zdravý					humans/health-medicine/symptoms-and-feelings	
+humans/health-medicine	vivo e vegeto	0	2	PHR	vivo e vegeto				ˈviːvo e ˈvɛːdʒeto	vivo e vegeto							živý a zdravý					humans/health-medicine/symptoms-and-feelings	
+humans/health-medicine	svenire	0	1	PHR	svenire				zveˈniːre	svenire							omdlieť			PHR prebrať sa		humans/health-medicine/symptoms-and-feelings	
+humans/health-medicine	perdere i sensi	0	2	PHR	perdere i sensi				ˈpɛrdere i ˈsɛnsi	perdere i sensi							omdlieť			PHR prebrať sa		humans/health-medicine/symptoms-and-feelings	
+humans/health-medicine	riprendere i sensi	0	2	PHR	riprendere i sensi				riˈprɛndere i ˈsɛnsi	riprendere i sensi							prebrať sa			PHR omdlieť		humans/health-medicine/medical-care	
+humans/health-medicine	rinvenire	0	2	PHR	rinvenire				rinveˈniːre	rinvenire							prebrať sa			PHR omdlieť		humans/health-medicine/medical-care	
+humans/home-dwelling	a casa	0	1	PHR	a casa				a ˈkaːza	a casa							doma					humans/home-dwelling/house-and-property	
+humans/home-dwelling	verso casa	0	2	PHR	verso casa				ˈvɛrso ˈkaːza	verso casa							domov					humans/home-dwelling/house-and-property	
+humans/home-dwelling	a casa	0	1	PHR	a casa				a ˈkaːza	a casa							domov					humans/home-dwelling/house-and-property	
+humans/language-communication	parola per parola	0	1	PHR	parola per parola				paˈrɔːla per paˈrɔːla	parola per parola							slovo za slovom					humans/language-communication/words-texts	
+humans/religion-custom	le Sacre Scritture	0	3	PHR	le Sacre Scritture				le ˈsaːkre skriˈtːuːre	le Sacre Scritture							Sväté písmo					humans/religion-custom/god-and-spirit	
+humans/technology	intelligenza artificiale	0	2	PHR	intelligenza artificiale				intelːiˈdʒɛntsa artifiˈtʃaːle	intelligenza artificiale							umelá inteligencia					humans/technology/internet-and-online	
+humans/transport-travel	a bordo	0	2	PHR	a bordo				a ˈbordo	a bordo							na palube					humans/transport-travel/vehicles	
+humans/transport-travel	all'estero	0	1	PHR	all'estero				aˈlːɛstero	all'estero							v zahraničí			AV doma		humans/transport-travel/tickets-and-luggage	
+humans/war-military	arco e frecce	0	2	PHR	arco e frecce				ˈarko e ˈfrettʃe	arco e frecce							luk a šípy					humans/war-military/blades-and-armour	
+humans/work-industry	andare in pensione	0	2	PHR	andare in pensione				anˈdaːre in penˈsjoːne	andare in pensione							odísť do dôchodku					humans/work-industry/hiring-leaving	
+life/body-actions	camminare in punta di piedi	0	1	PHR	camminare in punta di piedi				kamːiˈnaːre in ˈpunta di ˈpjɛːdi	camminare in punta di piedi							chodiť po špičkách					life/body-actions/posture	
+life/body-actions	a capo chino	0	2	PHR	a capo chino				a ˈkaːpo ˈkiːno	a capo chino							so sklonenou hlavou					life/body-actions/posture	
+life/body-actions	a testa bassa	0	2	PHR	a testa bassa				a ˈtɛsta ˈbasːa	a testa bassa							so sklonenou hlavou					life/body-actions/posture	
+life/body-actions	passo dopo passo	0	1	PHR	passo dopo passo				ˈpasːo ˈdoːpo ˈpasːo	passo dopo passo							krok za krokom					life/body-actions/walking-and-stumbling	
+life/body-actions	alzare le spalle	0	1	PHR	alzare le spalle				alˈtsaːre le ˈspalːe	alzare le spalle							pokrčiť plecami					life/body-actions/gestures-shaking	
+life/body	in tutto il corpo	0	1	PHR	in tutto il corpo				in ˈtutːo il ˈkɔrpo	in tutto il corpo							po celom tele					life/body/whole	
+life/body	dalla testa ai piedi	0	2	PHR	dalla testa ai piedi				ˈdalːa ˈtɛsta ai ˈpjɛːdi	dalla testa ai piedi							od hlavy po päty					life/body/face-and-senses	
+life/body	da capo a piedi	0	1	PHR	da capo a piedi				da ˈkaːpo a ˈpjɛːdi	da capo a piedi							od hlavy po päty					life/body/face-and-senses	
+life/body	in fretta e furia	0	2	PHR	in fretta e furia				in ˈfretːa e ˈfuːrja	in fretta e furia							bezhlavo					life/body/face-and-senses	
+life/body	a capofitto	0	2	PHR	a capofitto				a kapoˈfitːo	a capofitto							bezhlavo					life/body/face-and-senses	
+life/body	a quattr'occhi	0	2	PHR	a quattr'occhi				a kwaˈtːrɔkːi	a quattr'occhi							medzi štyrmi očami					life/body/face-and-senses	
+life/body	spalla a spalla	0	2	PHR	spalla a spalla				ˈspalːa a ˈspalːa	spalla a spalla							plece pri pleci					life/body/arms-and-hands	
+life/body	fianco a fianco	0	1	PHR	fianco a fianco				ˈfjaŋko a ˈfjaŋko	fianco a fianco							plece pri pleci					life/body/arms-and-hands	
+life/body	di pari passo	0	2	PHR	di pari passo				di ˈpaːri ˈpasːo	di pari passo							ruka v ruke					life/body/arms-and-hands	
+life/body	mano nella mano	0	1	PHR	mano nella mano				ˈmaːno ˈnelːa ˈmaːno	mano nella mano							ruka v ruke					life/body/arms-and-hands	
+life/body	a piedi	0	1	PHR	a piedi				a ˈpjɛːdi	a piedi							pešo					life/body/legs-and-feet	
+life/life-processes	andare in letargo	0	2	PHR	andare in letargo				anˈdaːre in leˈtarɡo	andare in letargo							prezimovať					life/life-processes/sleep-and-rest	
+life/life-processes	ibernare	0	3	PHR	ibernare				iberˈnaːre	ibernare							prezimovať					life/life-processes/sleep-and-rest	
+life/life-processes	buon appetito	0	1	PHR	buon appetito				bwɔn apːeˈtiːto	buon appetito							dobrú chuť					life/life-processes/nourishment	
+natural-world/sky-celestial	buco nero	0	2	PHR	buco nero				ˈbuːko ˈneːro	buco nero							čierna diera					natural-world/sky-celestial/celestial-bodies	
+natural-world/sky-celestial	nebulosa	0	2	PHR	nebulosa				nebuˈloːza	nebulosa							hmlovina					natural-world/sky-celestial/celestial-bodies	

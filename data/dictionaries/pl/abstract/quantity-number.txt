@@ -79,7 +79,6 @@
 1 AN wiele [ˈvʲɛlɛ] = veľa
 1 P wielu [ˈvʲɛlu] = mnohí
 1 P wiele [ˈvʲɛlɛ] = mnohí
-1 PHR większość [ˈvʲɛŋkʂɔɕtɕ] (D) = väčšina
 1 AV więcej [ˈvʲɛntsɛj] = viac
 1 P kilka [ˈkilka] = niekoľko
 1 AV kilka razy [ˈkilka ˈrazɨ] = niekoľkokrát
@@ -89,7 +88,6 @@
 1 P niewielu [ɲɛˈvʲɛlu] = málo
 1 P niewiele [ɲɛˈvʲɛlɛ] = málo
 1 AV mniej [ˈmɲɛj] = menej
-1 PHR najmniej [ˈnajmɲɛj] = najmenej
 1 P wszyscy [ˈfʂɨstsɨ] = všetci
 1 P wszystko [ˈfʂɨstkɔ] = všetok
 1 P cały [ˈtsawɨ] = všetok
@@ -137,11 +135,8 @@
 
 # sums-and-parts
 1 N para [ˈpara], ż, pary = pár
-1 PHR parę [ˈparɛ] = niekoľko
-1 PHR kilka [ˈkilka] = niekoľko
 1 N suma [ˈsuma], ż, sumy = súčet
 1 AN średni [ˈɕrɛdɲi] = priemerný
-1 PHR średnio [ˈɕrɛdɲɔ] = v priemere
 1 N reszta [ˈrɛʂta], ż, reszty = zvyšok
 2 N tuzin [ˈtuʑin], m, tuziny = tucet
 2 N średnia [ˈɕrɛdɲa], ż, średnie = priemer (priemerná hodnota)
@@ -162,7 +157,6 @@
 2 AN zbyteczny [zbɨˈtɛtʂnɨ] = prebytočný
 3 N parka [ˈparka], ż, parki = párik
 3 N przeciętna [pʂɛˈtɕɛntna], ż, przeciętne = priemer (priemerná hodnota)
-3 PHR przeciętnie [pʂɛˈtɕɛntɲɛ] = v priemere
 3 AN ponadprzeciętny [pɔnatpʂɛˈtɕɛntnɨ] = nadpriemerný
 3 N pozostałość [pɔzɔˈstawɔɕtɕ], ż, pozostałości = zvyšok
 3 N promil [ˈprɔmʲil], m, promile = promile

@@ -1,0 +1,211 @@
+# GERMAN IRREGULAR VERBS: the grammar's list of them (Grammar -> Rules -> irregular verbs), grouped by how the stem vowel
+# changes from the infinitive to the past to the participle (bleiben blieb geblieben: ei -> ie -> ie). Only the verbs
+# named here are on the list, each under its group, the irregular forms in red.
+#
+# A GROUP: its name on a line of its own, ending in ":", then its verbs, one a line; a blank line ends the group. The
+# groups are shown in this order, "other" (the verbs of no group: a consonant changes too, stehen stand, or the verb
+# is a one-off) always last. "(-te)": the past ends in -te, as with the mixed verbs (brennen brannte gebrannt).
+# A VERB: its infinitive as the dictionary has it, without the prefix marks (auf_schreiben: aufschreiben) and without
+# "sich", then "=" and its three forms between "/": present (er/sie), past, participle. A prefixed verb (be|kommen,
+# auf_schreiben) is best left out when its base verb is here: its forms are the base's.
+columns = Präsens (er, sie, es) / Präteritum / Partizip II
+# (the list shows the forms written here; tools/deutsch/check.py: each verb named here is in the dictionary, with the
+#  same forms -- the dictionary's are the ones its cards and exercises use)
+
+i -> a -> u:
+finden        = findet / fand / gefunden
+gelingen      = gelingt / gelang / gelungen
+sinken        = sinkt / sank / gesunken
+dringen       = dringt / drang / gedrungen
+zwingen       = zwingt / zwang / gezwungen
+klingen       = klingt / klang / geklungen
+singen        = singt / sang / gesungen
+springen      = springt / sprang / gesprungen
+trinken       = trinkt / trank / getrunken
+binden        = bindet / band / gebunden
+ringen        = ringt / rang / gerungen
+schwingen     = schwingt / schwang / geschwungen
+stinken       = stinkt / stank / gestunken
+misslingen    = misslingt / misslang / misslungen
+winden        = windet / wand / gewunden
+auswringen    = wringt aus / wrang aus / ausgewrungen
+schwinden     = schwindet / schwand / geschwunden
+schlingen     = schlingt / schlang / geschlungen
+
+e -> a -> o:
+sprechen      = spricht / sprach / gesprochen
+gelten        = gilt / galt / gegolten
+treffen       = trifft / traf / getroffen
+helfen        = hilft / half / geholfen
+sterben       = stirbt / starb / gestorben
+werfen        = wirft / warf / geworfen
+empfehlen     = empfiehlt / empfahl / empfohlen
+stehlen       = stiehlt / stahl / gestohlen
+werben        = wirbt / warb / geworben
+stechen       = sticht / stach / gestochen
+schrecken     = schrickt / schrak / geschrocken
+verderben     = verdirbt / verdarb / verdorben
+bersten       = birst / barst / geborsten
+brechen       = bricht / brach / gebrochen
+verbergen     = verbirgt / verbarg / verborgen
+schelten      = schilt / schalt / gescholten
+befehlen      = befiehlt / befahl / befohlen
+
+ei -> ie -> ie:
+bleiben       = bleibt / blieb / geblieben
+steigen       = steigt / stieg / gestiegen
+schreiben     = schreibt / schrieb / geschrieben
+entscheiden   = entscheidet / entschied / entschieden
+scheinen      = scheint / schien / geschienen
+weisen        = weist / wies / gewiesen
+treiben       = treibt / trieb / getrieben
+unterscheiden = unterscheidet / unterschied / unterschieden
+schweigen     = schweigt / schwieg / geschwiegen
+ausscheiden   = scheidet aus / schied aus / ausgeschieden
+schreien      = schreit / schrie / geschrien
+leihen        = leiht / lieh / geliehen
+verzeihen     = verzeiht / verzieh / verziehen
+gedeihen      = gedeiht / gedieh / gediehen
+reiben        = reibt / rieb / gerieben
+meiden        = meidet / mied / gemieden
+speien        = speit / spie / gespien
+
+ie -> o -> o:
+bieten        = bietet / bot / geboten
+verlieren     = verliert / verlor / verloren
+schließen     = schließt / schloss / geschlossen
+fliegen       = fliegt / flog / geflogen
+schießen      = schießt / schoss / geschossen
+genießen      = genießt / genoss / genossen
+fließen       = fließt / floss / geflossen
+fliehen       = flieht / floh / geflohen
+schieben      = schiebt / schob / geschoben
+gießen        = gießt / goss / gegossen
+wiegen        = wiegt / wog / gewogen
+riechen       = riecht / roch / gerochen
+frieren       = friert / fror / gefroren
+biegen        = biegt / bog / gebogen
+kriechen      = kriecht / kroch / gekrochen
+sprießen      = sprießt / spross / gesprossen
+verdrießen    = verdrießt / verdross / verdrossen
+
+ei -> i -> i:
+greifen       = greift / griff / gegriffen
+gleichen      = gleicht / glich / geglichen
+streichen     = streicht / strich / gestrichen
+reißen        = reißt / riss / gerissen
+streiten      = streitet / stritt / gestritten
+weichen       = weicht / wich / gewichen
+schleichen    = schleicht / schlich / geschlichen
+beißen        = beißt / biss / gebissen
+pfeifen       = pfeift / pfiff / gepfiffen
+schreiten     = schreitet / schritt / geschritten
+schmeißen     = schmeißt / schmiss / geschmissen
+schleifen     = schleift / schliff / geschliffen
+kneifen       = kneift / kniff / gekniffen
+reiten        = reitet / ritt / geritten
+gleiten       = gleitet / glitt / geglitten
+schneiden     = schneidet / schnitt / geschnitten
+
+e -> a -> e:
+geben         = gibt / gab / gegeben
+sehen         = sieht / sah / gesehen
+treten        = tritt / trat / getreten
+lesen         = liest / las / gelesen
+essen         = isst / aß / gegessen
+vergessen     = vergisst / vergaß / vergessen
+geschehen     = geschieht / geschah / geschehen
+messen        = misst / maß / gemessen
+genesen       = genest / genas / genesen
+fressen       = frisst / fraß / gefressen
+liegen        = liegt / lag / gelegen
+bitten        = bittet / bat / gebeten
+sitzen        = sitzt / saß / gesessen
+
+e -> o -> o:
+bewegen       = bewegt / bewog / bewogen
+heben         = hebt / hob / gehoben
+schmelzen     = schmilzt / schmolz / geschmolzen
+scheren       = schert / schor / geschoren
+schwellen     = schwillt / schwoll / geschwollen
+flechten      = flicht / flocht / geflochten
+anfechten     = ficht an / focht an / angefochten
+quellen       = quillt / quoll / gequollen
+verdreschen   = verdrischt / verdrosch / verdroschen
+
+a -> u -> a:
+fahren        = fährt / fuhr / gefahren
+tragen        = trägt / trug / getragen
+schaffen      = schafft / schuf / geschaffen
+schlagen      = schlägt / schlug / geschlagen
+wachsen       = wächst / wuchs / gewachsen
+laden         = lädt / lud / geladen
+waschen       = wäscht / wusch / gewaschen
+graben        = gräbt / grub / gegraben
+
+X -> ie -> X:
+lassen        = lässt / ließ / gelassen
+halten        = hält / hielt / gehalten
+fallen        = fällt / fiel / gefallen
+raten         = rät / riet / geraten
+schlafen      = schläft / schlief / geschlafen
+braten        = brät / briet / gebraten
+blasen        = bläst / blies / geblasen
+laufen        = läuft / lief / gelaufen
+heißen        = heißt / hieß / geheißen
+rufen         = ruft / rief / gerufen
+stoßen        = stößt / stieß / gestoßen
+
+i -> a -> o:
+beginnen      = beginnt / begann / begonnen
+gewinnen      = gewinnt / gewann / gewonnen
+schwimmen     = schwimmt / schwamm / geschwommen
+rinnen        = rinnt / rann / geronnen
+sinnen        = sinnt / sann / gesonnen
+
+ä/ö/ü -> o -> o:
+schwören      = schwört / schwor / geschworen
+erlöschen     = erlischt / erlosch / erloschen
+verlöschen    = verlischt / verlosch / verloschen
+lügen         = lügt / log / gelogen
+trügen        = trügt / trog / getrogen
+erwägen       = erwägt / erwog / erwogen
+
+modal:
+können        = kann / konnte / gekonnt
+wollen        = will / wollte / gewollt
+sollen        = soll / sollte / gesollt
+dürfen        = darf / durfte / gedurft
+müssen        = muss / musste / gemusst
+mögen         = mag / mochte / gemocht
+wissen        = weiß / wusste / gewusst
+
+e -> a -> a (-te):
+nennen        = nennt / nannte / genannt
+kennen        = kennt / kannte / gekannt
+brennen       = brennt / brannte / gebrannt
+rennen        = rennt / rannte / gerannt
+denken        = denkt / dachte / gedacht
+bringen       = bringt / brachte / gebracht
+
+X -> X -> en:
+backen        = bäckt / backte / gebacken
+hauen         = haut / haute / gehauen
+mahlen        = mahlt / mahlte / gemahlen
+
+other:
+sein          = ist / war / gewesen
+werden        = wird / wurde / geworden
+haben         = hat / hatte / gehabt
+kommen        = kommt / kam / gekommen
+gehen         = geht / ging / gegangen
+hängen        = hängt / hing / gehangen
+fangen        = fängt / fing / gefangen
+stehen        = steht / stand / gestanden
+tun           = tut / tat / getan
+leiden        = leidet / litt / gelitten
+nehmen        = nimmt / nahm / genommen
+gebären       = gebiert / gebar / geboren
+ziehen        = zieht / zog / gezogen
+saufen        = säuft / soff / gesoffen
+erklimmen     = erklimmt / erklomm / erklommen

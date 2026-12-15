@@ -56,7 +56,6 @@
 2 AV with_difficulty [wɪð ˈdɪfɪkəlti] = ťažko
 3 AN large-scale [ˌlɑːdʒ ˈskeɪl] = veľkoplošný
 3 N trifle [ˈtraɪfl], trifles = maličkosť
-3 PHR minute [maɪˈnjuːt] = drobnučký
 3 AN length|y [ˈleŋθi] = zdĺhavý
 3 AN life|long [ˈlaɪflɒŋ] = doživotný
 3 V thin_out [θɪn ˈaʊt] = preriediť
@@ -833,7 +832,6 @@
 3 AN imaginary [ɪˈmædʒɪnəri] = imaginárny
 
 # value-and-skill
-1 PHR all right [ɔːl ˈraɪt] = v poriadku
 1 AN great [ɡreɪt] = super
 1 AN interest|ing [ˈɪntrəstɪŋ] = zaujímavý
 2 AN reli|able [rɪˈlaɪəbəl] = spoľahlivý
@@ -1179,7 +1177,6 @@
 2 AN entire [ɪnˈtaɪə] = celý
 2 V boost [buːst] (sth) = posilniť
 2 AV incredib|ly [ɪnˈkredəbli] = neuveriteľne
-2 PHR okay [ˌəʊˈkeɪ] = v poriadku
 2 AN tremendous [trəˈmendəs] = obrovský
 2 AN under|lying [ˌʌndəˈlaɪɪŋ] = základný
 2 AN re|duced [rɪˈdjuːst] = znížený

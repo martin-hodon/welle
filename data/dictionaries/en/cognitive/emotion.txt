@@ -3,7 +3,6 @@
 1 N luck [lʌk], - = šťastie
 1 AN happy [ˈhæpi] = šťastný
 1 AN un|happy [ʌnˈhæpi] = nešťastný
-1 PHR good luck [ɡʊd ˈlʌk] = veľa šťastia
 1 V look_forward [lʊk ˈfɔːwəd] (to) = tešiť sa
 1 V be glad [bi ˈɡlæd] (about) = tešiť sa
 1 AN pleased [pliːzd] (with, about) = potešený
@@ -48,7 +47,6 @@
 2 V treat [triːt] (sb to sth) = doprajať
 2 AV content|ed|ly [kənˈtentɪdli] = spokojne
 2 N hope|less|ness [ˈhəʊpləsnəs], - = beznádej
-2 PHR at best [ət ˈbest] = v najlepšom prípade
 3 N bliss [blɪs], - = blaženosť
 3 V enthuse [ɪnˈθjuːz] (about) = nadchnúť
 3 V savour [ˈseɪvə] = vychutnávať si
@@ -173,14 +171,12 @@
 1 AN sad [sæd] = smutný
 1 N sad|ness [ˈsædnəs], - = smútok
 1 N need [niːd], - = núdza
-1 PHR I'm sorry [aɪm ˈsɒri] = je mi ľúto
 2 N grief [ɡriːf], - = smútok
 2 N mourn|ing [ˈmɔːnɪŋ], - = smútok
 2 V mourn [mɔːn] (for) = smútiť
 2 N sorrow [ˈsɒrəʊ], sorrows = žiaľ
 2 N despair [dɪˈspeə], - = zúfalstvo
 2 AN desperate [ˈdespərət] = zúfalý
-2 PHR in the worst case [ɪn ðə ˈwɜːst ˈkeɪs] = v najhoršom prípade
 2 AN miserable [ˈmɪzərəbəl] = biedny
 2 N misery [ˈmɪzəri], miseries = bieda
 2 N suffer|ing [ˈsʌfərɪŋ], sufferings = utrpenie
@@ -386,7 +382,6 @@
 2 V mock [mɒk] (sb) = posmievať sa
 2 V sigh [saɪ] = vzdychať
 2 N sigh [saɪ], sighs = vzdych
-2 PHR frown [fraʊn] (at) = zamračiť sa
 2 N frustration [frʌˈstreɪʃən], frustrations = frustrácia
 2 AN frustrating [frʌˈstreɪtɪŋ] = frustrujúci
 2 N impact [ˈɪmpækt], impacts = náraz

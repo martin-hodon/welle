@@ -14,9 +14,9 @@ querer : pretstem quis | futstem querr | model e>ie
 andar : pretstem anduv
 desandar : like andar
 ver : pres veo ves ve vemos veis ven | pres1 veo | pret vi viste vio vimos visteis vieron | impf veía veías veía veíamos veíais veían | imptu ve | pp visto
-prever : like ver | pret preví previste previó previmos previsteis previeron | imptu prevé
-rever : like ver | pret reví reviste revió revimos revisteis revieron | imptu revé
-entrever : like ver | pret entreví entreviste entrevió entrevimos entrevisteis entrevieron | imptu entrevé
+prever : like ver | pres preveo prevés prevé prevemos prevéis prevén | pret preví previste previó previmos previsteis previeron | imptu prevé
+rever : like ver | pres reveo revés revé revemos revéis revén | pret reví reviste revió revimos revisteis revieron | imptu revé
+entrever : like ver | pres reveo revés revé revemos revéis revén | pret entreví entreviste entrevió entrevimos entrevisteis entrevieron | imptu entrevé
 proveer : pp provisto
 
 # --- tener, venir, poner, salir, valer, hacer, decir, traer, caer and their prefixed verbs
@@ -230,7 +230,8 @@ competir : model e>i
 complacer : model c>zc
 comprobar : model o>ue
 concebir : model e>i
-concernir : model e>ie
+concernir : model e>ie | ger concerniendo
+discernir : model e>ie | ger discerniendo
 concordar : model o>ue
 confesar : model e>ie
 confiar : model i>í

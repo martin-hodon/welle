@@ -198,7 +198,6 @@
 2 N das Schwert [ʃveːɐt], Schwerter = meč
 2 N der Schild [ʃɪlt], Schilde = štít
 2 N der Pfeil [pfaɪl], Pfeile = šíp
-- 3 PHR Pfeil und Bogen [pfaɪl ʊnt ˈboːɡən] = luk a šípy
 2 N der Helm [hɛlm], Helme = prilba, helma
 2 N der Panzer [ˈpantsɐ], Panzer = tank, pancier
 - 3 V panzern [ˈpantsɐn], hat (A) = obrniť

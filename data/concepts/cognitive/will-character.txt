@@ -46,6 +46,8 @@ AN odhodlaný
 N odhodlanie
 N uznesenie
 N úmysel
+PHR úmyselne
+PHR omylom
 AN úmyselný : adverb úmyselne
 V mať v úmysle
 N účel

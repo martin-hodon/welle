@@ -38,10 +38,8 @@
 1 P 那个 [nàge] = tamten
 1 P 这种 [zhèzhǒng] = taký
 1 P 这样的 [zhèyàng de] = taký
-1 PHR 这么一个 [zhème yī gè] = taký
 1 P 这些 [zhèxiē] = tento
 1 P 那些 [nàxiē] = tamten
-2 PHR 这样一个 [zhèyàng yī gè] = taký
 2 P 此 [cǐ] = tento
 2 AV 此次 [cǐcì] = tentoraz
 
@@ -51,10 +49,7 @@
 - 2 P 啥 [shá] = čo REG_CN-N
 1 P 哪个 [nǎge] = ktorý
 1 P 哪 [nǎ] = ktorý
-1 PHR 什么样的 [shénmeyàng de] = aký
-1 PHR 哪种 [nǎzhǒng] = aký
 1 P 哪些 [nǎxiē] = ktorý
-1 PHR 什么样 [shénmeyàng] = aký
 2 P 何 [hé] = čo
 
 # indefinite
@@ -67,14 +62,10 @@
 1 P 一些 [yīxiē] = niektorý
 1 P 两个都 [liǎng gè dōu] = obaja
 1 P 几个 [jǐ gè] = niekoľkí
-1 PHR 一点 [yīdiǎn] = trochu
 1 P 没有 [méiyǒu] = žiadny
 1 P 有的 [yǒude] = niektorý
-1 PHR 一点点 [yīdiǎndiǎn] = trochu
-1 PHR 有点儿 [yǒudiǎnr] = trochu
 2 P 两者 [liǎngzhě] = obaja
 2 P 任何 [rènhé] = akýkoľvek
-2 PHR 稍微 [shāowēi] = trochu
 3 P 我们这种人 [wǒmen zhè zhǒng rén] = jeden z nás
 3 P 咱们这种人 [zánmen zhè zhǒng rén] = jeden z nás
 

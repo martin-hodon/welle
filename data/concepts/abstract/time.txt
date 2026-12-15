@@ -24,6 +24,9 @@ N štvrťhodina
 AN hodinový
 AN hodiny trvajúci
 N deň
+PHR vo dne v noci
+PHR deň čo deň
+PHR nepretržite
 AN denný : adverb denne
 PHR jedného dňa
 AV cez deň
@@ -46,6 +49,7 @@ N mesiac (časť roka)
 AN mesačný : adverb mesačne
 AN mesiace trvajúci
 N rok
+PHR rok čo rok
 AN ročný
 N desaťročie
 N storočie
@@ -143,6 +147,7 @@ AV znova
 AN opakujúci sa
 AV opäť
 AV nikdy
+PHR nikdy a za nič na svete
 AV vždy
 PHR stále
 PHR stále znova
@@ -152,12 +157,21 @@ PHR kedykoľvek
 AV často
 AV častejšie
 AV občas
+PHR občas
+PHR z času na čas
+PHR tu a tam
 AV zvyčajne
 AV výnimočne
 AV náhle
+PHR zrazu
 AV hneď
+PHR odteraz
+PHR okamžite
+PHR hneď na prvý raz
 AV postupne
 PHR postupne
+PHR časom
+PHR v priebehu času
 AV medzitým
 AV nedávno
 PHR nedávno
@@ -165,7 +179,10 @@ PHR čoskoro
 PHR v poslednom čase
 AV odteraz
 AV spočiatku
+PHR od začiatku
 AV nakoniec
+PHR na záver
+PHR koniec koncov
 AN promptný : adverb promptne
 N minulý rok
 N predchádzajúci deň

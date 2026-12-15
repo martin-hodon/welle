@@ -1,8 +1,6 @@
 # place-and-area
 1 N miejsce [ˈmʲɛjstsɛ], n, miejsca = miesto (v priestore)
-1 PHR na miejscu [na ˈmʲɛjstsu] = na mieste
 1 N pozycja [pɔˈzɨtsja], ż, pozycje = pozícia
-1 PHR być w stanie [bɨtɕ f ˈstaɲɛ] = byť schopný
 1 V przenosić [pʂɛˈnɔɕitɕ], przenieść (B) = presunúť
 1 N miejsce [ˈmʲɛjstsɛ], n, miejsca = miesto (bod)
 1 N pozycja [pɔˈzɨtsja], ż, pozycje = postavenie
@@ -82,7 +80,6 @@
 1 PRE obok [ˈɔbɔk] (D) = vedľa
 1 AV obok [ˈɔbɔk] = vedľa
 1 AV obok [ˈɔbɔk] = odvedľa
-1 PHR tuż obok [tuʂ ˈɔbɔk] = hneď vedľa
 1 PRE wśród [vɕrut] (D) = medzi
 1 PRE ponad [ˈpɔnat] (B, N) = nad
 2 N górna strona [ˈɡurna ˈstrɔna], ż, górne strony = horná strana
@@ -160,10 +157,7 @@
 # direction-distance
 1 N kierunek [kjɛˈrunɛk], m, kierunki = smer
 1 V kierować [kjɛˈrɔvatɕ], skierować (B) = nasmerovať
-1 PHR w kierunku [f kjɛˈrunku] = smerom k
-1 PHR w stronę [f ˈstrɔnɛ] = smerom k
 1 AN bliski [ˈbliski], bliższy = blízky
-1 PHR w pobliżu [f pɔˈbliʐu] = v blízkosti
 1 AN daleki [daˈlɛki], dalszy = ďaleký
 1 AN główny [ˈɡwuvnɨ] = prevažný
 1 AV po lewej [pɔ ˈlɛvɛj] = vľavo
@@ -181,11 +175,8 @@
 1 PRE przez [pʂɛs] (B) = cez
 1 AV zupełnie [zuˈpɛwɲɛ] = úplne
 1 AV całkowicie [tsawkɔˈvʲitɕɛ] = úplne
-1 PHR obok [ˈɔbɔk] = okolo
 1 PRE poza [ˈpɔza] (N) = na druhej strane
-1 PHR z góry [z ˈɡurɨ] = vopred
 1 AV gdzie indziej [ɡdʑɛ ˈindʑɛj] = inde
-1 PHR na dworze [na ˈdvɔʐɛ] = vonku
 1 AV blisko [ˈbliskɔ] = blízko
 1 AV daleko [daˈlɛkɔ] = ďaleko
 1 N ten świat [tɛn ɕfʲat], m, - = tento svet
@@ -212,11 +203,8 @@
 2 PRE po drugiej stronie [pɔ ˈdruɡjɛj ˈstrɔɲɛ] (D) = na druhej strane
 2 AN oddzielony [ɔddʑɛˈlɔnɨ] = oddelený
 2 AN osobny [ɔˈsɔbnɨ] = oddelený
-2 PHR na świeżym powietrzu [na ˈɕfʲɛʐɨm pɔˈvʲɛtʂu] = vonku
 2 AN oddalony [ɔddaˈlɔnɨ] = odľahlý
 2 AN pionowy [pʲɔˈnɔvɨ] = kolmý
-2 PHR zgodnie z ruchem wskazówek zegara [ˈzɡɔdɲɛ z ˈruxɛm fskaˈzuvɛk zɛˈɡara] = v smere hodinových ručičiek
-2 PHR przeciwnie do ruchu wskazówek zegara [pʂɛˈtɕifɲɛ dɔ ˈruxu fskaˈzuvɛk zɛˈɡara] = proti smeru hodinových ručičiek
 2 N odległość [ɔdˈlɛɡwɔɕtɕ], ż, odległości = vzdialenosť
 2 N dystans [ˈdɨstans], m, dystanse = vzdialenosť
 2 N bieg [bʲɛk], m, biegi = beh
@@ -407,7 +395,6 @@
 2 AN mobilny [mɔˈbʲilnɨ] = pohyblivý
 2 V skłaniać [ˈskwaɲatɕ], skłonić (do + D) = prinútiť
 2 V obywać się [ɔˈbɨvatɕ ɕɛ], obyć się (bez + D) = zaobísť sa
-2 PHR upuścić [uˈpuɕtɕitɕ] = pustiť
 2 V przyciągać [pʂɨˈtɕɔŋɡatɕ], przyciągnąć (B) = upútať
 2 V wyróżniać się [vɨˈruʐɲatɕ ɕɛ], wyróżnić się = upútať
 2 V przychodzić do głowy [pʂɨˈxɔdʑitɕ dɔ ˈɡwɔvɨ], przyjść do głowy (C) = napadnúť
@@ -497,6 +484,3 @@
 2 V wędrować [vɛnˈdrɔvatɕ], powędrować = blúdiť
 3 AN przechodni [pʂɛˈxɔdɲi] = priechodný
 3 V błądzić [ˈbwɔɲdʑitɕ], - = blúdiť
-
-# more
-2 PHR gdziekolwiek [ɡdʑɛˈkɔlvʲɛk] = kdekoľvek

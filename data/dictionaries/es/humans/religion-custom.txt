@@ -28,7 +28,6 @@
 3 N el oficio religioso [oˈfiθjo reliˈxjoso], oficios religiosos = bohoslužba
 3 N el ídolo [ˈiðolo], ídolos = modla
 3 N el santuario [sanˈtwaɾjo], santuarios = svätyňa
-3 PHR la Sagrada Escritura [la saˈɣɾaða eskɾiˈtuɾa] = Sväté písmo
 3 N el clérigo [ˈkleɾiɣo], clérigos = duchovný
 3 AN asombroso [asomˈbɾoso], asombrosa = podivuhodný
 3 AN inmortal [inmoɾˈtal] = nesmrteľný

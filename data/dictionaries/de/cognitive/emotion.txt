@@ -1,7 +1,6 @@
 # joy-and-delight
 1 N das Glück [ɡlʏk], - = šťastie
 - 1 AN glück|lich [ˈɡlʏklɪç] = šťastný
-- 1 PHR viel Glück [fiːl ˈɡlʏk] = veľa šťastia
 - 2 AN un|glück|lich [ˈʊnɡlʏklɪç] = nešťastný
 - 2 AV glücklicher|weise [ˈɡlʏklɪçɐvaɪzə] = našťastie
 - 3 N die Glück|selig|keit [ˈɡlʏkzeːlɪçkaɪt], - = blaženosť
@@ -46,7 +45,6 @@
 - 3 V be|staunen [bəˈʃtaʊnən], hat (A) = žasnúť, obdivovať, žasnúť nad
 2 V faszinieren [fastsiˈniːʁən], hat (A) = fascinovať
 2 V gönnen [ˈɡœnən], hat (D A, sich D) = doprajať
-2 PHR im besten Fall [ɪm ˈbɛstən fal] = v najlepšom prípade
 3 N das Ent|zücken [ɛntˈtsʏkən], - = okúzlenie, nadšenie
 - 3 AN ent|zückend [ɛntˈtsʏkənt] = rozkošný, očarujúci
 3 N die Ekstase [ɛkˈstaːzə], Ekstasen = extáza
@@ -134,8 +132,9 @@
 - 3 AN panisch [ˈpaːnɪʃ] = panický
 2 N der Schreck [ʃʁɛk], - = zľaknutie, úľak
 - 2 N der Schrecken [ˈʃʁɛkən], Schrecken = hrôza, des
+- 3 V schrecken [ˈʃʁɛkən], schrickt/schrak/geschrocken [ʃʁɪkt/ʃʁaːk/ɡəˈʃʁɔkən], hat/ist (A) = zľaknúť sa, vyľakať
 - 2 V er|schrecken [ɛɐˈʃʁɛkən], erschrickt/erschrak/erschrocken [ɛɐˈʃʁɪkt/ɛɐˈʃʁaːk/ɛɐˈʃʁɔkən], hat/ist (vor D, über A) = zľaknúť sa, vyľakať
-- 3 V auf_schrecken [ˈaʊfʃʁɛkən], schrickt auf/schrak auf/aufgeschreckt [ʃʁɪkt aʊf/ʃʁaːk aʊf/ˈaʊfɡəʃʁɛkt], hat/ist = strhnúť sa, vyplašiť
+- 3 V auf_schrecken [ˈaʊfʃʁɛkən], schrickt auf/schrak auf/aufgeschrocken [ʃʁɪkt aʊf/ʃʁaːk aʊf/ˈaʊfɡəʃʁɔkən], hat/ist = strhnúť sa, vyplašiť
 - 3 AN ab|schreckend [ˈapʃʁɛkənt] = odstrašujúci
 - 3 V ab_schrecken [ˈapʃʁɛkən], hat (A) = odstrašiť
 2 V alarmieren [alaʁˈmiːʁən], hat = poplašiť, privolať
@@ -179,12 +178,10 @@
 2 N die Ver|zweiflung [fɛɐˈtsvaɪflʊŋ], - = zúfalstvo
 - 2 AN ver|zweifelt [fɛɐˈtsvaɪfəlt] = zúfalý
 2 N die Not [noːt], Nöte = núdza, tieseň
-- 2 PHR zur Not [tsuːɐ ˈnoːt] = v najhoršom prípade
 2 N die Qual [kvaːl], Qualen = trápenie, muka, agónia
 - 2 V quälen [ˈkvɛːlən], hat (sich A) = trápiť
 2 AN düster [ˈdyːstɐ] = pochmúrny, temný
 2 N das Leid [laɪt], - = utrpenie, žiaľ
-- 1 PHR es tut mir leid [ɛs tuːt miːɐ ˈlaɪt] = je mi ľúto
 - 2 N das Mit|leid [ˈmɪtlaɪt], - (mit D) = súcit, ľútosť
 - 3 V mit_leiden [ˈmɪtlaɪdən], leidet mit/litt mit/mitgelitten, hat = súcitiť
 - 3 V ver|leiden [fɛɐˈlaɪdən], hat (D A) = znechutiť
@@ -394,7 +391,6 @@
 3 AN spaß|haft [ˈʃpaːshaft] = žartovný
 3 AN ver|weint [fɛɐˈvaɪnt] = uplakaný
 3 V runzeln [ˈʁʊntsəln], hat (A) = zvraštiť
-- 3 PHR die Stirn runzeln [diː ˈʃtɪʁn ˈʁʊntsəln] = zamračiť sa, zvraštiť čelo
 - 3 V die Stirn runzeln [diː ʃtɪʁn ˈʁʊntsəln], hat = mračiť sa
 3 V rümpfen [ˈʁʏmpfən], hat (A) = zvraštiť
 3 V quengeln [ˈkvɛŋəln], hat = fňukať

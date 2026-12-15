@@ -338,7 +338,6 @@
 1 N 体育 [tǐyù], - = šport
 2 AN 爱运动 [ài yùndòng] = športový
 2 N 运动员 [yùndòngyuán], 名 = športovec
-2 PHR 奥运会 [àoyùnhuì] = olympijské hry
 2 N 冰球 [bīngqiú], - = ľadový hokej
 2 N 拳击 [quánjī], - = box
 2 V 打|拳击 [dǎquánjī] = boxovať
@@ -363,7 +362,6 @@
 2 V 运动 [yùndòng] = športovať
 3 AN 运动型 [yùndòngxíng] = športový
 3 AN 奥林匹克 [àolínpǐkè] = olympijský
-3 PHR 奥林匹克运动会 [àolínpǐkè yùndònghuì] = olympijské hry
 3 N 曲棍球 [qūgùnqiú], - = hokej
 3 N 滑雪者 [huáxuězhě], 位 = lyžiar
 3 N 滑雪运动员 [huáxuě yùndòngyuán], 名 = lyžiar

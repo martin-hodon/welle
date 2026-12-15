@@ -1,0 +1,35 @@
+# THE PREPOSITIONS: each takes a case (the words that take one: the Rules view's list, from the dictionary). A table a
+# group, as the Rules view shows it (js/deutsch/engine/grammarfile.js).
+
+prep.cases:
+# z here: from
+dop. = bez, dla, do, od, z, u, obok, koło, podczas, według, zamiast · do domu, od brata, u lekarza, z Polski
+cel. = dzięki, przeciw, ku · dzięki tobie
+# w, na: where to; o, za: for
+bier. = przez, na, w, o, za · przez park, na pocztę, czekam na ciebie
+# z: with; nad, pod, przed, za, między: where
+narz. = z, nad, pod, przed, za, między · z przyjacielem, pod stołem, przed domem
+# w, na: where; o: about; po: after
+miejsc. = w, na, o, przy, po · w domu, na poczcie, o książce, po obiedzie
+
+# w and na: where (miejsc.) and where to (bier.); do: where to for a town, a building, a person's (do Krakowa, do domu)
+prep.where:
+columns = gdzie? | dokąd? | skąd?
+w = w szkole | do szkoły | ze szkoły
+na = na poczcie | na pocztę | z poczty
+u, do, od = u lekarza | do lekarza | od lekarza
+
+prep.time:
+w + bier. = w poniedziałek · w sobotę
+o + miejsc. = o trzeciej
+w + miejsc. = w styczniu · w 2020 roku
+za = za godzinę
+temu = rok temu
+przez = przez dwie godziny
+przed, po = przed obiadem · po lekcji
+od ... do = od rana do wieczora
+
+# before some groups of consonants w, z get an e: we wtorek, ze mną, ze szkoły
+prep.forms:
+w > we = we wtorek · we Wrocławiu
+z > ze = ze mną · ze szkoły

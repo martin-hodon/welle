@@ -1,6 +1,5 @@
 # place-and-area
 1 N 地方 [dìfang], 个 = miesto (v priestore)
-1 PHR 能够 [nénggòu] = byť schopný
 1 N 地方 [dìfang], 个 = miesto (bod)
 1 V 放 [fàng] = postaviť
 1 V 发现 [fāxiàn] = zistiť
@@ -12,11 +11,9 @@
 1 N 基础 [jīchǔ], 个 = základňa
 1 N 房间 [fángjiān], 间 = miestnosť
 2 N 地点 [dìdiǎn], 个 = lokalita
-2 PHR 在现场 [zài xiànchǎng] = na mieste
 2 N 位置 [wèizhi], 个 = pozícia
 2 N 位置 [wèizhi], 个 = poloha
 2 V 储存 [chǔcún] = skladovať
-2 PHR 有能力 [yǒu nénglì] = byť schopný
 2 V 移动 [yídòng] = presunúť
 2 V 转移 [zhuǎnyí] = presunúť
 2 N 地点 [dìdiǎn], 个 = miesto (bod)
@@ -50,7 +47,6 @@
 2 N 焦点 [jiāodiǎn], 个 = ohnisko
 2 N 重点 [zhòngdiǎn], 个 = ohnisko
 2 N 田 [tián], 块 = pole
-2 PHR 当场 [dāngchǎng] = na mieste
 2 N 所在 [suǒzài], 个 = miesto (v priestore)
 2 N 一带 [yīdài], - = oblasť
 2 N 职位 [zhíwèi], 个 = pozícia
@@ -110,7 +106,6 @@
 1 PRE 旁边 [pángbiān] = vedľa
 1 AV 旁边 [pángbiān] = vedľa
 1 AV 同时 [tóngshí] = popri tom
-1 PHR 就在旁边 [jiù zài pángbiān] = hneď vedľa
 1 PRE 对面 [duìmiàn] = oproti
 1 N 对面 [duìmiàn], - = protistrana
 1 AV 周围 [zhōuwéi] = dokola
@@ -216,7 +211,6 @@
 1 N 方向 [fāngxiàng], 个 = smer
 1 AN 远 [yuǎn] = vzdialený
 1 AN 近 [jìn] = blízky
-1 PHR 在附近 [zài fùjìn] = v blízkosti
 1 AN 最近 [zuìjìn] = najbližší
 1 AN 下一个 [xiàyīge] = najbližší
 1 V 靠近 [kàojìn] = približovať sa
@@ -247,11 +241,9 @@
 1 AV 离开 [líkāi] = preč
 1 PRE 通过 [tōngguò] = cez
 1 AV 完全 [wánquán] = úplne
-1 PHR 经过 [jīngguò] = okolo
 1 PRE 另一边 [lìngyībiān] = na druhej strane
 1 AN 分开 [fēnkāi] = oddelený
 1 AV 别的地方 [biéde dìfang] = inde
-1 PHR 在外面 [zài wàimiàn] = vonku
 1 N 跑步 [pǎobù], - = beh
 1 N 东北 [dōngběi], - = severovýchod
 1 AN 东北 [dōngběi] = severovýchodný
@@ -265,10 +257,7 @@
 1 N 西边 [xībian], - = západ
 1 AV 上边 [shàngbian] = hore
 1 AV 下边 [xiàbian] = dole
-1 PHR 身边 [shēnbiān] = v blízkosti
 2 V 指向 [zhǐxiàng] = nasmerovať
-2 PHR 朝着 [cháozhe] = smerom k
-2 PHR 向着 [xiàngzhe] = smerom k
 2 N 远方 [yuǎnfāng], - = diaľka
 2 N 远处 [yuǎnchù], - = diaľka
 2 N 附近 [fùjìn], - = blízkosť
@@ -288,18 +277,13 @@
 2 AV 穿过 [chuān'guò] = skrz
 2 AV 透过 [tòuguò] = skrz
 2 AV 彻底 [chèdǐ] = úplne
-2 PHR 路过 [lùguò] = okolo
 2 PRE 之外 [zhīwài] = na druhej strane
-2 PHR 提前 [tíqián] = vopred
-2 PHR 事先 [shìxiān] = vopred
 2 AN 单独 [dāndú] = oddelený
-2 PHR 在户外 [zài hùwài] = vonku
 2 N 距离 [jùlí], 个 = vzdialenosť
 2 N 脚印 [jiǎoyìn], 个 = stopa
 2 N 痕迹 [hénjì], 道 = stopa
 2 AN 东北部 [dōngběibù] = severovýchodný
 2 PRE 沿 [yán] = pozdĺž
-2 PHR 朝 [cháo] = smerom k
 2 AN 紧密 [jǐnmì] = blízky
 2 AN 密切 [mìqiè] = blízky
 2 N 线索 [xiànsuǒ], 条 = stopa
@@ -322,8 +306,6 @@
 3 AN 竖直 [shùzhí] = kolmý
 3 AN 平行 [píngxíng] = rovnobežný
 3 N 平行线 [píngxíngxiàn], 条 = rovnobežka
-3 PHR 顺时针 [shùnshízhēn] = v smere hodinových ručičiek
-3 PHR 逆时针 [nìshízhēn] = proti smeru hodinových ručičiek
 3 AN 单车道 [dānchēdào] = jednopruhový
 3 AN 单线 [dānxiàn] = jednopruhový
 3 N 阳间 [yángjiān], - = tento svet
@@ -531,7 +513,6 @@
 1 V 动 [dòng] = hýbať
 1 N 运动 [yùndòng], 种 = pohyb
 1 V 掉 [diào] = padnúť
-1 PHR 放下 [fàngxià] = pustiť
 1 V 想到 [xiǎngdào] = napadnúť
 1 V 想起 [xiǎngqǐ] = napadnúť
 1 V 下来 [xiàlái] = zostúpiť
@@ -546,7 +527,6 @@
 2 AN 活动 [huódòng] = pohyblivý
 2 V 说服 [shuōfú] = prinútiť
 2 V 倒下 [dǎoxià] = padnúť
-2 PHR 松手 [sōngshǒu] = pustiť
 2 V 吸引 [xīyǐn] = upútať
 2 V 取消 [qǔxiāo] = zrušiť sa
 2 V 退出 [tuìchū] = vypadnúť
@@ -692,7 +672,3 @@
 3 V 迁居 [qiānjū] = presťahovať sa
 3 V 徘徊 [páihuái] = blúdiť
 3 V 漫游 [mànyóu] = blúdiť
-
-# more
-1 PHR 任何地方 [rènhé dìfang] = kdekoľvek
-2 PHR 无论哪里 [wúlùn nǎlǐ] = kdekoľvek

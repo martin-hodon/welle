@@ -38,6 +38,8 @@ medials as glides j w ɥ, ai ei ao ou as diphthongs aɪ eɪ aʊ oʊ). Citation t
 | `AN` | `WORD [pinyin]` | `1 AN 大 [dà] = veľký` |
 | `PRE` `AV` `P` `CON` `NUM` `PAR` `INT` `PHR` | `word [pinyin]` | `1 PRE 在 [zài] = v` · `1 PHR 对不起 [duìbuqǐ] = prepáč` |
 
+A phrase (`PHR`) does not stand among the words: it is in `data/phrases/zh.txt`, under its topic's `# folder/file` heading (as German). The chengyu, which say no concept, keep their own file `humans/chengyu.txt` (below).
+
 The trainer drills a concept in any pair of languages (Slovak included), the measure words, and the aspect particles
 (了 过 着) in sentences. The concept index and the world: `../DESIGN.md`. Checked and compiled by `python3
 tools/words.py zh [--compile]`.

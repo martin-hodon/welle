@@ -29,6 +29,11 @@ def gen_dict_dir(lang): return os.path.join(GEN, "dictionaries", lang)   # dict.
 def books_dir(lang): return os.path.join(GEN, "books", lang)
 def voice_dir(lang): return os.path.join(GEN, "voices", lang)
 def listen_dir(lang): return os.path.join(GEN, "listen", lang)
+def phrases_file(lang): return os.path.join(TOP, "data", "phrases", lang + ".txt")   # a language's phrases: one file, by topic (`# abstract/time`)
+def category(path, heading, root):
+    """the topic an entry stands in: its file's (abstract/time) -- in the phrases' file the `# folder/file` heading above it"""
+    if os.path.basename(os.path.dirname(path)) == "phrases": return heading if re.fullmatch(r"[a-z-]+/[a-z-]+", heading) else ""
+    return os.path.splitext(os.path.relpath(path, root))[0].replace(os.sep, "/")
 def made(path): os.makedirs(os.path.dirname(path), exist_ok=True); return path   # (a file to write: its folder made)
 
 POS = {"N", "V", "AN", "AV", "P", "PRE", "CON", "ART", "NUM", "PAR", "INT", "PHR"}
@@ -155,14 +160,14 @@ def parse_line(line):
                 d["formsIpa"] = fi
         elif len(items) > 2:
             raise Bad("a verb has at most FORMS and AUX")
-    elif pos == "AN":
+    elif pos in ("AN", "AV"):   # (an adverb too: gern, lieber/am liebsten)
         if len(items) == 1:
             cs = items[0].split("/")
             if len(cs) != 2 or not cs[1].startswith("am "):
                 raise Bad(f"comparison {items[0]!r}: comparative/am superlative")
             d["comparison"] = cs
         elif items:
-            raise Bad("an adjective has at most its comparison")
+            raise Bad("an adjective or adverb has at most its comparison")
     elif pos == "PRE":
         if len(items) != 1 or items[0] not in PREP_CASES:
             raise Bad("a preposition has its case (A, D, G, A/D)")
@@ -199,7 +204,88 @@ def files(args):
         if os.path.relpath(dp, ROOT).split(os.sep)[0] in ("_staging", "rules") or dp == ROOT:   # (not dictionary lines: the staging, the rules, de/ui.txt)
             continue
         out += [os.path.join(dp, f) for f in fn if f.endswith(".txt")]
-    return sorted(out)
+    return sorted(out) + [p for p in [phrases_file("de")] if os.path.exists(p)]   # (and the phrases, a file of their own)
+
+
+def check_irregular(known, name="irregular-verbs.txt", what="a verb with forms of its own"):
+    """a list of data/rules/de/ (irregular-verbs.txt, irregular-adjectives.txt) by group: `word = form / form ...`, each
+    word named once, and in the dictionary with these forms (`known`: word -> its form tuples) -> the number of faults"""
+    path, bad, named = os.path.join(rules_dir("de"), name), 0, {}
+    if not os.path.exists(path):
+        return 0
+    rel, group = os.path.relpath(path, TOP), None
+    for i, line in enumerate(open(path, encoding="utf-8"), 1):
+        t = line.split("#")[0].strip()
+        if not t:
+            group = None
+            continue
+        if t.endswith(":"):
+            group = t[:-1]
+            continue
+        v, _, f = (x.strip() for x in t.partition("="))
+        if v == "columns" and group is None:   # (what each form is: the page shows it over the list)
+            continue
+        forms = tuple(x.strip() for x in f.split("/"))
+        why = ("before any group" if group is None else f"twice: also line {named[v]}" if v in named
+               else f"not in the dictionary as {what}" if v not in known
+               else f"forms not the dictionary's: {' / '.join(sorted(known[v])[0])}" if forms not in known[v] else None)
+        named.setdefault(v, i)
+        if why:
+            bad += 1
+            print(f"{rel}:{i}: {v!r} {why}")
+    return bad
+
+
+def check_conjunctions(conj, words):
+    """data/rules/de/conjunctions.txt (`word = example` by group): each word the dictionary's (a pair's words each: um …
+    zu), every conjunction of the dictionary there -> the number of faults"""
+    path, bad, listed, group = os.path.join(rules_dir("de"), "conjunctions.txt"), 0, {}, None
+    rel = os.path.relpath(path, TOP)
+    for i, line in enumerate(open(path, encoding="utf-8"), 1):
+        t = line.split("#")[0].strip()
+        if not t:
+            group = None
+            continue
+        if t.endswith(":"):
+            group = t[:-1]
+            continue
+        w = t.split(" = ")[0].strip()
+        why = ("before any group" if group is None else f"twice: also line {listed[w]}" if w in listed
+               else "not in the dictionary" if w not in conj and not all(x in words for x in re.split(r" … | ", w)) else None)
+        listed.setdefault(w, i)
+        if why:
+            bad += 1
+            print(f"{rel}:{i}: {w!r} {why}")
+    for w in sorted(set(conj) - set(listed) - {k.split(" … ")[0] for k in listed}):
+        bad += 1
+        print(f"{rel}: the dictionary's conjunction {w!r} is not listed")
+    return bad
+
+
+def check_cases(cases):
+    """data/rules/de/prepositions.txt CASE (a case, = its prepositions |-separated): each the dictionary's preposition
+    with that case, every one of the dictionary's there (but the contractions: im, zum) -> the number of faults"""
+    path, bad, listed, group = os.path.join(rules_dir("de"), "prepositions.txt"), 0, {}, None
+    rel, folded = os.path.relpath(path, TOP), set()
+    for i, line in enumerate(open(path, encoding="utf-8"), 1):
+        t = line.split("#")[0].strip()
+        if t.startswith("contraction = "):
+            folded |= {c.split(":")[1].split("[")[0].strip() for c in t.split(" = ", 1)[1].split("|")}
+        group = None if not t else t[:-1] if re.fullmatch(r"[A-Z][A-Z.-]*:", t) else group
+        if group != "CASE" or " = " not in t:
+            continue
+        case, words = (x.strip() for x in t.split(" = ", 1))
+        for w in (x.strip() for x in words.split("|")):
+            why = (f"twice: also {listed[w]}" if w in listed else "not a preposition of the dictionary" if w not in cases
+                   else f"the dictionary's case is {cases[w]}" if cases[w] != case else None)
+            listed.setdefault(w, case)
+            if why:
+                bad += 1
+                print(f"{rel}:{i}: {w!r} {why}")
+    for w in sorted(set(cases) - set(listed) - folded):
+        bad += 1
+        print(f"{rel}: CASE: the dictionary's preposition {w!r} ({cases[w]}) is not listed")
+    return bad
 
 
 def main():
@@ -217,6 +303,7 @@ def main():
                 except Bad:
                     pass
     by_pos, by_freq, n, fam = collections.Counter(), collections.Counter(), 0, 0
+    irregular, compared, cases, conj, words = {}, {}, {}, set(), set()   # (the verbs with forms of their own, the irregular comparisons, the prepositions' cases: data/rules/de/'s lists)
     for path in files(sys.argv[1:]):
         rel = os.path.relpath(path, ROOT)
         root = None
@@ -236,6 +323,8 @@ def main():
                     raise Bad("a derived line with no root word before it")
                 if not d["derived"]:
                     root = d; fam += 1
+                if (path == phrases_file("de")) != (d["pos"] == "PHR") and not rel.startswith("_staging"):
+                    raise Bad("only phrases here" if d["pos"] != "PHR" else "a phrase belongs in data/phrases/de.txt")
                 # (one place a word: a word ../lang/ has belongs to the file of the same name it is in there)
                 o = owners.get(d["word"])
                 if o and o != rel and rel.split(os.sep)[0] in TOPICS and (d["word"], d["pos"]) in owned_pos.get(o, set()):
@@ -245,9 +334,23 @@ def main():
                     raise Bad(f"twice: also {seen[key]}")
                 seen[key] = f"{rel}:{i}"
                 n += 1; by_pos[d["pos"]] += 1; by_freq[d["freq"]] += 1
+                if d["pos"] == "V" and "forms" in d:
+                    irregular.setdefault(re.sub(r"^sich ", "", d["word"]), set()).add(tuple(d["forms"]))
+                if d["pos"] in ("AN", "AV") and d.get("comparison"):
+                    compared.setdefault(d["word"], set()).add(tuple(d["comparison"]))
+                words.add(d["word"])
+                if d["pos"] == "CON":
+                    conj.add(d["word"])
+                if d["pos"] == "PRE" and d.get("case"):
+                    cases.setdefault(d["word"], d["case"])
             except Bad as e:
                 bad += 1
                 print(f"{rel}:{i}: {e}\n    {s}")
+    if not sys.argv[1:]:
+        bad += check_irregular(irregular)
+        bad += check_irregular(compared, "irregular-adjectives.txt", "an adjective or adverb with a comparison of its own")
+        bad += check_cases(cases)
+        bad += check_conjunctions(conj, words)
     print(f"\n{n} entries in {fam} families; " + " ".join(f"{k} {v}" for k, v in sorted(by_pos.items(), key=lambda x: -x[1])))
     print("FREQ " + " ".join(f"{k}: {by_freq[k]}" for k in (1, 2, 3)) + (f"; {bad} lines FAILED" if bad else "; all lines read"))
     sys.exit(1 if bad else 0)

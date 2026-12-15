@@ -19,11 +19,8 @@
 - 2 P irgend|etwas [ˈɪʁɡəntɛtvas] = čokoľvek, niečo
 - 2 P irgend|was [ˈɪʁɡəntvas] = čosi, čokoľvek, niečo
 1 P alles [ˈaləs] = všetko
-- 1 PHR vor allem [foːɐ ˈaləm] = predovšetkým
 1 N die Situation [zituaˈtsjoːn], Situationen = situácia
 1 N der Fall [fal], Fälle = prípad, pád
-- 1 PHR auf jeden Fall [aʊf ˈjeːdən ˈfal] = v každom prípade, určite
-- 2 PHR auf keinen Fall [aʊf ˈkaɪnən ˈfal] = v žiadnom prípade
 - 2 N der Zu|fall [ˈtsuːfal], Zufälle = náhoda
 - 2 AN zu|fällig [ˈtsuːfɛlɪç] = náhodný
 - 2 N der Vor|fall [ˈfoːɐfal], Vorfälle = incident, udalosť
@@ -47,13 +44,11 @@
 2 N der Gegen|stand [ˈɡeːɡənʃtant], Gegenstände = predmet
 2 N das Zeug [tsɔʏk], - = veci, haraburdie
 2 N der Zu|stand [ˈtsuːʃtant], Zustände = stav
-- 2 PHR zustande kommen [tsuˈʃtandə ˈkɔmən] = uskutočniť sa, vzniknúť
 2 N die Be|dingung [bəˈdɪŋʊŋ], Bedingungen = podmienka
 - 2 V be|dingen [bəˈdɪŋən], hat = podmieňovať, zapríčiniť
 - 2 AN be|dingt [bəˈdɪŋt] = podmienený, obmedzený
 - 2 AN bedingungs|los [bəˈdɪŋʊŋsloːs] = bezpodmienečný
 2 N der Um|stand [ˈʊmʃtant], Umstände = okolnosť
-- 2 PHR unter Umständen [ˈʊntɐ ˈʊmʃtɛndən] = za určitých okolností, prípadne
 - 3 AN umständ|lich [ˈʊmʃtɛntlɪç] = komplikovaný, zdĺhavý
 2 V gelten [ˈɡɛltən], gilt/galt/gegolten [ɡɪlt/ɡalt/ɡəˈɡɔltən], hat (als A, für A) = platiť, považovať sa
 - 2 AN gültig [ˈɡʏltɪç] = platný
@@ -70,7 +65,6 @@
 2 N die Präsenz [pʁɛˈzɛnts], - = prítomnosť
 3 V funktionieren [fʊŋktsjoˈniːʁən], hat = fungovať
 3 N die Zu|fällig|keit [ˈtsuːfɛlɪçkaɪt], Zufälligkeiten = náhoda
-3 PHR vorzugs|weise [ˈfoːɐtsuːksvaɪzə] = predovšetkým
 
 # starting-ending
 1 N das Ende [ˈɛndə], Enden = koniec
@@ -115,7 +109,7 @@
 3 V kappen [ˈkapən], hat (A) = odseknúť, skrátiť, prerušiť
 3 N der Über|gang [ˈyːbɐɡaŋ], Übergänge = prechod
 3 N der Erwerb [ɛɐˈvɛʁp], - = nadobudnutie, získanie
-- 2 V erwerben [ɛɐˈvɛʁbən], erwirbt/erwarb/erworben [ɛɐˈvɪʁpt/ɛɐˈvaʁp/ɛɐˈvɔʁbən], hat (A) = nadobudnúť, získať
+- 2 V er|werben [ɛɐˈvɛʁbən], erwirbt/erwarb/erworben [ɛɐˈvɪʁpt/ɛɐˈvaʁp/ɛɐˈvɔʁbən], hat (A) = nadobudnúť, získať
 3 V er|zielen [ɛɐˈtsiːlən], hat = dosiahnuť
 3 V er|kämpfen [ɛɐˈkɛmpfən], hat (A) = vybojovať, získať bojom
 
@@ -198,7 +192,6 @@
 2 V er|neuern [ɛɐˈnɔʏɐn], hat = obnoviť (nahradiť novým), vymeniť
 - 2 N die Er|neuerung [ɛɐˈnɔʏəʁʊŋ], Erneuerungen = obnova, výmena
 - 2 AN er|neuer|bar [ɛɐˈnɔʏɐbaːɐ] = obnoviteľný
-2 PHR rück|gängig machen [ˈʁʏkɡɛŋɪç ˈmaxən] = zrušiť, vrátiť späť
 2 N der Wechsel [ˈvɛksəl], - = zmena, striedanie
 - 3 AN wechsel|haft [ˈvɛksəlhaft] = premenlivý, nestály
 - 3 AN wechsel|seitig [ˈvɛkslzaɪtɪç] = vzájomný, obojstranný
@@ -338,7 +331,7 @@
 3 V sich aus_kennen [zɪç ˈaʊskɛnən], kennt aus/kannte aus/ausgekannt [kɛnt aʊs/ˈkantə aʊs/ˈaʊsɡəkant], hat (mit D, in D) = vyznať sa
 3 V sich tummeln [zɪç ˈtʊməln], hat = hemžiť sa, pobehovať
 3 V hauen [ˈhaʊən], haut/haute/gehauen [haʊt/ˈhaʊtə/ɡəˈhaʊən], hat (A) = biť, tĺcť, sekať
-- 3 V ab_hauen [ˈaphaʊən], haut ab/hieb ab/abgehauen, hat (A) = odseknúť
+- 3 V ab_hauen [ˈaphaʊən], haut ab/haute ab/abgehauen, hat (A) = odseknúť
 3 V lauern [ˈlaʊɐn], hat (auf A) = striehnuť
 - 3 V auf_lauern [ˈaʊflaʊɐn], hat (D) = striehnuť
 3 N die Er|hebung [ɛɐˈheːbʊŋ], Erhebungen = zisťovanie, prieskum, vyvýšenina
@@ -360,7 +353,6 @@
 - 2 AN unterschied|lich [ˈʊntɐʃiːtlɪç] = rôzny, odlišný
 1 AN andere [ˈandəʁə] = iný, ďalší, druhý
 - 1 AV anders [ˈandɐs] = inak (iným spôsobom)
-- 2 PHR unter anderem [ˈʊntɐ ˈandəʁəm] = okrem iného
 - 2 AV anderer|seits [ˈandəʁɐzaɪts] = na druhej strane
 2 AN ähnlich [ˈɛːnlɪç] (D) = podobný
 - 2 N die Ähnlich|keit [ˈɛːnlɪçkaɪt], Ähnlichkeiten (mit D) = podobnosť
@@ -370,12 +362,10 @@
 2 N das Gegen|teil [ˈɡeːɡəntaɪl], Gegenteile = opak
 - 3 AN gegen|teil|ig [ˈɡeːɡənˌtaɪlɪç] = opačný
 2 N der Ver|gleich [fɛɐˈɡlaɪç], Vergleiche (mit D) = porovnanie
-- 2 PHR im Vergleich zu [ɪm fɛɐˈɡlaɪç tsuː] = v porovnaní s
 - 3 AN un|vergleich|lich [ʊnfɛɐˈɡlaɪçlɪç] = neporovnateľný, jedinečný
 2 V ent|sprechen [ɛntˈʃpʁɛçən], entspricht/entsprach/entsprochen [ɛntˈʃpʁɪçt/ɛntˈʃpʁaːx/ɛntˈʃpʁɔxən], hat (D) = zodpovedať
 - 2 AN ent|sprechend [ɛntˈʃpʁɛçənt] = zodpovedajúci, primeraný
 2 N der Gegen|satz [ˈɡeːɡənzats], Gegensätze (zu D) = protiklad, rozpor
-- 2 PHR im Gegensatz zu [ɪm ˈɡeːɡənzats tsuː] = na rozdiel od
 - 3 AN gegen|sätz|lich [ˈɡeːɡənzɛtslɪç] = protichodný, opačný
 2 AV gleich|falls [ˈɡlaɪçfals] = podobne
 3 N die Über|ein|stimmung [ˈyːbɐaɪnʃtɪmʊŋ], Übereinstimmungen = zhoda
@@ -401,7 +391,6 @@
 - 3 V unter|teilen [ʊntɐˈtaɪlən], hat (A, in A) = rozdeliť, členiť
 - 3 V zwei|teilen [ˈtsvaɪtaɪlən], hat (A) = rozdeliť na dve časti
 1 N das Bei|spiel [ˈbaɪʃpiːl], Beispiele = príklad
-- 1 PHR zum Beispiel [tsʊm ˈbaɪʃpiːl] = napríklad
 - 2 AV beispiels|weise [ˈbaɪʃpiːlsvaɪzə] = napríklad
 - 3 AN beispiel|haft [ˈbaɪʃpiːlhaft] = vzorový
 - 3 AN beispiel|los [ˈbaɪʃpiːlloːs] = bezprecedentný, nevídaný
@@ -413,8 +402,6 @@
 2 N der Typ [tyːp], Typen = typ
 2 N die Kategorie [kateɡoˈʁiː], Kategorien = kategória
 2 N die Weise [ˈvaɪzə], Weisen = spôsob, melódia
-- 2 PHR Art und Weise [aːɐt ʊnt ˈvaɪzə] = spôsob, prístup
-- 2 PHR auf diese Weise [aʊf ˈdiːzə ˈvaɪzə] = takto, týmto spôsobom
 2 N das Mittel [ˈmɪtəl], Mittel = prostriedok, liek
 - 3 V ver|mitteln [fɛɐˈmɪtəln], hat = sprostredkovať
 - 3 N die Zahlungs|mittel [ˈtsaːlʊŋsmɪtəl], Zahlungsmittel = platidlo
@@ -466,7 +453,6 @@
 2 N die Be|ziehung [bəˈtsiːʊŋ], Beziehungen (zu D) = vzťah, súvislosť
 - 2 V be|ziehen [bəˈtsiːən], bezieht/bezog/bezogen [bəˈtsiːt/bəˈtsoːk/bəˈtsoːɡən], hat (sich A, auf A) = odoberať, vzťahovať sa
 - 2 N der Bezug [bəˈtsuːk], Bezüge (auf A) = súvislosť, vzťah, odkaz, poťah
-- 3 PHR in Bezug auf [ɪn bəˈtsuːk aʊf] = vzhľadom na
 2 N der Zusammen|hang [tsuˈzamənhaŋ], Zusammenhänge (mit D) = súvislosť
 2 N der An|schluss [ˈanʃlʊs], Anschlüsse (an A) = pripojenie, nadväznosť
 2 V multiplizieren [mʊltipliˈtsiːʁən], hat (A mit D) = násobiť
@@ -607,7 +593,6 @@
 2 N die Krise [ˈkʁiːzə], Krisen = kríza
 2 N die Ver|fügung [fɛɐˈfyːɡʊŋ], Verfügungen = dispozícia, nariadenie, k dispozícii
 - 2 V ver|fügen [fɛɐˈfyːɡən], hat (über A) = disponovať, nariadiť
-- 2 PHR zur Verfügung [tsuːɐ fɛɐˈfyːɡʊŋ] = k dispozícii
 2 N der Zu|gang [ˈtsuːɡaŋ], Zugänge (zu D) = prístup
 2 N der Ab|stand [ˈapʃtant], Abstände = odstup, vzdialenosť
 2 N das Um|feld [ˈʊmfɛlt], Umfelder = okolie, prostredie
@@ -634,7 +619,6 @@
 
 # transfer-basic-verbs
 1 V geben [ˈɡeːbən], gibt/gab/gegeben [ɡɪpt/ɡaːp/ɡəˈɡeːbən], hat (D A) = dať, dávať
-- 1 PHR es gibt [ɛs ˈɡɪpt] = je, sú, existuje
 - 2 N das Er|geb|nis [ɛɐˈɡeːpnɪs], Ergebnisse = výsledok
 - 2 V sich er|geben [zɪç ɛɐˈɡeːbən], ergibt/ergab/ergeben [ɛɐˈɡɪpt/ɛɐˈɡaːp/ɛɐˈɡeːbən], hat (aus D) = vyplynúť, vzdať sa
 - 2 V ab_geben [ˈapɡeːbən], gibt ab/gab ab/abgegeben [ɡɪpt ap/ɡaːp ap/ˈapɡəɡeːbən], hat = odovzdať, vydať
@@ -659,9 +643,9 @@
 - 3 AN hin|nehm|bar [ˈhɪnneːmbaːɐ] = prijateľný, zniesiteľný
 - 3 V zurück_nehmen [tsuˈʁʏkneːmən], nimmt zurück/nahm zurück/zurückgenommen [nɪmt tsuˈʁʏk/naːm tsuˈʁʏk/tsuˈʁʏkɡənɔmən], hat (A) = vziať späť, odvolať
 1 V be|kommen [bəˈkɔmən], bekommt/bekam/bekommen [bəˈkɔmt/bəˈkaːm/bəˈkɔmən], hat = dostať, získať
-- 2 V mit_bekommen [ˈmɪtbəkɔmən], bekommt mit/bekam mit/mitbekommen [bəˈkɔmt mɪt/bəˈkaːm mɪt/ˈmɪtbəkɔmən], hat (A) = zaregistrovať, dostať na cestu
+- 2 V mit_be|kommen [ˈmɪtbəkɔmən], bekommt mit/bekam mit/mitbekommen [bəˈkɔmt mɪt/bəˈkaːm mɪt/ˈmɪtbəkɔmən], hat (A) = zaregistrovať, dostať na cestu
 - 2 V zurück|bekommen [tsuˈʁʏkbəkɔmən], bekommt zurück/bekam zurück/zurückbekommen [bəˈkɔmt tsuˈʁʏk/bəˈkaːm tsuˈʁʏk/tsuˈʁʏkbəkɔmən], hat (A) = dostať späť
-- 3 V hin_bekommen [ˈhɪnbəkɔmən], bekommt hin/bekam hin/hinbekommen [bəˈkɔmt hɪn/bəˈkaːm hɪn/ˈhɪnbəkɔmən], hat (A) = zvládnuť, dokázať
+- 3 V hin_be|kommen [ˈhɪnbəkɔmən], bekommt hin/bekam hin/hinbekommen [bəˈkɔmt hɪn/bəˈkaːm hɪn/ˈhɪnbəkɔmən], hat (A) = zvládnuť, dokázať
 1 V bringen [ˈbʁɪŋən], bringt/brachte/gebracht [bʁɪŋt/ˈbʁaxtə/ɡəˈbʁaxt], hat (D A) = priniesť, doniesť
 - 2 V mit_bringen [ˈmɪtbʁɪŋən], bringt mit/brachte mit/mitgebracht [bʁɪŋt mɪt/ˈbʁaxtə mɪt/ˈmɪtɡəbʁaxt], hat = priniesť so sebou
 - 2 V ver|bringen [fɛɐˈbʁɪŋən], verbringt/verbrachte/verbracht [fɛɐˈbʁɪŋt/fɛɐˈbʁaxtə/fɛɐˈbʁaxt], hat = stráviť, tráviť
@@ -732,12 +716,12 @@
 - 3 V raus_holen [ˈʁaʊshoːlən], hat (A) = vytiahnuť, dostať von
 2 V er|halten [ɛɐˈhaltən], erhält/erhielt/erhalten [ɛɐˈhɛlt/ɛɐˈhiːlt/ɛɐˈhaltən], hat = dostať, zachovať
 - 2 AN erhält|lich [ɛɐˈhɛltlɪç] = dostupný, k dostaniu
-- 3 V aufrecht_erhalten [ˈaʊfʁɛçtɛɐhaltən], erhält aufrecht/erhielt aufrecht/aufrechterhalten [ɛɐˈhɛlt ˈaʊfʁɛçt/ɛɐˈhiːlt ˈaʊfʁɛçt/ˈaʊfʁɛçtɛɐhaltən], hat = udržať, zachovať
+- 3 V aufrecht_er|halten [ˈaʊfʁɛçtɛɐhaltən], erhält aufrecht/erhielt aufrecht/aufrechterhalten [ɛɐˈhɛlt ˈaʊfʁɛçt/ɛɐˈhiːlt ˈaʊfʁɛçt/ˈaʊfʁɛçtɛɐhaltən], hat = udržať, zachovať
 - 3 N der Erhalt [ɛɐˈhalt], - = obdržanie, prijatie, zachovanie
 - 3 N die Erhaltung [ɛɐˈhaltʊŋ], - = zachovanie
 2 V be|halten [bəˈhaltən], behält/behielt/behalten [bəˈhɛlt/bəˈhiːlt/bəˈhaltən], hat = ponechať si, zapamätať si
-- 2 V bei_behalten [ˈbaɪbəhaltən], behält bei/behielt bei/beibehalten [bəˈhɛlt baɪ/bəˈhiːlt baɪ/ˈbaɪbəhaltən], hat = ponechať, zachovať
-- 3 V zurück_behalten [tsuˈʁʏkbəhaltən], behält zurück/behielt zurück/zurückbehalten [bəˈhɛlt tsuˈʁʏk/bəˈhiːlt tsuˈʁʏk/tsuˈʁʏkbəhaltən], hat = zadržať
+- 2 V bei_be|halten [ˈbaɪbəhaltən], behält bei/behielt bei/beibehalten [bəˈhɛlt baɪ/bəˈhiːlt baɪ/ˈbaɪbəhaltən], hat = ponechať, zachovať
+- 3 V zurück_be|halten [tsuˈʁʏkbəhaltən], behält zurück/behielt zurück/zurückbehalten [bəˈhɛlt tsuˈʁʏk/bəˈhiːlt tsuˈʁʏk/tsuˈʁʏkbəhaltən], hat = zadržať
 2 V sammeln [ˈzaməln], hat (sich A) = zbierať, zhromažďovať
 - 2 N die Sammlung [ˈzamlʊŋ], Sammlungen = zbierka
 - 2 V ver|sammeln [fɛɐˈzaməln], hat (sich A) = zhromaždiť
@@ -824,7 +808,7 @@
 # control-and-rules
 2 N die Kontrolle [kɔnˈtʁɔlə], Kontrollen (über A) = kontrola
 - 2 V kontrollieren [kɔntʁɔˈliːʁən], hat = kontrolovať
-2 V senden [ˈzɛndən], sendet/sandte/gesandt [ˈzɛndət/ˈzantə/ɡəˈzant], hat = poslať, vysielať
+2 V senden [ˈzɛndən], hat = poslať, vysielať
 - 2 N die Sendung [ˈzɛndʊŋ], Sendungen = zásielka, vysielanie, relácia
 - 2 N die Sendung [ˈzɛndʊŋ], Sendungen = vysielanie
 - 2 N der Sender [ˈzɛndɐ], Sender = vysielač, stanica
@@ -839,7 +823,6 @@
 2 V regeln [ˈʁeːɡəln], hat (A) = regulovať, upraviť
 - 1 N die Regel [ˈʁeːɡəl], Regeln = pravidlo
 - 2 N die Regelung [ˈʁeːɡəlʊŋ], Regelungen = úprava, pravidlá
-- 2 PHR in der Regel [ɪn deːɐ ˈʁeːɡəl] = spravidla, zvyčajne
 - 3 V regulieren [ʁeɡuˈliːʁən], hat (A) = regulovať, upraviť
 2 V vor_legen [ˈfoːɐleːɡən], hat (D A) = predložiť
 - 2 N die Vor|lage [ˈfoːɐlaːɡə], Vorlagen = predloha, návrh
@@ -1102,7 +1085,7 @@
 2 V fungieren [fʊŋˈɡiːʁən], hat (als N) = pôsobiť ako, fungovať
 2 V knüpfen [ˈknʏpfən], hat (A, an A) = viazať, nadviazať
 - 2 V ver|knüpfen [fɛɐˈknʏpfən], hat (A mit D) = prepojiť, spojiť
-2 V wenden [ˈvɛndən], wendet/wandte/gewandt [ˈvɛndət/ˈvantə/ɡəˈvant], hat (sich A, an A) = obrátiť, obrátiť sa
+2 V wenden [ˈvɛndən], hat (sich A, an A) = obrátiť, obrátiť sa
 - 2 V an_wenden [ˈanvɛndən], hat (A) = uplatniť, použiť
 - 3 AN wend|ig [ˈvɛndɪç] = obratný, pohyblivý
 2 V weisen [ˈvaɪzən], weist/wies/gewiesen [vaɪst/viːs/ɡəˈviːzən], hat (auf A) = ukazovať, poukazovať

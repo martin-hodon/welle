@@ -77,8 +77,5 @@
 1 PRE en [ɑ̃] = v
 1 PRE à [a] = v
 
-# more
-3 PHR indépendamment de [ɛ̃depɑ̃damɑ̃ ˈdə] = bez ohľadu na
-
 # language-specific closed words (no Slovak word: a description)
 1 PRE plus de [ply də] = viac ako

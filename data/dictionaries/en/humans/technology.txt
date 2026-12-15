@@ -217,7 +217,6 @@
 1 N e|mail [ˈiːmeɪl], emails = e-mail
 1 AV on|line [ˌɒnˈlaɪn] = online
 1 AN digit|al [ˈdɪdʒɪtl] = digitálny
-1 PHR artificial intelligence [ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns] = umelá inteligencia
 1 N AI [ˌeɪ ˈaɪ], - = umelá inteligencia
 1 N us|er [ˈjuːzə], users = používateľ
 1 N female user [ˈfiːmeɪl ˈjuːzə], female users = používateľka

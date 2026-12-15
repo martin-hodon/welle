@@ -1,0 +1,49 @@
+# THE NOUNS: seven cases (the vocative aside: six here) in two numbers, by the noun's gender and its ending
+# (js/deutsch/pl/morph.js noun; every `@` row is what it makes: tools/deutsch/grammarcheck.mjs; a noun's own forms:
+# irregular.txt). A masculine noun for a person or an animal: its accusative is its genitive; men in the plural
+# (virile): their own nominative (studenci) and the genitive as accusative.
+
+noun.cases:
+# the subject
+mian. = kto? co? · Książka leży na stole.
+# of; none (nie ma); after numbers 5-; after do, z (from), bez, dla, od, u
+dop. = kogo? czego? · nie ma książki · pięć książek · do domu
+# to whom
+cel. = komu? czemu? · Daję książkę bratu.
+# the object
+bier. = kogo? co? · Czytam książkę.
+# with what, as what; after z (with), pod, nad, przed, za
+narz. = kim? czym? · piszę długopisem · z przyjacielem · jestem lekarzem
+# where, after w, na, przy, po; about, after o
+miejsc. = o kim? o czym? · w domu · o książce
+
+noun.masculine:
+columns = mian. | dop. | cel. | bier. | narz. | miejsc.
+dom @noun:dom.sg = dom | domu | domowi | dom | domem | domu
+domy @noun:dom.pl = domy | domów | domom | domy | domami | domach
+# an animal: the accusative is the genitive
+kot @noun:kot.sg.animate = kot | kota | kotu | kota | kotem | kocie
+# a man: the virile plural
+student @noun:student.sg.person = student | studenta | studentowi | studenta | studentem | studencie
+studenci @noun:student.pl.person = studenci | studentów | studentom | studentów | studentami | studentach
+
+noun.feminine:
+columns = mian. | dop. | cel. | bier. | narz. | miejsc.
+kobieta @noun:kobieta.sg = kobieta | kobiety | kobiecie | kobietę | kobietą | kobiecie
+kobiety @noun:kobieta.pl = kobiety | kobiet | kobietom | kobiety | kobietami | kobietach
+ulica @noun:ulica.sg = ulica | ulicy | ulicy | ulicę | ulicą | ulicy
+noc @noun:noc.sg = noc | nocy | nocy | noc | nocą | nocy
+miłość @noun:miłość.sg = miłość | miłości | miłości | miłość | miłością | miłości
+
+noun.neuter:
+columns = mian. | dop. | cel. | bier. | narz. | miejsc.
+okno @noun:okno.sg = okno | okna | oknu | okno | oknem | oknie
+okna @noun:okno.pl = okna | okien | oknom | okna | oknami | oknach
+
+# before -e of the dative and locative a hard consonant softens: t > ci, d > dzi, r > rz, ł > l, k > c, g > dz
+noun.softening:
+t > ci = kot > kocie · student > studencie · kobieta > kobiecie
+d > dzi = obiad > obiedzie
+r > rz = teatr > teatrze
+ł > l = stół > stole
+k > c, g > dz = ręka > ręce · noga > nodze

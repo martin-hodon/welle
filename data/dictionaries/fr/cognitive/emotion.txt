@@ -4,7 +4,6 @@
 1 AN heureux [øˈʁø], heureuse, heureux/heureuses = šťastný
 1 AN malheureux [maløˈʁø], malheureuse, malheureux/malheureuses = nešťastný
 1 AV heureusement [øʁøzˈmɑ̃] = našťastie
-1 PHR bonne chance [bɔn ʃɑ̃s] = veľa šťastia
 1 N la joie [ʒwa], joies = radosť
 1 V avoir hâte [avwaʁ ɑt], irr, eu (de + inf) = tešiť sa
 1 AN content [kɔ̃ˈtɑ̃], contente = potešený
@@ -57,8 +56,6 @@
 2 AV joyeuse|ment [ʒwajøzˈmɑ̃] = radostne
 2 AV gaie|ment [ɡɛˈmɑ̃] = veselo
 2 N le dés|espoir [dezɛsˈpwaʁ], désespoirs = beznádej
-2 PHR au mieux [o mjø] = v najlepšom prípade
-2 PHR dans le meilleur des cas [dɑ̃ lə mɛjœʁ de ka] = v najlepšom prípade
 2 AN enchanté [ɑ̃ʃɑ̃ˈte], enchantée = potešený
 3 N la béatitude [beatiˈtyd], béatitudes = blaženosť
 3 N la félicité [felisiˈte], félicités = blaženosť
@@ -221,12 +218,10 @@
 1 N le chagrin [ʃaˈɡʁɛ̃], chagrins = žiaľ
 1 N la peine [pɛn], peines = žiaľ
 1 N le besoin [bəˈzwɛ̃], besoins = núdza
-1 PHR au pire [o piʁ] = v najhoršom prípade
 1 AN pauvre [povʁ] = biedny
 1 AN sombre [sɔ̃bʁ] = pochmúrny
 1 N la souffrance [sufˈʁɑ̃s], souffrances = utrpenie
 1 N le malheur [maˈlœʁ], malheurs = utrpenie
-1 PHR je suis désolé [ʒə sɥi dezɔˈle] = je mi ľúto
 2 N le deuil [dœj], deuils = smútok
 2 V pleurer [pløˈʁe] (qn) = smútiť
 2 N le désespoir [dezɛsˈpwaʁ], - = zúfalstvo
@@ -239,12 +234,10 @@
 2 N la mélancolie [melɑ̃kɔˈli], mélancolies = melanchólia
 2 AN mélancolique [melɑ̃kɔˈlik] = melancholický
 2 AN sentimental [sɑ̃timɑ̃ˈtal], sentimentale, sentimentaux/sentimentales = sentimentálny
-2 PHR je regrette [ʒə ʁəˈɡʁɛt] = je mi ľúto
 2 AV triste|ment [tʁistəˈmɑ̃] = smutno
 2 AV désespér|ément [dezɛspeʁeˈmɑ̃] = zúfalo
 3 V porter le deuil [pɔʁte lə dœj] = smútiť
 3 N la détresse [deˈtʁɛs], détresses = núdza
-3 PHR à la rigueur [a la ʁiˈɡœʁ] = v najhoršom prípade
 3 N le tourment [tuʁˈmɑ̃], tourments = trápenie
 3 N l'apathie (f) [apaˈti], - = apatia
 3 AN apathique [apaˈtik] = apatický
@@ -474,7 +467,6 @@
 2 AN ridicule [ʁidiˈkyl] = smiešny
 2 V soupirer [supiˈʁe] = vzdychať
 2 N le soupir [suˈpiʁ], soupirs = vzdych
-2 PHR froncer les sourcils [fʁɔ̃se le suʁˈsi] = zamračiť sa
 2 N la moquerie [mɔkˈʁi], moqueries = výsmech
 2 N la plaisanterie [plɛzɑ̃tˈʁi], plaisanteries = žart
 2 N la frustration [fʁystʁaˈsjɔ̃], frustrations = frustrácia

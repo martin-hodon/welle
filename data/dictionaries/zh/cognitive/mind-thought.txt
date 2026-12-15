@@ -72,7 +72,6 @@
 1 N 道理 [dàoli], - = rozumnosť
 2 N 概念 [gàiniàn], 个 = pojem
 2 V 理解 [lǐjiě] = pochopiť
-2 PHR 正要 [zhèngyào] = byť na pochode
 2 N 逻辑 [luóji], - = logika
 2 AN 合乎逻辑 [héhū luóji] = logický
 2 V 推断 [tuīduàn] = usudzovať
@@ -83,7 +82,6 @@
 2 N 前提 [qiántí], 个 = premisa
 2 N 角度 [jiǎodù], 个 = perspektíva
 2 N 前景 [qiánjǐng], - = perspektíva
-2 PHR 可以考虑 [kěyǐ kǎolǜ] = prichádzať do úvahy
 2 N 反对意见 [fǎnduì yìjiàn], 条 = námietka
 2 V 提示 [tíshì] = naznačovať
 2 AN 不合逻辑 [bù hé luóji] = nelogický
@@ -92,7 +90,6 @@
 2 N 思想 [sīxiǎng], - = zmýšľanie
 3 N 视角 [shìjiǎo], 个 = perspektíva
 3 N 有意者 [yǒuyìzhě], 位 = záujemca
-3 PHR 提出质疑 [tíchū zhìyí] = spochybniť
 3 N 论点 [lùndiǎn], 个 = argument
 3 N 论题 [lùntí], 个 = téza
 3 N 命题 [mìngtí], 个 = téza
@@ -173,7 +170,6 @@
 1 N 意见 [yìjiàn], 个 = názor
 1 V 觉得 [juéde] = myslieť si
 1 V 认为 [rènwéi] = myslieť si
-1 PHR 我认为 [wǒ rènwéi] = podľa môjho názoru
 1 N 注意 [zhùyì], - = pozornosť
 1 N 观念 [guānniàn], 个 = predstava
 1 N 梦 [mèng], 场 = sen
@@ -194,7 +190,6 @@
 2 AN 完美 [wánměi] = ideálny
 2 N 看法 [kànfǎ], 个 = názor
 2 N 观点 [guāndiǎn], 个 = názor
-2 PHR 在我看来 [zài wǒ kànlái] = podľa môjho názoru
 2 V 考虑 [kǎolǜ] = zvažovať
 2 N 考虑 [kǎolǜ], - = zváženie
 2 N 注意力 [zhùyìlì], - = pozornosť
@@ -433,8 +428,6 @@
 3 N 判断力 [pànduànlì], - = úsudok
 3 V 验证 [yànzhèng] = validovať
 3 V 反驳 [fǎnbó] = vyvrátiť
-3 PHR 痴迷于 [chīmíyú] = byť posadnutý
-3 PHR 着迷 [zháomí] = byť posadnutý
 3 AN 痴迷 [chīmí] = posadnutý
 3 AN 着魔 [zháomó] = posadnutý
 3 N 执念 [zhí'niàn], 种 = posadnutosť
@@ -448,8 +441,6 @@
 1 AN 最后 [zuìhòu] = záverečný
 1 V 建议 [jiànyì] = poradiť
 1 V 猜到 [cāidào] = uhádnuť
-1 PHR 我不知道 [wǒ bù zhīdào] = neviem
-1 PHR 不知道 [bù zhīdào] = neviem
 2 V 猜想 [cāixiǎng] = domnievať sa
 2 V 估计 [gūjì] = domnievať sa
 2 N 结论 [jiélùn], 个 = záver

@@ -29,7 +29,6 @@
 2 N die Galaxie [ɡalaˈksiː], Galaxien = galaxia
 2 N das Universum [univɛʁˈzʊm], Universen = vesmír
 2 N die Milch|straße [ˈmɪlçʃtʁaːsə], - = Mliečna cesta
-2 PHR schwarzes Loch [ˈʃvaʁtsəs lɔx] = čierna diera
 2 N das All [al], - = vesmír
 - 2 N das Welt|all [ˈvɛltal], - = vesmír, kozmos
 3 N der Mars [maʁs], - = Mars
@@ -44,7 +43,6 @@
 - 3 N der Meteorit [meteoˈʁiːt], Meteorite = meteorit
 3 N der Asteroid [asteʁoˈiːt], Asteroiden = asteroid
 3 N die Um|lauf|bahn [ˈʊmlaʊfbaːn], Umlaufbahnen = obežná dráha
-3 PHR kosmischer Nebel [ˈkɔsmɪʃɐ ˈneːbəl] = hmlovina
 3 N die Ver|finsterung [fɛɐˈfɪnstəʁʊŋ], Verfinsterungen = zatmenie
 
 # sky-phenomena

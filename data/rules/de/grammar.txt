@@ -53,6 +53,8 @@ FILLED: FRONT
 # against any (Er arbeitet, obwohl er müde ist)
 # ... the past only (als), and nachdem: its clause earlier than the main one (pluperfect in the past: Nachdem er
 # gegessen hatte, ging er; perfect now: Nachdem er gegessen hat, geht er)
+# ---- PREPOSITIONS: their cases, how the case is chosen, the words they make -- rules/de/prepositions.txt
+
 # PREPOSITIONS that take a name, not a noun with an article, for a place (nach Berlin, nach Polen -- "in die Stadt",
 # not "nach der Stadt")
 WORDS prep.names: nach

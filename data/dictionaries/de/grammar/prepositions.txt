@@ -69,9 +69,5 @@
 1 PRE auf [aʊf], A/D = na (navrchu), po
 1 PRE in [ɪn], A/D = v, do
 
-# more
-2 PHR unabhängig von [ˈʊnaphɛŋɪç fɔn] = bez ohľadu na
-3 PHR un|geachtet [ˈʊnɡəaxtət] = bez ohľadu na
-
 # language-specific closed words (no Slovak word: a description)
 2 PRE über [ˈyːbɐ], A = viac ako

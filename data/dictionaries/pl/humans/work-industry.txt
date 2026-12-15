@@ -76,7 +76,6 @@
 1 N CV [tsɛˈfaw], n, -, ndm = životopis
 2 V zatrudniać [zaˈtrudɲatɕ], zatrudnić = zamestnať
 2 N zwolnienie [zvɔlˈɲɛɲɛ], n, zwolnienia = prepustenie
-2 PHR przejść na emeryturę [pʂɛjɕtɕ na ɛmɛrɨˈturɛ] = odísť do dôchodku
 2 N emeryt [ɛˈmɛrɨt], m, emeryci = dôchodca
 2 N emerytura [ɛmɛrɨˈtura], ż, emerytury = odpočinok
 2 N rozmowa kwalifikacyjna [rɔzˈmɔva kfalifʲikaˈtsɨjna], ż, rozmowy kwalifikacyjne = pracovný pohovor

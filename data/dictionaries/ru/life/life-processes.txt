@@ -96,7 +96,6 @@
 2 V храпеть [xrɐˈpʲetʲ], - = chrápať
 2 V краснеть [krɐˈsnʲetʲ], покраснеть = začervenať sa
 2 V дремать [drʲɪˈmatʲ], задремать = driemať
-3 PHR впадать в спячку [fpɐˈdatʲ f ˈspʲatɕku] = prezimovať
 3 AN бодрствующий [ˈbodrstvujuɕːɪj] = bdelý
 3 V про|буждаться [prəbuʐˈdatsə], пробудиться = prebudiť sa
 3 V утомлять [utɐmˈlʲatʲ], утомить = unaviť
@@ -183,7 +182,6 @@
 1 V тонуть [tɐˈnutʲ], утонуть = utopiť sa
 1 N голод [ˈɡolət], м, - = hlad
 1 AN голодный [ɡɐˈlodnɨj] = hladný
-1 PHR приятного аппетита [prʲɪˈjatnəvə ɐpʲɪˈtʲitə] = dobrú chuť
 1 N еда [jɪˈda], ж, - = potrava
 2 V вы|пивать [vɨpʲɪˈvatʲ], выпить = vypiť
 2 V голодать [ɡəlɐˈdatʲ], - = hladovať

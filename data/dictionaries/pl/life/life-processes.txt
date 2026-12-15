@@ -106,7 +106,6 @@
 2 N czuwanie [tʂuˈvaɲɛ], n, - = bdenie
 2 V czuwać [ˈtʂuvatɕ], - = bdieť
 3 AN ospały [ɔˈspawɨ] = ospalý
-3 PHR zapadać w sen zimowy [zaˈpadatɕ f sɛn ʑiˈmɔvɨ] = prezimovať
 3 AN roz|budzony [rɔzbuˈdzɔnɨ] = bdelý
 3 V prze|budzać się [pʂɛˈbudzatɕ ɕɛ], przebudzić się = prebudiť sa
 3 AN nie|strudzony [ɲɛstruˈdzɔnɨ] = neúnavný
@@ -193,7 +192,6 @@
 1 V pić [pʲitɕ], wypić = piť
 1 N głód [ɡwut], m, głody = hlad
 1 AN głodny [ˈɡwɔdnɨ] = hladný
-1 PHR smacznego [smatʂˈnɛɡɔ] = dobrú chuť
 2 V tonąć [ˈtɔnɔɲtɕ], utonąć = utopiť sa
 2 V wy|pijać [vɨˈpʲijatɕ], wypić = vypiť
 2 V głodować [ɡwɔˈdɔvatɕ], - = hladovať

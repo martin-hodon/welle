@@ -37,18 +37,13 @@
 2 N 物品 [wùpǐn], 件 = predmet
 2 P 任何东西 [rènhé dōngxi] = čokoľvek
 2 P 某种东西 [mǒu zhǒng dōngxi] = čosi
-2 PHR 尤其是 [yóuqíshì] = predovšetkým
 2 N 状况 [zhuàngkuàng], - = situácia
 2 N 状态 [zhuàngtài], 种 = stav
 2 N 状况 [zhuàngkuàng], - = stav
 2 AN 有条件 [yǒu tiáojiàn] = podmienený
 2 AN 无条件 [wú tiáojiàn] = bezpodmienečný
 2 N 情形 [qíngxing], 种 = okolnosť
-2 PHR 在某些情况下 [zài mǒuxiē qíngkuàng xià] = za určitých okolností
 2 N 案例 [ànlì], 个 = prípad
-2 PHR 反正 [fǎnzhèng] = v každom prípade
-2 PHR 绝不 [juébù] = v žiadnom prípade
-2 PHR 绝对不 [juéduì bù] = v žiadnom prípade
 2 N 偶然 [ǒurán], - = náhoda
 2 N 巧合 [qiǎohé], 个 = náhoda
 2 AN 随机 [suíjī] = náhodný
@@ -77,7 +72,6 @@
 3 AN 存在性 [cúnzàixìng] = existenčný
 3 N 虚无 [xūwú], - = nič
 3 P 某事 [mǒushì] = niečo
-3 PHR 得以实现 [déyǐ shíxiàn] = uskutočniť sa
 3 V 制约 [zhìyuē] = podmieňovať
 3 V 盛行 [shèngxíng] = panovať
 3 V 共计 [gòngjì] = činiť
@@ -283,7 +277,6 @@
 2 N 恢复 [huīfù], - = obnovenie
 2 V 更新 [gēngxīn] = obnoviť (nahradiť novým)
 2 N 更新 [gēngxīn], 次 = obnova
-2 PHR 撤销 [chèxiāo] = zrušiť
 2 V 更换 [gēnghuàn] = vymeniť
 2 V 交换 [jiāohuàn] = vymeniť
 2 AN 不断变化 [bùduàn biànhuà] = meniaci sa
@@ -537,7 +530,6 @@
 1 AN 其他 [qítā] = iný
 1 AN 别的 [biéde] = iný
 1 N 比较 [bǐjiào], - = porovnanie
-1 PHR 不像 [bù xiàng] = na rozdiel od
 1 V 属于 [shǔyú] = patriť k tomu
 2 AN 相同 [xiāngtóng] = rovnaký
 2 N 平等 [píngděng], - = rovnosť
@@ -551,20 +543,16 @@
 2 AN 类似 [lèisì] = podobný
 2 N 对比 [duìbǐ], - = kontrast
 2 AV 否则 [fǒuzé] = inak (iným spôsobom)
-2 PHR 等等 [děngděng] = okrem iného
 2 N 相反 [xiāngfǎn], - = opak
 2 N 反面 [fǎnmiàn], - = opak
 2 AN 相反 [xiāngfǎn] = opačný
 2 AN 反 [fǎn] = opačný
 2 N 对比 [duìbǐ], - = porovnanie
-2 PHR 相比 [xiāngbǐ] = v porovnaní s
-2 PHR 比起 [bǐqǐ] = v porovnaní s
 2 V 符合 [fúhé] = zodpovedať
 2 V 对应 [duìyìng] = zodpovedať
 2 AN 相应 [xiāngyìng] = zodpovedajúci
 2 AN 对应 [duìyìng] = zodpovedajúci
 2 N 对比 [duìbǐ], - = protiklad
-2 PHR 不同于 [bùtóngyú] = na rozdiel od
 2 AN 矛盾 [máodùn] = protichodný
 2 N 一致 [yīzhì], - = zhoda
 2 N 共同点 [gòngtóngdiǎn], 个 = spoločná črta
@@ -581,7 +569,6 @@
 3 N 相似点 [xiāngsìdiǎn], 个 = podobnosť
 3 N 反差 [fǎnchā], - = kontrast
 3 AV 不同地 [bùtóngde] = inak (iným spôsobom)
-3 PHR 其中包括 [qízhōng bāokuò] = okrem iného
 3 AN 不可比拟 [bùkěbǐ'nǐ] = neporovnateľný
 3 N 对立 [duìlì], - = protiklad
 3 AN 对立 [duìlì] = protichodný
@@ -594,10 +581,7 @@
 1 N 种 [zhǒng], - = druh
 1 N 方法 [fāngfǎ], 个 = spôsob
 1 N 办法 [bànfǎ], 个 = spôsob
-1 PHR 这样 [zhèyàng] = takto
 1 N 例子 [lìzi], 个 = príklad
-1 PHR 比如 [bǐrú] = napríklad
-1 PHR 例如 [lìrú] = napríklad
 1 AV 例如 [lìrú] = napríklad
 1 AV 比如 [bǐrú] = napríklad
 1 AN 标准 [biāozhǔn] = sériový
@@ -621,8 +605,6 @@
 2 N 类型 [lèixíng], 种 = typ
 2 N 种类 [zhǒnglèi], 种 = typ
 2 N 方式 [fāngshì], 种 = spôsob
-2 PHR 方式 [fāngshì] = spôsob
-2 PHR 这样一来 [zhèyàng yīlái] = takto
 2 N 手段 [shǒuduàn], 种 = prostriedok
 2 N 顺序 [shùnxù], - = poradie
 2 N 排名 [páimíng], 个 = poradie
@@ -651,7 +633,6 @@
 2 N 比方 [bǐfang], 个 = príklad
 2 N 群体 [qúntǐ], 个 = skupina
 2 N 团 [tuán], 个 = skupina
-2 PHR 如下 [rúxià] = takto
 2 N 层面 [céngmiàn], 个 = úroveň
 2 N 渠道 [qúdào], 个 = prostriedok
 2 N 整体 [zhěngtǐ], - = celok
@@ -663,7 +644,6 @@
 3 AN 新颖 [xīnyǐng] = novodobý
 3 N 类别 [lèibié], 个 = kategória
 3 N 范畴 [fànchóu], 个 = kategória
-3 PHR 方式方法 [fāngshì fāngfǎ] = spôsob
 3 N 途径 [tújìng], 条 = prostriedok
 3 V 传达 [chuándá] = sprostredkovať
 3 V 调解 [tiáojiě] = sprostredkovať
@@ -699,8 +679,6 @@
 1 V 分开 [fēnkāi] = oddeliť
 1 N 关系 [guānxi], 种 = vzťah
 1 N 联系 [liánxì], - = vzťah
-1 PHR 关于 [guānyú] = vzhľadom na
-1 PHR 对于 [duìyú] = vzhľadom na
 1 N 联系 [liánxì], - = súvislosť
 2 V 划分 [huàfēn] = deliť
 2 V 分享 [fēnxiǎng] = deliť
@@ -956,7 +934,6 @@
 2 N 危机 [wēijī], 场 = kríza
 2 V 拥有 [yōngyǒu] = disponovať
 2 V 具备 [jùbèi] = disponovať
-2 PHR 可用 [kěyòng] = k dispozícii
 2 V 涉及 [shèjí] = týkať sa
 2 N 通道 [tōngdào], 条 = prístup
 2 N 访问 [fǎngwèn], - = prístup
@@ -990,7 +967,6 @@
 3 AN 有抵抗力 [yǒu dǐkànglì] = odolný
 3 N 支配权 [zhīpèiquán], 项 = dispozícia
 3 N 处置 [chǔzhì], - = dispozícia
-3 PHR 可供使用 [kě gōng shǐyòng] = k dispozícii
 3 V 关系到 [guānxidào] = týkať sa
 3 N 前期 [qiánqī], - = predpolie
 3 N 领先优势 [lǐngxiān yōushì], 个 = náskok
@@ -1008,7 +984,6 @@
 
 # transfer-basic-verbs
 1 V 给 [gěi] = dať
-1 PHR 有 [yǒu] = je
 1 N 结果 [jiéguǒ], 个 = výsledok
 1 V 交 [jiāo] = odovzdať
 1 V 交给 [jiāogěi] = odovzdať
@@ -1323,8 +1298,6 @@
 2 N 规定 [guīdìng], 项 = úprava
 2 N 规则 [guīzé], 条 = pravidlo
 2 N 规矩 [guīju], 条 = pravidlo
-2 PHR 一般来说 [yībān láishuō] = spravidla
-2 PHR 通常 [tōngcháng] = spravidla
 2 V 提出 [tíchū] = predložiť
 2 V 给予 [jǐyǔ] = udeliť
 2 N 遵守 [zūnshǒu], - = dodržiavanie

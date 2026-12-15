@@ -1,7 +1,6 @@
 # coordinating
 1 CON i [i] = a
 1 CON a [a] = a
-1 PHR i tak dalej [i tak ˈdalɛj] = a tak ďalej
 1 CON albo [ˈalbɔ] = alebo
 1 CON lub [lup] = alebo
 1 CON albo [ˈalbɔ] = buď
@@ -37,7 +36,6 @@
 1 CON czy [tʂɨ] = či
 1 CON chociaż [ˈxɔtɕaʂ] = hoci
 1 CON choć [xɔtɕ] = hoci
-1 PHR jakby [ˈjakbɨ] = akoby
 1 CON gdy [ɡdɨ] = keď
 1 CON kiedy [ˈkjɛdɨ] = keď
 1 CON jak [jak] = ako
@@ -45,7 +43,6 @@
 1 CON zanim [ˈzaɲim] = predtým než
 1 CON zanim [ˈzaɲim] = skôr než
 1 CON po tym, jak [pɔ tɨm jak] = potom čo
-1 PHR żeby [ˈʐɛbɨ] = aby
 1 CON jako [ˈjakɔ] = ako
 1 CON tak… jak [tak jak] = tak… ako
 2 CON tak że [tak ʐɛ] = takže
@@ -54,9 +51,7 @@
 2 CON zwłaszcza że [ˈzvwaʂtʂa ʐɛ] = najmä keďže
 2 CON o ile [ɔ ˈilɛ] = pokiaľ
 2 CON zawsze gdy [ˈzafʂɛ ɡdɨ] = vždy keď
-2 PHR jak gdyby [jak ˈɡdɨbɨ] = akoby
 2 CON przez to, że [pʂɛs tɔ ʐɛ] = tým že
-2 PHR aby [ˈabɨ] = aby
 2 CON tym bardziej że [tɨm ˈbardʑɛj ʐɛ] = tým skôr že
 3 CON ilekroć [iˈlɛkrɔtɕ] = vždy keď
 3 CON iż [iʂ] = že

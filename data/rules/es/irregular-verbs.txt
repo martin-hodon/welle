@@ -1,0 +1,310 @@
+# SPANISH IRREGULAR VERBS: the grammar's list of them (Grammar -> Rules -> irregular verbs) -- every verb of the
+# dictionary with a form the regular endings do not make, under what makes it irregular. Six forms tell a Spanish verb:
+columns = presente (yo) / presente (él) / pretérito (yo) / futuro (yo) / participio / gerundio
+# the yo present shows -go, -zco (tengo, conozco) and gives the present subjunctive (tenga); the él present the stem's
+# change (tiene, vuelve, pide); the yo preterite a strong preterite (tuve), which gives the imperfect subjunctive
+# (tuviera); the future its own stem (tendré), which the conditional shares (tendría). The irregular forms in red.
+#
+# A GROUP: its name on a line, ending in ":"; a blank line ends it. A VERB: its infinitive (without -se), "=", its six
+# forms between "/". The forms are es/morph.js's with rules/es/irregular.txt and the dictionary's model and
+# participle (tools/deutsch/grammarcheck.mjs: the same) -- a fix goes there, then tools/deutsch/es_irregular.mjs writes
+# this list again. A prefixed verb conjugated as its base is left out (mantener: tener; devolver: volver).
+
+own forms:
+ser           = soy / es / fui / seré / sido / siendo
+hacer         = hago / hace / hice / haré / hecho / haciendo
+satisfacer    = satisfago / satisface / satisfice / satisfaré / satisfecho / satisfaciendo
+dar           = doy / da / di / daré / dado / dando
+ver           = veo / ve / vi / veré / visto / viendo
+ir            = voy / va / fui / iré / ido / yendo
+reír          = río / ríe / reí / reiré / reído / riendo
+prever        = preveo / prevé / preví / preveré / previsto / previendo
+oír           = oigo / oye / oí / oiré / oído / oyendo
+oler          = huelo / huele / olí / oleré / olido / oliendo
+freír         = frío / fríe / freí / freiré / frito / friendo
+
+strong preterite:
+reducir       = reduzco / reduce / reduje / reduciré / reducido / reduciendo
+estar         = estoy / está / estuve / estaré / estado / estando
+tener         = tengo / tiene / tuve / tendré / tenido / teniendo
+traer         = traigo / trae / traje / traeré / traído / trayendo
+poner         = pongo / pone / puse / pondré / puesto / poniendo
+introducir    = introduzco / introduce / introduje / introduciré / introducido / introduciendo
+seducir       = seduzco / seduce / seduje / seduciré / seducido / seduciendo
+deducir       = deduzco / deduce / deduje / deduciré / deducido / deduciendo
+caber         = quepo / cabe / cupe / cabré / cabido / cabiendo
+venir         = vengo / viene / vine / vendré / venido / viniendo
+andar         = ando / anda / anduve / andaré / andado / andando
+querer        = quiero / quiere / quise / querré / querido / queriendo
+saber         = sé / sabe / supe / sabré / sabido / sabiendo
+poder         = puedo / puede / pude / podré / podido / pudiendo
+haber         = he / ha / hube / habré / habido / habiendo
+decir         = digo / dice / dije / diré / dicho / diciendo
+contradecir   = contradigo / contradice / contradije / contradeciré / contradicho / contradiciendo
+predecir      = predigo / predice / predije / predeciré / predicho / prediciendo
+traducir      = traduzco / traduce / traduje / traduciré / traducido / traduciendo
+bendecir      = bendigo / bendice / bendije / bendeciré / bendecido / bendiciendo
+maldecir      = maldigo / maldice / maldije / maldeciré / maldecido / maldiciendo
+conducir      = conduzco / conduce / conduje / conduciré / conducido / conduciendo
+producir      = produzco / produce / produje / produciré / producido / produciendo
+
+-go:
+valer         = valgo / vale / valí / valdré / valido / valiendo
+asir          = asgo / ase / así / asiré / asido / asiendo
+salir         = salgo / sale / salí / saldré / salido / saliendo
+caer          = caigo / cae / caí / caeré / caído / cayendo
+roer          = roigo / roe / roí / roeré / roído / royendo
+
+-zco:
+engrandecer   = engrandezco / engrandece / engrandecí / engrandeceré / engrandecido / engrandeciendo
+florecer      = florezco / florece / florecí / floreceré / florecido / floreciendo
+fortalecer    = fortalezco / fortalece / fortalecí / fortaleceré / fortalecido / fortaleciendo
+robustecer    = robustezco / robustece / robustecí / robusteceré / robustecido / robusteciendo
+embellecer    = embellezco / embellece / embellecí / embelleceré / embellecido / embelleciendo
+esclarecer    = esclarezco / esclarece / esclarecí / esclareceré / esclarecido / esclareciendo
+prevalecer    = prevalezco / prevalece / prevalecí / prevaleceré / prevalecido / prevaleciendo
+pertenecer    = pertenezco / pertenece / pertenecí / perteneceré / pertenecido / perteneciendo
+carecer       = carezco / carece / carecí / careceré / carecido / careciendo
+permanecer    = permanezco / permanece / permanecí / permaneceré / permanecido / permaneciendo
+establecer    = establezco / establece / establecí / estableceré / establecido / estableciendo
+endurecer     = endurezco / endurece / endurecí / endureceré / endurecido / endureciendo
+parecer       = parezco / parece / parecí / pareceré / parecido / pareciendo
+abastecer     = abastezco / abastece / abastecí / abasteceré / abastecido / abasteciendo
+ofrecer       = ofrezco / ofrece / ofrecí / ofreceré / ofrecido / ofreciendo
+crecer        = crezco / crece / crecí / creceré / crecido / creciendo
+favorecer     = favorezco / favorece / favorecí / favoreceré / favorecido / favoreciendo
+desvanecer    = desvanezco / desvanece / desvanecí / desvaneceré / desvanecido / desvaneciendo
+ennoblecer    = ennoblezco / ennoblece / ennoblecí / ennobleceré / ennoblecido / ennobleciendo
+reblandecer   = reblandezco / reblandece / reblandecí / reblandeceré / reblandecido / reblandeciendo
+obedecer      = obedezco / obedece / obedecí / obedeceré / obedecido / obedeciendo
+complacer     = complazco / complace / complací / complaceré / complacido / complaciendo
+enfurecer     = enfurezco / enfurece / enfurecí / enfureceré / enfurecido / enfureciendo
+apetecer      = apetezco / apetece / apetecí / apeteceré / apetecido / apeteciendo
+aborrecer     = aborrezco / aborrece / aborrecí / aborreceré / aborrecido / aborreciendo
+estremecer    = estremezco / estremece / estremecí / estremeceré / estremecido / estremeciendo
+entristecer   = entristezco / entristece / entristecí / entristeceré / entristecido / entristeciendo
+conocer       = conozco / conoce / conocí / conoceré / conocido / conociendo
+enloquecer    = enloquezco / enloquece / enloquecí / enloqueceré / enloquecido / enloqueciendo
+resplandecer  = resplandezco / resplandece / resplandecí / resplandeceré / resplandecido / resplandeciendo
+palidecer     = palidezco / palidece / palidecí / palideceré / palidecido / palideciendo
+merecer       = merezco / merece / merecí / mereceré / merecido / mereciendo
+agradecer     = agradezco / agradece / agradecí / agradeceré / agradecido / agradeciendo
+guarnecer     = guarnezco / guarnece / guarnecí / guarneceré / guarnecido / guarneciendo
+padecer       = padezco / padece / padecí / padeceré / padecido / padeciendo
+entorpecer    = entorpezco / entorpece / entorpecí / entorpeceré / entorpecido / entorpeciendo
+enriquecer    = enriquezco / enriquece / enriquecí / enriqueceré / enriquecido / enriqueciendo
+empobrecer    = empobrezco / empobrece / empobrecí / empobreceré / empobrecido / empobreciendo
+envejecer     = envejezco / envejece / envejecí / envejeceré / envejecido / envejeciendo
+rejuvenecer   = rejuvenezco / rejuvenece / rejuvenecí / rejuveneceré / rejuvenecido / rejuveneciendo
+perecer       = perezco / perece / perecí / pereceré / perecido / pereciendo
+encanecer     = encanezco / encanece / encanecí / encaneceré / encanecido / encaneciendo
+adormecer     = adormezco / adormece / adormecí / adormeceré / adormecido / adormeciendo
+languidecer   = languidezco / languidece / languidecí / languideceré / languidecido / languideciendo
+enmohecer     = enmohezco / enmohece / enmohecí / enmoheceré / enmohecido / enmoheciendo
+humedecer     = humedezco / humedece / humedecí / humedeceré / humedecido / humedeciendo
+entumecer     = entumezco / entumece / entumecí / entumeceré / entumecido / entumeciendo
+lucir         = luzco / luce / lucí / luciré / lucido / luciendo
+oscurecer     = oscurezco / oscurece / oscurecí / oscureceré / oscurecido / oscureciendo
+amanecer      = amanezco / amanece / amanecí / amaneceré / amanecido / amaneciendo
+
+e > ie:
+pensar        = pienso / piensa / pensé / pensaré / pensado / pensando
+ascender      = asciendo / asciende / ascendí / ascenderé / ascendido / ascendiendo
+empezar       = empiezo / empieza / empecé / empezaré / empezado / empezando
+comenzar      = comienzo / comienza / comencé / comenzaré / comenzado / comenzando
+convertir     = convierto / convierte / convertí / convertiré / convertido / convirtiendo
+reventar      = reviento / revienta / reventé / reventaré / reventado / reventando
+despertar     = despierto / despierta / desperté / despertaré / despertado / despertando
+diferir       = difiero / difiere / diferí / diferiré / diferido / difiriendo
+sentir        = siento / siente / sentí / sentiré / sentido / sintiendo
+cerrar        = cierro / cierra / cerré / cerraré / cerrado / cerrando
+concernir     = concierno / concierne / concerní / concerniré / concernido / concerniendo
+perder        = pierdo / pierde / perdí / perderé / perdido / perdiendo
+transferir    = transfiero / transfiere / transferí / transferiré / transferido / transfiriendo
+desterrar     = destierro / destierra / desterré / desterraré / desterrado / desterrando
+encomendar    = encomiendo / encomienda / encomendé / encomendaré / encomendado / encomendando
+verter        = vierto / vierte / vertí / verteré / vertido / vertiendo
+tentar        = tiento / tienta / tenté / tentaré / tentado / tentando
+negar         = niego / niega / negué / negaré / negado / negando
+manifestar    = manifiesto / manifiesta / manifesté / manifestaré / manifestado / manifestando
+plegar        = pliego / pliega / plegué / plegaré / plegado / plegando
+atravesar     = atravieso / atraviesa / atravesé / atravesaré / atravesado / atravesando
+descender     = desciendo / desciende / descendí / descenderé / descendido / descendiendo
+cerner        = cierno / cierne / cerní / cerneré / cernido / cerniendo
+divertir      = divierto / divierte / divertí / divertiré / divertido / divirtiendo
+desconcertar  = desconcierto / desconcierta / desconcerté / desconcertaré / desconcertado / desconcertando
+arrepentir    = arrepiento / arrepiente / arrepentí / arrepentiré / arrepentido / arrepintiendo
+sugerir       = sugiero / sugiere / sugerí / sugeriré / sugerido / sugiriendo
+tender        = tiendo / tiende / tendí / tenderé / tendido / tendiendo
+confesar      = confieso / confiesa / confesé / confesaré / confesado / confesando
+discernir     = discierno / discierne / discerní / discerniré / discernido / discerniendo
+inferir       = infiero / infiere / inferí / inferiré / inferido / infiriendo
+cegar         = ciego / ciega / cegué / cegaré / cegado / cegando
+preferir      = prefiero / prefiere / preferí / preferiré / preferido / prefiriendo
+sembrar       = siembro / siembra / sembré / sembraré / sembrado / sembrando
+segar         = siego / siega / segué / segaré / segado / segando
+regar         = riego / riega / regué / regaré / regado / regando
+apacentar     = apaciento / apacienta / apacenté / apacentaré / apacentado / apacentando
+alentar       = aliento / alienta / alenté / alentaré / alentado / alentando
+salpimentar   = salpimiento / salpimienta / salpimenté / salpimentaré / salpimentado / salpimentando
+hervir        = hiervo / hierve / herví / herviré / hervido / hirviendo
+herir         = hiero / hiere / herí / heriré / herido / hiriendo
+arrendar      = arriendo / arrienda / arrendé / arrendaré / arrendado / arrendando
+encender      = enciendo / enciende / encendí / encenderé / encendido / encendiendo
+mentir        = miento / miente / mentí / mentiré / mentido / mintiendo
+defender      = defiendo / defiende / defendí / defenderé / defendido / defendiendo
+advertir      = advierto / advierte / advertí / advertiré / advertido / advirtiendo
+requerir      = requiero / requiere / requerí / requeriré / requerido / requiriendo
+recomendar    = recomiendo / recomienda / recomendé / recomendaré / recomendado / recomendando
+gobernar      = gobierno / gobierna / goberné / gobernaré / gobernado / gobernando
+invertir      = invierto / invierte / invertí / invertiré / invertido / invirtiendo
+serrar        = sierro / sierra / serré / serraré / serrado / serrando
+sentar        = siento / sienta / senté / sentaré / sentado / sentando
+tropezar      = tropiezo / tropieza / tropecé / tropezaré / tropezado / tropezando
+aferrar       = afierro / afierra / aferré / aferraré / aferrado / aferrando
+apretar       = aprieto / aprieta / apreté / apretaré / apretado / apretando
+enterrar      = entierro / entierra / enterré / enterraré / enterrado / enterrando
+quebrar       = quiebro / quiebra / quebré / quebraré / quebrado / quebrando
+digerir       = digiero / digiere / digerí / digeriré / digerido / digiriendo
+ingerir       = ingiero / ingiere / ingerí / ingeriré / ingerido / ingiriendo
+temblar       = tiemblo / tiembla / temblé / temblaré / temblado / temblando
+nevar         = nievo / nieva / nevé / nevaré / nevado / nevando
+helar         = hielo / hiela / helé / helaré / helado / helando
+invernar      = invierno / invierna / inverné / invernaré / invernado / invernando
+
+o > ue:
+contar        = cuento / cuenta / conté / contaré / contado / contando
+volver        = vuelvo / vuelve / volví / volveré / vuelto / volviendo
+renovar       = renuevo / renueva / renové / renovaré / renovado / renovando
+colar         = cuelo / cuela / colé / colaré / colado / colando
+volcar        = vuelco / vuelca / volqué / volcaré / volcado / volcando
+concordar     = concuerdo / concuerda / concordé / concordaré / concordado / concordando
+encontrar     = encuentro / encuentra / encontré / encontraré / encontrado / encontrando
+soltar        = suelto / suelta / solté / soltaré / soltado / soltando
+mostrar       = muestro / muestra / mostré / mostraré / mostrado / mostrando
+torcer        = tuerzo / tuerce / torcí / torceré / torcido / torciendo
+volar         = vuelo / vuela / volé / volaré / volado / volando
+forzar        = fuerzo / fuerza / forcé / forzaré / forzado / forzando
+mover         = muevo / mueve / moví / moveré / movido / moviendo
+avergonzar    = avergüenzo / avergüenza / avergoncé / avergonzaré / avergonzado / avergonzando
+consolar      = consuelo / consuela / consolé / consolaré / consolado / consolando
+soñar         = sueño / sueña / soñé / soñaré / soñado / soñando
+recordar      = recuerdo / recuerda / recordé / recordaré / recordado / recordando
+acordar       = acuerdo / acuerda / acordé / acordaré / acordado / acordando
+resolver      = resuelvo / resuelve / resolví / resolveré / resuelto / resolviendo
+sonar         = sueno / suena / soné / sonaré / sonado / sonando
+probar        = pruebo / prueba / probé / probaré / probado / probando
+soler         = suelo / suele / solí / soleré / solido / soliendo
+moler         = muelo / muele / molí / moleré / molido / moliendo
+rodar         = ruedo / rueda / rodé / rodaré / rodado / rodando
+apostar       = apuesto / apuesta / aposté / apostaré / apostado / apostando
+tostar        = tuesto / tuesta / tosté / tostaré / tostado / tostando
+cocer         = cuezo / cuece / cocí / coceré / cocido / cociendo
+doler         = duelo / duele / dolí / doleré / dolido / doliendo
+rogar         = ruego / ruega / rogué / rogaré / rogado / rogando
+agorar        = agüero / agüera / agoré / agoraré / agorado / agorando
+poblar        = pueblo / puebla / poblé / poblaré / poblado / poblando
+costar        = cuesto / cuesta / costé / costaré / costado / costando
+holgar        = huelgo / huelga / holgué / holgaré / holgado / holgando
+soldar        = sueldo / suelda / soldé / soldaré / soldado / soldando
+colgar        = cuelgo / cuelga / colgué / colgaré / colgado / colgando
+morir         = muero / muere / morí / moriré / muerto / muriendo
+dormir        = duermo / duerme / dormí / dormiré / dormido / durmiendo
+morder        = muerdo / muerde / mordí / morderé / mordido / mordiendo
+asolar        = asuelo / asuela / asolé / asolaré / asolado / asolando
+disolver      = disuelvo / disuelve / disolví / disolveré / disuelto / disolviendo
+resollar      = resuello / resuella / resollé / resollaré / resollado / resollando
+llover        = lluevo / llueve / lloví / lloveré / llovido / lloviendo
+tronar        = trueno / truena / troné / tronaré / tronado / tronando
+
+e > i:
+corregir      = corrijo / corrige / corregí / corregiré / corregido / corrigiendo
+servir        = sirvo / sirve / serví / serviré / servido / sirviendo
+henchir       = hincho / hinche / henchí / henchiré / henchido / hinchiendo
+medir         = mido / mide / medí / mediré / medido / midiendo
+seguir        = sigo / sigue / seguí / seguiré / seguido / siguiendo
+rendir        = rindo / rinde / rendí / rendiré / rendido / rindiendo
+pedir         = pido / pide / pedí / pediré / pedido / pidiendo
+gemir         = gimo / gime / gemí / gemiré / gemido / gimiendo
+concebir      = concibo / concibe / concebí / concebiré / concebido / concibiendo
+elegir        = elijo / elige / elegí / elegiré / elegido / eligiendo
+vestir        = visto / viste / vestí / vestiré / vestido / vistiendo
+teñir         = tiño / tiñe / teñí / teñiré / teñido / tiñendo
+derretir      = derrito / derrite / derretí / derretiré / derretido / derritiendo
+repetir       = repito / repite / repetí / repetiré / repetido / repitiendo
+reñir         = riño / riñe / reñí / reñiré / reñido / riñendo
+competir      = compito / compite / competí / competiré / competido / compitiendo
+embestir      = embisto / embiste / embestí / embestiré / embestido / embistiendo
+
+u > ue:
+jugar         = juego / juega / jugué / jugaré / jugado / jugando
+
+i > ie:
+adquirir      = adquiero / adquiere / adquirí / adquiriré / adquirido / adquiriendo
+
+-uir: y:
+disminuir     = disminuyo / disminuye / disminuí / disminuiré / disminuido / disminuyendo
+influir       = influyo / influye / influí / influiré / influido / influyendo
+sustituir     = sustituyo / sustituye / sustituí / sustituiré / sustituido / sustituyendo
+destruir      = destruyo / destruye / destruí / destruiré / destruido / destruyendo
+distribuir    = distribuyo / distribuye / distribuí / distribuiré / distribuido / distribuyendo
+obstruir      = obstruyo / obstruye / obstruí / obstruiré / obstruido / obstruyendo
+incluir       = incluyo / incluye / incluí / incluiré / incluido / incluyendo
+atribuir      = atribuyo / atribuye / atribuí / atribuiré / atribuido / atribuyendo
+huir          = huyo / huye / hui / huiré / huido / huyendo
+excluir       = excluyo / excluye / excluí / excluiré / excluido / excluyendo
+intuir        = intuyo / intuye / intuí / intuiré / intuido / intuyendo
+retribuir     = retribuyo / retribuye / retribuí / retribuiré / retribuido / retribuyendo
+instruir      = instruyo / instruye / instruí / instruiré / instruido / instruyendo
+destituir     = destituyo / destituye / destituí / destituiré / destituido / destituyendo
+construir     = construyo / construye / construí / construiré / construido / construyendo
+contribuir    = contribuyo / contribuye / contribuí / contribuiré / contribuido / contribuyendo
+fluir         = fluyo / fluye / flui / fluiré / fluido / fluyendo
+diluir        = diluyo / diluye / diluí / diluiré / diluido / diluyendo
+
+i > í:
+ampliar       = amplío / amplía / amplié / ampliaré / ampliado / ampliando
+vaciar        = vacío / vacía / vacié / vaciaré / vaciado / vaciando
+variar        = varío / varía / varié / variaré / variado / variando
+aislar        = aíslo / aísla / aislé / aislaré / aislado / aislando
+rociar        = rocío / rocía / rocié / rociaré / rociado / rociando
+enviar        = envío / envía / envié / enviaré / enviado / enviando
+guiar         = guío / guía / guié / guiaré / guiado / guiando
+contrariar    = contrarío / contraría / contrarié / contrariaré / contrariado / contrariando
+ansiar        = ansío / ansía / ansié / ansiaré / ansiado / ansiando
+criar         = crío / cría / crié / criaré / criado / criando
+esquiar       = esquío / esquía / esquié / esquiaré / esquiado / esquiando
+desviar       = desvío / desvía / desvié / desviaré / desviado / desviando
+ataviar       = atavío / atavía / atavié / ataviaré / ataviado / ataviando
+fiar          = fío / fía / fié / fiaré / fiado / fiando
+resfriar      = resfrío / resfría / resfrié / resfriaré / resfriado / resfriando
+prohibir      = prohíbo / prohíbe / prohibí / prohibiré / prohibido / prohibiendo
+aliar         = alío / alía / alié / aliaré / aliado / aliando
+piar          = pío / pía / pié / piaré / piado / piando
+chirriar      = chirrío / chirría / chirrié / chirriaré / chirriado / chirriando
+enfriar       = enfrío / enfría / enfrié / enfriaré / enfriado / enfriando
+
+u > ú:
+atenuar       = atenúo / atenúa / atenué / atenuaré / atenuado / atenuando
+continuar     = continúo / continúa / continué / continuaré / continuado / continuando
+actuar        = actúo / actúa / actué / actuaré / actuado / actuando
+fluctuar      = fluctúo / fluctúa / fluctué / fluctuaré / fluctuado / fluctuando
+situar        = sitúo / sitúa / situé / situaré / situado / situando
+reunir        = reúno / reúne / reuní / reuniré / reunido / reuniendo
+graduar       = gradúo / gradúa / gradué / graduaré / graduado / graduando
+perpetuar     = perpetúo / perpetúa / perpetué / perpetuaré / perpetuado / perpetuando
+evaluar       = evalúo / evalúa / evalué / evaluaré / evaluado / evaluando
+rehusar       = rehúso / rehúsa / rehusé / rehusaré / rehusado / rehusando
+insinuar      = insinúo / insinúa / insinué / insinuaré / insinuado / insinuando
+aullar        = aúllo / aúlla / aullé / aullaré / aullado / aullando
+tatuar        = tatúo / tatúa / tatué / tatuaré / tatuado / tatuando
+
+participle:
+abrir         = abro / abre / abrí / abriré / abierto / abriendo
+romper        = rompo / rompe / rompí / romperé / roto / rompiendo
+suscribir     = suscribo / suscribe / suscribí / suscribiré / suscrito / suscribiendo
+escribir      = escribo / escribe / escribí / escribiré / escrito / escribiendo
+cubrir        = cubro / cubre / cubrí / cubriré / cubierto / cubriendo
+imprimir      = imprimo / imprime / imprimí / imprimiré / impreso / imprimiendo
+inscribir     = inscribo / inscribe / inscribí / inscribiré / inscrito / inscribiendo
+pudrir        = pudro / pudre / pudrí / pudriré / podrido / pudriendo

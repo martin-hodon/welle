@@ -1,7 +1,6 @@
 # place-and-area
 1 N der Ort [ɔʁt], Orte = miesto (v priestore), obec
 - 2 N der Stand|ort [ˈʃtantɔʁt], Standorte = lokalita, miesto, sídlo
-- 2 PHR vor Ort [foːɐ ˈɔʁt] = na mieste
 - 3 N die Ort|schaft [ˈɔʁtʃaft], Ortschaften = obec, osada
 - 3 AN örtlich [ˈœʁtlɪç] = miestny
 1 N die Stelle [ˈʃtɛlə], Stellen = miesto (bod), pracovné miesto
@@ -19,7 +18,6 @@
 2 N die Position [poziˈtsjoːn], Positionen = pozícia, poloha, postavenie
 - 3 V positionieren [pozitsjoˈniːʁən], hat (sich A) = umiestniť, postaviť
 2 N die Lage [ˈlaːɡə], Lagen = poloha, situácia, vrstva
-- 2 PHR in der Lage sein [ɪn deːɐ ˈlaːɡə zaɪn] = byť schopný
 - 2 V ver|lagern [fɛɐˈlaːɡɐn], hat (A, sich A) = presunúť, premiestniť
 - 3 V lagern [ˈlaːɡɐn], hat = skladovať, ležať, tábor
 2 N das Zentrum [ˈtsɛntʁʊm], Zentren = centrum, stred
@@ -98,7 +96,6 @@
 - 2 AV da|neben [daˈneːbən] = vedľa, popri tom
 - 2 AV neben|an [neːbənˈan] = odvedľa, vedľa
 - 2 AV neben|bei [neːbənˈbaɪ] = popri tom, mimochodom
-- 3 PHR direkt neben [diˈʁɛkt ˈneːbən] = hneď vedľa
 1 PRE gegen|über [ɡeːɡənˈyːbɐ], D = oproti, voči
 - 3 N das Gegenüber [ɡeːɡənˈyːbɐ], Gegenüber = protistrana, protivník
 - 3 V gegenüber_stehen [ɡeːɡənˈyːbɐʃteːən], steht gegenüber/stand gegenüber/gegenübergestanden [ʃteːt ɡeːɡənˈyːbɐ/ʃtant ɡeːɡənˈyːbɐ/ɡeːɡənˈyːbɐɡəʃtandən], hat (D) = stáť oproti, čeliť
@@ -134,10 +131,8 @@
 1 N die Richtung [ˈʁɪçtʊŋ], Richtungen = smer
 - 2 V richten [ˈʁɪçtən], hat (sich A, auf A, an A) = nasmerovať, zamerať, upraviť
 - 2 V aus_richten [ˈaʊsʁɪçtən], hat = zarovnať, vyrovnať, vybaviť, zamerať
-- 3 PHR in Richtung [ɪn ˈʁɪçtʊŋ] = smerom k, v smere
 1 AN nah [naː], näher/am nächsten = blízky, blízko
 - 1 N die Nähe [ˈnɛːə], - = blízkosť
-- 1 PHR in der Nähe [ɪn deːɐ ˈnɛːə] = v blízkosti, blízko
 - 2 AN nahe [ˈnaːə], näher/am nächsten = blízky, blízko
 - 2 AN nächste [ˈnɛːçstə] = najbližší, ďalší
 - 2 V sich nähern [zɪç ˈnɛːɐn], hat (D) = približovať sa
@@ -172,14 +167,11 @@
 - 2 AN west|lich [ˈvɛstlɪç] (von D) = západný, západne
 - 3 N der Süd|westen [zyːtˈvɛstən], - = juhozápad
 2 PRE ent|lang [ɛntˈlaŋ], A = pozdĺž
-2 PHR vor|bei an [fɔʁˈbaɪ an] (D) = okolo
 2 PRE jenseits [ˈjɛnzaɪts], G = na druhej strane, za, mimo
 - 3 N das Jenseits [ˈjɛnzaɪts], - = onen svet, záhrobie
 2 AV vor|aus [foˈʁaʊs] = vpred, vopred
-- 2 PHR im Voraus [ɪm foˈʁaʊs] = vopred
 2 AN ge|trennt [ɡəˈtʁɛnt] (von D) = oddelený, oddelene
 2 AV anders|wo [ˈandɐsvoː] = inde, niekde inde
-2 PHR im Freien [ɪm ˈfʁaɪən] = vonku, pod holým nebom
 2 AN ab|gelegen [ˈapɡəleːɡən] = odľahlý
 2 AN parallel [paʁaˈleːl] (zu D) = rovnobežný, paralelný
 - 3 N die Parallele [paʁaˈleːlə], Parallelen = rovnobežka, paralela
@@ -191,8 +183,6 @@
 3 AV ab|wärts [ˈapvɛʁts] = nadol, dole
 3 AN senk|recht [ˈzɛŋkʁɛçt] = kolmý, zvislý
 3 AN waage|recht [ˈvaːɡəʁɛçt] = vodorovný
-3 PHR im Uhr|zeiger|sinn [ɪm ˈuːɐtsaɪɡɐzɪn] = v smere hodinových ručičiek
-- 3 PHR gegen den Uhr|zeiger|sinn [ˈɡeːɡən deːn ˈuːɐtsaɪɡɐzɪn] = proti smeru hodinových ručičiek
 3 N der Nord|osten [nɔʁtˈɔstən], - = severovýchod
 - 3 AN nord|östlich [nɔʁtˈœstlɪç] = severovýchodný
 3 AV berg|auf [bɛʁkˈaʊf] = hore
@@ -321,7 +311,6 @@
 - 2 V aus_fallen [ˈaʊsfalən], fällt aus/fiel aus/ausgefallen [fɛlt aʊs/fiːl aʊs/ˈaʊsɡəfalən], ist = zrušiť sa, vypadnúť
 - 2 V ent|fallen [ɛntˈfalən], entfällt/entfiel/entfallen [ɛntˈfɛlt/ɛntˈfiːl/ɛntˈfalən], ist (D, auf A) = vypadnúť, pripadnúť, odpadnúť
 - 2 V um_fallen [ˈʊmfalən], fällt um/fiel um/umgefallen, ist = zvaliť sa
-- 3 PHR fallen lassen [ˈfalən ˈlasən] = pustiť, nechať spadnúť, zahodiť
 1 V steigen [ˈʃtaɪɡən], steigt/stieg/gestiegen [ʃtaɪkt/ʃtiːk/ɡəˈʃtiːɡən], ist = stúpať, stúpnuť, vystúpiť
 - 2 V aus_steigen [ˈaʊsʃtaɪɡən], steigt aus/stieg aus/ausgestiegen [ʃtaɪkt aʊs/ʃtiːk aʊs/ˈaʊsɡəʃtiːɡən], ist = vystúpiť
 - 2 V an_steigen [ˈanʃtaɪɡən], steigt an/stieg an/angestiegen [ʃtaɪkt an/ʃtiːk an/ˈanɡəʃtiːɡən], ist = stúpať, narastať
@@ -400,6 +389,3 @@
 1 V um_ziehen [ˈʊmtsiːən], zieht um/zog um/umgezogen, ist = presťahovať sa
 - 3 V über_siedeln [ˈyːbɐziːdəln], ist = presťahovať sa REG_AT
 3 V schweifen [ˈʃvaɪfən], ist = blúdiť, túlať sa
-
-# more
-2 PHR wo auch immer [voː aʊx ˈɪmɐ] = kdekoľvek

@@ -1,9 +1,49 @@
 # THE ORDER OF ADJECTIVES IN RUSSIAN (engine/adjorder.js): where two or more adjectives of different kinds (world/
 # adjorder.txt) stand around one noun. A list of one kind keeps its order and its comma (the realizer's).
-#   NEAR kinds ...    the kinds by their distance from the noun, the nearest first -- before the noun the farthest comes
-#                     first, after it the nearest (one ranking, both sides: the mirror order of the Romance languages)
-#   AFTER kinds ...   the kinds that follow the noun (the rest precede it; a language with a word list of its own --
-#                     <lang>/rules/neutral.txt `list before` -- keeps that list before)
-#   BARE kinds ...    (Chinese) the kinds said without 的, right before the noun, after those with 的
-NEAR material origin colour shape age quality size opinion       -- большая старая чёрная собака
-AFTER
+#
+# THE ORDER as the words stand in the sentence, a kind a line -- `noun` the noun's place: the kinds above it come before
+# the noun (the top one the farthest from it), those below it after the noun (the first the nearest). Each line: the
+# kind, after `--` a word of it (krásny, veľký ... stôl in this language) for reading only.
+#
+opinion      -- красивый
+size         -- большой
+quality      -- тёплый
+age          -- старый
+shape        -- круглый
+colour       -- красный
+origin       -- немецкий
+material     -- деревянный
+noun         -- стол
+#   e.g. большая старая чёрная собака
+
+# ---- the forms (js/deutsch/ru/morph.js adj; every `@` row is what it makes: tools/deutsch/grammarcheck.mjs) ------------
+# an adjective agrees with its noun in gender, number and case; it stands before the noun (новая книга)
+adj.declension:
+columns = им. | род. | дат. | вин. | твор. | предл.
+м. @adj:новый.m = новый | нового | новому | новый | новым | новом
+ж. @adj:новый.f = новая | новой | новой | новую | новой | новой
+ср. @adj:новый.n = новое | нового | новому | новое | новым | новом
+мн. @adj:новый.pl = новые | новых | новым | новые | новыми | новых
+
+# soft stems (-ний), and the spelling rule after г к х ж ш ч щ (хороший, большой)
+adj.soft:
+columns = им. | род. | дат. | вин. | твор. | предл.
+синий @adj:синий.m = синий | синего | синему | синий | синим | синем
+синяя @adj:синий.f = синяя | синей | синей | синюю | синей | синей
+хороший @adj:хороший.m = хороший | хорошего | хорошему | хороший | хорошим | хорошем
+большой @adj:большой.m = большой | большого | большому | большой | большим | большом
+
+# the SHORT form: a predicate only (он рад, она готова, окно открыто)
+adj.short:
+columns = он | она | оно | они
+готовый = готов | готова | готово | готовы
+рад = рад | рада | радо | рады
+
+# -ее (новее), or более + the adjective (более интересный); the superlative самый (самый новый)
+adj.comparison:
+columns = сравнительная | превосходная
+новый @comp:новый = новее | -
+громкий @comp:громкий = громче | -
+интересный @comp:интересный = интереснее | -
+более = более интересный · более популярный | -
+самый = - | самый новый · самый интересный

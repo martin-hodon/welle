@@ -125,6 +125,7 @@ AN najbližší
 V približovať sa
 N priblíženie
 AN ďaleký : adverb ďaleko
+PHR široko-ďaleko
 N šírava
 AN prevažný : adverb prevažne
 AV vľavo
@@ -238,6 +239,7 @@ V dosiahnuť
 AN dosiahnuteľný
 AN nedosiahnuteľný
 V kvapiť
+PHR v zhone
 N ponáhľanie
 AN súrny : adverb súrne
 V ponáhľať sa

@@ -38,7 +38,6 @@
 - 2 N die Strecke [ˈʃtʁɛkə], Strecken = trať (trasa), trasa, úsek, vzdialenosť
 - 2 V sich er|strecken [zɪç ɛɐˈʃtʁɛkən], hat (über A) = rozprestierať sa, siahať
 - 3 V heraus_strecken [hɛˈʁaʊsʃtʁɛkən], hat (A) = vyplaziť
-2 PHR auf Zehen|spitzen gehen [aʊf ˈtseːənʃpɪtsən ˈɡeːən] = chodiť po špičkách
 2 V sich bücken [zɪç ˈbʏkən], hat = zohnúť sa
 3 V kauern [ˈkaʊɐn], hat (sich A) = čupieť, krčiť sa
 - 3 V sich zusammen_kauern [zɪç tsuˈzamənkaʊɐn], hat = skrčiť sa, schúliť sa
@@ -57,7 +56,6 @@
 3 V sich rekeln [zɪç ˈʁeːkəln], hat = vystierať sa
 3 V sich räkeln [zɪç ˈʁɛːkəln], hat = vystierať sa
 3 AV rittlings [ˈʁɪtlɪŋs] = obkročmo
-3 PHR mit gesenktem Kopf [mɪt ɡəˈzɛŋktəm ˈkɔpf] = so sklonenou hlavou
 3 AN ge|krümmt [ɡəˈkʁʏmt] = skrčený
 3 AN zusammen|gekauert [tsuˈzamənɡəkaʊɐt] = skrčený
 
@@ -364,6 +362,7 @@
 2 V stechen [ˈʃtɛçən], sticht/stach/gestochen [ʃtɪçt/ʃtaːx/ɡəˈʃtɔxən], hat (A) = bodať, pichať
 - 3 V an_stechen [ˈanʃtɛçən], sticht an/stach an/angestochen [ʃtɪçt an/ʃtaːx an/ˈanɡəʃtɔxən], hat (A) = napichnúť
 - 3 V auf_stechen [ˈaʊfʃtɛçən], sticht auf/stach auf/aufgestochen [ʃtɪçt aʊf/ʃtaːx aʊf/ˈaʊfɡəʃtɔxən], hat (A) = prepichnúť
+3 V piksen [ˈpiːksən], hat (A) = pichnúť, pichať
 3 V zupfen [ˈtsʊpfən], hat (an D) = šklbať, ťahať, brnkať
 - 3 V aus_zupfen [ˈaʊstsʊpfən], hat = vytrhať
 3 V aus_wringen [ˈaʊsvʁɪŋən], wringt aus/wrang aus/ausgewrungen [vʁɪŋt aʊs/vʁaŋ aʊs/ˈaʊsɡəvʁʊŋən], hat = vyžmýkať
@@ -443,7 +442,6 @@
 - 3 N der Schwung [ʃvʊŋ], Schwünge = elán, rozmach
 - 3 N die Schwingung [ˈʃvɪŋʊŋ], Schwingungen = kmitanie, vibrácia
 3 V zucken [ˈtsʊkən], hat (mit D) = trhnúť sa, zaškubať
-- 2 PHR mit den Schultern zucken [mɪt dən ˈʃʊltɐn ˈtsʊkən] = pokrčiť plecami
 - 3 V zusammen_zucken [tsuˈzamənʦʊkən], ist = striasť sa, myknúť sa
 - 3 N das Achsel|zucken [ˈaksəltsʊkən], - = pokrčenie plecami
 3 V zwinkern [ˈtsvɪŋkɐn], hat (mit D) = žmurkať, mrknúť

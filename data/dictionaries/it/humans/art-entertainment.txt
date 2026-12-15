@@ -247,8 +247,6 @@
 1 V fare sport [ˈfaːre sport], irr, fatto = športovať
 2 AN sportivo [sporˈtiːvo], sportiva = športový
 2 N lo sportivo [sporˈtiːvo], sportivi = športovec
-2 PHR le Olimpiadi [le olimˈpiːadi] = olympijské hry
-2 PHR i Giochi olimpici [i ˈdʒɔːki oˈlimpitʃi] = olympijské hry
 2 N il basket [ˈbaːsket], - = basketbal
 2 N il tennis [ˈtɛnːis], - = tenis
 2 N il pugile [ˈpuːdʒile], pugili = boxer

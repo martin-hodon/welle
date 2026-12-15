@@ -1,0 +1,26 @@
+# THE NOUNS: their gender and their plural (the dictionary gives each noun's own: generated/dictionaries/es/dict.tsv).
+# A table a group, as the Rules view shows it (js/deutsch/engine/grammarfile.js).
+
+# every noun is masculine or feminine; the ending tells most of them
+noun.gender:
+columns = masculino | femenino
+-o / -a = el libro · el niño | la casa · la niña
+-or / -ción, -sión = el color · el motor | la canción · la televisión
+-aje, -ma (Greek) / -dad, -tad, -tud = el viaje · el problema · el idioma | la ciudad · la libertad · la juventud
+# exceptions of the commonest words
+own = el día · el mapa · el sofá | la mano · la foto · la moto · la radio
+# a stressed a- or ha- takes el in the singular, but stays feminine
+el + á- = el agua fría · el hacha | las aguas frías
+
+# the plural: -s after a vowel, -es after a consonant
+noun.plural:
+columns = singular | plural
+vowel + -s = el libro · la casa · el café | los libros · las casas · los cafés
+consonant + -es = la ciudad · el árbol · el mes | las ciudades · los árboles · los meses
+-z > -ces = el lápiz · la voz | los lápices · las voces
+# a stressed last syllable loses its written accent, a new stressed one gains it
+accent = la canción · el inglés · el examen · el joven | las canciones · los ingleses · los exámenes · los jóvenes
+# an unstressed last syllable in -s: the same word
+unchanged = la crisis · el lunes · el paraguas | las crisis · los lunes · los paraguas
+# a group of men and women: the masculine plural
+mixed = el padre + la madre | los padres · los hermanos · los niños

@@ -63,8 +63,6 @@
 2 N la lesión [leˈsjon], lesiones = zranenie
 2 AN herido [eˈɾiðo], herida = zranený
 2 N el herido [eˈɾiðo], heridos = zranený
-2 PHR un cardenal [kaɾðeˈnal] = modrina
-- 2 PHR un moratón [moɾaˈton] = modrina REG_ES
 2 N la cicatriz [θikaˈtɾiθ], cicatrices = jazva
 2 V hincharse [inˈtʃaɾse] = napúchať
 2 N la hinchazón [intʃaˈθon], hinchazones = opuch
@@ -142,7 +140,6 @@
 2 V vomitar [bomiˈtaɾ] = zvracať
 2 N el desmayo [desˈmajo], desmayos = mdloba
 2 AN desmayado [desmaˈjaðo], desmayada = v mdlobách
-2 PHR desmayarse [desmaˈjaɾse] = omdlieť
 2 AN inconsciente [iŋkonsˈθjente] = v bezvedomí
 2 V sufrir [suˈfɾiɾ] = trpieť
 2 V sufrir [suˈfɾiɾ] = utrpieť
@@ -197,8 +194,6 @@
 2 AN sanitario [saniˈtaɾjo], sanitaria = zdravotný
 2 V afectar [afekˈtaɾ] = narušiť
 2 V administrar [aðministˈɾaɾ] = aplikovať
-2 PHR volver en sí [bolˈβeɾ en si] = prebrať sa
-2 PHR recobrar el conocimiento [rekoˈβɾaɾ el konoθiˈmjento] = prebrať sa
 3 V entorpecer [entoɾpeˈθeɾ], c>zc = prekážať
 3 AN ambulatorio [ambulaˈtoɾjo], ambulatoria = ambulantný
 3 AN hospitalario [ospitaˈlaɾjo], hospitalaria = stacionárny

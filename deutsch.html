@@ -29,6 +29,9 @@
           <select id="section" data-t-title="topic-title" hidden></select>
         </div>
         <div class="row">
+          <select id="posf" data-t-title="pos-filter-title"></select>
+        </div>
+        <div class="row">
           <span id="freq" class="freq-filter" data-t-title="freq-filter-title">
             <span class="freq-label">FREQ</span>
             <label class="chip" data-t-title="freq-1"><input type="checkbox" value="1" checked>1</label>
@@ -47,20 +50,15 @@
     </div>
   </header>
 
-  <!-- ---- GRAMMAR (engine/app.js): the welcome, the exercises, the ☰ sections ---- -->
+  <!-- ---- GRAMMAR (engine/app.js): the exercises, the ☰ sections ---- -->
   <section id="view-grammar">
     <!-- a newer version online (engine/offline.js, checked by itself at the start): one line over whatever is shown -->
     <p id="update-note" class="update-note" hidden><span id="update-text"></span> <button id="noteUpdate"></button></p>
-    <section id="welcome" class="welcome">
-      <h2 id="welcome-title"></h2>
-      <p id="welcome-text"></p>
-      <div id="welcome-stats" class="welcome-stats" hidden></div>
-      <button id="start" class="big" hidden data-t="learn">Learn ▶</button>
-    </section>
+    <p id="loading" class="loading-line"></p>
 
     <div id="trainer" hidden>
     <div class="controls">
-      <select id="kind" data-t-title="kind-title"><option value="words" data-t="words">Words</option><option value="forms" data-t="morphology">Morphology</option><option value="order" data-t="syntax">Syntax</option><option value="ladder" data-t="ladder">Ladder</option><option value="overview" data-t="overview">Overview</option></select>
+      <select id="kind" data-t-title="kind-title"><option value="words" data-t="words">Words</option><option value="forms" data-t="morphology">Morphology</option><option value="order" data-t="syntax">Syntax</option><option value="ladder" data-t="ladder">Ladder</option><option value="overview" data-t="overview">Overview</option><option value="rules" data-t="rules">Rules</option></select>
       <select id="level" data-t-title="freq-title">
         <option value="1">FREQ 1</option>
         <option value="2">FREQ 2</option>
@@ -70,6 +68,8 @@
       <select id="structure" class="filter" data-filter="structure" data-t-title="structure-title"><option value="all" data-t="all-structures">all structures</option></select>
       <select id="rule" class="filter" data-filter="rule" data-t-title="rule-title"><option value="all" data-t="all-forms">all forms</option></select>
       <select id="verbs" class="filter" data-filter="rule" data-t-title="verbs-title"><option value="all" data-t="all-verbs">all verbs</option><option value="irregular" data-t="irregular-verbs">irregular verbs</option></select>
+      <select id="rules-what" class="filter" data-filter="rules" data-t-title="lists-what-title"></select>
+      <select id="rules-type" class="filter" data-filter="rules" data-t-title="lists-type-title"></select>
       <span id="status"></span>
     </div>
     <nav id="modes"></nav>

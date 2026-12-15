@@ -35,7 +35,7 @@ const genderOf = (noun, num, rnd) => (num === "pl" ? "pl" : noun.article === "de
 const cap = (t) => ({ ...t, w: t.w.charAt(0).toUpperCase() + t.w.slice(1) });
 
 export async function loadSentences({ dict, base = "", level = 2, complexity = 2, stage = null, scenes: useScenes = true, rnd = Math.random, lang = "de" } = {}) {
-  await M.loadMorphology(base + "data/rules/de/morphology.txt");
+  await M.loadMorphology(base + "data/rules/de/");
   const meaning = await loadMeaning(base + "data/world/categories.txt", base + "generated/world/meaning.tsv", dict);
   // (the German grammar, and the world's lists -- of concepts: the everyday verbs, the states ... data/world/lists.txt)
   const syllabus = await (await fetch(base + "data/world/syllabus.txt")).text();   // (the shared syllabus: what a stage has learnt)

@@ -215,7 +215,6 @@
 2 N kask [kask], m, kaski = prilba
 3 N sztylet [ˈʂtɨlɛt], m, sztylety = dýka
 3 N włócznia [ˈvwutʂɲa], ż, włócznie = oštep
-3 PHR łuk i strzały [wuk i ˈstʂawɨ] = luk a šípy
 3 N celownik [tsɛˈlɔvɲik], m, celowniki = mieridlo
 3 N kopia [ˈkɔpʲa], ż, kopie = kopija
 3 N kord [kɔrt], m, kordy = kord

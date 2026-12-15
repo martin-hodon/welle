@@ -50,7 +50,7 @@ def leaf_def(name, desc, J, rib):
     """a general leaf: the branch's shape in its box (base at the bottom middle, tip at the top), a midrib"""
     return (f"{name} {desc} -- placed from its base to its tip (w its width, of its length; edge e outlines it): [1:1]\n"
             f'    + path "{J["shape"]["d"]}" from 0,0 to 100,100\n'
-            f"    + black line 0.5,0.97 0.5,{rib} w 0.018")
+            f"    + second line 0.5,0.97 0.5,{rib} w 0.018")
 
 
 def resample(P, n=12):
@@ -92,6 +92,9 @@ def branch_def(name, desc, J, leaf, fruit):
 
 def replace_defs(path, defs, drop=(), anchor=None):
     """drop the definitions named in defs or drop (and their lines after), put the new ones where the first of them was"""
+    for k, v in defs.items():                                         # (a definition's name and description: no colon but the one before its body)
+        head = v.split("\n")[0]; m = re.match(r"[\w.-]+ ([^\n]*?): (?:\[|[a-z#@(])", head)
+        if m and ":" in m.group(1): raise SystemExit(f"{k}: a colon in its description -- {m.group(1)[:80]}")
     L = open(path).read().split("\n"); out, skip, at = [], False, None
     for l in L:
         m = re.match(r"([\w.-]+)[ :]", l)

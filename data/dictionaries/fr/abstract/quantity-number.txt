@@ -72,7 +72,6 @@
 1 AN nombreux [nɔ̃ˈbʁø], nombreuse, nombreux/nombreuses = veľa
 1 AN beaucoup de [boˈku də] = veľa
 1 P beaucoup [boˈku] = mnohí
-1 PHR la plupart [la plyˈpaʁ] = väčšina
 1 AV plus [plys] = viac
 1 P plusieurs [plyˈzjœʁ] = niekoľko
 1 P quelques [kɛlk] = niekoľko
@@ -80,7 +79,6 @@
 1 AN peu de [pø də] = málo
 1 P peu [pø] = málo
 1 AV moins [mwɛ̃] = menej
-1 PHR le moins [lə mwɛ̃] = najmenej
 1 P tous [tus] = všetci
 1 P tout le monde [tu lə mɔ̃d] = všetci
 1 P tout [tu] = všetok
@@ -128,11 +126,9 @@
 
 # sums-and-parts
 1 N le couple [kupl], couples = pár
-1 PHR deux ou trois [dø u tʁwa] = niekoľko
 1 N le couple [kupl], couples = párik
 1 N la moyenne [mwaˈjɛn], moyennes = priemer (priemerná hodnota)
 1 AN moyen [mwaˈjɛ̃], moyenne = priemerný
-1 PHR en moyenne [ɑ̃ mwaˈjɛn] = v priemere
 1 N le reste [ʁɛst], restes = zvyšok
 1 V remplir [ʁɑ̃ˈpliʁ] = naplniť
 2 N la paire [pɛʁ], paires = pár

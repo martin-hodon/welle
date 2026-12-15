@@ -88,9 +88,15 @@ export async function loadMorphology(url) {
   const own = (verb) => {
     const v = irr.get(verb);
     if (!v?.like) return v ?? null;
-    const base = own(v.like), pre = verb.slice(0, verb.length - v.like.length);
+    const base = own(v.like);
+    // (the two words' differing beginnings: what is the same at their ends stays -- tradurre like produrre: tra- for
+    //  pro- (traduco); inscribir like escribir: ins- for es- (inscrito); a plain prefix: mantener like tener)
+    let k = 0;
+    while (k < verb.length && k < v.like.length && verb[verb.length - 1 - k] === v.like[v.like.length - 1 - k]) k++;
+    const pre = verb.slice(0, verb.length - k), old = v.like.slice(0, v.like.length - k);
     if (!base) return v;
-    const add = (x) => (Array.isArray(x) ? x.map((f) => (f === "-" ? f : pre + f)) : typeof x === "string" ? pre + x : x);
+    const swap = (f) => pre + (f.startsWith(old) ? f.slice(old.length) : f);
+    const add = (x) => (Array.isArray(x) ? x.map((f) => (f === "-" ? f : swap(f))) : typeof x === "string" ? swap(x) : x);
     return { ...Object.fromEntries(Object.entries(base).map(([k, x]) => [k, k === "model" ? x : add(x)])), ...Object.fromEntries(Object.entries(v).filter(([k]) => k !== "like")) };
   };
   const bare = (verb) => verb.replace(/rsi$/, "re").replace(/rsi$/, "re");   // (alzarsi -> alzare, sedersi -> sedere)

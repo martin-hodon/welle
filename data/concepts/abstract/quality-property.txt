@@ -20,6 +20,7 @@ AN pomalý : adverb pomaly
 AN zdĺhavý
 AN doživotný
 AN krátky : adverb krátko
+PHR stručne a jasne
 AN široký : adverb široko
 N šírka
 AN úzky
@@ -74,6 +75,7 @@ AN úchvatný : adverb úchvatne
 
 # bad-and-unpleasant
 AN zlý : adverb zle
+PHR ako-tak
 AN strašný : adverb strašne
 AN tragický : adverb tragicky
 AN zničujúci : adverb zničujúco
@@ -91,6 +93,7 @@ AN ničivý
 
 # importance-and-rank
 AN dôležitý
+PHR alfa a omega
 AN nedôležitý
 AN životne dôležitý
 PAR hlavný (v zloženinách)
@@ -208,6 +211,7 @@ AN prospešný
 
 # difficulty-and-risk
 AN jednoduchý : adverb jednoducho
+PHR bez problémov
 V zjednodušiť
 N jednoduchosť
 N zložitosť
@@ -294,6 +298,7 @@ AN špecifický : adverb špecificky
 
 # time-and-change
 AN predbežný : adverb predbežne
+PHR až do odvolania
 AN predčasný : adverb predčasne
 AN klesajúci
 AN stúpajúci
@@ -320,6 +325,7 @@ N klasik
 AN regionálny
 AN miestny
 AN všeobecný : adverb všeobecne
+PHR vo všeobecnosti
 AN humanitárny
 AN kontroverzný : adverb kontroverzne
 AN kulinársky
@@ -472,6 +478,7 @@ AN doplňujúci
 N doplnenie
 AN upratný
 AN hotový
+PHR celkom hotový
 AN neexistujúci
 AN vypredaný
 AN samostatný : adverb samostatne
@@ -549,6 +556,7 @@ AN udržateľný : adverb udržateľne
 N udržateľnosť
 AN neustály : adverb neustále
 AN obvyklý : adverb obvykle
+PHR bežné
 AN rapídny : adverb rapídne
 AN kontinuálny : adverb kontinuálne
 AN svižný : adverb svižne
@@ -567,6 +575,7 @@ N hlasitosť
 AN bezhlasný : adverb bezhlasne
 PRE podľa
 AN tichý (nehlučný) : adverb ticho
+PHR potichu
 AN krásny : adverb krásne
 AN nádherný : adverb nádherne
 AN neľúbivý
@@ -608,6 +617,7 @@ AV čo najviac
 AN istý : adverb iste
 N istota
 AN jasný : adverb jasne
+PHR jasne a zreteľne
 V objasniť
 N jasnosť
 AN presný : adverb presne
@@ -688,6 +698,10 @@ AN vysoko zložitý
 # amount-and-scope
 AN úplný (celkový) : adverb úplne
 AN celý
+PHR úplne
+PHR skrz-naskrz
+PHR s kožou aj chlpmi
+PHR celkovo
 AV čo najmenej
 AN celoštátny
 AN rozličný : adverb rozlične
@@ -767,6 +781,7 @@ AN blízko bydliska
 
 # domains-and-fields
 N chaos
+PHR hore nohami
 AN chaotický : adverb chaoticky
 AN queer
 AN operatívny : adverb operatívne
