@@ -1,4 +1,4 @@
-# data/voyages.csv -- the voyages of discovery, their routes (the historical map: js/voyages.js; checked by build/voyages.py)
+# data/voyages.csv -- the voyages of discovery, their routes (the historical map: code/js/map/voyages.js; checked by build/voyages.py)
 # [id] Name; who; for; from; to; what it found -- a voyage, then its route: the places in order, the dated ones as known
 # (a day, a month: 1497-07-08, 1497-07; the others between them by distance); by: the leg on from it over land, up a river or a fjord
 date,lon,lat,place,by

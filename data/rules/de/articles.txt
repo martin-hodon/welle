@@ -1,4 +1,4 @@
-# THE ARTICLES (js/deutsch/de/morph.js, with morphology.txt -- its notation): der die das, the der-words and the
+# THE ARTICLES (code/js/deutsch/de/morph.js, with morphology.txt -- its notation): der die das, the der-words and the
 # ein-words -- a stem and its endings by case x gender. Cells as in morphology.txt: cases nom | acc | dat | gen,
 # genders m | f | n | pl.
 

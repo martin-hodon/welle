@@ -1,7 +1,7 @@
 # THE RUSSIAN GRAMMAR TESTS: the language-free plans of de/rules/tests.txt (world/CLAUSES.md), each with the Russian
 # sentence ru/realize.js must make of it; the German and English it was written from above it, and the realizer's
 # sentence at the time the test was written (ru ... now) where a reviewer corrected it.
-# sentences.html?test=ru/rules/tests.txt&lang=ru runs them.
+# code/html/sentences.html?test=ru/rules/tests.txt&lang=ru runs them.
 
 
 # A1.1 the present, the verb second, a place

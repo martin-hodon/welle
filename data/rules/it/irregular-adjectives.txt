@@ -1,4 +1,4 @@
-# ITALIAN ADJECTIVES WITH A COMPARISON OF THEIR OWN (the Rules view's list: js/deutsch/engine/lists.js) -- `word =
+# ITALIAN ADJECTIVES WITH A COMPARISON OF THEIR OWN (the Rules view's list: code/js/deutsch/engine/lists.js) -- `word =
 # comparative / superlative`; most also by rule (più buono, buonissimo). The rest: più alto, il più alto (adjectives.txt).
 
 another word:

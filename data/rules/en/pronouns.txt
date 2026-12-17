@@ -1,4 +1,4 @@
-# THE PRONOUNS. Every `@pron:` row is the realizer's own (rules/en/neutral.txt `pron`, tools/deutsch/grammarcheck.mjs).
+# THE PRONOUNS. Every `@pron:` row is the realizer's own (rules/en/neutral.txt `pron`, tests/deutsch/grammarcheck.mjs).
 
 pron.personal:
 columns = subject | object | possessive | possessive pronoun | reflexive

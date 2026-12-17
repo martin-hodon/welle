@@ -18,7 +18,7 @@ committed); what the pages load, derived from them, is in `data/`.
 - **The Russian books** (`generated/books/ru/`): the texts are public domain, Wikisource's transcriptions CC BY-SA 4.0
   ("Wikisource contributors").
 
-## The map (`data/map/`, `data/flags/`; built by `tools/map/` from `local/map/raw/`)
+## The map (`data/map/`, `data/flags/`; built by `code/tools/map/` from `local/map/raw/`)
 
 | data | source | licence |
 |---|---|---|
@@ -30,19 +30,19 @@ committed); what the pages load, derived from them, is in `data/`.
 | airports | [OurAirports](https://ourairports.com/data/) (airports, scheduled service); [OpenFlights](https://openflights.org/data) routes (2014) | public domain; ODbL |
 | first-class roads | OSM's `highway=trunk` via Overture Maps' transportation theme | ODbL |
 | main lines | OSM via Overpass: `highway=motorway`, `highway=trunk` + `maxspeed`, `railway=rail` + `usage=main` / `highspeed=yes`, `man_made=pipeline` + `substance` | ODbL |
-| ecoregions, biomes, realms | [RESOLVE Ecoregions 2017](https://ecoregions.appspot.com/) (Dinerstein et al. 2017, *BioScience* 67:534), `tools/map/fetch_bio.sh` | CC BY 4.0 |
-| mountain ranges beyond Natural Earth's | [GMBA Mountain Inventory v2](https://www.earthenv.org/mountains) (Snethlage, Geschke, Ranipeta, Jetz, Yoccoz, Körner, Spehn, Fischer, Urbach 2022, *Scientific Data* 9:149), "standard" and "broad", `tools/map/gmba.py` | CC-BY 4.0 |
-| heights (ranges' and valleys' outlines) | [Terrain Tiles on AWS Open Data](https://registry.opendata.aws/terrain-tiles/) (Mapzen/Tilezen; SRTM, GMTED2010, ETOPO1 and others, see its attribution), `tools/map/dem.py` | per source: public domain / open (attribution) |
+| ecoregions, biomes, realms | [RESOLVE Ecoregions 2017](https://ecoregions.appspot.com/) (Dinerstein et al. 2017, *BioScience* 67:534), `code/tools/map/fetch_bio.sh` | CC BY 4.0 |
+| mountain ranges beyond Natural Earth's | [GMBA Mountain Inventory v2](https://www.earthenv.org/mountains) (Snethlage, Geschke, Ranipeta, Jetz, Yoccoz, Körner, Spehn, Fischer, Urbach 2022, *Scientific Data* 9:149), "standard" and "broad", `code/tools/map/gmba.py` | CC-BY 4.0 |
+| heights (ranges' and valleys' outlines) | [Terrain Tiles on AWS Open Data](https://registry.opendata.aws/terrain-tiles/) (Mapzen/Tilezen; SRTM, GMTED2010, ETOPO1 and others, see its attribution), `code/tools/map/dem.py` | per source: public domain / open (attribution) |
 | valleys | Wikidata (via QLever), `local/map/raw/wd_valleys.json` | CC0 |
-| historical borders | [CShapes 2.0](https://icr.ethz.ch/data/cshapes/) (Schvitz, Girardin, Rüegger, Weidmann, Cederman, Gleditsch 2022, *Journal of Conflict Resolution* 66:144), the shapes from its shapefile, `status` and `owner` from the copy in its R package, `tools/map/fetch_history.sh` | **CC BY-NC-SA 4.0** (non-commercial) |
+| historical borders | [CShapes 2.0](https://icr.ethz.ch/data/cshapes/) (Schvitz, Girardin, Rüegger, Weidmann, Cederman, Gleditsch 2022, *Journal of Conflict Resolution* 66:144), the shapes from its shapefile, `status` and `owner` from the copy in its R package, `code/tools/map/fetch_history.sh` | **CC BY-NC-SA 4.0** (non-commercial) |
 | historical borders before 1886 | [historical-basemaps](https://github.com/aourednik/historical-basemaps) (A. Ourednik and contributors): the world as mapped for 3000 BC … 1880, `NAME`, `SUBJECTO`, `BORDERPRECISION` | **GPL-3.0** |
-| historical events | Wikidata: what an event is (P31/P279), its date (P585, else P580, else P571, with precision and calendar), place (P625, else its location's, P276), what it is part of (P361), Wikipedia articles (via QLever), `tools/map/events.py` | CC0 |
+| historical events | Wikidata: what an event is (P31/P279), its date (P585, else P580, else P571, with precision and calendar), place (P625, else its location's, P276), what it is part of (P361), Wikipedia articles (via QLever), `code/tools/map/events.py` | CC0 |
 | wars and campaigns; rivers' lengths, areas' areas | Wikidata: part of (P361), start and end (P580, P582), what it is (P31); length (P2043), area (P2046), normalised to SI (via QLever) | CC0 |
-| tectonic plates | P. Bird 2003, *An updated digital model of plate boundaries*, G³ 4(3):1027 (PB2002), as converted by H. Ahlenius ([fraxen/tectonicplates](https://github.com/fraxen/tectonicplates)), `tools/map/fetch_plates.sh` | ODC-By 1.0 |
+| tectonic plates | P. Bird 2003, *An updated digital model of plate boundaries*, G³ 4(3):1027 (PB2002), as converted by H. Ahlenius ([fraxen/tectonicplates](https://github.com/fraxen/tectonicplates)), `code/tools/map/fetch_plates.sh` | ODC-By 1.0 |
 | time zones | [timezone-boundary-builder](https://github.com/evansiroky/timezone-boundary-builder) 2026f (E. Siroky and contributors; OSM boundaries): which zone each country and state is in; offsets from the IANA tz database (tzdata 2026f) | ODbL; public domain |
 | mines | [Wikidata](https://www.wikidata.org) (mines with a place, a country, what they yield and a Wikipedia article) | CC0 |
-| crops grown (states, countries) | [MapSPAM 2010 v2.0](https://doi.org/10.7910/DVN/PRFF8V) (IFPRI 2019, *Global Spatially-Disaggregated Crop Production Statistics Data for 2010*), production, all systems, `tools/map/stats.py` | CC BY 4.0 |
-| smaller crops: fruit, nuts, spices, vegetables (countries) | [FAOSTAT](https://www.fao.org/faostat/en/#data/map/QCL) (FAO, *Crops and livestock products*, bulk download of December 2025), production, latest year to 2024, `tools/map/stats.py` | CC BY 4.0 |
+| crops grown (states, countries) | [MapSPAM 2010 v2.0](https://doi.org/10.7910/DVN/PRFF8V) (IFPRI 2019, *Global Spatially-Disaggregated Crop Production Statistics Data for 2010*), production, all systems, `code/tools/map/stats.py` | CC BY 4.0 |
+| smaller crops: fruit, nuts, spices, vegetables (countries) | [FAOSTAT](https://www.fao.org/faostat/en/#data/map/QCL) (FAO, *Crops and livestock products*, bulk download of December 2025), production, latest year to 2024, `code/tools/map/stats.py` | CC BY 4.0 |
 | smaller crops (shares of states) | [IBGE SIDRA](https://sidra.ibge.gov.br) tables 1612, 1613 (Brazil, 2023); [Eurostat apro_cpshr](https://ec.europa.eu/eurostat/databrowser/view/apro_cpshr/default/table) with GISCO's NUTS 2021 label points | IBGE open data; CC BY 4.0 |
 | dams | [Wikidata](https://www.wikidata.org) (dams with a place and a country, in 4+ Wikipedias or 100 m+ tall) | CC0 |
 | mined (countries) | USGS Mineral Commodity Summaries and BGS World Mineral Statistics via [Our World in Data](https://ourworldindata.org/explorers/minerals) (minerals, 2026-11-09) | CC BY 4.0 |
@@ -50,10 +50,10 @@ committed); what the pages load, derived from them, is in `data/`.
 | voyages, ocean currents | written by hand from the voyages' accounts and the standard maps of the surface currents | -- |
 | parks' areas | OSM multipolygons via [QLever](https://qlever.dev/osm-planet) (osm2rdf) | ODbL |
 | areas, natural points, river names | [Natural Earth](https://www.naturalearthdata.com) 1:10m physical: marine polygons, geographic regions, elevation points, region points, rivers | public domain |
-| flags and coats of arms (`data/flags/`) | drawn here in the flag language (`js/flags/flags.js`), after the official drawings; Wikimedia Commons' drawings (`local/map/raw/flags_official/`) are only compared against, never shipped | ours; the emblems themselves are state symbols, mostly public domain |
+| flags and coats of arms (`data/flags/`) | drawn here in the flag language (`code/js/flags/flags.js`), after the official drawings; Wikimedia Commons' drawings (`local/map/raw/flags_official/`) are only compared against, never shipped | ours; the emblems themselves are state symbols, mostly public domain |
 | the paths of a few emblems (`path "…"` in `data/flags/`) | the official SVG drawings on Wikimedia Commons, their curves taken over as geometry (Kosovo's map, Iran's emblem, Tajikistan's crown, the Suns of May) | public domain (state symbols; Commons' tags) |
 
-## The sky (`generated/sky/`; built by `tools/sky/sky.py` from `local/sky/raw/`)
+## The sky (`generated/sky/`; built by `code/tools/sky/sky.py` from `local/sky/raw/`)
 
 | data | source | licence |
 |---|---|---|
@@ -86,14 +86,14 @@ committed); what the pages load, derived from them, is in `data/`.
 | element masses and isotopes (`generated/welle/elements.json`) | [Wikidata](https://www.wikidata.org) via QLever | CC0 |
 | the links to the map, the game, the maths and the atlas (`generated/welle/links.json`, `geo.json`, `back.json`) | made here from the map's data and the sibling apps | as the map |
 
-## Code by others (`js/lib/`)
+## Code by others (`code/js/lib/`)
 
 | file | project | licence |
 |---|---|---|
-| `js/lib/d3.min.js` | [d3](https://d3js.org) 7.9.0, Mike Bostock | ISC |
-| `js/lib/d3-geo-projection.min.js` | [d3-geo-projection](https://github.com/d3/d3-geo-projection) 4.0.0, Mike Bostock | ISC |
-| `js/lib/topojson-client.min.js` | [topojson-client](https://github.com/topojson/topojson-client) 3.1.0, Mike Bostock | ISC |
-| `js/lib/rbush.min.js` | [rbush](https://github.com/mourner/rbush) 3.0.1, Vladimir Agafonkin | MIT |
+| `code/js/lib/d3.min.js` | [d3](https://d3js.org) 7.9.0, Mike Bostock | ISC |
+| `code/js/lib/d3-geo-projection.min.js` | [d3-geo-projection](https://github.com/d3/d3-geo-projection) 4.0.0, Mike Bostock | ISC |
+| `code/js/lib/topojson-client.min.js` | [topojson-client](https://github.com/topojson/topojson-client) 3.1.0, Mike Bostock | ISC |
+| `code/js/lib/rbush.min.js` | [rbush](https://github.com/mourner/rbush) 3.0.1, Vladimir Agafonkin | MIT |
 | (the sky page) d3 7.9.0 from cdn.jsdelivr.net | d3 | ISC |
 
 Their licence texts: `ISC.txt` and `MIT.txt` beside this file.
@@ -102,6 +102,6 @@ Their licence texts: `ISC.txt` and `MIT.txt` beside this file.
 
 | data | what it is | licence |
 |---|---|---|
-| `data/signs/signs.txt` | road signs described as geometry, drawn by `js/signs/signs.js`; the designs follow each country's official sign rules (official works of state, not copyrightable as such) | welle's own |
+| `data/signs/signs.txt` | road signs described as geometry, drawn by `code/js/signs/signs.js`; the designs follow each country's official sign rules (official works of state, not copyrightable as such) | welle's own |
 | `data/ui/` | the pages' own words, per language | welle's own |
-| `generated/offline/` | the offline bundles: lists of the files above for the service worker (`tools/map/offline.py`, `tools/deutsch/`) -- no content of their own, each file keeps its own licence | as their files |
+| `generated/offline/` | the offline bundles: lists of the files above for the service worker (`code/tools/map/offline.py`, `code/tools/deutsch/`) -- no content of their own, each file keeps its own licence | as their files |

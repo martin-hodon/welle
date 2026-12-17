@@ -1,6 +1,6 @@
-# THE VERBS (js/deutsch/it/morph.js makes the forms; the irregular verbs' own: irregular.txt). A table a group, as the
-# Rules view shows it (js/deutsch/engine/grammarfile.js); every row with `@` is what the engine makes
-# (tools/deutsch/grammarcheck.mjs). The persons: io, tu, lui / lei / Lei, noi, voi, loro. Three classes: -are (parlare),
+# THE VERBS (code/js/deutsch/it/morph.js makes the forms; the irregular verbs' own: irregular.txt). A table a group, as the
+# Rules view shows it (code/js/deutsch/engine/grammarfile.js); every row with `@` is what the engine makes
+# (tests/deutsch/grammarcheck.mjs). The persons: io, tu, lui / lei / Lei, noi, voi, loro. Three classes: -are (parlare),
 # -ere (credere), -ire (dormire; many -ire verbs put -isc- before a stressed ending: finire, the dictionary's model isc).
 
 # ---- the simple tenses -------------------------------------------------------------------------------------------------

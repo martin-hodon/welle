@@ -1,0 +1,99 @@
+/* panes.css -- the LAYOUT (DESIGN.md "The four panes", code/js/welle/panes.js): the notes' tree on the left, what is navigated
+   in the middle, the text detail of the choice under it, its visual detail on the right. Each pane scrolls itself;
+   the page does not. Narrower the visual sits beside the text under the middle; on a phone both are a sheet. */
+html, body { height: 100%; }
+body { display: flex; flex-direction: column; overflow: hidden; }
+.top { position: relative; flex: none; }
+.layout {
+  --side-w: 250px; --viz-w: 36vw; --detail-h: 34vh;
+  flex: 1; min-height: 0; display: grid; position: relative;
+  grid-template-columns: var(--side-w) minmax(0, 1fr) var(--viz-w);
+  grid-template-rows: minmax(0, 1fr) var(--detail-h);
+  grid-template-areas: "side main viz" "side detail viz";
+}
+/* (views without a choice -- home, a folder, search, the timeline...: the middle alone) */
+body:not(.panes) .layout { grid-template-columns: var(--side-w) minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); grid-template-areas: "side main"; }
+body:not(.panes) #detail, body:not(.panes) #viz { display: none; }
+/* (folded to their bars -- on a wide screen only: a phone's sheet has no folds, so a fold left from a wide one is ignored) */
+@media (min-width: 821px) {
+  body.detail-shut .layout { --detail-h: 36px; }
+  body.viz-shut .layout { --viz-w: 40px; }
+}
+
+#side { grid-area: side; overflow-y: auto; padding: 14px 10px 30px 18px; border-right: 1px solid var(--line); }
+main { grid-area: main; min-width: 0; overflow-y: auto; padding: 22px 32px 80px; scroll-padding: 20px; }
+main > * { max-width: 1100px; }
+main[data-view="elements"] > *, main[data-view="tree"] > * { max-width: none; }
+
+/* ---- the two detail panes: a bar (what it is, its tabs, ▾ to fold it) and what scrolls under it ---- */
+.pane { position: relative; min-width: 0; min-height: 0; display: flex; flex-direction: column; background: var(--card); }
+#detail { grid-area: detail; border-top: 1px solid var(--line); }
+#viz { grid-area: viz; border-left: 1px solid var(--line); }
+.pane-bar { flex: none; display: flex; align-items: center; gap: 4px; min-height: 36px; padding: 4px 8px 4px 12px; border-bottom: 1px solid var(--line); font-size: 13px; overflow-x: auto; scrollbar-width: none; }
+.pane-title { font-weight: 650; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.pane-sub { color: var(--mute); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.pane-fold { margin-left: auto; flex: none; border: 0; background: none; color: var(--mute); font-size: 15px; width: 28px; height: 28px; border-radius: 6px; }
+.pane-fold:hover { background: var(--soft); color: var(--ink); }
+.pane-body { flex: 1; min-height: 0; overflow-y: auto; position: relative; }
+#detail > .pane-body { padding: 12px 22px 24px; }
+.pane-hint { color: var(--mute); font-size: 13.5px; padding: 26px 18px; text-align: center; line-height: 1.6; }
+@media (min-width: 821px) {
+  body.detail-shut #detail > .pane-body, body.viz-shut #viz .pane-body, body.viz-shut #viz .viz-tab, body.viz-shut #viz .pane-title { display: none; }
+  body.viz-shut #viz .pane-bar { flex-direction: column; border: 0; padding: 4px; }
+}
+
+/* the visual's tabs: one per way of seeing the choice (picture, molecule, map, 3D...) */
+.viz-tab { flex: none; border: 1px solid transparent; background: none; border-radius: 7px; padding: 4px 9px; color: var(--mute); font-size: 13px; white-space: nowrap; }
+.viz-tab:hover { background: var(--soft); color: var(--ink); }
+.viz-tab.on { background: var(--soft); color: var(--ink); border-color: var(--line); font-weight: 600; }
+.viz-tab .up { font-size: 10px; color: var(--mute); margin-left: 3px; }
+.viz-stage { position: absolute; inset: 0; display: flex; flex-direction: column; overflow: auto; }
+.viz-cap { flex: none; padding: 8px 14px; font-size: 12.5px; color: var(--mute); display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; }
+.viz-cap b { color: var(--ink); font-size: 14px; }
+.viz-cap a { color: var(--accent); }
+.viz-cap a.out { margin-left: auto; }
+/* (centred: a canvas, an svg, a 3D view; a lens that lays out as a list -- time, compare, kin -- is a block with
+   `place-items: normal` too: Chromium centres and shrinks a block's children by `justify-items` as well) */
+.viz-fill { flex: 1; min-height: 0; display: grid; place-items: center; position: relative; }
+.viz-fill > canvas, .viz-fill > svg, .viz-fill > img { max-width: 100%; max-height: 100%; }
+/* the kept frames of the other apps (code/js/welle/frames.js): over the stage, one shown */
+.viz-frames { position: absolute; inset: 0; pointer-events: none; }
+.viz-frames iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: var(--card); visibility: hidden; pointer-events: auto; }
+.viz-frames iframe.on { visibility: visible; }
+.viz-wait { position: absolute; inset: 0; display: grid; place-items: center; color: var(--mute); font-size: 13px; }
+
+/* the borders that size the panes, dragged (code/js/welle/panes.js) */
+.grip { position: absolute; z-index: 5; }
+#viz > .grip { left: -4px; top: 0; bottom: 0; width: 8px; cursor: col-resize; }
+#detail > .grip { top: -4px; left: 0; right: 0; height: 8px; cursor: row-resize; }
+.grip:hover, .grip.drag { background: color-mix(in srgb, var(--accent) 35%, transparent); }
+body.dragging { user-select: none; cursor: grabbing; }
+body.dragging iframe { pointer-events: none !important; }
+
+/* ---- narrower: no room for a column on the right -- the visual beside the text, under the middle ---- */
+@media (max-width: 1100px) {
+  .layout { --side-w: 220px; --viz-w: 44%; grid-template-areas: "side main main" "side detail viz"; grid-template-columns: var(--side-w) minmax(0, 1fr) var(--viz-w); --detail-h: 42vh; }
+  #viz { border-top: 1px solid var(--line); }
+  body.viz-shut .layout { --viz-w: 40px; }
+}
+
+/* ---- a phone: the folders a drawer, the choice a sheet over the bottom (× closes it) ---- */
+@media (max-width: 820px) {
+  .layout, body:not(.panes) .layout { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); grid-template-areas: "main"; }
+  main { padding: 16px 14px 60px; }
+  #menu { display: block; }
+  #tabs { display: none; }
+  .search { width: auto; flex: 1; }
+  #side { position: fixed; top: 58px; left: 0; bottom: 0; width: 280px; z-index: 30; background: var(--card); padding: 12px 10px 30px; transform: translateX(-105%); transition: transform .2s; border-right: 1px solid var(--line); }
+  body.drawer #side { transform: none; }
+  body.drawer #scrim { display: block; position: fixed; inset: 58px 0 0 0; background: #0005; z-index: 25; }
+  .side-tabs { display: grid !important; grid-template-columns: 1fr 1fr; gap: 4px; margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  #detail, #viz { display: none; }
+  body.panes.sheet #detail { display: flex; position: fixed; left: 0; right: 0; bottom: 0; height: 64dvh; z-index: 35; border-radius: 14px 14px 0 0; box-shadow: 0 -10px 30px #0003; }
+  body.panes.sheet #detail > .pane-body { padding: 0 14px 30px; }
+  body.panes.sheet #viz { display: flex; position: relative; height: 34dvh; border: 0; border-bottom: 1px solid var(--line); margin: 0 -14px 10px; }
+  .grip { display: none; }
+  #viz .pane-fold { display: none; }                                   /* (in the sheet: the sheet's × closes both) */
+  body.panes.sheet main { padding-bottom: 66dvh; scroll-padding-bottom: 66dvh; }   /* (the chosen line above the sheet) */
+}
+#scrim { display: none; }

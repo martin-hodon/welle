@@ -1,7 +1,7 @@
 # Sentences — German sentences made by rule
 
 Whole German sentences, grammatical and sensible, made from the dictionary with no recordings and no learned model:
-rules, tables and a graph of categories. `sentences.html` shows and speaks them (serve the folder, open
+rules, tables and a graph of categories. `code/html/sentences.html` shows and speaks them (serve the folder, open
 `localhost:8000/sentences.html`; `?dump=N&level=L` writes N of them as text).
 
     Der Hund frisst das Fleisch.
@@ -58,12 +58,12 @@ adjective and adverb has a line, identified by the word and its first Slovak mea
     V zumachen = zavrieť : person > A object +openable    +x: it must be x too (an affordance)
     V bellen = brechať : {Hund}                      only these nouns (a verb that narrow)
 
-`python3 tools/meaning.py [file]` checks it all: the graph (no cycles, everything reaches `entity`), every line against
+`python3 code/tools/deutsch/meaning.py [file]` checks it all: the graph (no cycles, everything reaches `entity`), every line against
 its dictionary file, every entry covered, a frame's preposition taking only the cases the dictionary gives it, and
 nothing TOO BROAD: no adjective for any `entity`, `abstract` or `concrete` thing, no verb whose subject or object may be
 any `entity`, `abstract` or `concrete` thing (they made most of the nonsense: "Das Quartal gelingt ihm", "hässlicher
 September") -- the real categories instead, a frame line each.
-`tools/compile.py` writes `../meaning.tsv` from it.
+`code/tools/deutsch/compile.py` writes `../meaning.tsv` from it.
 
 ## Grammar
 
@@ -104,7 +104,7 @@ frequency in texts.
 Deutschland. ... Wenn man mir das gesagt hätte, hätte ich den Brief, der gestern geschrieben worden war, nicht
 schicken müssen. -- each with the structure it is built from (its clauses, verbs, subjects, objects, tenses, moods,
 voices; format in trainer/realize.js). `createGenerator().realize(test)` makes the sentence from that structure with
-the same rules and morphology the planner uses; `sentences.html?test` runs them all and shows any that differ, word
+the same rules and morphology the planner uses; `code/html/sentences.html?test` runs them all and shows any that differ, word
 for word. A new construction gets its test sentence here first.
 
 ## What it makes
@@ -200,7 +200,7 @@ What is left is mostly ODD: verb-object pairs that are possible but stretched (M
 
 Categories keep each clause possible; they cannot make two clauses belong together (*Er beschloss das Gesetz und
 brachte einen Ball*). SCENE MODE (the default when `scenes.tsv` is there; `loadSentences({ scenes: false })` or
-`sentences.html?scenes=0` without it) adds two kinds of data, both plain text, compiled by `tools/scenes.py` into
+`code/html/sentences.html?scenes=0` without it) adds two kinds of data, both plain text, compiled by `code/tools/deutsch/scenes.py` into
 `../scenes.tsv` (`trainer/scenes.js` reads it):
 
 | what | data |
@@ -290,7 +290,7 @@ sentences at complexity 3, a blind critic -- measures each iteration; PENALTY = 
 | 8 | 194 | 95 | 11 | 0.390 | ~3100 + 1100 rechecked (~390); sentence adverbs in main clauses only; commands of everyday actions; relative clauses without es/future; nationality adjectives as one positive list |
 | 9 | 211 | 78 | 11 | 0.333 | ~2700 + 1181 rechecked (~330); frequency adverbs (nie too) of everyday verbs only; quantifiers on concrete nouns; dative plurals with an article; generic persons only where named; word lists match feminine forms |
 | 10 | 198 | 85 | 17 | 0.397 | ~2600 + 1233 rechecked (~340); `professional` CLOSED for adjectives; children do everyday things (child.verbs); owners kin and friends; participles before persons of a list; Konjunktiv II only with a condition or a wish; places only of everyday actions, none of directed verbs -- no gain (the benchmark grows to 600 from iteration 11) |
-| 11 | 442/600 | 147 | 11 | 0.282 (a-c .320) | ~2200 + 1233 rechecked (~250); benchmark 600 sentences (6 seeds); paired objects of things only; entweder of everyday things; dessen/deren kin and pets; als agrees in the passive; feelings uncounted; feminine nouns share the masculine person categories (checked by tools/meaning.py) |
+| 11 | 442/600 | 147 | 11 | 0.282 (a-c .320) | ~2200 + 1233 rechecked (~250); benchmark 600 sentences (6 seeds); paired objects of things only; entweder of everyday things; dessen/deren kin and pets; als agrees in the passive; feelings uncounted; feminine nouns share the masculine person categories (checked by code/tools/deutsch/meaning.py) |
 | 12 | 466/600 | 120 | 14 | 0.247 (a-c .263) | ~4400 lines (~230); first bench 0.367 (a regression), then: steps in time (nachdem, bevor, und dann) of everyday actions only, bevor in the main clause's time; quantifiers and pairs on things only; ranks (König, Papst) only where named; gut/wichtig no predicate of a person; du/ihr in the perfect; verbringen with a place |
 | 13 | 471/600 | 118 | 11 | 0.233 (a-c .253) | ~3700 lines (~320); a profession in a broad slot only doing its scene's own action; Herr, Dame, collectives (Menschheit, Nation), fame (Star, Weltmeister) only where named; role CLOSED for adjectives; no passive of a thing acting on a person; der first after wer; pronoun objects before a noun subject |
 | 14 | 456/600 | 134 | 10 | 0.257 (a-c .250) | 6000-sentence sample (~4700 pairs) + 623 clause LINK pairs judged by a conditions helper (tautologies and stretched reasons removed from conditions); no niemand/nichts where no negation is wanted -- no gain |
@@ -310,9 +310,9 @@ a plateau near 79% OK, 1-2% nonsense, under a strict critic. What the critic sti
 adjective-noun pairs (about two thirds), weak reasons (weil ... Zeit), stacked relative clauses. Open: the subject drop
 (..., und dann ...) and um ... zu are rare in scenes (they need everyday steps and goal chains in the conditions).
 
-    python3 tools/scenes.py              # check, compile scenes.tsv, coverage by FREQ
-    python3 tools/scenes.py --missing    # the nouns and verbs no setting has yet, by dictionary file
-    python3 tools/scenes.py --check F..  # check only these files
+    python3 code/tools/deutsch/scenes.py              # check, compile scenes.tsv, coverage by FREQ
+    python3 code/tools/deutsch/scenes.py --missing    # the nouns and verbs no setting has yet, by dictionary file
+    python3 code/tools/deutsch/scenes.py --check F..  # check only these files
 
 ## Not yet
 

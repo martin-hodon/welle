@@ -1,7 +1,7 @@
 # THE IRREGULAR COMPARISON (the grammar page's list, engine/lists.js): the adjectives and adverbs whose comparative and
 # superlative no rule makes -- the rule: + -er, am + -sten (schnell, schneller, am schnellsten; am ältesten after -d,
 # -t, -s, -z: adjectives.txt PATTERN sup-est). By group: a line `name:`, then a word a line, `word = comparative /
-# am superlative` -- the dictionary's (tools/deutsch/check.py: the same); an empty line ends a group.
+# am superlative` -- the dictionary's (code/tools/deutsch/check.py: the same); an empty line ends a group.
 
 another word:
 gut       = besser / am besten

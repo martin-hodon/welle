@@ -18,7 +18,7 @@ size         -- grand
 opinion      -- beau
 #   e.g. une voiture allemande rouge (the most defining nearest)
 
-# ---- the forms (js/deutsch/fr/morph.js adjForm; every `@` row is what it makes: tools/deutsch/grammarcheck.mjs) --------
+# ---- the forms (code/js/deutsch/fr/morph.js adjForm; every `@` row is what it makes: tests/deutsch/grammarcheck.mjs) --------
 # an adjective agrees with its noun: -e for the feminine, -s for the plural; most stand after the noun (une voiture
 # rouge), a few short common ones before (beau, bon, grand, petit, jeune, vieux, nouveau: une belle maison)
 adj.agreement:

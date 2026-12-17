@@ -1,4 +1,4 @@
-# THE PRONOUNS. Every `@pron:` row is the realizer's own (rules/pl/neutral.txt `pron`, tools/deutsch/grammarcheck.mjs).
+# THE PRONOUNS. Every `@pron:` row is the realizer's own (rules/pl/neutral.txt `pron`, tests/deutsch/grammarcheck.mjs).
 # Short forms (mi, cię, go, mu) unstressed; after a preposition the long forms with n- (do niego, z nią, o nim).
 
 pron.personal:

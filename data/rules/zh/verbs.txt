@@ -1,6 +1,6 @@
 # THE VERBS: a verb never changes -- 我去, 他去, 昨天去, 明天去. When and how an action happens: time words (昨天, 明天),
 # the aspect particles after the verb (zh/morph.js PARTICLES: 了 过 着) and helping words before it. A table a group, as
-# the Rules view shows it (js/deutsch/engine/grammarfile.js).
+# the Rules view shows it (code/js/deutsch/engine/grammarfile.js).
 
 # the ASPECT: 了 done (a change, a result), 过 ever done (an experience), 着 a lasting state; 在 going on now
 verb.aspect:

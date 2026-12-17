@@ -198,6 +198,7 @@
 3 V 嘟囔 [dūnang] = bľabotať
 3 V 咬|舌 [yǎoshé] = šušlať
 3 V 歪曲 [wāiqū] = skomoliť
+3 V 蹩脚地说 [biéjiǎode shuō] = hovoriť lámane
 
 # stating-and-explaining
 1 V 说明 [shuōmíng] = vysvetliť

@@ -41,10 +41,10 @@ What the rebuild is to change, why, and how -- written before any long step was 
   events, mines, dams, islands, ranges, deserts, peninsulas, areas, lakes and rivers. Same comments, header and grouping
   (`[XX] Country`, `{conurbation}` lines) in both. The old single file goes.
 - A row's KEY (what says it is the same row after a rebuild): its `wikidata`, else its `osm`, else its river id, else its name and
-  place. `tools/map/lists.py`: `read(list)` gives both files' text; `write(list, rows, render, key)` puts every row whose key
+  place. `code/tools/map/lists.py`: `read(list)` gives both files' text; `write(list, rows, render, key)` puts every row whose key
   is in the present `main` file there, the rest in `more`, and says how many of `main`'s keys were not found (a row gone
   or renamed in the source). Hand lines (`{...}`) stay in the file they are in.
-- The page (`js/map/data.js`): each list fetched as its two files; `main` parsed and drawn at once, the two merged when
+- The page (`code/js/map/data.js`): each list fetched as its two files; `main` parsed and drawn at once, the two merged when
   `more` comes -- the points' tree and the search index are built from the merged rows only.
   An order within a group (a mine's `rank` in its country) counts `main`'s rows first.
 
@@ -56,7 +56,7 @@ What the rebuild is to change, why, and how -- written before any long step was 
   river, lake, sea, ocean, inland; `mouth_id` the Wikidata item or river id; `lakes` the lakes it flows through (their rows
   in `world.txt` `@lakes`, as `shapes`).
 - `lakes.<main|more>.csv`: `name,kind,area_km2,countries,lon,lat,name_local,wikidata,shapes`; `world.txt` `@lakes` only shapes.
-- Where a river ends (`tools/map/riverlevels.py`): the downstream end of its longest line. On a river's line: that river.
+- Where a river ends (`code/tools/map/riverlevels.py`): the downstream end of its longest line. On a river's line: that river.
   On a lake shore: that lake. On the coast: the smallest named water area of the map (`@areas`, mask water -- a gulf
   before its sea before its ocean) that holds a point just off the coast there; kind `ocean` when that is an ocean.
   Otherwise inland. Wikidata's `P403` (mouth of the watercourse; cached) names it where the map has no name there.
@@ -97,7 +97,7 @@ crossings. `lite.py`'s and `small.py`'s untangle and cut-short mends then find n
 
 ### Borders on rivers and the coast (item 6)
 
-A new stage, `tools/map/borders.py`, after `rivernet.py` (it needs the rivers' final lines): for each border arc of
+A new stage, `code/tools/map/borders.py`, after `rivernet.py` (it needs the rivers' final lines): for each border arc of
 `world.topo.json`, the stretches whose points all lie within `ON_RIVER_KM` (0.6 km, or half the river's width and
 0.3 km, the more) of one river's line, for `MIN_ON_KM` (3 km) or more, are replaced by that river's own points between
 where the stretch starts and ends -- the arc's ends (its junctions) stay where they are. A replacement that would cross
@@ -108,7 +108,7 @@ Cities: every city within `CITY_KM` (10 km) of a border -- its country's and, wh
 fixes the border's points within `KEEP_KM` (3 km) of it, in `lite.py` and `small.py`; `mapcheck.py` checks each such city
 lies in its own country (and state) in every copy, and the thinning gives back points till it does.
 
-### Checks: `tools/map/mapcheck.py`
+### Checks: `tests/map/mapcheck.py`
 
 Run after `small.py`, for each copy: crossings between lines; mouths shared; cities on their side; polygons as d3 reads
 them (no area over half the globe); spikes of no width; every list's main/more keys unique and the merged list equal to
@@ -116,7 +116,7 @@ what the tool wrote.
 
 ## As built (2026-12-10)
 
-- `tools/map/thin.py`: keep_points (tip rule), snap (turn-keeping), unsnap (write.py's rounding), uncross, near_points.
+- `code/tools/map/thin.py`: keep_points (tip rule), snap (turn-keeping), unsnap (write.py's rounding), uncross, near_points.
 - `write.py` quantize: unsnap. `lite.py`: thin.keep_points; world's lines uncrossed with the rivers taking part, the
   rivers' then with the world's frozen; border points within `CITY_KEEP_KM` (3 km) of a city fixed; `rivers` in SHARE.
 - `borders.py`: dry run -- 1,157 river ends tied into lake shores, 3,674 border stretches (110,000 km) onto rivers;
@@ -131,7 +131,7 @@ what the tool wrote.
 - Baseline of mapcheck on the build before (light / small / xsmall): crossings of the frame or a river over the coast
   21,481 / 5,875 / 558; 3 / ? / 44 cities by a border in another country than in the full map.
 
-## Result (2026-12-10, `tools/map/mapcheck.py` after the rebuild; before -> after)
+## Result (2026-12-10, `tests/map/mapcheck.py` after the rebuild; before -> after)
 
 | | light (data/map) | small | xsmall |
 |---|---|---|---|

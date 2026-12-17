@@ -16,7 +16,7 @@ material     -- wooden
 noun         -- table
 #   e.g. a lovely big old red German wooden table
 
-# ---- the forms (js/deutsch/en/morph.js compare; every `@` row is what it makes: tools/deutsch/grammarcheck.mjs) --------
+# ---- the forms (code/js/deutsch/en/morph.js compare; every `@` row is what it makes: tests/deutsch/grammarcheck.mjs) --------
 # an adjective never changes for its noun; it stands before it (a red car) or after be (the car is red)
 # the comparison: -er, -est for a word of one syllable and of two ending in -y; more, most for the others
 adj.comparison:

@@ -4,8 +4,8 @@
 # full or large data no page loads: downloads (local/*/raw), intermediate builds (local/map/work), full-detail
 # layers (local/map/full), corpora and recordings (local/language), the notes' old downloads, the Python venv
 /local/
-# the Rust build's output (rust/mapgeo/build.sh writes js/map/mapgeo.wasm, which is committed)
-/rust/mapgeo/target/
+# the Rust build's output (code/rust/mapgeo/build.sh writes code/js/map/mapgeo.wasm, which is committed)
+/code/rust/mapgeo/target/
 __pycache__/
 *.pyc
 .tmp*

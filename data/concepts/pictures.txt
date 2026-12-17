@@ -1,7 +1,7 @@
 # pictures.txt -- WHICH CONCEPT HAS WHICH PICTURE (engine/pictures.js): a line each, `POS concept = spec` -- the concept
 # as data.js keys it (the part of speech, the first Slovak word of its meaning), the spec a scene of engine/pictscenes.js:
 # its name, then its arguments (`count 7`, `tl never`, `dim tall big`, `move swap`). Many concepts may share one scene.
-# tools/pictures.html shows them all; tools/checkpictures.mjs checks that every spec draws and every concept exists.
+# code/tools/deutsch/pictures.html shows them all; tests/deutsch/checkpictures.mjs checks that every spec draws and every concept exists.
 
 
 # ---- place: a ball and a box

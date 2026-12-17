@@ -1,5 +1,5 @@
 # THE ARTICLES: a / an (one of many, said for the first time), the (the one we know); none for a general plural or an
-# uncountable noun. Every `@det:` row is the realizer's own (rules/en/neutral.txt `det`, tools/deutsch/grammarcheck.mjs).
+# uncountable noun. Every `@det:` row is the realizer's own (rules/en/neutral.txt `det`, tests/deutsch/grammarcheck.mjs).
 
 art.articles:
 the @det:def = the

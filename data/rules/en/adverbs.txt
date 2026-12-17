@@ -1,4 +1,4 @@
-# adjectives whose adverb the rule (tools/adverbs.py) must not make: `ADJ = -` (hardly is not hard's adverb; longly is no word)
+# adjectives whose adverb the rule (code/tools/deutsch/adverbs.py) must not make: `ADJ = -` (hardly is not hard's adverb; longly is no word)
 Slovak = -
 above-average = -
 accurate = -

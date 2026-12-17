@@ -4,31 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>welle</title>
-<!-- WELLE: the notes of /home/martin/store/welle read (build/index.py -> data/), never written; README.md -->
-<link rel="stylesheet" href="css/welle/base.css">
-<link rel="stylesheet" href="css/welle/panes.css">
-<link rel="stylesheet" href="css/welle/reader.css">
-<link rel="stylesheet" href="css/welle/views.css">
-<link rel="stylesheet" href="css/welle/chem.css">
-<link rel="stylesheet" href="css/welle/tree.css">
-<link rel="stylesheet" href="css/welle/lenses.css">
+<!-- THE WAY IN: welle's pages are in code/html/ (README.md); this lists them. An old address of the notes
+     (index.html#/notes/...) goes on to them. -->
+<script>if (location.hash.startsWith("#/")) location.replace("code/html/notes.html" + location.hash);</script>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 17px/1.5 system-ui, sans-serif; max-width: 30rem; margin: 3rem auto; padding: 0 1rem; }
+  a { display: block; padding: 0.35rem 0; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+</style>
 </head>
-<body data-view="home">
-  <header class="top">
-    <button id="menu" title="folders">☰</button>
-    <a class="brand" href="#/">welle</a>
-    <nav id="tabs"><a href="#/">Home</a><a href="#/timeline">Timeline</a><a href="#/index/A">A–Z</a><a href="#/cards">Cards</a><a href="#/gallery">Gallery</a><a href="#/elements">Elements</a><a href="#/tree">Tree</a><a href="signs.html">Signs</a></nav>
-    <div class="search"><input id="q" type="search" autocomplete="off" spellcheck="false"><div id="found" hidden></div></div>
-  </header>
-  <div class="layout">
-    <aside id="side"><input id="tree-filter" type="search" placeholder="filter files…"><div id="tree"></div><div id="built"></div></aside>
-    <main id="main"><div id="loading">loading the notes…</div></main>
-    <section id="detail" class="pane" aria-label="the text of what is chosen"></section>
-    <section id="viz" class="pane" aria-label="what is chosen, shown"></section>
-  </div>
-  <div id="scrim"></div>
-  <div id="pop" hidden></div>
-  <script type="module" src="js/welle/main.js"></script>
-<script src="js/nav.js" data-brand=".brand"></script>
+<body>
+<h1>welle</h1>
+<a href="code/html/notes.html">📝 Notes</a>
+<a href="code/html/map.html">🗺️ Map</a>
+<a href="code/html/flags.html">🏳️ Flags</a>
+<a href="code/html/sky.html">✨ Sky</a>
+<a href="code/html/signs.html">🚸 Road signs</a>
+<a href="code/html/deutsch.html#grammar">🎓 Trainer</a>
+<a href="code/html/deutsch.html#dictionary">📖 Dictionary</a>
+<a href="code/html/deutsch.html#reading">📄 Reading</a>
 </body>
 </html>

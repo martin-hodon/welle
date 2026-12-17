@@ -1,4 +1,79 @@
-# data/map/airports.main.csv -- the international airports (tools/map/points.py): [XX] Name a country, its airports under it, the
+# data/map/airports.main.csv -- the international airports (code/tools/map/points.py): [XX] Name a country, its airports under it, the
 # busiest first; passengers a year, each airport's latest known (Wikidata P3872), to two digits (k, M); level 1-3 by them
 # main: the rows moved here by hand from the .more.csv beside it -- the most important; the page reads this file first
 name,lon,lat,iata,icao,city,level,passengers,region
+
+[AT] Austria
+Vienna International Airport,16.57,48.11,VIE,LOWW,Vienna,1,33M,AT-3
+
+[CY] Cyprus
+Larnaca International Airport,33.625,34.875,LCA,LCLK,Larnaca,2,8.1M,
+Paphos International Airport,32.486,34.718,PFO,LCPH,Paphos,3,3.2M,
+
+[CZ] Czechia
+Václav Havel Airport Prague,14.26,50.101,PRG,LKPR,Prague,2,18M,CZ-10
+
+[EG] Egypt
+Cairo International Airport,31.397,30.112,CAI,HECA,Cairo,1,31M,EG-C
+Hurghada International Airport,33.797,27.177,HRG,HEGN,Hurghada,2,11M,EG-BA
+Sharm El Sheikh International Airport,34.395,27.977,SSH,HESH,Sharm El Sheikh,2,9M,EG-JS
+Marsa Alam International Airport,34.592,25.556,RMF,HEMA,Marsa Alam,3,2.8M,EG-BA
+
+[FI] Finland
+Helsinki Vantaa Airport,24.963,60.318,HEL,EFHK,Helsinki (Vantaa),2,16M,FI-18
+
+[FR] France
+Charles de Gaulle International Airport,2.554,49.009,CDG,LFPG,"Paris (Roissy-en-France, Val-d'Oise)",1,72M,FR-IDF
+Paris-Orly Airport,2.359,48.729,ORY,LFPO,"Paris (Orly, Val-de-Marne)",1,32M,FR-IDF
+
+[DE] Germany
+Frankfurt Main Airport,8.558,50.027,FRA,EDDF,Frankfurt am Main,1,62M,DE-HE
+Munich Airport,11.786,48.354,MUC,EDDM,Munich,1,42M,DE-BY
+Düsseldorf Airport,6.767,51.29,DUS,EDDL,Düsseldorf,1,26M,DE-NW
+Berlin Brandenburg Airport,13.502,52.362,BER,EDDB,Berlin,1,25M,DE-BB
+Hamburg Helmut Schmidt Airport,9.988,53.63,HAM,EDDH,Hamburg,2,15M,DE-HH
+Cologne Bonn Airport,7.143,50.866,CGN,EDDK,Köln (Cologne),2,13M,DE-NW
+Stuttgart Airport,9.222,48.69,STR,EDDS,Stuttgart,2,9.1M,DE-BW
+Hannover Airport,9.685,52.461,HAJ,EDDV,Hannover,2,5.3M,DE-NI
+Nuremberg Airport,11.078,49.499,NUE,EDDN,Nuremberg,3,4.5M,DE-BY
+Memmingen Allgau Airport,10.238,47.988,FMM,EDJA,Memmingen,3,3.2M,DE-BY
+
+[GR] Greece
+Athens Eleftherios Venizelos International Airport,23.945,37.936,ATH,LGAV,Spata-Artemida,1,26M,GR-I
+
+[HU] Hungary
+Budapest Liszt Ferenc International Airport,19.262,47.43,BUD,LHBP,Budapest,2,18M,HU-PE
+
+[NL] Netherlands
+Amsterdam Airport Schiphol,4.764,52.309,AMS,EHAM,Amsterdam,1,67M,NL-NH
+
+[PT] Portugal
+Lisbon Humberto Delgado Airport,-9.136,38.781,LIS,LPPT,Lisbon,1,31M,PT-11
+
+[RE] Réunion
+Roland Garros Airport,55.519,-20.89,RUN,FMEE,Sainte-Marie,3,2.5M,
+
+[SG] Singapore
+Singapore Changi Airport,103.994,1.35,SIN,WSSS,Singapore,1,68M,
+
+[SK] Slovakia
+M. R. Štefánik Airport,17.213,48.17,BTS,LZIB,Bratislava,3,2.3M,SK-BL
+
+[ES] Spain
+Adolfo Suárez Madrid–Barajas Airport,-3.572,40.493,MAD,LEMD,Madrid,1,66M,ES-MD
+Josep Tarradellas Barcelona-El Prat Airport,2.078,41.297,BCN,LEBL,Barcelona,1,57M,ES-CT
+Palma de Mallorca Airport,2.739,39.552,PMI,LEPA,Palma de Mallorca,1,34M,ES-IB
+Málaga-Costa del Sol Airport,-4.499,36.675,AGP,LEMG,Málaga,1,27M,ES-AN
+Gran Canaria Airport,-15.387,27.932,LPA,GCLP,Gran Canaria Island,2,16M,ES-CN
+Valencia Airport,-0.481,39.489,VLC,LEVC,Valencia,2,12M,ES-VC
+Tenerife Sur Airport,-16.573,28.044,TFS,GCTS,Tenerife,2,11M,ES-CN
+Seville Airport,-5.893,37.418,SVQ,LEZL,Seville,2,9.7M,ES-AN
+Ibiza Airport,1.373,38.873,IBZ,LEIB,Ibiza (Eivissa),2,9.1M,ES-IB
+César Manrique-Lanzarote Airport,-13.605,28.945,ACE,GCRR,San Bartolomé,2,8.9M,ES-CN
+Fuerteventura Airport,-13.864,28.453,FUE,GCFV,El Matorral,2,6.9M,ES-CN
+Tenerife Norte-Ciudad de La Laguna Airport,-16.342,28.483,TFN,GCXO,Tenerife,2,5.8M,ES-CN
+La Palma Airport,-17.756,28.626,SPC,GCLA,"Sta Cruz de la Palma, La Palma Island",3,1.5M,ES-CN
+
+[TR] Turkey
+İstanbul Airport,28.732,41.275,IST,LTFM,Istanbul,1,84M,TR-34
+Istanbul Sabiha Gökçen International Airport,29.309,40.899,SAW,LTFJ,"Pendik, Istanbul",1,48M,TR-34

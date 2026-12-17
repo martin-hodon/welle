@@ -1,3 +1,3 @@
 # de/sounds.txt -- German has no spelling-to-sound rules here: the dictionary gives every word's IPA itself (dict.tsv),
-# so a word read in a text (js/deutsch/engine/reading.js) or looked up is said from its entry. (The file is here so the
-# loader, js/deutsch/engine/sounds.js, finds every language's; empty rules: no guess for a word the dictionary lacks.)
+# so a word read in a text (code/js/deutsch/engine/reading.js) or looked up is said from its entry. (The file is here so the
+# loader, code/js/deutsch/engine/sounds.js, finds every language's; empty rules: no guess for a word the dictionary lacks.)

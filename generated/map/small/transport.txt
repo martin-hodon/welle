@@ -1,4 +1,4 @@
-# transport: a small copy of generated/map/transport.txt (points on a grid of 2 decimals, those ranked under 5 km left out -- discrete curve evolution --, rings under 25 km2 too; tools/map/small.py)
+# transport: a small copy of generated/map/transport.txt (points on a grid of 2 decimals, those ranked under 5 km left out -- discrete curve evolution --, rings under 25 km2 too; code/tools/map/small.py)
 grid 0.01 -180 -90
 @arcs
 28738 13084 -22 9 -66 -20 -34 -33 -45 -3 -58 14 -14 13 -29 6 -38 28 -4 20 -96 36 -24 20 -58 25 -22 -4 -74 7 -32 -14 -65 -4 -250 18 -104 -17 -81 16 -57 25

@@ -1,5 +1,5 @@
 # THE PREPOSITIONS (the words that take one: the Rules view's list, from the dictionary). A table a group, as the
-# Rules view shows it (js/deutsch/engine/grammarfile.js).
+# Rules view shows it (code/js/deutsch/engine/grammarfile.js).
 
 # IN an area or a space, ON a surface or a line, AT a point
 prep.place:

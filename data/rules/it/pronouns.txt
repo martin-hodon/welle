@@ -1,4 +1,4 @@
-# THE PRONOUNS. Every `@pron:` row is the realizer's own (rules/it/neutral.txt `pron`, tools/deutsch/grammarcheck.mjs).
+# THE PRONOUNS. Every `@pron:` row is the realizer's own (rules/it/neutral.txt `pron`, tests/deutsch/grammarcheck.mjs).
 
 # the subject is usually left out (parlo = I speak); the stressed form after a preposition, for stress (con me, a lui)
 pron.personal:

@@ -1,4 +1,4 @@
-# PROPERTIES (tools/world.py): what a place, a thing or the weather can be like, and the words for it -- each value
+# PROPERTIES (code/tools/deutsch/world.py): what a place, a thing or the weather can be like, and the words for it -- each value
 # an adjective of the dictionary (its valence: sentences/valence.txt). The places (places/*.txt), the weather
 # (weather.txt) and the rules (rules.txt) use these names and values only; a story says them ("Die Küche war hell.").
 #     PROPERTY name : low < ... < high ; of what it is said of     (a scale)

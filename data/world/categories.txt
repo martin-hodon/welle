@@ -8,7 +8,7 @@
 # `openable : concrete = V otvoriť`) -- the dictionary shows the category by that concept's word in the language, and
 # that word's entry lists the category's direct members.
 #
-# DIRECTIVES (tools/meaning.py and trainer/meaning.js read them):
+# DIRECTIVES (code/tools/deutsch/meaning.py and trainer/meaning.js read them):
 #   BUCKET: categories too mixed to be a verb's subject or slot alone -- such a frame names a subcategory, adds an
 #           affordance (+x) or lists its nouns ({Geburtstag|Hochzeit}); the checker says where
 #   CLOSED: categories an adjective reaches only by naming them (or one under them): "alt : person, object" is said of

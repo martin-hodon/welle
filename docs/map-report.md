@@ -27,7 +27,7 @@ the rounds found, most useful first. Nothing here is committed.
 - **New flag:** Saba (XS).
 - **Library change:** a `ring` or `disc` now takes `rot`, so a ring with `size w,h` turns into a tilted ellipse.
 - **Verified:** 1054 definitions, `lib.errors` empty, each renders; none is over 5,000 characters.
-- **Docs:** README, flags.html and tools/map/flagraster.py's docstring are updated.
+- **Docs:** README, code/html/flags.html and code/tools/map/flagraster.py's docstring are updated.
   - Tracing is now only for figures that aren't made of parts: Andalusia's Hercules (`es-an-*`) and Zambia's eagle.
 
 ## Flags still to do

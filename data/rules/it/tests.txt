@@ -1,6 +1,6 @@
 # THE ITALIAN GRAMMAR TESTS: the language-free plans of de/rules/tests.txt (world/CLAUSES.md), each with the Italian
 # sentence it/realize.js must make of it -- standard Italian; the German and English it was written from above it.
-# sentences.html?test=it/rules/tests.txt&lang=it runs them.
+# code/html/sentences.html?test=it/rules/tests.txt&lang=it runs them.
 
 # A1.1 the present, the verb second, a place
 # de: Ich wohne in Deutschland.

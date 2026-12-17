@@ -23,6 +23,7 @@ N prítok
 N koryto rieky
 V tiecť
 N rybník
+N jazierko -- malá, často stojatá voda, menšia ako rybník
 N potok
 N horský potok
 N zátoka

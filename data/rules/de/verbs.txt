@@ -1,4 +1,4 @@
-# THE VERBS (js/deutsch/de/morph.js, with morphology.txt -- its notation: the RULES): the endings by person for each
+# THE VERBS (code/js/deutsch/de/morph.js, with morphology.txt -- its notation: the RULES): the endings by person for each
 # form, the verbs with forms of their own, the prefixes, the modals. The irregular verbs' forms are the dictionary's
 # (listed in irregular-verbs.txt); the tenses of more than one verb at the end.
 

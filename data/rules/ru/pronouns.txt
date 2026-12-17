@@ -1,4 +1,4 @@
-# THE PRONOUNS. Every `@pron:` row is the realizer's own (rules/ru/neutral.txt `pron`, tools/deutsch/grammarcheck.mjs).
+# THE PRONOUNS. Every `@pron:` row is the realizer's own (rules/ru/neutral.txt `pron`, tests/deutsch/grammarcheck.mjs).
 # After a preposition он, она, оно, они take н- (к нему, с ней, о них).
 
 pron.personal:

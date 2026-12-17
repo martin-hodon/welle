@@ -37,13 +37,13 @@ two or more); a noun's IPA without its article.
 A phrase (`PHR`) does not stand among the words: it is in `data/phrases/fr.txt`, under its topic's `# folder/file` heading (as German).
 
 The trainer drills a concept in any pair of languages (Slovak included), and French irregular verbs. The concept index
-and the world: `../DESIGN.md`. Checked and compiled by `python3 tools/words.py fr [--compile]`.
+and the world: `../DESIGN.md`. Checked and compiled by `python3 code/tools/deutsch/words.py fr [--compile]`.
 
 ## Derived adverbs
 
-An adjective concept of the index may declare its adverb (`AN dobrý : adverb dobre`, tools/concepts.py). This language
+An adjective concept of the index may declare its adverb (`AN dobrý : adverb dobre`, code/tools/deutsch/concepts.py). This language
 says the adverb concept by an explicit `AV` line where it has one; where it has none and the language has an adverb
-rule (tools/adverbs.py: English -ly, German and Chinese the adjective itself, Spanish and Italian -mente), the
+rule (code/tools/deutsch/adverbs.py: English -ly, German and Chinese the adjective itself, Spanish and Italian -mente), the
 compile derives a line from every adjective word of the parent concept (shown as a derived word of the adjective's
 family). `rules/adverbs.txt` silences the rule for an adjective whose derived word is wrong or means something else
 (`hard = -`: hardly is not hard's adverb); French, Russian and Polish have no rule, their adverbs are all written.

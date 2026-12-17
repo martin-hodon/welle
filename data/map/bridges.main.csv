@@ -1,4 +1,4 @@
-# data/map/bridges.main.csv -- the world's great and famous bridges: Wikidata's in 12 Wikipedias or more, 2 km long or with a span of 300 m (tools/map/bridges.py)
+# data/map/bridges.main.csv -- the world's great and famous bridges: Wikidata's in 12 Wikipedias or more, 2 km long or with a span of 300 m (code/tools/map/bridges.py)
 # [XX] Name: a country, its bridges under it, the best known first; kind: suspension, cable-stayed, arch, truss, cantilever, beam, viaduct,
 # aqueduct, covered, movable, pontoon, bridge; length, span: metres; opened: a year; lon1,lat1,lon2,lat2: its ends (OSM; none: a point)
 # main: the rows moved here by hand from the .more.csv beside it -- the most important; the page reads this file first

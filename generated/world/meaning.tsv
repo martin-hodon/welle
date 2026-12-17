@@ -7987,6 +7987,7 @@ AN	kritický	person,information,state
 N	poradenstvo	activity		
 N	poradca	professional		
 V	koktať		person	
+V	hovoriť lámane		person	patient|{jazyk (reč)|cudzí jazyk|nemčina}
 V	nadávať		person	opponent|{šéf|sused|susedka|kolega|kolegyňa|učiteľ|politik|rozhodca}
 V	nadávať		person	opponent|{vláda|zdravotná poisťovňa|obec|mesto|polícia|banka|firma|škola|úrad}
 V	nadávať		person	opponent|{zákon|pravidlo|nariadenie|predpis|zákaz}
@@ -12733,6 +12734,7 @@ N	koryto rieky	landscape
 V	tiecť		liquid	
 V	tiecť		{rieka|potok|prúd|kanál}	
 N	rybník	water-body	an	
+N	jazierko	water-body	an	
 N	potok	water-body	an	
 N	horský potok	water-body		
 N	zátoka	water-body		

@@ -15,7 +15,7 @@ that change (the plate was dirty; now it is clean).
     settings.txt, scenes/*, conditions*    scenes.js                where words belong; what actions need, give
     valence.txt                            scenes.js                good / bad (feelings, comments, consistency)
     situations/*.txt                       scenes.js                concrete scenes: place, people, wants, troubles
-    world/properties.txt                   tools/world.py           what places, things, weather can be (scales)
+    world/properties.txt                   code/tools/deutsch/world.py           what places, things, weather can be (scales)
     world/places/*.txt                     scenes.js world          each place's sheet: in/out, properties, things
     world/weather.txt, rules.txt           story.js climate()       season, weather; what follows (heiß -> durstig)
     world/people.txt, cast.txt             story.js WHO             traits, tastes; the 16 actors' sheets; SHOWS: a
@@ -59,7 +59,7 @@ STATE, the action it makes one want, said as after "sie wollte ..." -- bare (Bro
 -- and the things the action needs; `trouble`: what can go wrong with a thing (an OBJSTATE) and the action that mends
 it (`by` who); `lack`: a thing she may not have and where she gets it (lack Mehl : Supermarkt -- the errand plot).
 The ONE coupling that makes a story is that the trouble (or the lack) hits a thing the wanted action uses.
-tools/scenes.py reads and checks every word and compiles the blocks into scenes.tsv (a want as its fields: state,
+code/tools/deutsch/scenes.py reads and checks every word and compiles the blocks into scenes.tsv (a want as its fields: state,
 verb, object, article, number, uses); scenes.situations() gives them to the stories. A state the data marks `wish`
 is said only with its wish (Er hatte Lust, einen Film zu sehen); a `default` state is no motive.
 
@@ -81,7 +81,7 @@ summer); the weather (outside: the place's own as the season has it; bad weather
 the RULES that fire on the place's and the weather's properties -- a motive WITH its cause (Es war heiß. Sie war
 durstig.), a trouble with its cause (Es regnete. Bald wurde das Holz nass.), what she wears. The wish is chosen
 weighted by what the rules cause and what she likes. A thing the place's sheet lists is there at once (die Dusche of
-a bathroom); a role the sheet's people list is there to be called (Also rief sie den Bademeister.). tools/world.py
+a bathroom); a role the sheet's people list is there to be called (Also rief sie den Bademeister.). code/tools/deutsch/world.py
 checks every word and compiles the sheets into scenes.tsv.
 
 LESSON (benches 5 and 8): a detail must EARN its place -- a feature, a plan, a job, a past action, an introduced
@@ -267,7 +267,7 @@ Later rounds (2026-10-10, same day):
     26      scene openings, 74 situations built for procedures, data audit  0.54      0.415
     27      heat only when hot, endings only after tension, fixes           0.56      0.376
     28      pronoun continuity, side tasks (während), urgent orders         0.54      0.408
-KITCHEN BENCH (the passage's own domain: only `order` stories -- sentences.html?story=8&plot=order; rounds/sbench.sh
+KITCHEN BENCH (the passage's own domain: only `order` stories -- code/html/sentences.html?story=8&plot=order; rounds/sbench.sh
 with PLOT=order): o1 0.92 (pen .315) -- dense order plot: scene, urgency, voice, reply, heat, meanwhile, taste,
 verdict, nod; o2 1.15 (.289) -- "Kein Problem!" to a hurry, ingredients fetched first, relief only when urgent; o3
 1.00 (.297) -- check-in dialogue („Bist du bald fertig?“ -- „Gleich!“, antwortete sie, ohne den Blick vom Herd zu

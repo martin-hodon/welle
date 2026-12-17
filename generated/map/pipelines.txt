@@ -1,4 +1,4 @@
-# pipelines: a light copy of local/map/full/transport.topo.json (pipelines) (tools/map/lite.py: points ranked under 0.5 km -- discrete curve evolution, none farther off the line -- left out; the format: tools/map/lite.py)
+# pipelines: a light copy of local/map/full/transport.topo.json (pipelines) (code/tools/map/lite.py: points ranked under 0.5 km -- discrete curve evolution, none farther off the line -- left out; the format: code/tools/map/lite.py)
 grid 0.0025 -180 -90
 @arcs
 33998 42701 9 -22 0 -21 -81 -170

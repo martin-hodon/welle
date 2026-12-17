@@ -20,12 +20,12 @@ through any other, Slovak the index everything is keyed by. (`../deutsch/` is th
                          sounds.txt its letter rules, adverbs.txt, irregular.txt, tests.txt), its realizer
                          (realize.js) and morphology (morph.js), ui.txt (the interface in that language), dict.tsv
                          (compiled), order.tsv (corpus ranks)
-      *.html             deutsch.html (the one page: Grammar -- words, morphology, syntax, overview --, dictionary, reading; trainer/dictionary/reading.html redirect into it), sentences/stories, speech benches
+      *.html             code/html/deutsch.html (the one page: Grammar -- words, morphology, syntax, overview --, dictionary, reading; trainer/dictionary/reading.html redirect into it), sentences/stories, speech benches
 
 What may depend on what: `world/` and `engine/` know no language; a language folder knows the world (its lines end
 in concept IDs) and the engine (its realizer implements the engine's interface); nothing in `engine/` imports a
-language folder by name except German's morphology where German tables are read (js/deutsch/de/morph.js) -- the page says which
-languages to load (js/deutsch/engine/langs.js).
+language folder by name except German's morphology where German tables are read (code/js/deutsch/de/morph.js) -- the page says which
+languages to load (code/js/deutsch/engine/langs.js).
 
 ## Concepts (the index)
 
@@ -50,7 +50,7 @@ line names the concept first on its Slovak side, further Slovak words after it (
 
 **Derived adverbs.** An adjective declares its adverb (`AN dobrý : adverb dobre`); `concepts.read()` lists `AV dobre`
 as a concept of its own, linked to the adjective (`of`). A language says it by an explicit `AV` line (well, fast, hard,
-vite, bien) or, where it has none and the language has an adverb RULE (tools/deutsch/adverbs.py: English -ly with its
+vite, bien) or, where it has none and the language has an adverb RULE (code/tools/deutsch/adverbs.py: English -ly with its
 spellings, German and Chinese the adjective itself, Spanish and Italian -mente on the feminine), the compile derives a
 row after each adjective word of the parent (derived = 1, root = the adjective: the dictionary's family shows happy ->
 happily). `<lang>/rules/adverbs.txt` silences the rule for an adjective whose derived word is wrong or means something
@@ -64,7 +64,7 @@ measure word). Content concepts a single language's word lists needed (angličti
 `data/concepts/abstract/added.txt`.
 
 Coverage is not 100 % by design: a language without a usual word for a sense says nothing (an adverb no one uses, a
-closed word of another language). `python3 tools/deutsch/words.py LANG` reports what a language leaves unsaid.
+closed word of another language). `python3 code/tools/deutsch/words.py LANG` reports what a language leaves unsaid.
 
 **Opposites.** `data/concepts/opposites.txt` pairs concepts that are opposites, one unordered pair per line, as a rule both of
 one part of speech: `AN chudobný <> bohatý`, `V kupovať <> predávať`, `N deň <> noc`, `PRE pred <> za` (the second side
@@ -85,7 +85,7 @@ relation is between concepts, declared once for all languages.
 *lorry*, Spain's *ordenador*), a region (*Sonnabend* in northern Germany), a dialect -- is listed in
 marked at the end of its line in the topic file: `REG_AT`, several `REG_DE-S REG_AT`, `REG` for a dialect with no one
 region (codes AT CH DE-N DE-S, UK US AU IE SCOT, ES LATAM MX AR, BE CA AF, IT-N IT-S, PL-S PL-W SIL, TW HK CN-N CN-S;
-tools/deutsch/check.py `take_region`). It stands as a derived line under the common word it is a variant of (`- 3 N der Jänner
+code/tools/deutsch/check.py `take_region`). It stands as a derived line under the common word it is a variant of (`- 3 N der Jänner
 {Jänner} [ˈjɛnɐ], - = január REG_AT` under Januar); where its concept has only regional words they go under the first
 of them, and where there is no such word in the dictionary it stands alone. The dictionary marks the word ("regionálne: Rakúsko",
 `region-CODE` in ui.txt) and names the concept's general words beside it; a concept's word lists put regional words
@@ -94,7 +94,7 @@ whose concept has a general one. 2026-10-20: de 45, en 184 (a British-based dict
 Spain), fr 5, it 3, zh 22, pl and ru none found.
 
 **The category tree on the dictionary page.** A noun's concept has its categories (`data/world/categories.txt`,
-js/deutsch/engine/meaning.js); the page shows each one with its parents up to the root (Affe: mammal ‹ beast ‹ animal ‹ living ‹
+code/js/deutsch/engine/meaning.js); the page shows each one with its parents up to the root (Affe: mammal ‹ beast ‹ animal ‹ living ‹
 concrete ‹ entity), the affordances apart ("one can": openable, washable -- the `AFFORDANCE` directive). A category may be
 NAMED by a concept (`mammal : beast = cicavec`, `openable : concrete = V otvoriť`): the page then shows the language's word
 for it (Säugetier) instead of the code, and that word's own entry lists the category's subcategories and its direct
@@ -157,7 +157,7 @@ its prepositions (`<lang>/rules/neutral.txt`).
 
 ## Sentences: plan once, say in each language
 
-1. **The planner** (`js/deutsch/engine/sentences.js` + `data/world/shapes.txt`, language-free): a sentence PLAN -- clauses with their
+1. **The planner** (`code/js/deutsch/engine/sentences.js` + `data/world/shapes.txt`, language-free): a sentence PLAN -- clauses with their
    LINKS (because, although, if-unreal, before, after, purpose, relative, that, whether, reported ...), each clause's
    verb concept and frame, its subject and objects (noun concept, number, determiner kind, adjective, degree, owner,
    relative clause), tense, mood, voice, modal, negation, adverbs. Every check that keeps sentences sensible
@@ -178,24 +178,24 @@ word order; inversion is German's business):
 direction, no-det, particle-verbs, that-because-if, owner, idioms, relative, passive ...), in German's order of
 teaching. A target language's own GATES decide which of its words a feature unlocks (German: separable and reflexive
 verbs; English: phrasal verbs need particle-verbs; Romance: a reflexive verb needs reflexive), and its words' FREQ the
-level (`loadSentences({ lang })`). `js/deutsch/engine/structures.js` reads a plan's structures (the features it shows).
+level (`loadSentences({ lang })`). `code/js/deutsch/engine/structures.js` reads a plan's structures (the features it shows).
 
 What the planner decides in neutral terms: a verb's frame by ROLES (`data/world/meaning`: `fixed {concepts}` for a word the
 phrase carries), a role's relation by the noun's kind, the links and coordinators as codes, the degree adverbs, pairs,
 names, fixed places, correlates as concepts (`data/world/lists.txt`). Each realizer picks its words (`rules/prefer.txt`;
 German weil | da 3:1, its own sich where its frame has one).
 
-Still German inside `js/deutsch/engine/sentences.js` (the legacy German path beside planOf): the German token building and its
+Still German inside `code/js/deutsch/engine/sentences.js` (the legacy German path beside planOf): the German token building and its
 morphology calls, the particles, the negation token lists, the passive check.
 
-**Tests.** `<lang>/rules/tests.txt`: 136 plans with the sentence each language must say; `sentences.html?test=data/rules/de/tests.txt`
+**Tests.** `<lang>/rules/tests.txt`: 136 plans with the sentence each language must say; `code/html/sentences.html?test=data/rules/de/tests.txt`
 runs German's, the other languages' run through the realizer alone. Passing: de 136, en 134, es 131, fr 132, it 84,
 pl 77, ru 88, zh 70 of 136. The rest are word choices between synonyms, the-more and as-if constructions, idioms, the
 Italian passato prossimo against the imperfetto, Polish adverb placement, Chinese 了 placement and pair constructions.
 
 ## The languages
 
-The line formats are in each `<lang>/README.md`; the shared parser is `tools/deutsch/words.py` (German: `tools/deutsch/check.py`).
+The line formats are in each `<lang>/README.md`; the shared parser is `code/tools/deutsch/words.py` (German: `code/tools/deutsch/check.py`).
 
 - **German** (`de/`): the original dictionary with articles, plurals, the three verb forms and their IPA, cases of
   prepositions, combinations; the grammar a file a part of speech in `data/rules/de/` -- `morphology.txt` (the
@@ -207,13 +207,13 @@ The line formats are in each `<lang>/README.md`; the shared parser is `tools/deu
 - **Every other language**: its grammar a file a part of speech in `data/rules/<lang>/` too -- `verbs.txt`,
   `nouns.txt`, `adjectives.txt` (the agreement and comparison under the adjectives' order), `articles.txt` (not pl, ru,
   zh), `pronouns.txt`, `prepositions.txt`, `word-order.txt`, the lists `conjunctions.txt` (every conjunction of the
-  dictionary, an example each) and `irregular-adjectives.txt` -- tables of a group each (`js/deutsch/engine/grammarfile.js`),
+  dictionary, an example each) and `irregular-adjectives.txt` -- tables of a group each (`code/js/deutsch/engine/grammarfile.js`),
   shown on the grammar page's Rules as the file writes them. A row marked `@spec` (`-ar @hablar.pres = -o ~ hablo | ...`)
-  is the engine's: `node tools/deutsch/grammarcheck.mjs` makes every such cell with the language's morphology and the
+  is the engine's: `node tests/deutsch/grammarcheck.mjs` makes every such cell with the language's morphology and the
   realizer's `neutral.txt` and says each one that differs (2,591 cells; and the conjunctions' list against the
   dictionary). The engines' own data stays where it was: `irregular.txt`, `neutral.txt`, `classifiers.txt`.
   Spanish also has `irregular-verbs.txt`: each irregular verb's six telling forms (presente yo, él; pretérito yo; futuro
-  yo; participio; gerundio) by what makes it irregular, written from the engine by `node tools/deutsch/es_irregular.mjs`
+  yo; participio; gerundio) by what makes it irregular, written from the engine by `node code/tools/deutsch/es_irregular.mjs`
   and checked by grammarcheck.mjs. The conjunctions' lines: `word = clauses, comma: example | members, no comma: example`
   -- what each use joins, the comma at the joint (`comma`, `no comma`, `comma optional`, `comma if first`).
 - **Phrases** (`PHR`: ab und zu, Schritt für Schritt): every language's in one file of their own, `data/phrases/<lang>.txt`,
@@ -238,7 +238,7 @@ The line formats are in each `<lang>/README.md`; the shared parser is `tools/deu
   się / бы placement, the predicate instrumental, у меня есть / nie ma + genitive, zostać for the passive event, czy
   only with Pan, the perception clause. The trainer drills the gender of nouns whose ending hides it and the aspect
   pairs (one implementation, parametrised by language).
-- **Chinese** (`zh/`): the PINYIN in the brackets (compiled to IPA with tone digits by `tools/deutsch/pinyin.py`: medials as
+- **Chinese** (`zh/`): the PINYIN in the brackets (compiled to IPA with tone digits by `code/tools/deutsch/pinyin.py`: medials as
   glides, ai ei ao ou as diphthongs, r as ɻ), a noun's MEASURE WORD after it, `|` in a separable
   verb-object compound (睡|觉: 了 goes between); measure words are entries too (POS PAR). No morphology beyond the
   measure words and the aspect particles. The realizer is ORDER and PARTICLES: the subject, the time words, the coverb
@@ -253,25 +253,25 @@ Sizes: dict.tsv rows de 12,705, en 13,016, es 13,972, fr 13,744, it 15,462, pl 1
 CON 39, INT 8, ART 6). Chinese covers HSK 1-6 except names, erhua variants and bound phrases (24 / 18 / 44 / 45 / 63 /
 104 of the six levels unsaid).
 
-## The grammar view (deutsch.html #grammar, js/deutsch/engine/app.js; the tab is called Grammar)
+## The grammar view (code/html/deutsch.html #grammar, code/js/deutsch/engine/app.js; the tab is called Grammar)
 
-The page speaks THE LEARNER'S OWN LANGUAGE (js/deutsch/engine/text.js: `<lang>/ui.txt`, `data/ui/sk.txt` -- Slovak by default, English
+The page speaks THE LEARNER'S OWN LANGUAGE (code/js/deutsch/engine/text.js: `<lang>/ui.txt`, `data/ui/sk.txt` -- Slovak by default, English
 the fallback for a missing key; chosen in the settings, "my language", with the vocabulary asked through it); the
 language LEARNED is the header's flag; one line chooses the EXERCISE -- **Words**, **Morphology**, **Syntax**, **Overview** -- and that exercise's
 filters (the level, the word category's first level, the structure, the rule set, the verbs); the word modes (the
 vocabulary both ways, der/die/das, the plural, gender, aspect, measure word, articles) are tabs under it. Every choice
-is kept across visits (js/deutsch/engine/storage.js: the settings `view`, `pair` = { learn, other: my language },
+is kept across visits (code/js/deutsch/engine/storage.js: the settings `view`, `pair` = { learn, other: my language },
 `speech` in localStorage and in the IndexedDB profile, stamped { t, v }, the newer wins; the answer log in IndexedDB),
 and a language change keeps the kind of exercise (morphology in German -> morphology in Spanish). The welcome screen
 shows once a browsing session (no name is asked: the totals only); `#panel-settings|stats|data` opens the trainer on that panel at once.
 
 - **Words** (spaced repetition, srs.js): the level is one FREQ (1, 2 or 3), not "up to". The word asked or answered
-  is SPOKEN (js/deutsch/engine/speak.js). The category filter and the statistics use the categories' first level only. The
+  is SPOKEN (code/js/deutsch/engine/speak.js). The category filter and the statistics use the categories' first level only. The
   vocabulary exercises show up to three example sentences of the word WITH THE QUESTION (the word marked, or a blank
-  till answered; a sentence clicked is spoken): SIMPLE SENTENCES (js/deutsch/engine/simple.js, patterns in data/world/simple.txt) --
+  till answered; a sentence clicked is spoken): SIMPLE SENTENCES (code/js/deutsch/engine/simple.js, patterns in data/world/simple.txt) --
   a pattern in the clause format with holes (`$FRAME` a verb's frame filled with the commonest nouns that fit, `$N`
   `$AN` `$AV` the word, `$NOUN`, `$ADJ`, `$AVKEY`), said by the language's realizer with the word asked (`say.use`).
-- **Grammar** (js/deutsch/engine/practice.js over the planner; the level is the FREQ of what is practised, the planner steered to
+- **Grammar** (code/js/deutsch/engine/practice.js over the planner; the level is the FREQ of what is practised, the planner steered to
   a word of that FREQ; a form or structure the sentences say only with commoner words is marked "none at FREQ n"). A
   grammar sentence is NOT read aloud. **Syntax** -- a sentence with the grammar structure chosen to build again from its
   words: the words AS WRITTEN, the punctuation FIXED in its slot; a click on a word below fills the next slot, a click
@@ -282,9 +282,9 @@ shows once a browsing session (no name is asked: the totals only); `#panel-setti
   (WORDS.max); "all structures" allows up to three structures and two clauses. Every order the language says the plan
   in with these very words is right. **Morphology** -- a sentence with one word left out, its right form among two
   wrong ones of the same word that other rules make: each language's rule sets in `<lang>/rules/forms.txt`, the forms
-  from js/deutsch/engine/paradigm.js (each language's own morph.js); the verbs switch (all / irregular) narrows it to forms the
+  from code/js/deutsch/engine/paradigm.js (each language's own morph.js); the verbs switch (all / irregular) narrows it to forms the
   regular rule alone would make differently.
-- **The structures a language has, and a sentence for each** (`data/world/structures.txt`, js/deutsch/engine/structures.js
+- **The structures a language has, and a sentence for each** (`data/world/structures.txt`, code/js/deutsch/engine/structures.js
   `loadStructures`): one or two SIMPLE language-free example plans per structure of the syllabus, which every language's
   realizer says; `-ru -zh` after a structure's name marks a plan a realizer cannot say (no such construction, or said
   wrong). The Syntax exercise offers a language only the structures with a plan it says; it draws the planner's
@@ -293,19 +293,19 @@ shows once a browsing session (no name is asked: the totals only); `#panel-setti
   always has a sentence (at German FREQ 1 the planner alone found one for 16 of 66). A structure's IMPLIED ones (a
   polite request is a modal in the Konjunktiv II, a question; an indirect yes/no question a whether-clause) do not
   count against it in focus.
-- **Overview** (js/deutsch/engine/practice.js `overview`, ui.showOverview): in the card's place, the language's structures by
+- **Overview** (code/js/deutsch/engine/practice.js `overview`, ui.showOverview): in the card's place, the language's structures by
   stage, each with its declared example sentence, every word in the colour of its part of speech (the word looked up in
-  the language's forms index, js/deutsch/engine/wordforms.js -- the plan's own concepts first), then the rule sets of forms, each
-  with one of those sentences where a form it asks stands (the form marked, by js/deutsch/engine/forms.js formsQuestion). A row
+  the language's forms index, code/js/deutsch/engine/wordforms.js -- the plan's own concepts first), then the rule sets of forms, each
+  with one of those sentences where a form it asks stands (the form marked, by code/js/deutsch/engine/forms.js formsQuestion). A row
   clicked opens that exercise on the structure or rule set.
 - **Recorded data** (⋯): every answer kept in the browser, newest first, by exercise, and the whole log as JSON.
 
-## One page, the header (deutsch.html, js/deutsch/engine/main.js, js/deutsch/engine/header.js)
+## One page, the header (code/html/deutsch.html, code/js/deutsch/engine/main.js, code/js/deutsch/engine/header.js)
 
 ONE PAGE holds the three views -- the address says which: `#grammar` (the default), `#dictionary` (or a dictionary address:
 `#de`, `#de/Haus`, `#de/cat/food`, `#zh/comp/氵`), `#reading`; `#more` and `#panel-...` are the trainer's own. The trainer
 starts at once, the dictionary and the reading when first shown; a change of view or of language reloads nothing (the old
-trainer.html, dictionary.html, reading.html addresses redirect, their hash kept). The header: at the LEFT the FLAG of the
+code/html/trainer.html, code/html/dictionary.html, code/html/reading.html addresses redirect, their hash kept). The header: at the LEFT the FLAG of the
 language learned -- a click opens the languages (langs.js `flag`, `name`; those with a `dict`), and the one chosen is
 learned in every view at once (header.js `chooseLearn` -> `onLearn` listeners; the pair setting is the only record,
 storage.js `keptPair` / `keepLearn`; a dictionary link into another language's entry chooses it the same way) -- in the
@@ -314,7 +314,7 @@ the dictionary's filters (the category, FREQ 1 2 3, print) while the dictionary 
 settings (one's own language, speech, the version), statistics and recorded data (#panel-stats, #panel-data open one) and
 the sentence generator. No name is asked or shown.
 
-## The dictionary (#dictionary, js/deutsch/engine/dictionary.js)
+## The dictionary (#dictionary, code/js/deutsch/engine/dictionary.js)
 
 A language chosen, a word typed is looked up as one types: the word itself first, then a word the typed FORM belongs
 to (dem -> der · dat.m, sind -> sein · present.1pl, them -> they · pron.3pl, della -> di), then the Slovak meanings
@@ -323,7 +323,7 @@ open unless a final `.` closes it (haus: Haus, Haushalt ...; haus.: Haus; *ung.:
 An entry shows everything the data holds: the word with its article, IPA (pinyin for Chinese) and a 🔊, part of speech,
 FREQ, category and parts, the Slovak meanings, the grammar details (gender, plural, aspect partner, participle,
 comparison, auxiliary, model, measure word, combinations), "the same word" as other parts of speech (work N · práca /
-V · fungovať), its MORPHOLOGY TABLE from js/deutsch/engine/paradigm.js's cells laid out per language and part of speech
+V · fungovať), its MORPHOLOGY TABLE from code/js/deutsch/engine/paradigm.js's cells laid out per language and part of speech
 (`LAYOUTS`, rows and columns in the language's own grammar words), RELATED WORDS as links: the concept's other words,
 its OPPOSITES (the `opposite` concepts' words: arm <> reich), the word family (`root`, derived adverbs included), the
 words sharing a component of its `parts` or its stem (laufen <> aus·laufen, Haus <> Haus|tür -- a component counts only
@@ -332,7 +332,7 @@ sentences (spoken on click), and a 🎤 that recognises a word said (Listening).
 entry. German has a der · die · das mode (the toggle beside the search): the pattern's nouns counted and shared by
 article, then listed by article (*ung. -> die 99 %).
 
-**Pictures (js/deutsch/engine/pictures.js, pictscenes.js, pictkit.js; data/concepts/pictures.txt).** A word that can be shown shows a
+**Pictures (code/js/deutsch/engine/pictures.js, pictscenes.js, pictkit.js; data/concepts/pictures.txt).** A word that can be shown shows a
 small 3-D scene under its meanings -- keyed by CONCEPT (`POS|ID`), so every language's word for it has the same one;
 which concept has which scene is a line of data/concepts/pictures.txt (`AV nikdy = tl never`, `NUM sedem = count 7`). A few
 reusable things (pictkit.js), flat-shaded on a canvas from one fixed camera (no library, no turning): a BOX and a red
@@ -395,12 +395,12 @@ flood, a puddle, a pot) is painted by pictkit waterFace (a gradient, ripples lai
 foreshortens them, streaks; seeded, so a moving scene's water holds still); under water (a fish's, the whale's: a `bg`
 made by pictkit deep()) the picture gets shafts of light and the waving surface (underwater()). The plane SHAPES are a board too (`shapes star`, `shapes plane`, `shapes lines`: 32 figures,
 patterns and lines drawn flat, not lying on a 3-D floor); only the solids (cube, sphere, cone) stay 3-D. PLAIN PICTURES (2026-12-04, pictplain.js): what reads as well flat as in depth is drawn in 2-D on the 340 x 200 sheet, no camera -- count (the numeral over balls in fives, tens as rods, hundreds as squares of a hundred), nth, share, piles, sum, frac, times, percent, bars, and the COLOURS: every colour a glossy ball on one sheet (`colour pink`: its ball big and ringed; `colour all`/`many`: all alike) and the SPECTRUM flat (white light through a prism into six bands, the one meant in colour). colour and spectrum are one scene each (pictures.js WHOLE). EVERY FIGURE has a face (pictkit figure: two eyes, a mouth, tagged `plain`; withHead swaps it for a person's). An ANIMAL's shapes are drawn in one flat colour each (pictkit `even`, no per-shape gradient) and near shades of one body merged (pictbeasts evenColours: within 60 summed channels of a commoner one), so trunk, neck and head read as one body; only a part clearly on the far side is darker. THE SCENES VIEW points into its picture (pictures.js hitMap: each word's picture drawn small and still, a pixel the word whose picture there differs most from the per-pixel median and is the more colourful; the ground the scene's own word -- `fruit all` Obst, the plain `beast fox` -- else the whole scene unlit), and an entry's picture clicked opens its scene there, that word lit. MORE BOARDS (2026-12-04, pictboardmore.js), each thing plain geometric parts (a body an ellipse, a leg a rounded bar, a rope a curve): `minerals` (a shelf of 28 samples -- ingots stamped with their symbol, ores, gems, rocks, clay, peat, wax, tar), `riding` (stable, horse and tack, the rider with spur and whip), `fishing` (angler on a jetty with rod, reel, float, hook, bait; a fishing boat with fisherman and net) and `landforms` (35 small framed views, the coasts seen from above as on a map); pictboardwork's `worker` is shared for their people. The COUNTRIES (pictflags.js): a flag waving on a
-pole (`flag DE`), its man or woman holding it up (`nation SK f`) -- the MAP's flags, used as they are (js/flags/flags.js, data/flags/*.txt: one app, no copy), drawn once onto a
+pole (`flag DE`), its man or woman holding it up (`nation SK f`) -- the MAP's flags, used as they are (code/js/flags/flags.js, data/flags/*.txt: one app, no copy), drawn once onto a
 canvas and laid on the cloth's strips as a texture (pictkit's face `tex`). The ANIMALS (pictbeasts.js, `beast tiger`):
-the GAME's own species (../multiverse: assets/creatures, sculpted bodies), baked by tools/deutsch/syncbeasts.mjs (its creatures.js
+the GAME's own species (../multiverse: assets/creatures, sculpted bodies), baked by code/tools/deutsch/syncbeasts.mjs (its creatures.js
 + bodyspec.js sculptOf, run in node) to ellipsoids, tapered pills and flat faces in the rest pose, generated/concepts/beasts.json
 (only the species used); their COATS (stripes, bands, giraffe patches, rosettes, tabby) are the game's shader patterns
-ported to JS (js/deutsch/engine/coatpat.js) and painted per pixel, once, into the shapes they cover (pictkit coat()); sea animals
+ported to JS (code/js/deutsch/engine/coatpat.js) and painted per pixel, once, into the shapes they cover (pictkit coat()); sea animals
 float in open water (a shape the game carves from below -- a turtle's shell over its plastron -- is baked as the dome
 left above the cut). Where the game has no good one (snake, mouse, insects) the hand-built `animal X` stays. A species' named VARIANT is baked
 as VARIANT-SPECIES (`beast polar-bear`: assets/creatures/mammals/bear.json's `polar`, creatures.js dressed --
@@ -414,7 +414,7 @@ baked: the porcupine showed only its neck crest, the hedgehog and the echidna we
 it colours (a dormouse's pale tail tip, a marmot's, an otter's: the game shows it only where it meets the tail) is
 baked as a colour band on that tube (syncbeasts tipBands) -- drawn whole it was a ball on the tail's end. The SOLID
 coats -- the markings the game lays in the rest pose's space: 38 anteater, 39 skunk, 41 orca, 44 badger, 45 weasel,
-60/61 seal, 62 walrus, 63 lynx, 64/65 panda -- are ported in js/deutsch/engine/coatpat.js for their markings (the fur's fine
+60/61 seal, 62 walrus, 63 lynx, 64/65 panda -- are ported in code/js/deutsch/engine/coatpat.js for their markings (the fur's fine
 strands left out); until 2026-11-22 they were dropped and the orca was all black. pictkit coat() lays a coat over its
 shape grown by 0.9 px, so the seams of the sixty short pills of an orca's white belly do not show; a shape too big
 for 250 000 cells is painted coarser instead of left bare. THE WATER'S EDGE: the water animals not drawn in it
@@ -441,7 +441,7 @@ perches them (syncbeasts.mjs perched: PERCHERS' fold, squeeze, pitch) and set do
 trunk (trunk0..19, ellipsoids the game blends smooth) is baked as one tapering tube (smoothTrunk) -- not a ribbed body;
 whiskers and mane locks as root, middle and tip (thin). The 128 species added 2026-11-21 (cheetah to tree frog: every
 animal word of life/animals) were first the game's KIN (a near species re-coloured and resized) and were then each REBUILT
-as its own model (multiverse tools/deutsch/creaturegen/rework: a jerboa is a jerboa, not a small kangaroo). INSECTS are 3-D too
+as its own model (multiverse tools/creaturegen/rework: a jerboa is a jerboa, not a small kangaroo). INSECTS are 3-D too
 (2026-11-21): 63 game species (rework/insects, rework/winged: `kind: parts` bodies) replaced the `bugs`, `crawlers` and
 `fliers` boards' animals -- `beast ladybird`, `beast stag-beetle`, `cry cricket song`, `beast longhorn-beetle antenna`,
 `beast ladybird elytra` (syncbeasts PARTS `antenna`, `elytra`); the boards keep the things (cobweb, anthill, honeycomb,
@@ -467,11 +467,11 @@ word is looked up (the specs sorted: `fill 0` left of `fill 1`) -- its own side 
 grey and faded (pictures.js oppositeOf: one of the same scene family first; not for `dim` and `scale`, whose scene
 already holds both sides with the meant one lit). The TRAINER shows the word's picture too (app.js askWord, ui.js
 showPicture): under the question of every word drill -- both directions of the vocabulary, the articles, the plural --
-since a picture is the meaning, never the answer's spelling. tools/deutsch/pictures.html shows every scene used, with its concepts
-(`?t=0.5` the moment, `?only=tl never,count 7` any specs, `&big=1`, `?pairs=N` the opposite pairs; a hovered scene plays); tools/deutsch/checkpictures.mjs checks the mapping (every
+since a picture is the meaning, never the answer's spelling. code/tools/deutsch/pictures.html shows every scene used, with its concepts
+(`?t=0.5` the moment, `?only=tl never,count 7` any specs, `&big=1`, `?pairs=N` the opposite pairs; a hovered scene plays); tests/deutsch/checkpictures.mjs checks the mapping (every
 spec draws, every concept exists) and counts it.
 
-**Chinese characters (js/deutsch/engine/hanzi.js, data/dictionaries/zh/composition.txt).** The composition file gives each character its components
+**Chinese characters (code/js/deutsch/engine/hanzi.js, data/dictionaries/zh/composition.txt).** The composition file gives each character its components
 in the order they are written (`的:白|勺`; `|` left to right, `/` top to bottom, `+` one over or inside the other), down
 to radical forms (扌 氵 亻) and strokes (the CJK stroke characters ㇐ ㇑ ㇒, or a stroke count for a part not broken up:
 `豕:7`, `⺀:2`). From it: a character's components and STROKE COUNT (the sum over the sequence as written -- 心 has ㇔
@@ -488,7 +488,7 @@ component that is no character (氵 丨) take their MEANING from `data/dictionar
 line per reading; 2,513 characters, Slovak): the gloss beside it in the lists, the tooltip of a component link, the
 meaning lines of its component view, the search's component row.
 
-## Example sentences from books (js/deutsch/engine/books.js, tools/deutsch/books.py)
+## Example sentences from books (code/js/deutsch/engine/books.js, code/tools/deutsch/books.py)
 
 Below the made sentences a dictionary entry shows sentences of PUBLIC-DOMAIN NOVELS with the word (2026-12-06, de en es
 fr it ru): `LANG/books/STEM.txt`, a plain text file a book (the user's wish, 2026-12-08: single files, no gzip), one
@@ -499,11 +499,11 @@ over the whole text, 5-40 ms. Of the sentences found (a common word's: an even s
 words the dictionary mostly knows (80 %, a name inside no fault: no dialect, no page of names), the best length 6-16,
 the books in turn; three, "show more" three more; the count of all; a click reads one aloud (each word's sound: the
 dictionary's, else the letter rules). The books: `local/language/books/LANG/*.txt` (README.md there: sources);
-`python3 -I tools/deutsch/books.py [LANG]` cleans them (Gutenberg's hard wraps, Winnetou's page numbers, footnotes and words cut
+`python3 -I code/tools/deutsch/books.py [LANG]` cleans them (Gutenberg's hard wraps, Winnetou's page numbers, footnotes and words cut
 at a page, illustrations, editors' brackets, headings; Low German in Grimm and French in War and Peace left out), then
-tools/deutsch/offline.py. pl, zh, sk have none yet.
+code/tools/deutsch/offline.py. pl, zh, sk have none yet.
 
-## Reading (#reading, js/deutsch/engine/reading.js)
+## Reading (#reading, code/js/deutsch/engine/reading.js)
 
 A text pasted in a language is shown word by word as soon as it is pasted or when typing pauses. A word under the mouse
 shows the dictionary words it is a form of (läuft -> laufen present.3sg, ogrodzie -> ogród loc.sg), their meanings and
@@ -512,16 +512,16 @@ each paragraph has a 🔊 that reads it whole. French and Italian tokens are cut
 Chinese text is cut into dictionary words by the longest match. A word the dictionary does not know is grey. The text
 is kept in localStorage.
 
-**The forms index** (js/deutsch/engine/wordforms.js, shared by the dictionary and the reading page), built once per language:
-every entry's word, plural, given forms and paradigm forms (js/deutsch/engine/paradigm.js; a separable verb's finite part alone is
-left out); the German article, der-word and ein-word tables and contractions (js/deutsch/de/morph.js); the Italian articulated
-prepositions (js/deutsch/it/morph.js contract), au/aux/du/des, del/al and the elided forms (d', l', qu', dell' ...); pronouns and
+**The forms index** (code/js/deutsch/engine/wordforms.js, shared by the dictionary and the reading page), built once per language:
+every entry's word, plural, given forms and paradigm forms (code/js/deutsch/engine/paradigm.js; a separable verb's finite part alone is
+left out); the German article, der-word and ein-word tables and contractions (code/js/deutsch/de/morph.js); the Italian articulated
+prepositions (code/js/deutsch/it/morph.js contract), au/aux/du/des, del/al and the elided forms (d', l', qu', dell' ...); pronouns and
 determiners declined as adjectives (Slavic P entries through the AN paradigm, Romance -o pronouns through adjForm);
 and the realizers' own closed-word data (`pron`, `det`, `wh` lines of `<lang>/rules/neutral.txt`: I/me/my,
 mon,ma,mes, este/esta/estos). Not made yet: German ordinals' forms, Polish and Russian possessives where the base
 pronoun is missing, English contractions (don't, it's).
 
-## Listening (js/deutsch/engine/listen.js, generated/listen/profiles.json, generated/listen/net.json)
+## Listening (code/js/deutsch/engine/listen.js, generated/listen/profiles.json, generated/listen/net.json)
 
 A spoken word recognised among a language's dictionary words from their IPA alone: no templates, no speech service.
 The recording is described a 10 ms frame in RELATIVE terms a voice keeps whoever speaks: its loudness against the word's
@@ -537,9 +537,9 @@ the recording (the peaks of the voiced loudness, 3 dB over the dip between, 70 m
 likelier. The nearest words are listed with their share of the score, the best first.
 
 The classes' PROFILES (generated/listen/profiles.json, 300 KB, in the offline copy) are measured on real voices:
-`tools/deutsch/listen_fit.js` on the Berlin emotional speech database (emodb.bilderbar.info, free: 10 speakers, 5 men and 5
+`code/tools/deutsch/listen_fit.js` on the Berlin emotional speech database (emodb.bilderbar.info, free: 10 speakers, 5 men and 5
 women, 535 acted sentences, phone labels), each recording also heard through a random cheap microphone (a bass cut, a
-tilt, noise) -- a class is a mixture of up to three Gaussians over the features. `tools/deutsch/listen_eval.js` cuts the words of
+tilt, noise) -- a class is a mixture of up to three Gaussians over the features. `code/tools/deutsch/listen_eval.js` cuts the words of
 two speakers' sentences (a man's, 03, and a woman's, 16) that the fit left out and recognises them among all 13,950
 German dictionary words: words of two syllables or more top-1 25 %, top-5 40 %, top-10 49 % (the man 34 / 53 / 59 %, the
 woman 19 / 30 / 42 %); through a simulated laptop microphone 20 / 34 / 40 %; about 120 ms a word. Words cut from acted,
@@ -558,10 +558,10 @@ lips closing, a burst; a small network trained here from scratch judges each fra
 37 features -> 320 -> 320 (ReLU) -> the 38 classes, 363,000 weights kept as int8 (a scale a unit), its cost a class's
 -(log posterior - log prior) x 0.2. Data: the corpus, and VoxForge's German (voxforge.org, GPL: 345 speakers reading
 prompts at home into their own microphones, 24,683 recordings, 32 h), each also through the cheap microphone -- 65 h.
-The text read becomes IPA by espeak-ng (`tools/deutsch/listen_voxforge.py`) and the frames' classes come from the engine's own
-aligner (`forceAlign`; `tools/deutsch/listen_data.js`): first judged by a network trained on the corpus and 850 of the
+The text read becomes IPA by espeak-ng (`code/tools/deutsch/listen_voxforge.py`) and the frames' classes come from the engine's own
+aligner (`forceAlign`; `code/tools/deutsch/listen_data.js`): first judged by a network trained on the corpus and 850 of the
 recordings, then aligned again by a better one (13 % of the frames' classes changed). Two speakers read 39 of the 65 h,
-so an epoch takes at most 3 h of any one voice (`tools/deutsch/listen_train.py --cap`, numpy: 8 epochs in 67 minutes on this
+so an epoch takes at most 3 h of any one voice (`code/tools/deutsch/listen_train.py --cap`, numpy: 8 epochs in 67 minutes on this
 laptop; aligning everything takes about 2 hours, measuring it anew -- `again` -- 35 minutes). Frames of 12 speakers left
 out: 75.4 % given the right class. The corpus test above: top-1 50 %, top-5 69 %, top-10 77 % (the profiles: 25 / 40 /
 49); the learner's 19 words below: 9 right first, 15 in the top five, 16 in the top 30 (the profiles: 4 in the top five,
@@ -593,7 +593,7 @@ sleep a little and costs seconds of the page a word; shifting by the samples' me
 Not heard: Chinese tones (no pitch feature yet) and
 the vowels' finer qualities beyond the class the frame fits.
 
-## Speech (js/deutsch/engine/speak.js, `<lang>/rules/speech.txt`)
+## Speech (code/js/deutsch/engine/speak.js, `<lang>/rules/speech.txt`)
 
 One formant synthesizer says every language: the SOUNDS are shared, the IPA comes from the dictionaries (a noun's
 article from the dictionary's own ART entry). What differs between languages is DATA, the PROSODY in
@@ -605,7 +605,7 @@ statement; a question rises), `aspiration`, `say X = Y` (a symbol's sound), `tun
 Chinese eases its tones over 50 ms), `weak = ...` (the words that carry no stress in a phrase).
 
 A word's IPA is the dictionary's; a form the dictionary has not is read by the language's LETTER RULES
-(`<lang>/rules/sounds.txt`, js/deutsch/engine/sounds.js: `suffix` rules for regular endings, `letters` rules reading the spelling,
+(`<lang>/rules/sounds.txt`, code/js/deutsch/engine/sounds.js: `suffix` rules for regular endings, `letters` rules reading the spelling,
 `stem ENDING = ...` rules carrying a dictionary word's stress, `stress = penult`, `word X = IPA` for forms no rule
 makes). In a sentence (speak.js `phrase`) the weak words carry no stress, a content word without a mark gets one, a
 stretch of more than `run` syllables without a beat gets a half stress; the evening-out of the rhythm is bounded (a
@@ -614,14 +614,14 @@ Voiced friction is pulsed by the glottal cycle; the glottal source is scaled by 
 strong against breath and friction as a child's. `ʲ` is a palatalised consonant (place toward the palate, a short j
 into the vowel); `ʰ` an aspirated stop; a TONE DIGIT 1-5 after a Mandarin syllable gives its rime a pitch contour (two
 third tones in a row said as 2 + 3; a toned rime lasts at least 130 ms). The voice's FINISH is one table, `TUNE`
-(`speak_ab.html` the A/B bench). Since 2026-12-04 it is the OLD voice again, by ear (the bench's D then): a sharper
+(`code/html/speak_ab.html` the A/B bench). Since 2026-12-04 it is the OLD voice again, by ear (the bench's D then): a sharper
 glottal pulse, brighter, no jitter, filters retuned every 5 ms, no nasal zero (`nz` 270). The smooth finish of
 2026-10-15 (raised-cosine closure, 1 ms retuning, longer glides, slight jitter, the zero at 450 Hz) is kept as `SMOOTH`,
 the bench's D now. Nasal vowels (French ɑ̃ ɔ̃ ɛ̃ œ̃) by a Klatt pole-zero pair (a nasal pole at 270 Hz, the zero moved to `nz`).
 Clarity is measured, not guessed: h/hnr2.html (voice over noise), h/ratio_check.html (rhythm), Whisper closed sets
 (intelligibility) -- the ear still judges.
 
-### The natural voice (js/deutsch/engine/stimme.js, since 2026-12-06)
+### The natural voice (code/js/deutsch/engine/stimme.js, since 2026-12-06)
 
 German is said by default with a REAL SPEAKER's sounds: every diphone (the middle of one sound to the middle of the
 next -- the glide between them as he said it) cut once from Thorsten-Voice (Thorsten Müller, CC0, openslr.org/95; 3704
@@ -646,18 +646,18 @@ Measured (Whisper base, 10 sentences + 10 words; listen.js among all 13757 Germa
 word match .57 against the formant voice's .15 (woman .76/.36, child .80/.33 on the sentences; nearly every sentence
 word-perfect); the ear's top 1 56 % / top 5 80 % against 45 / 66 %. A word ALONE is hard for Whisper whoever says it:
 40 words cut from the speaker's own sentences (real speech) 13/40 exact, the natural voice 9/40, the formant voice 2/40.
-Rebuilding: `python3 -I tools/deutsch/stimme_list.py CORPUS LIST.tsv`, `gjs -m tools/deutsch/stimme_align.js LIST.tsv ALIGNED.tsv
-generated/listen/net.json` (~20 min), `python3 -I tools/deutsch/stimme_build.py ALIGNED.tsv local/language/stimme_raw/de` (numpy; ~20 min),
-`python3 -I tools/deutsch/stimme_pack.py local/language/stimme_raw/de de/voice` (seconds).
+Rebuilding: `python3 -I code/tools/deutsch/stimme_list.py CORPUS LIST.tsv`, `gjs -m code/tools/deutsch/stimme_align.js LIST.tsv ALIGNED.tsv
+generated/listen/net.json` (~20 min), `python3 -I code/tools/deutsch/stimme_build.py ALIGNED.tsv local/language/stimme_raw/de` (numpy; ~20 min),
+`python3 -I code/tools/deutsch/stimme_pack.py local/language/stimme_raw/de de/voice` (seconds).
 PACKED (2026-12-06, user: "16kHz + Opus"): the build writes raw 16-bit samples (stimme.bin, 3-14 MB a language; kept,
-not shipped, in local/language/stimme_raw/LANG); tools/deutsch/stimme_pack.py resamples them to 16 kHz (speech has 0.02 % of its
+not shipped, in local/language/stimme_raw/LANG); code/tools/deutsch/stimme_pack.py resamples them to 16 kHz (speech has 0.02 % of its
 energy above 8 kHz) and codes them as Opus at 32 kbps (ffmpeg libopus, soxr: decoded back sample-exact in place and
 length), the units' sample counts and marks rescaled. All eight voices 57 MB -> 6.4 MB. Whisper hears no difference
 (German .72/.46 raw, .68/.50 at 32 kbps, .74/.51 at 24 kbps -- within its own wobble between runs). loadStimme decodes
 with an OfflineAudioContext at the voice's rate (a browser that cannot decode Ogg Opus: the formant voice speaks);
 it still reads a raw stimme.bin where a voice has no codec. A German rebuilt from the realigned corpus
 (thorsten/realigned.tsv) scored lower (.66/.37) and was not taken.
-speak_ab.html: N the natural voice.
+code/html/speak_ab.html: N the natural voice.
 
 OTHER LANGUAGES (2026-12-06): the same engine and units, one speaker each, `natural = LANG/voice/stimme` in the
 language's speech.txt (offline.py takes every `*/voice/stimme.*`). English: CMU ARCTIC bdl (an American man, 1127
@@ -666,11 +666,11 @@ CC0, 3500 of its sentences); Italian: M-AILABS (a man reading LibriVox books, BS
 z-uo/male-LJSpeech-italian); Spanish, French, Russian, Chinese: CSS10 (LibriVox readers; 1600 sentences each, via
 the ayousanz/css10-ljspeech-multilingual mirror, whose metadata.csv has no ids -- paired by order with its
 audio_durations.csv within a language: the counts match and text length follows duration, r .85-.89 in every book).
-`tools/deutsch/stimme_list.py CORPUS LIST.tsv "" LANG`: espeak-ng's reading, rewritten to the dictionary's symbols (`LANGS`:
+`code/tools/deutsch/stimme_list.py CORPUS LIST.tsv "" LANG`: espeak-ng's reading, rewritten to the dictionary's symbols (`LANGS`:
 English oʊ as əʊ, the flap as t; Polish ʃ ʒ as ʂ ʐ; Italian and Spanish diphthongs as vowel + glide or two vowels,
 espeak's reduced or open e i u as the dictionary's plain ones; French yi as ɥi; Russian ы as ɨ, ш ж retroflex, the
 unstressed о а as ɐ) -- checked by comparing the symbol sets of the corpus and the dictionary. The ear is German's,
-so its lining-up in another language is rough (an English θ or ɹ given a single frame): `tools/deutsch/stimme_realign.py
+so its lining-up in another language is rough (an English θ or ɹ given a single frame): `code/tools/deutsch/stimme_realign.py
 ALIGNED.tsv REALIGNED.tsv` learns the speaker's own sounds from that first try (two states a sound, a Gaussian over
 13 cepstra and their deltas each, a pause model) and lines every recording up again by Viterbi, three rounds -- also
 those the ear could not line up in full. English, Whisper base word match on 12 corpus-style sentences: the ear's lining-up
@@ -678,18 +678,18 @@ alone .74, realigned .85, the formant voice .70; on 12 of the dictionary's phras
 (phrases .30 / .08); Italian .65 against .37 on sentences, .75 against .38 on phrases (3500 recordings, after the lister stopped losing
 those starting with a dash); Spanish .73 against .46, phrases .65 against .17 (1591 recordings). French .54 against .23,
 phrases .42 against .23 (1573 recordings). Chinese .53 against .13, phrases .31 against .07 (1551 recordings, a woman;
-the characters read by the longest word generated/dictionaries/zh/dict.tsv or HSK knows, tools/deutsch/pinyin.py; Whisper scored by characters). Russian .37 against .24,
+the characters read by the longest word generated/dictionaries/zh/dict.tsv or HSK knows, code/tools/deutsch/pinyin.py; Whisper scored by characters). Russian .37 against .24,
 phrases .17 against .10 (1591 recordings; its soft consonants -- tʲ, lʲ ... -- units of their own: stimme_align.js writes the ʲ,
 stimme.js asks for tʲ and takes t where the corpus has none; espeak's ч tʃʲ and щ ɕ written as the dictionary's tɕ, ɕː).
 
 ## Tools and the data pipeline
 
-- `python3 tools/deutsch/words.py LANG [--compile]` reads a language's topic files against the index, reports what it leaves
-  unsaid, writes dict.tsv (derived adverbs included); `python3 tools/deutsch/compile.py` the same for German (tools/deutsch/check.py
-  the reader); `python3 tools/deutsch/concepts.py` checks the index (every sense glossed, the German coverage).
-- `python3 tools/deutsch/offline.py` writes generated/offline/deutsch.json (the file list of the offline copy); `tools/deutsch/order.py` ranks a
+- `python3 code/tools/deutsch/words.py LANG [--compile]` reads a language's topic files against the index, reports what it leaves
+  unsaid, writes dict.tsv (derived adverbs included); `python3 code/tools/deutsch/compile.py` the same for German (code/tools/deutsch/check.py
+  the reader); `python3 code/tools/deutsch/concepts.py` checks the index (every sense glossed, the German coverage).
+- `python3 code/tools/deutsch/offline.py` writes generated/offline/deutsch.json (the file list of the offline copy); `code/tools/deutsch/order.py` ranks a
   language's words by its Leipzig corpus (`local/language/<lang>/`, not in the repository) into order.tsv.
-- `gjs -m tools/deutsch/listen_fit.js CORPUS [SPEAKERS-LEFT-OUT OUT.json]`, `gjs -m tools/deutsch/listen_eval.js CORPUS SPEAKERS
+- `gjs -m code/tools/deutsch/listen_fit.js CORPUS [SPEAKERS-LEFT-OUT OUT.json]`, `gjs -m code/tools/deutsch/listen_eval.js CORPUS SPEAKERS
   PROFILES.json [mic]` -- the listening profiles and their evaluation (gjs runs the engine's ES modules without node).
 - Data is written in batches by Sonnet helpers from briefs: a batch's lines are checked with the shared parser and
   merged into the concept's topic file at the end of its section; concept proposals (`@ POS ID -- note`) are unified to

@@ -1,5 +1,5 @@
 # THE NOUNS: seven cases (the vocative aside: six here) in two numbers, by the noun's gender and its ending
-# (js/deutsch/pl/morph.js noun; every `@` row is what it makes: tools/deutsch/grammarcheck.mjs; a noun's own forms:
+# (code/js/deutsch/pl/morph.js noun; every `@` row is what it makes: tests/deutsch/grammarcheck.mjs; a noun's own forms:
 # irregular.txt). A masculine noun for a person or an animal: its accusative is its genitive; men in the plural
 # (virile): their own nominative (studenci) and the genitive as accusative.
 

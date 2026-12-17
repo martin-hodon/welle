@@ -1,5 +1,5 @@
 # MORPHOLOGY (sentences/README.md): how German words change -- the forms and the rules, each with its IPA, read by
-# js/deutsch/de/morph.js from this file and one a part of speech: articles.txt, pronouns.txt, adjectives.txt,
+# code/js/deutsch/de/morph.js from this file and one a part of speech: articles.txt, pronouns.txt, adjectives.txt,
 # nouns.txt, verbs.txt, prepositions.txt -- this one the notation they share, the endings' sounds, the umlaut, the
 # letters and patterns the rules name. A GROUP is a line `NAME:` in capitals, its lines under it up to an empty line (`key = value`,
 # read as name.key = value -- in a rule group `name pattern = ...`, `*` the standard with no pattern); a line under no

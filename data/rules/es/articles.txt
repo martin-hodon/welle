@@ -1,5 +1,5 @@
 # THE ARTICLES AND DETERMINERS: they agree with the noun in gender and number. Every `@det:` row is the realizer's own
-# (rules/es/neutral.txt `det`, tools/deutsch/grammarcheck.mjs). A table a group, as the Rules view shows it.
+# (rules/es/neutral.txt `det`, tests/deutsch/grammarcheck.mjs). A table a group, as the Rules view shows it.
 
 art.articles:
 columns = m. sg. | f. sg. | m. pl. | f. pl.

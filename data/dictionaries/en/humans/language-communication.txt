@@ -113,6 +113,7 @@
 3 V babble [ˈbæbəl] = bľabotať
 3 V let slip [let ˈslɪp], let/let slip (sth) = prerieknuť sa
 3 V garble [ˈɡɑːbəl] (sth) = skomoliť
+3 V mangle [ˈmæŋɡəl] (sth) = hovoriť lámane
 
 # stating-and-explaining
 1 V explain [ɪkˈspleɪn] (sth, to sb) = vysvetliť

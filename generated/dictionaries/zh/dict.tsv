@@ -13044,6 +13044,7 @@ humans/language-communication	咿呀学语	0	3	V	咿呀学语				i1ja1ɕɥɛ2y3	
 humans/language-communication	嘟囔	0	3	V	嘟囔				tu1naŋ5	嘟囔							bľabotať	dūnang				humans/language-communication/mumble-and-babble	
 humans/language-communication	咬舌	0	3	V	咬舌				jaʊ3ʂɤ2	咬|舌							šušlať	yǎoshé				humans/language-communication/mumble-and-babble	
 humans/language-communication	歪曲	0	3	V	歪曲				waɪ1tɕʰy1	歪曲							skomoliť	wāiqū				humans/language-communication/mumble-and-babble	
+humans/language-communication	蹩脚地说	0	3	V	蹩脚地说				pjɛ2tɕjaʊ3tɤ5 ʂwo1	蹩脚地说							hovoriť lámane	biéjiǎode shuō				humans/language-communication/mumble-and-babble	
 humans/language-communication	说明	0	1	V	说明				ʂwo1miŋ2	说明							vysvetliť	shuōmíng				humans/language-communication/stating-and-explaining	
 humans/language-communication	提到	0	1	V	提到				tʰi2taʊ4	提到							spomenúť	tídào				humans/language-communication/stating-and-explaining	
 humans/language-communication	表达	0	1	N	表达				pjaʊ3ta2	表达							výraz	biǎodá				humans/language-communication/stating-and-explaining	
@@ -20404,6 +20405,7 @@ natural-world/water	稀释	0	3	V	稀释				ɕi1ʂɨ4	稀释							zriediť	xīsh
 natural-world/water	海峡	0	3	N	海峡				xaɪ3ɕja2	海峡							prieliv	hǎixiá	个			natural-world/water/water-bodies	
 natural-world/water	河床	0	3	N	河床				xɤ2tʂʰwaŋ2	河床							koryto rieky	héchuáng				natural-world/water/water-bodies	
 natural-world/water	池塘	0	3	N	池塘				tʂʰɨ2tʰaŋ2	池塘							rybník	chítáng	个			natural-world/water/water-bodies	
+natural-world/water	水塘	0	3	N	水塘				ʂweɪ3tʰaŋ2	水塘							jazierko	shuǐtáng	个			natural-world/water/water-bodies	
 natural-world/water	山涧	0	3	N	山涧				ʂan1tɕjɛn4	山涧							horský potok	shānjiàn	条			natural-world/water/water-bodies	
 natural-world/water	绿洲	0	3	N	绿洲				ly4tʂoʊ1	绿洲							oáza	lǜzhōu	片			natural-world/water/water-bodies	
 natural-world/water	潟湖	0	3	N	潟湖				ɕi4xu2	潟湖							lagúna	xìhú	个			natural-world/water/water-bodies	

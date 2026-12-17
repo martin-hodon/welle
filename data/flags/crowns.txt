@@ -1,4 +1,4 @@
-# CROWNS: the motifs drawn by the crown engine (crown "words", flags.js; every word is shown in flags.html, Crowns).
+# CROWNS: the motifs drawn by the crown engine (crown "words", flags.js; every word is shown in code/html/flags.html, Crowns).
 # A crown is never traced: a new one is a motif here of the engine's words, used as @name. Read after components.txt.
 
 # ---- the crown as a charge of one colour ----

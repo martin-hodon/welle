@@ -16,7 +16,7 @@ material     -- деревянный
 noun         -- стол
 #   e.g. большая старая чёрная собака
 
-# ---- the forms (js/deutsch/ru/morph.js adj; every `@` row is what it makes: tools/deutsch/grammarcheck.mjs) ------------
+# ---- the forms (code/js/deutsch/ru/morph.js adj; every `@` row is what it makes: tests/deutsch/grammarcheck.mjs) ------------
 # an adjective agrees with its noun in gender, number and case; it stands before the noun (новая книга)
 adj.declension:
 columns = им. | род. | дат. | вин. | твор. | предл.

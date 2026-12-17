@@ -1,4 +1,4 @@
-# data/map/caves.more.csv -- the world's caves: Wikidata's in 6 Wikipedias or more, 50 km long, 1000 m deep or 100000 visitors a year or more (tools/map/caves.py)
+# data/map/caves.more.csv -- the world's caves: Wikidata's in 6 Wikipedias or more, 50 km long, 1000 m deep or 100000 visitors a year or more (code/tools/map/caves.py)
 # [XX] Name: a country, its caves under it, the best known first; kind: show cave, cave art, ice cave, sea cave, lava tube, rock shelter, cave;
 # length, depth: metres; visitors: a year; wikipedias: how many write about it
 name,lon,lat,kind,length,depth,visitors,wikipedias,wikidata

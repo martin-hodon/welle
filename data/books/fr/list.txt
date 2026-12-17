@@ -1,6 +1,6 @@
 # data/books/fr/list.txt -- the books picked by hand, in order: stem<TAB>title<TAB>author<TAB>sentences<TAB>start.
 # stem: local/language/books/LANG/STEM.txt (or STEM-1.txt, STEM-2.txt ... its volumes); start: the story's first words (what
-# comes before them is left out); sentences: written by tools/deutsch/books.py -- the only column it changes. A row is a book:
+# comes before them is left out); sentences: written by code/tools/deutsch/books.py -- the only column it changes. A row is a book:
 # add or remove one here, then run the tool (it makes generated/books/LANG/STEM.txt).
 tour-du-monde	Le tour du monde en quatre-vingts jours	Jules Verne	4277	En l'année 1872
 trois-mousquetaires	Les trois mousquetaires	Alexandre Dumas	11686	Le premier lundi du mois

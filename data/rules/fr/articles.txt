@@ -1,5 +1,5 @@
 # THE ARTICLES AND DETERMINERS: they agree with the noun; le, la before a vowel or a mute h: l' (l'ami, l'heure). Every
-# `@det:` row is the realizer's own (rules/fr/neutral.txt `det`, tools/deutsch/grammarcheck.mjs).
+# `@det:` row is the realizer's own (rules/fr/neutral.txt `det`, tests/deutsch/grammarcheck.mjs).
 
 art.articles:
 columns = m. sg. | f. sg. | m. pl. | f. pl.

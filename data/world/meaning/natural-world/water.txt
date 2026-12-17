@@ -22,6 +22,7 @@ N koryto rieky : landscape
 V tiecť : liquid
 V tiecť : {rieka|potok|prúd|kanál}
 N rybník : water-body ; an
+N jazierko : water-body ; an
 N potok : water-body ; an
 N horský potok : water-body
 N zátoka : water-body

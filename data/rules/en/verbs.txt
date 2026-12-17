@@ -1,6 +1,6 @@
-# THE VERBS (js/deutsch/en/morph.js makes the regular forms; the irregular ones are the dictionary's: went/gone). A
-# table a group, as the Rules view shows it (js/deutsch/engine/grammarfile.js); every row with `@` is what the engine
-# makes (tools/deutsch/grammarcheck.mjs). A verb has five forms: work, works, worked (past), worked (participle),
+# THE VERBS (code/js/deutsch/en/morph.js makes the regular forms; the irregular ones are the dictionary's: went/gone). A
+# table a group, as the Rules view shows it (code/js/deutsch/engine/grammarfile.js); every row with `@` is what the engine
+# makes (tests/deutsch/grammarcheck.mjs). A verb has five forms: work, works, worked (past), worked (participle),
 # working; the tenses are made of them and the helping verbs be, have, do, will.
 
 # ---- the forms ---------------------------------------------------------------------------------------------------------

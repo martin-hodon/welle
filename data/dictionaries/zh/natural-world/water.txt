@@ -35,6 +35,7 @@
 3 N 海峡 [hǎixiá], 个 = prieliv
 3 N 河床 [héchuáng], - = koryto rieky
 3 N 池塘 [chítáng], 个 = rybník
+3 N 水塘 [shuǐtáng], 个 = jazierko
 3 N 山涧 [shānjiàn], 条 = horský potok
 3 N 绿洲 [lǜzhōu], 片 = oáza
 3 N 潟湖 [xìhú], 个 = lagúna

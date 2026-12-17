@@ -1,6 +1,29 @@
-# data/map/peninsulas.main.csv -- the peninsulas (tools/map/lite.py, from local/map/full/world.topo.json): a row an item, the largest first;
+# data/map/peninsulas.main.csv -- the peninsulas (code/tools/map/lite.py, from local/map/full/world.topo.json): a row an item, the largest first;
 # area_km2 as the map draws it; countries: its ISO codes, most of it first; lon/lat: where its name goes;
 # shapes: its rows in generated/map/world.txt ("areas 12": @areas, row 12)
 # every row: kind peninsula, mask land
 # main: the rows moved here by hand from the .more.csv beside it -- the most important; the page reads this file first
 name,area_km2,countries,lon,lat,part_of,name_en,wikidata,rank,shapes
+Indian subcontinent,3.2M,IN|PK|BD,79.219,22.509,,,Q60140,1,areas 846
+Arabian Peninsula,2.8M,SA|YE|OM|AE|IQ,47.31,20.167,,,Q31945,1,areas 849
+Mainland Southeast Asia,1.9M,MM|TH|VN|LA|KH|CN,101.277,19.158,,,Q27617163,1,areas 848
+Labrador Peninsula,1.4M,CA,-71.602,54.348,,,Q84170,2,areas 2491
+horn of Africa,1M,SO|ET|KE,44.249,5.472,,,Q40556,2,areas 820
+Scandinavia,810k,SE|NO|FI,13.763,61.489,,,Q21195,1,areas 847
+Iberian Peninsula,580k,ES|PT,-4.856,40.044,,,Q12837,1,areas 853
+Anatolia,520k,TR,33.896,39.043,,,Q51614,2,areas 2490
+Balkans,480k,BG|GR|RS|BA|HR|AL|MK|TR|RO|ME|XK|SI,21.567,42.316,,,Q23522,2,areas 821
+Kamchatka Peninsula,300k,RU,158.012,55.276,,,Q993,2,areas 783
+Yucatan Peninsula,200k,MX|GT|BZ,-89.871,17.973,,,Q130978,3,areas 722
+Malay Peninsula,190k,MY|TH,102.084,4.464,,,Q18758,2,areas 784
+Korean Peninsula,180k,KR|KP|CN,128.095,36.321,,,Q483134,4,areas 609
+Apennine Peninsula,140k,IT,14.263,41.479,,,Q145694,2,areas 2459
+Baja California Peninsula,120k,MX,-113.391,27.589,,,Q178543,3,areas 721
+Florida,110k,US,-81.466,27.709,,,Q812,3,areas 724
+Kola,89k,RU,35.706,67.793,,,Q165608,3,areas 719
+Alaska Peninsula,63k,US,-156.17,58.39,,,Q60064,3,areas 723
+Sinai Peninsula,60k,EG,33.662,29.803,,,Q36755,3,areas 2493
+Jutland,44k,DK|DE,9.008,56.345,,,Q25389,3,areas 2492
+Nova Scotia peninsula,43k,CA,-63.245,44.867,,,Q2657206,4,areas 2495
+Crimean Peninsula,26k,UA,34.176,45.312,,,Q7835,3,areas 718
+Peloponnese,22k,GR,22.071,37.339,Balkans,,Q78967,3,areas 2494

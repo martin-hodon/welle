@@ -1,4 +1,4 @@
-# ROAD SIGNS OF EUROPE, written in the language of signs.js (described in signs.html, which shows them all, any country's).
+# ROAD SIGNS OF EUROPE, written in the language of signs.js (described in code/html/signs.html, which shows them all, any country's).
 # `CODE Name: definition`, one per line; a line that starts with a space continues the one before; # a comment.
 # Codes are the Vienna Convention's groups (1968, as amended) with our own numbers: A danger warning, B priority, C
 # prohibitory and restrictive, D mandatory, E special regulation, F information and services, G direction and position,

@@ -1,7 +1,7 @@
 # THE CHINESE GRAMMAR TESTS: the language-free plans of de/rules/tests.txt (world/CLAUSES.md), each with the Mandarin
 # sentence zh/realize.js must make of it -- simplified characters, full-width punctuation; the German and English it was
 # written from above it, and the realizer's sentence at the time the test was written (zh ... now) where a reviewer
-# corrected it. sentences.html?test=zh/rules/tests.txt&lang=zh runs them.
+# corrected it. code/html/sentences.html?test=zh/rules/tests.txt&lang=zh runs them.
 
 
 # A1.1 the present, the verb second, a place

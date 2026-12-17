@@ -31,6 +31,7 @@
 - 3 N der Atlantik [atˈlantɪk], - = Atlantik, Atlantický oceán
 2 N der Teich [taɪç], Teiche = rybník
 - 3 N der Weiher [ˈvaɪɐ], Weiher = rybník REG_DE-S
+2 N der Tümpel [ˈtʏmpəl], Tümpel = jazierko, mláka
 2 N der Bach [bax], Bäche = potok
 - 3 N der Wild|bach [ˈvɪltbax], Wildbäche = horský potok
 2 N die Bucht [bʊxt], Buchten = zátoka, záliv

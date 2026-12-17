@@ -41,13 +41,13 @@ A phrase (`PHR`) does not stand among the words: it is in `data/phrases/pl.txt`,
 
 The trainer drills a concept in any pair of languages (Slovak included), and the Polish forms (cases, the verb's
 persons and past, the aspect pair) in sentences. The concept index and the world: `../DESIGN.md`. Checked and
-compiled by `python3 tools/words.py pl [--compile]`.
+compiled by `python3 code/tools/deutsch/words.py pl [--compile]`.
 
 ## Derived adverbs
 
-An adjective concept of the index may declare its adverb (`AN dobrý : adverb dobre`, tools/concepts.py). This language
+An adjective concept of the index may declare its adverb (`AN dobrý : adverb dobre`, code/tools/deutsch/concepts.py). This language
 says the adverb concept by an explicit `AV` line where it has one; where it has none and the language has an adverb
-rule (tools/adverbs.py: English -ly, German and Chinese the adjective itself, Spanish and Italian -mente), the
+rule (code/tools/deutsch/adverbs.py: English -ly, German and Chinese the adjective itself, Spanish and Italian -mente), the
 compile derives a line from every adjective word of the parent concept (shown as a derived word of the adjective's
 family). `rules/adverbs.txt` silences the rule for an adjective whose derived word is wrong or means something else
 (`hard = -`: hardly is not hard's adverb); French, Russian and Polish have no rule, their adverbs are all written.

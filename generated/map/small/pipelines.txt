@@ -1,4 +1,4 @@
-# pipelines: a small copy of generated/map/pipelines.txt (points on a grid of 2 decimals, those ranked under 5 km left out -- discrete curve evolution --, rings under 25 km2 too; tools/map/small.py)
+# pipelines: a small copy of generated/map/pipelines.txt (points on a grid of 2 decimals, those ranked under 5 km left out -- discrete curve evolution --, rings under 25 km2 too; code/tools/map/small.py)
 grid 0.01 -180 -90
 @arcs
 8500 10675 2 -5 -20 -48

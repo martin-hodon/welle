@@ -1,4 +1,4 @@
-# CAST (tools/world.py): the recurring people of the stories, one ACTOR per name of grammar.txt (WORDS name.m / name.f).
+# CAST (code/tools/deutsch/world.py): the recurring people of the stories, one ACTOR per name of grammar.txt (WORDS name.m / name.f).
 #   ACTOR Name : f|m ; job Noun ; traits a | b ; likes x | y ; dislikes z ; home Noun
 # job and home: dictionary nouns (job in the form of the gender); traits: only TRAIT words, likes/dislikes: only TASTE
 # words (people.txt), never the same word in both; the sheet must fit together (a sportlich person likes laufen ...).

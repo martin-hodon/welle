@@ -1,4 +1,4 @@
-# SPANISH ADJECTIVES WITH A COMPARISON OF THEIR OWN (the Rules view's list: js/deutsch/engine/lists.js) -- the
+# SPANISH ADJECTIVES WITH A COMPARISON OF THEIR OWN (the Rules view's list: code/js/deutsch/engine/lists.js) -- the
 # comparative and the superlative: `word = comparative / superlative`. The rest: más alto, el más alto (adjectives.txt).
 
 another word:

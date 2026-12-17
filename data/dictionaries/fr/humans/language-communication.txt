@@ -131,6 +131,7 @@
 3 V zézayer [zezeˈje] = šušlať
 3 V zozoter [zɔzɔˈte] = šušlať
 3 V écorcher [ekɔʁˈʃe] (qch) = skomoliť
+3 V baragouiner [baʁaɡwiˈne] (qch) = hovoriť lámane
 
 # stating-and-explaining
 1 V expliquer [ɛkspliˈke] = vysvetliť

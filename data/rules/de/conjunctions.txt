@@ -1,6 +1,6 @@
 # THE CONJUNCTIONS and where the verb goes after them (the grammar page, engine/rules.js) -- by group: a line `name:`,
 # then a word a line, `word = what it joins, the comma: an example`; an empty line ends a group. Each word is the dictionary's (a conjunction:
-# every one of them is here -- tools/deutsch/check.py); a pair written `entweder … oder`. The groups:
+# every one of them is here -- code/tools/deutsch/check.py); a pair written `entweder … oder`. The groups:
 #   coordinating   joins two main clauses -- the word before the second, its order unchanged, the verb second --
 #                  or, most of them, two sentence members (Brot und Milch)
 #   subordinating  starts a subordinate clause: the finite verb at its end, a comma before it; the clause in front,

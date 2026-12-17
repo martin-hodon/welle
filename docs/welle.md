@@ -2,21 +2,21 @@
 
 The notes in `data/notes/` (copied from /home/martin/store/welle) (plain-text outlines, one topic a file: `#Section`, `=Group`, `Term: fact`,
 `- item`, `-- sub-item`, years in `( )` or `[ ]`) as one page: read, searched, put on a timeline, looked up by name,
-learned from as cards. The notes are only read, never written: `tools/welle/index.py` makes `data/` from them, the page
+learned from as cards. The notes are only read, never written: `code/tools/welle/index.py` makes `data/` from them, the page
 shows `data/`.
 
-    python3 tools/welle/index.py            # /home/martin/store/welle -> data/notes.json, generated/welle/index.json, generated/welle/pics/ (~4 s)
-    (tools/welle/index.py also writes generated/welle/tree.json: tools/welle/tree.py, the tree of life -- and generated/welle/links.json, generated/welle/geo.json:
-     tools/welle/links.py, the lines matched to ../map, ../multiverse's models, ../mathphys, ../atlas; in ../map/.venv's Python;
+    python3 code/tools/welle/index.py            # /home/martin/store/welle -> data/notes.json, generated/welle/index.json, generated/welle/pics/ (~4 s)
+    (code/tools/welle/index.py also writes generated/welle/tree.json: code/tools/welle/tree.py, the tree of life -- and generated/welle/links.json, generated/welle/geo.json:
+     code/tools/welle/links.py, the lines matched to ../map, ../multiverse's models, ../mathphys, ../atlas; in ../map/.venv's Python;
      and generated/welle/back.json, the same the other way: the map, the atlas and the asset viewer list the lines naming a thing)
-    python3 tools/welle/elements.py         # Wikidata (QLever) -> generated/welle/elements.json: masses, isotopes in nature (once)
+    python3 code/tools/welle/elements.py         # Wikidata (QLever) -> generated/welle/elements.json: masses, isotopes in nature (once)
     python3 -m http.server -d ..      # then http://localhost:8000/welle/
 
 Run the build again after the notes change. Left out: `languages/` (the dictionary, `../deutsch`, has it), `apps/`,
 `data/` (downloads), `report/`; `pics/` only as the pictures of the lines naming them. `review/biology` (the worked
 redo of biology) is a folder of its own, "biology (redo)".
 
-## The index (tools/welle/index.py)
+## The index (code/tools/welle/index.py)
 
 `data/notes.json` keeps every line of every file as written, classified: `[kind, text, parent, term, years]`.
 
@@ -43,7 +43,7 @@ line above). A formula is believed where every symbol is an element's and its co
 metal before the non-metals, a lone element only as a molecule (O2, S8); acronyms (CNS, HIV, H1N1, B12, CYP2C9) and
 isotopes (K40, U-235) left out; a formula without a count or bond (HCN, NaCl, CO) only in the chemistry files.
 
-`generated/welle/tree.json` (`tools/welle/tree.py`): the TREE OF LIFE of the biology files (`review/biology` life, bacteria, protista,
+`generated/welle/tree.json` (`code/tools/welle/tree.py`): the TREE OF LIFE of the biology files (`review/biology` life, bacteria, protista,
 fungi, plants, invertebrates, vertebrates, reptilia, aves, mammalia, then the original `biology` ones), 2,132 taxa. A
 taxon is a header, term or item named scientifically (`=Marsupialia`, `- Casuarius [Cassowary]`, `Mammut/Mastodon`) or
 an informal group (`Rosids`, `Gymnosperms`), and a fact's `Latin [Common]` (`Carcharodon [Great white]`); an English
@@ -53,11 +53,11 @@ Animalia -- or its file's (aves: Aves); one name in several files is one taxon, 
 it. Where the notes write a ladder ("order basal -> derived": Chordata, Vertebrata, Gnathostomata... as siblings) or
 put clades side by side as headers (`#Placentalia`, `#Euarchontoglires`), `SPINE` in tree.py nests them.
 
-`generated/welle/elements.json` (`tools/welle/elements.py`): each element's atomic mass and its isotopes found in nature (share,
+`generated/welle/elements.json` (`code/tools/welle/elements.py`): each element's atomic mass and its isotopes found in nature (share,
 half-life) from Wikidata, for the 83 that have any; the notes' own (`science/elements`: `- Rb87: 28%, radioactive,
 half-life 50 Gy`) are shown before them.
 
-## The page (index.html, js/)
+## The page (code/html/notes.html, js/)
 
 Four panes (DESIGN.md has how they are built): the notes' folders and files on the left (the open file's outline
 under it), what is navigated in the middle, and -- in the notes, the elements and the tree -- the CHOICE's two
@@ -103,7 +103,7 @@ A formula in a line that the notation below reads has a ⚛ beside it (the formu
 one): a click chooses its line with the molecule's tab open -- turning in 3D (drag to turn, double-click hides the
 hydrogens) in the visual pane, the line's text under it.
 
-### Molecules (js/welle/mol.js)
+### Molecules (code/js/welle/mol.js)
 
 The notes' own way of writing a structure, kept short, read as atoms and bonds (missing hydrogens added to each
 atom's valence); then laid out by bond springs, angles the ideal ones of its electron groups (bonded neighbours + lone pairs): 2 a line,
@@ -132,10 +132,10 @@ text; × closes it), the timelines' names narrower.
 Remembered in the browser: the folders open in the tree, the files read last. On a phone the periodic table shows
 its symbols only.
 
-## Road signs (signs.html, js/signs/signs.js, data/signs.txt)
+## Road signs (code/html/signs.html, code/js/signs/signs.js, data/signs.txt)
 
 The road signs of Europe in a small language, as `../map/flags.js` does flags: each sign is one line of text, drawn to
-SVG (or a canvas) by `js/signs/signs.js`, a library with no dependencies (`Signs.library(text)` -> `.svg(code, {country,
+SVG (or a canvas) by `code/js/signs/signs.js`, a library with no dependencies (`Signs.library(text)` -> `.svg(code, {country,
 height})`, `.differs(code, cc)`, `.errors`). The signs follow the groups of the 1968 Vienna Convention (A danger, B
 priority, C prohibitory, D mandatory, E special rules, F services, G direction, H panels) with our own numbers: 129
 signs and 58 pictograms (2026-11-23).

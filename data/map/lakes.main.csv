@@ -1,4 +1,43 @@
-# data/map/lakes.main.csv -- the lakes and reservoirs (tools/map/lite.py, from local/map/full/world.topo.json): a row a lake, the largest first;
+# data/map/lakes.main.csv -- the lakes and reservoirs (code/tools/map/lite.py, from local/map/full/world.topo.json): a row a lake, the largest first;
 # area_km2 in two digits, k / M; countries: the one its label point is in; shapes: its row in generated/map/world.txt ("lakes 12")
 # main: the rows moved here by hand from the .more.csv beside it -- the most important; the page reads this file first
 name,kind,area_km2,countries,lon,lat,name_local,wikidata,shapes
+
+<Africa>
+Lake Victoria,lake,67k,TZ,32.8647,-1.265,,Q5505,lakes 1861
+Lake Tanganyika,lake,33k,CD,29.4673,-6.08,Ziwa Tanganyika,Q5511,lakes 1840
+Lake Malawi,lake,30k,MZ,34.5168,-11.9462,Lago Niassa,Q5532,lakes 1832
+Lake Turkana,lake,7.4k,KE,36.0756,3.5237,Ziwa Turkana,Q182719,lakes 1935
+Lake Albert,lake,5.5k,UG,31.0245,1.735,,Q125888,lakes 1862
+
+<Asia>
+Lake Baikal,lake,32k,RU,108.1323,53.6213,Байкал,Q5513,lakes 3271
+Lake Balkhash,lake,17k,KZ,73.9311,45.945,Балқаш,Q134485,lakes 2948
+Issyk-Kul,lake,6.2k,KG,77.0736,42.4613,Ысык-Көл,Q42191,lakes 3047
+Qinghai Lake,lake,4.5k,CN,100.0567,36.8913,青海湖,Q201294,lakes 2429
+Lake Van,lake,3.6k,TR,42.8045,38.6675,Van Gölü,Q126307,lakes 2218
+Urmia Lake,lake,3.4k,IR,45.4864,37.6913,,Q199551,lakes 2330
+
+<Europe>
+Lake Ladoga,lake,18k,RU,31.7125,60.8413,Ладожское озеро,Q15288,lakes 2858
+Lake Onega,lake,9.9k,RU,34.9035,61.9125,Онежское озеро,Q166162,lakes 2868
+Vänern,lake,5.5k,SE,13.6236,58.8875,,Q173596,lakes 1724
+Vättern,lake,1.9k,SE,14.4907,58.33,,Q188195,lakes 1737
+Lake Balaton,lake,590,HU,17.8553,46.885,Balaton,Q6383,lakes 2682
+Lake Geneva,lake,580,FR,6.2663,46.3638,Léman,Q6403,lakes 1636
+Lake Constance,lake,540,DE,9.3263,47.6488,Bodensee,Q4127,lakes 1663
+Lake Garda,lake,370,IT,10.6784,45.6575,lago di Garda,Q6414,lakes 1639
+
+<North America>
+Lake Superior,lake,82k,US,-88.1834,47.7138,,Q1066,lakes 1065
+Lake Huron,lake,59k,CA,-82.282,44.6538,,Q1383,lakes 1038
+Lake Michigan,lake,58k,US,-87.0847,43.8525,,Q1169,lakes 931
+Great Bear Lake,lake,31k,CA,-120.3602,65.9137,,Q5525,lakes 1244
+Great Slave Lake,lake,27k,CA,-113.6191,61.8938,,Q5539,lakes 765
+Lake Erie,lake,26k,US,-81.2385,42.1413,,Q5492,lakes 425
+Lake Winnipeg,lake,24k,CA,-97.2522,52.12,,Q3272,lakes 560
+Lake Ontario,lake,19k,CA,-77.7076,43.7338,,Q1062,lakes 987
+Lake Nicaragua,lake,8.2k,NI,-85.3127,11.5738,Lago de Nicaragua,Q173862,lakes 104
+
+<South America>
+Titicaca,lake,6.8k,PE,-69.3778,-15.7587,,Q35342,lakes 43

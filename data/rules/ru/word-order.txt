@@ -1,4 +1,4 @@
-# THE WORD ORDER (the realizer's: js/deutsch/ru/realize.js). The cases tell who does what, so the order is free: the
+# THE WORD ORDER (the realizer's: code/js/deutsch/ru/realize.js). The cases tell who does what, so the order is free: the
 # new, the important comes last. A table a group, as the Rules view shows it; the order of adjectives: adjectives.txt.
 
 order.sentence:

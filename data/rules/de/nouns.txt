@@ -1,4 +1,4 @@
-# THE NOUNS (js/deutsch/de/morph.js, with morphology.txt -- its notation): the genitive's -s or -es, the n-declension,
+# THE NOUNS (code/js/deutsch/de/morph.js, with morphology.txt -- its notation): the genitive's -s or -es, the n-declension,
 # the mixed one. (A noun's plural is the dictionary's.)
 
 # ---- nouns -----------------------------------------------------------------------------------------------------------

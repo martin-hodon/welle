@@ -9,7 +9,7 @@
 # "sich", then "=" and its three forms between "/": present (er/sie), past, participle. A prefixed verb (be|kommen,
 # auf_schreiben) is best left out when its base verb is here: its forms are the base's.
 columns = Präsens (er, sie, es) / Präteritum / Partizip II
-# (the list shows the forms written here; tools/deutsch/check.py: each verb named here is in the dictionary, with the
+# (the list shows the forms written here; code/tools/deutsch/check.py: each verb named here is in the dictionary, with the
 #  same forms -- the dictionary's are the ones its cards and exercises use)
 
 i -> a -> u:

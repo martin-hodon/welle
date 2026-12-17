@@ -1,6 +1,6 @@
-# THE VERBS (js/deutsch/es/morph.js makes the forms; the irregular verbs' own: irregular.txt). A table a group, as the
-# Rules view shows it (js/deutsch/engine/grammarfile.js); every row with `@` is what the engine makes
-# (tools/deutsch/grammarcheck.mjs). The persons: yo, tú, él / ella / usted, nosotros, vosotros, ellos / ellas / ustedes.
+# THE VERBS (code/js/deutsch/es/morph.js makes the forms; the irregular verbs' own: irregular.txt). A table a group, as the
+# Rules view shows it (code/js/deutsch/engine/grammarfile.js); every row with `@` is what the engine makes
+# (tests/deutsch/grammarcheck.mjs). The persons: yo, tú, él / ella / usted, nosotros, vosotros, ellos / ellas / ustedes.
 # Three classes by the infinitive's ending: -ar (hablar), -er (comer), -ir (vivir); the stem is the infinitive without it.
 
 # ---- the simple tenses -------------------------------------------------------------------------------------------------

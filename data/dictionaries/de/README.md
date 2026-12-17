@@ -8,7 +8,7 @@ drills, verb forms) is meant to run on it.
 
 It is built on `../lang/` (the multilingual concept dictionary): the same TAXONOMY (folders → files → `# sections`),
 the same written forms, the same PARTS notation (`Ge|fühl`, `../lang/SEGMENTATION-GUIDE.md`) and the same IPA
-(`../lang/IPA-GUIDE.md`, German). `tools/check.py` verifies every rule below.
+(`../lang/IPA-GUIDE.md`, German). `code/tools/deutsch/check.py` verifies every rule below.
 
     # feelings
     1 N das Ge|fühl [ɡəˈfyːl], Gefühle (für A) = cit, pocit
@@ -97,7 +97,7 @@ with its CASE in capitals — `N` nominative, `A` accusative, `D` dative, `G` ge
   common one (*beginnen* when *anfangen* is `1`, *erhalten* beside *bekommen*);
 - `3` — the rest: rarer, specialised, literary.
 
-From the frequency of the word's forms in a German news corpus (`tools/hints.py`), set by judgment where news distorts
+From the frequency of the word's forms in a German news corpus (`code/tools/deutsch/hints.py`), set by judgment where news distorts
 everyday use: *Apfel* is `1` though the news seldom speak of apples.
 
 ## Reading a line (for a program)
@@ -111,7 +111,7 @@ everyday use: *Apfel* is `1` though the news seldom speak of apples.
    `word [ipa]`; after it, the grammar by POS, separated by `, ` — a verb's FORMS are the item with three
    `/`-separated forms, its AUX the last item (`hat`, `ist`, `hat/ist`).
 
-`python3 tools/check.py` does exactly this, over every file, and reports any line it cannot read.
+`python3 code/tools/deutsch/check.py` does exactly this, over every file, and reports any line it cannot read.
 
 AN ENTRY'S IDENTITY (for the app's progress records): its word, its POS and its first Slovak translation. The same
 spelling with one POS appears twice only for two senses — *die Bank, Bänke = lavica* and *die Bank, Banken = banka*,
@@ -120,16 +120,16 @@ for two words (*das Gefühl* / *gefühl…*, *sein* the verb and *sein* the poss
 
 ## Tools
 
-    python3 tools/check.py                 # read every line as the app will; ownership; duplicates
-    python3 tools/hints.py OUTDIR          # what the entries were started from (../lang, the corpus, ../../../../languages/deutsch)
-    python3 tools/dedupe.py                # a word written twice in one POS: kept once, its translations joined
-    python3 tools/merge.py STAGING.txt     # add words: blocks of `@ FILE # SECTION` or `@ FILE < ROOT` + entry lines
-    python3 tools/meaning.py               # the sentence generator's meanings: the category graph, every annotation
-    python3 tools/compile.py               # all files -> deutsch.tsv (one entry per line, tab-separated, category = folder/file),
+    python3 code/tools/deutsch/check.py                 # read every line as the app will; ownership; duplicates
+    python3 code/tools/deutsch/hints.py OUTDIR          # what the entries were started from (../lang, the corpus, ../../../../languages/deutsch)
+    python3 code/tools/deutsch/dedupe.py                # a word written twice in one POS: kept once, its translations joined
+    python3 code/tools/deutsch/merge.py STAGING.txt     # add words: blocks of `@ FILE # SECTION` or `@ FILE < ROOT` + entry lines
+    python3 code/tools/deutsch/meaning.py               # the sentence generator's meanings: the category graph, every annotation
+    python3 code/tools/deutsch/compile.py               # all files -> deutsch.tsv (one entry per line, tab-separated, category = folder/file),
                                            # meaning.tsv, offline.json
-    CORPUS=.../deu_news_2022_1M-words.txt python3 tools/order.py   # -> order.tsv: rank word pos count, by corpus counts
+    CORPUS=.../deu_news_2022_1M-words.txt python3 code/tools/deutsch/order.py   # -> order.tsv: rank word pos count, by corpus counts
 
-`index.html` (the Grammar view) drills articles, plurals and vocabulary (DE→SK, SK→DE) from `deutsch.tsv`, three options a question,
+`code/html/deutsch.html` (the Grammar view) drills articles, plurals and vocabulary (DE→SK, SK→DE) from `deutsch.tsv`, three options a question,
 with spaced repetition: serve the folder (`python3 -m http.server`, then `localhost:8000/`). Its code is in
 `trainer/`, one job a file: `data.js` (read the dictionary), `questions.js` (the modes), `plurals.js` (plural rules
 for lookalike wrong plurals), `storage.js` (IndexedDB: every answer, the learner's name and settings), `srs.js` (the
@@ -140,22 +140,22 @@ or a child's voice and four levels (off, quiet, medium, loud) in the toolbar, re
 article once its article is answered, the singular asked and the plural answered (its IPA derived from the
 singular's: `morph.js` `pluralIPA`). Only German is ever spoken.
 
-`sentences.html` reads and speaks whole sentences made by rule from the dictionary — grammar, morphology and the
+`code/html/sentences.html` reads and speaks whole sentences made by rule from the dictionary — grammar, morphology and the
 words' meanings, each in its own file under `sentences/` (`sentences/README.md`); `trainer/sentences.js` is the library.
 
 ## Online, and offline (GitHub Pages)
 
 The trainer is a static site: push this folder to a GitHub repository and turn on Pages (Settings → Pages → Deploy
-from a branch → `main`, `/ (root)`); it opens at `https://<user>.github.io/<repo>/` (`index.html` leads to the trainer).
-On the first visit `sw.js` (a service worker) keeps every file `offline.json` lists in the browser, and from then on
+from a branch → `main`, `/ (root)`); it opens at `https://<user>.github.io/<repo>/` (`code/html/deutsch.html` leads to the trainer).
+On the first visit `code/html/sw.js` (a service worker) keeps every file `offline.json` lists in the browser, and from then on
 the trainer opens from that copy -- with no network at all. It does NOT update on its own: at the start (with a network)
 it checks for a newer version, and if there is one a line over the page says so, with **update now** beside it; the
 version kept and a **check for update** button are in ⋯ Settings. Only **update now** fetches the new version, whole,
 into a new copy and drops the old one once the new one is complete (a failed download leaves the kept copy as it was).
 The learner's answers and settings (IndexedDB) stay through updates.
 
-Before pushing a change: `python3 tools/compile.py` -- it writes `deutsch.tsv` and `offline.json` (the files and their
-version, a hash of their contents: tools/offline.py). A new version is what a learner's update then finds.
+Before pushing a change: `python3 code/tools/deutsch/compile.py` -- it writes `deutsch.tsv` and `offline.json` (the files and their
+version, a hash of their contents: code/tools/deutsch/offline.py). A new version is what a learner's update then finds.
 
 ## What is here (2026-10-07)
 
@@ -165,7 +165,7 @@ pronouns, prepositions, conjunctions, particles and function adverbs), and ~700 
 the 3,000 commonest word forms of a German news corpus (countries, months, kennen, gelten, Behörde, Regel...; left out:
 names, places, clubs, abbreviations, English words and one-off news compounds) — N 4,997, V 1,499, AN 1,171, AV 300,
 PHR 88, PRE 70, P 53, NUM 44, CON 40, PAR 12, ART 6, INT 4; FREQ 1: 1,058, 2: 4,185, 3: 3,041. Written by language
-models from ../lang, the user's Slovak–German lists and the corpus's frequencies, checked by `tools/check.py` and reviewed by
+models from ../lang, the user's Slovak–German lists and the corpus's frequencies, checked by `code/tools/deutsch/check.py` and reviewed by
 sample: the Slovak and the rarer plurals deserve a native speaker's look before they are drilled.
 
 
@@ -181,9 +181,9 @@ commonest (order.tsv), else 3 -> 11,470 entries: V 2,611, AN 2,297; FREQ 1: 1,06
 
 ## Derived adverbs
 
-An adjective concept of the index may declare its adverb (`AN dobrý : adverb dobre`, tools/concepts.py). This language
+An adjective concept of the index may declare its adverb (`AN dobrý : adverb dobre`, code/tools/deutsch/concepts.py). This language
 says the adverb concept by an explicit `AV` line where it has one; where it has none and the language has an adverb
-rule (tools/adverbs.py: English -ly, German and Chinese the adjective itself, Spanish and Italian -mente), the
+rule (code/tools/deutsch/adverbs.py: English -ly, German and Chinese the adjective itself, Spanish and Italian -mente), the
 compile derives a line from every adjective word of the parent concept (shown as a derived word of the adjective's
 family). `rules/adverbs.txt` silences the rule for an adjective whose derived word is wrong or means something else
 (`hard = -`: hardly is not hard's adverb); French, Russian and Polish have no rule, their adverbs are all written.

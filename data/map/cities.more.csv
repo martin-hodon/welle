@@ -1,5 +1,5 @@
 # data/map/cities.more.csv -- the map's cities: 100,000 people or more (70,000 in Europe), every capital, and the exceptions
-# (tools/map/points.py writes it; tools/map/citiescsv.py says how it reads)
+# (code/tools/map/points.py writes it; code/tools/map/citiescsv.py says how it reads)
 # [XX] Name: a country, its cities under it, the biggest first; in GB, US, DE, IN and CN [XX-YY] Name: a state of it
 # population: 1.4M = 1,400,000; 65k = 65,000; 4.2k = 4,200; name: Al Ahsa/Hofuf -- its other names after a slash;
 #   Omdurman [Khartoum] -- the bigger city right by it, for your eyes only (written by the tool, not part of the name);
@@ -4076,7 +4076,6 @@ Buka,154.67,-5.432,110k,city,state,PG-NSB,,Q2482800,node/2064246378,
 Mount Hagen,144.232,-5.859,100k,city,state,PG-WHM,,Q1017362,node/103905360,
 
 [PY] Paraguay
-Ciudad del Este,-54.617,-25.517,550k,city,state,PY-10,,Q192235,node/319466986,
 Caaguazú District,-56.018,-25.466,150k,city,,PY-5,Caaguazú,Q858120,node/2625331790,
 Encarnacion,-55.867,-27.338,130k,city,state,PY-7,Encarnación,Q47138,node/243191014,
 Coronel Oviedo,-56.441,-25.45,120k,city,state,PY-5,,Q935504,node/313903710,
@@ -4366,7 +4365,6 @@ Vaslui,27.731,46.639,55k,city,state,RO-VS,,Q192269,node/245919721,
 [RU] Russia
 {Greater Moscow} Moscow; Lobnya; Khimki; Mytishchi; Korolyov; Shchyolkovo; Pushkino; Lyubertsy; Lytkarino; Ramenskoye; Zhukovsky; Domodedovo; Podolsk
 Tolyatti,49.419,53.51,660k,city,,RU-SAM,Тольятти,Q1341,node/27505046,
-Barnaul,83.779,53.348,620k,city,state,RU-ALT,Барнаул,Q6014,node/27505285,
 Makhachkala,47.505,42.983,620k,city,state,RU-DA,Махачкала,Q5168,node/191644503,
 - Kaspiysk [Makhachkala],47.637,42.892,130k,city,,RU-DA,Каспийск,Q145507,node/287660963,
 Izhevsk,53.21,56.853,620k,city,state,RU-UD,Ижевск,Q5426,node/1679639726,
@@ -4963,7 +4961,6 @@ Atbara,33.981,17.691,110k,city,,SD-NR,,Q753906,node/90135276,
 Paramaribo,-55.17,5.825,250k,city,country,SR-PM,,Q3001,node/281537750,
 
 [SE] Sweden
-Malmö,13.0,55.605,320k,city,state,SE-M,,Q2211,node/26804505,
 Uppsala,17.639,59.859,170k,city,state,SE-C,,Q25286,node/25735371,
 Linköping,15.625,58.41,160k,city,state,SE-E,,Q25413,node/20975578,
 Västerås,16.546,59.611,150k,city,state,SE-U,,Q25412,node/27513227,
@@ -5024,12 +5021,11 @@ Taichung,120.648,24.163,3.8M,city,,,臺中市,Q245023,node/60655918,
 - Changhua City [Taichung],120.542,24.081,230k,town,,,彰化市,Q195215,node/60655648,
 Kaohsiung,120.312,22.62,2.8M,city,,,高雄市,Q181557,node/60655691,
 - Pingtung City [Kaohsiung],120.492,22.663,200k,town,,,屏東市,Q713377,node/60655650,
-Taipei,121.564,25.038,2.7M,city,country,,臺北市,Q1867,node/1147314253,
-- Keelung [Taipei],121.745,25.132,370k,city,,,基隆市,Q249996,node/2543492706,
 Tainan,120.185,22.991,1.9M,city,,,臺南市,Q140631,node/3014041771,
 Hsinchu,120.969,24.807,450k,city,,,新竹市,Q249994,node/60656019,
 - Zhubei City [Hsinchu],121.004,24.84,210k,town,,,竹北市,Q29624,node/60656001,
 - Toufen [Hsinchu],120.913,24.687,100k,town,,,頭份市,Q713758,node/60655624,
+Keelung [Taipei],121.745,25.132,370k,city,,,基隆市,Q249996,node/2543492706,
 Chiayi,120.454,23.481,270k,city,,,嘉義市,Q249995,node/60655922,
 Yuanlin City,120.575,23.959,120k,town,,,員林市,Q713331,node/60655815,
 Douliu City,120.537,23.705,110k,town,,,斗六市,Q669566,node/60655901,
@@ -5794,7 +5790,7 @@ Güigüe,-67.776,10.084,160k,town,,VE-G,,Q1000143,node/427733472,
 Araure,-69.224,9.583,160k,city,,VE-P,,Q626670,node/2412772676,
 Santa Bárbara del Zulia,-71.908,8.999,150k,city,,VE-V,,Q7419262,node/2612583230,
 Boconó,-70.253,9.251,150k,city,,VE-T,,Q889344,node/4582620978,
-Santa Teresa del Tuy,-66.776,10.114,150k,city,,VE-M,Ocumare del Tuy,Q1972757,node/3597445374,
+Ocumare del Tuy,-66.776,10.114,150k,city,,VE-M,,Q1972757,node/3597445374,
 Anaco,-64.467,9.432,150k,city,,VE-B,,Q1897488,node/345808512,
 Tucupita,-62.054,9.066,150k,city,state,VE-Y,,Q179007,node/829834635,
 El Vigía,-71.66,8.612,150k,city,,VE-L,,Q746387,node/844625993,

@@ -1,4 +1,4 @@
-# THE BODY (tools/world.py): how a state SHOWS -- said instead of naming it ("Ihr Magen knurrte." for "Sie hatte
+# THE BODY (code/tools/deutsch/world.py): how a state SHOWS -- said instead of naming it ("Ihr Magen knurrte." for "Sie hatte
 # Hunger."; "Sie atmete tief aus." for "Sie war erleichtert."), as an author shows rather than tells.
 #
 #   SIGN state : clause          the clause in the format of sentences/tests.txt, no tense:

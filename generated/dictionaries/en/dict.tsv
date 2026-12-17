@@ -9054,6 +9054,7 @@ humans/language-communication	babbling	0	3	N	babbling			-	ˈbæblɪŋ	babbl|ing	
 humans/language-communication	babble	0	3	V	babble				ˈbæbəl	babble							bľabotať					humans/language-communication/mumble-and-babble	
 humans/language-communication	let slip	0	3	V	let slip				let ˈslɪp	let slip	let/let slip					sth	prerieknuť sa					humans/language-communication/mumble-and-babble	
 humans/language-communication	garble	0	3	V	garble				ˈɡɑːbəl	garble						sth	skomoliť					humans/language-communication/mumble-and-babble	
+humans/language-communication	mangle	0	3	V	mangle				ˈmæŋɡəl	mangle						sth	hovoriť lámane					humans/language-communication/mumble-and-babble	
 humans/language-communication	explain	0	1	V	explain				ɪkˈspleɪn	explain						sth | to sb	vysvetliť					humans/language-communication/stating-and-explaining	
 humans/language-communication	mention	0	1	V	mention				ˈmenʃn	mention						sth	spomenúť					humans/language-communication/stating-and-explaining	
 humans/language-communication	expression	0	1	N	expression			expressions	ɪkˈspreʃn	expression							výraz					humans/language-communication/stating-and-explaining	
@@ -14769,6 +14770,7 @@ natural-world/water	lake	0	2	N	lake			lakes	leɪk	lake							jazero					natural-
 natural-world/water	North Sea	0	2	N	North Sea			-	ˌnɔːθ ˈsiː	North Sea							Severné more					natural-world/water/water-bodies	
 natural-world/water	Baltic Sea	0	2	N	Baltic Sea			-	ˌbɔːltɪk ˈsiː	Baltic Sea							Baltské more					natural-world/water/water-bodies	
 natural-world/water	pond	0	2	N	pond			ponds	pɒnd	pond							rybník					natural-world/water/water-bodies	
+natural-world/water	pool	0	3	N	pool			pools	puːl	pool							jazierko					natural-world/water/water-bodies	
 natural-world/water	stream	0	2	N	stream			streams	striːm	stream							potok					natural-world/water/water-bodies	
 natural-world/water	bay	0	2	N	bay			bays	beɪ	bay							zátoka					natural-world/water/water-bodies	
 natural-world/water	gulf	0	2	N	gulf			gulfs	ɡʌlf	gulf							záliv					natural-world/water/water-bodies	

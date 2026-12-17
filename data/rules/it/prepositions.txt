@@ -1,5 +1,5 @@
 # THE PREPOSITIONS (the words that take one: the Rules view's list, from the dictionary). With the article: del, al,
-# nel ... (articles.txt). A table a group, as the Rules view shows it (js/deutsch/engine/grammarfile.js).
+# nel ... (articles.txt). A table a group, as the Rules view shows it (code/js/deutsch/engine/grammarfile.js).
 
 prep.place:
 a = a Roma · a casa · a scuola

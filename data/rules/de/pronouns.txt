@@ -1,4 +1,4 @@
-# THE PRONOUNS (js/deutsch/de/morph.js, with morphology.txt -- its notation): personal, indefinite and demonstrative,
+# THE PRONOUNS (code/js/deutsch/de/morph.js, with morphology.txt -- its notation): personal, indefinite and demonstrative,
 # reflexive, relative, possessive, the question words.
 
 # whose: the possessor -> the stem (person number / gender)

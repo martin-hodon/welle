@@ -518,6 +518,8 @@ abstract/quality-property	krass	0	2	AN		krass		kʁas	krass						extrémny | výr
 abstract/quality-property	krass	1	2	AV		krass		kʁas	krass						extrémne		AV umierene | AV mierne		abstract/quality-property/degree-and-extent	
 abstract/quality-property	markant	0	2	AN		markant		maʁˈkant	markant						výrazný | nápadný		AN nenápadný		abstract/quality-property/degree-and-extent	
 abstract/quality-property	markant	1	2	AV		markant		maʁˈkant	markant						výrazne		AV nenápadne		abstract/quality-property/degree-and-extent	
+abstract/quality-property	ausgeprägt	0	2	AN		ausgeprägt		ˈaʊsɡəpʁɛːkt	aus|geprägt						výrazný | vyhranený		AN nenápadný		abstract/quality-property/degree-and-extent	
+abstract/quality-property	ausgeprägt	1	2	AV		ausgeprägt		ˈaʊsɡəpʁɛːkt	ausgeprägt						výrazne		AV nenápadne		abstract/quality-property/degree-and-extent	
 abstract/quality-property	mäßig	0	3	AN		mäßig		ˈmɛːsɪç	mäßig						mierny | priemerný		AN extrémny | AN prudký | AN drastický | AN prísny		natural-world/weather-climate/temperature	
 abstract/quality-property	mäßig	1	3	AV		mäßig		ˈmɛːsɪç	mäßig						mierne		AV extrémne | AV prudko | AV drasticky | AV prísne		natural-world/weather-climate/temperature	
 abstract/quality-property	vehement	0	3	AN		vehement		veheˈmɛnt	vehement						vehementný | prudký				abstract/quality-property/degree-and-extent	
@@ -9377,6 +9379,7 @@ humans/language-communication	schwafeln	0	3	V		schwafeln		ˈʃvaːfln̩	schwafel
 humans/language-communication	Gequassel	0	3	N	das	Gequassel	-	ɡəˈkvasl̩	Ge|quassel						táranie				humans/language-communication/mumble-and-babble	
 humans/language-communication	Schwatz	0	3	N	der	Schwatz	Schwätze	ʃvats	Schwatz						táranie				humans/language-communication/mumble-and-babble	
 humans/language-communication	verballhornen	0	3	V		verballhornen		fɛɐˈbalhɔʁnən	ver|ballhornen		hat			A	skomoliť				humans/language-communication/mumble-and-babble	
+humans/language-communication	radebrechen	0	3	V		radebrechen		ˈʁaːdəbʁɛçən	radebrechen		hat			A	hovoriť lámane				humans/language-communication/mumble-and-babble	
 humans/language-communication	zugeben	0	2	V		zugeben		ˈtsuːɡeːbən	zu·geben	gibt zu/gab zu/zugegeben	hat			A	priznať | pripustiť | pridať	ɡɪpt tsuː/ɡaːp tsuː/ˈtsuːɡəɡeːbən	V poprieť		cognitive/mind-thought/knowing-and-understanding	
 humans/language-communication	gestehen	0	2	V		gestehen		ɡəˈʃteːən	ge|stehen	gesteht/gestand/gestanden	hat			D A	priznať | vyznať	ɡəˈʃteːt/ɡəˈʃtant/ɡəˈʃtandən	V poprieť		cognitive/mind-thought/knowing-and-understanding	
 humans/language-communication	gestehen	1	3	N	das	Geständnis	Geständnisse	ɡəˈʃtɛntnɪs	Ge|ständnis						priznanie		N popretie		humans/language-communication/stating-and-explaining	
@@ -13807,6 +13810,7 @@ life/body	Körper	1	2	AN		körperlich		ˈkœʁpɐlɪç	körper|lich						telesn�
 life/body	Körper	1	2	N	der	Körperteil	Körperteile	ˈkœʁpɐtaɪl	Körper|teil						časť tela				life/body/whole	
 life/body	Körper	1	2	V		verkörpern		fɛɐˈkœʁpɐn	ver|körpern		hat			A	stelesňovať | zosobňovať				life/body/whole	
 life/body	Körper	1	3	N	der	Glaskörper	Glaskörper	ˈɡlaːskœʁpɐ	Glas|körper						sklovec				life/body/face-and-senses	
+life/body	Leib	0	3	N	der	Leib	Leiber	laɪp	Leib						telo		N duša		life/body/whole	
 life/body	ausgemergelt	0	3	AN		ausgemergelt		ˈaʊsɡəmɛʁɡəlt	aus|gemergelt						vychudnutý				life/body/whole	
 life/body	hager	0	3	AN		hager		ˈhaːɡɐ	hager						vychudnutý				life/body/whole	
 life/body	Härchen	0	3	N	das	Härchen	Härchen	ˈhɛːɐçən	Härchen						chlp				life/body/whole	
@@ -15146,6 +15150,7 @@ natural-world/water	Ozean	0	2	N	der	Ozean	Ozeane	ˈoːtseaːn	Ozean						oceán	
 natural-world/water	Ozean	1	3	N	der	Atlantik	-	atˈlantɪk	Atlantik						Atlantik | Atlantický oceán				natural-world/water/water-bodies	
 natural-world/water	Teich	0	2	N	der	Teich	Teiche	taɪç	Teich						rybník				natural-world/water/water-bodies	
 natural-world/water	Teich	1	3	N	der	Weiher	Weiher	ˈvaɪɐ	Weiher						rybník				natural-world/water/water-bodies	DE-S
+natural-world/water	Tümpel	0	2	N	der	Tümpel	Tümpel	ˈtʏmpəl	Tümpel						jazierko | mláka				natural-world/water/water-bodies	
 natural-world/water	Bach	0	2	N	der	Bach	Bäche	bax	Bach						potok				natural-world/water/water-bodies	
 natural-world/water	Bach	1	3	N	der	Wildbach	Wildbäche	ˈvɪltbax	Wild|bach						horský potok				natural-world/water/water-bodies	
 natural-world/water	Bucht	0	2	N	die	Bucht	Buchten	bʊxt	Bucht						zátoka | záliv				natural-world/water/water-bodies	

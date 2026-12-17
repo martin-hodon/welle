@@ -9656,6 +9656,7 @@ humans/language-communication	бормотать	0	3	V	бормотать				bə
 humans/language-communication	проговариваться	0	3	V	проговариваться				prəɡɐˈvarʲɪvətsə	про|говариваться	проговориться						prerieknuť sa					humans/language-communication/mumble-and-babble	
 humans/language-communication	шепелявить	0	3	V	шепелявить				ʂɨpʲɪˈlʲavʲɪtʲ	шепелявить							šušlať					humans/language-communication/mumble-and-babble	
 humans/language-communication	коверкать	0	3	V	коверкать				kɐˈvʲerkətʲ	коверкать	исковеркать					В	skomoliť					humans/language-communication/mumble-and-babble	
+humans/language-communication	коверкать	0	3	V	коверкать				kɐˈvʲerkətʲ	коверкать	исковеркать					язык	hovoriť lámane					humans/language-communication/mumble-and-babble	
 humans/language-communication	объяснять	0	1	V	объяснять				ɐbjɪsˈnʲatʲ	объяснять	объяснить					Д	vysvetliť					humans/language-communication/stating-and-explaining	
 humans/language-communication	точка зрения	0	1	N	точка зрения		ж	точки зрения	ˈtotɕkə ˈzrʲenʲɪjə	точка зрения							stanovisko					humans/language-communication/stating-and-explaining	
 humans/language-communication	просить	0	1	V	просить				prɐˈsʲitʲ	просить	попросить					о + П	požiadať o					humans/language-communication/stating-and-explaining	
@@ -15445,6 +15446,7 @@ natural-world/water	океан	0	2	N	океан		м	океаны	ɐkʲɪˈan	о�
 natural-world/water	озеро	0	2	N	озеро		с	озёра	ˈozʲɪrə	озеро							jazero					natural-world/water/water-bodies	
 natural-world/water	течь	0	2	V	течь				tʲetɕ	течь	потечь						tiecť					natural-world/water/water-bodies	
 natural-world/water	пруд	0	2	N	пруд		м	пруды	prut	пруд							rybník					natural-world/water/water-bodies	
+natural-world/water	озерцо	0	3	N	озерцо		с	озерца	ɐzʲɪrˈtso	озерцо							jazierko					natural-world/water/water-bodies	
 natural-world/water	ручей	0	2	N	ручей		м	ручьи	ruˈtɕej	ручей							potok					natural-world/water/water-bodies	
 natural-world/water	бухта	0	2	N	бухта		ж	бухты	ˈbuxtə	бухта							zátoka					natural-world/water/water-bodies	
 natural-world/water	залив	0	2	N	залив		м	заливы	zɐˈlʲif	залив							záliv					natural-world/water/water-bodies	

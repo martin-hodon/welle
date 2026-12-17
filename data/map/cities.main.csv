@@ -1,5 +1,5 @@
 # data/map/cities.main.csv -- the map's cities: 100,000 people or more (70,000 in Europe), every capital, and the exceptions
-# (tools/map/points.py writes it; tools/map/citiescsv.py says how it reads)
+# (code/tools/map/points.py writes it; code/tools/map/citiescsv.py says how it reads)
 # [XX] Name: a country, its cities under it, the biggest first; in GB, US, DE, IN and CN [XX-YY] Name: a state of it
 # population: 1.4M = 1,400,000; 65k = 65,000; 4.2k = 4,200; name: Al Ahsa/Hofuf -- its other names after a slash;
 #   Omdurman [Khartoum] -- the bigger city right by it, for your eyes only (written by the tool, not part of the name);
@@ -547,6 +547,7 @@ Port Moresby,147.16,-9.474,360k,city,country,PG-NCD,,Q36526,node/230628786,
 
 [PY] Paraguay
 Asuncion,-57.634,-25.28,2.5M,city,country,PY-ASU,Asunción,Q2933,node/249854726,
+Ciudad del Este,-54.617,-25.517,550k,city,state,PY-10,,Q192235,node/319466986,
 
 [PE] Peru
 Lima,-77.031,-12.046,12M,city,country,PE-LIM,,Q2868,node/4289361265,
@@ -606,6 +607,7 @@ Volgograd,44.515,48.708,1M,city,state,RU-VGG,Волгоград,Q914,node/275043
 Saratov,46.035,51.53,890k,city,state,RU-SAR,Саратов,Q5332,node/27504590,
 Tyumen,65.542,57.154,870k,city,state,RU-TYU,Тюмень,Q5815,node/27505666,
 Khabarovsk,135.076,48.481,620k,city,state,RU-KHA,Хабаровск,Q4454,node/277060995,
+Barnaul,83.779,53.348,620k,city,state,RU-ALT,Барнаул,Q6014,node/27505285,
 Irkutsk,104.28,52.289,610k,city,state,RU-IRK,Иркутск,Q6576,node/27505335,
 Vladivostok,131.886,43.115,590k,city,state,RU-PRI,Владивосток,Q959,node/27503886,
 Kaliningrad,20.511,54.71,490k,city,state,RU-KGD,Калининград,Q1829,node/27048976,
@@ -683,6 +685,7 @@ Port Sudan,37.212,19.619,550k,city,state,SD-RS,,Q208718,node/288510602,
 [SE] Sweden
 Stockholm,18.071,59.325,1.6M,city,country,SE-AB,,Q1754,node/25929985,
 Gothenburg,11.967,57.707,670k,city,state,SE-O,Göteborg,Q25287,node/25930131,
+Malmö,13.0,55.605,320k,city,state,SE-M,,Q2211,node/26804505,
 
 [CH] Switzerland
 Zurich,8.541,47.374,440k,city,state,CH-ZH,Zürich,Q72,node/240025182,
@@ -691,6 +694,9 @@ Geneva,6.147,46.202,190k,city,state,CH-GE,Genève,Q71,node/33622904,
 [SY] Syria
 Damascus,36.31,33.513,2.8M,city,country,SY-DI,,Q3766,node/1091272140,
 Aleppo,37.164,36.199,2.1M,city,state,SY-HL,,Q41183,node/32520143,
+
+[TW] Taiwan
+Taipei,121.564,25.038,2.7M,city,country,,臺北市,Q1867,node/1147314253,
 
 [TJ] Tajikistan
 Dushanbe,68.785,38.577,3.1M,city,country,TJ-DU,Душанбе,Q9365,node/27547977,

@@ -1,7 +1,7 @@
 # THE POLISH GRAMMAR TESTS: the language-free plans of de/rules/tests.txt (world/CLAUSES.md), each with the Polish
 # sentence pl/realize.js must make of it; the German and English it was written from above it, and the realizer's
 # sentence at the time the test was written (pl ... now) where a reviewer corrected it.
-# sentences.html?test=pl/rules/tests.txt&lang=pl runs them.
+# code/html/sentences.html?test=pl/rules/tests.txt&lang=pl runs them.
 
 
 # A1.1 the present, the verb second, a place

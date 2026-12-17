@@ -1,7 +1,7 @@
 # THE GERMAN TESTS: German sentences, simple to complex in the order of the syllabus (de/rules/grammar.txt), each with
 # the plan it is said from -- in the language-free clause format (world/CLAUSES.md): concepts, roles, relations,
 # links. German's own choices are marked de.* (de.front, de.part, de.word); a word other than its concept's commonest
-# German one is written in German (beginnen, not začať). sentences.html?test says every plan (de/realize.js) and
+# German one is written in German (beginnen, not začať). code/html/sentences.html?test says every plan (de/realize.js) and
 # compares it word for word.
 
 # A1.1 the present, the verb second, a place

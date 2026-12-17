@@ -18,7 +18,7 @@ size         -- grande
 opinion      -- hermoso
 #   e.g. un coche alemán rojo (the most defining nearest)
 
-# ---- the forms (js/deutsch/es/morph.js adjForm; every `@` row is what it makes: tools/deutsch/grammarcheck.mjs) --------
+# ---- the forms (code/js/deutsch/es/morph.js adjForm; every `@` row is what it makes: tests/deutsch/grammarcheck.mjs) --------
 # an adjective agrees with its noun in gender and number; it usually stands after the noun (una casa blanca)
 adj.agreement:
 columns = m. sg. | f. sg. | m. pl. | f. pl.

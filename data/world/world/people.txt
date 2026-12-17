@@ -1,4 +1,4 @@
-# PEOPLE (tools/world.py): what a person can be like (TRAIT: adjectives) and what one may like or not (TASTE kind:
+# PEOPLE (code/tools/deutsch/world.py): what a person can be like (TRAIT: adjectives) and what one may like or not (TASTE kind:
 # nouns, or verbs for what one does) -- the cast (cast.txt) and the stories' people take theirs from here.
 TRAIT priateľský | usilovný | lenivý | trpezlivý | netrpezlivý | zvedavý | pokojný | zábavný | vážny | poriadny
 TRAIT ochotný_pomôcť | zdvorilý | nesmelý | odvážny | bojazlivý | veselý | nervózny | športový | múdry | úprimný

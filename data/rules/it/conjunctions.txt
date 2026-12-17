@@ -1,5 +1,5 @@
-# ITALIAN CONJUNCTIONS (the Rules view's list: js/deutsch/engine/lists.js) -- by what they join, each with an
-# example: `word = what it joins, the comma: example`. Every conjunction of the dictionary is here (tools/deutsch/grammarcheck.mjs). A few take the
+# ITALIAN CONJUNCTIONS (the Rules view's list: code/js/deutsch/engine/lists.js) -- by what they join, each with an
+# example: `word = what it joins, the comma: example`. Every conjunction of the dictionary is here (tests/deutsch/grammarcheck.mjs). A few take the
 # congiuntivo (perché tu venga: subj in the group's name).
 # After the =, a use of the word a part, `|`-separated: what it joins -- `clauses` whole clauses, `members` sentence
 # members, words and phrases --, then the comma at the joint -- `comma`, `no comma`, `comma optional`, `comma if first`

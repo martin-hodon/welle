@@ -1,4 +1,4 @@
-# roads: a small copy of generated/map/roads.txt (points on a grid of 2 decimals, those ranked under 5 km left out -- discrete curve evolution --, rings under 25 km2 too; tools/map/small.py)
+# roads: a small copy of generated/map/roads.txt (points on a grid of 2 decimals, those ranked under 5 km left out -- discrete curve evolution --, rings under 25 km2 too; code/tools/map/small.py)
 grid 0.01 -180 -90
 @arcs
 3046 15306 -71 -38 -3 -19 3 -25 21 -11 -6 -33 36 -22

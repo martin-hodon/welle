@@ -1,4 +1,4 @@
-# SIDE TASKS (tools/world.py): what the other one does WHILE she works -- told with während, as an author shows two
+# SIDE TASKS (code/tools/deutsch/world.py): what the other one does WHILE she works -- told with während, as an author shows two
 # people at once (Während Lisa die Suppe umrührte, holte ihr Bruder die Teller.); by place, only for one of hers who
 # is there and not doing the work
 #   SIDE Place | Place : clause      (the tests.txt format, no subject, no tense)

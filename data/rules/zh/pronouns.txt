@@ -1,5 +1,5 @@
 # THE PRONOUNS: one form for every use (我 = I, me); 的 for the possessive. Every `@pron:` row is the realizer's own
-# (rules/zh/neutral.txt `pron`, tools/deutsch/grammarcheck.mjs).
+# (rules/zh/neutral.txt `pron`, tests/deutsch/grammarcheck.mjs).
 
 pron.personal:
 columns = 代词 | 所有格

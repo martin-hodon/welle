@@ -1,5 +1,5 @@
-# THE WORD ORDER (the realizer's: js/deutsch/es/realize.js). A table a group, as the Rules view shows it
-# (js/deutsch/engine/grammarfile.js); the order of adjectives: adjectives.txt.
+# THE WORD ORDER (the realizer's: code/js/deutsch/es/realize.js). A table a group, as the Rules view shows it
+# (code/js/deutsch/engine/grammarfile.js); the order of adjectives: adjectives.txt.
 
 # subject, verb, object; the subject is often left out (the verb tells it), and may follow the verb
 order.sentence:

@@ -1,5 +1,5 @@
 # THE NOUNS: their gender and their plural (the dictionary gives each noun's own). A table a group, as the Rules view
-# shows it (js/deutsch/engine/grammarfile.js).
+# shows it (code/js/deutsch/engine/grammarfile.js).
 
 noun.gender:
 columns = maschile | femminile

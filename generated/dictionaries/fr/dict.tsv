@@ -9404,6 +9404,7 @@ humans/language-communication	se trahir	0	3	V	se trahir				sə tʁaˈiʁ	se trah
 humans/language-communication	zézayer	0	3	V	zézayer				zezeˈje	zézayer							šušlať					humans/language-communication/mumble-and-babble	
 humans/language-communication	zozoter	0	3	V	zozoter				zɔzɔˈte	zozoter							šušlať					humans/language-communication/mumble-and-babble	
 humans/language-communication	écorcher	0	3	V	écorcher				ekɔʁˈʃe	écorcher						qch	skomoliť					humans/language-communication/mumble-and-babble	
+humans/language-communication	baragouiner	0	3	V	baragouiner				baʁaɡwiˈne	baragouiner						qch	hovoriť lámane					humans/language-communication/mumble-and-babble	
 humans/language-communication	expliquer	0	1	V	expliquer				ɛkspliˈke	expliquer							vysvetliť					humans/language-communication/stating-and-explaining	
 humans/language-communication	annonce	0	1	N	annonce	l'	f	annonces	aˈnɔ̃s	annonce							ohlásenie					humans/language-communication/stating-and-explaining	
 humans/language-communication	commentaire	0	1	N	commentaire	le	m	commentaires	kɔmɑ̃ˈtɛʁ	commentaire							komentár					humans/language-communication/stating-and-explaining	
@@ -15278,6 +15279,7 @@ natural-world/water	mer Baltique	0	2	N	mer Baltique	la	f	-	mɛʁ balˈtik	mer Ba
 natural-world/water	affluent	0	2	N	affluent	l'	m	affluents	aflyˈɑ̃	affluent							prítok			N odtok		natural-world/water/water-bodies	
 natural-world/water	lit de la rivière	0	2	N	lit de la rivière	le	m	lits de rivière	li də la ʁiˈvjɛʁ	lit de la rivière							koryto rieky					natural-world/water/water-bodies	
 natural-world/water	étang	0	2	N	étang	l'	m	étangs	eˈtɑ̃	étang							rybník					natural-world/water/water-bodies	
+natural-world/water	mare	0	2	N	mare	la	f	mares	maʁ	mare							jazierko					natural-world/water/water-bodies	
 natural-world/water	ruisseau	0	2	N	ruisseau	le	m	ruisseaux	ʁɥiˈso	ruisseau							potok					natural-world/water/water-bodies	
 natural-world/water	torrent	0	2	N	torrent	le	m	torrents	tɔˈʁɑ̃	torrent							horský potok					natural-world/water/water-bodies	
 natural-world/water	baie	0	2	N	baie	la	f	baies	bɛ	baie							zátoka					natural-world/water/water-bodies	

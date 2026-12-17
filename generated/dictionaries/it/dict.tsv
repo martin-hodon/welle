@@ -10760,6 +10760,7 @@ humans/language-communication	farfugliare	0	3	V	farfugliare				farfuˈʎːaːre	
 humans/language-communication	balbettare	0	3	V	balbettare				balbeˈtːaːre	balbettare							bľabotať					humans/language-communication/mumble-and-babble	
 humans/language-communication	lasciarsi sfuggire	0	3	V	lasciarsi sfuggire				laˈʃːarsi sfudˈdʒiːre	lasciarsi sfuggire							prerieknuť sa					humans/language-communication/mumble-and-babble	
 humans/language-communication	storpiare	0	3	V	storpiare				storˈpjaːre	storpiare							skomoliť					humans/language-communication/mumble-and-babble	
+humans/language-communication	masticare	0	3	V	masticare				mastiˈkaːre	masticare							hovoriť lámane					humans/language-communication/mumble-and-babble	
 humans/language-communication	spiegare	0	1	V	spiegare				spjeˈɡaːre	spiegare							vysvetliť					humans/language-communication/stating-and-explaining	
 humans/language-communication	espressione	0	1	N	espressione	l'	f	espressioni	espreˈsːjoːne	espressione							výraz					humans/language-communication/stating-and-explaining	
 humans/language-communication	annunciare	0	1	V	annunciare				anːunˈtʃaːre	annunciare							avizovať					humans/language-communication/stating-and-explaining	
@@ -17070,6 +17071,7 @@ natural-world/water	letto del fiume	0	2	N	letto del fiume	il	m	letti del fiume	�
 natural-world/water	fluire	0	2	V	fluire				fluˈiːre	fluire				isc	essere		tiecť					natural-world/water/water-bodies	
 natural-world/water	stagno	0	2	N	stagno	lo	m	stagni	ˈstaɲːo	stagno							rybník					natural-world/water/water-bodies	
 natural-world/water	laghetto	0	2	N	laghetto	il	m	laghetti	laˈɡetːo	laghetto							rybník					natural-world/water/water-bodies	
+natural-world/water	pozza	0	3	N	pozza	la	f	pozze	ˈpottsa	pozza							jazierko					natural-world/water/water-bodies	
 natural-world/water	ruscello	0	2	N	ruscello	il	m	ruscelli	ruˈʃːɛlːo	ruscello							potok					natural-world/water/water-bodies	
 natural-world/water	torrente	0	2	N	torrente	il	m	torrenti	toˈrːɛnte	torrente							horský potok					natural-world/water/water-bodies	
 natural-world/water	baia	0	2	N	baia	la	f	baie	ˈbaːja	baia							zátoka					natural-world/water/water-bodies	

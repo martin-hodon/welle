@@ -1,4 +1,4 @@
-# TEXTURE (tools/world.py): what a dish is like when it is done -- the first word what it turns (Bald waren die
+# TEXTURE (code/tools/deutsch/world.py): what a dish is like when it is done -- the first word what it turns (Bald waren die
 # Brötchen golden.), the others said with it afterwards (die knusprigen Brötchen); by kind of food or by the noun
 # (the first line that fits wins)
 #   TEXTURE kind | Noun : adjective | adjective

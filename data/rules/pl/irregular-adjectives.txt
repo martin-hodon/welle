@@ -1,5 +1,5 @@
-# POLISH ADJECTIVES WITH A COMPARISON OF THEIR OWN (the Rules view's list: js/deutsch/engine/lists.js) -- `word =
-# comparative / superlative`; the engine's (irregular.txt `comp`, tools/deutsch/grammarcheck.mjs). The rest: nowszy,
+# POLISH ADJECTIVES WITH A COMPARISON OF THEIR OWN (the Rules view's list: code/js/deutsch/engine/lists.js) -- `word =
+# comparative / superlative`; the engine's (irregular.txt `comp`, tests/deutsch/grammarcheck.mjs). The rest: nowszy,
 # bardziej interesujący (adjectives.txt).
 
 another word:

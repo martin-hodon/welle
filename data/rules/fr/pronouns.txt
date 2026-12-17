@@ -1,4 +1,4 @@
-# THE PRONOUNS. Every `@pron:` row is the realizer's own (rules/fr/neutral.txt `pron`, tools/deutsch/grammarcheck.mjs).
+# THE PRONOUNS. Every `@pron:` row is the realizer's own (rules/fr/neutral.txt `pron`, tests/deutsch/grammarcheck.mjs).
 
 # the subject is always said (je parle, not *parle); the stressed form after a preposition, alone, and for stress
 # (moi, je ...; avec lui; c'est moi)

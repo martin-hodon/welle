@@ -9873,6 +9873,7 @@ humans/language-communication	farfullar	0	3	V	farfullar				faɾfuˈʎaɾ	farfull
 humans/language-communication	irse de la lengua	0	3	V	irse de la lengua				ˈiɾse ðe la ˈleŋɡwa	irse de la lengua				irr			prerieknuť sa					humans/language-communication/mumble-and-babble	
 humans/language-communication	cecear	0	3	V	cecear				θeθeˈaɾ	cecear							šušlať					humans/language-communication/mumble-and-babble	
 humans/language-communication	deformar	0	3	V	deformar				defoɾˈmaɾ	de|formar							skomoliť					humans/language-communication/mumble-and-babble	
+humans/language-communication	chapurrear	0	3	V	chapurrear				tʃapureˈaɾ	chapurrear							hovoriť lámane					humans/language-communication/mumble-and-babble	
 humans/language-communication	cuchicheo	0	3	N	cuchicheo	el	m	cuchicheos	kutʃiˈtʃeo	cuchicheo							šepot			N výkrik		humans/language-communication/mumble-and-babble	
 humans/language-communication	cuchichear	0	3	V	cuchichear				kutʃitʃeˈaɾ	cuchichear							šepkať			V kričať		humans/language-communication/mumble-and-babble	
 humans/language-communication	explicar	0	1	V	explicar				ekspliˈkaɾ	explicar							vysvetliť					humans/language-communication/stating-and-explaining	
@@ -15718,6 +15719,7 @@ natural-world/water	Mar del Norte	0	2	N	Mar del Norte	el	m	-	maɾ del ˈnoɾte	M
 natural-world/water	Mar Báltico	0	2	N	Mar Báltico	el	m	-	maɾ ˈbaltiko	Mar Báltico							Baltské more					natural-world/water/water-bodies	
 natural-world/water	fluir	0	2	V	fluir				fluˈiɾ	fluir							tiecť					natural-world/water/water-bodies	
 natural-world/water	estanque	0	2	N	estanque	el	m	estanques	esˈtaŋke	estanque							rybník					natural-world/water/water-bodies	
+natural-world/water	charca	0	2	N	charca	la	f	charcas	ˈtʃaɾka	charca							jazierko					natural-world/water/water-bodies	
 natural-world/water	arroyo	0	2	N	arroyo	el	m	arroyos	aˈroʝo	arroyo							potok					natural-world/water/water-bodies	
 natural-world/water	bahía	0	2	N	bahía	la	f	bahías	baˈia	bahía							zátoka					natural-world/water/water-bodies	
 natural-world/water	golfo	0	2	N	golfo	el	m	golfos	ˈɡolfo	golfo							záliv					natural-world/water/water-bodies	

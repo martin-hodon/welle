@@ -9993,6 +9993,7 @@ humans/language-communication	bełkotać	0	3	V	bełkotać				bɛwˈkɔtatɕ	beł
 humans/language-communication	wygadywać się	0	3	V	wygadywać się				vɨɡaˈdɨvatɕ ɕɛ	wy|gadywać się	wygadać się						prerieknuť sa					humans/language-communication/mumble-and-babble	
 humans/language-communication	seplenić	0	3	V	seplenić				sɛˈplɛɲitɕ	seplenić							šušlať					humans/language-communication/mumble-and-babble	
 humans/language-communication	przekręcać	0	3	V	przekręcać				pʂɛˈkrɛntsatɕ	prze|kręcać	przekręcić					B	skomoliť					humans/language-communication/mumble-and-babble	
+humans/language-communication	kaleczyć	0	3	V	kaleczyć				kaˈlɛtʂɨtɕ	kaleczyć	pokaleczyć					B	hovoriť lámane					humans/language-communication/mumble-and-babble	
 humans/language-communication	wyjaśniać	0	1	V	wyjaśniać				vɨˈjaɕɲatɕ	wyjaśniać	wyjaśnić					B	vysvetliť					humans/language-communication/stating-and-explaining	
 humans/language-communication	tłumaczyć	0	1	V	tłumaczyć				twuˈmatʂɨtɕ	tłumaczyć	wytłumaczyć					B	vysvetliť					humans/language-communication/stating-and-explaining	
 humans/language-communication	ogłaszać	0	1	V	ogłaszać				ɔˈɡwaʂatɕ	ogłaszać	ogłosić					B	avizovať					humans/language-communication/stating-and-explaining	
@@ -15882,6 +15883,7 @@ natural-world/water	Bałtyk	0	2	N	Bałtyk		m	-	ˈbawtɨk	Bałtyk							Baltské 
 natural-world/water	koryto rzeki	0	2	N	koryto rzeki		n	koryta rzeki	kɔˈrɨtɔ ˈʐɛki	koryto rzeki							koryto rieky					natural-world/water/water-bodies	
 natural-world/water	płynąć	0	2	V	płynąć				ˈpwɨnɔɲtɕ	płynąć	popłynąć						tiecť					natural-world/water/water-bodies	
 natural-world/water	staw	0	2	N	staw		m	stawy	staf	staw							rybník					natural-world/water/water-bodies	
+natural-world/water	sadzawka	0	2	N	sadzawka		ż	sadzawki	saˈdzafka	sadzawka							jazierko					natural-world/water/water-bodies	
 natural-world/water	potok	0	2	N	potok		m	potoki	ˈpɔtɔk	potok							potok					natural-world/water/water-bodies	
 natural-world/water	strumień	0	2	N	strumień		m	strumienie	ˈstrumʲɛɲ	strumień							potok					natural-world/water/water-bodies	
 natural-world/water	górski potok	0	2	N	górski potok		m	górskie potoki	ˈɡurski ˈpɔtɔk	górski potok							horský potok					natural-world/water/water-bodies	

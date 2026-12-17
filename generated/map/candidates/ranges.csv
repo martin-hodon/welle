@@ -2,3 +2,4 @@
 # Look them over; to take them all, run the tool again with LISTS_ADD=ranges; to take some, copy their lines into the list.
 name,kind,area_km2,countries,lon,lat,part_of,name_en,wikidata,rank,shapes
 Panachaiko,mountains,550,GR,21.939,38.15,Pindus Mts.,,Q655702,7,areas 2078
+Mount Vesuvius,mountains,230,IT,14.194,40.873,Italian Peninsula,,Q524,5,areas 1114

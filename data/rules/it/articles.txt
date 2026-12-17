@@ -1,5 +1,5 @@
-# THE ARTICLES: by gender, number and the next word's first sound (js/deutsch/it/morph.js article, contract; every `@`
-# row is what it makes: tools/deutsch/grammarcheck.mjs). lo, gli, uno before s + consonant, z, gn, ps, x, y; l' before a
+# THE ARTICLES: by gender, number and the next word's first sound (code/js/deutsch/it/morph.js article, contract; every `@`
+# row is what it makes: tests/deutsch/grammarcheck.mjs). lo, gli, uno before s + consonant, z, gn, ps, x, y; l' before a
 # vowel.
 
 art.def:

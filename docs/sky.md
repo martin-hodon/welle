@@ -7,7 +7,7 @@ always shown as at night.
 
     python3 -m http.server 8796 --bind 127.0.0.1 --directory ~/store/apps/welle     # then http://127.0.0.1:8796/sky.html
 
-(`sky.html` fetches `generated/sky/*.csv`, which a browser does not do from `file://`.)
+(`code/html/sky.html` fetches `generated/sky/*.csv`, which a browser does not do from `file://`.)
 
 ## The page
 
@@ -54,7 +54,7 @@ B−V, paler the fainter they are, as the eye sees colour only in bright stars. 
 show for the stars brighter than magnitude 2.8. Settings and the view are kept in the browser (`localStorage`), but the time
 is not.
 
-## How positions are worked out (`js/sky/astro.js`)
+## How positions are worked out (`code/js/sky/astro.js`)
 
 - **Time:**
   - ΔT (TT − UT) from Espenak & Meeus' polynomials: hours in antiquity (4.7 h in 480 BC).
@@ -87,8 +87,8 @@ and early December (Julian calendar).
 
 | file | what |
 |---|---|
-| `sky.html` | the page (d3-geo draws the lines and areas, clipped to the view, in a stereographic projection) |
-| `js/sky/astro.js` | the arithmetic, with no page code: time, frames, refraction, extinction, planets, rise and set |
+| `code/html/sky.html` | the page (d3-geo draws the lines and areas, clipped to the view, in a stereographic projection) |
+| `code/js/sky/astro.js` | the arithmetic, with no page code: time, frames, refraction, extinction, planets, rise and set |
 | `generated/sky/stars.csv` | 41,487 stars, magnitude 8 or brighter, brightest first: `hip`, `ra`, `dec` (degrees, J2000), `pmra`, `pmdec` (mas/yr), `mag`, `bv`, `name` (IAU), `desig` (Bayer/Flamsteed), `con` |
 | `generated/sky/constellations.csv` | the 88: `abbr`, `name`, `english`, `lines` (polylines of HIP numbers: `-` within one, spaces between) |
 | `generated/sky/boundaries.csv` | 781 boundary edges: `a`, `b` (the constellations on either side; `Ser1`/`Ser2` are Serpens' head and tail), `from`, `to` (vertices: a constellation's edges chain into its outline), `kind` (M meridian, P parallel), `ra1`, `dec1`, `ra2`, `dec2` (degrees, B1875) |
@@ -97,8 +97,8 @@ and early December (Julian calendar).
 
 Build (standard library only; the downloads are read with `python3 -I`):
 
-    tools/sky/fetch.sh                  # local/sky/raw/: HYG, Stellarium's sky culture, JPL's page (33 MB)
-    python3 -I tools/sky/sky.py         # data/
+    code/tools/sky/fetch.sh                  # local/sky/raw/: HYG, Stellarium's sky culture, JPL's page (33 MB)
+    python3 -I code/tools/sky/sky.py         # data/
 
 ## Sources and licences
 

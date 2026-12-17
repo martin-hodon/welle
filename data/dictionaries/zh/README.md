@@ -27,7 +27,7 @@ The word is written plainly; a `|` only at the joint of a SEPARABLE verb-object 
 `见|面`, `唱|歌`: 了 and a measure go between the parts -- 睡了一觉); removing the `|` gives the word back. The
 brackets hold the PINYIN with tone marks (`shū`, `xuéshēng`, `péngyou`: the syllables of a word written together,
 a neutral tone unmarked, an apostrophe only where the reading needs one -- `Xī'ān`, `nǚ'ér` --, ü written ü); the
-compiler turns it into the engine's IPA with tone digits (`tools/pinyin.py`: ɕɥɛ2ʂɤŋ1 -- one vowel per syllable: the
+compiler turns it into the engine's IPA with tone digits (`code/tools/deutsch/pinyin.py`: ɕɥɛ2ʂɤŋ1 -- one vowel per syllable: the
 medials as glides j w ɥ, ai ei ao ou as diphthongs aɪ eɪ aʊ oʊ). Citation tones: 不 `bù`, 一
 `yī` (the engine says the sandhi); the neutral tone of 子 们 的 了 and of the second syllable of 朋友 东西 妈妈 unmarked.
 
@@ -42,20 +42,20 @@ A phrase (`PHR`) does not stand among the words: it is in `data/phrases/zh.txt`,
 
 The trainer drills a concept in any pair of languages (Slovak included), the measure words, and the aspect particles
 (了 过 着) in sentences. The concept index and the world: `../DESIGN.md`. Checked and compiled by `python3
-tools/words.py zh [--compile]`.
+code/tools/deutsch/words.py zh [--compile]`.
 
 ## Chengyu (humans/chengyu.txt)
 
 Four-character idioms are whole sayings, so they aren't vocabulary. They stand apart in `humans/chengyu.txt`, every line
 `PHR`, its translations together: `3 PHR 引人入胜 [yǐnrénrùshèng] = fascinujúci, pútavý`. They say no concept, so a
-sentence never takes one as its word for a concept (`OWN_TOPICS` in `tools/words.py`), and the dictionary lists them
+sentence never takes one as its word for a concept (`OWN_TOPICS` in `code/tools/deutsch/words.py`), and the dictionary lists them
 under this file's own sections. An ordinary four-character word stays where its meaning is (图书馆员, 工作条件).
 
 ## Derived adverbs
 
-An adjective concept of the index may declare its adverb (`AN dobrý : adverb dobre`, tools/concepts.py). This language
+An adjective concept of the index may declare its adverb (`AN dobrý : adverb dobre`, code/tools/deutsch/concepts.py). This language
 says the adverb concept by an explicit `AV` line where it has one; where it has none and the language has an adverb
-rule (tools/adverbs.py: English -ly, German and Chinese the adjective itself, Spanish and Italian -mente), the
+rule (code/tools/deutsch/adverbs.py: English -ly, German and Chinese the adjective itself, Spanish and Italian -mente), the
 compile derives a line from every adjective word of the parent concept (shown as a derived word of the adjective's
 family). `rules/adverbs.txt` silences the rule for an adjective whose derived word is wrong or means something else
 (`hard = -`: hardly is not hard's adverb); French, Russian and Polish have no rule, their adverbs are all written.
@@ -66,7 +66,7 @@ family). `rules/adverbs.txt` silences the rule for an adjective whose derived wo
 bottom, `+` one over or inside the other; a space groups). A part not broken up has its stroke count (`豕:7`, `⺀:2`), `?`
 when unknown; the CJK stroke characters (㇐ ㇑ ㇒ ...) are strokes. engine/hanzi.js reads it for the dictionary: a
 character's components and stroke count, every character a component is in, the index of components by strokes
-(dictionary.html, 部件). Add a line for a character the dictionary has and the file lacks; keep its components characters
+(code/html/dictionary.html, 部件). Add a line for a character the dictionary has and the file lacks; keep its components characters
 of the file (or radical forms with a count line of their own) so that the stroke count comes out.
 
 ## Meanings of characters (chars.txt)
@@ -88,5 +88,5 @@ south (`晓得`): marked at the end of the line, `REG_TW`, under the common word
 How international names are written in Chinese -- people, cities, dinosaurs, geologic periods, stars: `伦敦 [Lúndūn] =
 Londýn -- note`. They are NOT concepts: the other languages keep the international form, only Chinese needs to know the
 characters (a transliteration, a translation of the meaning, or an epithet; the note says which when it is not plain
-transliteration). tools/words.py does not read the file; a name that becomes a word every language has (恐龙
+transliteration). code/tools/deutsch/words.py does not read the file; a name that becomes a word every language has (恐龙
 dinosaurus) belongs in the concept index instead.

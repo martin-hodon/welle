@@ -18,7 +18,7 @@ size         -- grande
 opinion      -- bello
 #   e.g. una macchina tedesca rossa (the most defining nearest)
 
-# ---- the forms (js/deutsch/it/morph.js adjForm; every `@` row is what it makes: tools/deutsch/grammarcheck.mjs) --------
+# ---- the forms (code/js/deutsch/it/morph.js adjForm; every `@` row is what it makes: tests/deutsch/grammarcheck.mjs) --------
 # an adjective agrees with its noun; most stand after it (una macchina rossa), a few common ones before (bello, buono,
 # grande, piccolo, nuovo, vecchio: una bella casa)
 adj.agreement:

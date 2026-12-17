@@ -1,4 +1,4 @@
-# OPPOSITES (tools/concepts.py): two concepts that are opposites, one unordered pair per line, `POS a <> b` [` -- note`] --
+# OPPOSITES (code/tools/deutsch/concepts.py): two concepts that are opposites, one unordered pair per line, `POS a <> b` [` -- note`] --
 # the second side names its part of speech only when it differs (PAR áno <> AV nie). Every ID is a concept of the index,
 # written as there (with its gloss in parentheses). The
 # adjectives' pairs carry over to their declared adverbs (dobrý <> zlý: dobre <> zle). The dictionaries' `opposite` column

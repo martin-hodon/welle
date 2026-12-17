@@ -1,8 +1,8 @@
-# THE PREPOSITIONS (js/deutsch/de/morph.js, with morphology.txt -- its notation): the case each takes; the words a
+# THE PREPOSITIONS (code/js/deutsch/de/morph.js, with morphology.txt -- its notation): the case each takes; the words a
 # preposition makes -- with the article, with a thing as its object, as a direction.
 
 # ---- THE CASE a preposition takes: each preposition's is its dictionary line's (`PRE word [ipa], CASE`); here by case,
-# the commonest first (tools/deutsch/check.py: the two the same; the contractions -- im, zum -- not listed)
+# the commonest first (code/tools/deutsch/check.py: the two the same; the contractions -- im, zum -- not listed)
 #   A/D  two-way: D for WHERE (a place, a state: Das Buch liegt auf dem Tisch), A for WHERE TO (a movement toward it:
 #        Ich lege das Buch auf den Tisch); in a fixed pairing with a verb or noun the frame says which (warten auf A,
 #        denken an A, Angst vor D, teilnehmen an D)

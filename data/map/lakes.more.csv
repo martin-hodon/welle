@@ -1,14 +1,10 @@
-# data/map/lakes.more.csv -- the lakes and reservoirs (tools/map/lite.py, from local/map/full/world.topo.json): a row a lake, the largest first;
+# data/map/lakes.more.csv -- the lakes and reservoirs (code/tools/map/lite.py, from local/map/full/world.topo.json): a row a lake, the largest first;
 # area_km2 in two digits, k / M; countries: the one its label point is in; shapes: its row in generated/map/world.txt ("lakes 12")
 name,kind,area_km2,countries,lon,lat,name_local,wikidata,shapes
+
 <Africa>
-Lake Victoria,lake,67k,TZ,32.8647,-1.265,,Q5505,lakes 1861
-Lake Tanganyika,lake,33k,CD,29.4673,-6.08,Ziwa Tanganyika,Q5511,lakes 1840
-Lake Malawi,lake,30k,MZ,34.5168,-11.9462,Lago Niassa,Q5532,lakes 1832
-Lake Turkana,lake,7.4k,KE,36.0756,3.5237,Ziwa Turkana,Q182719,lakes 1935
 Lake Volta,reservoir,6.7k,GH,0.0687,7.5088,,Q201679,lakes 1557
 Rukwa Lake,lake,5.5k,TZ,32.1565,-7.965,Rukwa,Q1143935,lakes 1841
-Lake Albert,lake,5.5k,UG,31.0245,1.735,,Q125888,lakes 1862
 Lake Kariba,lake,5.4k,ZM,27.6031,-17.2212,,Q1047206,lakes 1809
 Lake Nasser,reservoir,5.1k,EG,32.8822,22.9888,,Q182796,lakes 2061
 Lake Mweru,lake,5k,CD,28.6938,-9.025,,Q504433,lakes 1813
@@ -214,21 +210,17 @@ Lake Mugesera,lake,46,RW,30.3338,-2.14,Ikiyaga cya Mugesera,Q15045700,lakes 1826
 Lake Togo,lake,46,TG,1.4099,6.2625,lac Togo,Q943221,lakes 1568
 سد سيدي سالم,reservoir,46,TN,9.373,36.645,,,lakes 1587
 Great Bitter Lake,lake,0.8,EG,32.448,30.3125,,Q526440,lakes 1947
+
 <Asia>
-Lake Baikal,lake,32k,RU,108.1323,53.6213,Байкал,Q5513,lakes 3271
-Garabogazköl,lake,19k,TM,53.5434,41.39,Garabogazköl aýlagy,Q239379,lakes 2910
-Lake Balkhash,lake,17k,KZ,73.9311,45.945,Балқаш,Q134485,lakes 2948
-Issyk-Kul,lake,6.2k,KG,77.0736,42.4613,Ысык-Көл,Q42191,lakes 3047
+Caspian Sea,lake,370k,KZ|RU|IR|TM|AZ,51.39,38.788,Hazar deňzi,Q5484,lakes 2957|areas 19
+Garabogaz Bay,lake,19k,TM|KZ,53.463,41.445,Garabogazköl aýlagy,Q239379,lakes 2910|areas 206
 دریاچه نمک فصلی,lake,4.5k,IR,55.8214,35.0088,,,lakes 2128
-Qinghai Lake,lake,4.5k,CN,100.0567,36.8913,青海湖,Q201294,lakes 2429
 Bratsk Reservoir,reservoir,4.3k,RU,103.1476,54.7075,Братское водохранилище,Q899803,lakes 3240
 Taymyr,lake,4.2k,RU,100.7423,74.4788,Таймыр,Q845868,lakes 3269
 Khanka,lake,4.2k,RU,132.4413,44.9425,Ханка,Q201843,lakes 3216
 Sarygamysh Lake,lake,4k,TM,57.3606,41.95,Sarygamyş köli/Sarıqamıs kóli,Q257416,lakes 2970
 South Aral Sea,lake,3.6k,UZ,58.5237,45.2175,Большое Аральское море,Q276776,lakes 2919
 Uvs Lake,lake,3.6k,MN,92.7622,50.34,Увс нуур,Q81150,lakes 3131
-Lake Van,lake,3.6k,TR,42.8045,38.6675,Van Gölü,Q126307,lakes 2218
-Urmia Lake,lake,3.4k,IR,45.4864,37.6913,,Q199551,lakes 2330
 North Aral Sea,lake,3.4k,KZ,60.6312,46.4425,Солтүстік Арал теңізі,Q3358037,lakes 2926
 Lake Zaysan,lake,3.4k,KZ,84.0422,47.9925,Зайсан,Q216621,lakes 3109
 Lake Alakol,lake,3k,KZ,81.6135,46.1125,Алакөл,Q310547,lakes 3028
@@ -279,6 +271,7 @@ Bakhtegan Lake,lake,830,IR,54.0294,29.4075,,Q383841,lakes 2104
 Khantayskoye Lake,lake,830,RU,90.9877,68.3563,Хантайское озеро,Q233071,lakes 3168
 丹江口水库,reservoir,820,CN,111.5885,32.7687,,Q46717729,lakes 2598
 Atatürk Reservoir,reservoir,820,TR,38.8082,37.6437,Atatürk Baraj Gölü,Q34876740,lakes 2320
+Ozero Mogotoyevo,lake,810,RU,144.839,72.31,Моготоево озеро,Q2639916,lakes 3298|areas 252
 Chao Lake,lake,780,CN,117.4467,31.575,巢湖,Q1062495,lakes 2645
 Lake Sasykkol,lake,760,KZ,80.9835,46.565,Сасықкөл,Q2039551,lakes 2950
 Ulan Ul Lake,lake,740,CN,90.3349,34.7837,乌兰乌拉湖,Q10877887,lakes 2292
@@ -375,7 +368,6 @@ Rengali Reservoir,reservoir,330,IN,84.9056,21.4062,,Q34918709,lakes 2150
 Jingyu Lake,lake,330,CN,89.4193,36.3388,鲸鱼湖,Q11173414,lakes 2193
 Xinfengjiang Reservoir,reservoir,320,CN,114.5778,23.8238,新丰江水库,Q1477854,lakes 2560
 Chagan Lake,lake,320,CN,124.2577,45.2763,查干湖,Q835789,lakes 3206
-Mogotoyevo Lake,lake,310,RU,149.1438,72.0187,Моготоево озеро,Q2639916,lakes 3298
 Longtan Dam,reservoir,310,CN,107.0563,25.135,龙滩水电站,Q1869608,lakes 2547
 Ubol Ratana Reservoir,reservoir,310,TH,102.6032,16.705,,Q41566866,lakes 1941
 озеро Орель,lake,310,RU,139.7142,53.4537,,,lakes 3280
@@ -582,7 +574,6 @@ Stanley Reservoir,reservoir,120,IN,77.8026,11.9087,,Q7332268,lakes 1937
 刘家峡水库,reservoir,120,CN,103.1801,35.8163,,,lakes 2589
 Yagtung Tso,lake,120,CN,89.0288,31.5575,雅个冬错,Q15952411,lakes 2200
 Оротко,lake,120,RU,138.3957,70.8462,,,lakes 3242
-Caspian Sea,lake,120,TM,53.5275,39.575,Hazar deňzi,Q5484,lakes 2957
 Cam Co,lake,120,CN,83.5475,32.1187,仓木错,Q10884083,lakes 2232
 Бакул,lake,120,RU,147.1626,71.01,,,lakes 3294
 Sugan Lake,lake,120,CN,93.8853,38.8762,苏干湖,Q18658271,lakes 2382
@@ -1074,10 +1065,8 @@ Ulan Ul Lake,lake,0.8,CN,90.4606,34.7113,乌兰乌拉湖,Q10877887,lakes 2291
 Барал-Сы,lake,0.7,KZ,59.8894,46.0475,,,lakes 2924
 Hoyran Gölü,lake,0.6,TR,30.7498,38.2013,,,lakes 2038
 Дербинский залив,reservoir,0.5,RU,92.4831,55.3513,,,lakes 3170
+
 <Europe>
-Lake Ladoga,lake,18k,RU,31.7125,60.8413,Ладожское озеро,Q15288,lakes 2858
-Lake Onega,lake,9.9k,RU,34.9035,61.9125,Онежское озеро,Q166162,lakes 2868
-Vänern,lake,5.5k,SE,13.6236,58.8875,,Q173596,lakes 1724
 Saimaa,lake,4.7k,FI,29.5257,61.8413,,Q192770,lakes 2755
 Rybinsk Reservoir,reservoir,4k,RU,38.3613,58.6063,Рыбинское водохранилище,Q375029,lakes 2820
 Lake Peipus,lake,3.5k,EE,27.4817,58.4288,Чудско-Псковское озеро,Q19253,lakes 2691
@@ -1085,7 +1074,6 @@ Kuybyshev Reservoir,reservoir,2.4k,RU,49.5545,55.2475,Куйбышевское �
 Tsimlyansk Reservoir,reservoir,2.3k,RU,42.9653,48.1088,Цимлянское водохранилище,Q203536,lakes 2900
 Kremenchuk Reservoir,reservoir,2k,UA,32.4041,49.3787,Кременчуцьке водосховище,Q1431500,lakes 2786
 Kuybyshev Reservoir,reservoir,2k,RU,48.443,54.2712,Куйбышевское водохранилище,Q745937,lakes 2908
-Vättern,lake,1.9k,SE,14.4907,58.33,,Q188195,lakes 1737
 Vygozero,lake,1.2k,RU,34.731,63.5525,Выгозеро,Q1315765,lakes 2891
 Lake Inari,lake,1.2k,FI,27.7471,69.0425,Inarijärvi,Q203137,lakes 2809
 Beloye Lake,lake,1.2k,RU,37.6252,60.1813,Белое озеро,Q953140,lakes 2817
@@ -1105,10 +1093,7 @@ Kuybyshev Reservoir,reservoir,680,RU,48.9453,53.6,Куйбышевское во�
 Kyiv Reservoir,reservoir,660,UA,30.5053,50.9175,Київське водосховище,Q1425651,lakes 2829
 Upper Tuloma Reservoir,reservoir,650,RU,30.8408,68.38,Верхнетуломское водохранилище,Q3511413,lakes 2892
 Markermeer,lake,600,NL,5.2417,52.5475,,Q939766,lakes 1718
-Lake Balaton,lake,590,HU,17.8553,46.885,Balaton,Q6383,lakes 2682
-Lake Geneva,lake,580,FR,6.2663,46.3638,Léman,Q6403,lakes 1636
 Kamianske Reservoir,reservoir,550,UA,34.0648,48.8137,Кам'янське водосховище,Q1232983,lakes 2787
-Lake Constance,lake,540,DE,9.3263,47.6488,Bodensee,Q4127,lakes 1663
 Lake Keitele,lake,520,FI,26.0126,62.8875,Keitele,Q890537,lakes 2795
 Kallavesi,lake,500,FI,27.7888,62.78,,Q890532,lakes 2743
 Gorky Reservoir,reservoir,490,RU,43.0926,57.215,Горьковское водохранилище,Q952975,lakes 3059
@@ -1124,7 +1109,6 @@ Lough Neagh,lake,380,GB,-6.4121,54.615,,Q206942,lakes 1692
 Vodlozero,lake,380,RU,36.8888,62.32,Водлозеро,Q200818,lakes 2877
 Puula,lake,370,FI,26.7242,61.8338,,Q1318014,lakes 2800
 Dniester Lyman,lagoon,370,UA,30.3397,46.2313,Дністровський лиман,Q1974485,lakes 3321
-Lake Garda,lake,370,IT,10.6784,45.6575,lago di Garda,Q6414,lakes 1639
 Lake Skadar,lake,360,ME,19.2914,42.1975,Скадарско језеро,Q203811,lakes 2678
 Mjøsa,lake,360,NO,10.8532,60.7562,,Q212209,lakes 1847
 Lake Ohrid,lake,360,MK,20.7203,41.0325,Liqeni i Ohrit,Q156258,lakes 2052
@@ -1526,16 +1510,8 @@ Pohjois-Kallavesi,lake,0.8,FI,27.6834,62.9813,,,lakes 2744
 Lake Pihkva,lake,0.6,RU,27.92,58.1612,Псковское озеро,Q1144905,lakes 2690
 Ria Formosa,lake,0.6,PT,-7.7602,37.0438,,,lakes 1598
 Donuzlav,lake,0.5,UA,33.1919,45.435,Донузлав,Q4166460,lakes 2785
+
 <North America>
-Lake Superior,lake,82k,US,-88.1834,47.7138,,Q1066,lakes 1065
-Lake Huron,lake,59k,CA,-82.282,44.6538,,Q1383,lakes 1038
-Lake Michigan,lake,58k,US,-87.0847,43.8525,,Q1169,lakes 931
-Great Bear Lake,lake,31k,CA,-120.3602,65.9137,,Q5525,lakes 1244
-Great Slave Lake,lake,27k,CA,-113.6191,61.8938,,Q5539,lakes 765
-Lake Erie,lake,26k,US,-81.2385,42.1413,,Q5492,lakes 425
-Lake Winnipeg,lake,24k,CA,-97.2522,52.12,,Q3272,lakes 560
-Lake Ontario,lake,19k,CA,-77.7076,43.7338,,Q1062,lakes 987
-Lake Nicaragua,lake,8.2k,NI,-85.3127,11.5738,Lago de Nicaragua,Q173862,lakes 104
 Lake Athabasca,lake,7.7k,CA,-109.8894,59.1075,,Q272463,lakes 714
 Reindeer Lake,lake,6.2k,CA,-102.374,57.19,,Q1134446,lakes 751
 Lake Winnipegosis,lake,5.2k,CA,-100.0511,52.3775,,Q934638,lakes 594
@@ -1559,7 +1535,7 @@ Lac La Martre,lake,1.8k,CA,-118.2565,63.3313,,Q1516443,lakes 794
 Baker Lake,lake,1.8k,CA,-94.8872,64.1312,,Q1391737,lakes 3312
 Manicouagan Reservoir,reservoir,1.7k,CA,-68.4741,51.3487,,Q756106,lakes 1096
 Williston Lake,reservoir,1.7k,CA,-123.903,56.0288,,Q967775,lakes 454
-Lake Pontchartrain,lake,1.6k,US,-90.095,30.2038,,Q1331750,lakes 252
+Lake Pontchartrain,lake,1.7k,US,-90.162,30.199,,Q1331750,lakes 252|areas 224
 Lake Okeechobee,lake,1.5k,US,-80.8081,26.9475,,Q202905,lakes 262
 Lake Claire,lake,1.4k,CA,-112.0736,58.5687,,Q1534419,lakes 812
 Lac la Ronge,lake,1.4k,CA,-104.8462,55.1138,,Q250257,lakes 1
@@ -2818,6 +2794,7 @@ Wainwright Inlet,lake,1.1,US,-159.8281,70.235,,,lakes 1282
 Fishing Bay,lake,0.8,US,-75.963,38.3337,,Q5455002,lakes 410
 Laguna Chacmochuch,lake,0.8,MX,-86.8635,21.3138,,,lakes 192
 Davy Lake,lake,0.6,CA,-108.2272,58.9062,,Q5242208,lakes 711
+
 <Oceania>
 Kati Thanda–Lake Eyre,lake,8.2k,AU,137.3008,-28.4862,,Q179970,lakes 1996
 Lake Torrens,lake,5.7k,AU,137.864,-31.0525,,Q163855,lakes 2013
@@ -2969,9 +2946,9 @@ Lake Wyangala,reservoir,48,AU,149.0153,-33.9562,,,lakes 2408
 Broke Inlet,lagoon,46,AU,116.4493,-34.9213,,Q4973275,lakes 3407
 Travellers Lake,lake,32,AU,141.9384,-33.2925,,,lakes 1956
 Popiltah Lake,lake,28,AU,141.6929,-33.1337,,Q21904539,lakes 1952
+
 <South America>
 Lagoa dos Patos,lake,9.3k,BR,-51.3987,-31.24,,Q661235,lakes 1336
-Titicaca,lake,6.8k,PE,-69.3778,-15.7587,,Q35342,lakes 43
 Mar Chiquita,lake,5.5k,AR,-62.6863,-30.5437,Laguna Mar Chiquita,Q782399,lakes 132
 Lagoa Mirim,lake,4k,BR,-53.2463,-32.8812,Laguna Merín,Q876280,lakes 1335
 Guri Reservoir,lake,3.8k,VE,-62.8139,7.3937,Embalse de Guri,Q5830486,lakes 200

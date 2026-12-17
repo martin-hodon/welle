@@ -1,6 +1,6 @@
 # THE ENGLISH GRAMMAR TESTS: the language-free plans of de/rules/tests.txt (world/CLAUSES.md), each with the English
 # sentence en/realize.js must make of it -- British, no contractions; the German it was written from above it.
-# sentences.html?test=en/rules/tests.txt&lang=en runs them.
+# code/html/sentences.html?test=en/rules/tests.txt&lang=en runs them.
 
 # A1.1 the present, the verb second, a place
 # de: Ich wohne in Deutschland.

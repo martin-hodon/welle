@@ -1,6 +1,6 @@
 # Chinese-only names: how international names are written in Chinese (no concepts, the other languages keep the
 # international form). `CHINESE [pinyin] = name -- note`; the name as the owner's Slovak lists write it (taxa in Latin).
-# Kept out of the concept index on purpose (zh/README.md, "Names"); tools/words.py does not read this file.
+# Kept out of the concept index on purpose (zh/README.md, "Names"); code/tools/deutsch/words.py does not read this file.
 
 # people
 哈特谢普苏特 [Hātèxièpǔsūtè] = Hatšepsut

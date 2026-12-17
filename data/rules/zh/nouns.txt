@@ -1,6 +1,6 @@
 # THE NOUNS: no gender, no plural, no case. A number or 这 / 那 / 哪 needs a MEASURE WORD before the noun (一本书, 这个人);
 # each noun has its own (the dictionary's; the measure-word exercise: zh/morph.js, classifiers.txt). A table a group, as
-# the Rules view shows it (js/deutsch/engine/grammarfile.js).
+# the Rules view shows it (code/js/deutsch/engine/grammarfile.js).
 
 noun.classifiers:
 # people, many things -- the most common

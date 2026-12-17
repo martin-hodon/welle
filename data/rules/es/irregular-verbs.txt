@@ -7,7 +7,7 @@ columns = presente (yo) / presente (él) / pretérito (yo) / futuro (yo) / parti
 #
 # A GROUP: its name on a line, ending in ":"; a blank line ends it. A VERB: its infinitive (without -se), "=", its six
 # forms between "/". The forms are es/morph.js's with rules/es/irregular.txt and the dictionary's model and
-# participle (tools/deutsch/grammarcheck.mjs: the same) -- a fix goes there, then tools/deutsch/es_irregular.mjs writes
+# participle (tests/deutsch/grammarcheck.mjs: the same) -- a fix goes there, then code/tools/deutsch/es_irregular.mjs writes
 # this list again. A prefixed verb conjugated as its base is left out (mantener: tener; devolver: volver).
 
 own forms:

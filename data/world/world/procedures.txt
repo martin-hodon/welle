@@ -1,4 +1,4 @@
-# PROCEDURES (tools/world.py): what doing a wish IS, step by step -- told instead of one plain sentence ("Später briet
+# PROCEDURES (code/tools/deutsch/world.py): what doing a wish IS, step by step -- told instead of one plain sentence ("Später briet
 # sie die Frikadellen."), so a story shows the work: Sie schaltete den Herd ein und stellte die Pfanne darauf. Vorsichtig
 # legte sie die Frikadellen in die heiße Pfanne. Die Frikadellen zischten. The trouble of the story hits the step that
 # uses its thing (Als sie den Herd einschalten wollte, ...), the steps after it wait until it is mended.

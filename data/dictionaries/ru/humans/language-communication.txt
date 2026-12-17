@@ -125,6 +125,7 @@
 3 V про|говариваться [prəɡɐˈvarʲɪvətsə], проговориться = prerieknuť sa
 3 V шепелявить [ʂɨpʲɪˈlʲavʲɪtʲ], - = šušlať
 3 V коверкать [kɐˈvʲerkətʲ], исковеркать (В) = skomoliť
+3 V коверкать [kɐˈvʲerkətʲ], исковеркать (язык) = hovoriť lámane
 
 # stating-and-explaining
 1 V объяснять [ɐbjɪsˈnʲatʲ], объяснить (Д) = vysvetliť

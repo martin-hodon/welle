@@ -1,4 +1,4 @@
-# RULES (tools/world.py): what follows from where one is and the weather -- conditions (in, out, weather W, a
+# RULES (code/tools/deutsch/world.py): what follows from where one is and the weather -- conditions (in, out, weather W, a
 # property and its value: of the place or of the weather) -> effects:
 #     state S        the person gets a STATE of settings.txt (durstig): a motive WITH its cause (Es war heiß.)
 #     thing S        her own things outside get an OBJSTATE (nass): a trouble with its cause (Es regnete.)

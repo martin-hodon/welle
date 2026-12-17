@@ -16,7 +16,7 @@ material     -- hölzern
 noun         -- Tisch
 #   e.g. ein schöner großer alter roter deutscher Holztisch
 
-# ---- THE FORMS (js/deutsch/de/morph.js, with morphology.txt -- its notation) ------------------------------------------
+# ---- THE FORMS (code/js/deutsch/de/morph.js, with morphology.txt -- its notation) ------------------------------------------
 # ---- adjectives: the endings after a der-word (weak), an ein-word (mixed) or nothing (strong), case x gender ---------
 ENDING.ADJ.WEAK:
 nom = e | e | e | en

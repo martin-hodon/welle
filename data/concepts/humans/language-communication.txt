@@ -100,6 +100,7 @@ V bľabotať
 V prerieknuť sa -- nechtiac niečo prezradiť
 V šušlať
 V skomoliť
+V hovoriť lámane -- hovoriť cudzím jazykom chybne, s námahou
 
 # stating-and-explaining
 N tvrdenie

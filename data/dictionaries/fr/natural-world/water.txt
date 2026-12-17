@@ -24,6 +24,7 @@
 2 N l'affluent (m) [aflyˈɑ̃], affluents = prítok
 2 N le lit de la rivière [li də la ʁiˈvjɛʁ], lits de rivière = koryto rieky
 2 N l'étang (m) [eˈtɑ̃], étangs = rybník
+2 N la mare [maʁ], mares = jazierko
 2 N le ruisseau [ʁɥiˈso], ruisseaux = potok
 2 N le torrent [tɔˈʁɑ̃], torrents = horský potok
 2 N la baie [bɛ], baies = zátoka

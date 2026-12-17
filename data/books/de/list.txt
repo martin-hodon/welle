@@ -1,6 +1,6 @@
 # data/books/de/list.txt -- the books picked by hand, in order: stem<TAB>title<TAB>author<TAB>sentences<TAB>start.
 # stem: local/language/books/LANG/STEM.txt (or STEM-1.txt, STEM-2.txt ... its volumes); start: the story's first words (what
-# comes before them is left out); sentences: written by tools/deutsch/books.py -- the only column it changes. A row is a book:
+# comes before them is left out); sentences: written by code/tools/deutsch/books.py -- the only column it changes. A row is a book:
 # add or remove one here, then run the tool (it makes generated/books/LANG/STEM.txt).
 grimm-maerchen	Kinder- und Hausmärchen	Brüder Grimm	2195	Vor einem großen Walde lebte ein Holzhacker
 winnetou-1	Winnetou I	Karl May	7917	Immer fällt mir

@@ -1,4 +1,4 @@
-# roads: a light copy of local/map/full/roads.topo.json (tools/map/lite.py: points ranked under 0.5 km -- discrete curve evolution, none farther off the line -- left out; the format: tools/map/lite.py)
+# roads: a light copy of local/map/full/roads.topo.json (code/tools/map/lite.py: points ranked under 0.5 km -- discrete curve evolution, none farther off the line -- left out; the format: code/tools/map/lite.py)
 grid 0.0025 -180 -90
 @arcs
 11997 60683 -36 38 11 14 -8 17 14 26 -8 34 14 42 -57 17 -28 24 7 31 -16 68 16 18 5 32 -9 30 20 14 114 42 15 15 53 13 41 27 37 41

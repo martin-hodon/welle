@@ -183,7 +183,7 @@ notation: German lists write ss for ß (heiss, Strasse, Fussgänger) -- fine for
 - PHR pustiť (opposite of držať) holds the verb ru пустить -> should be V pustiť; PHR čím… tým (越…越) -> CON
 
 ## Follow-ups (not done)
-- order.tsv: new words have no corpus rank (they sort last; most are FREQ 3 anyway) -- rerun tools/order.py per language when the corpora are unpacked
+- order.tsv: new words have no corpus rank (they sort last; most are FREQ 3 anyway) -- rerun code/tools/deutsch/order.py per language when the corpora are unpacked
 - world/meaning: new concepts are not annotated (examples/sentences will not use them) -- same helper pass as the 2026-10-13 focus-only block
 - native check of rare words (beetles, Polish/Russian IPA) -- helpers flagged them as best guesses
 - multi-word verbs (faire des courbettes, hacer deporte) have no conjugation entry, as before in the app

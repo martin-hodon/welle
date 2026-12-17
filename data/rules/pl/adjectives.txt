@@ -16,7 +16,7 @@ material     -- drewniany
 origin       -- niemiecki
 #   e.g. duży stary czarny pies
 
-# ---- the forms (js/deutsch/pl/morph.js adj; every `@` row is what it makes: tools/deutsch/grammarcheck.mjs) ------------
+# ---- the forms (code/js/deutsch/pl/morph.js adj; every `@` row is what it makes: tests/deutsch/grammarcheck.mjs) ------------
 # an adjective agrees with its noun in gender, number and case; it usually stands before it (nowy dom), after it in a
 # name or a kind (język polski)
 adj.declension:

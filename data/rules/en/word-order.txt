@@ -1,4 +1,4 @@
-# THE WORD ORDER (the realizer's: js/deutsch/en/realize.js). Fixed: subject, verb, object -- the order tells who does
+# THE WORD ORDER (the realizer's: code/js/deutsch/en/realize.js). Fixed: subject, verb, object -- the order tells who does
 # what. A table a group, as the Rules view shows it; the order of adjectives: adjectives.txt.
 
 order.sentence:

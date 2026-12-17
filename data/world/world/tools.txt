@@ -1,4 +1,4 @@
-# TOOLS (tools/world.py): what one mends a thing with -- by the mending verb of a trouble (situations: trouble X
+# TOOLS (code/tools/deutsch/world.py): what one mends a thing with -- by the mending verb of a trouble (situations: trouble X
 # kaputt : reparieren). A helper takes one: Ihr Bruder reparierte den Toaster mit einem Schraubenzieher. / Er holte
 # einen Lappen und putzte den Tisch. Only where any thing is mended with it: not reparieren (a camera is not mended
 # with a hammer -- story bench 12), and not the verb's own tool (bürsten mit einer Bürste).

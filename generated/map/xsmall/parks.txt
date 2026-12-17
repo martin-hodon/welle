@@ -1,4 +1,4 @@
-# parks: a xsmall copy of generated/map/parks.txt (points on a grid of 1 decimals, those ranked under 25 km left out -- discrete curve evolution --, rings under 625 km2 too; tools/map/small.py)
+# parks: a xsmall copy of generated/map/parks.txt (points on a grid of 1 decimals, those ranked under 25 km left out -- discrete curve evolution --, rings under 625 km2 too; code/tools/map/small.py)
 grid 0.1 -180 -90
 @arcs
 960 1256 8 2 -3 -1 5 0 -6 -3 -4 2

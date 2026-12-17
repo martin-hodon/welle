@@ -1,4 +1,4 @@
-# FRENCH ADJECTIVES WITH A COMPARISON OF THEIR OWN (the Rules view's list: js/deutsch/engine/lists.js) -- `word =
+# FRENCH ADJECTIVES WITH A COMPARISON OF THEIR OWN (the Rules view's list: code/js/deutsch/engine/lists.js) -- `word =
 # comparative / superlative`. The rest: plus grand, le plus grand (adjectives.txt).
 
 another word:

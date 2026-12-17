@@ -1,4 +1,4 @@
-# THE WEATHER (tools/world.py): each kind, how it is said (a clause in the tests.txt format: verb= subj= pred=), and
+# THE WEATHER (code/tools/deutsch/world.py): each kind, how it is said (a clause in the tests.txt format: verb= subj= pred=), and
 # what it makes an outside place (properties.txt); the SEASONS and how likely each weather is in them.
 #     WEATHER name : the clause ; property value ; ... ; noun N ; bad   (N: what one likes or not of it -- people.txt
 #     TASTE; bad: one is out in it only when it causes the story's trouble -- the rain that wets her book)

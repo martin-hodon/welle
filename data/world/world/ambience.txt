@@ -1,4 +1,4 @@
-# AMBIENCE (tools/world.py): what a thing of a place sounds, smells, looks like -- told as the scene opens (Der
+# AMBIENCE (code/tools/deutsch/world.py): what a thing of a place sounds, smells, looks like -- told as the scene opens (Der
 # Kühlschrank summte, und die Kerze flackerte.), only of the things that are there (the place's sheet, the situation),
 # never of the thing that will break or be wanted (no "the toaster hummed" before it breaks)
 #
