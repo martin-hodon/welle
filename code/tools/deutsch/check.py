@@ -214,7 +214,13 @@ def check_irregular(known, name="irregular-verbs.txt", what="a verb with forms o
     if not os.path.exists(path):
         return 0
     rel, group = os.path.relpath(path, TOP), None
-    for i, line in enumerate(open(path, encoding="utf-8"), 1):
+    lines = open(path, encoding="utf-8").read().split("\n")
+    # (the irregular verbs' rules -- what a group's verbs are expected to do -- above a "=====" line: not verbs;
+    #  code/js/deutsch/engine/verbrules.js reads them)
+    cut = next((k for k, l in enumerate(lines) if l.strip().startswith("=====")), -1)
+    for i, line in enumerate(lines, 1):
+        if i <= cut + 1 and not line.startswith("columns = "):
+            continue
         t = line.split("#")[0].strip()
         if not t:
             group = None
@@ -223,6 +229,7 @@ def check_irregular(known, name="irregular-verbs.txt", what="a verb with forms o
             group = t[:-1]
             continue
         v, _, f = (x.strip() for x in t.partition("="))
+        v = v.lstrip("!")                      # ("!": irregular by its prefix, its base regular -- the list marks the prefix)
         if v == "columns" and group is None:   # (what each form is: the page shows it over the list)
             continue
         forms = tuple(x.strip() for x in f.split("/"))

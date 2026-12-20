@@ -102,7 +102,7 @@ def main():
     out = sorted(hub.values(), key=lambda h: -(h["pax"] + h["teu"]))
     with open(OUT, "w", encoding="utf-8", newline="") as f:
         f.write("# generated/map/hubs.csv -- the map's cities by their airports and container ports (code/tools/map/hubs.py writes it): passengers a year\n"
-                "# (data/map/airports.csv summed), TEU a year (busiest container ports, %d)\n" % PORT_YEAR)
+                "# (data/map/airports.main.csv + .more.csv summed), TEU a year (busiest container ports, %d)\n" % PORT_YEAR)
         w = csv.writer(f, lineterminator="\n")
         w.writerow(["wikidata", "city", "country", "passengers", "airports", "teu", "ports"])
         for h in out:

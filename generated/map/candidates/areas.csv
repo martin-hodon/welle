@@ -1,15 +1,15 @@
 # generated/map/candidates/areas.csv -- rows the tool found that data/map/areas.*.csv has not: NOT in the map.
 # Look them over; to take them all, run the tool again with LISTS_ADD=areas; to take some, copy their lines into the list.
-name,kind,area_km2,countries,lon,lat,part_of,name_en,wikidata,rank,mask,shapes
-Great Barrier Reef,reef,350k,,151.945,-21.729,Coral Sea,,Q7343,4,water,areas 9|areas 109
-Great Lakes,lake,200k,,-86.837,47.589,,,Q7347,4,water,areas 942
-San Bernardino Valley,valley,1.5k,US,-117.473,34.028,Pacific Coast Ranges,,Q1860775,8,land,areas 2744
-Hisar Valley,valley,1.1k,TJ,68.741,38.503,Pamir-Alay,,Q2652909,7,land,areas 2571
-Valley of the Lakes,valley,1.1k,MN,99.981,45.25,Govĭ Altayn Nuruu,,Q4164929,8,land,areas 2683
-Tikchik Lakes,lake,800,,-158.559,59.999,,,,6,water,areas 940
-Jelenia Góra Valley,valley,460,PL,15.762,50.91,Sudetes Mts.,,Q671791,8,land,areas 2816
-Middle Rhine,valley,430,DE,7.488,50.418,Rhenish Massif,,Q571607,7,land,areas 2807
-Orlasenke,valley,400,DE,11.4,50.702,Thuringian Forest,,Q1433186,8,land,areas 2822
-Finger Lakes,lake,390,,-76.895,42.627,,,Q1416994,6,water,areas 941
-Mohelnice Depression,valley,370,CZ,16.941,49.781,Eastern Sudetes,,Q12038472,8,land,areas 2821
-Phobjikha Valley,valley,99,BT,90.188,27.629,Assam Himalaya,,Q7186615,7,land,areas 2577
+name,kind,area_km2,countries,lon,lat,part_of,name_en,rank,mask,shapes,wikidata
+Great Barrier Reef,reef,350k,,151.945,-21.729,Coral Sea,,4,water,areas 9|areas 109,Q7343
+Great Lakes,lake,200k,,-86.837,47.589,,,4,water,areas 942,Q7347
+San Bernardino Valley,valley,1.5k,US,-117.473,34.028,Pacific Coast Ranges,,8,land,areas 2744,Q1860775
+Hisar Valley,valley,1.1k,TJ,68.741,38.503,Pamir-Alay,,7,land,areas 2571,Q2652909
+Valley of the Lakes,valley,1.1k,MN,99.981,45.25,Govĭ Altayn Nuruu,,8,land,areas 2683,Q4164929
+Tikchik Lakes,lake,800,,-158.559,59.999,,,6,water,areas 940,
+Jelenia Góra Valley,valley,460,PL,15.762,50.91,Sudetes Mts.,,8,land,areas 2816,Q671791
+Middle Rhine,valley,430,DE,7.488,50.418,Rhenish Massif,,7,land,areas 2807,Q571607
+Orlasenke,valley,400,DE,11.4,50.702,Thuringian Forest,,8,land,areas 2822,Q1433186
+Finger Lakes,lake,390,,-76.895,42.627,,,6,water,areas 941,Q1416994
+Mohelnice Depression,valley,370,CZ,16.941,49.781,Eastern Sudetes,,8,land,areas 2821,Q12038472
+Phobjikha Valley,valley,99,BT,90.188,27.629,Assam Himalaya,,7,land,areas 2577,Q7186615

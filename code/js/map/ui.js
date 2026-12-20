@@ -99,6 +99,27 @@ export function zoomTo(z, at) {
   S.proj.rotate(tilt(S.rotate));
   moveDraw();
 }
+// ZOOM LEVELS (2026-12-17, the user's: "don't zoom to any level but only in bigger steps, to not have too many levels"):
+// the zoom is one of the powers of ZOOM_STEP (√2: each level twice the area of the last). The wheel and the + / - keys go
+// a level at a time, glided there in ZOOM_GLIDE_MS (the place under the cursor staying under it); a pinch ends on the
+// level nearest its fingers' zoom. A zoom set otherwise (a search, a link) is taken as it is; the next step lands on a level.
+const ZOOM_STEP = Math.SQRT2, WHEEL_PX = 60, ZOOM_GLIDE_MS = 140;
+export const zoomLevel = (z) => ZOOM_STEP ** Math.round(Math.log(z) / Math.log(ZOOM_STEP));
+export function zoomStep(dir, at) {
+  const from = S.zoomGoal && S.zoomGlide ? S.zoomGoal : S.zoom;
+  const lv = Math.log(from) / Math.log(ZOOM_STEP), to = dir > 0 ? Math.floor(lv + 1e-6) + 1 : Math.ceil(lv - 1e-6) - 1;   // (off a level: the next one that way)
+  const goal = Math.max(0.5, Math.min(zoomCap(), ZOOM_STEP ** to));
+  if (Math.abs(Math.log(goal / S.zoom)) < 1e-9) return;
+  S.zoomGoal = goal;
+  const z0 = S.zoom, t0 = performance.now();
+  cancelAnimationFrame(S.zoomGlide);
+  const tick = () => {
+    const t = Math.min(1, (performance.now() - t0) / ZOOM_GLIDE_MS);
+    zoomTo(z0 * (goal / z0) ** (1 - (1 - t) ** 2), at);
+    S.zoomGlide = t < 1 ? requestAnimationFrame(tick) : 0;
+  };
+  tick();
+}
 // THE POINTERS DOWN (a mouse, a pen, each finger): one drags the globe round, two pinch -- the zoom follows the distance
 // between them from where the pinch began; lifting one ends the pinch without a click
 export const fingers = new Map();
@@ -125,6 +146,7 @@ const pinchMove = () => {
 export const lift = (e, cancelled) => {
   fingers.delete(e.pointerId);
   if (S.pinch) { if (!fingers.size) { S.pinch = null; S.drag = null; canvas.classList.remove("dragging"); S.pinchAfter = true;
+    if (S.pinchZ) S.pinchZ = zoomLevel(S.pinchZ);                   // (a pinch ends on a level too)
     if (S.pinchZ && S.pinchZ !== S.zoom) zoomTo(S.pinchZ); still(); pinchScale(); } return; }
   const click = !cancelled && S.drag && S.moved < (e.pointerType === "mouse" ? 3 : 8);
   S.drag = null; canvas.classList.remove("dragging"); clearTimeout(S.idle);
@@ -251,6 +273,8 @@ export function init() {
     if (ev.key === "Escape" && S.sel) { clearSel(); ev.preventDefault(); }
     else if (ev.key === "D" && ev.shiftKey) { ev.preventDefault(); copyView(); }
     else if ((ev.key === "f" || ev.key === "F") && !ev.shiftKey) { ev.preventDefault(); setFocus(!S.focus); }
+    else if (ev.key === "+" || ev.key === "=") { ev.preventDefault(); zoomStep(1); }      // (the keys: a level in or out, about the middle)
+    else if (ev.key === "-" || ev.key === "_") { ev.preventDefault(); zoomStep(-1); }
   });
   setFocus(localStorage.mapFocus === "1");
   canvas.addEventListener("pointerdown", (e) => {
@@ -276,7 +300,14 @@ export function init() {
   canvas.addEventListener("pointerleave", () => { clearTimeout(S.underT); $("under").hidden = true; $("tip").style.display = "none"; });
   canvas.addEventListener("pointerup", (e) => lift(e, false));
   canvas.addEventListener("pointercancel", (e) => lift(e, true));
-  canvas.addEventListener("wheel", (e) => { e.preventDefault(); zoomTo(S.zoom * Math.exp(-e.deltaY * 0.0015), [e.clientX, e.clientY]); }, { passive: false });
+  canvas.addEventListener("wheel", (e) => {                         // (in steps: a notch, or a touchpad's swipe of WHEEL_PX, one level -- zoomStep)
+    e.preventDefault();
+    S.wheelAcc = (S.wheelAcc || 0) + e.deltaY * (e.deltaMode === 1 ? 40 : e.deltaMode === 2 ? 400 : 1);
+    clearTimeout(S.wheelIdle); S.wheelIdle = setTimeout(() => { S.wheelAcc = 0; }, 250);
+    if (Math.abs(S.wheelAcc) < WHEEL_PX) return;
+    const dir = S.wheelAcc < 0 ? 1 : -1; S.wheelAcc = 0;
+    zoomStep(dir, [e.clientX, e.clientY]);
+  }, { passive: false });
   $("proj").onchange = () => { setup(); draw(); };
   for (const b of $("quick").children) b.onclick = () => {
     if (b.dataset.mode === "bio" && mode() === "bio") { $("biolevel").value = bioLayer() === "biomes" ? "ecoregions" : "biomes"; return $("biolevel").onchange(); }
@@ -308,9 +339,11 @@ export function init() {
   load();
 }
 // (2026-12-12, the user's) FOCUS, the F key: only the points of the lists' main files (data/map/<list>.main.csv, the rows
-// moved there by hand) -- what is only in .more.csv hidden (labels.js shownFrom); a list with no main rows shown whole.
+// moved there by hand) -- what is only in .more.csv hidden (labels.js shownFrom); a list with no main rows hidden whole
+// (2026-12-18, the user's: "do it even if main is so far empty"; a list with no main file at all is shown whole).
 // (2026-12-15, the user's: the other lists too -- a river, a lake, an island left out not drawn at all, an island painted
-//  over as the water round it; a sea's, a range's, a desert's name left out: data.js outOfFocus, view.js landOut, labels.js)
+//  over as the water round it; a range's or a desert's area and a sea's name left out, a national park not of
+//  monuments.main.csv not drawn: data.js outOfFocus, view.js landOut, labels.js, parks.js)
 // Kept between visits; a badge says it is on (a click on it: off)
 export function setFocus(on) {
   S.focus = on; try { localStorage.mapFocus = on ? "1" : "0"; } catch (e) { }

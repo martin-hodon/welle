@@ -9,7 +9,7 @@
 // The notes, the elements, the tree, the search, the timeline, the A–Z and the gallery have the two PANES of the
 // choice (code/js/welle/panes.js, code/js/welle/select.js): under the middle its text, on the right what it shows (a list's row chosen in
 // place: code/js/welle/listchoice.js). Home, a folder and the cards are pages to go from: the middle only.
-import { D, $, el, load, colour, fmt, fold } from "./data.js";
+import { D, $, el, load, colour, fmt, fold, lineFor } from "./data.js";
 import { showFile, goLine } from "./reader.js";
 import { initSearch, showSearch } from "./search.js";
 import { showHome, showFolder, showTimeline, showIndex, showCards, showGallery } from "./views.js";
@@ -74,7 +74,7 @@ function route() {
   if (view === "notes") {
     const id = decodeURIComponent(parts.slice(1).join("/")), fi = D.files.findIndex((f) => f.id === id);
     if (fi >= 0) {
-      const l = params.get("l") != null ? +params.get("l") : null, c = chosen();
+      const l = lineFor(fi, params.get("l") != null ? +params.get("l") : null, params.get("t"), params.get("n")), c = chosen();
       // (the file shown already: a line chosen, or none -- its top; else the file drawn, the choice kept only where it
       // is this line already -- opened from a list's ↗ -- so the panes are not emptied and drawn again)
       if (main.dataset.file === id) { if (l != null) goLine(l); else { clearChoice(); main.scrollTop = 0; } }

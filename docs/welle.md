@@ -1,11 +1,11 @@
 # welle -- a viewer for the notes
 
-The notes in `data/notes/` (copied from /home/martin/store/welle) (plain-text outlines, one topic a file: `#Section`, `=Group`, `Term: fact`,
+The notes in `data/notes/` (copied from /home/martin/store/welle on 2026-12-09, and edited here since: data/notes is the newer copy) (plain-text outlines, one topic a file: `#Section`, `=Group`, `Term: fact`,
 `- item`, `-- sub-item`, years in `( )` or `[ ]`) as one page: read, searched, put on a timeline, looked up by name,
 learned from as cards. The notes are only read, never written: `code/tools/welle/index.py` makes `data/` from them, the page
 shows `data/`.
 
-    python3 code/tools/welle/index.py            # /home/martin/store/welle -> data/notes.json, generated/welle/index.json, generated/welle/pics/ (~4 s)
+    python3 code/tools/welle/index.py            # data/notes/ -> generated/welle/notes.json, index.json, generated/welle/pics/ (~4 s)
     (code/tools/welle/index.py also writes generated/welle/tree.json: code/tools/welle/tree.py, the tree of life -- and generated/welle/links.json, generated/welle/geo.json:
      code/tools/welle/links.py, the lines matched to ../map, ../multiverse's models, ../mathphys, ../atlas; in ../map/.venv's Python;
      and generated/welle/back.json, the same the other way: the map, the atlas and the asset viewer list the lines naming a thing)
@@ -15,6 +15,27 @@ shows `data/`.
 Run the build again after the notes change. Left out: `languages/` (the dictionary, `../deutsch`, has it), `apps/`,
 `data/` (downloads), `report/`; `pics/` only as the pictures of the lines naming them. `review/biology` (the worked
 redo of biology) is a folder of its own, "biology (redo)".
+
+## The notes' grammar (2026-12-17, docs/notes-structure.md)
+
+What the notes write, and the readers read. The rule is to write down what is used, not to ban it: `tests/welle/notescheck.py`
+reports only the holes the viewer feels (undated lines among dated siblings, group lines without a colon, stubs,
+empty and duplicate headers, cut-off items).
+
+    #Section  ##Higher  ###Highest   headers; ## and ### are ranks above # where a file needs them (tree.py reads them)
+    =Group                           a group under a section
+    Term: keywords                   a term; facts may follow a header's colon too
+    Name = Formula: keywords         a definition (minerals, chemistry)
+    - sub: keywords                  an item, or a facet of the term above (the table lens's columns)
+    -- subsub
+    Latin [Common] · A / B · (ABBR)  other names
+    (1534-1683) · [1928] · 700 BC:   dates: in either bracket, or as the term
+    [48.14/11.58]                    a place (lat/lon; a comma works too)
+    ..., see file                    a pointer, last
+    a -> b -> c                      a chain (the flow lens)
+    A + B => C                       parentage (the family lens)
+
+data/notes is the master copy: it was copied from ~/store/welle on 2026-12-09 and edited here since.
 
 ## The index (code/tools/welle/index.py)
 
@@ -35,7 +56,7 @@ under 100 alone is no year (`(46)`).
 
 `generated/welle/index.json` is what is looked up: `entries` (25,571 names: every header, term and the term's other names:
 `Ornithorhynchidae [Platypus]`, `Sogdia (Marakanda=Samarkand)`), `mentions` (for 7,168 of them, the other lines
-that write the name as whole words -- names written in 40 lines or more are left out), `dates` (3,312 dated lines),
+that write the name as whole words -- names written in 40 lines or more are left out), `dates` (3,377 dated lines: a year in ( ) or [ ], or a date as the term, `700 BC: Nineveh`; each `[from, to, file, line, precision]`),
 `places` (`[lat/lon]` in the notes) and `pics` (a line -> its picture, 640 px WebP in `generated/welle/pics/`, the folders of the
 picture's kind looked in first: Kilimanjaro the mountain, not the trachyte) and `chem` (the 646 formulas written,
 each with what its line calls it: `Hydrogen cyanide (HCN)`, `Halite = NaCl`, a formula alone on its line named by the

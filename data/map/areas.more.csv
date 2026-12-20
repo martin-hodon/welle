@@ -1,673 +1,673 @@
 # data/map/areas.more.csv -- the other named areas: oceans, seas, gulfs, straits; plateaus, plains, basins, valleys... (code/tools/map/lite.py, from local/map/full/world.topo.json): a row an item, the largest first;
 # area_km2 as the map draws it; countries: its ISO codes, most of it first; lon/lat: where its name goes;
 # shapes: its rows in generated/map/world.txt ("areas 12": @areas, row 12)
-name,kind,area_km2,countries,lon,lat,part_of,name_en,wikidata,rank,mask,shapes
-Asia,continent,42M,RU|CN|KZ|IN|SA|MN|IR|TR|PK|TH|MM|AF|TM,94.611,47.944,,,Q48,0,land,areas 937
-Africa,continent,29M,DZ|CD|SD|LY|ZA|NE|ML|TD|AO|ET|EG|MR|TZ|NG|NA|MZ|ZM|MA|SS|BW|SO|CF|KE|CM|ZW|CG|CI|BF,26.236,6.054,,,Q15,0,land,areas 860
-North America,continent,23M,CA|US|GL|MX,-105.074,45.795,,,Q49,0,land,areas 939
-South America,continent,18M,BR|AR|PE|BO|CO|VE|CL|PY|EC|UY|GY,-57.338,-14.402,,,Q18,0,land,areas 858
-Europe,continent,9.4M,RU|SE|UA|FR|FI|NO|ES|DE|PL|IT|BY|RO|KZ|GR|BG,43.107,55.781,,,Q46,0,land,areas 938
-Siberia,region,8.8M,RU|CN,117.054,61.369,,,Q5428,1,land,areas 857
-Australia,continent,7.7M,AU,132.611,-23.189,,,Q3960,0,land,areas 859
-European Plain,plain,3.8M,RU|UA|PL|BY|DE|KZ|LT|LV|EE|DK,41.157,55.259,,,Q877091,1,land,areas 2489
-Canadian Shield,tundra,3.7M,CA,-101.475,60.995,,,Q76034,1,land,areas 831|areas 832
-Brazilian Highlands,plateau,3.4M,BR|PY|AR,-53.783,-23.395,,,Q118899,3,land,areas 742|areas 814
-East European Plain,plain,3.2M,RU|UA|BY|KZ|LV|LT|EE,47.284,57.895,European Plain,,Q191862,2,land,areas 2467
-Congo basin,basin,2.7M,CD|CF|AO|CG|CM|SS,21.409,-0.712,,,Q932289,1,land,areas 844
-Queen Maud Land,region,2.4M,AQ,35.161,-77.497,,,Q189999,2,land,areas 879
-Central Siberian Plateau,plateau,2.1M,RU,108.236,64.44,,,Q155197,2,land,areas 815
-Central Lowlands,plain,1.9M,US|CA,-92.128,40.504,,,,2,land,areas 809
-Malay Archipelago,islands,1.9M,ID|PH|MY,113.78,0.064,,,Q208643,0,land,areas 1105
-Amazon basin,basin,1.8M,BR|BO|PE|CO,-63.869,-7.781,,,Q244451,1,land,areas 845
-Great Plains,plain,1.8M,US|CA,-101.924,45.706,,,Q12707,1,land,areas 843
-Mato Grosso Plateau,plateau,1.8M,BR|BO,-59.187,-11.987,,,Q1908889,2,land,areas 818
-Sahel,plain,1.7M,NE|ML|TD|SD|MR|SN|SS|DZ|NG|BF,4.705,16.845,,,Q23945221,2,land,areas 806
-West Siberian Plain,lowland,1.6M,RU,82.232,62.112,,,Q191566,3,land,areas 768
-Greater Sunda Islands,islands,1.5M,ID|MY,115.996,-0.581,,,Q165481,1,land,areas 1087
-Alaska,region,1.4M,US,-154.753,65.451,,,Q797,1,land,areas 856
-Canadian Arctic Archipelago,islands,1.4M,CA,-85.132,76.026,,,Q85377,1,land,areas 1090
-Kazakh Steppe,plain,1.4M,KZ|RU,68.304,50.974,,,Q602925,1,land,areas 842
-Guiana Highlands,plateau,1.2M,BR|VE|GY|SR|GF,-55.615,0.091,,,Q208807,3,land,areas 741
-Patagonia,region,1.2M,AR|CL,-68.508,-42.149,,,Q1507,2,land,areas 828
-Enderby Land,region,1.1M,AQ,46.336,-75.188,,,Q1340442,3,land,areas 875
-Marie Byrd Land,region,1.1M,AQ,-118.05,-79.564,,,Q745767,2,land,areas 904
-Western Plateau,plateau,1.1M,AU,120.648,-25.579,,,Q604846,1,land,areas 852
-Melanesia,islands,1M,ID|PG|SB,166.509,-17.851,,,Q37394,0,land,areas 1091
-New Swabia,region,1M,AQ,13.837,-76.487,,,Q252609,3,land,areas 880
-Pontic-Caspian steppe,plain,980k,RU|UA|KZ|RO|MD,41.901,48.809,,,Q599529,2,land,areas 807
-Barren Grounds,tundra,830k,CA,-98.5,64.05,,,Q4863367,3,land,areas 743
-Pampas,plain,810k,AR,-63.083,-35.426,,,Q184382,2,land,areas 812
-Murray–Darling basin,basin,800k,AU,145.402,-33.008,,,Q534290,3,land,areas 760
-Central America,isthmus,760k,MX|NI|HN|GT|PA|CR|SV|BZ,-91.02,16.393,,,Q27611,1,land,areas 855
-Katanga Plateau,plateau,730k,ZM|CD|AO,28.01,-11.13,,,Q1108926,3,land,areas 727
-Gran Chaco,plain,710k,AR|PY|BO,-60.854,-24.357,,,Q208347,2,land,areas 810
-Mongolian Plateau,plateau,700k,MN|CN,108.555,46.325,,,Q560198,2,land,areas 816
-Atlantic coastal plain,plain,560k,US,-82.958,31.131,,,Q756832,2,land,areas 808
-North European Plain,plain,520k,PL|DE|DK|NL|BE|FR|RU,17.312,52.735,European Plain,,Q560549,2,land,areas 2466
-Great Artesian Basin,basin,490k,AU,145.911,-27.263,,,Q656985,2,land,areas 786
-Tibetan Plateau,plateau,480k,CN|IN,89.642,31.412,,,Q179842,1,land,areas 854
-Ellsworth Land,region,450k,AQ,-89.456,-76.525,,,Q1134547,3,land,areas 903
-North China Plain,plain,450k,CN,116.571,34.56,,,Q147304,1,land,areas 841
-Indo-Gangetic Plain,plain,420k,IN|BD|NP,80.554,27.118,,,Q192305,2,land,areas 813
-Queen Elizabeth Islands,islands,420k,CA,-81.911,78.838,,,Q216533,2,land,areas 1080
-Balochistan,region,390k,PK|IR|AF,62.848,27.861,,,Q181103,4,land,areas 639
-Prince Olav Coast,coast,390k,AQ,53.18,-70.035,,,Q1578672,3,land,areas 926
-Llanos,plain,380k,VE|CO,-68.923,7.256,,,Q141501,2,land,areas 811
-Japan,islands,370k,JP,134.201,33.361,,,Q17,1,land,areas 1089
-Talos Dome,plateau,370k,AQ,150.437,-75.079,,,Q7680307,2,land,areas 870
-Deccan Plateau,plateau,360k,IN,77.043,17.633,,,Q169966,2,land,areas 817
-Great Rift Valley,valley,360k,TZ|ET|MW|UG|CD|BI|KE|MZ|RW,31.171,-7.643,,,Q81591,3,land,areas 714|areas 715
-Chaco Boreal,plain,330k,PY|BO,-60.385,-20.8,,,Q3820265,3,land,areas 746
-Bodélé Depression,depression,310k,TD|NE,16.93,16.56,,,Q619802,5,land,areas 508
-British Isles,islands,310k,GB|IE,-2.234,52.8,,,Q38272,1,land,areas 1106
-Laurentides,plain,300k,CA,-70.257,50.438,,,,4,land,areas 617
-Bol’shezemel’skaya Tundra,tundra,290k,RU,51.743,66.556,,Bolshezemelskaya Tundra,Q2016601,2,land,areas 826
-Ogaden,region,290k,ET|SO,44.321,6.693,,,Q137555,4,land,areas 635
-Philippines,islands,290k,PH,122.713,9.732,,,Q928,1,land,areas 1088
-Polynesia,islands,290k,NZ,-155.583,-14.704,,,Q35942,0,land,areas 1093
-Princess Martha Coast,coast,280k,AQ,-9.639,-73.43,,,Q928344,3,land,areas 927
-Hollick-Kenyon Plateau,plateau,270k,AQ,-98.48,-79.331,,,Q5881339,2,land,areas 898
-Kazakh Uplands,plateau,270k,KZ,72.054,48.535,,,,4,land,areas 627
-Manchurian Plain,plain,270k,CN,125.47,47.053,,,Q28809720,2,land,areas 804
-New Zealand,islands,270k,NZ,176.248,-38.514,,,Q664,1,land,areas 1107
-Rockefeller Plateau,plateau,270k,AQ,-135.088,-80.875,,,Q370807,2,land,areas 905
-Caspian Depression,lowland,250k,KZ|RU,48.16,47.585,,,Q737789,3,land,areas 769
-Mexican Plateau,plateau,230k,MX,-105.058,28.05,,,Q1753873,3,land,areas 736
-Superior Upland,plateau,230k,US,-88.638,46.429,,Laurentian Upland,Q15241934,4,land,areas 625
-West Indies,islands,230k,CU|DO|HT|BS|JM|PR|TT|BQ|MQ|DM|GP|KN,-77.021,21.625,,,Q669037,1,land,areas 1079
-Colorado Plateau,plateau,220k,US,-110.454,37.124,,,Q925906,3,land,areas 734
-Tarim Basin,basin,220k,CN,88.547,40.026,,,Q216622,3,land,areas 762
-Vychegda Lowland,lowland,220k,RU,52.187,62.341,,,,4,land,areas 634
-Chaco Austral,plain,210k,AR,-61.498,-27.727,,,Q3775198,3,land,areas 747
-Greater Antilles,islands,210k,CU|DO|HT|JM|PR,-79.675,20.747,,,Q128011,3,land,areas 1071
-Prince Harald Coast,coast,210k,AQ,41.953,-71.247,,,Q1634150,3,land,areas 925
-Princess Astrid Coast,coast,210k,AQ,13.112,-72.104,,,Q1576051,3,land,areas 878
-Bié Plateau,plateau,200k,AO,19.39,-13.108,,,Q776345,4,land,areas 620
-Karelia,region,200k,RU|FI,32.588,63.161,,,Q1914,5,land,areas 516
-Knud Ramussen Land,region,200k,GL,-61.161,78.629,,,,3,land,areas 771
-Altiplano,plateau,190k,BO|PE|CL|AR,-67.944,-18.972,,,Q118574,3,land,areas 740
-Columbia Plateau,plateau,190k,US,-118.768,45.744,,,Q401815,3,land,areas 735
-Cumberland Plateau,plateau,190k,US,-86.375,36.285,,,Q1143656,3,land,areas 738
-Kemp Land,region,190k,AQ,60.451,-70.538,,,Q136270,3,land,areas 910
-Loess Plateau,plateau,190k,CN,108.372,36.078,,,Q293730,4,land,areas 630
-Princess Ragnhild Coast,coast,190k,AQ,32.176,-72.03,,,Q608383,3,land,areas 877
-Central Russian Upland,plateau,180k,RU|UA,36.798,52.378,,,Q1126906,3,land,areas 728
-Pannonian Basin,basin,180k,HU|RS|RO|HR|SK|AT|BA|UA,20.007,46.488,,,Q185032,3,land,areas 2455
-Sudd,region,180k,SS,31.709,7.856,,,Q654544,3,land,areas 770
-Yunnan-Guizhou Plateau,plateau,180k,CN,103.028,26.501,,,Q604329,3,land,areas 731
-Aoukâr,depression,170k,MR|ML,-9.81,16.846,,,Q4778813,5,land,areas 507
-Iwembere Steppe,plain,170k,TZ|BI,32.348,-6.392,,,,4,land,areas 615
-Northern Karroo,plateau,170k,ZA,21.434,-30.499,,Karoo,Q916997,5,land,areas 471
-Nullabor Plain,plain,170k,AU,126.985,-31.143,,,Q381050,3,land,areas 744
-Ozark Plateau,plateau,170k,US,-91.513,36.614,,Ozarks,Q1321468,4,land,areas 622
-Pantanal,wetlands,170k,BR|BO,-56.503,-17.377,,,Q157603,3,land,areas 766
-Wilhelm II Coast,coast,170k,AQ,84.828,-68.968,,,Q21489993,3,land,areas 924
-Campos Sertão,plateau,160k,BR,-45.112,-13.543,,Grande Sertão Veredas National Park,,4,land,areas 621
-Entre Rios,wetlands,160k,AR,-57.768,-28.661,,Entre Ríos,,4,land,areas 646
-Mesopotamia,region,160k,IQ|SY,41.649,35.798,,,Q11767,3,land,areas 772
-Edwards Plateau,plateau,150k,US,-99.124,31.159,,,Q1294308,4,land,areas 623
-Libyan Plateau,plateau,150k,LY|EG,23.441,31.089,,,Q27489229,5,land,areas 457
-Chota Nägpur Plateau,plateau,140k,IN,81.223,23.729,,Chota Nagpur Plateau,Q1881042,5,land,areas 462
-Knox Coast,coast,140k,AQ,102.819,-67.872,,,Q2944697,3,land,areas 883
-Lapland,region,140k,SE|FI|RU|NO,26.183,67.807,,,Q5700,4,land,areas 640
-Masai Steppe,plain,140k,TZ,35.62,-5.015,,Maasai Steppe,,5,land,areas 491
-Planalto da Borborema,plateau,140k,BR,-37.178,-7.614,,Borborema Plateau,Q2740752,5,land,areas 470
-Alaska North Slope,plain,130k,US,-156.834,69.839,,,Q1807196,3,land,areas 745
-Fraser Plateau,plateau,130k,CA,-124.168,53.26,,,Q4492616,4,land,areas 624
-Ingrid Christensen Coast,coast,130k,AQ,79.649,-70.009,,,Q1663286,3,land,areas 881
-Jabal al Abyad Plateau,plateau,130k,SD,25.956,18.028,,Jabal Abyad Plateau,,5,land,areas 456
-King Christian IX Land,region,130k,GL,-35.133,67.547,,,Q17515152,5,land,areas 518
-Palmer Land,region,130k,AQ,-64.564,-71.351,,,Q1551170,3,land,areas 935
-Queen Mary Coast,coast,130k,AQ,97.064,-68.176,,,Q21471424,3,land,areas 882
-Barkly Tableland,plateau,120k,AU,136.891,-17.681,,,,5,land,areas 460
-Coats Land,region,120k,AQ,-22.232,-77.781,,,Q728390,3,land,areas 887
-George V Coast,coast,120k,AQ,145.681,-68.785,,,Q1389914,3,land,areas 886
-Khorat Plat.,plateau,120k,TH|LA,102.251,16.745,,Khorat Plateau,Q874816,3,land,areas 732
-Llano Estacado,plain,120k,US,-102.953,34.141,,,Q1052758,5,land,areas 498
-Meseta Central,plateau,120k,ES|PT,-2.797,39.337,,,Q821626,3,land,areas 2458
-North Siberian Lowland,lowland,120k,RU,115.594,72.214,,,Q1347148,3,land,areas 767
-Paris Basin,basin,120k,FR,2.013,48.475,,,Q755001,3,land,areas 2473
-Shan Plateau,plateau,120k,MM,97.044,23.093,,,Q27696359,3,land,areas 733
-Stanovoy Range,plateau,120k,RU,112.385,56.276,,,,4,land,areas 629
-Victoria Land,region,120k,AQ,163.809,-72.194,,,Q208965,3,land,areas 867
-Baltic Plains,plain,110k,LV|EE|LT|RU,25.967,58.194,,North-Estonian Coastal Plain,,5,land,areas 497
-Fouta Djallon,plateau,110k,GN|SL|SN|ML|GW,-12.61,11.045,,,Q850245,5,land,areas 453
-Kolyma Lowland,lowland,110k,RU,156.372,69.456,,,Q575240,4,land,areas 633
-Riverina,region,110k,AU,146.808,-34.562,,,Q2155625,4,land,areas 637
-Banzare Coast,coast,100k,AQ,125.884,-68.097,,,Q2983463,3,land,areas 921
-Budd Coast,coast,100k,AQ,112.062,-67.832,,,Q2576481,3,land,areas 923
-Clarie Coast,coast,100k,AQ,133.212,-67.901,,,Q2983473,3,land,areas 922
-Hexi Corridor,region,100k,CN,101.336,39.119,,,Q1052359,4,land,areas 638
-Sichuan Basin,basin,100k,CN,105.153,30.304,,,Q271294,3,land,areas 761
-Finnish Lake Region,region,99k,FI,27.283,62.25,,Finnish Lakeland,Q1370633,5,land,areas 515
-King Christian X Land,region,97k,GL,-28.186,72.158,,,,5,land,areas 519
-Serengeti Plains,plain,97k,TZ|KE,33.724,-3.328,,Serengeti,Q4991540,5,land,areas 490
-American Highland,plateau,96k,AQ,73.902,-74.08,,,Q470049,2,land,areas 872
-Alföld,plain,95k,HU|RS|RO|UA|HR|SK,20.104,46.432,Pannonian Basin,Great Hungarian Plain,Q83857,5,land,areas 496
-Adamawa Plateau,plateau,92k,CM|NG,13.205,8.499,,,Q482274,4,land,areas 618
-Amazon Delta,delta,89k,BR,-49.872,-2.243,,,Q10264912,3,land,areas 712
-Okhotsk-Kolyma Upland,plateau,89k,RU,150.797,61.394,,Kolyma Mountains,,5,land,areas 461
-Yukon Plateau,plateau,88k,CA,-137.787,62.422,,,Q3623001,3,land,areas 739
-Lesser Sunda Islands,islands,87k,ID|TL,121.413,-9.043,,,Q3803,3,land,areas 1068
-MacRobertson Land,region,87k,AQ,65.421,-71.735,,Mac. Robertson Land,Q1389935,3,land,areas 873
-Allegheny Plateau,plateau,85k,US,-76.927,43.101,,,Q654947,3,land,areas 737
-Adélie Coast,coast,83k,AQ,137.651,-68.012,,,Q21489984,3,land,areas 885
-Plat. du Tademaït,plateau,83k,DZ,2.758,29.084,,Plateau du Tademaït,Q3513709,5,land,areas 454
-Putorana Plateau,plateau,81k,RU,102.99,68.711,,,Q277576,3,land,areas 730
-Novaya Zemlya,islands,80k,RU,54.154,72.22,,,Q80413,3,land,areas 1066
-Tagant,plateau,80k,MR,-10.807,19.034,,Tagant Region,Q843903,5,land,areas 452
-Darling Downs,plain,78k,AU,149.388,-27.38,,,,5,land,areas 493
-Kimberley Plateau,plateau,78k,AU,126.639,-16.386,,,,4,land,areas 626
-Maluku Islands,islands,77k,ID,128.124,-5.119,,,Q3827,2,land,areas 1077
-Sabrina Coast,coast,77k,AQ,116.91,-68.384,,,Q124971,3,land,areas 884
-Ustyurt Plateau,plateau,77k,KZ|UZ,55.46,44.073,,,Q913329,4,land,areas 628
-Jilf al Kabir Plateau,plateau,73k,EG|LY,26.435,24.267,,Gilf Kebir,Q1462530,5,land,areas 455
-Dome C (Charlie),plateau,72k,AQ,123.377,-75.103,,Dome C,Q3045552,2,land,areas 914
-Qaidam Basin,basin,71k,CN,93.201,37.451,,,Q34709,4,land,areas 632
-Oates Coast,coast,69k,AQ,154.718,-69.893,,Oates Land,Q1389591,3,land,areas 908
-Parry Islands,islands,69k,CA,-111.963,76.483,,,,3,land,areas 1074
-Junggar Basin,basin,67k,CN,87.49,44.939,,,Q1156656,4,land,areas 631
-Khomas Highland,plateau,64k,NA,16.212,-22.639,,,Q1740661,6,land,areas 318
-Tihāmah,plain,64k,SA|YE,40.15,20.728,,,,5,land,areas 494
-Dome F (Fuji),plateau,61k,AQ,39.703,-77.327,,Dome F,Q2007598,2,land,areas 916
-Svalbard,islands,61k,SJ,19.83,77.724,,,Q25231,3,land,areas 1064
-Ennedi Plat.,plateau,58k,TD|SD,22.972,16.936,,Ennedi Plateau,Q1343339,6,land,areas 319
-Chapada do Araripe,plateau,57k,BR,-40.634,-7.265,,,Q5072889,5,land,areas 469
-Volga Upland,plateau,57k,RU,46.983,54.163,,,Q1414064,5,land,areas 464
-Aldan Upland,plateau,56k,RU,128.681,57.947,,Aldan Highlands,,3,land,areas 729
-Hasa Plain,plain,56k,SA|KW,49.419,26.397,,,,5,land,areas 495
-Graham Land,region,55k,AQ,-66.221,-67.961,,,Q618370,3,land,areas 936
-Aquitaine Basin,basin,54k,FR,-0.19,44.485,,,Q623373,3,land,areas 2478
-Mawson Coast,coast,54k,AQ,60.584,-68.284,,,Q2607094,3,land,areas 874
-El Gezira,region,52k,SD|SS,33.45,12.671,,Gezira,,5,land,areas 511
-Central Valley,valley,51k,US,-119.381,35.92,,,Q27026,4,land,areas 645
-Bismarck Archipelago,islands,49k,PG,149.999,-3.99,,,Q154628,3,land,areas 1051
-Huíla Plateau,plateau,49k,AO,14.416,-15.815,,,,4,land,areas 619
-Kaokoland,region,49k,NA|AO,13.026,-19.159,,,Q1720063,6,land,areas 321
-Dome A (Argus),plateau,47k,AQ,77.371,-80.37,,Dome A,Q593197,2,land,areas 915
-Costa de los Mosquitos,coast,46k,NI|HN,-84.168,13.25,,Mosquito Coast,,4,land,areas 602
-Ganges Delta,delta,46k,BD|IN,88.971,23.203,,,Q1163759,4,land,areas 539
-Po Valley,plain,46k,IT,11.882,45.078,,,Q202207,3,land,areas 2457
-Wallachian Plain,plain,46k,RO,27.308,44.814,,,Q1854529,3,land,areas 2469
-Yangtze Gorges,gorge,46k,CN,110.965,30.854,,Three Gorges,Q673287,4,land,areas 642
-Great Karroo,plateau,45k,ZA,20.513,-32.767,,Great Karoo,,5,land,areas 451
-Al Harüj al Aswad,plateau,44k,LY,17.578,27.418,,Haruj,Q1067917,6,land,areas 316
-Massif Central,plateau,41k,FR,3.137,44.826,,,Q190695,5,land,areas 467
-Stavropol’ Plateau,plateau,41k,RU,43.451,45.258,,Stavropol Upland,,5,land,areas 463
-Yukon Flats,plain,40k,US,-143.686,66.387,,,Q8060822,4,land,areas 616
-Niger Delta,delta,39k,NG,6.201,5.18,,Enugu Nigeria,Q29412,3,land,areas 709
-Grand Canyon,gorge,38k,US,-112.595,36.305,,,Q118841,4,land,areas 641
-Sundarbans,wetlands,38k,BD|IN,89.11,22.56,,,Q4526,5,land,areas 510
-Valle Longitudinal,valley,38k,CL,-72.258,-37.141,,Chilean Central Valley,Q1031793,4,land,areas 644
-King Frederik VIII Land,region,37k,GL,-22.958,78.111,,King Frederick VIII Land,Q3984554,5,land,areas 521
-Severnaya Zemlya,islands,37k,RU,91.363,80.624,,,Q192281,3,land,areas 1062
-Solomon Islands,islands,37k,SB|PG,160.805,-10.26,,,Q148966,3,land,areas 1047
-New Siberian Islands,islands,36k,RU,143.075,74.623,,,Q201012,3,land,areas 1070
-Alexander Archipelago,islands,35k,US,-134.761,57.461,,,Q140510,4,land,areas 1043
-New Britain,islands,35k,PG,149.883,-5.91,,,Q59771,3,land,areas 1085
-Banaadir Coast,region,34k,SO,43.107,0.434,,Banadir,Q806070,4,land,areas 636
-Bretagne,region,34k,FR,-1.829,47.949,,Brittany,Q12130,5,land,areas 514
-Irrawaddy Delta,delta,34k,MM,95.433,16.856,,,Q3705234,4,land,areas 538
-Dnieper Upland,plateau,33k,UA,30.998,48.938,,,Q906924,5,land,areas 465
-Great Basin,basin,31k,US,-120.821,43.563,,,Q966943,2,land,areas 785
-King Frederik VI Coast,coast,30k,GL,-41.616,63.57,,King Frederick VI Coast,Q3695354,5,land,areas 506
-Walgreen Coast,coast,29k,AQ,-103.719,-75.721,,,Q6111648,3,land,areas 933
-Atherton Tableland,plateau,28k,AU,145.142,-17.42,,,Q755509,5,land,areas 459
-Danubian Plain,plain,27k,BG|RO,26.752,43.691,,,Q1241026,3,land,areas 2470
-Azov Upland,plateau,26k,UA,36.46,47.381,,,Q786792,5,land,areas 466
-King Wilhelm Land,region,25k,GL,-22.334,75.856,,,,5,land,areas 520
-Ebro Valley,valley,24k,ES,0.051,41.577,,,Q337410,5,land,areas 2472
-Normandie,region,24k,FR,-0.543,48.886,,Normandy,Q18677875,5,land,areas 513
-Shackleton Coast,coast,24k,AQ,160.16,-82.273,,,Q4084201,3,land,areas 920
-Jabal Nafüsah,plain,22k,TN|LY,10.305,32.845,,,,5,land,areas 492
-Nile Delta,delta,22k,EG,31.174,30.866,,,Q179528,4,land,areas 535
-Guadalquivir Valley,valley,21k,ES,-6.135,37.174,,,Q523854,4,land,areas 2471
-Jos Plateau,plateau,21k,NG,8.995,9.651,,,Q811142,6,land,areas 320
-Fergana Valley,valley,19k,UZ|KG|TJ,71.932,40.719,,,Q486324,2,land,areas 819
-Fiji,islands,19k,FJ,178.336,-17.697,,,Q712,4,land,areas 1015
-Grain Coast,coast,19k,LR|SL,-9.043,5.193,,,,5,land,areas 500
-Jameson Land,region,19k,GL,-23.432,71.293,,,Q6146133,5,land,areas 517
-Lena Delta,delta,19k,RU,125.852,72.893,,,Q2298744,4,land,areas 536
-New Caledonia,islands,19k,NC,166.899,-21.617,,,Q33788,5,land,areas 979
-Tsangpo Gorge,gorge,19k,IN|CN,95.269,28.987,,Yarlung Tsangpo Grand Canyon,Q19742,4,land,areas 643
-Aleutian Islands,islands,18k,US,-165.525,54.177,,,Q119285,2,land,areas 1078
-Crown Prince Christian Land,region,18k,GL,-19.749,80.903,,,Q11227746,5,land,areas 522
-Mekong Delta,delta,18k,VN|KH,105.751,10.492,,,Q1052867,3,land,areas 713
-Wild Coast,coast,18k,ZA,29.448,-31.523,,,,5,land,areas 350
-Hawaiian Islands,islands,17k,US,-156.947,20.901,,,Q192626,1,land,areas 1082
-Is. de Panamá,isthmus,17k,PA,-78.229,8.878,,Isthmus of Panama,Q182139,3,land,areas 759
-Istmo de Tehuantepec,isthmus,16k,MX,-94.625,17.736,,Isthmus of Tehuantepec,Q392250,3,land,areas 758
-Buckland Tableland,plateau,15k,AU,147.381,-24.49,,,Q21914849,5,land,areas 458
-Dampier Land,region,15k,AU,122.84,-17.341,,Dampier Peninsula,Q1158899,5,land,areas 512
-Franz Josef Land,islands,15k,RU,59.69,80.849,,,Q185018,3,land,areas 1065
-Finnmarks-vidda,plateau,14k,NO|FI,25.064,69.076,,Finnmarksvidda,Q940402,5,land,areas 468
-Lesser Antilles,islands,14k,TT|VE|CW|LC|DM|AW|BB|MQ|GP|AG|VI,-60.622,13.106,,,Q93259,3,land,areas 1073
-Riviera,coast,14k,FR|IT,6.423,43.437,,French Riviera,Q182822,5,land,areas 505
-Bahama Islands,islands,13k,BS|TC,-77.529,24.87,,,Q21713615,3,land,areas 1072
-Little Hungarian Plain,plain,13k,SK|HU|AT,17.647,47.947,Pannonian Basin,,Q665570,5,land,areas 2456
-Vale of Kashmir,valley,13k,IN,76.966,33.155,,Kashmir Valley,Q26787455,5,land,areas 509
-Dalmatia,coast,12k,HR|BA,16.203,43.84,,,Q528042,4,land,areas 603
-Falkland Islands,islands,12k,FK,-59.575,-51.771,,,Q1249802,3,land,areas 1063
-Gold Coast,coast,12k,GH,0.733,5.946,,,Q24696629,5,land,areas 503
-Kra Isthmus,isthmus,12k,TH|MM,98.854,9.573,,,Q322356,3,land,areas 763
-Vanuatu,islands,12k,VU,167.301,-14.826,,,Q686,5,land,areas 978
-Coromandel Coast,coast,11k,IN,80.229,13.333,,,Q182561,4,land,areas 541
-Gould Coast,coast,11k,AQ,-158.463,-84.12,,,Q5255259,3,land,areas 934
-Ivory Coast,coast,11k,CI|GH,-3.416,5.282,,,Q6099648,5,land,areas 502
-Levant Coast,coast,11k,LB|SY|IL|TR,35.977,35.623,,Levant,,5,land,areas 499
-Viti Levu,islands,11k,FJ,177.987,-17.826,,,Q208198,3,land,areas 1057
-Haida Gwaii,islands,10k,CA,-132.35,53.627,,,Q210907,4,land,areas 1042
-Hawai‘i,islands,10k,US,-155.513,19.653,,Hawaii,Q68740,1,land,areas 1086
-Kuril Islands,islands,10k,RU|XI|XU|XO,151.105,46.709,,,Q80389,4,land,areas 1014
-Slave Coast,coast,10k,NG|BJ|TG|GH,4.641,6.392,,,Q1360692,5,land,areas 501
-Upper Rhine Plain,plain,10k,DE|FR,8.366,49.76,,,Q22964,4,land,areas 2468
-Skeleton Coast,coast,9.5k,NA,14.066,-21.73,,,Q1135237,5,land,areas 351
-Nyeboe Land,region,8.8k,GL,-54.67,81.733,,,Q65040302,5,land,areas 523
-Bougainville,islands,8.7k,PG,155.52,-6.496,,Bougainville Island,Q201766,3,land,areas 1052
-Aru Islands,islands,8k,ID,134.474,-6.201,,Aru Islands Regency,,5,land,areas 991
-Galapagos Islands,islands,8k,EC,-90.763,-0.373,,,Q38095,5,land,areas 985
-Indus Delta,delta,7.7k,PK,67.781,24.412,,Indus River Delta,Q1277365,4,land,areas 537
-Canary Islands,islands,7.5k,ES,-15.762,28.508,,,Q5813,4,land,areas 1041
-Champagne crayeuse,plain,7.4k,FR,4.17,48.854,Paris Basin,,Q2400384,5,land,areas 2474
-Horn Plat.,plateau,7.3k,CA,-119.624,62.261,,Horn Plateau,,6,land,areas 317
-Îles Kerguelen,islands,7.2k,TF,69.099,-49.226,,Kerguelen Islands,Q46772,5,land,areas 1096
-Volga Delta,delta,7.1k,RU,48.14,46.164,,,Q1431507,3,land,areas 710
-New Ireland,islands,7k,PG,152.903,-4.31,,,Q215089,4,land,areas 1022
-Malabar Coast,coast,6.2k,IN,75.012,12.59,,,Q473181,4,land,areas 540
-Zambezi Delta,delta,6.2k,MZ,36.078,-18.455,,,,4,land,areas 534
-Lyakhov Islands,islands,6.1k,RU,142.012,73.606,,Bolshoy Lyakhovsky Island,,5,land,areas 1003|areas 1004
-Fiordland,coast,6k,NZ,167.405,-45.098,,,Q2266713,5,land,areas 944
-Andaman Islands,islands,5.8k,IN,92.513,11.406,,,Q186233,2,land,areas 1075
-Vanua Levu,islands,5.7k,FJ,179.37,-16.565,,,Q327733,4,land,areas 1034
-Guadalcanal,islands,5.4k,SB,160.291,-9.615,,,Q192767,3,land,areas 1053
-Balearic Islands,islands,5k,ES,2.96,39.591,,,Q5765,3,land,areas 1067
-New Georgia Is.,islands,5k,SB,157.179,-8.206,,New Georgia,Q1044754,6,land,areas 965
-Beauce,plain,4.8k,FR,1.735,48.27,Paris Basin,,Q114731,6,land,areas 2482
-Rhône Valley,valley,4.8k,FR,4.792,43.938,,,Q2747791,4,land,areas 2479
-Isabela,islands,4.7k,EC,-91.222,-0.849,,Isabela Island,Q83639,3,land,areas 1054
-Loire Valley,valley,4.7k,FR,-1.058,47.304,,,Q1050483,5,land,areas 2477
-Artois,region,4.6k,FR,2.263,50.47,,,Q159987,6,land,areas 2485
-Ryukyu Islands,islands,4.6k,JP,129.367,26.095,,,Q10905515,3,land,areas 1049
-Mascarene Islands,islands,4.5k,RE|MU,60.254,-20.309,,,Q205695,3,land,areas 1058
-Tanimbar Islands,islands,4.4k,ID,131.514,-7.413,,,Q913624,5,land,areas 992
-Danube Delta,delta,4.3k,RO|UA,29.358,45.127,,,Q184429,3,land,areas 711
-Cape Verde,islands,4.1k,CV,-23.595,15.794,,,Q1011,4,land,areas 1040
-Sea Islands,coast,4.1k,US,-80.564,32.398,,,Q1535683,6,land,areas 300
-Sologne,region,4k,FR,2.109,47.489,Paris Basin,,Q1784690,6,land,areas 2476
-Espiritu Santo,islands,3.9k,VU,166.881,-15.371,,,Q337524,3,land,areas 1046
-Santa Isabel,islands,3.7k,SB,159.417,-8.154,,Santa Isabel Island,Q713182,4,land,areas 1024
-Eighty Mile Beach,coast,3.5k,AU,120.789,-19.808,,,Q4167946,5,land,areas 504
-Sulu Archipelago,islands,3.5k,PH,120.79,5.834,,,Q1061195,4,land,areas 1039
-Brie,plateau,3.4k,FR,3.064,48.684,Paris Basin,,Q914050,6,land,areas 2475
-South Shetland Islands,islands,3.4k,AQ,-60.604,-62.655,,,Q140948,4,land,areas 1095
-Pays de Caux,plateau,3.3k,FR,0.743,49.652,Paris Basin,,Q1640051,6,land,areas 2483
-Iturup,islands,3.2k,XI,147.826,45.088,,Iturup Island,Q215727,5,land,areas 987
-Riau Arch.,islands,3.2k,ID,104.241,0.904,,Riau Islands,,5,land,areas 994
-Myeik Arch.,islands,3.1k,MM|TH,98.151,11.913,,Mergui Archipelago,,3,land,areas 1061
-San Cristobal,islands,3.1k,SB,161.949,-10.617,,Makira,Q714573,4,land,areas 1023
-D’Entrecasteaux Islands,islands,3k,PG,150.506,-9.431,,D'Entrecasteaux Islands,Q855297,6,land,areas 967
-Outer Hebrides,islands,3k,GB,-7.366,57.275,,,Q80967,5,land,areas 1007
-Samoan Islands,islands,3k,WS|AS,-172.26,-13.643,,,Q162126,5,land,areas 988
-Araku Valley,valley,2.9k,IN,82.847,18.333,Eastern Ghats,,Q3536505,7,land,areas 2812
-Belcher Islands,islands,2.8k,CA,-79.605,56.284,,,Q545780,5,land,areas 1013
-Perche,region,2.7k,FR,0.823,48.368,,,Q21007830,6,land,areas 2487
-Valley of Mexico,valley,2.7k,MX,-98.972,19.641,Sierra Madre del Sur,,Q50647,6,land,areas 2761
-Cyclades,islands,2.6k,GR,24.941,37.161,,,Q171132,5,land,areas 1011
-Micronesia,islands,2.6k,GU,161.337,10.572,,,Q3359409,0,land,areas 1092
-Gâtinais,region,2.4k,FR,2.691,48.175,Paris Basin,,Q1303414,6,land,areas 2486
-Shantar Islands,islands,2.4k,RU,137.682,54.819,,,Q338279,5,land,areas 1000
-Valle de Alcudia,valley,2.4k,ES,-4.38,38.78,,,Q2449812,8,land,areas 2780
-Azores,islands,2.3k,PT,-28.741,39.001,,,Q25263,3,land,areas 1111
-N.I. Volcanic Plateau,plateau,2.3k,NZ,175.788,-39.011,,North Island Volcanic Plateau,Q190309,5,land,areas 948
-Shenandoah Valley,valley,2.3k,US,-78.808,38.532,Appalachian Mountains,,Q142668,6,land,areas 2764
-Bighorn Basin,valley,2.2k,US,-108.176,44.382,Middle Rocky Mountains,,Q4906955,8,land,areas 2747
-Ionian Is.,islands,2.2k,GR,20.573,38.193,,Ionian Islands,Q170295,5,land,areas 1006
-Rocky Mountain Trench,valley,2.1k,CA,-122.53,54.545,North American Cordillera,,Q1481093,8,land,areas 2742
-Comoros,islands,2k,KM|YT,44.126,-12.359,,,Q244978,3,land,areas 1059
-Malakula,islands,2k,VU,167.545,-16.367,,,Q618594,4,land,areas 1025
-Paramushir,islands,2k,RU,155.996,50.606,,,Q818749,4,land,areas 1036
-Yosemite Valley,valley,2k,US,-119.747,37.612,Sierra Nevada,,Q1996389,6,land,areas 2736
-Țara Bârsei,valley,2k,RO,25.532,45.783,Eastern Carpathians,,Q592762,6,land,areas 2697
-Maui,islands,1.9k,US,-156.302,20.778,,,Q188705,3,land,areas 1056
-San Luis Valley,valley,1.9k,US,-105.532,37.184,Sangre de Cristo Mountains,,Q649768,7,land,areas 2741
-Toluca Valley,valley,1.9k,MX,-99.636,19.358,Sierra Madre del Sur,,Q3099108,8,land,areas 2763
-Îles Loyauté,islands,1.9k,NC,166.903,-20.695,,Loyalty Islands,Q913470,6,land,areas 968
-Catalan Central Depression,valley,1.8k,ES,1.236,41.792,Catalan Mediterranean System,,Q1921929,8,land,areas 2786
-Ovče Pole,valley,1.8k,MK,21.954,41.769,Dinaric Alps,,Q2740712,8,land,areas 2705
-Tennessee Valley,valley,1.8k,US,-83.701,35.977,Appalachian Mountains,,Q3554094,8,land,areas 2765
-Val d'Orcia,valley,1.8k,IT,11.458,43.123,Italian Peninsula,,Q217449,5,land,areas 2592
-Val di Chiana,valley,1.8k,IT,11.808,43.312,Italian Peninsula,,Q1071597,7,land,areas 2624
-Kabaw Valley,valley,1.7k,MM|IN,94.446,24.371,Arakan Yoma,,Q9092421,8,land,areas 2818
-Marlborough Sounds,coast,1.7k,NZ,173.705,-41.176,,,Q25455,5,land,areas 949
-Savai‘i,islands,1.7k,WS,-172.437,-13.638,,Savai'i,Q337519,4,land,areas 1027
-Valle de la Luna,valley,1.7k,CL,-68.311,-23.033,Central Andes,,Q119498,7,land,areas 2689
-Arquipélago dos Bijagós,islands,1.6k,GW,-15.921,11.389,,Bijagós Islands,Q664687,6,land,areas 954
-Emmental,valley,1.6k,CH,7.631,46.976,Central European Highlands,,Q684648,6,land,areas 2602
-Ljubljana Basin,valley,1.6k,SI,14.57,46.082,,,Q1800666,8,land,areas 2664
-Mach Loop,valley,1.6k,GB,-3.838,52.679,Cambrian Mts.,,Q6723317,8,land,areas 2815
-Nicobar Islands,islands,1.6k,IN,93.305,7.834,,,Q157286,2,land,areas 1076
-Society Islands,islands,1.6k,PF,-153.548,-16.32,,,Q118920,5,land,areas 983
-Calamian Group,islands,1.5k,PH,120.087,12.013,,Calamian Islands,Q1026221,5,land,areas 997
-Cocora Valley,valley,1.5k,CO,-75.726,4.606,Cordillera Central,,Q965776,7,land,areas 2809
-Louisiade Archipelago,islands,1.5k,PG,153.476,-11.486,,,Q1127200,6,land,areas 966
-O‘ahu,islands,1.5k,US,-158.011,21.526,,Oahu,Q131347,4,land,areas 1032
-Aezkoa,valley,1.4k,ES|FR,-1.365,42.874,Pyrenees,,Q3054022,8,land,areas 2788
-Andagua volcanic field,valley,1.4k,PE,-72.382,-15.281,Central Andes,,Q489647,7,land,areas 2813
-Camargue,delta,1.4k,FR,4.621,43.54,,,Q218151,5,land,areas 2480
-Capcir,valley,1.4k,FR,2.093,42.8,Pyrenees,,Q15478,6,land,areas 2774
-Chuya Steppe,valley,1.4k,RU,88.628,49.919,Altai Mountains,,Q1827481,6,land,areas 2682
-Commander Islands,islands,1.4k,RU,166.755,54.903,,,Q208268,5,land,areas 1001
-Føroyar,islands,1.4k,FO,-6.84,62.02,,Faroe Islands,Q4628,5,land,areas 1009
-Kaua‘i,islands,1.4k,US,-159.532,22.061,,Kauai,Q201026,4,land,areas 1033
-Limagne,plain,1.4k,FR,3.275,45.888,,,Q1357166,5,land,areas 2481
-Shetland Is.,islands,1.4k,GB,-1.262,60.331,,Shetland Islands,Q47134,5,land,areas 1010
-Urup,islands,1.4k,RU,150.073,45.972,,,Q847281,5,land,areas 986
-Verkhne-Angarskaya Kotlovina,valley,1.4k,RU,111.665,56.079,South Siberian Mountains,,Q747977,8,land,areas 2686
-Vexin,plateau,1.4k,FR,1.644,49.179,Paris Basin,,Q1476089,6,land,areas 2484
-Valley of Oaxaca,valley,1.3k,MX,-96.713,16.881,North American Cordillera,,Q2528964,7,land,areas 2762
-"Valley of the Apurimac, Ene and Mantaro Rivers",valley,1.3k,PE,-73.99,-11.837,Central Andes,,Q16965991,8,land,areas 2691
-Ateni Valley,valley,1.2k,GE,44.158,42.039,Greater Caucasus,,Q24689938,8,land,areas 2768
-Barguzin valley,valley,1.2k,RU,110.01,53.775,South Siberian Mountains,,Q1114262,8,land,areas 2684
-Calchaquí Valleys,valley,1.2k,AR,-65.904,-26.319,,,Q525820,7,land,areas 2690
-Conejo Valley,valley,1.2k,US,-118.995,34.318,Pacific Coast Ranges,,Q2555617,8,land,areas 2745
-Hornočarská kotlina,valley,1.2k,RU,118.209,56.857,Stanovoy Highlands,,Q4507470,8,land,areas 2687
-Okinawa,islands,1.2k,JP,128.218,26.706,,Okinawa Island,Q600614,4,land,areas 1037
-Preševo Valley,valley,1.2k,MK|RS|XK,21.789,42.24,Rilo–Rhodope massif,,Q2855202,7,land,areas 2700
-Sofia Valley,valley,1.2k,BG,23.347,42.751,Balkan Mts.,,Q2094387,7,land,areas 2703
-Caroline Islands,islands,1.1k,FM,156.46,5.038,,,Q118350,1,land,areas 1084
-Caşin Depression,valley,1.1k,RO,26.099,46.06,Outer Eastern Carpathians,,Q1123703,8,land,areas 2731
-Flandre maritime,plain,1.1k,FR,2.299,50.9,,,Q3073346,6,land,areas 2488
-Hornonitrianská kotlina,valley,1.1k,SK,18.396,48.597,Inner Western Carpathians,,Q12020135,8,land,areas 2730
-Kashmir Valley,valley,1.1k,IN,74.885,34.013,Himalayas,,Q2361576,5,land,areas 2564
-Kathmandu Valley,valley,1.1k,NP,85.331,27.695,Himalayas,,Q970717,5,land,areas 2563
-Kiribati,islands,1.1k,KI,-161.423,0.292,,,Q710,1,land,areas 1081
-Marquesas Islands,islands,1.1k,PF,-139.791,-9.21,,,Q172697,5,land,areas 984
-Ordesa Valley,valley,1.1k,ES,0.0,42.502,Pyrenees,,Q2746878,7,land,areas 2775
-Kaldidalur,valley,1k,IS,-20.743,64.508,Vatnajökull,,Q1447479,8,land,areas 2772
-Lidder Valley,valley,1k,IN,75.137,33.766,Himalayas,,Q6543610,7,land,areas 2573
-Mariana Islands,islands,1k,GU|MP,145.739,15.38,,,Q153732,5,land,areas 981
-Orkney Is.,islands,1k,GB,-2.943,59.069,,Orkney Islands,Q100166,5,land,areas 1008
-Podhale,valley,1k,PL|SK,19.828,49.54,Western Carpathians,,Q115155,6,land,areas 2694
-Santa Clarita Valley,valley,1k,US,-118.603,34.452,Pacific Coast Ranges,,Q1514522,8,land,areas 2743
-Tahiti,islands,1k,PF,-149.465,-17.626,,,Q42000,3,land,areas 1055
-Ösumi Is.,islands,1k,JP,130.668,30.401,,Ōsumi Islands,Q386104,6,land,areas 1109
-Dahlak Arch.,islands,990,ER,40.242,15.861,,Dahlak Archipelago,Q639648,7,land,areas 953
-Santa Clara Valley,valley,990,US,-121.933,37.338,North American Cordillera,,Q1739060,7,land,areas 2739
-Skopje Basin,valley,990,MK,21.636,41.932,Dinaric Alps,,Q15135715,8,land,areas 2711
-Lower Geyser Basin,valley,980,US,-110.82,44.569,Northern Rocky Mountains,,Q3282629,8,land,areas 2748
-Podtatranská kotlina,valley,980,SK|PL,20.308,49.065,Inner Western Carpathians,,Q1478827,8,land,areas 2713
-Santa Cruz,islands,980,EC,-90.369,-0.632,,Santa Cruz Island,Q713127,4,land,areas 1026
-Valdarno,valley,970,IT,11.537,43.533,Italian Peninsula,,Q538820,8,land,areas 2647
-Mississippi Delta,delta,960,US,-89.292,29.208,,Mississippi River Delta,Q1528035,3,land,areas 708
-Доспатска котловина,valley,960,BG|GR,24.094,41.612,Rhodope Mountains,,Q12279054,8,land,areas 2728
-Strathmore,valley,950,GB,-3.621,56.65,Grampian Mts.,,Q7622129,8,land,areas 2757
-Fraser Valley,valley,940,CA|US,-122.145,49.078,Pacific Coast Ranges,,Q3554074,8,land,areas 2746
-Channel Islands,islands,900,US,-119.33,33.523,,Channel Islands of California,Q306147,4,land,areas 1044
-Tarfala Valley,valley,890,SE,18.734,67.913,Kjølen,,Q1935344,7,land,areas 2802
-Berdun Canal,valley,870,ES,-1.078,42.578,Pre-Pyrenees,,Q2935979,8,land,areas 2790
-Comino Valley,valley,870,IT,13.826,41.508,Central Apennines,,Q4008183,8,land,areas 2658
-Tuva Depression,valley,870,RU,93.11,51.524,South Siberian Mountains,,Q2369594,6,land,areas 2681
-Visok,valley,870,RS,22.608,43.184,Balkan Mts.,,Q3032249,8,land,areas 2723
-Biscoe Islands,islands,860,AQ,-66.192,-65.85,,,Q866276,5,land,areas 1103
-Great Lakes Depression,valley,860,MN,92.417,49.344,South Siberian Mountains,,Q921453,6,land,areas 2680
-Hessdalen,valley,860,NO,11.294,62.891,Kjølen,,Q1615699,7,land,areas 2796
-Mugello,valley,860,IT,11.306,43.914,Northern Apennines,,Q283034,6,land,areas 2604
-Paraíba Valley,valley,840,BR,-44.917,-22.668,Serra do Mar,,Q1894079,8,land,areas 2817
-Roncal-Erronkari Valley,valley,840,ES|FR,-1.107,42.782,Pyrenees,,Q2165565,8,land,areas 2784
-Santa Cruz Islands,islands,840,SB,166.496,-10.827,,,Q148839,5,land,areas 974
-Yarlung Valley,valley,840,CN,91.537,29.29,Transhimalaya,,Q2296063,8,land,areas 2583
-San Fernando Valley,valley,830,US,-118.65,34.256,Pacific Coast Ranges,,Q816843,5,land,areas 2735
-Tena Valley,valley,830,ES,-0.389,42.493,Pyrenees,,Q3054031,8,land,areas 2781
-Chatham Islands,islands,820,NZ,-176.473,-43.953,,,Q115459,6,land,areas 958
-Košická kotlina,valley,820,SK|HU,21.331,48.699,Inner Western Carpathians,,Q957992,8,land,areas 2712
-Cheile Turzii,valley,810,RO,23.753,46.366,Carpathian Mountains,,Q929095,7,land,areas 2702
-Pivka Basin,valley,810,SI|HR,14.087,45.621,Dinaric Alps,,Q20521066,8,land,areas 2677
-Babuyan Is.,islands,800,PH,121.681,19.262,,Babuyan Island,Q1980628,5,land,areas 998
-Sakishima Is.,islands,800,JP,123.779,24.371,,Sakishima Islands,,6,land,areas 969
-Talaud Is.,islands,800,ID,126.792,4.366,,Talaud Islands,Q15844,5,land,areas 1110
-Vall de Núria,valley,800,ES,2.155,42.196,Pre-Pyrenees,,Q2166915,8,land,areas 2779
-Chebská pánev,valley,790,CZ|DE,12.432,50.079,Bohemian Massif,,Q1297226,8,land,areas 2679
-Kočani Valley,valley,790,MK,22.249,41.85,Rilo–Rhodope massif,,Q3394224,7,land,areas 2704
-Valle Latina,valley,790,IT,13.371,41.61,Italian Peninsula,,Q41700210,6,land,areas 2598
-Great Pamir,valley,780,AF|TJ,73.337,37.428,Pamir mountains,,Q3113692,8,land,areas 2579
-Sind Valley,valley,780,IN,74.607,34.264,Himalayas,,Q7522097,8,land,areas 2589
-Trossachs,valley,780,GB,-4.512,56.226,Grampian Mts.,,Q4117,7,land,areas 2753
-Alay Valley,valley,770,KG,72.819,39.592,,,Q2282164,6,land,areas 2568
-Batu Is.,islands,770,ID,98.431,-0.451,,Batu Islands,,5,land,areas 995|areas 996
-Rugova Canyon,valley,770,XK,20.396,42.65,Dinaric Alps,,Q1166159,6,land,areas 2696
-Sangihe Islands,islands,770,ID,125.374,2.524,,,Q14630786,5,land,areas 993
-Lavanttal,valley,760,AT|SI,14.828,46.652,Eastern Alps,,Q1808830,8,land,areas 2641
-Moravian Gate,valley,760,CZ,17.934,49.568,,,Q765881,6,land,areas 2698
-Jackson Hole,valley,750,US,-110.716,43.583,Middle Rocky Mountains,,Q1677361,6,land,areas 2737
-Šalek Valley,valley,750,SI,15.076,46.339,Southern Limestone Alps,,Q6593228,8,land,areas 2675
-Sautso,valley,740,NO,23.772,69.847,Kjølen,,Q3137553,8,land,areas 2806
-Zvolenská kotlina,valley,740,SK,19.2,48.643,Inner Western Carpathians,,Q231432,8,land,areas 2715
-Vallo di Diano,valley,730,IT,15.463,40.595,Appennino Lucano,,Q2637309,7,land,areas 2617
-Amami,islands,720,JP,129.348,28.239,,Amami Ōshima,Q697278,4,land,areas 1038
-Entlebuch Biosphere,valley,720,CH,7.65,46.688,Western Alps,,Q666370,8,land,areas 2648
-Valley of Ten Thousand Smokes,valley,720,US,-155.289,58.549,Aleutian Range,,Q259233,7,land,areas 2740
-Balleny Islands,islands,710,AQ,164.73,-67.468,,,Q805218,5,land,areas 1094
-Valle Seriana,valley,680,IT,10.072,45.793,Southern Limestone Alps,,Q1920141,8,land,areas 2669
-Liptovská kotlina,valley,670,SK,19.559,49.097,Inner Western Carpathians,,Q3509429,8,land,areas 2734
-Line Islands,islands,660,KI,-157.596,0.233,,,Q234796,1,land,areas 1083
-Podrinje,valley,650,BA|RS,19.306,44.21,Dinaric Alps,,Q2744391,6,land,areas 2699
-Tonga,islands,650,TO,-174.647,-17.591,,,,4,land,areas 1016
-Sessera Valley,valley,640,IT,8.346,45.804,Western Alps,,Q392980,8,land,areas 2671
-Val Gardena,valley,640,IT,11.587,46.58,Dolomites,,Q384885,6,land,areas 2597
-Alazani valley,valley,630,GE,45.744,41.899,East Caucasus,,Q1971152,7,land,areas 2767
-Catalan Pre-Coastal Depression,valley,610,ES,2.152,41.549,Catalan Mediterranean System,,Q2348638,8,land,areas 2791
-Popovo field,valley,610,BA|HR,18.211,42.707,Dinaric Alps,,Q3443263,7,land,areas 2701
-Sokolov Basin,valley,590,CZ,12.861,50.146,Bohemian Massif,,Q846489,8,land,areas 2676
-Strathspey,valley,590,GB,-3.354,57.488,Grampian Mts.,,Q92615,7,land,areas 2752
-Tuamotus,islands,590,PF,-142.241,-16.63,,,Q183963,3,land,areas 1050
-Turiec Basin,valley,590,SK,18.789,48.892,Fatra-Tatra Area,,Q3503995,8,land,areas 2707
-Valle Gesso,valley,590,IT,7.441,44.387,Western Alps,,Q1634984,8,land,areas 2640
-Illinois Basin,valley,580,US,-121.653,47.767,Cascade Range,,Q4199344,8,land,areas 2749
-Kościeliska Valley,valley,580,SK|PL,19.679,49.365,Fatra-Tatra Area,,Q11694533,8,land,areas 2706
-Žilinská kotlina,valley,570,SK,18.785,49.241,Western Carpathians,,Q394051,8,land,areas 2721
-Little Pamir,valley,560,AF|TJ,74.381,37.312,Pamir mountains,,Q3377192,8,land,areas 2581
-Auckland Islands,islands,550,NZ,166.14,-50.632,,,Q326951,5,land,areas 1005
-Bonaparte,islands,550,AU,124.757,-14.764,,Bonaparte Archipelago,Q2860198,5,land,areas 989
-Kotlina Ciuc,valley,550,RO,25.782,46.489,Eastern Carpathians,,Q432285,8,land,areas 2722
-Østerdalen,valley,550,NO,11.038,61.587,Scandinavian Mountains,,Q308349,7,land,areas 2800
-Guam,islands,540,GU,144.704,13.352,,,Q16635,4,land,areas 1035
-Kiritimati,islands,540,KI,-157.372,1.816,,,Q193331,4,land,areas 1031
-South Orkney Islands,islands,540,AQ,-45.467,-60.592,,,Q207383,5,land,areas 1101
-Lapporten,valley,530,SE,19.137,68.291,Kjølen,,Q734943,7,land,areas 2798
-Frisian Is.,islands,520,NL|DE,4.825,53.131,,Frisian Islands,,5,land,areas 1012
-Annandale,valley,510,GB,-3.497,55.263,Southern Uplands,,Q45846,7,land,areas 2810
-Ansó valley,valley,490,ES,-0.752,42.686,Pyrenees,,Q6159057,8,land,areas 2789
-Lawena,valley,490,CH|LI|AT,9.521,47.197,Alps,,Q27439071,8,land,areas 2657
-Quebrada de Humahuaca,valley,490,AR,-65.345,-23.193,Central Andes,,Q28061,5,land,areas 2688
-Val d'Anniviers,valley,490,CH,7.547,46.282,Western Alps,,Q672472,7,land,areas 2613
-Valdres,valley,490,NO,9.08,61.059,Scandinavian Mountains,,Q1354236,7,land,areas 2795
-Comarca de Arenas de San Pedro,valley,480,ES,-4.704,40.242,Sierra de Gredos,,Q1074460,8,land,areas 2778
-Gorges de Galamus,valley,480,FR,2.51,42.686,Pyrenees,,Q1538222,8,land,areas 2783
-Nagar Valley,valley,480,PK,73.845,35.471,Himalayas,,Q3305565,7,land,areas 2576
-Pliešovská kotlina,valley,480,SK,19.343,48.385,Inner Western Carpathians,,Q3894494,8,land,areas 2724
-Valle Germanasca,valley,470,IT,7.222,44.919,Cottian Alps,,Q63793,8,land,areas 2660
-Gotse Delchev valley,valley,450,BG,23.852,41.564,Rhodope Mountains,,Q12277265,8,land,areas 2727
-Höhlenstein Valley,valley,450,IT,12.244,46.749,Eastern Alps,,Q472776,8,land,areas 2646
-Seychelles,islands,450,SC,54.294,-7.562,,,Q1042,3,land,areas 1060
-Haslital,valley,440,CH,8.157,46.827,Western Alps,,Q689705,8,land,areas 2672
-Kazanlak Valley,valley,440,BG,25.609,42.609,Balkan Mts.,,Q4207669,8,land,areas 2710
-Palau,islands,440,PW,133.776,6.564,,,,5,land,areas 973
-Pokhara Valley,valley,440,NP,84.156,28.169,,,Q7208644,7,land,areas 2578
-Valchiavenna,valley,430,IT,9.426,46.192,Alps,,Q2478068,8,land,areas 2654
-Khumbu,valley,420,NP,86.711,27.54,Himalayas,,Q1428329,6,land,areas 2567
-Grésivaudan,valley,410,FR,6.02,45.464,Western Alps,,Q263689,8,land,areas 2656
-Val d'Illiez,valley,410,CH|FR,6.883,46.424,Western Alps,,Q2507852,8,land,areas 2670
-Val di Zoldo,valley,410,IT,12.289,46.112,Venetian Prealps,,Q1057390,8,land,areas 2639
-Nanpō Islands,islands,400,,140.944,28.662,,,Q1964385,4,land,areas 1019
-Jezreel Valley,valley,390,IL|XW,35.255,32.574,Judaean Mountains,,Q763829,5,land,areas 2758
-Karlovo Valley,valley,390,BG,24.851,42.579,Balkan Mts.,,Q12282665,8,land,areas 2729
-Kochkor Valley,valley,390,KG,75.643,42.157,Tian Shan,,Q4236839,8,land,areas 2819
-Glen Coe,valley,380,GB,-5.118,56.683,Grampian Mts.,,Q92671,6,land,areas 2751
-Numedal,valley,380,NO,9.348,59.915,Scandinavian Mountains,,Q542051,7,land,areas 2797
-Valle Po,valley,380,IT,7.244,44.759,Western Alps,,Q1117509,8,land,areas 2650
-Vrátna dolina,valley,380,SK|PL,18.948,49.315,Western Beskids,,Q2006608,8,land,areas 2708
-Gjáin,valley,370,IS,-19.695,64.117,Vatnajökull,,Q1528959,7,land,areas 2771
-Lau Group,islands,370,FJ,-178.841,-18.482,,,,5,land,areas 972
-Casentino,valley,360,IT,11.997,43.532,Northern Apennines,,Q1047110,7,land,areas 2611
-Haukadalur,valley,360,IS,-20.456,64.429,Vatnajökull,,Q1034430,6,land,areas 2770
-Ossola,valley,360,IT,8.244,46.065,Western Alps,,Q690168,7,land,areas 2615
-Wachau,valley,360,AT,15.362,48.219,Central European Highlands,,Q192201,5,land,areas 2590
-Barétous Valley,valley,350,FR,-0.905,43.048,Pyrenees,,Q2707979,8,land,areas 2785
-Turnianska kotlina,valley,350,HU|SK,20.605,48.487,Inner Western Carpathians,,Q3493647,8,land,areas 2732
-Benasque Valley,valley,340,ES,0.413,42.412,Pyrenees,,Q3180890,8,land,areas 2782
-Hornádska kotlina,valley,340,SK,20.747,48.981,Western Carpathians,,Q1967773,8,land,areas 2714
-Kuray Steppe,valley,340,RU,87.922,50.198,Altai Mountains,,Q4247726,8,land,areas 2685
-Nuku Hiva,islands,340,PF,-140.176,-8.858,,,Q21064,4,land,areas 1030
-Oki Is.,islands,340,JP,133.256,36.237,,Oki Islands,Q483146,5,land,areas 999
-Prince Edward Islands,islands,340,ZA,37.795,-46.806,,,Q46623,6,land,areas 1100
-Stjørdalen,valley,340,NO,11.378,63.499,Kjølen,,Q3056703,8,land,areas 2805
-Stubaital,valley,340,AT,11.384,47.226,Eastern Alps,,Q689532,7,land,areas 2614
-Batu Is.,islands,330,ID,98.421,-0.105,,Batu Islands,,5,land,areas 989
-Rožňavská kotlina,valley,330,SK,20.333,48.691,Slovak Ore Mountains,,Q3508624,8,land,areas 2733
-Turan Depression,plain,330,UZ|KZ,58.144,43.446,,,Q575516,2,land,areas 805
-Valley of the Ten Peaks,valley,330,CA,-116.211,51.471,Canadian Rockies,,Q3041080,7,land,areas 2738
-Vipava Valley,valley,330,SI|IT,13.883,45.848,Dinaric Alps,,Q2625492,7,land,areas 2620
-Wadi al-Nasara,valley,330,SY|LB,36.322,34.676,,,Q4119072,7,land,areas 2814
-Solang Valley,valley,320,IN,77.163,32.163,Himalayas,,Q12069422,8,land,areas 2586
-Hiva Oa,islands,310,PF,-139.016,-9.751,,Hiva-Oa,Q937908,4,land,areas 1029
-Razlog Valley,valley,310,BG,23.676,41.86,Rhodope Mountains,,Q4388618,8,land,areas 2717
-Great Glen,valley,300,GB,-4.345,57.336,Grampian Mts.,,Q403657,5,land,areas 2750
-Rasht Valley,valley,300,TJ,70.588,39.082,,,Q3744761,7,land,areas 2572
-South Sandwich Islands,islands,300,GS,-26.331,-58.33,,,Q118223,6,land,areas 1102
-The Valley of the Thracian Rulers,valley,300,BG,25.402,42.632,Balkan Mts.,,Q7779325,8,land,areas 2709
-Valtournenche,valley,300,IT,7.718,45.701,Pennine Alps,,Q617873,7,land,areas 2627
-Arve Valley,valley,290,FR|CH,6.269,46.16,Central European Highlands,,Q3554016,8,land,areas 2644
-Celje Basin,valley,290,SI,15.157,46.225,Southern Limestone Alps,,Q813673,8,land,areas 2678
-Wittlich Depression,valley,290,DE,6.985,49.949,Rhenish Massif,,Q2586863,8,land,areas 2808
-Virgin Is.,islands,280,VI|VG,-64.793,18.352,,Virgin Islands,,4,land,areas 1045
-Żywiec Basin,valley,280,PL,19.342,49.636,Western Beskids,,Q11744388,8,land,areas 2720
-Glen Nevis,valley,270,GB,-4.964,56.868,Grampian Mts.,,Q3108687,7,land,areas 2754
-Izu Islands,islands,270,JP,139.732,33.396,,,,5,land,areas 975
-Jablunkovská brázda,valley,270,CZ|SK|PL,18.834,49.503,Western Beskids,,Q12022202,8,land,areas 2726
-Kłodzko Valley,valley,270,PL,16.62,50.423,Sudetes Mts.,,Q1529959,7,land,areas 2811
-Passeier Valley,valley,270,IT,11.146,46.644,Eastern Alps,,Q525626,7,land,areas 2622
-Valpelline,valley,270,IT,7.464,45.76,Western Alps,,Q2126879,8,land,areas 2651
-Wadi al-Taym,valley,270,LB|XH,35.592,33.353,,,Q3565010,8,land,areas 2760
-Lower Inn Valley,valley,260,AT|DE,12.132,47.514,Eastern Alps,,Q668609,7,land,areas 2633
-Brandnertal,valley,250,AT|CH,9.646,47.217,Eastern Alps,,Q898092,7,land,areas 2634
-Non Valley,valley,250,IT,11.067,46.318,Southern Limestone Alps,,Q261523,7,land,areas 2608
-Rose Valley,valley,250,BG,25.185,42.662,Balkan Mts.,,Q768480,6,land,areas 2693
-Vispertal,valley,250,CH,7.659,46.31,Western Alps,,Q663657,8,land,areas 2662
-"Kakrak Valley, Bamyan Province",valley,240,AF,67.861,34.781,Hindu Kush,,Q21755250,8,land,areas 2582
-Lys Valley,valley,240,IT,7.846,45.677,Pennine Alps,,Q1400491,7,land,areas 2629
-Moselle Valley,valley,240,DE,7.127,50.059,Rhenish Massif,,Q897106,7,land,areas 2771
-Depressió Litoral,valley,230,ES,2.296,41.628,Catalan Mediterranean System,,Q2755817,8,land,areas 2792
-Iron Gate,valley,230,RO|RS,22.414,44.73,Carpathian Mountains,,Q207376,5,land,areas 2692
-Mocheni Valley,valley,230,IT,11.131,46.132,Southern Limestone Alps,,Q31229,8,land,areas 2643
-Val Brembana,valley,230,IT,9.684,45.813,Southern Limestone Alps,,Q2249002,8,land,areas 2653
-Val Ferret,valley,230,CH,7.128,46.121,Western Alps,,Q650607,7,land,areas 2632
-Yumthang Valley,valley,230,IN,88.686,27.618,Assam Himalaya,,Q8061162,8,land,areas 2585
-Baliem Valley,valley,220,ID,138.844,-4.04,Maoke Mts.,,Q804967,6,land,areas 2793
-Gauldal,valley,220,NO,10.892,62.984,Scandinavian Mountains,,Q2746885,7,land,areas 2803
-Raurisertal,valley,220,AT,12.798,47.292,Eastern Alps,,Q1167975,8,land,areas 2665
-Glen Etive,valley,210,GB,-5.157,56.519,Grampian Mts.,,Q528595,7,land,areas 2755
-Whitsunday Group,islands,210,AU,148.94,-20.142,,Whitsunday Island,Q1076507,5,land,areas 990
-Zillertal,valley,210,AT,11.835,47.383,Eastern Alps,,Q203139,6,land,areas 2600
-Southern Cook Islands,islands,200,CK,-158.693,-20.516,,,Q11826289,4,land,areas 1020
-Val Ferrera,valley,200,CH,9.446,46.723,Central Eastern Alps,,Q870012,8,land,areas 2673
-Carnia,valley,190,IT,13.026,46.411,Southern Limestone Alps,,Q369765,7,land,areas 2621
-Chepino Valley,valley,190,BG,24.062,42.022,Rhodope Mountains,,Q5091713,8,land,areas 2718
-Valsesia,valley,190,IT,8.143,45.808,Pennine Alps,,Q1401675,7,land,areas 2619
-Kumrat,valley,180,PK,72.239,35.453,Himalayas,,Q20728685,8,land,areas 2587
-Shighnan,valley,180,TJ|AF,71.509,37.477,,,Q1964734,7,land,areas 2575
-Raiatea,islands,170,PF,-151.439,-16.824,,,Q847008,4,land,areas 1028
-Sliven Valley,valley,170,BG,26.12,42.638,Balkan Mts.,,Q20497371,8,land,areas 2725
-Val Polcevera,valley,170,IT,8.915,44.493,Ligurian Apennines,,Q657150,8,land,areas 2661
-Liechtensteinklamm,valley,160,AT,13.203,47.373,Eastern Alps,,Q259959,7,land,areas 2616
-Trompia Valley,valley,160,IT,10.215,45.696,Southern Limestone Alps,,Q2086777,8,land,areas 2636
-Val Camonica,valley,160,IT,10.181,45.887,Southern Limestone Alps,,Q734317,6,land,areas 2594
-Is. Revillagigedo,islands,150,MX,-113.708,18.624,,Revillagigedo Islands,Q849318,5,land,areas 1108
-Val Veny,valley,150,IT,6.958,45.748,Graian Alps,,Q545557,8,land,areas 2637
-Vinschgau,valley,150,IT,10.956,46.641,Eastern Alps,,Q1468834,6,land,areas 2599
-Îles Crozet,islands,150,TF,50.85,-46.201,,Crozet Islands,Q201698,6,land,areas 1099
-Bear Is.,islands,140,RU,161.749,70.778,,Batu Islands,,5,land,areas 1002
-Ina Basin,valley,140,JP,137.943,35.722,Japanese Alps,,Q1660812,8,land,areas 2823
-Žiarska kotlina,valley,140,SK,18.814,48.612,Inner Western Carpathians,,Q3487852,8,land,areas 2716
-Cañada del Oro,valley,130,US,-111.032,32.284,,,Q5055567,8,land,areas 2820
-Kullu Valley,valley,130,IN,77.11,31.976,Himalayas,,Q42564069,8,land,areas 2584
-Setesdal,valley,130,NO,7.796,58.781,Scandinavian Mountains,,Q1421167,7,land,areas 2794
-Simmental,valley,130,CH,7.498,46.655,Western Alps,,Q689138,7,land,areas 2623
-Valle Antigorio,valley,130,IT,8.292,46.178,Lepontine Alps,,Q454201,8,land,areas 2659
-Valle Sabbia,valley,130,IT,10.354,45.655,Southern Limestone Alps,,Q786664,8,land,areas 2638
-Valtellina,valley,130,IT|CH,9.645,46.178,Eastern Alps,,Q685105,5,land,areas 2593
-Bøverdal,valley,120,NO,8.495,61.845,Scandinavian Mountains,,Q1020252,7,land,areas 2801
-Chumbi Valley,valley,120,CN|BT,89.01,27.25,Assam Himalaya,,Q2578921,7,land,areas 2570
-Gailtal,valley,120,AT,13.476,46.618,Southern Limestone Alps,,Q178226,8,land,areas 2668
-Hallingdal,valley,120,NO,9.086,60.582,Scandinavian Mountains,,Q1571743,7,land,areas 2799
-Maldive Islands,islands,120,MV,73.235,4.297,,,Q17044696,5,land,areas 1098
-Þjórsárdalur,valley,120,IS,-19.915,64.168,Vatnajökull,,Q335459,8,land,areas 2773
-Eisack Valley,valley,110,IT,11.668,46.773,Eastern Alps,,Q179398,7,land,areas 2612
-Inntal,valley,110,AT,10.966,47.286,Eastern Alps,,Q1664249,7,land,areas 2625
-Islas Juan Fernandez,islands,110,CL,-80.544,-33.687,,Juan Fernández Islands,Q156325,6,land,areas 957
-Val Taleggio,valley,110,IT,9.665,45.911,Southern Limestone Alps,,Q2246571,8,land,areas 2652
-Ishkoman Valley,valley,100,PK,73.837,36.359,,,Q672332,8,land,areas 2588
-Ossau Valley,valley,99,FR,-0.451,43.047,Pyrenees,,Q2305607,7,land,areas 2776
-Fassa Valley,valley,98,IT,11.674,46.448,Dolomites,,Q1397570,6,land,areas 2601
-Kalam Valley,valley,98,PK,72.538,35.2,Himalayas,,Q3242245,8,land,areas 2580
-Marshall Islands,islands,98,MH,168.137,10.384,,,Q709,3,land,areas 1048
-Val Chisone,valley,97,IT,7.114,45.006,Cottian Alps,,Q1816839,7,land,areas 2630
-Montafon,valley,96,AT,9.898,47.112,Western Rhaetian Alps,,Q698628,6,land,areas 2596
-Lau Group,islands,95,FJ,179.822,-18.941,,,Q1062438,6,land,areas 963
-Yap Is.,islands,92,FM,138.109,9.517,,Yap,Q2599598,6,land,areas 964
-Tubuai Islands,islands,89,PF,-150.858,-22.853,,,,5,land,areas 977
-Aspe Valley,valley,87,FR,-0.622,42.996,Pyrenees,,Q606200,7,land,areas 2777
-Gjetingsdalen,valley,87,NO,6.058,60.156,Scandinavian Mountains,,Q1790017,8,land,areas 2804
-Nahal Ayun,valley,87,IL|LB|XH,35.625,33.264,,,Q2776670,8,land,areas 2759
-Truk,islands,84,FM,151.778,7.353,,Chuuk Lagoon,Q3593555,6,land,areas 962
-Leukental,valley,78,AT,12.36,47.483,Eastern Alps,,Q874755,8,land,areas 2674
-Valsassina,valley,78,IT,9.365,46.0,Southern Limestone Alps,,Q2127537,7,land,areas 2626
-îles Wallis,islands,75,WF,-176.16,-13.288,,Wallis,Q489003,6,land,areas 959
-Ubaye Valley,valley,74,FR,6.656,44.387,Cottian Alps,,Q2527054,8,land,areas 2655
-Alpine Rhine Valley,valley,70,CH,9.536,46.864,Eastern Alps,,Q95747,7,land,areas 2635
-Panjshir Valley,valley,70,AF,69.396,35.238,Hindu Kush,,Q974525,6,land,areas 2565
-Oberinntal,valley,69,AT,10.773,47.206,Eastern Alps,,Q362177,8,land,areas 2645
-Ötztal,valley,69,AT,10.882,47.219,Central Eastern Alps,,Q307456,6,land,areas 2605
-Valle de Pineta,valley,67,ES,0.1,42.661,Pyrenees,,Q2719273,8,land,areas 2787
-Rajecká kotlina,valley,66,SK,18.67,49.105,Fatra-Tatra Area,,Q12048742,8,land,areas 2719
-Simplon Valley,valley,66,IT,8.225,46.22,Lepontine Alps,,Q690199,8,land,areas 2663
-Domleschg,valley,63,CH,9.306,46.815,Western Alps,,Q1238505,8,land,areas 2667
-Cadore,valley,57,IT,12.281,46.561,Dolomites,,Q1025312,7,land,areas 2610
-Hunza Valley,valley,57,PK,74.604,36.285,Karakoram,,Q1196145,6,land,areas 2566
-Gambier Islands,islands,56,PF,-135.895,-22.034,,,Q504043,5,land,areas 982
-Ratak Chain,islands,51,MH,171.216,9.227,,,Q700048,4,land,areas 1017
-Wipp Valley,valley,48,AT,11.445,47.15,Central Eastern Alps,,Q351826,7,land,areas 2618
-Glen Lyon,valley,47,GB,-4.312,56.587,Grampian Mts.,,Q2451934,8,land,areas 2756
-Tuxertal,valley,47,AT,11.881,47.193,Central Eastern Alps,,Q873519,8,land,areas 2649
-Defereggen Valley,valley,46,AT|IT,12.304,46.883,Central Eastern Alps,,Q1182649,8,land,areas 2666
-Makhtesh Ramon National Park,valley,46,IL,34.887,30.59,Judaean Mountains,,Q1274674,6,land,areas 2769
-Ralik Chain,islands,45,MH,166.133,9.962,,,Q697840,4,land,areas 1018
-Sexten Valley,valley,45,IT,12.357,46.653,Dolomites,,Q2275554,8,land,areas 2642
-Chagos Archipelago,islands,44,IO,71.611,-6.693,,,Q192188,5,land,areas 1097
-Val Badia,valley,43,IT,11.917,46.701,Dolomites,,Q644159,6,land,areas 2606
-Val Bregaglia,valley,42,IT,9.423,46.319,Central Eastern Alps,,Q738671,6,land,areas 2603
-Daitö Islands,islands,39,JP,131.319,25.256,,Daitō Islands,Q697792,6,land,areas 970
-Val di Sole,valley,39,IT,10.877,46.329,Southern Limestone Alps,,Q382552,7,land,areas 2607
-Klostertal,valley,36,AT,9.98,47.111,Central Eastern Alps,,Q370044,7,land,areas 2631
-Lötschental,valley,34,CH,7.806,46.385,Bernese Alps,,Q676920,7,land,areas 2609
-Phoenix Islands,islands,32,KI,-172.249,-3.603,,,Q271674,5,land,areas 976
-Engadin,valley,31,CH,10.087,46.699,Western Rhaetian Alps,,Q22883,5,land,areas 2591
-Kermadec Islands,islands,29,NZ,-177.959,-29.324,,,Q114935,6,land,areas 960
-Puster Valley,valley,28,IT|AT,12.352,46.77,Central Eastern Alps,,Q698451,6,land,areas 2595
-Oisans,valley,27,FR,6.025,45.091,Dauphiné Alps,,Q937427,7,land,areas 2628
-Suru Valley,valley,27,IN,76.149,34.539,Himalayas,,Q4446644,7,land,areas 2574
-Laccadive Islands,islands,26,IN,72.76,10.798,,,Q1266371,5,land,areas 1104
-Vale of Tempe,valley,25,GR,22.512,39.865,Dinaric Alps,,Q258540,6,land,areas 2695
-Kodori Valley,valley,24,GE,41.677,43.115,Western Caucasus,,Q610055,6,land,areas 2766
-Spiti Valley,valley,17,IN,78.077,32.196,Himalayas,,Q2682249,6,land,areas 2569
-Tuvalu,islands,17,TV,177.388,-6.737,,,Q672,5,land,areas 980
-Northern Cook Islands,islands,14,CK,-163.151,-11.695,,,Q11832316,4,land,areas 1021
-Spratly Islands,islands,13,XR,114.242,9.443,,,Q215664,3,land,areas 1069
-Paracel Islands,islands,11,XP,112.207,16.547,,,Q274388,6,land,areas 971
-Midway Is.,islands,5,UM,-177.364,28.206,,Midway Islands,,6,land,areas 955
-Islas Desventuradas,islands,4.4,CL,-80.039,-26.27,,Desventuradas Islands,Q1160526,6,land,areas 956
-Tokelau,islands,3.4,TK,-172.254,-8.803,,,Q36823,6,land,areas 961
-Antarctica,continent,,AQ,102.656,-78.019,,,Q51,0,land,areas 861
-East Antarctica,region,,AQ,135.351,-78.251,,,Q866405,1,land,areas 862
-Polar Plateau,plateau,,AQ,97.383,-80.133,,Antarctic Plateau,Q1001294,1,land,areas 917
-West Antarctica,region,,AQ,-9.494,-81.183,,,Q530917,1,land,areas 863
-Wilkes Land,region,,AQ,124.486,-78.454,,,Q605779,2,land,areas 871
+name,kind,area_km2,countries,lon,lat,part_of,name_en,rank,mask,shapes,wikidata
+Asia,continent,42M,RU|CN|KZ|IN|SA|MN|IR|TR|PK|TH|MM|AF|TM,94.611,47.944,,,0,land,areas 937,Q48
+Africa,continent,29M,DZ|CD|SD|LY|ZA|NE|ML|TD|AO|ET|EG|MR|TZ|NG|NA|MZ|ZM|MA|SS|BW|SO|CF|KE|CM|ZW|CG|CI|BF,26.236,6.054,,,0,land,areas 860,Q15
+North America,continent,23M,CA|US|GL|MX,-105.074,45.795,,,0,land,areas 939,Q49
+South America,continent,18M,BR|AR|PE|BO|CO|VE|CL|PY|EC|UY|GY,-57.338,-14.402,,,0,land,areas 858,Q18
+Europe,continent,9.4M,RU|SE|UA|FR|FI|NO|ES|DE|PL|IT|BY|RO|KZ|GR|BG,43.107,55.781,,,0,land,areas 938,Q46
+Siberia,region,8.8M,RU|CN,117.054,61.369,,,1,land,areas 857,Q5428
+Australia,continent,7.7M,AU,132.611,-23.189,,,0,land,areas 859,Q3960
+European Plain,plain,3.8M,RU|UA|PL|BY|DE|KZ|LT|LV|EE|DK,41.157,55.259,,,1,land,areas 2487,Q877091
+Canadian Shield,tundra,3.7M,CA,-101.475,60.995,,,1,land,areas 831|areas 832,Q76034
+Brazilian Highlands,plateau,3.4M,BR|PY|AR,-53.783,-23.395,,,3,land,areas 742|areas 814,Q118899
+East European Plain,plain,3.2M,RU|UA|BY|KZ|LV|LT|EE,47.284,57.895,European Plain,,2,land,areas 2467,Q191862
+Congo basin,basin,2.7M,CD|CF|AO|CG|CM|SS,21.409,-0.712,,,1,land,areas 844,Q932289
+Queen Maud Land,region,2.4M,AQ,35.161,-77.497,,,2,land,areas 879,Q189999
+Central Siberian Plateau,plateau,2.1M,RU,108.236,64.44,,,2,land,areas 815,Q155197
+Central Lowlands,plain,1.9M,US|CA,-92.128,40.504,,,2,land,areas 809,
+Malay Archipelago,islands,1.9M,ID|PH|MY,113.78,0.064,,,0,land,areas 1105,Q208643
+Amazon basin,basin,1.8M,BR|BO|PE|CO,-63.869,-7.781,,,1,land,areas 845,Q244451
+Great Plains,plain,1.8M,US|CA,-101.924,45.706,,,1,land,areas 843,Q12707
+Mato Grosso Plateau,plateau,1.8M,BR|BO,-59.187,-11.987,,,2,land,areas 818,Q1908889
+Sahel,plain,1.7M,NE|ML|TD|SD|MR|SN|SS|DZ|NG|BF,4.705,16.845,,,2,land,areas 806,Q23945221
+Greater Sunda Islands,islands,1.5M,ID|MY,115.996,-0.581,,,1,land,areas 1087,Q165481
+West Siberian Plain,lowland,1.5M,RU,82.232,62.112,,,3,land,areas 768,Q191566
+Alaska,region,1.4M,US,-154.753,65.451,,,1,land,areas 856,Q797
+Canadian Arctic Archipelago,islands,1.4M,CA,-85.132,76.026,,,1,land,areas 1090,Q85377
+Kazakh Steppe,plain,1.4M,KZ|RU,68.304,50.974,,,1,land,areas 842,Q602925
+Guiana Highlands,plateau,1.2M,BR|VE|GY|SR|GF,-55.615,0.091,,,3,land,areas 741,Q208807
+Patagonia,region,1.2M,AR|CL,-68.508,-42.149,,,2,land,areas 828,Q1507
+Enderby Land,region,1.1M,AQ,46.336,-75.188,,,3,land,areas 875,Q1340442
+Marie Byrd Land,region,1.1M,AQ,-118.05,-79.564,,,2,land,areas 904,Q745767
+Western Plateau,plateau,1.1M,AU,120.648,-25.579,,,1,land,areas 852,Q604846
+Melanesia,islands,1M,ID|PG|SB,166.509,-17.851,,,0,land,areas 1091,Q37394
+New Swabia,region,1M,AQ,13.837,-76.487,,,3,land,areas 880,Q252609
+Pontic-Caspian steppe,plain,980k,RU|UA|KZ|RO|MD,41.901,48.809,,,2,land,areas 807,Q599529
+Barren Grounds,tundra,830k,CA,-98.5,64.05,,,3,land,areas 743,Q4863367
+Pampas,plain,810k,AR,-63.083,-35.426,,,2,land,areas 812,Q184382
+Murray–Darling basin,basin,800k,AU,145.402,-33.008,,,3,land,areas 760,Q534290
+Central America,isthmus,760k,MX|NI|HN|GT|PA|CR|SV|BZ,-91.02,16.393,,,1,land,areas 855,Q27611
+Katanga Plateau,plateau,740k,ZM|CD|AO,28.01,-11.13,,,3,land,areas 727,Q1108926
+Gran Chaco,plain,710k,AR|PY|BO,-60.854,-24.357,,,2,land,areas 810,Q208347
+Mongolian Plateau,plateau,700k,MN|CN,108.555,46.325,,,2,land,areas 816,Q560198
+Atlantic coastal plain,plain,560k,US,-82.958,31.131,,,2,land,areas 808,Q756832
+North European Plain,plain,520k,PL|DE|DK|NL|BE|FR|RU,17.312,52.735,European Plain,,2,land,areas 2466,Q560549
+Great Artesian Basin,basin,490k,AU,145.911,-27.263,,,2,land,areas 786,Q656985
+Tibetan Plateau,plateau,470k,CN|IN,89.642,31.412,,,1,land,areas 854,Q179842
+Ellsworth Land,region,450k,AQ,-89.456,-76.525,,,3,land,areas 903,Q1134547
+North China Plain,plain,450k,CN,116.571,34.56,,,1,land,areas 841,Q147304
+Indo-Gangetic Plain,plain,420k,IN|BD|NP,80.554,27.118,,,2,land,areas 813,Q192305
+Queen Elizabeth Islands,islands,420k,CA,-81.911,78.838,,,2,land,areas 1080,Q216533
+Balochistan,region,390k,PK|IR|AF,62.848,27.861,,,4,land,areas 639,Q181103
+Prince Olav Coast,coast,390k,AQ,53.18,-70.035,,,3,land,areas 926,Q1578672
+Llanos,plain,380k,VE|CO,-68.923,7.256,,,2,land,areas 811,Q141501
+Japan,islands,370k,JP,134.201,33.361,,,1,land,areas 1089,Q17
+Talos Dome,plateau,370k,AQ,150.437,-75.079,,,2,land,areas 870,Q7680307
+Deccan Plateau,plateau,360k,IN,77.043,17.633,,,2,land,areas 817,Q169966
+Great Rift Valley,valley,360k,TZ|ET|MW|UG|CD|BI|KE|MZ|RW,31.171,-7.643,,,3,land,areas 714|areas 715,Q81591
+Chaco Boreal,plain,330k,PY|BO,-60.385,-20.8,,,3,land,areas 746,Q3820265
+Bodélé Depression,depression,310k,TD|NE,16.93,16.56,,,5,land,areas 508,Q619802
+British Isles,islands,310k,GB|IE,-2.234,52.8,,,1,land,areas 1106,Q38272
+Laurentides,plain,300k,CA,-70.257,50.438,,,4,land,areas 617,
+Bol’shezemel’skaya Tundra,tundra,290k,RU,51.743,66.556,,Bolshezemelskaya Tundra,2,land,areas 826,Q2016601
+Ogaden,region,290k,ET|SO,44.321,6.693,,,4,land,areas 635,Q137555
+Philippines,islands,290k,PH,122.713,9.732,,,1,land,areas 1088,Q928
+Polynesia,islands,290k,NZ,-155.583,-14.704,,,0,land,areas 1093,Q35942
+Princess Martha Coast,coast,280k,AQ,-9.639,-73.43,,,3,land,areas 927,Q928344
+Hollick-Kenyon Plateau,plateau,270k,AQ,-98.48,-79.331,,,2,land,areas 898,Q5881339
+Kazakh Uplands,plateau,270k,KZ,72.054,48.535,,,4,land,areas 627,
+Manchurian Plain,plain,270k,CN,125.47,47.053,,,2,land,areas 804,Q28809720
+New Zealand,islands,270k,NZ,176.248,-38.514,,,1,land,areas 1107,Q664
+Rockefeller Plateau,plateau,270k,AQ,-135.088,-80.875,,,2,land,areas 905,Q370807
+Caspian Depression,lowland,250k,KZ|RU,48.16,47.585,,,3,land,areas 769,Q737789
+Mexican Plateau,plateau,230k,MX,-105.058,28.05,,,3,land,areas 736,Q1753873
+Superior Upland,plateau,230k,US,-88.638,46.429,,Laurentian Upland,4,land,areas 625,Q15241934
+West Indies,islands,230k,CU|DO|HT|BS|JM|PR|TT|BQ|MQ|DM|GP|KN,-77.021,21.625,,,1,land,areas 1079,Q669037
+Colorado Plateau,plateau,220k,US,-110.454,37.124,,,3,land,areas 734,Q925906
+Tarim Basin,basin,220k,CN,88.547,40.026,,,3,land,areas 762,Q216622
+Vychegda Lowland,lowland,220k,RU,52.187,62.341,,,4,land,areas 634,
+Chaco Austral,plain,210k,AR,-61.498,-27.727,,,3,land,areas 747,Q3775198
+Greater Antilles,islands,210k,CU|DO|HT|JM|PR,-79.675,20.747,,,3,land,areas 1071,Q128011
+Prince Harald Coast,coast,210k,AQ,41.953,-71.247,,,3,land,areas 925,Q1634150
+Princess Astrid Coast,coast,210k,AQ,13.112,-72.104,,,3,land,areas 878,Q1576051
+Bié Plateau,plateau,200k,AO,19.39,-13.108,,,4,land,areas 620,Q776345
+Karelia,region,200k,RU|FI,32.588,63.161,,,5,land,areas 516,Q1914
+Knud Ramussen Land,region,200k,GL,-61.161,78.629,,,3,land,areas 771,
+Altiplano,plateau,190k,BO|PE|CL|AR,-67.944,-18.972,,,3,land,areas 740,Q118574
+Central Russian Upland,plateau,190k,RU|UA,36.798,52.378,,,3,land,areas 728,Q1126906
+Columbia Plateau,plateau,190k,US,-118.768,45.744,,,3,land,areas 735,Q401815
+Kemp Land,region,190k,AQ,60.451,-70.538,,,3,land,areas 910,Q136270
+Loess Plateau,plateau,190k,CN,108.372,36.078,,,4,land,areas 630,Q293730
+Princess Ragnhild Coast,coast,190k,AQ,32.176,-72.03,,,3,land,areas 877,Q608383
+Cumberland Plateau,plateau,180k,US,-86.375,36.285,,,3,land,areas 738,Q1143656
+Ozark Plateau,plateau,180k,US,-91.513,36.614,,Ozarks,4,land,areas 622,Q1321468
+Pannonian Basin,basin,180k,HU|RS|RO|HR|SK|AT|BA|UA,20.007,46.488,,,3,land,areas 2455,Q185032
+Sudd,region,180k,SS,31.709,7.856,,,3,land,areas 770,Q654544
+Yunnan-Guizhou Plateau,plateau,180k,CN,103.028,26.501,,,3,land,areas 731,Q604329
+Aoukâr,depression,170k,MR|ML,-9.81,16.846,,,5,land,areas 507,Q4778813
+Iwembere Steppe,plain,170k,TZ|BI,32.348,-6.392,,,4,land,areas 615,
+Northern Karroo,plateau,170k,ZA,21.434,-30.499,,Karoo,5,land,areas 471,Q916997
+Nullabor Plain,plain,170k,AU,126.985,-31.143,,,3,land,areas 744,Q381050
+Pantanal,wetlands,170k,BR|BO,-56.503,-17.377,,,3,land,areas 766,Q157603
+Wilhelm II Coast,coast,170k,AQ,84.828,-68.968,,,3,land,areas 924,Q21489993
+Entre Rios,wetlands,160k,AR,-57.768,-28.661,,Entre Ríos,4,land,areas 646,
+Mesopotamia,region,160k,IQ|SY,41.649,35.798,,,3,land,areas 772,Q11767
+Edwards Plateau,plateau,150k,US,-99.124,31.159,,,4,land,areas 623,Q1294308
+Libyan Plateau,plateau,150k,LY|EG,23.441,31.089,,,5,land,areas 457,Q27489229
+Chota Nägpur Plateau,plateau,140k,IN,81.223,23.729,,Chota Nagpur Plateau,5,land,areas 462,Q1881042
+Knox Coast,coast,140k,AQ,102.819,-67.872,,,3,land,areas 883,Q2944697
+Lapland,region,140k,SE|FI|RU|NO,26.183,67.807,,,4,land,areas 640,Q5700
+Masai Steppe,plain,140k,TZ,35.62,-5.015,,Maasai Steppe,5,land,areas 491,
+Planalto da Borborema,plateau,140k,BR,-37.178,-7.614,,Borborema Plateau,5,land,areas 470,Q2740752
+Alaska North Slope,plain,130k,US,-156.834,69.839,,,3,land,areas 745,Q1807196
+Fraser Plateau,plateau,130k,CA,-124.168,53.26,,,4,land,areas 624,Q4492616
+Ingrid Christensen Coast,coast,130k,AQ,79.649,-70.009,,,3,land,areas 881,Q1663286
+Jabal al Abyad Plateau,plateau,130k,SD,25.956,18.028,,Jabal Abyad Plateau,5,land,areas 456,
+King Christian IX Land,region,130k,GL,-35.133,67.547,,,5,land,areas 518,Q17515152
+Palmer Land,region,130k,AQ,-64.564,-71.351,,,3,land,areas 935,Q1551170
+Queen Mary Coast,coast,130k,AQ,97.064,-68.176,,,3,land,areas 882,Q21471424
+Barkly Tableland,plateau,120k,AU,136.891,-17.681,,,5,land,areas 460,
+Coats Land,region,120k,AQ,-22.232,-77.781,,,3,land,areas 887,Q728390
+George V Coast,coast,120k,AQ,145.681,-68.785,,,3,land,areas 886,Q1389914
+Khorat Plat.,plateau,120k,TH|LA,102.251,16.745,,Khorat Plateau,3,land,areas 732,Q874816
+Llano Estacado,plain,120k,US,-102.953,34.141,,,5,land,areas 498,Q1052758
+Meseta Central,plateau,120k,ES|PT,-2.797,39.337,,,3,land,areas 2458,Q821626
+North Siberian Lowland,lowland,120k,RU,115.594,72.214,,,3,land,areas 767,Q1347148
+Paris Basin,basin,120k,FR,2.013,48.475,,,3,land,areas 2473,Q755001
+Shan Plateau,plateau,120k,MM,97.044,23.093,,,3,land,areas 733,Q27696359
+Stanovoy Range,plateau,120k,RU,112.385,56.276,,,4,land,areas 629,
+Victoria Land,region,120k,AQ,163.809,-72.194,,,3,land,areas 867,Q208965
+Baltic Plains,plain,110k,LV|EE|LT|RU,25.967,58.194,,North-Estonian Coastal Plain,5,land,areas 497,
+Fouta Djallon,plateau,110k,GN|SL|SN|ML|GW,-12.61,11.045,,,5,land,areas 453,Q850245
+Kolyma Lowland,lowland,110k,RU,156.372,69.456,,,4,land,areas 633,Q575240
+Riverina,region,110k,AU,146.808,-34.562,,,4,land,areas 637,Q2155625
+Banzare Coast,coast,100k,AQ,125.884,-68.097,,,3,land,areas 921,Q2983463
+Budd Coast,coast,100k,AQ,112.062,-67.832,,,3,land,areas 923,Q2576481
+Clarie Coast,coast,100k,AQ,133.212,-67.901,,,3,land,areas 922,Q2983473
+Hexi Corridor,region,100k,CN,101.336,39.119,,,4,land,areas 638,Q1052359
+Sichuan Basin,basin,100k,CN,105.153,30.304,,,3,land,areas 761,Q271294
+Finnish Lake Region,region,99k,FI,27.283,62.25,,Finnish Lakeland,5,land,areas 515,Q1370633
+King Christian X Land,region,97k,GL,-28.186,72.158,,,5,land,areas 519,
+Serengeti Plains,plain,97k,TZ|KE,33.724,-3.328,,Serengeti,5,land,areas 490,Q4991540
+Alföld,plain,96k,HU|RS|RO|UA|HR|SK,20.104,46.432,Pannonian Basin,Great Hungarian Plain,5,land,areas 496,Q83857
+American Highland,plateau,96k,AQ,73.902,-74.08,,,2,land,areas 872,Q470049
+Adamawa Plateau,plateau,92k,CM|NG,13.205,8.499,,,4,land,areas 618,Q482274
+Amazon Delta,delta,89k,BR,-49.872,-2.243,,,3,land,areas 712,Q10264912
+Okhotsk-Kolyma Upland,plateau,88k,RU,150.797,61.394,,Kolyma Mountains,5,land,areas 461,
+Lesser Sunda Islands,islands,87k,ID|TL,121.413,-9.043,,,3,land,areas 1068,Q3803
+MacRobertson Land,region,87k,AQ,65.421,-71.735,,Mac. Robertson Land,3,land,areas 873,Q1389935
+Yukon Plateau,plateau,87k,CA,-137.787,62.422,,,3,land,areas 739,Q3623001
+Adélie Coast,coast,83k,AQ,137.651,-68.012,,,3,land,areas 885,Q21489984
+Plat. du Tademaït,plateau,83k,DZ,2.758,29.084,,Plateau du Tademaït,5,land,areas 454,Q3513709
+Allegheny Plateau,plateau,81k,US,-76.927,43.101,,,3,land,areas 737,Q654947
+Putorana Plateau,plateau,81k,RU,102.99,68.711,,,3,land,areas 730,Q277576
+Novaya Zemlya,islands,80k,RU,54.154,72.22,,,3,land,areas 1066,Q80413
+Tagant,plateau,80k,MR,-10.807,19.034,,Tagant Region,5,land,areas 452,Q843903
+Darling Downs,plain,78k,AU,149.388,-27.38,,,5,land,areas 493,
+Kimberley Plateau,plateau,78k,AU,126.639,-16.386,,,4,land,areas 626,
+Campos Sertão,plateau,77k,BR,-45.112,-13.543,,Grande Sertão Veredas National Park,4,land,areas 621,
+Maluku Islands,islands,77k,ID,128.124,-5.119,,,2,land,areas 1077,Q3827
+Sabrina Coast,coast,77k,AQ,116.91,-68.384,,,3,land,areas 884,Q124971
+Ustyurt Plateau,plateau,77k,KZ|UZ,55.46,44.073,,,4,land,areas 628,Q913329
+Jilf al Kabir Plateau,plateau,73k,EG|LY,26.435,24.267,,Gilf Kebir,5,land,areas 455,Q1462530
+Dome C (Charlie),plateau,72k,AQ,123.377,-75.103,,Dome C,2,land,areas 914,Q3045552
+Qaidam Basin,basin,71k,CN,93.201,37.451,,,4,land,areas 632,Q34709
+Oates Coast,coast,69k,AQ,154.718,-69.893,,Oates Land,3,land,areas 908,Q1389591
+Parry Islands,islands,69k,CA,-111.963,76.483,,,3,land,areas 1074,
+Junggar Basin,basin,67k,CN,87.49,44.939,,,4,land,areas 631,Q1156656
+Khomas Highland,plateau,64k,NA,16.212,-22.639,,,6,land,areas 318,Q1740661
+Tihāmah,plain,64k,SA|YE,40.15,20.728,,,5,land,areas 494,
+Dome F (Fuji),plateau,61k,AQ,39.703,-77.327,,Dome F,2,land,areas 916,Q2007598
+Svalbard,islands,61k,SJ,19.83,77.724,,,3,land,areas 1064,Q25231
+Ennedi Plat.,plateau,58k,TD|SD,22.972,16.936,,Ennedi Plateau,6,land,areas 319,Q1343339
+Chapada do Araripe,plateau,57k,BR,-40.634,-7.265,,,5,land,areas 469,Q5072889
+Volga Upland,plateau,57k,RU,46.983,54.163,,,5,land,areas 464,Q1414064
+Aldan Upland,plateau,56k,RU,128.681,57.947,,Aldan Highlands,3,land,areas 729,
+Hasa Plain,plain,56k,SA|KW,49.419,26.397,,,5,land,areas 495,
+Graham Land,region,55k,AQ,-66.221,-67.961,,,3,land,areas 936,Q618370
+Mawson Coast,coast,54k,AQ,60.584,-68.284,,,3,land,areas 874,Q2607094
+Aquitaine Basin,basin,53k,FR,-0.19,44.485,,,3,land,areas 2476,Q623373
+El Gezira,region,52k,SD|SS,33.45,12.671,,Gezira,5,land,areas 511,
+Central Valley,valley,51k,US,-119.381,35.92,,,4,land,areas 645,Q27026
+Bismarck Archipelago,islands,49k,PG,149.999,-3.99,,,3,land,areas 1051,Q154628
+Huíla Plateau,plateau,49k,AO,14.416,-15.815,,,4,land,areas 619,
+Kaokoland,region,49k,NA|AO,13.026,-19.159,,,6,land,areas 321,Q1720063
+Dome A (Argus),plateau,47k,AQ,77.371,-80.37,,Dome A,2,land,areas 915,Q593197
+Wallachian Plain,plain,47k,RO,27.308,44.814,,,3,land,areas 2469,Q1854529
+Costa de los Mosquitos,coast,46k,NI|HN,-84.168,13.25,,Mosquito Coast,4,land,areas 602,
+Ganges Delta,delta,46k,BD|IN,88.971,23.203,,,4,land,areas 539,Q1163759
+Yangtze Gorges,gorge,46k,CN,110.965,30.854,,Three Gorges,4,land,areas 642,Q673287
+Great Karroo,plateau,45k,ZA,20.513,-32.767,,Great Karoo,5,land,areas 451,
+Po Valley,plain,45k,IT,11.882,45.078,,,3,land,areas 2457,Q202207
+Al Harüj al Aswad,plateau,44k,LY,17.578,27.418,,Haruj,6,land,areas 316,Q1067917
+Stavropol’ Plateau,plateau,41k,RU,43.451,45.258,,Stavropol Upland,5,land,areas 463,
+Niger Delta,delta,39k,NG,6.201,5.18,,Enugu Nigeria,3,land,areas 709,Q29412
+Yukon Flats,plain,39k,US,-143.686,66.387,,,4,land,areas 616,Q8060822
+Grand Canyon,gorge,38k,US,-112.595,36.305,,,4,land,areas 641,Q118841
+Sundarbans,wetlands,38k,BD|IN,89.11,22.56,,,5,land,areas 510,Q4526
+Valle Longitudinal,valley,38k,CL,-72.258,-37.141,,Chilean Central Valley,4,land,areas 644,Q1031793
+King Frederik VIII Land,region,37k,GL,-22.958,78.111,,King Frederick VIII Land,5,land,areas 521,Q3984554
+Severnaya Zemlya,islands,37k,RU,91.363,80.624,,,3,land,areas 1062,Q192281
+Solomon Islands,islands,37k,SB|PG,160.805,-10.26,,,3,land,areas 1047,Q148966
+New Siberian Islands,islands,36k,RU,143.075,74.623,,,3,land,areas 1070,Q201012
+Alexander Archipelago,islands,35k,US,-134.761,57.461,,,4,land,areas 1043,Q140510
+New Britain,islands,35k,PG,149.883,-5.91,,,3,land,areas 1085,Q59771
+Banaadir Coast,region,34k,SO,43.107,0.434,,Banadir,4,land,areas 636,Q806070
+Bretagne,region,34k,FR,-1.829,47.949,,Brittany,5,land,areas 514,Q12130
+Dnieper Upland,plateau,34k,UA,30.998,48.938,,,5,land,areas 465,Q906924
+Irrawaddy Delta,delta,34k,MM,95.433,16.856,,,4,land,areas 538,Q3705234
+Great Basin,basin,31k,US,-120.821,43.563,,,2,land,areas 785,Q966943
+King Frederik VI Coast,coast,30k,GL,-41.616,63.57,,King Frederick VI Coast,5,land,areas 506,Q3695354
+Walgreen Coast,coast,29k,AQ,-103.719,-75.721,,,3,land,areas 933,Q6111648
+Atherton Tableland,plateau,28k,AU,145.142,-17.42,,,5,land,areas 459,Q755509
+Azov Upland,plateau,26k,UA,36.46,47.381,,,5,land,areas 466,Q786792
+Danubian Plain,plain,26k,BG,26.752,43.691,,,3,land,areas 2470,Q1241026
+King Wilhelm Land,region,25k,GL,-22.334,75.856,,,5,land,areas 520,
+Ebro Valley,valley,24k,ES,0.051,41.577,,,5,land,areas 2472,Q337410
+Normandie,region,24k,FR,-0.543,48.886,,Normandy,5,land,areas 513,Q18677875
+Shackleton Coast,coast,24k,AQ,160.16,-82.273,,,3,land,areas 920,Q4084201
+Jabal Nafüsah,plain,22k,TN|LY,10.305,32.845,,,5,land,areas 492,
+Nile Delta,delta,22k,EG,31.174,30.866,,,4,land,areas 535,Q179528
+Guadalquivir Valley,valley,21k,ES,-6.135,37.174,,,4,land,areas 2471,Q523854
+Jos Plateau,plateau,21k,NG,8.995,9.651,,,6,land,areas 320,Q811142
+Fergana Valley,valley,19k,UZ|KG|TJ,71.932,40.719,,,2,land,areas 819,Q486324
+Fiji,islands,19k,FJ,178.336,-17.697,,,4,land,areas 1015,Q712
+Grain Coast,coast,19k,LR|SL,-9.043,5.193,,,5,land,areas 500,
+Jameson Land,region,19k,GL,-23.432,71.293,,,5,land,areas 517,Q6146133
+Lena Delta,delta,19k,RU,125.852,72.893,,,4,land,areas 536,Q2298744
+New Caledonia,islands,19k,NC,166.899,-21.617,,,5,land,areas 979,Q33788
+Tsangpo Gorge,gorge,19k,IN|CN,95.269,28.987,,Yarlung Tsangpo Grand Canyon,4,land,areas 643,Q19742
+Aleutian Islands,islands,18k,US,-165.525,54.177,,,2,land,areas 1078,Q119285
+Crown Prince Christian Land,region,18k,GL,-19.749,80.903,,,5,land,areas 522,Q11227746
+Mekong Delta,delta,18k,VN|KH,105.751,10.492,,,3,land,areas 713,Q1052867
+Wild Coast,coast,18k,ZA,29.448,-31.523,,,5,land,areas 350,
+Hawaiian Islands,islands,17k,US,-156.947,20.901,,,1,land,areas 1082,Q192626
+Is. de Panamá,isthmus,17k,PA,-78.229,8.878,,Isthmus of Panama,3,land,areas 759,Q182139
+Istmo de Tehuantepec,isthmus,16k,MX,-94.625,17.736,,Isthmus of Tehuantepec,3,land,areas 758,Q392250
+Buckland Tableland,plateau,15k,AU,147.381,-24.49,,,5,land,areas 458,Q21914849
+Dampier Land,region,15k,AU,122.84,-17.341,,Dampier Peninsula,5,land,areas 512,Q1158899
+Franz Josef Land,islands,15k,RU,59.69,80.849,,,3,land,areas 1065,Q185018
+Finnmarks-vidda,plateau,14k,NO|FI,25.064,69.076,,Finnmarksvidda,5,land,areas 468,Q940402
+Lesser Antilles,islands,14k,TT|VE|CW|LC|DM|AW|BB|MQ|GP|AG|VI,-60.622,13.106,,,3,land,areas 1073,Q93259
+Riviera,coast,14k,FR|IT,6.423,43.437,,French Riviera,5,land,areas 505,Q182822
+Bahama Islands,islands,13k,BS|TC,-77.529,24.87,,,3,land,areas 1072,Q21713615
+Little Hungarian Plain,plain,13k,HU|SK|AT,17.647,47.947,Pannonian Basin,,5,land,areas 2456,Q665570
+Vale of Kashmir,valley,13k,IN,76.966,33.155,,Kashmir Valley,5,land,areas 509,Q26787455
+Dalmatia,coast,12k,HR|BA,16.203,43.84,,,4,land,areas 603,Q528042
+Falkland Islands,islands,12k,FK,-59.575,-51.771,,,3,land,areas 1063,Q1249802
+Gold Coast,coast,12k,GH,0.733,5.946,,,5,land,areas 503,Q24696629
+Kra Isthmus,isthmus,12k,TH|MM,98.854,9.573,,,3,land,areas 763,Q322356
+Vanuatu,islands,12k,VU,167.301,-14.826,,,5,land,areas 978,Q686
+Coromandel Coast,coast,11k,IN,80.229,13.333,,,4,land,areas 541,Q182561
+Gould Coast,coast,11k,AQ,-158.463,-84.12,,,3,land,areas 934,Q5255259
+Ivory Coast,coast,11k,CI|GH,-3.416,5.282,,,5,land,areas 502,Q6099648
+Levant Coast,coast,11k,LB|SY|IL|TR,35.977,35.623,,Levant,5,land,areas 499,
+Viti Levu,islands,11k,FJ,177.987,-17.826,,,3,land,areas 1057,Q208198
+Haida Gwaii,islands,10k,CA,-132.35,53.627,,,4,land,areas 1042,Q210907
+Hawai‘i,islands,10k,US,-155.513,19.653,,Hawaii,1,land,areas 1086,Q68740
+Kuril Islands,islands,10k,RU|XI|XU|XO,151.105,46.709,,,4,land,areas 1014,Q80389
+Slave Coast,coast,10k,NG|BJ|TG|GH,4.641,6.392,,,5,land,areas 501,Q1360692
+Upper Rhine Plain,plain,10k,DE|FR,8.366,49.76,,,4,land,areas 2468,Q22964
+Skeleton Coast,coast,9.5k,NA,14.066,-21.73,,,5,land,areas 351,Q1135237
+Nyeboe Land,region,8.8k,GL,-54.67,81.733,,,5,land,areas 523,Q65040302
+Bougainville,islands,8.7k,PG,155.52,-6.496,,Bougainville Island,3,land,areas 1052,Q201766
+Aru Islands,islands,8k,ID,134.474,-6.201,,Aru Islands Regency,5,land,areas 991,
+Galapagos Islands,islands,8k,EC,-90.763,-0.373,,,5,land,areas 985,Q38095
+Indus Delta,delta,7.7k,PK,67.781,24.412,,Indus River Delta,4,land,areas 537,Q1277365
+Canary Islands,islands,7.5k,ES,-15.762,28.508,,,4,land,areas 1041,Q5813
+Horn Plat.,plateau,7.3k,CA,-119.624,62.261,,Horn Plateau,6,land,areas 317,
+Champagne crayeuse,plain,7.2k,FR,4.17,48.854,Paris Basin,,5,land,areas 2474,Q2400384
+Îles Kerguelen,islands,7.2k,TF,69.099,-49.226,,Kerguelen Islands,5,land,areas 1096,Q46772
+Volga Delta,delta,7.1k,RU,48.14,46.164,,,3,land,areas 710,Q1431507
+New Ireland,islands,7k,PG,152.903,-4.31,,,4,land,areas 1022,Q215089
+Malabar Coast,coast,6.2k,IN,75.012,12.59,,,4,land,areas 540,Q473181
+Zambezi Delta,delta,6.2k,MZ,36.078,-18.455,,,4,land,areas 534,
+Lyakhov Islands,islands,6.1k,RU,142.012,73.606,,Bolshoy Lyakhovsky Island,5,land,areas 1003|areas 1004,
+Fiordland,coast,6k,NZ,167.405,-45.098,,,5,land,areas 944,Q2266713
+Andaman Islands,islands,5.8k,IN,92.513,11.406,,,2,land,areas 1075,Q186233
+Vanua Levu,islands,5.7k,FJ,179.37,-16.565,,,4,land,areas 1034,Q327733
+Guadalcanal,islands,5.4k,SB,160.291,-9.615,,,3,land,areas 1053,Q192767
+Beauce,plain,5.2k,FR,1.735,48.27,Paris Basin,,6,land,areas 2480,Q114731
+Balearic Islands,islands,5k,ES,2.96,39.591,,,3,land,areas 1067,Q5765
+New Georgia Is.,islands,5k,SB,157.179,-8.206,,New Georgia,6,land,areas 965,Q1044754
+Rhône Valley,valley,4.8k,FR,4.792,43.938,,,4,land,areas 2477,Q2747791
+Isabela,islands,4.7k,EC,-91.222,-0.849,,Isabela Island,3,land,areas 1054,Q83639
+Loire Valley,valley,4.7k,FR,-1.058,47.304,,,5,land,areas 2475,Q1050483
+Artois,region,4.6k,FR,2.263,50.47,,,6,land,areas 2483,Q159987
+Ryukyu Islands,islands,4.6k,JP,129.367,26.095,,,3,land,areas 1049,Q10905515
+Mascarene Islands,islands,4.5k,RE|MU,60.254,-20.309,,,3,land,areas 1058,Q205695
+Tanimbar Islands,islands,4.4k,ID,131.514,-7.413,,,5,land,areas 992,Q913624
+Danube Delta,delta,4.3k,RO|UA,29.358,45.127,,,3,land,areas 711,Q184429
+Cape Verde,islands,4.1k,CV,-23.595,15.794,,,4,land,areas 1040,Q1011
+Sea Islands,coast,4.1k,US,-80.564,32.398,,,6,land,areas 300,Q1535683
+Sologne,region,4k,FR,2.109,47.489,Paris Basin,,6,land,areas 2476,Q1784690
+Espiritu Santo,islands,3.9k,VU,166.881,-15.371,,,3,land,areas 1046,Q337524
+Santa Isabel,islands,3.7k,SB,159.417,-8.154,,Santa Isabel Island,4,land,areas 1024,Q713182
+Eighty Mile Beach,coast,3.5k,AU,120.789,-19.808,,,5,land,areas 504,Q4167946
+Sulu Archipelago,islands,3.5k,PH,120.79,5.834,,,4,land,areas 1039,Q1061195
+Brie,plateau,3.4k,FR,3.064,48.684,Paris Basin,,6,land,areas 2475,Q914050
+South Shetland Islands,islands,3.4k,AQ,-60.604,-62.655,,,4,land,areas 1095,Q140948
+Pays de Caux,plateau,3.3k,FR,0.743,49.652,Paris Basin,,6,land,areas 2481,Q1640051
+Iturup,islands,3.2k,XI,147.826,45.088,,Iturup Island,5,land,areas 987,Q215727
+Riau Arch.,islands,3.2k,ID,104.241,0.904,,Riau Islands,5,land,areas 994,
+Myeik Arch.,islands,3.1k,MM|TH,98.151,11.913,,Mergui Archipelago,3,land,areas 1061,
+San Cristobal,islands,3.1k,SB,161.949,-10.617,,Makira,4,land,areas 1023,Q714573
+D’Entrecasteaux Islands,islands,3k,PG,150.506,-9.431,,D'Entrecasteaux Islands,6,land,areas 967,Q855297
+Outer Hebrides,islands,3k,GB,-7.366,57.275,,,5,land,areas 1007,Q80967
+Samoan Islands,islands,3k,WS|AS,-172.26,-13.643,,,5,land,areas 988,Q162126
+Araku Valley,valley,2.9k,IN,82.847,18.333,Eastern Ghats,,7,land,areas 2812,Q3536505
+Belcher Islands,islands,2.8k,CA,-79.605,56.284,,,5,land,areas 1013,Q545780
+Perche,region,2.7k,FR,0.823,48.368,,,6,land,areas 2485,Q21007830
+Valley of Mexico,valley,2.7k,MX,-98.972,19.641,Sierra Madre del Sur,,6,land,areas 2761,Q50647
+Cyclades,islands,2.6k,GR,24.941,37.161,,,5,land,areas 1011,Q171132
+Micronesia,islands,2.6k,GU,161.337,10.572,,,0,land,areas 1092,Q3359409
+Gâtinais,region,2.4k,FR,2.691,48.175,Paris Basin,,6,land,areas 2484,Q1303414
+Shantar Islands,islands,2.4k,RU,137.682,54.819,,,5,land,areas 1000,Q338279
+Valle de Alcudia,valley,2.4k,ES,-4.38,38.78,,,8,land,areas 2780,Q2449812
+Azores,islands,2.3k,PT,-28.741,39.001,,,3,land,areas 1111,Q25263
+N.I. Volcanic Plateau,plateau,2.3k,NZ,175.788,-39.011,,North Island Volcanic Plateau,5,land,areas 948,Q190309
+Shenandoah Valley,valley,2.3k,US,-78.808,38.532,Appalachian Mountains,,6,land,areas 2764,Q142668
+Bighorn Basin,valley,2.2k,US,-108.176,44.382,Middle Rocky Mountains,,8,land,areas 2747,Q4906955
+Ionian Is.,islands,2.2k,GR,20.573,38.193,,Ionian Islands,5,land,areas 1006,Q170295
+Rocky Mountain Trench,valley,2.1k,CA,-122.53,54.545,North American Cordillera,,8,land,areas 2742,Q1481093
+Comoros,islands,2k,KM|YT,44.126,-12.359,,,3,land,areas 1059,Q244978
+Malakula,islands,2k,VU,167.545,-16.367,,,4,land,areas 1025,Q618594
+Paramushir,islands,2k,RU,155.996,50.606,,,4,land,areas 1036,Q818749
+Yosemite Valley,valley,2k,US,-119.747,37.612,Sierra Nevada,,6,land,areas 2736,Q1996389
+Țara Bârsei,valley,2k,RO,25.532,45.783,Eastern Carpathians,,6,land,areas 2697,Q592762
+Maui,islands,1.9k,US,-156.302,20.778,,,3,land,areas 1056,Q188705
+San Luis Valley,valley,1.9k,US,-105.532,37.184,Sangre de Cristo Mountains,,7,land,areas 2741,Q649768
+Toluca Valley,valley,1.9k,MX,-99.636,19.358,Sierra Madre del Sur,,8,land,areas 2763,Q3099108
+Îles Loyauté,islands,1.9k,NC,166.903,-20.695,,Loyalty Islands,6,land,areas 968,Q913470
+Catalan Central Depression,valley,1.8k,ES,1.236,41.792,Catalan Mediterranean System,,8,land,areas 2786,Q1921929
+Ovče Pole,valley,1.8k,MK,21.954,41.769,Dinaric Alps,,8,land,areas 2705,Q2740712
+Tennessee Valley,valley,1.8k,US,-83.701,35.977,Appalachian Mountains,,8,land,areas 2765,Q3554094
+Val d'Orcia,valley,1.8k,IT,11.458,43.123,Italian Peninsula,,5,land,areas 2592,Q217449
+Val di Chiana,valley,1.8k,IT,11.808,43.312,Italian Peninsula,,7,land,areas 2624,Q1071597
+Kabaw Valley,valley,1.7k,MM|IN,94.446,24.371,Arakan Yoma,,8,land,areas 2818,Q9092421
+Marlborough Sounds,coast,1.7k,NZ,173.705,-41.176,,,5,land,areas 949,Q25455
+Savai‘i,islands,1.7k,WS,-172.437,-13.638,,Savai'i,4,land,areas 1027,Q337519
+Valle de la Luna,valley,1.7k,CL,-68.311,-23.033,Central Andes,,7,land,areas 2689,Q119498
+Arquipélago dos Bijagós,islands,1.6k,GW,-15.921,11.389,,Bijagós Islands,6,land,areas 954,Q664687
+Emmental,valley,1.6k,CH,7.631,46.976,Central European Highlands,,6,land,areas 2602,Q684648
+Ljubljana Basin,valley,1.6k,SI,14.57,46.082,,,8,land,areas 2664,Q1800666
+Mach Loop,valley,1.6k,GB,-3.838,52.679,Cambrian Mts.,,8,land,areas 2815,Q6723317
+Nicobar Islands,islands,1.6k,IN,93.305,7.834,,,2,land,areas 1076,Q157286
+Society Islands,islands,1.6k,PF,-153.548,-16.32,,,5,land,areas 983,Q118920
+Calamian Group,islands,1.5k,PH,120.087,12.013,,Calamian Islands,5,land,areas 997,Q1026221
+Cocora Valley,valley,1.5k,CO,-75.726,4.606,Cordillera Central,,7,land,areas 2809,Q965776
+Louisiade Archipelago,islands,1.5k,PG,153.476,-11.486,,,6,land,areas 966,Q1127200
+O‘ahu,islands,1.5k,US,-158.011,21.526,,Oahu,4,land,areas 1032,Q131347
+Vexin,plateau,1.5k,FR,1.644,49.179,Paris Basin,,6,land,areas 2482,Q1476089
+Aezkoa,valley,1.4k,ES|FR,-1.365,42.874,Pyrenees,,8,land,areas 2788,Q3054022
+Andagua volcanic field,valley,1.4k,PE,-72.382,-15.281,Central Andes,,7,land,areas 2813,Q489647
+Camargue,delta,1.4k,FR,4.621,43.54,,,5,land,areas 2478,Q218151
+Capcir,valley,1.4k,FR,2.093,42.8,Pyrenees,,6,land,areas 2774,Q15478
+Chuya Steppe,valley,1.4k,RU,88.628,49.919,Altai Mountains,,6,land,areas 2682,Q1827481
+Commander Islands,islands,1.4k,RU,166.755,54.903,,,5,land,areas 1001,Q208268
+Føroyar,islands,1.4k,FO,-6.84,62.02,,Faroe Islands,5,land,areas 1009,Q4628
+Kaua‘i,islands,1.4k,US,-159.532,22.061,,Kauai,4,land,areas 1033,Q201026
+Limagne,plain,1.4k,FR,3.275,45.888,,,5,land,areas 2479,Q1357166
+Shetland Is.,islands,1.4k,GB,-1.262,60.331,,Shetland Islands,5,land,areas 1010,Q47134
+Urup,islands,1.4k,RU,150.073,45.972,,,5,land,areas 986,Q847281
+Verkhne-Angarskaya Kotlovina,valley,1.4k,RU,111.665,56.079,South Siberian Mountains,,8,land,areas 2686,Q747977
+Valley of Oaxaca,valley,1.3k,MX,-96.713,16.881,North American Cordillera,,7,land,areas 2762,Q2528964
+"Valley of the Apurimac, Ene and Mantaro Rivers",valley,1.3k,PE,-73.99,-11.837,Central Andes,,8,land,areas 2691,Q16965991
+Ateni Valley,valley,1.2k,GE,44.158,42.039,Greater Caucasus,,8,land,areas 2768,Q24689938
+Barguzin valley,valley,1.2k,RU,110.01,53.775,South Siberian Mountains,,8,land,areas 2684,Q1114262
+Calchaquí Valleys,valley,1.2k,AR,-65.904,-26.319,,,7,land,areas 2690,Q525820
+Conejo Valley,valley,1.2k,US,-118.995,34.318,Pacific Coast Ranges,,8,land,areas 2745,Q2555617
+Hornočarská kotlina,valley,1.2k,RU,118.209,56.857,Stanovoy Highlands,,8,land,areas 2687,Q4507470
+Okinawa,islands,1.2k,JP,128.218,26.706,,Okinawa Island,4,land,areas 1037,Q600614
+Preševo Valley,valley,1.2k,MK|RS|XK,21.789,42.24,Rilo–Rhodope massif,,7,land,areas 2700,Q2855202
+Sofia Valley,valley,1.2k,BG,23.347,42.751,Balkan Mts.,,7,land,areas 2703,Q2094387
+Caroline Islands,islands,1.1k,FM,156.46,5.038,,,1,land,areas 1084,Q118350
+Caşin Depression,valley,1.1k,RO,26.099,46.06,Outer Eastern Carpathians,,8,land,areas 2731,Q1123703
+Flandre maritime,plain,1.1k,FR,2.299,50.9,,,6,land,areas 2486,Q3073346
+Hornonitrianská kotlina,valley,1.1k,SK,18.396,48.597,Inner Western Carpathians,,8,land,areas 2730,Q12020135
+Kashmir Valley,valley,1.1k,IN,74.885,34.013,Himalayas,,5,land,areas 2564,Q2361576
+Kathmandu Valley,valley,1.1k,NP,85.331,27.695,Himalayas,,5,land,areas 2563,Q970717
+Kiribati,islands,1.1k,KI,-161.423,0.292,,,1,land,areas 1081,Q710
+Marquesas Islands,islands,1.1k,PF,-139.791,-9.21,,,5,land,areas 984,Q172697
+Ordesa Valley,valley,1.1k,ES,0.0,42.502,Pyrenees,,7,land,areas 2775,Q2746878
+Kaldidalur,valley,1k,IS,-20.743,64.508,Vatnajökull,,8,land,areas 2772,Q1447479
+Lidder Valley,valley,1k,IN,75.137,33.766,Himalayas,,7,land,areas 2573,Q6543610
+Mariana Islands,islands,1k,GU|MP,145.739,15.38,,,5,land,areas 981,Q153732
+Orkney Is.,islands,1k,GB,-2.943,59.069,,Orkney Islands,5,land,areas 1008,Q100166
+Podhale,valley,1k,PL|SK,19.828,49.54,Western Carpathians,,6,land,areas 2694,Q115155
+Santa Clarita Valley,valley,1k,US,-118.603,34.452,Pacific Coast Ranges,,8,land,areas 2743,Q1514522
+Tahiti,islands,1k,PF,-149.465,-17.626,,,3,land,areas 1055,Q42000
+Ösumi Is.,islands,1k,JP,130.668,30.401,,Ōsumi Islands,6,land,areas 1109,Q386104
+Dahlak Arch.,islands,990,ER,40.242,15.861,,Dahlak Archipelago,7,land,areas 953,Q639648
+Santa Clara Valley,valley,990,US,-121.933,37.338,North American Cordillera,,7,land,areas 2739,Q1739060
+Skopje Basin,valley,990,MK,21.636,41.932,Dinaric Alps,,8,land,areas 2711,Q15135715
+Lower Geyser Basin,valley,980,US,-110.82,44.569,Northern Rocky Mountains,,8,land,areas 2748,Q3282629
+Podtatranská kotlina,valley,980,SK|PL,20.308,49.065,Inner Western Carpathians,,8,land,areas 2713,Q1478827
+Santa Cruz,islands,980,EC,-90.369,-0.632,,Santa Cruz Island,4,land,areas 1026,Q713127
+Valdarno,valley,970,IT,11.537,43.533,Italian Peninsula,,8,land,areas 2647,Q538820
+Mississippi Delta,delta,960,US,-89.292,29.208,,Mississippi River Delta,3,land,areas 708,Q1528035
+Доспатска котловина,valley,960,BG|GR,24.094,41.612,Rhodope Mountains,,8,land,areas 2728,Q12279054
+Strathmore,valley,950,GB,-3.621,56.65,Grampian Mts.,,8,land,areas 2757,Q7622129
+Fraser Valley,valley,940,CA|US,-122.145,49.078,Pacific Coast Ranges,,8,land,areas 2746,Q3554074
+Channel Islands,islands,900,US,-119.33,33.523,,Channel Islands of California,4,land,areas 1044,Q306147
+Tarfala Valley,valley,890,SE,18.734,67.913,Kjølen,,7,land,areas 2802,Q1935344
+Berdun Canal,valley,870,ES,-1.078,42.578,Pre-Pyrenees,,8,land,areas 2790,Q2935979
+Comino Valley,valley,870,IT,13.826,41.508,Central Apennines,,8,land,areas 2658,Q4008183
+Tuva Depression,valley,870,RU,93.11,51.524,South Siberian Mountains,,6,land,areas 2681,Q2369594
+Visok,valley,870,RS,22.608,43.184,Balkan Mts.,,8,land,areas 2723,Q3032249
+Biscoe Islands,islands,860,AQ,-66.192,-65.85,,,5,land,areas 1103,Q866276
+Great Lakes Depression,valley,860,MN,92.417,49.344,South Siberian Mountains,,6,land,areas 2680,Q921453
+Hessdalen,valley,860,NO,11.294,62.891,Kjølen,,7,land,areas 2796,Q1615699
+Mugello,valley,860,IT,11.306,43.914,Northern Apennines,,6,land,areas 2604,Q283034
+Paraíba Valley,valley,840,BR,-44.917,-22.668,Serra do Mar,,8,land,areas 2817,Q1894079
+Roncal-Erronkari Valley,valley,840,ES|FR,-1.107,42.782,Pyrenees,,8,land,areas 2784,Q2165565
+Santa Cruz Islands,islands,840,SB,166.496,-10.827,,,5,land,areas 974,Q148839
+Yarlung Valley,valley,840,CN,91.537,29.29,Transhimalaya,,8,land,areas 2583,Q2296063
+San Fernando Valley,valley,830,US,-118.65,34.256,Pacific Coast Ranges,,5,land,areas 2735,Q816843
+Tena Valley,valley,830,ES,-0.389,42.493,Pyrenees,,8,land,areas 2781,Q3054031
+Chatham Islands,islands,820,NZ,-176.473,-43.953,,,6,land,areas 958,Q115459
+Košická kotlina,valley,820,SK|HU,21.331,48.699,Inner Western Carpathians,,8,land,areas 2712,Q957992
+Cheile Turzii,valley,810,RO,23.753,46.366,Carpathian Mountains,,7,land,areas 2702,Q929095
+Pivka Basin,valley,810,SI|HR,14.087,45.621,Dinaric Alps,,8,land,areas 2677,Q20521066
+Babuyan Is.,islands,800,PH,121.681,19.262,,Babuyan Island,5,land,areas 998,Q1980628
+Sakishima Is.,islands,800,JP,123.779,24.371,,Sakishima Islands,6,land,areas 969,
+Talaud Is.,islands,800,ID,126.792,4.366,,Talaud Islands,5,land,areas 1110,Q15844
+Vall de Núria,valley,800,ES,2.155,42.196,Pre-Pyrenees,,8,land,areas 2779,Q2166915
+Chebská pánev,valley,790,CZ|DE,12.432,50.079,Bohemian Massif,,8,land,areas 2679,Q1297226
+Kočani Valley,valley,790,MK,22.249,41.85,Rilo–Rhodope massif,,7,land,areas 2704,Q3394224
+Valle Latina,valley,790,IT,13.371,41.61,Italian Peninsula,,6,land,areas 2598,Q41700210
+Great Pamir,valley,780,AF|TJ,73.337,37.428,Pamir mountains,,8,land,areas 2579,Q3113692
+Sind Valley,valley,780,IN,74.607,34.264,Himalayas,,8,land,areas 2589,Q7522097
+Trossachs,valley,780,GB,-4.512,56.226,Grampian Mts.,,7,land,areas 2753,Q4117
+Alay Valley,valley,770,KG,72.819,39.592,,,6,land,areas 2568,Q2282164
+Batu Is.,islands,770,ID,98.431,-0.451,,Batu Islands,5,land,areas 995|areas 996,
+Rugova Canyon,valley,770,XK,20.396,42.65,Dinaric Alps,,6,land,areas 2696,Q1166159
+Sangihe Islands,islands,770,ID,125.374,2.524,,,5,land,areas 993,Q14630786
+Lavanttal,valley,760,AT|SI,14.828,46.652,Eastern Alps,,8,land,areas 2641,Q1808830
+Moravian Gate,valley,760,CZ,17.934,49.568,,,6,land,areas 2698,Q765881
+Jackson Hole,valley,750,US,-110.716,43.583,Middle Rocky Mountains,,6,land,areas 2737,Q1677361
+Šalek Valley,valley,750,SI,15.076,46.339,Southern Limestone Alps,,8,land,areas 2675,Q6593228
+Sautso,valley,740,NO,23.772,69.847,Kjølen,,8,land,areas 2806,Q3137553
+Zvolenská kotlina,valley,740,SK,19.2,48.643,Inner Western Carpathians,,8,land,areas 2715,Q231432
+Vallo di Diano,valley,730,IT,15.463,40.595,Appennino Lucano,,7,land,areas 2617,Q2637309
+Amami,islands,720,JP,129.348,28.239,,Amami Ōshima,4,land,areas 1038,Q697278
+Entlebuch Biosphere,valley,720,CH,7.65,46.688,Western Alps,,8,land,areas 2648,Q666370
+Valley of Ten Thousand Smokes,valley,720,US,-155.289,58.549,Aleutian Range,,7,land,areas 2740,Q259233
+Balleny Islands,islands,710,AQ,164.73,-67.468,,,5,land,areas 1094,Q805218
+Valle Seriana,valley,680,IT,10.072,45.793,Southern Limestone Alps,,8,land,areas 2669,Q1920141
+Liptovská kotlina,valley,670,SK,19.559,49.097,Inner Western Carpathians,,8,land,areas 2734,Q3509429
+Line Islands,islands,660,KI,-157.596,0.233,,,1,land,areas 1083,Q234796
+Podrinje,valley,650,BA|RS,19.306,44.21,Dinaric Alps,,6,land,areas 2699,Q2744391
+Tonga,islands,650,TO,-174.647,-17.591,,,4,land,areas 1016,
+Sessera Valley,valley,640,IT,8.346,45.804,Western Alps,,8,land,areas 2671,Q392980
+Val Gardena,valley,640,IT,11.587,46.58,Dolomites,,6,land,areas 2597,Q384885
+Alazani valley,valley,630,GE,45.744,41.899,East Caucasus,,7,land,areas 2767,Q1971152
+Catalan Pre-Coastal Depression,valley,610,ES,2.152,41.549,Catalan Mediterranean System,,8,land,areas 2791,Q2348638
+Popovo field,valley,610,BA|HR,18.211,42.707,Dinaric Alps,,7,land,areas 2701,Q3443263
+Sokolov Basin,valley,590,CZ,12.861,50.146,Bohemian Massif,,8,land,areas 2676,Q846489
+Strathspey,valley,590,GB,-3.354,57.488,Grampian Mts.,,7,land,areas 2752,Q92615
+Tuamotus,islands,590,PF,-142.241,-16.63,,,3,land,areas 1050,Q183963
+Turiec Basin,valley,590,SK,18.789,48.892,Fatra-Tatra Area,,8,land,areas 2707,Q3503995
+Valle Gesso,valley,590,IT,7.441,44.387,Western Alps,,8,land,areas 2640,Q1634984
+Illinois Basin,valley,580,US,-121.653,47.767,Cascade Range,,8,land,areas 2749,Q4199344
+Kościeliska Valley,valley,580,SK|PL,19.679,49.365,Fatra-Tatra Area,,8,land,areas 2706,Q11694533
+Žilinská kotlina,valley,570,SK,18.785,49.241,Western Carpathians,,8,land,areas 2721,Q394051
+Little Pamir,valley,560,AF|TJ,74.381,37.312,Pamir mountains,,8,land,areas 2581,Q3377192
+Auckland Islands,islands,550,NZ,166.14,-50.632,,,5,land,areas 1005,Q326951
+Bonaparte,islands,550,AU,124.757,-14.764,,Bonaparte Archipelago,5,land,areas 989,Q2860198
+Kotlina Ciuc,valley,550,RO,25.782,46.489,Eastern Carpathians,,8,land,areas 2722,Q432285
+Østerdalen,valley,550,NO,11.038,61.587,Scandinavian Mountains,,7,land,areas 2800,Q308349
+Guam,islands,540,GU,144.704,13.352,,,4,land,areas 1035,Q16635
+Kiritimati,islands,540,KI,-157.372,1.816,,,4,land,areas 1031,Q193331
+South Orkney Islands,islands,540,AQ,-45.467,-60.592,,,5,land,areas 1101,Q207383
+Lapporten,valley,530,SE,19.137,68.291,Kjølen,,7,land,areas 2798,Q734943
+Frisian Is.,islands,520,NL|DE,4.825,53.131,,Frisian Islands,5,land,areas 1012,
+Annandale,valley,510,GB,-3.497,55.263,Southern Uplands,,7,land,areas 2810,Q45846
+Ansó valley,valley,490,ES,-0.752,42.686,Pyrenees,,8,land,areas 2789,Q6159057
+Lawena,valley,490,CH|LI|AT,9.521,47.197,Alps,,8,land,areas 2657,Q27439071
+Quebrada de Humahuaca,valley,490,AR,-65.345,-23.193,Central Andes,,5,land,areas 2688,Q28061
+Val d'Anniviers,valley,490,CH,7.547,46.282,Western Alps,,7,land,areas 2613,Q672472
+Valdres,valley,490,NO,9.08,61.059,Scandinavian Mountains,,7,land,areas 2795,Q1354236
+Comarca de Arenas de San Pedro,valley,480,ES,-4.704,40.242,Sierra de Gredos,,8,land,areas 2778,Q1074460
+Gorges de Galamus,valley,480,FR,2.51,42.686,Pyrenees,,8,land,areas 2783,Q1538222
+Nagar Valley,valley,480,PK,73.845,35.471,Himalayas,,7,land,areas 2576,Q3305565
+Pliešovská kotlina,valley,480,SK,19.343,48.385,Inner Western Carpathians,,8,land,areas 2724,Q3894494
+Valle Germanasca,valley,470,IT,7.222,44.919,Cottian Alps,,8,land,areas 2660,Q63793
+Gotse Delchev valley,valley,450,BG,23.852,41.564,Rhodope Mountains,,8,land,areas 2727,Q12277265
+Höhlenstein Valley,valley,450,IT,12.244,46.749,Eastern Alps,,8,land,areas 2646,Q472776
+Seychelles,islands,450,SC,54.294,-7.562,,,3,land,areas 1060,Q1042
+Haslital,valley,440,CH,8.157,46.827,Western Alps,,8,land,areas 2672,Q689705
+Kazanlak Valley,valley,440,BG,25.609,42.609,Balkan Mts.,,8,land,areas 2710,Q4207669
+Massif Central,plateau,440,FR,3.137,44.826,,,5,land,areas 467,Q190695
+Palau,islands,440,PW,133.776,6.564,,,5,land,areas 973,
+Pokhara Valley,valley,440,NP,84.156,28.169,,,7,land,areas 2578,Q7208644
+Valchiavenna,valley,430,IT,9.426,46.192,Alps,,8,land,areas 2654,Q2478068
+Khumbu,valley,420,NP,86.711,27.54,Himalayas,,6,land,areas 2567,Q1428329
+Grésivaudan,valley,410,FR,6.02,45.464,Western Alps,,8,land,areas 2656,Q263689
+Val d'Illiez,valley,410,CH|FR,6.883,46.424,Western Alps,,8,land,areas 2670,Q2507852
+Val di Zoldo,valley,410,IT,12.289,46.112,Venetian Prealps,,8,land,areas 2639,Q1057390
+Nanpō Islands,islands,400,,140.944,28.662,,,4,land,areas 1019,Q1964385
+Jezreel Valley,valley,390,IL|XW,35.255,32.574,Judaean Mountains,,5,land,areas 2758,Q763829
+Karlovo Valley,valley,390,BG,24.851,42.579,Balkan Mts.,,8,land,areas 2729,Q12282665
+Kochkor Valley,valley,390,KG,75.643,42.157,Tian Shan,,8,land,areas 2819,Q4236839
+Glen Coe,valley,380,GB,-5.118,56.683,Grampian Mts.,,6,land,areas 2751,Q92671
+Numedal,valley,380,NO,9.348,59.915,Scandinavian Mountains,,7,land,areas 2797,Q542051
+Valle Po,valley,380,IT,7.244,44.759,Western Alps,,8,land,areas 2650,Q1117509
+Vrátna dolina,valley,380,SK|PL,18.948,49.315,Western Beskids,,8,land,areas 2708,Q2006608
+Gjáin,valley,370,IS,-19.695,64.117,Vatnajökull,,7,land,areas 2771,Q1528959
+Lau Group,islands,370,FJ,-178.841,-18.482,,,5,land,areas 972,
+Casentino,valley,360,IT,11.997,43.532,Northern Apennines,,7,land,areas 2611,Q1047110
+Haukadalur,valley,360,IS,-20.456,64.429,Vatnajökull,,6,land,areas 2770,Q1034430
+Ossola,valley,360,IT,8.244,46.065,Western Alps,,7,land,areas 2615,Q690168
+Wachau,valley,360,AT,15.362,48.219,Central European Highlands,,5,land,areas 2590,Q192201
+Barétous Valley,valley,350,FR,-0.905,43.048,Pyrenees,,8,land,areas 2785,Q2707979
+Turnianska kotlina,valley,350,HU|SK,20.605,48.487,Inner Western Carpathians,,8,land,areas 2732,Q3493647
+Benasque Valley,valley,340,ES,0.413,42.412,Pyrenees,,8,land,areas 2782,Q3180890
+Hornádska kotlina,valley,340,SK,20.747,48.981,Western Carpathians,,8,land,areas 2714,Q1967773
+Kuray Steppe,valley,340,RU,87.922,50.198,Altai Mountains,,8,land,areas 2685,Q4247726
+Nuku Hiva,islands,340,PF,-140.176,-8.858,,,4,land,areas 1030,Q21064
+Oki Is.,islands,340,JP,133.256,36.237,,Oki Islands,5,land,areas 999,Q483146
+Prince Edward Islands,islands,340,ZA,37.795,-46.806,,,6,land,areas 1100,Q46623
+Stjørdalen,valley,340,NO,11.378,63.499,Kjølen,,8,land,areas 2805,Q3056703
+Stubaital,valley,340,AT,11.384,47.226,Eastern Alps,,7,land,areas 2614,Q689532
+Batu Is.,islands,330,ID,98.421,-0.105,,Batu Islands,5,land,areas 989,
+Rožňavská kotlina,valley,330,SK,20.333,48.691,Slovak Ore Mountains,,8,land,areas 2733,Q3508624
+Turan Depression,plain,330,UZ|KZ,58.144,43.446,,,2,land,areas 805,Q575516
+Valley of the Ten Peaks,valley,330,CA,-116.211,51.471,Canadian Rockies,,7,land,areas 2738,Q3041080
+Vipava Valley,valley,330,SI|IT,13.883,45.848,Dinaric Alps,,7,land,areas 2620,Q2625492
+Wadi al-Nasara,valley,330,SY|LB,36.322,34.676,,,7,land,areas 2814,Q4119072
+Solang Valley,valley,320,IN,77.163,32.163,Himalayas,,8,land,areas 2586,Q12069422
+Hiva Oa,islands,310,PF,-139.016,-9.751,,Hiva-Oa,4,land,areas 1029,Q937908
+Razlog Valley,valley,310,BG,23.676,41.86,Rhodope Mountains,,8,land,areas 2717,Q4388618
+Great Glen,valley,300,GB,-4.345,57.336,Grampian Mts.,,5,land,areas 2750,Q403657
+Rasht Valley,valley,300,TJ,70.588,39.082,,,7,land,areas 2572,Q3744761
+South Sandwich Islands,islands,300,GS,-26.331,-58.33,,,6,land,areas 1102,Q118223
+The Valley of the Thracian Rulers,valley,300,BG,25.402,42.632,Balkan Mts.,,8,land,areas 2709,Q7779325
+Valtournenche,valley,300,IT,7.718,45.701,Pennine Alps,,7,land,areas 2627,Q617873
+Arve Valley,valley,290,FR|CH,6.269,46.16,Central European Highlands,,8,land,areas 2644,Q3554016
+Celje Basin,valley,290,SI,15.157,46.225,Southern Limestone Alps,,8,land,areas 2678,Q813673
+Wittlich Depression,valley,290,DE,6.985,49.949,Rhenish Massif,,8,land,areas 2808,Q2586863
+Virgin Is.,islands,280,VI|VG,-64.793,18.352,,Virgin Islands,4,land,areas 1045,
+Żywiec Basin,valley,280,PL,19.342,49.636,Western Beskids,,8,land,areas 2720,Q11744388
+Glen Nevis,valley,270,GB,-4.964,56.868,Grampian Mts.,,7,land,areas 2754,Q3108687
+Izu Islands,islands,270,JP,139.732,33.396,,,5,land,areas 975,
+Jablunkovská brázda,valley,270,CZ|SK|PL,18.834,49.503,Western Beskids,,8,land,areas 2726,Q12022202
+Kłodzko Valley,valley,270,PL,16.62,50.423,Sudetes Mts.,,7,land,areas 2811,Q1529959
+Passeier Valley,valley,270,IT,11.146,46.644,Eastern Alps,,7,land,areas 2622,Q525626
+Valpelline,valley,270,IT,7.464,45.76,Western Alps,,8,land,areas 2651,Q2126879
+Wadi al-Taym,valley,270,LB|XH,35.592,33.353,,,8,land,areas 2760,Q3565010
+Lower Inn Valley,valley,260,AT|DE,12.132,47.514,Eastern Alps,,7,land,areas 2633,Q668609
+Brandnertal,valley,250,AT|CH,9.646,47.217,Eastern Alps,,7,land,areas 2634,Q898092
+Non Valley,valley,250,IT,11.067,46.318,Southern Limestone Alps,,7,land,areas 2608,Q261523
+Rose Valley,valley,250,BG,25.185,42.662,Balkan Mts.,,6,land,areas 2693,Q768480
+Vispertal,valley,250,CH,7.659,46.31,Western Alps,,8,land,areas 2662,Q663657
+Iron Gate,valley,240,RO|RS,22.414,44.73,Carpathian Mountains,,5,land,areas 2692,Q207376
+"Kakrak Valley, Bamyan Province",valley,240,AF,67.861,34.781,Hindu Kush,,8,land,areas 2582,Q21755250
+Lys Valley,valley,240,IT,7.846,45.677,Pennine Alps,,7,land,areas 2629,Q1400491
+Moselle Valley,valley,240,DE,7.127,50.059,Rhenish Massif,,7,land,areas 2771,Q897106
+Depressió Litoral,valley,230,ES,2.296,41.628,Catalan Mediterranean System,,8,land,areas 2792,Q2755817
+Mocheni Valley,valley,230,IT,11.131,46.132,Southern Limestone Alps,,8,land,areas 2643,Q31229
+Val Brembana,valley,230,IT,9.684,45.813,Southern Limestone Alps,,8,land,areas 2653,Q2249002
+Val Ferret,valley,230,CH,7.128,46.121,Western Alps,,7,land,areas 2632,Q650607
+Yumthang Valley,valley,230,IN,88.686,27.618,Assam Himalaya,,8,land,areas 2585,Q8061162
+Baliem Valley,valley,220,ID,138.844,-4.04,Maoke Mts.,,6,land,areas 2793,Q804967
+Gauldal,valley,220,NO,10.892,62.984,Scandinavian Mountains,,7,land,areas 2803,Q2746885
+Raurisertal,valley,220,AT,12.798,47.292,Eastern Alps,,8,land,areas 2665,Q1167975
+Glen Etive,valley,210,GB,-5.157,56.519,Grampian Mts.,,7,land,areas 2755,Q528595
+Whitsunday Group,islands,210,AU,148.94,-20.142,,Whitsunday Island,5,land,areas 990,Q1076507
+Zillertal,valley,210,AT,11.835,47.383,Eastern Alps,,6,land,areas 2600,Q203139
+Southern Cook Islands,islands,200,CK,-158.693,-20.516,,,4,land,areas 1020,Q11826289
+Val Ferrera,valley,200,CH,9.446,46.723,Central Eastern Alps,,8,land,areas 2673,Q870012
+Carnia,valley,190,IT,13.026,46.411,Southern Limestone Alps,,7,land,areas 2621,Q369765
+Chepino Valley,valley,190,BG,24.062,42.022,Rhodope Mountains,,8,land,areas 2718,Q5091713
+Valsesia,valley,190,IT,8.143,45.808,Pennine Alps,,7,land,areas 2619,Q1401675
+Kumrat,valley,180,PK,72.239,35.453,Himalayas,,8,land,areas 2587,Q20728685
+Shighnan,valley,180,TJ|AF,71.509,37.477,,,7,land,areas 2575,Q1964734
+Raiatea,islands,170,PF,-151.439,-16.824,,,4,land,areas 1028,Q847008
+Sliven Valley,valley,170,BG,26.12,42.638,Balkan Mts.,,8,land,areas 2725,Q20497371
+Val Polcevera,valley,170,IT,8.915,44.493,Ligurian Apennines,,8,land,areas 2661,Q657150
+Liechtensteinklamm,valley,160,AT,13.203,47.373,Eastern Alps,,7,land,areas 2616,Q259959
+Trompia Valley,valley,160,IT,10.215,45.696,Southern Limestone Alps,,8,land,areas 2636,Q2086777
+Val Camonica,valley,160,IT,10.181,45.887,Southern Limestone Alps,,6,land,areas 2594,Q734317
+Is. Revillagigedo,islands,150,MX,-113.708,18.624,,Revillagigedo Islands,5,land,areas 1108,Q849318
+Val Veny,valley,150,IT,6.958,45.748,Graian Alps,,8,land,areas 2637,Q545557
+Vinschgau,valley,150,IT,10.956,46.641,Eastern Alps,,6,land,areas 2599,Q1468834
+Îles Crozet,islands,150,TF,50.85,-46.201,,Crozet Islands,6,land,areas 1099,Q201698
+Bear Is.,islands,140,RU,161.749,70.778,,Batu Islands,5,land,areas 1002,
+Ina Basin,valley,140,JP,137.943,35.722,Japanese Alps,,8,land,areas 2823,Q1660812
+Žiarska kotlina,valley,140,SK,18.814,48.612,Inner Western Carpathians,,8,land,areas 2716,Q3487852
+Cañada del Oro,valley,130,US,-111.032,32.284,,,8,land,areas 2820,Q5055567
+Kullu Valley,valley,130,IN,77.11,31.976,Himalayas,,8,land,areas 2584,Q42564069
+Setesdal,valley,130,NO,7.796,58.781,Scandinavian Mountains,,7,land,areas 2794,Q1421167
+Simmental,valley,130,CH,7.498,46.655,Western Alps,,7,land,areas 2623,Q689138
+Valle Antigorio,valley,130,IT,8.292,46.178,Lepontine Alps,,8,land,areas 2659,Q454201
+Valle Sabbia,valley,130,IT,10.354,45.655,Southern Limestone Alps,,8,land,areas 2638,Q786664
+Valtellina,valley,130,IT|CH,9.645,46.178,Eastern Alps,,5,land,areas 2593,Q685105
+Bøverdal,valley,120,NO,8.495,61.845,Scandinavian Mountains,,7,land,areas 2801,Q1020252
+Chumbi Valley,valley,120,CN|BT,89.01,27.25,Assam Himalaya,,7,land,areas 2570,Q2578921
+Gailtal,valley,120,AT,13.476,46.618,Southern Limestone Alps,,8,land,areas 2668,Q178226
+Hallingdal,valley,120,NO,9.086,60.582,Scandinavian Mountains,,7,land,areas 2799,Q1571743
+Maldive Islands,islands,120,MV,73.235,4.297,,,5,land,areas 1098,Q17044696
+Þjórsárdalur,valley,120,IS,-19.915,64.168,Vatnajökull,,8,land,areas 2773,Q335459
+Eisack Valley,valley,110,IT,11.668,46.773,Eastern Alps,,7,land,areas 2612,Q179398
+Inntal,valley,110,AT,10.966,47.286,Eastern Alps,,7,land,areas 2625,Q1664249
+Islas Juan Fernandez,islands,110,CL,-80.544,-33.687,,Juan Fernández Islands,6,land,areas 957,Q156325
+Val Taleggio,valley,110,IT,9.665,45.911,Southern Limestone Alps,,8,land,areas 2652,Q2246571
+Ishkoman Valley,valley,100,PK,73.837,36.359,,,8,land,areas 2588,Q672332
+Ossau Valley,valley,99,FR,-0.451,43.047,Pyrenees,,7,land,areas 2776,Q2305607
+Fassa Valley,valley,98,IT,11.674,46.448,Dolomites,,6,land,areas 2601,Q1397570
+Kalam Valley,valley,98,PK,72.538,35.2,Himalayas,,8,land,areas 2580,Q3242245
+Marshall Islands,islands,98,MH,168.137,10.384,,,3,land,areas 1048,Q709
+Val Chisone,valley,97,IT,7.114,45.006,Cottian Alps,,7,land,areas 2630,Q1816839
+Montafon,valley,96,AT,9.898,47.112,Western Rhaetian Alps,,6,land,areas 2596,Q698628
+Lau Group,islands,95,FJ,179.822,-18.941,,,6,land,areas 963,Q1062438
+Yap Is.,islands,92,FM,138.109,9.517,,Yap,6,land,areas 964,Q2599598
+Tubuai Islands,islands,89,PF,-150.858,-22.853,,,5,land,areas 977,
+Aspe Valley,valley,87,FR,-0.622,42.996,Pyrenees,,7,land,areas 2777,Q606200
+Gjetingsdalen,valley,87,NO,6.058,60.156,Scandinavian Mountains,,8,land,areas 2804,Q1790017
+Nahal Ayun,valley,87,IL|LB|XH,35.625,33.264,,,8,land,areas 2759,Q2776670
+Truk,islands,84,FM,151.778,7.353,,Chuuk Lagoon,6,land,areas 962,Q3593555
+Leukental,valley,78,AT,12.36,47.483,Eastern Alps,,8,land,areas 2674,Q874755
+Valsassina,valley,78,IT,9.365,46.0,Southern Limestone Alps,,7,land,areas 2626,Q2127537
+îles Wallis,islands,75,WF,-176.16,-13.288,,Wallis,6,land,areas 959,Q489003
+Ubaye Valley,valley,74,FR,6.656,44.387,Cottian Alps,,8,land,areas 2655,Q2527054
+Alpine Rhine Valley,valley,70,CH,9.536,46.864,Eastern Alps,,7,land,areas 2635,Q95747
+Panjshir Valley,valley,70,AF,69.396,35.238,Hindu Kush,,6,land,areas 2565,Q974525
+Oberinntal,valley,69,AT,10.773,47.206,Eastern Alps,,8,land,areas 2645,Q362177
+Ötztal,valley,69,AT,10.882,47.219,Central Eastern Alps,,6,land,areas 2605,Q307456
+Valle de Pineta,valley,67,ES,0.1,42.661,Pyrenees,,8,land,areas 2787,Q2719273
+Rajecká kotlina,valley,66,SK,18.67,49.105,Fatra-Tatra Area,,8,land,areas 2719,Q12048742
+Simplon Valley,valley,66,IT,8.225,46.22,Lepontine Alps,,8,land,areas 2663,Q690199
+Domleschg,valley,63,CH,9.306,46.815,Western Alps,,8,land,areas 2667,Q1238505
+Cadore,valley,57,IT,12.281,46.561,Dolomites,,7,land,areas 2610,Q1025312
+Hunza Valley,valley,57,PK,74.604,36.285,Karakoram,,6,land,areas 2566,Q1196145
+Gambier Islands,islands,56,PF,-135.895,-22.034,,,5,land,areas 982,Q504043
+Ratak Chain,islands,51,MH,171.216,9.227,,,4,land,areas 1017,Q700048
+Wipp Valley,valley,48,AT,11.445,47.15,Central Eastern Alps,,7,land,areas 2618,Q351826
+Glen Lyon,valley,47,GB,-4.312,56.587,Grampian Mts.,,8,land,areas 2756,Q2451934
+Tuxertal,valley,47,AT,11.881,47.193,Central Eastern Alps,,8,land,areas 2649,Q873519
+Defereggen Valley,valley,46,AT|IT,12.304,46.883,Central Eastern Alps,,8,land,areas 2666,Q1182649
+Makhtesh Ramon National Park,valley,46,IL,34.887,30.59,Judaean Mountains,,6,land,areas 2769,Q1274674
+Ralik Chain,islands,45,MH,166.133,9.962,,,4,land,areas 1018,Q697840
+Sexten Valley,valley,45,IT,12.357,46.653,Dolomites,,8,land,areas 2642,Q2275554
+Chagos Archipelago,islands,44,IO,71.611,-6.693,,,5,land,areas 1097,Q192188
+Val Badia,valley,43,IT,11.917,46.701,Dolomites,,6,land,areas 2606,Q644159
+Val Bregaglia,valley,42,IT,9.423,46.319,Central Eastern Alps,,6,land,areas 2603,Q738671
+Daitö Islands,islands,39,JP,131.319,25.256,,Daitō Islands,6,land,areas 970,Q697792
+Val di Sole,valley,39,IT,10.877,46.329,Southern Limestone Alps,,7,land,areas 2607,Q382552
+Klostertal,valley,36,AT,9.98,47.111,Central Eastern Alps,,7,land,areas 2631,Q370044
+Lötschental,valley,34,CH,7.806,46.385,Bernese Alps,,7,land,areas 2609,Q676920
+Phoenix Islands,islands,32,KI,-172.249,-3.603,,,5,land,areas 976,Q271674
+Engadin,valley,31,CH,10.087,46.699,Western Rhaetian Alps,,5,land,areas 2591,Q22883
+Kermadec Islands,islands,29,NZ,-177.959,-29.324,,,6,land,areas 960,Q114935
+Puster Valley,valley,28,IT|AT,12.352,46.77,Central Eastern Alps,,6,land,areas 2595,Q698451
+Oisans,valley,27,FR,6.025,45.091,Dauphiné Alps,,7,land,areas 2628,Q937427
+Suru Valley,valley,27,IN,76.149,34.539,Himalayas,,7,land,areas 2574,Q4446644
+Laccadive Islands,islands,26,IN,72.76,10.798,,,5,land,areas 1104,Q1266371
+Vale of Tempe,valley,25,GR,22.512,39.865,Dinaric Alps,,6,land,areas 2695,Q258540
+Kodori Valley,valley,24,GE,41.677,43.115,Western Caucasus,,6,land,areas 2766,Q610055
+Spiti Valley,valley,17,IN,78.077,32.196,Himalayas,,6,land,areas 2569,Q2682249
+Tuvalu,islands,17,TV,177.388,-6.737,,,5,land,areas 980,Q672
+Northern Cook Islands,islands,14,CK,-163.151,-11.695,,,4,land,areas 1021,Q11832316
+Spratly Islands,islands,13,XR,114.242,9.443,,,3,land,areas 1069,Q215664
+Paracel Islands,islands,11,XP,112.207,16.547,,,6,land,areas 971,Q274388
+Midway Is.,islands,5,UM,-177.364,28.206,,Midway Islands,6,land,areas 955,
+Islas Desventuradas,islands,4.4,CL,-80.039,-26.27,,Desventuradas Islands,6,land,areas 956,Q1160526
+Tokelau,islands,3.4,TK,-172.254,-8.803,,,6,land,areas 961,Q36823
+Antarctica,continent,,AQ,102.656,-78.019,,,0,land,areas 861,Q51
+East Antarctica,region,,AQ,135.351,-78.251,,,1,land,areas 862,Q866405
+Polar Plateau,plateau,,AQ,97.383,-80.133,,Antarctic Plateau,1,land,areas 917,Q1001294
+West Antarctica,region,,AQ,-9.494,-81.183,,,1,land,areas 863,Q530917
+Wilkes Land,region,,AQ,124.486,-78.454,,,2,land,areas 871,Q605779

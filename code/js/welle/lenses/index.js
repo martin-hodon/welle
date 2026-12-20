@@ -10,6 +10,7 @@ import place from "./place.js";
 import figure from "./figure.js";
 import graph from "./graph.js";
 import compare from "./compare.js";
+import table from "./table.js";
 import topic from "./topic.js";
 import body from "./body.js";
 import taxon from "./taxon.js";
@@ -18,4 +19,4 @@ import family from "./family.js";
 import flow from "./flow.js";
 import time from "./time.js";
 
-export const LENSES = [picture, molecule, element, particle, model, place, figure, graph, compare, topic, body, taxon, kin, family, flow, time];
+export const LENSES = [picture, molecule, element, particle, model, place, figure, graph, compare, table, topic, body, taxon, kin, family, flow, time];

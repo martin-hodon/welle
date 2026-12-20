@@ -1,5 +1,5 @@
 # generated/map/candidates/ranges.csv -- rows the tool found that data/map/ranges.*.csv has not: NOT in the map.
 # Look them over; to take them all, run the tool again with LISTS_ADD=ranges; to take some, copy their lines into the list.
-name,kind,area_km2,countries,lon,lat,part_of,name_en,wikidata,rank,shapes
-Panachaiko,mountains,550,GR,21.939,38.15,Pindus Mts.,,Q655702,7,areas 2078
-Mount Vesuvius,mountains,230,IT,14.194,40.873,Italian Peninsula,,Q524,5,areas 1114
+name,kind,area_km2,countries,lon,lat,part_of,name_en,rank,shapes,wikidata
+Panachaiko,mountains,550,GR,21.939,38.15,Pindus Mts.,,7,areas 2078,Q655702
+Mount Vesuvius,mountains,230,IT,14.194,40.873,Italian Peninsula,,5,areas 1114,Q524

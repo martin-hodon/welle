@@ -173,7 +173,8 @@
 - 3 V sich wälzen [zɪç ˈvɛltsən], hat = valiť sa
 3 V quellen [ˈkvɛlən], quillt/quoll/gequollen [kvɪlt/kvɔl/ɡəˈkvɔlən], ist = valiť sa
 3 V kullern [ˈkʊlɐn], ist = gúľať sa
-3 V er|klimmen [ɛɐˈklɪmən], erklimmt/erklomm/erklommen [ɛɐˈklɪmt/ɛɐˈklɔm/ɛɐˈklɔmən], hat (A) = liezť
+3 V klimmen [ˈklɪmən], klimmt/klomm/geklommen [klɪmt/klɔm/ɡəˈklɔmən], ist = šplhať, liezť
+- 3 V er|klimmen [ɛɐˈklɪmən], erklimmt/erklomm/erklommen [ɛɐˈklɪmt/ɛɐˈklɔm/ɛɐˈklɔmən], hat (A) = liezť
 3 AN schlüpfrig [ˈʃlʏpfʁɪç] = šmykľavý
 3 AN glitschig [ˈɡlɪtʃɪç] = šmykľavý
 
@@ -365,7 +366,8 @@
 3 V piksen [ˈpiːksən], hat (A) = pichnúť, pichať
 3 V zupfen [ˈtsʊpfən], hat (an D) = šklbať, ťahať, brnkať
 - 3 V aus_zupfen [ˈaʊstsʊpfən], hat = vytrhať
-3 V aus_wringen [ˈaʊsvʁɪŋən], wringt aus/wrang aus/ausgewrungen [vʁɪŋt aʊs/vʁaŋ aʊs/ˈaʊsɡəvʁʊŋən], hat = vyžmýkať
+3 V wringen [ˈvʁɪŋən], wringt/wrang/gewrungen [vʁɪŋt/vʁaŋ/ɡəˈvʁʊŋən], hat (A) = žmýkať
+- 3 V aus_wringen [ˈaʊsvʁɪŋən], wringt aus/wrang aus/ausgewrungen [vʁɪŋt aʊs/vʁaŋ aʊs/ˈaʊsɡəvʁʊŋən], hat = vyžmýkať
 3 V tupfen [ˈtʊpfən], hat = poklepať, ťukať, potierať, bodkovať
 - 3 V be|tupfen [bəˈtʊpfən], hat (mit D) = potrieť, poťukať
 - 3 V ab_tupfen [ˈaptʊpfən], hat = poutierať, osušiť

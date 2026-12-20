@@ -4,7 +4,7 @@
 //   IRREGULAR VERBS  with their forms (geht · ging · gegangen), the irregular ones in red, to learn by heart -- German:
 //                    the verbs and their groups of data/rules/de/irregular-verbs.txt; the others: the verbs with forms of
 //                    their own that are not regular, a prefixed one left off where its base is listed
-//   IRREGULAR COMPARISON  German: data/rules/de/irregular-adjectives.txt (gut · besser · am besten)
+//   IRREGULAR ADJECTIVES  German: data/rules/de/irregular-adjectives.txt (gut · besser · am besten)
 //   CONJUNCTIONS     German: data/rules/de/conjunctions.txt, by where the verb goes, each with its example
 // A list of a FILE is the file's: its words, groups and forms -- the dictionary only gives a word its meanings and its
 // link (none there: the word alone); the others are the dictionary's. The commonest first (order.tsv's rank).
@@ -15,6 +15,7 @@
 //                                                   (`extra`: a node -- the forms, the prepositions --; `sk`: the meanings,
 //                                                    several entries of one verb's merged)
 import { t, has } from "./text.js";
+import { verbRules, verbMarks } from "./verbrules.js";
 
 const IRREGULAR_LANGS = new Set(["de", "en", "es", "fr", "it"]);   // (pl, ru: `forms` is the aspect partner, not irregular forms)
 export const OTHER = "~other";
@@ -38,22 +39,27 @@ export async function loadLists(lang) {
   await Promise.all(Object.entries(FILES).map(async ([what, name]) => {
     const r = await fetch(`data/rules/${lang}/${name}.txt`).catch(() => null);
     if (!r?.ok) return;
-    const groups = new Map(), forms = new Map(), uses = new Map(), order = []; let g = null, columns = null;
-    for (const raw of (await r.text()).split("\n")) {
+    const groups = new Map(), forms = new Map(), uses = new Map(), order = [], prefixed = new Set(); let g = null, columns = null;
+    const text = await r.text(), rules = verbRules(text);   // (the irregular verbs' rules, above "=====": verbrules.js)
+    let head = !!rules;
+    for (const raw of text.split("\n")) {
       const line = raw.replace(/#.*/, "").trim();
+      if (head && /^=====/.test(line)) { head = false; continue; }
       if (!line) { g = null; continue; }
       if (!g && line.startsWith("columns = ")) { columns = line.slice(10).split("/").map((x) => x.trim()); continue; }   // (what each form is)
+      if (head) continue;
       const m = line.match(/^([^=]+):$/);
       if (m) { g = m[1].trim() === "other" ? OTHER : m[1].trim().replace(/\s*->\s*/g, " → "); order.push(g); continue; }
       if (!g) continue;
-      const at = line.indexOf("="), v = (at < 0 ? line : line.slice(0, at)).trim(), f = at < 0 ? "" : line.slice(at + 1).trim();
+      const at = line.indexOf("="), v0 = (at < 0 ? line : line.slice(0, at)).trim(), f = at < 0 ? "" : line.slice(at + 1).trim();
+      const v = v0.replace(/^!/, ""); if (v !== v0) prefixed.add(v);   // ("!": a verb irregular by its prefix -- its base regular: verbWord)
       // (a conjunction: its uses, `|`-separated, each what it joins, the comma, an example -- `und = clauses, comma
       //  optional: Ich koche, und du deckst den Tisch. | members, no comma: Wir kaufen Brot und Milch.`)
       const u = what === "conj" ? f.split(" | ").map((x) => x.match(/^(clauses|members), (comma|no comma|comma optional|comma if first): (.*)$/)) : [];
       if (u.length && u.every(Boolean)) uses.set(v, u.map((m) => ({ joins: m[1], comma: m[2].replace(/ /g, "-"), example: m[3] })));
       groups.set(v, g); if (f) forms.set(v, uses.has(v) ? uses.get(v).map((x) => x.example).join(" · ") : what === "conj" ? f : f.split("/").map((x) => x.trim()).join("/"));
     }
-    files[lang][what] = { groups, forms, uses, columns, words: [...groups.keys()], order: order.filter((x) => x !== OTHER).concat(order.includes(OTHER) ? [OTHER] : []) };
+    files[lang][what] = { groups, forms, uses, columns, rules, prefixed, words: [...groups.keys()], order: order.filter((x) => x !== OTHER).concat(order.includes(OTHER) ? [OTHER] : []) };
   }));
 }
 // (a word's forms as its list file writes them: kommen -> kommt/kam/gekommen; null where it is not listed)
@@ -108,9 +114,36 @@ function baseListed(lang, dict, e) {
 }
 // (an irregular verb's forms, the IRREGULAR ones in red -- haut · haute · GEHAUEN: what to learn stands out. Spanish,
 //  French, Italian: the one form given is the irregular participle)
+// (2026-12-18: with the file's rules -- German, verbrules.js -- only what the verb's group does not lead one to expect:
+//  the vowel, the consonants after it, the ending, each on its own -- nimmt: the mm, not the i)
+const segsOf = (segs) => segs.map(([s, odd]) => (odd ? node("span", "irregular-form", s) : s));
+function marksOf(lang, word) {
+  const F = fileOf(lang, "irregular"), f = F?.forms.get(word);
+  return F?.rules && f ? verbMarks(F.rules, F.groups.get(word), word, f.split("/").map((x) => x.trim())) : null;
+}
+// an irregular verb's infinitive in its list: what is odd in it (bitten under e -> a -> e) in red, and its PREFIX marked
+// where the file says "!" -- a verb irregular by its prefix, its base a regular one (befehlen: fehlen fehlte; 2026-12-18,
+// the user's: "if only verb with preposition is irregular and without regular lets prefix such line with '!'"); the
+// prefix where the dictionary's marks end it (be|fehlen) -> a node | null (as it is)
+function verbWord(lang, w, e) {
+  const odd = marksOf(lang, w)?.word, m = (e?.parts || e?.word || "").replace(/^sich /, "").match(/^(.*)[|_·]([^|_·]+)$/);
+  const pre = fileOf(lang, "irregular")?.prefixed.has(w) && m && m[1].replace(/[|_·]/g, "") + m[2] === w ? m[1].replace(/[|_·]/g, "").length : 0;
+  if (!odd && !pre) return null;
+  const out = node("span", ""); let at = 0;
+  for (const [text, bad] of odd ?? [[w, false]]) {
+    for (const [a, b] of [[at, Math.min(at + text.length, pre)], [Math.max(at, pre), at + text.length]]) {
+      if (b <= a) continue;
+      const piece = text.slice(a - at, b - at), cls = [a < pre ? "verb-prefix" : "", bad ? "irregular-form" : ""].filter(Boolean).join(" ");
+      out.append(cls ? node("span", cls, piece) : piece);
+    }
+    at += text.length;
+  }
+  return out;
+}
 function formsShown(lang, e) {
   const forms = (fileOf(lang, "irregular")?.forms.get(plainVerb(e.word)) ?? e.forms).split("/"), out = document.createDocumentFragment();
-  forms.forEach((f, i) => { if (i) out.append(" · "); out.append(formRegular(lang, e, i, f) ? f : node("span", "irregular-form", f)); });
+  const marks = marksOf(lang, plainVerb(e.word));
+  forms.forEach((f, i) => { if (i) out.append(" · "); out.append(...(marks ? segsOf(marks.forms[i]) : [formRegular(lang, e, i, f) ? f : node("span", "irregular-form", f)])); });
   if (lang === "de" && e.aux === "ist") out.append(" (ist)");
   return out;
 }
@@ -140,7 +173,7 @@ const LISTS = {
 export const listKinds = (lang) => Object.keys(LISTS).filter((k) => LISTS[k].has(lang));
 export const listLabel = (what) => t(LISTS[what].label);
 
-// ---- A FILE'S LIST: its words in its groups (the group chosen: its words), the commonest first; each word's
+// ---- A FILE'S LIST: its words in its groups (the group chosen: its words), the commonest first (the irregular verbs and comparisons: as the file has them); each word's
 // dictionary entry (its meanings, all its entries' of that part of speech; its link) where it has one
 function fileList(lang, dict, what, type) {
   const L = LISTS[what], F = fileOf(lang, what), byWord = new Map();
@@ -150,12 +183,16 @@ function fileList(lang, dict, what, type) {
   const types = [{ value: "", label: `${t(L.all)} (${F.words.length})` }, ...F.order.filter((g) => count.has(g)).map((g) => ({ value: g, label: `${groupLabel(what, g)} (${count.get(g)})` }))];
   if (type && !count.has(type)) type = "";
   const rank = (w) => byWord.get(w)?.[0]?.rank ?? Infinity;
-  const words = F.words.filter((w) => !type || F.groups.get(w) === type).map((w, i) => [w, i]).sort((a, b) => (rank(a[0]) === rank(b[0]) ? 0 : rank(a[0]) < rank(b[0]) ? -1 : 1) || a[1] - b[1]).map(([w]) => w);
+  // (the irregular verbs and comparisons as their file has them -- 2026-12-18, the user's: "list the irregular lists
+  //  based on order in file, not dictionary frequency"; the others the commonest first)
+  const asFile = what === "irregular" || what === "irregular-adj";
+  const words = F.words.filter((w) => !type || F.groups.get(w) === type).map((w, i) => [w, i]).sort((a, b) => (asFile || rank(a[0]) === rank(b[0]) ? 0 : rank(a[0]) < rank(b[0]) ? -1 : 1) || a[1] - b[1]).map(([w]) => w);
   const rows = words.map((w) => {
     // (of the list's parts of speech, the first the word has: da the conjunction, not the adverb too)
     const all = byWord.get(w) ?? byWord.get(w + "se") ?? [], pos = L.pos.find((p) => all.some((x) => x.pos === p));
     const es = all.filter((x) => x.pos === pos).sort(byFrequency), e = es[0] ?? { word: w, pos: L.pos[0], sk: [], forms: F.forms.get(w) ?? "" };
-    return { e, linked: !!es[0], group: F.groups.get(w), uses: F.uses.get(w) ?? null, sk: [...new Set(es.flatMap((x) => x.sk))], extra: L.extra(lang, { ...e, word: w }) };
+    return { e, linked: !!es[0], group: F.groups.get(w), uses: F.uses.get(w) ?? null, sk: [...new Set(es.flatMap((x) => x.sk))], extra: L.extra(lang, { ...e, word: w }),
+             word: what === "irregular" ? verbWord(lang, w, es[0]) : null };
   });
   return { types, type, rows, groupLabel: (g) => groupLabel(what, g) };
 }

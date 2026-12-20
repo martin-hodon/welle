@@ -1,5 +1,5 @@
-# data/timezones.csv -- the time zone of each country, and of each state that keeps another than its country
-# (build/timezones.py: timezone-boundary-builder's zones, tzdata's offsets for 2026; utc: without daylight saving, dst: with it)
+# generated/map/timezones.csv -- the time zone of each country, and of each state that keeps another than its country
+# (code/tools/map/timezones.py: timezone-boundary-builder's zones, tzdata's offsets for 2026; utc: without daylight saving, dst: with it)
 code,name,tzid,utc,dst,abbr,dst_abbr
 AD,Andorra,Europe/Andorra,+1,+2,CET,CEST
 AE,United Arab Emirates,Asia/Dubai,+4,,,

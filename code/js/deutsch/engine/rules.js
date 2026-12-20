@@ -26,7 +26,7 @@
 import { t, has } from "./text.js";
 import { overviewBox } from "./ui.js";
 import { listKinds, listLabel, listOf, loadLists, fileForms, fileColumns } from "./lists.js";
-import { ruleTables, table, raw, det, adj, degree, finite, participle, infinitive, noun } from "../de/morph.js";
+import { ruleTables, table, raw, det, adj, degree, finite, participle, infinitive, noun, regularForm, subj2Own } from "../de/morph.js";
 import { parseAdjOrder } from "./adjorder.js";
 import { parseGrammarFile, formula } from "./grammarfile.js";
 import { shown } from "./data.js";
@@ -65,19 +65,23 @@ async function sections(lang, dict) {
   const of = (pairs) => pairs.map(([v, k]) => [v, t(k)]);
   const tables = async (sec) => (de || !FILE_OF[sec] ? [] : (await groupsOf(lang, FILE_OF[sec])).map((g, i) => [`file:${FILE_OF[sec]}:${i}`, titleOf(g.key)]));
   const put = async (sec, label, own = [], lst = null) => { const all = [...own, ...(await tables(sec))]; if (all.length || lst) out.push([sec, label, all, lst]); };
-  if (de) out.push(["V", t("pos.V"), [...rulesOf(dict).tables.filter((x) => x.kind !== "adj-stem").map((x) => ["rule:" + x.kind, t("rule." + x.kind)]),
-    ...of([["tense:indicative", "tense.indicative"], ["tense:subjunctive", "tense.subjunctive"], ["tense:passive", "tense.passive"], ["own", "verb.own"]])], null]);
+  if (de) out.push(["V", t("pos.V"), [...of([["rule:stem", "rule.stem"], ["endings", "rule.endings"], ["joins", "rule.joins"]]),
+    ...of([["tense:indicative", "tense.indicative"], ["tense:subjunctive", "tense.subjunctive"], ["tense:passive", "tense.passive"], ["tense:passive-subjunctive", "tense.passive-subjunctive"], ["subj2-own", "verb.subj2-own"], ["own", "verb.own"]])], null]);
   if (!de) await put("V", t("pos.V"));
   if (lists.includes("irregular")) out.push(["IRR", listLabel("irregular"), [], list("irregular")]);
   if (!de) {
     await put("N", t("pos.N"));
-    await put("AN", t("pos.AN"), [], list("irregular-adj"));
+    await put("AN", t("pos.AN"));
+    if (lists.includes("irregular-adj")) out.push(["IRRA", listLabel("irregular-adj"), [], list("irregular-adj")]);
     await put("ART", t("pos.ART"));
     await put("P", t("pos.P"));
   }
   if (de) {
     out.push(["N", t("pos.N"), of([["noun:genitive", "noun.genitive"], ["noun:weak", "noun.weak"], ["noun:mixed", "noun.mixed"]]), null]);
-    out.push(["AN", t("pos.AN"), of([["adj:weak", "adj.weak"], ["adj:mixed", "adj.mixed"], ["adj:strong", "adj.strong"], ["adj:comparison", "adj.comparison"], ["rule:adj-stem", "rule.adj-stem"], ["adj:other", "adj.other"]]), list("irregular-adj")]);
+    out.push(["AN", t("pos.AN"), of([["adj:weak", "adj.weak"], ["adj:mixed", "adj.mixed"], ["adj:strong", "adj.strong"], ["adj:comparison", "adj.comparison"], ["rule:adj-stem", "rule.adj-stem"], ["adj:other", "adj.other"]]), null]);
+    // (the irregular comparisons a section of their own after the adjectives, as the irregular verbs after the verbs --
+    //  2026-12-18, the user's: "have irregular adjectives as separate section in grammar - as we have verbs")
+    if (lists.includes("irregular-adj")) out.push(["IRRA", listLabel("irregular-adj"), [], list("irregular-adj")]);
     out.push(["ART", t("pos.ART"), of([["art:def", "art.def"], ["art:der", "art.der"], ["art:ein", "art.ein"]]), null]);
     out.push(["P", t("pos.P"), of([["pron:personal", "pron.personal"], ["pron:other", "pron.other"], ["pron:reflexive", "pron.reflexive"], ["pron:relative", "pron.relative"], ["pron:possessive", "pron.possessive"], ["pron:wh", "pron.wh"]]), null]);
   }
@@ -124,6 +128,9 @@ async function showTable(box, lang, dict, type) {
   if (kind === "rule") return showForms(box, dict, name);
   if (kind === "tense") return showTenses(box, lang, name);
   if (kind === "own") return showOwn(box);
+  if (kind === "subj2-own") return showSubj2Own(box, dict);
+  if (kind === "endings") return showEndings(box, dict);
+  if (kind === "joins") return showJoins(box, dict);
   if (kind === "noun") return showNouns(box, dict, name);
   if (kind === "adj") return showAdj(box, dict, name);
   if (kind === "art") return showArticles(box, name);
@@ -165,14 +172,17 @@ const words = (key) => table(key)[0]?.cells.join(", ") ?? "";
 
 // ---- VERBS: a table a kind of form (every table the same columns -- the ending, the cut, six persons; a table of one
 // form has it under the first person, the rest of the row empty)
-const verbCols = () => node("colgroup", "", node("col", "col-pattern"), node("col", "col-cut"), ...PERSONS.map(() => node("col", "col-person")));
+// (the persons' COLUMNS: wir and sie one -- the same in every tense; in the subjunctive ich and er/sie one too)
+const COLS = [[0], [1], [2], [3, 5], [4]], SUBJ_COLS = [[0, 2], [1], [3, 5], [4]];
+const colHead = (c) => node("th", "", c.map((i) => PERSONS[i]).join(", "));
+const verbCols = (cols = COLS) => node("colgroup", "", node("col", "col-pattern"), node("col", "col-cut"), ...cols.map(() => Object.assign(node("col", "col-person"), { style: `width: ${72 / cols.length}%` })));
 function showForms(box, dict, kind) {
   const { tables, named } = rulesOf(dict), T = tables.find((x) => x.kind === kind);
   if (!T) return;
   box.append(node("h3", "", t("rule." + kind)));
-  const rest = () => (T.persons < PERSONS.length ? Object.assign(node("td", "", ""), { colSpan: PERSONS.length - T.persons }) : null);
+  const rest = () => (T.persons < COLS.length ? Object.assign(node("td", "", ""), { colSpan: COLS.length - T.persons }) : null);
   const head = node("tr", "", node("th", "", t("rule-ending")), node("th", "", t("rule-cut")),
-    ...(T.persons > 1 ? PERSONS.slice(0, T.persons) : [t("rule-form")]).map((p) => node("th", "", p)), rest());
+    ...(T.persons > 1 ? COLS.slice(0, T.persons).map(colHead) : [node("th", "", t("rule-form"))]), rest());
   const body = T.rules.map((r) => {
     const ex = r.example;
     const pattern = node("td", "rule-pattern", node("code", "", r.head + (r.sound ? ` /${r.sound}/` : "")),
@@ -188,6 +198,37 @@ function showForms(box, dict, kind) {
     return node("tr", r.standard ? "rule-standard" : "", pattern, node("td", "", node("code", "", r.cut)), ...cells, rest());
   });
   box.append(node("div", "table-wrap", node("table", "rules-table rules-forms", verbCols(), node("thead", "", head), node("tbody", "", ...body))));
+}
+
+// (the ENDINGS of the regular verb, a row a form: what it is made from -- the stem, a past, with the umlaut -- and its
+//  ending for each person; under them the forms of a verb no join changes)
+function showEndings(box, dict) {
+  const { endings } = rulesOf(dict);
+  box.append(node("h3", "", t("rule.endings")));
+  const head = node("tr", "", node("th", "", ""), node("th", "", t("rule-from")), ...COLS.map(colHead));
+  const body = endings.map((x) => {
+    const ex = x.example, n = x.ends.length;
+    const cells = (n > 1 ? COLS.map((c) => c[0]) : [0]).map((i) => node("td", "", node("code", "", x.ends[i]), ex ? node("div", "rule-example", ex.forms[i]) : null));
+    return node("tr", "", node("td", "rule-pattern", t("rule." + x.kind), ex ? node("div", "rule-example", ex.word) : null),
+      node("td", "", node("code", "", x.cut || (x.kind === "past-persons" ? "er …" : "-"))), ...cells, n === 1 ? Object.assign(node("td", "", ""), { colSpan: COLS.length - 1 }) : null);
+  });
+  box.append(node("div", "table-wrap", node("table", "rules-table rules-forms", verbCols(), node("thead", "", head), node("tbody", "", ...body))));
+}
+// (the JOINS of a stem and its ending, in their order: the stem's end, the ending's start, what they become, the forms
+//  it is only in; examples, and the irregular verbs whose present says otherwise)
+function showJoins(box, dict) {
+  const { joins, named } = rulesOf(dict);
+  box.append(node("h3", "", t("rule.joins")));
+  const head = node("tr", "", ...["rule-join-stem", "rule-join-end", "rule-join-to", "rule-join-in", "rule-join-examples", "rule-join-except"].map((k) => node("th", "", t(k))));
+  const body = joins.map((j) => {
+    const stem = node("td", "rule-pattern", node("code", "", j.stem));
+    const names = [...j.stem.matchAll(/\{([\w-]+)\}/g)].map((m) => `{${m[1]}} = ${named[m[1]] ?? "?"}`);
+    if (names.length) stem.title = names.join("\n");
+    const list = (xs) => node("td", "rule-example", xs.map((x) => `${x.form} (${x.word})`).join(", "));
+    return node("tr", "", stem, node("td", "", node("code", "", j.end)), node("td", "", node("code", "", j.to)),
+      node("td", "", j.kinds.split(/\s+/).filter(Boolean).map((k) => t("rule." + k)).join(", ")), list(j.examples), list(j.except));
+  });
+  box.append(node("div", "table-wrap", node("table", "rules-table rules-joins", node("thead", "", head), node("tbody", "", ...body))));
 }
 
 // THE TENSES (verbs.txt TENSE.*): each line a chain -- its parts said for each example verb, person by person (the
@@ -216,22 +257,61 @@ function showTenses(box, lang, group) {
     return out.join(" ");
   };
   const form = (key, e, pi) => { for (const alt of (raw(`tense.${group}.${key}`) ?? "").split(" / ")) { const w = say(alt, e, pi); if (w) return w; } return ""; };
-  for (const e of examples) {
-    box.append(node("h3", "", `${t("tense." + group)} · ${e.word}`));
-    const head = node("tr", "", node("th", "", ""), node("th", "", ""), ...PERSONS.map((p) => node("th", "", p)));
-    const body = rows.map((r) => node("tr", "", node("td", "rule-pattern", label("tense." + r.key, r.key), node("div", "rule-example", raw(`tense.${group}.${r.key}`) ?? "")), node("td", "", ""),
-      ...PERSONS.map((_, pi) => node("td", "", form(r.key, e, pi)))));
-    box.append(node("div", "table-wrap", node("table", "rules-table rules-forms", verbCols(), node("thead", "", head), node("tbody", "", ...body))));
-  }
+  // (how much it is used -- verbs.txt TENSE.USE: spoken, written, rare -- after the tense's name)
+  const use = (key) => { const u = raw(`tense.use.${group}.${key}`); return u ? node("span", "tense-use", ` (${t("tense-use." + u)})`) : null; };
+  // (ONE TABLE a group: a tense its row, made of the first example verb -- but a tense with haben or sein (the perfects)
+  //  a row for each example, one taking haben and one sein: machen (hat), kommen (ist))
+  const cols = group.endsWith("subjunctive") ? SUBJ_COLS : COLS;
+  box.append(node("h3", "", t("tense." + group)));
+  const head = node("tr", "", node("th", "", ""), node("th", "", ""), ...cols.map(colHead));
+  const body = rows.flatMap((r) => {
+    // (also a tense of alternatives -- verb.subj2 / würde + inf: käme, würde machen -- a row for each example)
+    const chain = raw(`tense.${group}.${r.key}`) ?? "", withAux = /(^|[\s+])aux(\.|\s|$)/.test(chain), both = examples.length > 1 && (withAux || chain.includes(" / "));
+    return (both ? examples : examples.slice(0, 1)).map((e, k) => node("tr", k ? "" : "rule-first",
+      node("td", "rule-pattern", ...(k ? [] : [label("tense." + r.key, r.key), use(r.key), node("div", "rule-example", chain)])),
+      node("td", "rule-example", both && withAux ? `${e.word} (${e.aux})` : e.word),
+      ...cols.map((c) => node("td", "", form(r.key, e, c[0])))));
+  });
+  box.append(node("div", "table-wrap", node("table", "rules-table rules-forms", verbCols(cols), node("thead", "", head), node("tbody", "", ...body))));
 }
-// (the verbs no rule makes: sein, haben, werden, the modals -- each its tenses, person by person, in the verb columns)
+// (the KONJUNKTIV II OF ITS OWN: the verbs that say it so in everyday German -- sein, haben, werden, the modals,
+//  wissen (paradigm.*.subj2), then verb.subj2-own (käme, ginge) -- each its er-form, every other person from it as in
+//  the past; the rest würde + infinitive)
+function showSubj2Own(box, dict) {
+  box.append(node("h3", "", t("verb.subj2-own")));
+  box.append(node("p", "mute rules-help", t("verb.subj2-own-help")));
+  const own = table("paradigm").filter((r) => r.key.endsWith(".subj2")).map((r) => [r.key.split(".")[0], r.cells[2]]);
+  const rest = [...subj2Own().keys()].filter((v) => !own.some(([w]) => w === v)).map((v) => {
+    const e = commonest(dict, "V", (x) => x.word === v);
+    return [v, e ? finite(e, "subj2", "3sg")?.w ?? "" : ""];
+  });
+  const all = [...own, ...rest], n = 4, rows = [];
+  for (let k = 0; k < all.length; k += n) rows.push(all.slice(k, k + n));
+  const body = rows.map((r) => node("tr", "", ...r.flatMap(([v, f]) => [node("td", "rule-example", v), node("td", "", node("b", "", f))]),
+    ...(r.length < n ? [Object.assign(node("td", "", ""), { colSpan: 2 * (n - r.length) })] : [])));
+  box.append(node("div", "table-wrap", node("table", "rules-table rules-subj2", node("tbody", "", ...body))));
+}
+
+// (the VERBS NO RULE MAKES -- paradigm.* -- only what neither the rules nor the other tables give: not a past (its
+//  er-form is on the irregular verbs' list, every person from it), not a Konjunktiv II (the table above), not a present
+//  the modals' rule makes -- ich as er, du er + -st: kann, kannst; weiß, weißt -- nor one the rules make (tue, tust);
+//  a plural only where it is its own -- sein's sind, seid)
 function showOwn(box) {
   box.append(node("h3", "", t("verb.own")));
-  const rows = table("paradigm"), verbs = [...new Set(rows.map((r) => r.key.split(".")[0]))];
-  const head = node("tr", "", node("th", "", ""), node("th", "", ""), ...PERSONS.map((p) => node("th", "", p)));
+  const rows0 = table("paradigm"), verbs0 = [...new Set(rows0.map((r) => r.key.split(".")[0]))];
+  const sg = (r) => r.cells.slice(0, 3);
+  const modal = (c) => c[0] === c[2] && (c[1] === c[2] + "st" || (/[sß]$/.test(c[2]) && c[1] === c[2] + "t"));
+  const ruled = (v, tense, c) => [0, 1, 2].every((i) => c[i] === regularForm(v, tense, PERSON_KEYS[i]));
+  const rows = rows0.filter((r) => { const [v, tense] = r.key.split("."), c = sg(r);
+    return tense !== "subj2" && tense !== "past" && !(tense === "present" && modal(c)) && !ruled(v, tense, c); });
+  const verbs = verbs0.filter((v) => rows.some((r) => r.key.startsWith(v + ".")));
+  const head = node("tr", "", node("th", "", ""), node("th", "", ""), ...COLS.map(colHead));
+  const ownPlural = new Set(verbs.filter((v) => rows0.some((r) => r.key.startsWith(v + ".") && [3, 4].some((i) => (r.cells[i] ?? "") !== regularForm(v, r.key.split(".")[1], PERSON_KEYS[i])))));
+  const plural = (v, r, i) => (i >= 3 && !ownPlural.has(v) ? "" : r.cells[i] ?? "");
   const body = verbs.flatMap((v) => rows.filter((r) => r.key.startsWith(v + ".")).map((r, i) =>
     node("tr", i ? "" : "rule-first", node("td", "rule-pattern", i ? "" : node("code", "", v)), node("td", "rule-example", label("tense." + r.key.split(".")[1])),
-      ...r.cells.map((c) => node("td", "", c)))));
+      ...COLS.map((c) => node("td", "", plural(v, r, c[0]))))));
+  box.append(node("p", "mute rules-help", t("verb.own-help")));
   box.append(node("div", "table-wrap", node("table", "rules-table rules-forms", verbCols(), node("thead", "", head), node("tbody", "", ...body))));
 }
 
@@ -384,8 +464,8 @@ function showList(box, lang, dict, what, type) {
   const wide = what === "conj";   // (a sentence for each: the example's column the widest)
   for (const [title, rows] of parts) {
     if (title) box.append(node("h3", "", title));
-    const body = rows.map(({ e, linked, sk, extra, uses }) => {
-      const word = shown(e);
+    const body = rows.map(({ e, linked, sk, extra, uses, word: marked }) => {
+      const word = marked ?? shown(e);   // (an irregular verb's infinitive with what is odd in it marked: lists.js)
       const a = linked ? Object.assign(node("a", "rule-link", word), { href: `#${lang}/${encodeURIComponent(e.id)}` }) : word;   // (the word in the dictionary)
       return node("tr", "", node("td", "rule-word", a), node("td", "rule-extra", ...(uses ? uses.map(useOf) : [extra])), node("td", "mute", sk.slice(0, 4).join(", ")));
     });

@@ -398,7 +398,7 @@ export function createStoryteller(gen, dict, text, say = (b) => gen.realize(b)) 
     }
     const hurried = () => (words["story.hurry"] ?? []).includes(want.state);
     const tenseNow = () => world.flags.has("tense") || hurried();
-    // (the AMBIENCE: what the things here sound, smell, look like -- data/world/ambience.txt; never the thing that will be
+    // (the AMBIENCE: what the things here sound, smell, look like -- data/world/world/ambience.txt; never the thing that will be
     //  wanted or break; the work's own things first; two at most)
     const toldAmb = new Set();
     // (scene: the opening shot -- the place's own things may set it: In der Küche summte der Kühlschrank.)

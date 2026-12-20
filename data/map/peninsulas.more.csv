@@ -2,124 +2,126 @@
 # area_km2 as the map draws it; countries: its ISO codes, most of it first; lon/lat: where its name goes;
 # shapes: its rows in generated/map/world.txt ("areas 12": @areas, row 12)
 # every row: kind peninsula, mask land
-name,area_km2,countries,lon,lat,part_of,name_en,wikidata,rank,shapes
-Ungava Peninsula,250k,CA,-74.059,59.486,Labrador Peninsula,,Q84127,4,areas 607
-Antarctic Peninsula,190k,AQ,-64.556,-71.338,,,Q185605,1,areas 890
-Lower Peninsula of Michigan,150k,US,-84.6,43.78,,,Q3596,4,areas 2497
-Taymyr Peninsula,130k,RU,103.309,75.22,,,Q37056,2,areas 781
-Arnhem Land,120k,AU,133.89,-13.478,,,,3,areas 717
-Yamal Peninsula,120k,RU,70.038,70.658,,,Q488266,2,areas 782
-Chukchi Peninsula,91k,RU,-177.351,66.908,,,Q1002,4,areas 604
-Cape York Peninsula,77k,AU,142.543,-13.762,,,Q233770,3,areas 716
-Upper Peninsula of Michigan,73k,US,-87.325,46.445,,,Q1338,4,areas 2496
-Melville Peninsula,59k,CA,-83.777,68.038,,,Q1352266,4,areas 606
-Eyre Peninsula,58k,AU,135.808,-33.434,,,Q1385889,4,areas 2498
-Bird's Head Peninsula,56k,ID,132.213,-1.404,,,Q646290,4,areas 2499
-Kathiawar Pen.,51k,IN,70.886,21.773,,Kathiawar,Q1408929,4,areas 613
-Mangyshlak Peninsula,50k,KZ,52.517,44.402,,,Q1474188,5,areas 2506
-Seward Peninsula,49k,US,-164.721,65.503,,,Q971586,5,areas 448
-Gyda Peninsula,48k,RU,77.281,70.079,,,,4,areas 610
-Cumberland Peninsula,41k,CA,-66.065,67.119,,,Q3815319,4,areas 605
-Shandong Pen.,41k,CN,119.662,36.528,,Shandong Peninsula,Q858306,3,areas 726
-Edward VII Peninsula,37k,AQ,-151.203,-78.497,,King Edward VII Land,Q1253855,4,areas 901
-Peary Land,37k,GL,-31.0,82.801,,,Q1484427,5,areas 2514
-Taz Pen.,34k,RU,75.943,67.778,,Taz Peninsula,Q1878522,5,areas 348
-Boothia Peninsula,32k,CA,-94.097,70.609,,,Q893152,5,areas 444
-Liaodong Pen.,31k,CN,123.24,40.44,,Liaodong Peninsula,Q326917,4,areas 612
-Datu Pen.,27k,ID|MY,109.743,1.126,,Dau Peninsula,Q7446846,5,areas 440
-Gaspé Peninsula,23k,CA,-65.373,48.641,,,Q151559,4,areas 608
-Kenai Peninsula,23k,US,-150.512,60.266,,,Q60010,5,areas 447
-Taygonos Pen.,20k,RU,160.922,61.596,,Taygonos,Q766931,5,areas 441
-Meta Incognita Pen.,17k,CA,-68.808,62.944,,Meta Incognita Peninsula,Q3307186,5,areas 446
-Huon Peninsula,15k,PG,147.261,-6.105,,,Q1350254,6,areas 2538
-Olympic Peninsula,15k,US,-123.911,47.623,,,Q780293,5,areas 2503
-Delmarva Peninsula,14k,US,-75.51,38.563,,,Q1044515,5,areas 2504
-Foxe Pen.,13k,CA,-76.901,64.837,,Foxe Peninsula,Q1440216,5,areas 445
-Kanin Pen.,12k,RU,44.927,68.056,,Kanin Peninsula,,5,areas 434
-South West Peninsula,12k,GB,-4.067,50.712,,,Q11832366,4,areas 2500
-Pen. de la Guajira,11k,CO|VE,-71.639,12.053,,Guajira Peninsula,,5,areas 449
-Canisteo Peninsula,10k,AQ,-99.443,-74.341,,,Q2646770,5,areas 930
-Kii Peninsula,9.6k,JP,136.165,33.913,,,Q1053290,5,areas 2507
-Avalon Peninsula,9.5k,CA,-53.121,47.075,,,Q790092,5,areas 2505
-Riiser-Larsen Peninsula,9.4k,AQ,33.435,-69.385,,,Q2681634,5,areas 876
-Westfjords,8.6k,IS,-23.086,65.893,,,Q727267,5,areas 2501
-Minahasa Peninsula,8.5k,ID,124.975,1.175,,,Q2741496,5,areas 2508
-Leizhou Pen.,7.8k,CN,109.947,21.072,,Leizhou Peninsula,Q875712,4,areas 614
-Yorke Peninsula,7.6k,AU,137.693,-34.184,,,Q1422995,5,areas 2502
-Pen. de Azuero,7.1k,PA,-80.619,7.704,,Azuero Peninsula,Q794263,5,areas 450
-King Peninsula,6.4k,AQ,-99.278,-73.282,,,Q2646966,5,areas 929
-Varanger Peninsula,5.9k,NO,29.473,70.456,,,Q911240,6,areas 2542
-Oshima Peninsula,5.7k,JP,140.363,41.935,,,Q1370712,6,areas 2524
-Salento,5.3k,IT,18.325,40.125,Apennine Peninsula,,Q735628,5,areas 2511
-Pen. de Nicoya,5.2k,CR,-85.518,10.173,,Nicoya Peninsula,Q1415043,6,areas 310
-Chalkidiki,4.5k,GR,23.748,40.343,Balkans,,Q204728,5,areas 2510
-Península Valdés,3.9k,AR,-63.883,-42.562,,Valdes Peninsula,Q213237,3,areas 725
-Bear Peninsula,3.5k,AQ,-111.22,-74.59,,,Q2646673,5,areas 931
-Bōsō Peninsula,3.5k,JP,140.256,35.276,,,Q1022115,6,areas 2523
-Istria,3.4k,HR|SI,13.801,45.157,,,Q639912,5,areas 2513
-Martin Peninsula,3.3k,AQ,-114.228,-74.378,,,Q649354,5,areas 932
-Kerch Peninsula,3.1k,UA,35.991,45.255,Crimean Peninsula,,Q2084527,6,areas 2517
-Fleurieu Peninsula,2.9k,AU,138.551,-35.361,,,Q1353372,6,areas 2537
-P’yagina Pen.,2.6k,RU,154.127,59.297,,Pyagina Peninsula,Q4371020,5,areas 442
-Cà Mau Point,2.5k,VN,105.057,8.837,,Cape Cà Mau,Q1394226,3,areas 720
-Kemp Peninsula,2.3k,AQ,-60.774,-72.986,,,Q2680567,5,areas 891
-Médoc,2.3k,FR,-1.056,45.179,,,Q1435049,6,areas 2548
-Absheron Pen.,2.2k,AZ,49.634,40.429,,Absheron peninsula,Q336969,5,areas 435
-Cape Zhelaniya,2.2k,RU,68.041,76.63,,,Q2464613,5,areas 349
-Coromandel,2.1k,NZ,175.714,-37.002,,Coromandel Peninsula,Q763064,5,areas 947
-Paraguaná Peninsula,2.1k,VE,-69.917,11.999,,,Q1851445,6,areas 2539
-Cape Chelyuskin,2k,RU,104.28,77.442,,,Q837325,4,areas 611
-Cotentin Peninsula,2k,FR,-1.67,49.471,,,Q463529,5,areas 2509
-Koni Pen.,1.9k,RU,151.569,59.014,,Koni Peninsula,Q30890769,5,areas 443
-Noto Pen.,1.9k,JP,136.881,36.955,,Noto Peninsula,Q691151,5,areas 438
-Paria Peninsula,1.9k,VE,-62.259,10.662,,,Q1668558,6,areas 2540
-Snæfellsnes,1.9k,IS,-22.466,64.886,,,Q593025,6,areas 2527
-Bruce Peninsula,1.8k,CA,-81.217,44.91,,,Q991438,6,areas 2543
-Cobourg Pen.,1.8k,AU,132.292,-11.327,,Cobourg Peninsula,Q1104735,5,areas 437
-Fife,1.8k,GB,-2.975,56.245,,,Q201149,6,areas 2515
-Gargano,1.8k,IT,15.884,41.743,Apennine Peninsula,,Q763332,6,areas 2520
-Mawson Peninsula,1.8k,AQ,154.031,-68.62,,,Q2680905,6,areas 868
-Ōsumi Peninsula,1.7k,JP,130.909,31.349,,,Q386078,7,areas 2556
-Shimokita Peninsula,1.6k,JP,141.221,41.257,,,Q1321564,6,areas 2525
-Fletcher Peninsula,1.5k,AQ,-88.763,-72.941,,,Q2646682,5,areas 928
-Izu Peninsula,1.4k,JP,138.936,34.864,,,Q822822,6,areas 2522
-Península de Taitao,1.4k,CL,-75.192,-46.482,,Taitailei,Q1521286,5,areas 433
-San Francisco Peninsula,1.4k,US,-122.386,37.5,,,Q1827082,7,areas 2560
-Taman Peninsula,1.4k,RU,36.825,45.193,,,Q216664,6,areas 2516
-Tarkhankut Peninsula,1.4k,UA,32.64,45.468,Crimean Peninsula,,Q2028610,6,areas 2518
-Iveragh Peninsula,1.3k,IE,-9.952,51.908,,,Q1475521,6,areas 2546
-Musandam Peninsula,1.3k,OM|AE,56.281,25.999,,,Q3246200,5,areas 436
-Pen. de Osa,1.2k,CR,-83.519,8.561,,Osa Peninsula,Q2333457,6,areas 309
-Jaffna Peninsula,1.1k,LK,80.187,9.763,,,Q2495624,6,areas 2541
-Rybachy Peninsula,1.1k,RU,32.5,69.775,,,Q973752,7,areas 2549
-Banks Pen.,1k,NZ,172.707,-43.695,,Banks Peninsula,Q806836,5,areas 943
-Cape Cod,1k,US,-70.109,41.763,,,Q49152,6,areas 2519
-Gallipoli Peninsula,900,TR,26.373,40.304,Balkans,,Q192860,5,areas 2512
-Inishowen,860,IE|GB,-7.41,55.221,,,Q1432599,6,areas 2544
-Kintyre,840,GB,-5.645,55.442,,,Q242083,6,areas 2535
-Muravyov-Amursky Peninsula,830,RU,131.989,43.301,,,Q715179,7,areas 2559
-Smith Peninsula,820,AQ,-61.921,-74.352,,,Q2680627,5,areas 892
-Reykjanes,800,IS,-22.732,63.921,,,Q374269,6,areas 2528
-Shiretoko Peninsula,730,JP,145.061,44.042,,,Q629238,6,areas 2526
-Mani Peninsula,700,GR,22.396,36.623,Peloponnese,,Q745295,6,areas 2530
-Tasman Peninsula,680,AU,147.832,-43.057,,,Q1417350,7,areas 2558
-Dingle Peninsula,600,IE,-10.469,52.181,,,Q1127558,6,areas 2545
-Karpaz Peninsula,590,CY,34.375,35.5,,,Q1418724,6,areas 2529
-Wilsons Promontory,500,AU,146.376,-38.972,,,Q1936166,5,areas 439
-Cape Peninsula,480,ZA,18.42,-34.275,,,Q748494,6,areas 2536
-Sithonia,430,GR,23.825,40.11,Chalkidiki,,Q922342,6,areas 2532
-Shimabara Peninsula,420,JP,130.284,32.691,,,Q522605,7,areas 2557
-Athos peninsula,390,GR,24.327,40.134,Chalkidiki,,Q18524242,6,areas 2533
-Llŷn Peninsula,380,GB,-4.43,52.909,,,Q1541249,6,areas 2547
-Cap Corse,370,FR,9.4,42.875,,,Q858102,7,areas 2554
-Kassandra Peninsula,360,GR,23.397,40.039,Chalkidiki,,Q2625955,6,areas 2531
-Pelješac,360,HR|BA,17.419,42.944,,,Q725896,6,areas 2534
-Ardnamurchan,250,GB,-6.115,56.731,,,Q639680,7,areas 2553
-Sorrento Peninsula,240,IT,14.5,40.609,Apennine Peninsula,,Q59116,6,areas 2521
-Wirral Peninsula,230,GB,-3.048,53.341,,,Q1191558,7,areas 2551
-Otago Pen.,220,NZ,170.662,-45.806,,Otago Peninsula,Q43849,5,areas 950
-Gower Peninsula,190,GB,-4.252,51.596,,,Q1141148,7,areas 2550
-Miura Peninsula,180,JP,139.635,35.23,,,Q536757,7,areas 2555
-Hanko Peninsula,170,FI,23.075,59.875,,,Q1575641,7,areas 2561
-Sõrve Peninsula,170,EE,22.075,57.985,,,Q1634832,7,areas 2562
-The Lizard,160,GB,-5.195,50.015,South West Peninsula,,Q602760,7,areas 2552
+name,area_km2,countries,lon,lat,part_of,name_en,rank,shapes,wikidata
+Ungava Peninsula,260k,CA,-74.059,59.486,Labrador Peninsula,,4,areas 607,Q84127
+Antarctic Peninsula,190k,AQ,-64.556,-71.338,,,1,areas 890,Q185605
+Lower Peninsula of Michigan,150k,US,-84.6,43.78,,,4,areas 2495,Q3596
+Arnhem Land,130k,AU,133.89,-13.478,,,3,areas 717,
+Taymyr Peninsula,130k,RU,103.309,75.22,,,2,areas 781,Q37056
+Yamal Peninsula,120k,RU,70.038,70.658,,,2,areas 782,Q488266
+Chukchi Peninsula,110k,RU,-177.351,66.908,,,4,areas 604,Q1002
+Cape York Peninsula,77k,AU,142.543,-13.762,,,3,areas 716,Q233770
+Upper Peninsula of Michigan,73k,US,-87.325,46.445,,,4,areas 2494,Q1338
+Melville Peninsula,60k,CA,-83.777,68.038,,,4,areas 606,Q1352266
+Eyre Peninsula,58k,AU,135.808,-33.434,,,4,areas 2496,Q1385889
+Bird's Head Peninsula,56k,ID,132.213,-1.404,,,4,areas 2497,Q646290
+Kathiawar Pen.,51k,IN,70.886,21.773,,Kathiawar,4,areas 613,Q1408929
+Mangyshlak Peninsula,51k,KZ,52.517,44.402,,,5,areas 2504,Q1474188
+Gyda Peninsula,48k,RU,77.281,70.079,,,4,areas 610,
+Cumberland Peninsula,43k,CA,-66.065,67.119,,,4,areas 605,Q3815319
+Shandong Pen.,41k,CN,119.662,36.528,,Shandong Peninsula,3,areas 726,Q858306
+Edward VII Peninsula,37k,AQ,-151.203,-78.497,,King Edward VII Land,4,areas 901,Q1253855
+Peary Land,37k,GL,-31.0,82.801,,,5,areas 2512,Q1484427
+Taz Pen.,34k,RU,75.943,67.778,,Taz Peninsula,5,areas 348,Q1878522
+Boothia Peninsula,32k,CA,-94.097,70.609,,,5,areas 444,Q893152
+Datu Pen.,27k,ID|MY,109.743,1.126,,Dau Peninsula,5,areas 440,Q7446846
+Brittany Peninsula,25k,FR,-3.601,48.14,,,4,areas 2527,Q11832360
+Gaspé Peninsula,23k,CA,-65.373,48.641,,,4,areas 608,Q151559
+Kenai Peninsula,23k,US,-150.512,60.266,,,5,areas 447,Q60010
+Taygonos Pen.,20k,RU,160.922,61.596,,Taygonos,5,areas 441,Q766931
+Meta Incognita Pen.,19k,CA,-68.808,62.944,,Meta Incognita Peninsula,5,areas 446,Q3307186
+Olympic Peninsula,17k,US,-123.911,47.623,,,5,areas 2501,Q780293
+Northland Peninsula,16k,NZ,173.979,-35.367,,,4,areas 2528,Q1474429
+Huon Peninsula,15k,PG,147.261,-6.105,,,6,areas 2538,Q1350254
+Delmarva Peninsula,14k,US,-75.51,38.563,,,5,areas 2502,Q1044515
+Foxe Pen.,13k,CA,-76.901,64.837,,Foxe Peninsula,5,areas 445,Q1440216
+Kanin Pen.,12k,RU,44.927,68.056,,Kanin Peninsula,5,areas 434,
+South West Peninsula,12k,GB,-4.067,50.712,,,4,areas 2498,Q11832366
+Pen. de la Guajira,11k,CO|VE,-71.639,12.053,,Guajira Peninsula,5,areas 449,
+Avalon Peninsula,10k,CA,-53.121,47.075,,,5,areas 2503,Q790092
+Canisteo Peninsula,10k,AQ,-99.443,-74.341,,,5,areas 930,Q2646770
+Kii Peninsula,9.6k,JP,136.165,33.913,,,5,areas 2505,Q1053290
+Riiser-Larsen Peninsula,9.4k,AQ,33.435,-69.385,,,5,areas 876,Q2681634
+Westfjords,8.6k,IS,-23.086,65.893,,,5,areas 2499,Q727267
+Minahasa Peninsula,8.5k,ID,124.975,1.175,,,5,areas 2506,Q2741496
+Leizhou Pen.,7.8k,CN,109.947,21.072,,Leizhou Peninsula,4,areas 614,Q875712
+Yorke Peninsula,7.6k,AU,137.693,-34.184,,,5,areas 2500,Q1422995
+Pen. de Azuero,7.1k,PA,-80.619,7.704,,Azuero Peninsula,5,areas 450,Q794263
+King Peninsula,6.4k,AQ,-99.278,-73.282,,,5,areas 929,Q2646966
+Oshima Peninsula,6.2k,JP,140.363,41.935,,,6,areas 2522,Q1370712
+Varanger Peninsula,5.9k,NO,29.473,70.456,,,6,areas 2542,Q911240
+Salento,5.3k,IT,18.325,40.125,Apennine Peninsula,,5,areas 2509,Q735628
+Chalkidiki,4.5k,GR,23.748,40.343,Balkans,,5,areas 2508,Q204728
+Península Valdés,3.9k,AR,-63.883,-42.562,,Valdes Peninsula,3,areas 725,Q213237
+Bear Peninsula,3.5k,AQ,-111.22,-74.59,,,5,areas 931,Q2646673
+Bōsō Peninsula,3.5k,JP,140.256,35.276,,,6,areas 2521,Q1022115
+Istria,3.4k,HR|SI,13.801,45.157,,,5,areas 2511,Q639912
+Martin Peninsula,3.3k,AQ,-114.228,-74.378,,,5,areas 932,Q649354
+Kerch Peninsula,3.1k,UA,35.991,45.255,Crimean Peninsula,,6,areas 2515,Q2084527
+Fleurieu Peninsula,2.9k,AU,138.551,-35.361,,,6,areas 2537,Q1353372
+P’yagina Pen.,2.6k,RU,154.127,59.297,,Pyagina Peninsula,5,areas 442,Q4371020
+Cà Mau Point,2.5k,VN,105.057,8.837,,Cape Cà Mau,3,areas 720,Q1394226
+Kemp Peninsula,2.3k,AQ,-60.774,-72.986,,,5,areas 891,Q2680567
+Médoc,2.3k,FR,-1.056,45.179,,,6,areas 2548,Q1435049
+Absheron Pen.,2.2k,AZ,49.634,40.429,,Absheron peninsula,5,areas 435,Q336969
+Cape Zhelaniya,2.2k,RU,68.041,76.63,,,5,areas 349,Q2464613
+Coromandel,2.1k,NZ,175.714,-37.002,,Coromandel Peninsula,5,areas 947,Q763064
+Paraguaná Peninsula,2.1k,VE,-69.917,11.999,,,6,areas 2539,Q1851445
+Cotentin Peninsula,2k,FR,-1.67,49.471,,,5,areas 2507,Q463529
+Cape Chelyuskin,1.9k,RU,104.28,77.442,,,4,areas 611,Q837325
+Koni Pen.,1.9k,RU,151.569,59.014,,Koni Peninsula,5,areas 443,Q30890769
+Noto Pen.,1.9k,JP,136.881,36.955,,Noto Peninsula,5,areas 438,Q691151
+Paria Peninsula,1.9k,VE,-62.259,10.662,,,6,areas 2540,Q1668558
+Snæfellsnes,1.9k,IS,-22.466,64.886,,,6,areas 2525,Q593025
+Bruce Peninsula,1.8k,CA,-81.217,44.91,,,6,areas 2543,Q991438
+Cobourg Pen.,1.8k,AU,132.292,-11.327,,Cobourg Peninsula,5,areas 437,Q1104735
+Fife,1.8k,GB,-2.975,56.245,,,6,areas 2513,Q201149
+Gargano,1.8k,IT,15.884,41.743,Apennine Peninsula,,6,areas 2518,Q763332
+Liaodong Pen.,1.8k,CN,123.24,40.44,,Liaodong Peninsula,4,areas 612,Q326917
+Mawson Peninsula,1.8k,AQ,154.031,-68.62,,,6,areas 868,Q2680905
+Ōsumi Peninsula,1.7k,JP,130.909,31.349,,,7,areas 2556,Q386078
+Shimokita Peninsula,1.6k,JP,141.221,41.257,,,6,areas 2523,Q1321564
+Fletcher Peninsula,1.5k,AQ,-88.763,-72.941,,,5,areas 928,Q2646682
+Izu Peninsula,1.4k,JP,138.936,34.864,,,6,areas 2520,Q822822
+San Francisco Peninsula,1.4k,US,-122.386,37.5,,,7,areas 2560,Q1827082
+Taman Peninsula,1.4k,RU,36.825,45.193,,,6,areas 2514,Q216664
+Tarkhankut Peninsula,1.4k,UA,32.64,45.468,Crimean Peninsula,,6,areas 2516,Q2028610
+Iveragh Peninsula,1.3k,IE,-9.952,51.908,,,6,areas 2546,Q1475521
+Musandam Peninsula,1.3k,OM|AE,56.281,25.999,,,5,areas 436,Q3246200
+Jaffna Peninsula,1.2k,LK,80.187,9.763,,,6,areas 2541,Q2495624
+Pen. de Osa,1.2k,CR,-83.519,8.561,,Osa Peninsula,6,areas 309,Q2333457
+Banks Pen.,1.1k,NZ,172.707,-43.695,,Banks Peninsula,5,areas 943,Q806836
+Rybachy Peninsula,1.1k,RU,32.5,69.775,,,7,areas 2549,Q973752
+Cape Cod,1k,US,-70.109,41.763,,,6,areas 2517,Q49152
+Gallipoli Peninsula,900,TR,26.373,40.304,Balkans,,5,areas 2510,Q192860
+Kintyre,880,GB,-5.645,55.442,,,6,areas 2535,Q242083
+Inishowen,870,IE|GB,-7.41,55.221,,,6,areas 2544,Q1432599
+Muravyov-Amursky Peninsula,830,RU,131.989,43.301,,,7,areas 2559,Q715179
+Smith Peninsula,820,AQ,-61.921,-74.352,,,5,areas 892,Q2680627
+Reykjanes,800,IS,-22.732,63.921,,,6,areas 2526,Q374269
+Shiretoko Peninsula,730,JP,145.061,44.042,,,6,areas 2524,Q629238
+Mani Peninsula,700,GR,22.396,36.623,Peloponnese,,6,areas 2530,Q745295
+Tasman Peninsula,700,AU,147.832,-43.057,,,7,areas 2558,Q1417350
+Dingle Peninsula,600,IE,-10.469,52.181,,,6,areas 2545,Q1127558
+Karpaz Peninsula,590,CY,34.375,35.5,,,6,areas 2529,Q1418724
+Pen. de Nicoya,570,CR,-85.518,10.173,,Nicoya Peninsula,6,areas 310,Q1415043
+Cape Peninsula,480,ZA,18.42,-34.275,,,6,areas 2536,Q748494
+Shimabara Peninsula,440,JP,130.284,32.691,,,7,areas 2557,Q522605
+Sithonia,430,GR,23.825,40.11,Chalkidiki,,6,areas 2532,Q922342
+Athos peninsula,390,GR,24.327,40.134,Chalkidiki,,6,areas 2533,Q18524242
+Llŷn Peninsula,380,GB,-4.43,52.909,,,6,areas 2547,Q1541249
+Cap Corse,370,FR,9.4,42.875,,,7,areas 2554,Q858102
+Kassandra Peninsula,360,GR,23.397,40.039,Chalkidiki,,6,areas 2531,Q2625955
+Pelješac,360,HR|BA,17.419,42.944,,,6,areas 2534,Q725896
+Ardnamurchan,250,GB,-6.115,56.731,,,7,areas 2553,Q639680
+Sorrento Peninsula,240,IT,14.5,40.609,Apennine Peninsula,,6,areas 2519,Q59116
+Wirral Peninsula,230,GB,-3.048,53.341,,,7,areas 2551,Q1191558
+Otago Pen.,220,NZ,170.662,-45.806,,Otago Peninsula,5,areas 950,Q43849
+Gower Peninsula,190,GB,-4.252,51.596,,,7,areas 2550,Q1141148
+Miura Peninsula,180,JP,139.635,35.23,,,7,areas 2555,Q536757
+Hanko Peninsula,170,FI,23.075,59.875,,,7,areas 2561,Q1575641
+Sõrve Peninsula,170,EE,22.075,57.985,,,7,areas 2562,Q1634832
+The Lizard,170,GB,-5.195,50.015,South West Peninsula,,7,areas 2552,Q602760
+Península de Taitao,94,CL,-75.192,-46.482,,Taitailei,5,areas 433,Q1521286
+Wilsons Promontory,11,AU,146.376,-38.972,,,5,areas 439,Q1936166
+Seward Peninsula,10,US,-164.721,65.503,,,5,areas 448,Q971586

@@ -4,34 +4,33 @@
 # am superlative` -- the dictionary's (code/tools/deutsch/check.py: the same); an empty line ends a group.
 
 another word:
-gut       = besser / am besten
-viel      = mehr / am meisten
-gern      = lieber / am liebsten
 bald      = eher / am ehesten
+gern      = lieber / am liebsten
+gut       = besser / am besten
 hoch      = höher / am höchsten
 nah       = näher / am nächsten
 oft       = öfter / am häufigsten
+sehr      = mehr / am meisten
+viel      = mehr / am meisten
 
 umlaut:
-groß      = größer / am größten
 alt       = älter / am ältesten
-jung      = jünger / am jüngsten
-lang      = länger / am längsten
-kurz      = kürzer / am kürzesten
-warm      = wärmer / am wärmsten
-kalt      = kälter / am kältesten
-stark     = stärker / am stärksten
-schwach   = schwächer / am schwächsten
-arm       = ärmer / am ärmsten
-krank     = kränker / am kränksten
-gesund    = gesünder / am gesündesten
-ungesund  = ungesünder / am ungesündesten
-hart      = härter / am härtesten
-scharf    = schärfer / am schärfsten
-klug      = klüger / am klügsten
-dumm      = dümmer / am dümmsten
-schwarz   = schwärzer / am schwärzesten
-grob      = gröber / am gröbsten
-fromm     = frömmer / am frömmsten
 arg       = ärger / am ärgsten
-bang      = bänger / am bängsten
+arm       = ärmer / am ärmsten
+dumm      = dümmer / am dümmsten
+gesund    = gesünder / am gesündesten
+grob      = gröber / am gröbsten
+groß      = größer / am größten
+hart      = härter / am härtesten
+jung      = jünger / am jüngsten
+kalt      = kälter / am kältesten
+klug      = klüger / am klügsten
+krank     = kränker / am kränksten
+kurz      = kürzer / am kürzesten
+lang      = länger / am längsten
+rot       = röter / am rötesten
+scharf    = schärfer / am schärfsten
+schwach   = schwächer / am schwächsten
+schwarz   = schwärzer / am schwärzesten
+stark     = stärker / am stärksten
+warm      = wärmer / am wärmsten

@@ -122,15 +122,24 @@ export function cityDots(ids, states = false, land = null) {
     let g = groups.get(unit); if (!g) groups.set(unit, g = [[], [], []]);
     g[kind].push([x, y, r]);
   }
-  for (const [unit, g] of [...groups].sort((a, b) => !a[0] - !b[0])) {   // (the clipped first, the small dots over them)
+  // (the lakes over the clipped circles: traced once, clipped to all of those circles -- 2026-12-17: once per state,
+  //  every lake in view each time, they had cost most of a frame over Europe)
+  const clipped = [], sorted = [...groups].sort((a, b) => !a[0] - !b[0]);
+  for (const [unit, g] of sorted) {                                   // (the clipped first, the small dots over them)
     if (unit) { ctx.save(); land.clip(unit); }
     ctx.lineWidth = 1;
     for (const [k, c] of [[0, "city"], [1, "state"], [2, "country"]]) {   // (the capitals after the others, on top)
       const list = g[k].sort((a, b) => b[2] - a[2]);                  // (the larger first: a town's circle on a big city's)
       ctx.fillStyle = ink(c); ctx.strokeStyle = ink(c + "Edge");
       for (const [x, y, r] of list) { ctx.beginPath(); ctx.arc(x, y, r + 0.5, 0, 7); ctx.fill(); ctx.stroke(); }   // (the edge just outside the fill)
+      if (unit) clipped.push(...list);
     }
-    if (unit) { land.lakes(); ctx.restore(); }
+    if (unit) ctx.restore();
+    if (unit && unit === sorted.findLast(([u]) => u)?.[0] && clipped.length) {   // (after the last clipped state, before the small dots)
+      ctx.save(); ctx.beginPath();
+      for (const [x, y, r] of clipped) { ctx.moveTo(x + r + 1.5, y); ctx.arc(x, y, r + 1.5, 0, 7); }
+      ctx.clip(); land.lakes(); ctx.restore();
+    }
   }
 }
 // CONURBATIONS (data/map/cities.csv "{Ruhr} ...", data.js citiesOf): a super-city shown as one -- from the zoom its people

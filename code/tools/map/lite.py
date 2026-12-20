@@ -39,7 +39,7 @@ code/html/map.html reads it into typed arrays (parseLite; the map loads only the
 import unicodedata, os, re, sys, csv, io, json, heapq, collections
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import wdnames, thin, lists
+import wdnames, thin, lists, islandgroups
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..")
 FILES = ["world", "rivers", "transport", "roads", "bio", "history", "parks"]
@@ -523,6 +523,101 @@ def insert_points(q, cuts):
     return np.vstack(out)
 
 
+PART_KM = 0.5   # (continent_parts: an unnamed piece of land this near a continent is of it)
+def continent_parts(t, sc, tr):
+    """(2026-12-17, the user's: "Chukotka and Peloponnese get cut off in focus mode -- should be part of the continental
+    outline that is always on") a piece of land of no name, and of no island area, within PART_KM of a continent -- cut
+    from it by a canal (the Peloponnese at Corinth) or by the 180th meridian (Chukotka's east) -- is moved from the
+    islands to the continents, under the continent's name: the F key hides islands, never the continents"""
+    import shapely
+    from scipy.spatial import cKDTree
+    O = t["objects"]
+    if "continents" not in O or "islands" not in O:
+        return
+    def outer(g):
+        polys = [g["arcs"]] if g["type"] == "Polygon" else g["arcs"] if g["type"] == "MultiPolygon" else []
+        for poly in polys[:1]:
+            return np.vstack([(t["arcs"][a] if a >= 0 else t["arcs"][~a][::-1]) for a in poly[0]]) * sc + tr
+        return None
+    def xy(ll):                                              # (on a plane true to scale here and there: km)
+        return np.column_stack((ll[:, 0] * KM_LAT * np.cos(np.radians(ll[:, 1])), ll[:, 1] * KM_LAT))
+    pts, owner = [], []
+    for ci, g in enumerate(O["continents"]["geometries"]):
+        r = outer(g)
+        if r is None:
+            continue
+        for shift in (0, 360, -360):                         # (across the 180th meridian too)
+            q = r if not shift else r[np.abs(r[:, 0] + shift) <= 181] + [shift, 0]
+            if len(q):
+                pts.append(q); owner.append(np.full(len(q), ci))
+    P = np.vstack(pts); own = np.concatenate(owner)
+    tree = cKDTree(xy(P))
+    def outers(g):                                           # (every part of an island area: Cape Breton's are five)
+        polys = [g["arcs"]] if g["type"] == "Polygon" else g["arcs"] if g["type"] == "MultiPolygon" else []
+        rs = [np.vstack([(t["arcs"][a] if a >= 0 else t["arcs"][~a][::-1]) for a in poly[0]]) * sc + tr for poly in polys if poly]
+        ps = [shapely.Polygon(r) for r in rs if len(r) >= 4]
+        return shapely.MultiPolygon(ps).buffer(0) if ps else None
+    named = [m for g in (O.get("areas") or {}).get("geometries", [])
+             if (g.get("properties") or {}).get("kind") in ("island", "islands") for m in [outers(g)] if m is not None and not m.is_empty]
+    ntree = shapely.STRtree(named) if named else None
+    move = []
+    for i, g in enumerate(O["islands"]["geometries"]):
+        if (g.get("properties") or {}).get("name"):
+            continue
+        r = outer(g)
+        if r is None or len(r) < 4:
+            continue
+        d, j = tree.query(xy(r), distance_upper_bound=PART_KM)
+        hit = np.isfinite(d)
+        if not hit.any():
+            continue
+        if ntree is not None:
+            pt = shapely.Polygon(r).representative_point()
+            if len(ntree.query(pt, predicate="within")):
+                continue                                     # (Borneo's land: named by an island area)
+        move.append((i, int(own[j[hit][0]])))
+    if not move:
+        return
+    cont = O["continents"]["geometries"]
+    for i, ci in move:
+        g = O["islands"]["geometries"][i]
+        g["properties"] = {"name": (cont[ci].get("properties") or {}).get("name")}
+        cont.append(g)
+    gone = {i for i, _ in move}
+    O["islands"]["geometries"] = [g for i, g in enumerate(O["islands"]["geometries"]) if i not in gone]
+    print(f"world: {len(move):,} unnamed pieces of land by a continent made part of it", flush=True)
+
+
+def drop_inside_out(t, kept, sc, tr, name):
+    """(2026-12-17: a 4-point speck in Glacier Bay, -136.5 58.3, came out of the thinning wound the other way -- d3 took
+    it for the whole globe but it and flooded the full map, the sea land-coloured, in focus all of it painted water;
+    small.py had this guard for its copies, the full copy not) a polygon's piece that d3 would read as over half the
+    globe is dropped from its row; the row stays (lists name rows by number), with no arcs if nothing is left"""
+    import geo
+    def coords(a):
+        i = a if a >= 0 else ~a
+        if kept[i] is None:
+            return None
+        q = t["arcs"][i][kept[i]] * sc + tr
+        return q if a >= 0 else q[::-1]
+    dropped = 0
+    for o in t["objects"].values():
+        for g in o.get("geometries", []):
+            if g.get("type") not in ("Polygon", "MultiPolygon") or not g.get("arcs"):
+                continue
+            polys = [g["arcs"]] if g["type"] == "Polygon" else g["arcs"]
+            keep = []
+            for p in polys:
+                rings = [[coords(a) for a in r] for r in p]
+                if any(c is None for r in rings for c in r) or geo.d3_area([np.vstack(r) for r in rings if r]) <= 2 * np.pi:
+                    keep.append(p)
+            if len(keep) < len(polys):
+                dropped += len(polys) - len(keep)
+                g["type"], g["arcs"] = ("MultiPolygon", keep) if len(keep) != 1 else ("Polygon", keep[0])
+    if dropped:
+        print(f"{name}: {dropped:,} polygons inside out after thinning, dropped", flush=True)
+
+
 def lighten(name, height_km, tri_km2, base=None):
     """local/map/full/NAME.topo.json -> generated/map/NAME.txt; base: (its name, its topology, the indices kept of its arcs) when NAME
     takes stretches of it (share()) -> the indices kept of each arc"""
@@ -532,6 +627,8 @@ def lighten(name, height_km, tri_km2, base=None):
         return None
     scale, translate = t["transform"]["scale"], t["transform"]["translate"]
     sc, tr = np.array(scale), np.array(translate)
+    if name == "world":
+        continent_parts(t, sc, tr)
     before = after = 0
     lines = []
     print(f"{name}: {start_west(t):,} closed arcs made to start at their westmost point", flush=True)
@@ -814,8 +911,11 @@ def lighten(name, height_km, tri_km2, base=None):
         own(np.vstack((start, q[pos + 1:] if pos < len(q) - 1 else q[-1:])), True)
         kept.append(None)
         lines.append(" ".join(toks))
+    drop_inside_out(t, kept, sc, tr, name)
     if name == "world":
-        named_files(t, sc, tr)
+        water = [g for g in t["objects"].get("areas", {"geometries": []})["geometries"] if (g.get("properties") or {}).get("mask") == "water"]
+        named_files(t, sc, tr)                            # (the seas' areas measured as they are: less their islands)
+        open_seas(water, t, sc, tr)
     if name == "rivers":
         river_list(t)
     apart = APART.get(name, [])
@@ -975,26 +1075,11 @@ NAMED_COLS = ["name", "kind", "area_km2", "countries", "lon", "lat", "part_of", 
               "rank", "mask", "src", "shapes"]
 
 
-# (2026-12-15, the user's: "organize islands in files by countries (if shared, pick larger country by area)") the islands'
-# rows grouped as the cities' are -- "[DK] Denmark", the countries by name, each one's islands the largest first; an island
-# of several countries under the largest of them (Borneo: Indonesia; Ireland: the United Kingdom); of none, "[ZZ]"
-def country_info(t):
-    """iso -> (name, km2) of the world's countries (world.topo.json's @countries)"""
-    out = {}
-    for g in t["objects"]["countries"]["geometries"]:
-        p = g.get("properties") or {}
-        if p.get("iso"): out[p["iso"]] = (p.get("name") or p["iso"], float(p.get("area_km2") or 0))
-    return out
-
-
-def by_country(rows, ci, info):
-    """rows (lists; `ci` the index of their `countries`) -> [(group line, [rows])], the groups by name, each in the rows' order"""
-    groups = collections.defaultdict(list)
-    for r in rows:
-        isos = [x for x in str(r[ci]).split("|") if x]
-        groups[max(isos, key=lambda c: info.get(c, ("", 0))[1]) if isos else "ZZ"].append(r)
-    name = lambda c: info.get(c, ("no country",))[0]
-    return [(f"[{c}] {name(c)}", groups[c]) for c in sorted(groups, key=lambda c: (c == "ZZ", name(c).lower()))]
+# (2026-12-19, the user's: "instead of countries group islands by seas") the islands' rows grouped by sea: islandgroups.py
+ISLANDS_NOTE = ("# <Mediterranean Sea>: the sea its islands are in or on the shore of, its largest (<South America>: a continent's coast's,\n"
+                "#   <Pacific Ocean>: an ocean's; code/tools/map/islandgroups.py); \"- Gozo [Maltese Islands]\": an island under its archipelago\n"
+                "# {Patagonian Archipelago} Wellington Archipelago; Chiloé Archipelago: written by hand -- an archipelago of archipelagos\n"
+                "#   (rows of the list, or other such lines); a row of its name, with islands under it, may be there too\n")
 
 
 # (2026-12-15, the user's: "rivers and lakes organize by continents") the rivers' and the lakes' rows grouped by
@@ -1121,6 +1206,27 @@ def archipelagos(rs, cols):
     return rs, {i: row_of[a] for i, a in pick.items()}
 
 
+# (2026-12-19, the user's: "islands are still within ocean/sea boundaries - we discussed they should just be drawn on top
+# but ocean/sea/similar water area should have only outer boundary") A SEA WITHOUT ITS ISLANDS' HOLES: a water area's
+# rings but its outer ones dropped -- an island is land drawn over the sea, not a hole in it, so the sea's outline (a
+# selection's, a ranking's, a group's) goes round the sea, not round each of its islands. A hole of SEA_HOLE_KM2 or more
+# is the sea's own shore (the Southern Ocean round Antarctica) and stays. Its area (seas.csv) is measured before, less them.
+SEA_HOLE_KM2 = 5e6
+def open_seas(water, t, sc, tr):
+    from pyproj import Geod
+    geod, dropped = Geod(ellps="WGS84"), 0
+    def km2(ring):
+        pts = np.vstack([(t["arcs"][a] if a >= 0 else t["arcs"][~a][::-1]) for a in ring]) * sc + tr
+        return abs(geod.polygon_area_perimeter(pts[:, 0], pts[:, 1])[0]) / 1e6
+    for g in water:
+        polys = [g["arcs"]] if g["type"] == "Polygon" else g["arcs"] if g["type"] == "MultiPolygon" else []
+        for poly in polys:
+            keep = [r for r in poly[1:] if km2(r) >= SEA_HOLE_KM2]
+            dropped += len(poly) - 1 - len(keep)
+            poly[1:] = keep
+    print(f"seas: {dropped:,} islands' holes dropped from {len(water)} water areas (drawn over them as land)", flush=True)
+
+
 def named_files(t, sc, tr):
     """write data/map/islands.csv... from the world's @areas and @islands, and leave those rows only their shapes"""
     import shapely
@@ -1169,7 +1275,7 @@ def named_files(t, sc, tr):
         hit = tree.query(pts, predicate="intersects")
         got = collections.Counter(C[i][0] for i in hit[1])
         return [iso for iso, n in got.most_common() if n >= 0.01 * len(pts)]
-    items, by = [], {}
+    items, by, token_G = [], {}, {}
     for obj in ("areas", "islands"):
         for ri, g in enumerate(t["objects"][obj]["geometries"]):
             p = g.get("properties") or {}
@@ -1179,6 +1285,7 @@ def named_files(t, sc, tr):
             kind = p.get("kind") or "island"
             key = ("wd", p["wikidata"], "island" if kind == "island" else kind) if p.get("wikidata") else ("name", obj, p["name"], kind)
             G = shape(g)
+            token_G[f"{obj} {ri}"] = G                    # (the islands' groups by sea: islandgroups.py)
             if key not in by:
                 by[key] = {"p": p, "kind": kind, "mask": p.get("mask") or "land", "shapes": [], "G": [], "km2": 0.0, "big": -1}
                 items.append(by[key])
@@ -1300,6 +1407,8 @@ def named_files(t, sc, tr):
         out.write(f"# data/map/{f}.csv -- {what} (code/tools/map/lite.py, from local/map/full/world.topo.json): a row an item, the largest first;\n"
                   "# area_km2 as the map draws it; countries: its ISO codes, most of it first; lon/lat: where its name goes;\n"
                   "# shapes: its rows in generated/map/world.txt (\"areas 12\": @areas, row 12)\n")
+        if f == "islands":
+            out.write(ISLANDS_NOTE)
         # (a column the same in every row said once, "# every row: kind desert, mask land"; one empty in all, not at all)
         same = {c: rs[0][k] for k, c in enumerate(cols) if c not in ("name", "shapes", "keep") and len({str(r[k]) for r in rs}) == 1}
         if any(v != "" for v in same.values()):
@@ -1307,28 +1416,20 @@ def named_files(t, sc, tr):
         keep = [k for k, c in enumerate(cols) if c not in same]
         w = csv.writer(out, lineterminator="\n")
         w.writerow([cols[k] for k in keep])
-        if f == "islands":                                   # (by country: by_country; an archipelago's islands under it: archipelagos)
+        if f == "islands":                                   # (by sea: islandgroups.py; an archipelago's islands under it: archipelagos)
             ni = cols.index("name")
             main_keys = lists._keys(lists.texts(f)[0])[0] if lists.exists(f) else set()
             kc = [cols[k] for k in keep]
             in_main = {id(r): lists.key(kc, [r[k] for k in keep]) in main_keys for r in rs}
             def row(r, name):
                 return [name if k == ni else r[k] for k in keep]
-            for line, grs in by_country(rs, cols.index("countries"), country_info(t)):
-                out.write(line + "\n")
-                here = {id(r) for r in grs}
-                under = collections.defaultdict(list)
-                for r in grs:
-                    b = up.get(id(r))
-                    if b is not None and id(b) in here and in_main[id(b)] == in_main[id(r)]:
-                        under[id(b)].append(r)
-                for r in grs:
-                    b = up.get(id(r))
-                    if b is not None and id(b) in here and in_main[id(b)] == in_main[id(r)]:
-                        continue
-                    w.writerow(row(r, r[ni] + (f" [{b[ni]}]" if b is not None else "")))
-                    for u in under[id(r)]:
-                        w.writerow(row(u, f"- {u[ni]} [{r[ni]}]"))
+            import shapely
+            mainland = shapely.simplify(shapely.union_all([shapely.make_valid(G) for g in t["objects"]["continents"]["geometries"]
+                                                            for G in [shape(g)] if G is not None]), 0.02)
+            islandgroups.place_of = lambda r: (float(r[cols.index("lon")]), float(r[cols.index("lat")]))
+            group_of = islandgroups.groups(rs, lambda r: r[ni], lambda r: r[cols.index("shapes")], lambda r: lists.long(r[2]) or 0,
+                                           up, token_G.get, continent_at(), mainland)
+            islandgroups.write(w, out, rs, ni, group_of, up, in_main, row, islandgroups.hand_lines() if lists.exists(f) else ())
         else:
             w.writerows([[r[k] for k in keep] for r in rs])
         lists.save(f, out.getvalue())

@@ -7,852 +7,852 @@
 # {Ruhr} Moers; Duisburg; ...: a conurbation, written by hand -- a super-city of those cities of its group, one from afar;
 #   under a country's line, of the whole country's cities, another's with its code after it: Hong Kong [HK]
 # main: the rows moved here by hand from the .more.csv beside it -- the most important; the page reads this file first
-name,lon,lat,population,place,capital,region,name_local,wikidata,osm,keep
+name,lon,lat,population,place,capital,region,name_local,rivers,wikidata,osm,keep
 
 [AF] Afghanistan
-Kabul,69.185,34.527,5.3M,city,country,AF-KAB,,Q5838,node/21716195,
-Kandahar,65.716,31.621,610k,city,state,AF-KAN,,Q45604,node/97993575,
-Mazar-i-Sharif,67.111,36.709,570k,city,state,AF-BAL,,Q130469,node/2396275966,
-Herat,62.216,34.349,350k,city,state,AF-HER,,Q45313,node/312432807,
+Kabul,69.185,34.527,5.3M,city,country,AF-KAB,,Kabul,Q5838,node/21716195,
+Kandahar,65.716,31.621,610k,city,state,AF-KAN,,,Q45604,node/97993575,
+Mazar-i-Sharif,67.111,36.709,570k,city,state,AF-BAL,,,Q130469,node/2396275966,
+Herat,62.216,34.349,350k,city,state,AF-HER,,,Q45313,node/312432807,
 
 [AL] Albania
-Tirana,19.818,41.328,560k,city,country,AL-11,Tiranë,Q19689,node/1835254686,
+Tirana,19.818,41.328,560k,city,country,AL-11,Tiranë,,Q19689,node/1835254686,
 
 [DZ] Algeria
-Algiers,3.059,36.773,3.4M,city,country,DZ-16,,Q3561,node/299617915,
-Oran,-0.65,35.704,920k,city,state,DZ-31,,Q131818,node/27565103,
+Algiers,3.059,36.773,3.4M,city,country,DZ-16,,,Q3561,node/299617915,
+Oran,-0.65,35.704,920k,city,state,DZ-31,,,Q131818,node/27565103,
 
 [AO] Angola
-Luanda,13.244,-8.827,11M,city,country,AO-LUA,,Q3897,node/27564941,
-Huambo,15.735,-12.777,1.9M,city,state,AO-HUA,,Q207322,node/279010032,
+Luanda,13.244,-8.827,11M,city,country,AO-LUA,,,Q3897,node/27564941,
+Huambo,15.735,-12.777,1.9M,city,state,AO-HUA,,,Q207322,node/279010032,
 
 [AR] Argentina
-Buenos Aires,-58.389,-34.61,14M,city,country,AR-C,,Q1486,node/81590481,
-Cordoba,-64.183,-31.417,1.7M,city,state,AR-X,Córdoba,Q44210,node/2466067279,
-Rosario,-60.662,-32.959,1.6M,city,,AR-S,,Q52535,node/198417773,
-Mendoza,-68.845,-32.889,1.6M,city,state,AR-M,,Q44237,node/198403560,
+Buenos Aires,-58.389,-34.61,14M,city,country,AR-C,,Río de la Plata,Q1486,node/81590481,
+Cordoba,-64.183,-31.417,1.7M,city,state,AR-X,Córdoba,Primero,Q44210,node/2466067279,
+Rosario,-60.662,-32.959,1.6M,city,,AR-S,,Paraná,Q52535,node/198417773,
+Mendoza,-68.845,-32.889,1.6M,city,state,AR-M,,,Q44237,node/198403560,
 
 [AM] Armenia
-Yerevan,44.513,40.178,1.4M,city,country,AM-ER,Երևան,Q1953,node/130040361,
+Yerevan,44.513,40.178,1.4M,city,country,AM-ER,Երևան,,Q1953,node/130040361,
 
 [AU] Australia
-Sydney,151.208,-33.87,4.7M,city,state,AU-NSW,,Q3130,node/13766899,
-Melbourne,144.963,-37.814,4.6M,city,state,AU-VIC,,Q3141,node/21579127,
-Brisbane,153.024,-27.469,2.3M,city,state,AU-QLD,,Q34932,node/1546628274,
-Perth,115.861,-31.956,2M,city,state,AU-WA,,Q3183,node/29277817,
-Adelaide,138.6,-34.928,1.2M,city,state,AU-SA,,Q5112,node/941125358,
-Canberra,149.101,-35.298,480k,city,country,AU-ACT,,Q3114,node/21674637,
+Sydney,151.208,-33.87,4.7M,city,state,AU-NSW,,,Q3130,node/13766899,
+Melbourne,144.963,-37.814,4.6M,city,state,AU-VIC,,,Q3141,node/21579127,
+Brisbane,153.024,-27.469,2.3M,city,state,AU-QLD,,Brisbane,Q34932,node/1546628274,
+Perth,115.861,-31.956,2M,city,state,AU-WA,,Swan River,Q3183,node/29277817,
+Adelaide,138.6,-34.928,1.2M,city,state,AU-SA,,,Q5112,node/941125358,
+Canberra,149.101,-35.298,480k,city,country,AU-ACT,,Molonglo,Q3114,node/21674637,
 
 [AT] Austria
-Vienna,16.373,48.208,2.2M,city,country,AT-9,Wien,Q1741,node/17328659,
+Vienna,16.373,48.208,2.2M,city,country,AT-9,Wien,Danube,Q1741,node/17328659,
 
 [AZ] Azerbaijan
-Baku,49.833,40.376,3.7M,city,country,,Bakı,Q9248,node/2117350415,
+Baku,49.833,40.376,3.7M,city,country,,Bakı,,Q9248,node/2117350415,
 
 [BS] Bahamas
-Nassau,-77.338,25.078,260k,city,country,,,Q2467,node/115664268,
+Nassau,-77.338,25.078,260k,city,country,,,,Q2467,node/115664268,
 
 [BH] Bahrain
-Manama,50.582,26.224,730k,city,country,,,Q3882,node/38903284,
+Manama,50.582,26.224,730k,city,country,,,,Q3882,node/38903284,
 
 [BD] Bangladesh
-Dhaka,90.389,23.764,37M,city,country,BD-C,,Q1354,node/3442474911,
-Chattogram,91.834,22.334,5.3M,city,state,BD-B,,Q376749,node/8541366252,
+Dhaka,90.389,23.764,37M,city,country,BD-C,,Brahmaputra,Q1354,node/3442474911,
+Chattogram,91.834,22.334,5.3M,city,state,BD-B,,Karnaphuli,Q376749,node/8541366252,
 
 [BY] Belarus
-Minsk,27.562,53.902,2M,city,country,BY-HM,Мінск,Q2280,node/26162465,
+Minsk,27.562,53.902,2M,city,country,BY-HM,Мінск,,Q2280,node/26162465,
 
 [BE] Belgium
-Brussels,4.352,50.847,1.2M,city,country,BE-BRU,Brussel,Q239,node/1635651356,population
-Antwerp,4.4,51.221,1.2M,city,,BE-VLG,Antwerpen,Q12892,node/1765433658,
+Brussels,4.352,50.847,1.2M,city,country,BE-BRU,Brussel,,Q239,node/1635651356,population
+Antwerp,4.4,51.221,1.2M,city,,BE-VLG,Antwerpen,Scheldt,Q12892,node/1765433658,
 
 [BJ] Benin
-Cotonou,2.425,6.368,780k,city,state,BJ-LI,,Q43595,node/1776467369,
+Cotonou,2.425,6.368,780k,city,state,BJ-LI,,,Q43595,node/1776467369,
 
 [BO] Bolivia
-Santa Cruz de la Sierra,-63.182,-17.783,2.3M,city,state,BO-S,,Q170688,node/415163462,
-La Paz,-68.134,-16.496,2.1M,city,country,BO-L,,Q1491,node/1975648720,
+Santa Cruz de la Sierra,-63.182,-17.783,2.3M,city,state,BO-S,,,Q170688,node/415163462,
+La Paz,-68.134,-16.496,2.1M,city,country,BO-L,,,Q1491,node/1975648720,
 
 [BA] Bosnia and Herzegovina
-Sarajevo,18.413,43.857,390k,city,country,BA-BIH,,Q11194,node/2021709163,
+Sarajevo,18.413,43.857,390k,city,country,BA-BIH,,,Q11194,node/2021709163,
 
 [BW] Botswana
-Gaborone,25.909,-24.658,530k,city,country,BW-GA,,Q3919,node/30670040,
+Gaborone,25.909,-24.658,530k,city,country,BW-GA,,,Q3919,node/30670040,
 
 [BR] Brazil
-São Paulo,-46.633,-23.551,22M,city,state,BR-SP,,Q174,node/30674098,
-Rio de Janeiro,-43.209,-22.911,12M,city,state,BR-RJ,,Q8678,node/34582422,
-Belo Horizonte,-43.945,-19.923,6M,city,state,BR-MG,,Q42800,node/246671856,
-Recife,-34.885,-8.058,4.3M,city,state,BR-PE,,Q48344,node/655122109,
-Porto Alegre,-51.23,-30.032,4.2M,city,state,BR-RS,,Q40269,node/313557783,
-Fortaleza,-38.522,-3.73,3.9M,city,state,BR-CE,,Q43463,node/210738427,
-Curitiba,-49.271,-25.43,3.6M,city,state,BR-PR,,Q4361,node/206136859,
-Brasília,-47.883,-15.794,3.5M,city,country,BR-DF,,Q2844,node/34567423,
-Salvador,-38.481,-12.982,3.5M,city,state,BR-BA,,Q36947,node/34593849,
-Goiânia,-49.253,-16.681,2.9M,city,state,BR-GO,,Q83189,node/243850404,
-Manaus,-59.983,-3.132,2.8M,city,state,BR-AM,,Q40236,node/195594311,
-Belém,-48.468,-1.451,2.2M,city,state,BR-PA,,Q12829733,node/370757335,
-São Luís,-44.296,-2.53,1.5M,city,state,BR-MA,,Q28441,node/155590820,
-Natal,-35.208,-5.805,1.5M,city,state,BR-RN,,Q131620,node/210731106,
+São Paulo,-46.633,-23.551,22M,city,state,BR-SP,,Tietê; Pinheiros,Q174,node/30674098,
+Rio de Janeiro,-43.209,-22.911,12M,city,state,BR-RJ,,,Q8678,node/34582422,
+Belo Horizonte,-43.945,-19.923,6M,city,state,BR-MG,,,Q42800,node/246671856,
+Recife,-34.885,-8.058,4.3M,city,state,BR-PE,,Pirapama; Capibaribe,Q48344,node/655122109,
+Porto Alegre,-51.23,-30.032,4.2M,city,state,BR-RS,,Jacuí; Gravataí,Q40269,node/313557783,
+Fortaleza,-38.522,-3.73,3.9M,city,state,BR-CE,,,Q43463,node/210738427,
+Curitiba,-49.271,-25.43,3.6M,city,state,BR-PR,,,Q4361,node/206136859,
+Brasília,-47.883,-15.794,3.5M,city,country,BR-DF,,,Q2844,node/34567423,
+Salvador,-38.481,-12.982,3.5M,city,state,BR-BA,,,Q36947,node/34593849,
+Goiânia,-49.253,-16.681,2.9M,city,state,BR-GO,,,Q83189,node/243850404,
+Manaus,-59.983,-3.132,2.8M,city,state,BR-AM,,Amazon; Rio Negro,Q40236,node/195594311,
+Belém,-48.468,-1.451,2.2M,city,state,BR-PA,,Guamá,Q12829733,node/370757335,
+São Luís,-44.296,-2.53,1.5M,city,state,BR-MA,,,Q28441,node/155590820,
+Natal,-35.208,-5.805,1.5M,city,state,BR-RN,,Potengi,Q131620,node/210731106,
 
 [BG] Bulgaria
-Sofia,23.322,42.698,1.5M,city,country,BG-22,София,Q472,node/1700083447,
+Sofia,23.322,42.698,1.5M,city,country,BG-22,София,Iskar,Q472,node/1700083447,
 
 [BF] Burkina Faso
-Ouagadougou,-1.527,12.368,3.1M,city,country,BF-03,,Q3777,node/27565002,
+Ouagadougou,-1.527,12.368,3.1M,city,country,BF-03,,,Q3777,node/27565002,
 
 [KH] Cambodia
-Phnom Penh,104.922,11.568,3.5M,city,country,KH-12,រាជធានីភ្នំពេញ,Q1850,node/560229438,
+Phnom Penh,104.922,11.568,3.5M,city,country,KH-12,រាជធានីភ្នំពេញ,Mekong,Q1850,node/560229438,
 
 [CM] Cameroon
-Yaoundé,11.521,3.869,5M,city,country,CM-CE,,Q3808,node/331136682,population
-Douala,9.706,4.043,4M,city,state,CM-LT,,Q132830,node/732125487,
+Yaoundé,11.521,3.869,5M,city,country,CM-CE,,,Q3808,node/331136682,population
+Douala,9.706,4.043,4M,city,state,CM-LT,,Wouri,Q132830,node/732125487,
 
 [CA] Canada
-Toronto,-79.384,43.653,5.6M,city,state,CA-ON,,Q172,node/18063533,
-Vancouver,-123.114,49.261,2.6M,city,,CA-BC,,Q24639,node/52553466,
-Montreal,-73.57,45.503,1.8M,city,,CA-QC,Montréal,Q340,node/299790200,
-Calgary,-114.058,51.046,1.3M,city,,CA-AB,,Q36312,node/4511426446,
-Edmonton,-113.491,53.546,1.2M,city,state,CA-AB,,Q2096,node/29811182,
-Ottawa,-75.69,45.421,1.1M,city,country,CA-ON,,Q1930,node/18886011,
-Winnipeg,-97.138,49.896,760k,city,state,CA-MB,,Q2135,node/52561531,
-Quebec,-71.208,46.814,730k,city,state,CA-QC,Québec,Q2145,node/30915641,
+Toronto,-79.384,43.653,5.6M,city,state,CA-ON,,Humber,Q172,node/18063533,
+Vancouver,-123.114,49.261,2.6M,city,,CA-BC,,Fraser,Q24639,node/52553466,
+Montreal,-73.57,45.503,1.8M,city,,CA-QC,Montréal,Saint-Laurent; Rivière des Prairies,Q340,node/299790200,
+Calgary,-114.058,51.046,1.3M,city,,CA-AB,,Elbow; South Saskatchewan,Q36312,node/4511426446,
+Edmonton,-113.491,53.546,1.2M,city,state,CA-AB,,North Saskatchewan,Q2096,node/29811182,
+Ottawa,-75.69,45.421,1.1M,city,country,CA-ON,,Rideau; Ottawa,Q1930,node/18886011,
+Winnipeg,-97.138,49.896,760k,city,state,CA-MB,,Assiniboine,Q2135,node/52561531,
+Quebec,-71.208,46.814,730k,city,state,CA-QC,Québec,Saint-Laurent,Q2145,node/30915641,
 
 [CF] Central African Republic
-Bangui,18.584,4.364,890k,city,country,CF-BGF,,Q3832,node/27564988,
+Bangui,18.584,4.364,890k,city,country,CF-BGF,,Ubangi,Q3832,node/27564988,
 
 [TD] Chad
-N'Djamena,15.05,12.119,1.7M,city,country,TD-ND,N'Djaména,Q3659,node/27565022,
+N'Djamena,15.05,12.119,1.7M,city,country,TD-ND,N'Djaména,Chari; Logone,Q3659,node/27565022,
 
 [CL] Chile
-Santiago,-70.651,-33.438,6.9M,city,country,CL-RM,,Q2887,node/50016356,
+Santiago,-70.651,-33.438,6.9M,city,country,CL-RM,,,Q2887,node/50016356,
 
 [CN] China
-Shanghai,121.469,31.232,25M,city,state,CN-SH,上海市,Q8686,node/778910398,
-Chongqing,106.548,29.566,22M,city,state,CN-CQ,重庆市,Q11725,node/734098547,
-Beijing,116.391,39.906,22M,city,country,CN-BJ,北京市,Q956,node/25248662,
-Guangzhou,113.259,23.129,19M,city,state,CN-GD,广州市,Q16572,node/244080443,
-Shenzhen,114.055,22.545,17M,city,,CN-GD,深圳市,Q15174,node/3510661780,
-Chengdu,104.063,30.66,16M,city,state,CN-SC,成都市,Q30002,node/244077729,
-Tianjin,117.196,39.084,14M,city,state,CN-TJ,天津市,Q11736,node/244082077,
-Wuhan,114.292,30.579,12M,city,state,CN-HB,武汉市,Q11746,node/244082219,
-Xi'an,108.942,34.261,12M,city,state,CN-SN,西安市,Q5826,node/244082124,
-Hangzhou,120.205,30.249,10M,city,state,CN-ZJ,杭州市,Q4970,node/244080543,
-Nanjing,118.779,32.044,9.3M,city,state,CN-JS,南京市,Q16666,node/244081381,
-Jinan,117.114,36.652,8.4M,city,state,CN-SD,济南市,Q170247,node/244080861,
-Dongguan,113.745,23.018,8.3M,city,,CN-GD,东莞市,Q59218,node/5113294541,
-Shenyang,123.428,41.803,7.9M,city,state,CN-LN,沈阳市,Q11720,node/6503243613,
-Ningbo,121.55,29.872,7.6M,city,,CN-ZJ,宁波市,Q42780,node/244081343,
-Qingdao,120.378,36.066,7.1M,city,,CN-SD,青岛市,Q170322,node/244081506,
-Harbin,126.628,45.759,7M,city,state,CN-HL,哈尔滨市,Q42956,node/279116876,
-Suzhou,120.621,31.311,6.7M,city,,CN-JS,苏州市,Q42622,node/244084673,
-Zhengzhou,113.619,34.747,6.7M,city,state,CN-HA,郑州市,Q30340,node/244083094,
-Changsha,112.972,28.2,6M,city,state,CN-HN,长沙市,Q174091,node/2277730366,
-Nanning,108.318,22.816,6M,city,state,CN-GX,南宁市,Q179608,node/528990247,
-Kunming,102.717,25.04,6M,city,state,CN-YN,昆明市,Q182852,node/3009802821,
-Shijiazhuang,114.509,38.043,5.8M,city,state,CN-HE,石家庄市,Q58401,node/3051635970,
-Dalian,121.61,38.913,5.7M,city,,CN-LN,大连市,Q74881,node/2280261249,
-Changchun,125.318,43.884,5.7M,city,state,CN-JL,长春市,Q92161,node/244076988,
-Xiamen,118.085,24.48,5.2M,city,,CN-FJ,厦门市,Q68744,node/244082165,
-Hefei,117.281,31.867,5.1M,city,state,CN-AH,合肥市,Q185684,node/267121995,
-Taiyuan,112.544,37.87,4.5M,city,state,CN-SX,太原市,Q72778,node/244081765,
-Guiyang,106.709,26.588,4.5M,city,state,CN-GZ,贵阳市,Q192271,node/244080395,
-Wuxi,120.295,31.578,4.4M,city,,CN-JS,无锡市,Q42651,node/3073512713,
-Fuzhou,119.292,26.077,4.1M,city,state,CN-FJ,福州市,Q68481,node/244079717,
-Ürümqi,87.614,43.824,4M,city,state,CN-XJ,乌鲁木齐市,Q16959,node/244081999,
-Wenzhou,120.695,27.996,3.6M,city,,CN-ZJ,温州市,Q42635,node/244082236,
-Lanzhou,103.839,36.053,3.5M,city,state,CN-GS,兰州市,Q183584,node/4076799624,
-Haikou,110.196,20.046,2.9M,city,state,CN-HI,海口市,Q189823,node/244080519,
-Lhasa,91.117,29.654,630k,city,state,CN-XZ,拉萨市,Q5869,node/31219396,
+Shanghai,121.469,31.232,25M,city,state,CN-SH,上海市,Yangtze; Huangpu,Q8686,node/778910398,
+Chongqing,106.548,29.566,22M,city,state,CN-CQ,重庆市,Yangtze; Jialing; Wu,Q11725,node/734098547,
+Beijing,116.391,39.906,22M,city,country,CN-BJ,北京市,Yongding,Q956,node/25248662,
+Guangzhou,113.259,23.129,19M,city,state,CN-GD,广州市,,Q16572,node/244080443,
+Shenzhen,114.055,22.545,17M,city,,CN-GD,深圳市,,Q15174,node/3510661780,
+Chengdu,104.063,30.66,16M,city,state,CN-SC,成都市,,Q30002,node/244077729,
+Tianjin,117.196,39.084,14M,city,state,CN-TJ,天津市,; Hai; Chaobai,Q11736,node/244082077,
+Wuhan,114.292,30.579,12M,city,state,CN-HB,武汉市,Yangtze,Q11746,node/244082219,
+Xi'an,108.942,34.261,12M,city,state,CN-SN,西安市,,Q5826,node/244082124,
+Hangzhou,120.205,30.249,10M,city,state,CN-ZJ,杭州市,Qiantang,Q4970,node/244080543,
+Nanjing,118.779,32.044,9.3M,city,state,CN-JS,南京市,Yangtze,Q16666,node/244081381,
+Jinan,117.114,36.652,8.4M,city,state,CN-SD,济南市,Xiaoqing,Q170247,node/244080861,
+Dongguan,113.745,23.018,8.3M,city,,CN-GD,东莞市,Dong; Zeng,Q59218,node/5113294541,
+Shenyang,123.428,41.803,7.9M,city,state,CN-LN,沈阳市,,Q11720,node/6503243613,
+Ningbo,121.55,29.872,7.6M,city,,CN-ZJ,宁波市,Fenghua,Q42780,node/244081343,
+Qingdao,120.378,36.066,7.1M,city,,CN-SD,青岛市,,Q170322,node/244081506,
+Harbin,126.628,45.759,7M,city,state,CN-HL,哈尔滨市,Songhua,Q42956,node/279116876,
+Suzhou,120.621,31.311,6.7M,city,,CN-JS,苏州市,Yangtze,Q42622,node/244084673,
+Zhengzhou,113.619,34.747,6.7M,city,state,CN-HA,郑州市,,Q30340,node/244083094,
+Changsha,112.972,28.2,6M,city,state,CN-HN,长沙市,Xiang,Q174091,node/2277730366,
+Nanning,108.318,22.816,6M,city,state,CN-GX,南宁市,Yong,Q179608,node/528990247,
+Kunming,102.717,25.04,6M,city,state,CN-YN,昆明市,,Q182852,node/3009802821,
+Shijiazhuang,114.509,38.043,5.8M,city,state,CN-HE,石家庄市,,Q58401,node/3051635970,
+Dalian,121.61,38.913,5.7M,city,,CN-LN,大连市,,Q74881,node/2280261249,
+Changchun,125.318,43.884,5.7M,city,state,CN-JL,长春市,,Q92161,node/244076988,
+Xiamen,118.085,24.48,5.2M,city,,CN-FJ,厦门市,,Q68744,node/244082165,
+Hefei,117.281,31.867,5.1M,city,state,CN-AH,合肥市,Nanfei,Q185684,node/267121995,
+Taiyuan,112.544,37.87,4.5M,city,state,CN-SX,太原市,Fen,Q72778,node/244081765,
+Guiyang,106.709,26.588,4.5M,city,state,CN-GZ,贵阳市,,Q192271,node/244080395,
+Wuxi,120.295,31.578,4.4M,city,,CN-JS,无锡市,,Q42651,node/3073512713,
+Fuzhou,119.292,26.077,4.1M,city,state,CN-FJ,福州市,Min,Q68481,node/244079717,
+Ürümqi,87.614,43.824,4M,city,state,CN-XJ,乌鲁木齐市,,Q16959,node/244081999,
+Wenzhou,120.695,27.996,3.6M,city,,CN-ZJ,温州市,Ou,Q42635,node/244082236,
+Lanzhou,103.839,36.053,3.5M,city,state,CN-GS,兰州市,Yellow River,Q183584,node/4076799624,
+Haikou,110.196,20.046,2.9M,city,state,CN-HI,海口市,,Q189823,node/244080519,
+Lhasa,91.117,29.654,630k,city,state,CN-XZ,拉萨市,,Q5869,node/31219396,
 
 [CO] Colombia
-Bogota,-74.084,4.653,9M,city,country,CO-DC,Bogotá,Q2841,node/671806634,
-Medellín,-75.574,6.244,3.5M,city,state,CO-ANT,,Q48278,node/344799743,
-Cali,-76.533,3.452,2.9M,city,state,CO-VAC,,Q51103,node/274021463,
-Barranquilla,-74.793,10.994,1.9M,city,state,CO-ATL,,Q62823,node/5399542329,
-Cartagena,-75.544,10.427,1M,city,state,CO-BOL,Cartagena de Indias,Q657461,node/266642215,
+Bogota,-74.084,4.653,9M,city,country,CO-DC,Bogotá,,Q2841,node/671806634,
+Medellín,-75.574,6.244,3.5M,city,state,CO-ANT,,,Q48278,node/344799743,
+Cali,-76.533,3.452,2.9M,city,state,CO-VAC,,,Q51103,node/274021463,
+Barranquilla,-74.793,10.994,1.9M,city,state,CO-ATL,,Magdalena,Q62823,node/5399542329,
+Cartagena,-75.544,10.427,1M,city,state,CO-BOL,Cartagena de Indias,,Q657461,node/266642215,
 
 [HR] Croatia
-Zagreb,15.977,45.813,770k,city,country,HR-21,,Q1435,node/1551865419,
+Zagreb,15.977,45.813,770k,city,country,HR-21,,Sava,Q1435,node/1551865419,
 
 [CU] Cuba
-Havana,-82.359,23.135,2.5M,city,country,CU-03,La Habana,Q1563,node/26396457,
+Havana,-82.359,23.135,2.5M,city,country,CU-03,La Habana,,Q1563,node/26396457,
 
 [CY] Cyprus
-Nicosia,33.364,35.175,310k,city,country,,Λευκωσία,Q3856,node/1893015330,
+Nicosia,33.364,35.175,310k,city,country,,Λευκωσία,,Q3856,node/1893015330,
 
 [CZ] Czechia
-Prague,14.421,50.087,2.3M,city,country,CZ-10,Praha,Q1085,node/1601837931,
-Ostrava,18.293,49.835,980k,city,state,CZ-80,,Q8385,node/1601523251,
-Brno,16.611,49.192,730k,city,state,CZ-64,,Q14960,node/1601566699,
+Prague,14.421,50.087,2.3M,city,country,CZ-10,Praha,Vltava,Q1085,node/1601837931,
+Ostrava,18.293,49.835,980k,city,state,CZ-80,,,Q8385,node/1601523251,
+Brno,16.611,49.192,730k,city,state,CZ-64,,,Q14960,node/1601566699,
 
 [CD] Democratic Republic of the Congo
-Kinshasa,15.312,-4.322,17M,city,country,CD-KN,,Q3838,node/27043346,
-Lubumbashi,27.483,-11.664,2.6M,city,state,CD-HK,,Q187593,node/27564973,
+Kinshasa,15.312,-4.322,17M,city,country,CD-KN,,Congo,Q3838,node/27043346,
+Lubumbashi,27.483,-11.664,2.6M,city,state,CD-HK,,,Q187593,node/27564973,
 
 [DK] Denmark
-Copenhagen,12.57,55.687,1.4M,city,country,DK-84,København,Q1748,node/13707878,
+Copenhagen,12.57,55.687,1.4M,city,country,DK-84,København,,Q1748,node/13707878,
 
 [DJ] Djibouti
-Djibouti,43.147,11.594,600k,city,country,,,Q3604,node/27565085,
+Djibouti,43.147,11.594,600k,city,country,,,,Q3604,node/27565085,
 
 [DO] Dominican Republic
-Santo Domingo,-69.892,18.471,4.1M,city,country,,,Q34820,node/315342451,
+Santo Domingo,-69.892,18.471,4.1M,city,country,,,Ozama; Haina,Q34820,node/315342451,
 
 [EC] Ecuador
-Guayaquil,-79.887,-2.19,3.5M,city,state,EC-G,,Q43509,node/249424015,
-Quito,-78.512,-0.22,2.9M,city,country,EC-P,,Q2900,node/58950371,
+Guayaquil,-79.887,-2.19,3.5M,city,state,EC-G,,Guayas,Q43509,node/249424015,
+Quito,-78.512,-0.22,2.9M,city,country,EC-P,,,Q2900,node/58950371,
 
 [EG] Egypt
-Cairo,31.236,30.044,20M,city,country,EG-C,,Q85,node/271613766,
-Alexandria,29.895,31.199,5.4M,city,state,EG-ALX,,Q87,node/27565020,
-Port Said,32.306,31.263,540k,city,state,EG-PTS,,Q134509,node/27564975,
-Suez,32.537,29.974,490k,city,state,EG-SUZ,,Q134514,node/27564966,
-Luxor,32.647,25.702,450k,city,state,EG-LX,,Q130514,node/1667671370,
+Cairo,31.236,30.044,20M,city,country,EG-C,,Nile,Q85,node/271613766,
+Alexandria,29.895,31.199,5.4M,city,state,EG-ALX,,,Q87,node/27565020,
+Port Said,32.306,31.263,540k,city,state,EG-PTS,,,Q134509,node/27564975,
+Suez,32.537,29.974,490k,city,state,EG-SUZ,,,Q134514,node/27564966,
+Luxor,32.647,25.702,450k,city,state,EG-LX,,Nile,Q130514,node/1667671370,
 
 [SV] El Salvador
-San Salvador,-89.191,13.698,1.4M,city,country,,,Q3110,node/13230123412,
+San Salvador,-89.191,13.698,1.4M,city,country,,,,Q3110,node/13230123412,
 
 [ER] Eritrea
-Asmara,38.933,15.339,1.3M,city,country,ER-MA,,Q3642,node/5621920820,
+Asmara,38.933,15.339,1.3M,city,country,ER-MA,,,Q3642,node/5621920820,
 
 [EE] Estonia
-Tallinn,24.757,59.437,650k,city,country,EE-37,,Q1770,node/29787492,
+Tallinn,24.757,59.437,650k,city,country,EE-37,,,Q1770,node/29787492,
 
 [ET] Ethiopia
-Addis Ababa,38.752,9.036,5.7M,city,country,ET-AA,አዲስ አበባ,Q3624,node/27565076,
+Addis Ababa,38.752,9.036,5.7M,city,country,ET-AA,አዲስ አበባ,,Q3624,node/27565076,
 
 [FI] Finland
-Helsinki,24.944,60.167,1.4M,city,country,FI-18,,Q1757,node/1372477580,
-Tampere,23.762,61.498,370k,city,state,FI-11,,Q40840,node/30969480,
-Oulu,25.47,65.012,220k,city,state,FI-14,,Q47048,node/29064107,
-Turku,22.267,60.452,210k,city,state,FI-19,,Q38511,node/21847490,
+Helsinki,24.944,60.167,1.4M,city,country,FI-18,,,Q1757,node/1372477580,
+Tampere,23.762,61.498,370k,city,state,FI-11,,,Q40840,node/30969480,
+Oulu,25.47,65.012,220k,city,state,FI-14,,Kiiminkijoki; Oulujoki,Q47048,node/29064107,
+Turku,22.267,60.452,210k,city,state,FI-19,,Aura,Q38511,node/21847490,
 
 [FR] France
-Paris,2.348,48.853,11M,city,country,FR-IDF,,Q90,node/17807753,
-Lyon,4.832,45.758,1.7M,city,state,FR-ARA,,Q456,node/20626319,
-Marseille,5.378,43.296,1.6M,city,state,FR-PAC,,Q23482,node/26761400,
-Toulouse,1.444,43.604,1.1M,city,state,FR-OCC,,Q7880,node/26686518,
-Lille,3.064,50.637,1.1M,city,state,FR-HDF,,Q648,node/26686577,
-Bordeaux,-0.58,44.841,1M,city,state,FR-NAQ,,Q1479,node/1691675873,
-Nice,7.268,43.701,990k,city,,FR-PAC,,Q33959,node/1701090139,
-Nantes,-1.554,47.219,690k,city,state,FR-PDL,,Q12191,node/26686548,
-Strasbourg,7.751,48.585,490k,city,state,FR-GES,,Q6602,node/26686563,
-Montpellier,3.877,43.611,490k,city,,FR-OCC,,Q6441,node/65442261,
-Grenoble,5.736,45.188,460k,city,,FR-ARA,,Q1289,node/26686589,
-Rennes,-1.68,48.111,380k,city,state,FR-BRE,,Q647,node/26686526,
-Orléans,1.909,47.903,290k,city,state,FR-CVL,,Q6548,node/26686508,
+Paris,2.348,48.853,11M,city,country,FR-IDF,,Seine,Q90,node/17807753,
+Lyon,4.832,45.758,1.7M,city,state,FR-ARA,,Rhône,Q456,node/20626319,
+Marseille,5.378,43.296,1.6M,city,state,FR-PAC,,,Q23482,node/26761400,
+Toulouse,1.444,43.604,1.1M,city,state,FR-OCC,,Garonne,Q7880,node/26686518,
+Lille,3.064,50.637,1.1M,city,state,FR-HDF,,,Q648,node/26686577,
+Bordeaux,-0.58,44.841,1M,city,state,FR-NAQ,,Garonne,Q1479,node/1691675873,
+Nice,7.268,43.701,990k,city,,FR-PAC,,,Q33959,node/1701090139,
+Nantes,-1.554,47.219,690k,city,state,FR-PDL,,Loire; Erdre; Sèvre Nantaise,Q12191,node/26686548,
+Strasbourg,7.751,48.585,490k,city,state,FR-GES,,Rhine; Ill,Q6602,node/26686563,
+Montpellier,3.877,43.611,490k,city,,FR-OCC,,,Q6441,node/65442261,
+Grenoble,5.736,45.188,460k,city,,FR-ARA,,,Q1289,node/26686589,
+Rennes,-1.68,48.111,380k,city,state,FR-BRE,,Vilaine,Q647,node/26686526,
+Orléans,1.909,47.903,290k,city,state,FR-CVL,,Loire,Q6548,node/26686508,
 
 [GA] Gabon
-Libreville,9.442,0.409,900k,city,country,GA-1,,Q3825,node/27565068,
+Libreville,9.442,0.409,900k,city,country,GA-1,,,Q3825,node/27565068,
 
 [XG] Gaza Strip
-Gaza,34.458,31.513,520k,city,,,,Q47492,node/504266619,
+Gaza,34.458,31.513,520k,city,,,,,Q47492,node/504266619,
 
 [GE] Georgia
-Tbilisi,44.801,41.693,1.3M,city,country,GE-TB,თბილისი,Q994,node/1614277087,
+Tbilisi,44.801,41.693,1.3M,city,country,GE-TB,თბილისი,Kura,Q994,node/1614277087,
 
 [DE] Germany
 [DE-BW] Baden-Württemberg
-Stuttgart,9.18,48.778,2.8M,city,state,DE-BW,,Q1022,node/1674026139,
+Stuttgart,9.18,48.778,2.8M,city,state,DE-BW,,Old Neckar,Q1022,node/1674026139,
 [DE-BY] Bavaria
-Munich,11.575,48.137,2.6M,city,state,DE-BY,München,Q1726,node/1700534808,
-Nuremberg,11.077,49.454,1.4M,city,,DE-BY,Nürnberg,Q2090,node/1569338041,
+Munich,11.575,48.137,2.6M,city,state,DE-BY,München,Isar,Q1726,node/1700534808,
+Nuremberg,11.077,49.454,1.4M,city,,DE-BY,Nürnberg,,Q2090,node/1569338041,
 [DE-BE] Berlin
-Berlin,13.395,52.517,4.7M,city,country,DE-BE,,Q64,node/240109189,
+Berlin,13.395,52.517,4.7M,city,country,DE-BE,,Dahme; Havel; Spree,Q64,node/240109189,
 [DE-HB] Bremen
-Bremen,8.807,53.076,2.8M,city,state,DE-HB,,Q24879,node/20982927,
+Bremen,8.807,53.076,2.8M,city,state,DE-HB,,Vesdre,Q24879,node/20982927,
 [DE-HH] Hamburg
-Hamburg,10.001,53.55,2.5M,city,state,DE-HH,,Q1055,node/20833623,
+Hamburg,10.001,53.55,2.5M,city,state,DE-HH,,Elbe,Q1055,node/20833623,
 [DE-HE] Hesse
-Frankfurt,8.682,50.111,2.3M,city,,DE-HE,Frankfurt am Main,Q1794,node/27418664,
-Kassel,9.498,51.316,450k,city,,DE-HE,,Q2865,node/1583294719,
+Frankfurt,8.682,50.111,2.3M,city,,DE-HE,Frankfurt am Main,Main,Q1794,node/27418664,
+Kassel,9.498,51.316,450k,city,,DE-HE,,Fulda,Q2865,node/1583294719,
 [DE-NI] Lower Saxony
-Hanover,9.739,52.374,1.1M,city,state,DE-NI,Hannover,Q1715,node/1651888734,
-Brunswick/Braunschweig,10.524,52.265,550k,city,,DE-NI,Braunschweig,Q2773,node/30137197,
+Hanover,9.739,52.374,1.1M,city,state,DE-NI,Hannover,Leine,Q1715,node/1651888734,
+Brunswick/Braunschweig,10.524,52.265,550k,city,,DE-NI,Braunschweig,,Q2773,node/30137197,
 [DE-NW] North Rhine-Westphalia
-Cologne,6.96,50.938,3.3M,city,,DE-NW,Köln,Q365,node/20953083,
-Dusseldorf,6.776,51.225,1.3M,city,state,DE-NW,Düsseldorf,Q1718,node/240126753,
+Cologne,6.96,50.938,3.3M,city,,DE-NW,Köln,Rhine,Q365,node/20953083,
+Dusseldorf,6.776,51.225,1.3M,city,state,DE-NW,Düsseldorf,Rhine,Q1718,node/240126753,
 [DE-SN] Saxony
-Leipzig,12.375,51.341,1M,city,,DE-SN,,Q2079,node/21687149,
-Dresden,13.738,51.049,780k,city,state,DE-SN,,Q1731,node/20833613,
+Leipzig,12.375,51.341,1M,city,,DE-SN,,Weisse Elster,Q2079,node/21687149,
+Dresden,13.738,51.049,780k,city,state,DE-SN,,Elbe,Q1731,node/20833613,
 [DE-SH] Schleswig-Holstein
-Kiel,10.136,54.323,640k,city,state,DE-SH,,Q1707,node/24487450,
+Kiel,10.136,54.323,640k,city,state,DE-SH,,Schwentine,Q1707,node/24487450,
 
 [GH] Ghana
-Kumasi,-1.623,6.699,3.5M,city,state,GH-AH,,Q182059,node/261702404,
-Accra,-0.201,5.557,2.5M,city,country,GH-AA,,Q3761,node/27565080,
+Kumasi,-1.623,6.699,3.5M,city,state,GH-AH,,,Q182059,node/261702404,
+Accra,-0.201,5.557,2.5M,city,country,GH-AA,,,Q3761,node/27565080,
 
 [GR] Greece
-Athens,23.735,37.976,3.1M,city,country,GR-I,Αθήνα,Q1524,node/441183,
-Thessaloniki,22.935,40.64,800k,city,state,GR-B,Θεσσαλονίκη,Q17151,node/57554537,
+Athens,23.735,37.976,3.1M,city,country,GR-I,Αθήνα,,Q1524,node/441183,
+Thessaloniki,22.935,40.64,800k,city,state,GR-B,Θεσσαλονίκη,,Q17151,node/57554537,
 
 [GT] Guatemala
-Guatemala City,-90.513,14.642,3.2M,city,country,GT-01,Ciudad de Guatemala,Q1555,node/472114145,
+Guatemala City,-90.513,14.642,3.2M,city,country,GT-01,Ciudad de Guatemala,,Q1555,node/472114145,
 
 [GN] Guinea
-Conakry,-13.7,9.517,1.7M,city,country,GN-C,,Q3733,node/27565062,
+Conakry,-13.7,9.517,1.7M,city,country,GN-C,,,Q3733,node/27565062,
 
 [GW] Guinea-Bissau
-Bissau,-15.583,11.861,490k,city,country,GW-BS,,Q3739,node/254525765,
+Bissau,-15.583,11.861,490k,city,country,GW-BS,,Geba,Q3739,node/254525765,
 
 [GY] Guyana
-Georgetown,-58.146,6.803,310k,city,country,GY-DE,,Q10717,node/293789508,
+Georgetown,-58.146,6.803,310k,city,country,GY-DE,,Demerara,Q10717,node/293789508,
 
 [HT] Haiti
-Port-au-Prince,-72.34,18.547,2.9M,city,country,HT-OU,,Q34261,node/289141966,
+Port-au-Prince,-72.34,18.547,2.9M,city,country,HT-OU,,,Q34261,node/289141966,
 
 [HN] Honduras
-Tegucigalpa,-87.205,14.106,1.2M,city,country,HN-FM,,Q609188,node/13230187123,
+Tegucigalpa,-87.205,14.106,1.2M,city,country,HN-FM,,Choluteca,Q609188,node/13230187123,
 
 [HK] Hong Kong
-Hong Kong,114.158,22.282,7.5M,city,,,香港,Q8646,node/24330691,
+Hong Kong,114.158,22.282,7.5M,city,,,香港,,Q8646,node/24330691,
 
 [HU] Hungary
-Budapest,19.04,47.498,3.1M,city,country,HU-BU,,Q1781,node/85788293,
+Budapest,19.04,47.498,3.1M,city,country,HU-BU,,Danube,Q1781,node/85788293,
 
 [IS] Iceland
-Reykjavik,-21.942,64.146,250k,city,country,IS-1,Reykjavík,Q1764,node/2107832620,
+Reykjavik,-21.942,64.146,250k,city,country,IS-1,Reykjavík,,Q1764,node/2107832620,
 
 [IN] India
-Mumbai,72.869,19.055,18M,city,state,IN-MH,,Q1156,node/16173235,
-Delhi,77.217,28.666,17M,city,,IN-DL,,Q1353,node/14069907105,
-Kolkata,88.364,22.573,14M,city,state,IN-WB,,Q1348,node/245707150,
-Bengaluru,77.59,12.977,11M,city,state,IN-KA,,Q1355,node/3401391999,
-Ahmedabad,72.58,23.022,10M,city,,IN-GJ,,Q1070,node/245711197,
-Chennai,80.27,13.084,8.7M,city,state,IN-TN,,Q1352,node/3233393892,
-Hyderabad,78.474,17.361,7.7M,city,state,IN-TS,,Q1361,node/245640543,
-Surat,72.832,21.209,6.9M,city,,IN-GJ,,Q4629,node/10029899747,
-Prayagraj,81.834,25.438,6M,city,,IN-UP,,Q162442,node/245733956,
-Kanpur,80.322,26.461,5.2M,city,,IN-UP,,Q66568,node/1180652177,
-Pune,73.855,18.521,4.8M,city,,IN-MH,,Q1538,node/16174445,
-Lucknow,80.935,26.838,4.6M,city,state,IN-UP,,Q47916,node/245753718,
-Vadodara,73.194,22.297,3.5M,city,,IN-GJ,,Q11909,node/2022807192,
-Indore,75.868,22.72,3.3M,city,,IN-MP,,Q66616,node/245709027,
-Varanasi,83.008,25.336,3.1M,city,,IN-UP,,Q79980,node/287687798,
-Jaipur,75.819,26.915,3.1M,city,state,IN-RJ,,Q66485,node/315734346,
-Nagpur,79.082,21.15,2.5M,city,,IN-MH,,Q1513,node/537966705,
-Rajkot,70.803,22.305,2.4M,city,,IN-GJ,,Q11854,node/1393852189,
-Kochi,76.244,9.968,2.1M,city,,IN-KL,,Q1800,node/3862624198,
-Patna,85.124,25.609,2M,city,state,IN-BR,,Q80484,node/509907130,
-Bhopal,77.402,23.258,1.9M,city,state,IN-MP,,Q80989,node/245712627,
-Thiruvananthapuram,76.948,8.488,1.9M,city,state,IN-KL,,Q167715,node/245581432,
-Agra,78.01,27.175,1.8M,city,,IN-UP,,Q42941,node/567267943,
-Raipur,81.634,21.238,1.7M,city,state,IN-CG,,Q372773,node/5308437250,
-Jodhpur,73.035,26.297,1.7M,city,,IN-RJ,,Q200019,node/245746448,
-Bhubaneshwar,85.839,20.26,1.3M,city,state,IN-OD,,Q171771,node/1051669585,
+Mumbai,72.869,19.055,18M,city,state,IN-MH,,,Q1156,node/16173235,
+Delhi,77.217,28.666,17M,city,,IN-DL,,Yamuna,Q1353,node/14069907105,
+Kolkata,88.364,22.573,14M,city,state,IN-WB,,Ganges,Q1348,node/245707150,
+Bengaluru,77.59,12.977,11M,city,state,IN-KA,,,Q1355,node/3401391999,
+Ahmedabad,72.58,23.022,10M,city,,IN-GJ,,Sabarmati,Q1070,node/245711197,
+Chennai,80.27,13.084,8.7M,city,state,IN-TN,,,Q1352,node/3233393892,
+Hyderabad,78.474,17.361,7.7M,city,state,IN-TS,,Musi,Q1361,node/245640543,
+Surat,72.832,21.209,6.9M,city,,IN-GJ,,Tapi,Q4629,node/10029899747,
+Prayagraj,81.834,25.438,6M,city,,IN-UP,,Ganges; Yamuna,Q162442,node/245733956,
+Kanpur,80.322,26.461,5.2M,city,,IN-UP,,Ganges,Q66568,node/1180652177,
+Pune,73.855,18.521,4.8M,city,,IN-MH,,Mula; Mula-Mutha,Q1538,node/16174445,
+Lucknow,80.935,26.838,4.6M,city,state,IN-UP,,Gomti,Q47916,node/245753718,
+Vadodara,73.194,22.297,3.5M,city,,IN-GJ,,,Q11909,node/2022807192,
+Indore,75.868,22.72,3.3M,city,,IN-MP,,,Q66616,node/245709027,
+Varanasi,83.008,25.336,3.1M,city,,IN-UP,,Ganges,Q79980,node/287687798,
+Jaipur,75.819,26.915,3.1M,city,state,IN-RJ,,,Q66485,node/315734346,
+Nagpur,79.082,21.15,2.5M,city,,IN-MH,,,Q1513,node/537966705,
+Rajkot,70.803,22.305,2.4M,city,,IN-GJ,,Aji,Q11854,node/1393852189,
+Kochi,76.244,9.968,2.1M,city,,IN-KL,,,Q1800,node/3862624198,
+Patna,85.124,25.609,2M,city,state,IN-BR,,Ganges,Q80484,node/509907130,
+Bhopal,77.402,23.258,1.9M,city,state,IN-MP,,,Q80989,node/245712627,
+Thiruvananthapuram,76.948,8.488,1.9M,city,state,IN-KL,,,Q167715,node/245581432,
+Agra,78.01,27.175,1.8M,city,,IN-UP,,Yamuna,Q42941,node/567267943,
+Raipur,81.634,21.238,1.7M,city,state,IN-CG,,,Q372773,node/5308437250,
+Jodhpur,73.035,26.297,1.7M,city,,IN-RJ,,,Q200019,node/245746448,
+Bhubaneshwar,85.839,20.26,1.3M,city,state,IN-OD,,,Q171771,node/1051669585,
 
 [ID] Indonesia
-Jakarta,106.827,-6.175,42M,city,country,ID-JK,,Q3630,node/29939632,
-Surabaya,112.738,-7.246,10M,city,state,ID-JI,,Q11462,node/2886429652,
-Bandung,107.607,-6.922,9.1M,city,state,ID-JB,,Q10389,node/264158895,
-Semarang,110.423,-6.99,6.8M,city,state,ID-JT,,Q11025,node/256555232,
+Jakarta,106.827,-6.175,42M,city,country,ID-JK,,,Q3630,node/29939632,
+Surabaya,112.738,-7.246,10M,city,state,ID-JI,,,Q11462,node/2886429652,
+Bandung,107.607,-6.922,9.1M,city,state,ID-JB,,Ci Tarum,Q10389,node/264158895,
+Semarang,110.423,-6.99,6.8M,city,state,ID-JT,,,Q11025,node/256555232,
 
 [IR] Iran
-Tehran,51.39,35.689,12M,city,country,IR-23,,Q3616,node/25960293,
-Mashhad,59.606,36.297,3.3M,city,state,IR-09,,Q121157,node/26038568,
-Isfahan,51.665,32.671,2.2M,city,state,IR-10,,Q42053,node/26038567,
-Shiraz,52.538,29.606,1.6M,city,state,IR-07,,Q6397066,node/26082452,
-Tabriz,46.298,38.074,1.6M,city,state,IR-03,,Q80053,node/26038590,
-Qom,50.88,34.642,1.3M,city,state,IR-25,,Q170573,node/9678440938,
-Qazvin,50.006,36.269,1.2M,city,state,IR-26,,Q181578,node/26082288,
-Ahwaz,48.679,31.323,1.2M,city,state,IR-06,,Q170366,node/4952774020,
-Kermanshah,47.074,34.324,950k,city,state,IR-05,,Q180078,node/32663279,
-Zanjan,48.48,36.67,790k,city,state,IR-19,,Q146699,node/32828378,
-Kerman,57.065,30.285,740k,city,state,IR-08,,Q171714,node/32677945,
-Urmia,45.067,37.548,740k,city,state,IR-04,,Q179665,node/26399215,
-Rasht,49.589,37.27,680k,city,state,IR-01,,Q178373,node/4526985879,
-Arak,49.689,34.086,590k,city,state,IR-00,,Q212628,node/4698589016,
-Zahedan,60.864,29.491,590k,city,state,IR-11,,Q140561,node/26604766,
-Bandar Abbas,56.289,27.184,530k,city,state,IR-22,,Q154814,node/4736094012,
-Hamadan,48.515,34.799,530k,city,state,IR-13,,Q28587,node/27557313,
-Yazd,54.37,31.905,490k,city,state,IR-21,,,node/1487757399,
-Ardabil,48.297,38.252,480k,city,state,IR-24,,Q180103,node/30115597,
+Tehran,51.39,35.689,12M,city,country,IR-23,,,Q3616,node/25960293,
+Mashhad,59.606,36.297,3.3M,city,state,IR-09,,,Q121157,node/26038568,
+Isfahan,51.665,32.671,2.2M,city,state,IR-10,,Zayandeh,Q42053,node/26038567,
+Shiraz,52.538,29.606,1.6M,city,state,IR-07,,Khoshk,Q6397066,node/26082452,
+Tabriz,46.298,38.074,1.6M,city,state,IR-03,,,Q80053,node/26038590,
+Qom,50.88,34.642,1.3M,city,state,IR-25,,,Q170573,node/9678440938,
+Qazvin,50.006,36.269,1.2M,city,state,IR-26,,,Q181578,node/26082288,
+Ahwaz,48.679,31.323,1.2M,city,state,IR-06,,Karun,Q170366,node/4952774020,
+Kermanshah,47.074,34.324,950k,city,state,IR-05,,Qarasu,Q180078,node/32663279,
+Zanjan,48.48,36.67,790k,city,state,IR-19,,,Q146699,node/32828378,
+Kerman,57.065,30.285,740k,city,state,IR-08,,,Q171714,node/32677945,
+Urmia,45.067,37.548,740k,city,state,IR-04,,,Q179665,node/26399215,
+Rasht,49.589,37.27,680k,city,state,IR-01,,,Q178373,node/4526985879,
+Arak,49.689,34.086,590k,city,state,IR-00,,,Q212628,node/4698589016,
+Zahedan,60.864,29.491,590k,city,state,IR-11,,,Q140561,node/26604766,
+Bandar Abbas,56.289,27.184,530k,city,state,IR-22,,,Q154814,node/4736094012,
+Hamadan,48.515,34.799,530k,city,state,IR-13,,,Q28587,node/27557313,
+Yazd,54.37,31.905,490k,city,state,IR-21,,,,node/1487757399,
+Ardabil,48.297,38.252,480k,city,state,IR-24,,,Q180103,node/30115597,
 
 [IQ] Iraq
-Baghdad,44.387,33.306,7.8M,city,country,IQ-BG,,Q1530,node/21034458,population
-Mosul,43.129,36.342,1.5M,city,state,IQ-NI,,Q83317,node/94312904,population
-Basra,47.809,30.495,1.3M,city,state,IQ-BA,,Q48195,node/428339490,population
-Kirkuk,44.395,35.472,1.2M,city,state,IQ-KI,,Q173310,node/248436981,population
-Erbil,44.009,36.191,1M,city,state,IQ-AR,,Q132754,node/599019138,population
+Baghdad,44.387,33.306,7.8M,city,country,IQ-BG,,Tigris,Q1530,node/21034458,population
+Mosul,43.129,36.342,1.5M,city,state,IQ-NI,,Tigris,Q83317,node/94312904,population
+Basra,47.809,30.495,1.3M,city,state,IQ-BA,,,Q48195,node/428339490,population
+Kirkuk,44.395,35.472,1.2M,city,state,IQ-KI,,Hasa,Q173310,node/248436981,population
+Erbil,44.009,36.191,1M,city,state,IQ-AR,,,Q132754,node/599019138,population
 
 [IE] Ireland
-Dublin,-6.261,53.349,1.5M,city,country,IE-D,,Q1761,node/3473474851,
+Dublin,-6.261,53.349,1.5M,city,country,IE-D,,Liffey,Q1761,node/3473474851,
 
 [IL] Israel
-Tel Aviv,34.782,32.085,1.4M,city,,,,Q33935,node/278472603,
-Jerusalem,35.226,31.779,1.3M,city,country,,,Q1218,node/29090735,
-Haifa,34.998,32.819,600k,city,,,,Q41621,node/1656107649,
+Tel Aviv,34.782,32.085,1.4M,city,,,,,Q33935,node/278472603,
+Jerusalem,35.226,31.779,1.3M,city,country,,,,Q1218,node/29090735,
+Haifa,34.998,32.819,600k,city,,,,,Q41621,node/1656107649,
 
 [IT] Italy
-Milan,9.19,45.464,6.6M,city,state,IT-25,Milano,Q490,node/62505581,
-Rome,12.483,41.893,2.7M,city,country,IT-62,Roma,Q220,node/72959652,
-Naples,14.249,40.836,970k,city,state,IT-72,Napoli,Q2634,node/428339558,
-Turin,7.682,45.068,860k,city,state,IT-21,Torino,Q495,node/63621589,
-Palermo,13.352,38.111,630k,city,state,IT-82,,Q2656,node/67253662,
-Genoa,8.934,44.407,590k,city,state,IT-42,Genova,Q1449,node/66586322,
-Bologna,11.343,44.494,390k,city,state,IT-45,,Q1891,node/667350399,
-Florence,11.256,43.77,380k,city,state,IT-52,Firenze,Q2044,node/61753360,
-Bari,16.862,41.126,330k,city,state,IT-75,,Q3519,node/68528585,
-Catania,15.087,37.502,300k,city,,IT-82,,Q1903,node/67253693,
-Verona,10.992,45.438,260k,city,,IT-34,,Q2028,node/64778101,
-Venice,12.335,45.437,250k,city,state,IT-34,Venezia,Q641,node/64778090,population
+Milan,9.19,45.464,6.6M,city,state,IT-25,Milano,Lambro,Q490,node/62505581,
+Rome,12.483,41.893,2.7M,city,country,IT-62,Roma,Tiber,Q220,node/72959652,
+Naples,14.249,40.836,970k,city,state,IT-72,Napoli,,Q2634,node/428339558,
+Turin,7.682,45.068,860k,city,state,IT-21,Torino,Po,Q495,node/63621589,
+Palermo,13.352,38.111,630k,city,state,IT-82,,,Q2656,node/67253662,
+Genoa,8.934,44.407,590k,city,state,IT-42,Genova,,Q1449,node/66586322,
+Bologna,11.343,44.494,390k,city,state,IT-45,,,Q1891,node/667350399,
+Florence,11.256,43.77,380k,city,state,IT-52,Firenze,Arno,Q2044,node/61753360,
+Bari,16.862,41.126,330k,city,state,IT-75,,,Q3519,node/68528585,
+Catania,15.087,37.502,300k,city,,IT-82,,,Q1903,node/67253693,
+Verona,10.992,45.438,260k,city,,IT-34,,Adige,Q2028,node/64778101,
+Venice,12.335,45.437,250k,city,state,IT-34,Venezia,,Q641,node/64778090,population
 
 [CI] Ivory Coast
-Abidjan,-4.016,5.32,8.2M,city,state,CI-AB,,Q1515,node/1046100133,
+Abidjan,-4.016,5.32,8.2M,city,state,CI-AB,,,Q1515,node/1046100133,
 
 [JM] Jamaica
-Kingston,-76.793,17.971,1.2M,city,country,,,Q34692,node/53371112,
+Kingston,-76.793,17.971,1.2M,city,country,,,,Q34692,node/53371112,
 
 [JP] Japan
-Tokyo,139.764,35.677,24M,city,country,JP-13,東京都,Q1490,node/265018692,
-Nagoya,136.9,35.185,8.2M,city,state,JP-23,名古屋市,Q11751,node/569005393,
-Osaka,135.501,34.694,5.4M,city,state,JP-27,大阪市,Q35765,node/57563779,
-Sapporo,141.354,43.062,2.6M,city,state,JP-01,札幌市,Q37951,node/57683926,
-Fukuoka,130.402,33.59,2.6M,city,state,JP-40,福岡市,Q26600,node/1932338735,
-Hiroshima,132.452,34.392,1.4M,city,state,JP-34,広島市,Q34664,node/1590291928,
+Tokyo,139.764,35.677,24M,city,country,JP-13,東京都,Arakawa; Edo; Naka,Q1490,node/265018692,
+Nagoya,136.9,35.185,8.2M,city,state,JP-23,名古屋市,Hori,Q11751,node/569005393,
+Osaka,135.501,34.694,5.4M,city,state,JP-27,大阪市,Yodo,Q35765,node/57563779,
+Sapporo,141.354,43.062,2.6M,city,state,JP-01,札幌市,Ishikari,Q37951,node/57683926,
+Fukuoka,130.402,33.59,2.6M,city,state,JP-40,福岡市,Naka,Q26600,node/1932338735,
+Hiroshima,132.452,34.392,1.4M,city,state,JP-34,広島市,Ōta,Q34664,node/1590291928,
 
 [JO] Jordan
-Amman,35.924,31.952,4M,city,country,JO-AM,,Q3805,node/1643504896,
+Amman,35.924,31.952,4M,city,country,JO-AM,,,Q3805,node/1643504896,
 
 [KZ] Kazakhstan
-Almaty,76.946,43.236,2.3M,city,,KZ-75,Алматы,Q35493,node/26544289,
-Astana,71.43,51.128,2M,city,country,KZ-71,Астана,Q1520,node/27548009,
-Shymkent,69.588,42.315,1.2M,city,,KZ-79,Шымкент,Q485496,node/1466716533,
+Almaty,76.946,43.236,2.3M,city,,KZ-75,Алматы,Little Almatinka,Q35493,node/26544289,
+Astana,71.43,51.128,2M,city,country,KZ-71,Астана,Ishim,Q1520,node/27548009,
+Shymkent,69.588,42.315,1.2M,city,,KZ-79,Шымкент,Badam,Q485496,node/1466716533,
 
 [KE] Kenya
-Nairobi,36.817,-1.289,6M,city,country,KE-30,,Q3870,node/27565105,
+Nairobi,36.817,-1.289,6M,city,country,KE-30,,,Q3870,node/27565105,
 
 [KW] Kuwait
-Kuwait City,47.973,29.38,3M,city,country,,,Q35178,node/544060405,
+Kuwait City,47.973,29.38,3M,city,country,,,,Q35178,node/544060405,
 
 [KG] Kyrgyzstan
-Bishkek,74.604,42.876,1.3M,city,country,KG-GB,Бишкек,Q9361,node/27524177,
+Bishkek,74.604,42.876,1.3M,city,country,KG-GB,Бишкек,,Q9361,node/27524177,
 
 [LA] Laos
-Vientiane,102.613,17.964,1M,city,country,LA-VT,ວຽງຈັນ,Q9326,node/122739684,
+Vientiane,102.613,17.964,1M,city,country,LA-VT,ວຽງຈັນ,Mekong,Q9326,node/122739684,
 
 [LV] Latvia
-Riga,24.105,56.949,620k,city,country,,Rīga,Q1773,node/26707967,
+Riga,24.105,56.949,620k,city,country,,Rīga,Daugava,Q1773,node/26707967,
 
 [LB] Lebanon
-Beirut,35.478,33.896,2.4M,city,country,,,Q3820,node/289346590,
-Tripoli,35.835,34.437,1M,city,,,,Q168954,node/258516078,
+Beirut,35.478,33.896,2.4M,city,country,,,,Q3820,node/289346590,
+Tripoli,35.835,34.437,1M,city,,,,,Q168954,node/258516078,
 
 [LR] Liberia
-Monrovia,-10.806,6.32,2.2M,city,country,LR-MO,,Q3748,node/27564980,
+Monrovia,-10.806,6.32,2.2M,city,country,LR-MO,,,Q3748,node/27564980,
 
 [LY] Libya
-Tripoli,13.178,32.897,2.1M,city,country,LY-TB,,Q3579,node/1699640925,
-Benghazi,20.081,32.12,1.5M,city,state,LY-BA,,Q40816,node/1312442225,
+Tripoli,13.178,32.897,2.1M,city,country,LY-TB,,,Q3579,node/1699640925,
+Benghazi,20.081,32.12,1.5M,city,state,LY-BA,,,Q40816,node/1312442225,
 
 [LT] Lithuania
-Vilnius,25.283,54.687,770k,city,country,LT-VL,,Q216,node/27193093,
-Kaunas,23.904,54.898,410k,city,state,LT-KU,,Q4115712,node/27193090,
-Klaipėda,21.135,55.713,230k,city,state,LT-KL,,Q776965,node/27193094,
+Vilnius,25.283,54.687,770k,city,country,LT-VL,,Viliya,Q216,node/27193093,
+Kaunas,23.904,54.898,410k,city,state,LT-KU,,Neman,Q4115712,node/27193090,
+Klaipėda,21.135,55.713,230k,city,state,LT-KL,,,Q776965,node/27193094,
 
 [MO] Macau
-Macau,113.538,22.19,620k,city,,,澳門,Q14773,node/1939592594,
+Macau,113.538,22.19,620k,city,,,澳門,,Q14773,node/1939592594,
 
 [MG] Madagascar
-Antananarivo,47.526,-18.91,2.3M,city,country,,,Q3915,node/27565116,
+Antananarivo,47.526,-18.91,2.3M,city,country,,,Betsiboka,Q3915,node/27565116,
 
 [MY] Malaysia
-Kuala Lumpur,101.694,3.152,8.1M,city,country,MY-14,,Q1865,node/1889910974,
+Kuala Lumpur,101.694,3.152,8.1M,city,country,MY-14,,Klang,Q1865,node/1889910974,
 
 [ML] Mali
-Bamako,-8.0,12.649,4.2M,city,country,ML-BKO,,Q3703,node/27564954,
+Bamako,-8.0,12.649,4.2M,city,country,ML-BKO,,Niger,Q3703,node/27564954,
 
 [MR] Mauritania
-Nouakchott,-15.978,18.079,1.4M,city,country,MR-13,,Q3688,node/249166495,
+Nouakchott,-15.978,18.079,1.4M,city,country,MR-13,,,Q3688,node/249166495,
 
 [MX] Mexico
-Mexico City,-99.133,19.433,21M,city,country,MX-CMX,Ciudad de México,Q1489,node/62270270,
-Monterrey,-100.315,25.68,5.3M,city,state,MX-NLE,,Q81033,node/4145210488,
-Guadalajara,-103.338,20.672,4.7M,city,state,MX-JAL,,Q9022,node/1663173902,
-Mérida,-89.624,20.967,1.2M,city,state,MX-YUC,,Q165204,node/269908858,
-Cancún,-86.843,21.153,1M,city,,MX-ROO,,Q8969,node/5876942206,
-Chihuahua City,-106.077,28.637,990k,city,state,MX-CHH,Chihuahua,Q61302,node/273587922,
-Hermosillo,-110.969,29.095,900k,city,state,MX-SON,,Q189138,node/273589239,
+Mexico City,-99.133,19.433,21M,city,country,MX-CMX,Ciudad de México,,Q1489,node/62270270,
+Monterrey,-100.315,25.68,5.3M,city,state,MX-NLE,,Santa Catarina,Q81033,node/4145210488,
+Guadalajara,-103.338,20.672,4.7M,city,state,MX-JAL,,,Q9022,node/1663173902,
+Mérida,-89.624,20.967,1.2M,city,state,MX-YUC,,,Q165204,node/269908858,
+Cancún,-86.843,21.153,1M,city,,MX-ROO,,,Q8969,node/5876942206,
+Chihuahua City,-106.077,28.637,990k,city,state,MX-CHH,Chihuahua,,Q61302,node/273587922,
+Hermosillo,-110.969,29.095,900k,city,state,MX-SON,,,Q189138,node/273589239,
 
 [MD] Moldova
-Chișinău,28.832,47.025,990k,city,country,,,Q21197,node/129991407,
+Chișinău,28.832,47.025,990k,city,country,,,,Q21197,node/129991407,
 
 [MN] Mongolia
-Ulaanbaatar,106.918,47.918,1.7M,city,country,MN-1,Улаанбаатар,Q23430,node/27547986,
+Ulaanbaatar,106.918,47.918,1.7M,city,country,MN-1,Улаанбаатар,Tuul gol,Q23430,node/27547986,
 
 [MA] Morocco
-Casablanca,-7.62,33.595,4M,city,state,MA-06,,Q7903,node/25730724,
-Rabat,-6.841,34.022,2.1M,city,country,MA-04,,Q3551,node/299120862,
-Fez,-5.016,34.035,1.2M,city,state,MA-03,,Q80985,node/289035432,
-Marrakesh,-7.989,31.626,1M,city,state,MA-07,,Q101625,node/508040941,
-Tangier,-5.803,35.77,950k,city,state,MA-01,,Q126148,node/1863747052,
+Casablanca,-7.62,33.595,4M,city,state,MA-06,,,Q7903,node/25730724,
+Rabat,-6.841,34.022,2.1M,city,country,MA-04,,Bou Regreg,Q3551,node/299120862,
+Fez,-5.016,34.035,1.2M,city,state,MA-03,,,Q80985,node/289035432,
+Marrakesh,-7.989,31.626,1M,city,state,MA-07,,,Q101625,node/508040941,
+Tangier,-5.803,35.77,950k,city,state,MA-01,,,Q126148,node/1863747052,
 
 [MZ] Mozambique
-Maputo,32.567,-25.966,1.8M,city,country,MZ-MPM,,Q3889,node/27565081,
+Maputo,32.567,-25.966,1.8M,city,country,MZ-MPM,,Matola,Q3889,node/27565081,
 
 [MM] Myanmar
-Yangon,96.161,16.797,5.2M,city,state,MM-07,,Q37995,node/26576175,
-Mandalay,96.095,21.96,1.3M,city,state,MM-04,,Q185518,node/26576218,
+Yangon,96.161,16.797,5.2M,city,state,MM-07,,Pazundaung Creek; Yangon; Bago,Q37995,node/26576175,
+Mandalay,96.095,21.96,1.3M,city,state,MM-04,,,Q185518,node/26576218,
 
 [NA] Namibia
-Windhoek,17.077,-22.578,490k,city,country,NA-KH,,Q3935,node/33364833,
+Windhoek,17.077,-22.578,490k,city,country,NA-KH,,,Q3935,node/33364833,
 
 [NP] Nepal
-Kathmandu,85.321,27.708,1.1M,city,country,NP-P3,,Q3037,node/67157058,
+Kathmandu,85.321,27.708,1.1M,city,country,NP-P3,,Bagmati River (बागमती नदी),Q3037,node/67157058,
 
 [NL] Netherlands
-Amsterdam,4.892,52.373,1.4M,city,country,NL-NH,,Q727,node/268396336,
-Rotterdam,4.478,51.924,930k,city,,NL-ZH,,Q34370,node/44410812,
-The Hague,4.311,52.08,530k,city,state,NL-ZH,Den Haag,Q36600,node/235857686,
+Amsterdam,4.892,52.373,1.4M,city,country,NL-NH,,,Q727,node/268396336,
+Rotterdam,4.478,51.924,930k,city,,NL-ZH,,Lek,Q34370,node/44410812,
+The Hague,4.311,52.08,530k,city,state,NL-ZH,Den Haag,,Q36600,node/235857686,
 
 [NZ] New Zealand
-Auckland,174.763,-36.852,1.5M,city,,NZ-AUK,,Q37100,node/292806332,
+Auckland,174.763,-36.852,1.5M,city,,NZ-AUK,,,Q37100,node/292806332,
 
 [NI] Nicaragua
-Managua,-86.274,12.155,1.1M,city,country,NI-MN,,Q3274,node/13230029220,
+Managua,-86.274,12.155,1.1M,city,country,NI-MN,,,Q3274,node/13230029220,
 
 [NE] Niger
-Niamey,2.11,13.525,1.5M,city,country,NE-8,,Q3674,node/27564937,
+Niamey,2.11,13.525,1.5M,city,country,NE-8,,Niger,Q3674,node/27564937,
 
 [NG] Nigeria
-Lagos,3.394,6.455,17M,city,state,NG-LA,,Q8673,node/27565124,
-Kano,8.522,11.994,4.2M,city,state,NG-KN,,Q182984,node/501540880,
-Abuja,7.489,9.064,3.8M,city,country,NG-FC,,Q3787,node/31203257,
+Lagos,3.394,6.455,17M,city,state,NG-LA,,,Q8673,node/27565124,
+Kano,8.522,11.994,4.2M,city,state,NG-KN,,,Q182984,node/501540880,
+Abuja,7.489,9.064,3.8M,city,country,NG-FC,,,Q3787,node/31203257,
 
 [KP] North Korea
-Pyongyang,125.753,39.02,3.9M,city,country,KP-01,,Q18808,node/32013127,
+Pyongyang,125.753,39.02,3.9M,city,country,KP-01,,,Q18808,node/32013127,
 
 [MK] North Macedonia
-Skopje,21.432,41.996,420k,city,country,,Скопје,Q384,node/170792214,
+Skopje,21.432,41.996,420k,city,country,,Скопје,Vardar,Q384,node/170792214,
 
 [NO] Norway
-Oslo,10.739,59.913,1.1M,city,country,NO-03,,Q585,node/20981158,
-Bergen,5.326,60.394,470k,city,state,NO-46,,Q26793,node/21261083,
+Oslo,10.739,59.913,1.1M,city,country,NO-03,,,Q585,node/20981158,
+Bergen,5.326,60.394,470k,city,state,NO-46,,,Q26793,node/21261083,
 
 [OM] Oman
-Muscat,58.594,23.612,1.7M,city,country,OM-MA,,Q3826,node/226881400,
+Muscat,58.594,23.612,1.7M,city,country,OM-MA,,,Q3826,node/226881400,
 
 [PK] Pakistan
-Karachi,67.021,24.855,20M,city,state,PK-SD,,Q8660,node/3181550515,
-Lahore,74.314,31.566,11M,city,state,PK-PB,,Q11739,node/1886594378,
-Multan,71.472,30.198,1.9M,city,,PK-PB,,Q185453,node/307617596,
-Hyderabad,68.371,25.387,1.7M,city,,PK-SD,,Q1640079,node/1129364490,
+Karachi,67.021,24.855,20M,city,state,PK-SD,,Malir,Q8660,node/3181550515,
+Lahore,74.314,31.566,11M,city,state,PK-PB,,Ravi,Q11739,node/1886594378,
+Multan,71.472,30.198,1.9M,city,,PK-PB,,Chenab,Q185453,node/307617596,
+Hyderabad,68.371,25.387,1.7M,city,,PK-SD,,,Q1640079,node/1129364490,
 
 [PA] Panama
-Panama City,-79.534,8.971,1.5M,city,country,PA-8,Panamá,Q3306,node/1242998122,
+Panama City,-79.534,8.971,1.5M,city,country,PA-8,Panamá,,Q3306,node/1242998122,
 
 [PG] Papua New Guinea
-Port Moresby,147.16,-9.474,360k,city,country,PG-NCD,,Q36526,node/230628786,
+Port Moresby,147.16,-9.474,360k,city,country,PG-NCD,,,Q36526,node/230628786,
 
 [PY] Paraguay
-Asuncion,-57.634,-25.28,2.5M,city,country,PY-ASU,Asunción,Q2933,node/249854726,
-Ciudad del Este,-54.617,-25.517,550k,city,state,PY-10,,Q192235,node/319466986,
+Asuncion,-57.634,-25.28,2.5M,city,country,PY-ASU,Asunción,Paraguay,Q2933,node/249854726,
+Ciudad del Este,-54.617,-25.517,550k,city,state,PY-10,,Paraná,Q192235,node/319466986,
 
 [PE] Peru
-Lima,-77.031,-12.046,12M,city,country,PE-LIM,,Q2868,node/4289361265,
+Lima,-77.031,-12.046,12M,city,country,PE-LIM,,,Q2868,node/4289361265,
 
 [PH] Philippines
-Manila,120.98,14.59,27M,city,country,PH-00,,Q1461,node/198493613,
-Cebu City,123.902,10.293,2.2M,city,,PH-07,,,node/259009337,
+Manila,120.98,14.59,27M,city,country,PH-00,,,Q1461,node/198493613,
+Cebu City,123.902,10.293,2.2M,city,,PH-07,,,,node/259009337,
 
 [PL] Poland
-Warsaw,21.007,52.232,2M,city,country,PL-14,Warszawa,Q270,node/428339515,
-Krakow,19.937,50.062,1.5M,city,state,PL-12,Kraków,Q31487,node/1838666975,
-Łódź,19.457,51.769,1.1M,city,state,PL-10,,Q580,node/30094969,
-Poznan,16.934,52.408,1M,city,state,PL-30,Poznań,Q268,node/27161819,
-Gdansk,18.654,54.348,920k,city,state,PL-22,Gdańsk,Q1792,node/26432122,
-Wrocław,17.033,51.109,890k,city,state,PL-02,,Q1799,node/418392093,
-Szczecin,14.551,53.43,780k,city,state,PL-32,,Q393,node/26553042,
-Lublin,22.57,51.251,660k,city,state,PL-06,,Q37333,node/30014556,
-Białystok,23.159,53.132,420k,city,state,PL-20,,Q761,node/60038888,
-Bydgoszcz,18.0,53.122,330k,city,state,PL-04,,Q41252,node/31337673,
+Warsaw,21.007,52.232,2M,city,country,PL-14,Warszawa,Vistula,Q270,node/428339515,
+Krakow,19.937,50.062,1.5M,city,state,PL-12,Kraków,Vistula,Q31487,node/1838666975,
+Łódź,19.457,51.769,1.1M,city,state,PL-10,,,Q580,node/30094969,
+Poznan,16.934,52.408,1M,city,state,PL-30,Poznań,Warta,Q268,node/27161819,
+Gdansk,18.654,54.348,920k,city,state,PL-22,Gdańsk,Vistula,Q1792,node/26432122,
+Wrocław,17.033,51.109,890k,city,state,PL-02,,Oder,Q1799,node/418392093,
+Szczecin,14.551,53.43,780k,city,state,PL-32,,Oder,Q393,node/26553042,
+Lublin,22.57,51.251,660k,city,state,PL-06,,,Q37333,node/30014556,
+Białystok,23.159,53.132,420k,city,state,PL-20,,,Q761,node/60038888,
+Bydgoszcz,18.0,53.122,330k,city,state,PL-04,,Vistula; Brda,Q41252,node/31337673,
 
 [PT] Portugal
-Lisbon,-9.137,38.708,3.4M,city,country,PT-11,Lisboa,Q597,node/265958490,
-Porto,-8.61,41.15,1.4M,city,,PT-13,,Q36433,node/2986300166,
+Lisbon,-9.137,38.708,3.4M,city,country,PT-11,Lisboa,Tejo,Q597,node/265958490,
+Porto,-8.61,41.15,1.4M,city,,PT-13,,Douro,Q36433,node/2986300166,
 
 [QA] Qatar
-Doha,51.526,25.286,2M,city,country,,,Q3861,node/1676664890,
+Doha,51.526,25.286,2M,city,country,,,,Q3861,node/1676664890,
 
 [CG] Republic of the Congo
-Brazzaville,15.271,-4.269,2.8M,city,country,CG-BZV,,Q3844,node/435903633,
-Pointe-Noire,11.85,-4.798,1M,city,,CG-16,,Q223920,node/2448258134,
+Brazzaville,15.271,-4.269,2.8M,city,country,CG-BZV,,Congo,Q3844,node/435903633,
+Pointe-Noire,11.85,-4.798,1M,city,,CG-16,,,Q223920,node/2448258134,
 
 [RO] Romania
-Bucharest,26.103,44.436,2.3M,city,country,RO-B,București,Q19660,node/96209423,
-Iași,27.584,47.162,500k,city,state,RO-IS,,Q46852,node/129984582,
-Timișoara,21.226,45.754,430k,city,state,RO-TM,,Q83404,node/57116400,
-Constanța,28.651,44.177,430k,city,state,RO-CT,,Q79808,node/317989136,
-Cluj-Napoca,23.59,46.769,410k,city,state,RO-CJ,,Q100188,node/32591050,
-Brasov,25.611,45.653,370k,city,state,RO-BV,Brașov,Q82174,node/265006357,
+Bucharest,26.103,44.436,2.3M,city,country,RO-B,București,Dâmbovița,Q19660,node/96209423,
+Iași,27.584,47.162,500k,city,state,RO-IS,,,Q46852,node/129984582,
+Timișoara,21.226,45.754,430k,city,state,RO-TM,,,Q83404,node/57116400,
+Constanța,28.651,44.177,430k,city,state,RO-CT,,,Q79808,node/317989136,
+Cluj-Napoca,23.59,46.769,410k,city,state,RO-CJ,,Someșul Mic,Q100188,node/32591050,
+Brasov,25.611,45.653,370k,city,state,RO-BV,Brașov,,Q82174,node/265006357,
 
 [RU] Russia
-Moscow,37.617,55.751,17M,city,country,RU-MOW,Москва,Q649,node/1686293227,
-Saint Petersburg,30.316,59.939,6.4M,city,,RU-SPE,Санкт-Петербург,Q656,node/27490597,
-Novosibirsk,82.923,55.029,1.6M,city,state,RU-NVS,Новосибирск,Q883,node/54,
-Yekaterinburg,60.601,56.838,1.5M,city,state,RU-SVE,Екатеринбург,Q887,node/27503892,
-Kazan,49.112,55.795,1.3M,city,state,RU-TA,Казань,Q900,node/27504067,
-Krasnoyarsk,92.873,56.009,1.2M,city,state,RU-KYA,Красноярск,Q919,node/178951928,
-Nizhny Novgorod,44.005,56.326,1.2M,city,state,RU-NIZ,Нижний Новгород,Q891,node/27505889,
-Chelyabinsk,61.403,55.16,1.2M,city,state,RU-CHE,Челябинск,Q906,node/27504156,
-Ufa,55.947,54.726,1.2M,city,state,RU-BA,Уфа,Q911,node/27504327,
-Krasnodar,38.977,45.035,1.2M,city,state,RU-KDA,Краснодар,Q3646,node/27505129,
-Samara,50.101,53.196,1.2M,city,state,RU-SAM,Самара,Q894,node/27503945,
-Rostov-on-Don,39.72,47.222,1.1M,city,state,RU-ROS,Ростов-на-Дону,Q908,node/160569651,
-Omsk,73.372,54.991,1.1M,city,state,RU-OMS,Омск,Q898,node/27503946,
-Voronezh,39.201,51.661,1M,city,state,RU-VOR,Воронеж,Q3426,node/27505044,
-Perm,56.232,58.011,1M,city,state,RU-PER,Пермь,Q915,node/27504531,
-Volgograd,44.515,48.708,1M,city,state,RU-VGG,Волгоград,Q914,node/27504363,
-Saratov,46.035,51.53,890k,city,state,RU-SAR,Саратов,Q5332,node/27504590,
-Tyumen,65.542,57.154,870k,city,state,RU-TYU,Тюмень,Q5815,node/27505666,
-Khabarovsk,135.076,48.481,620k,city,state,RU-KHA,Хабаровск,Q4454,node/277060995,
-Barnaul,83.779,53.348,620k,city,state,RU-ALT,Барнаул,Q6014,node/27505285,
-Irkutsk,104.28,52.289,610k,city,state,RU-IRK,Иркутск,Q6576,node/27505335,
-Vladivostok,131.886,43.115,590k,city,state,RU-PRI,Владивосток,Q959,node/27503886,
-Kaliningrad,20.511,54.71,490k,city,state,RU-KGD,Калининград,Q1829,node/27048976,
+Moscow,37.617,55.751,17M,city,country,RU-MOW,Москва,Yauza,Q649,node/1686293227,
+Saint Petersburg,30.316,59.939,6.4M,city,,RU-SPE,Санкт-Петербург,Neva,Q656,node/27490597,
+Novosibirsk,82.923,55.029,1.6M,city,state,RU-NVS,Новосибирск,Ob; Inya,Q883,node/54,
+Yekaterinburg,60.601,56.838,1.5M,city,state,RU-SVE,Екатеринбург,Iset,Q887,node/27503892,
+Kazan,49.112,55.795,1.3M,city,state,RU-TA,Казань,Volga; Kazanka,Q900,node/27504067,
+Krasnoyarsk,92.873,56.009,1.2M,city,state,RU-KYA,Красноярск,Yenisei,Q919,node/178951928,
+Nizhny Novgorod,44.005,56.326,1.2M,city,state,RU-NIZ,Нижний Новгород,Volga; Oka,Q891,node/27505889,
+Chelyabinsk,61.403,55.16,1.2M,city,state,RU-CHE,Челябинск,Miass,Q906,node/27504156,
+Ufa,55.947,54.726,1.2M,city,state,RU-BA,Уфа,Belaya; Ufa,Q911,node/27504327,
+Krasnodar,38.977,45.035,1.2M,city,state,RU-KDA,Краснодар,Kuban,Q3646,node/27505129,
+Samara,50.101,53.196,1.2M,city,state,RU-SAM,Самара,Volga,Q894,node/27503945,
+Rostov-on-Don,39.72,47.222,1.1M,city,state,RU-ROS,Ростов-на-Дону,Don,Q908,node/160569651,
+Omsk,73.372,54.991,1.1M,city,state,RU-OMS,Омск,Irtysh; Om,Q898,node/27503946,
+Voronezh,39.201,51.661,1M,city,state,RU-VOR,Воронеж,Voronezh,Q3426,node/27505044,
+Perm,56.232,58.011,1M,city,state,RU-PER,Пермь,Kama,Q915,node/27504531,
+Volgograd,44.515,48.708,1M,city,state,RU-VGG,Волгоград,Volga,Q914,node/27504363,
+Saratov,46.035,51.53,890k,city,state,RU-SAR,Саратов,Volga,Q5332,node/27504590,
+Tyumen,65.542,57.154,870k,city,state,RU-TYU,Тюмень,Tura,Q5815,node/27505666,
+Khabarovsk,135.076,48.481,620k,city,state,RU-KHA,Хабаровск,Amur; Amurskaya protoka,Q4454,node/277060995,
+Barnaul,83.779,53.348,620k,city,state,RU-ALT,Барнаул,Ob,Q6014,node/27505285,
+Irkutsk,104.28,52.289,610k,city,state,RU-IRK,Иркутск,Angara; Irkut,Q6576,node/27505335,
+Vladivostok,131.886,43.115,590k,city,state,RU-PRI,Владивосток,,Q959,node/27503886,
+Kaliningrad,20.511,54.71,490k,city,state,RU-KGD,Калининград,Pregolya,Q1829,node/27048976,
 
 [RW] Rwanda
-Kigali,30.114,-1.953,1.7M,city,country,RW-01,,Q3859,node/60485579,
+Kigali,30.114,-1.953,1.7M,city,country,RW-01,,,Q3859,node/60485579,
 
 [SA] Saudi Arabia
-Riyadh,46.716,24.639,7.8M,city,country,SA-01,,Q3692,node/315358390,
-Jeddah,39.174,21.55,3.4M,city,,SA-02,,Q374365,node/1933393717,
-Mecca,39.827,21.421,2.4M,city,state,SA-02,,Q5806,node/4308338842,
-Dammam,50.104,26.437,1.5M,city,state,SA-04,,Q160320,node/287865393,
-Medina,39.611,24.471,1.5M,city,state,SA-03,,Q35484,node/4571693347,
+Riyadh,46.716,24.639,7.8M,city,country,SA-01,,,Q3692,node/315358390,
+Jeddah,39.174,21.55,3.4M,city,,SA-02,,,Q374365,node/1933393717,
+Mecca,39.827,21.421,2.4M,city,state,SA-02,,,Q5806,node/4308338842,
+Dammam,50.104,26.437,1.5M,city,state,SA-04,,,Q160320,node/287865393,
+Medina,39.611,24.471,1.5M,city,state,SA-03,,,Q35484,node/4571693347,
 
 [SN] Senegal
-Dakar,-17.448,14.693,4M,city,country,SN-DK,,Q3718,node/27565045,
+Dakar,-17.448,14.693,4M,city,country,SN-DK,,,Q3718,node/27565045,
 
 [RS] Serbia
-Belgrade,20.457,44.818,1.3M,city,country,,Београд,Q3711,node/60571493,
+Belgrade,20.457,44.818,1.3M,city,country,,Београд,Danube; Sava,Q3711,node/60571493,
 
 [SL] Sierra Leone
-Freetown,-13.268,8.479,1.5M,city,country,SL-W,,Q3780,node/27565056,
+Freetown,-13.268,8.479,1.5M,city,country,SL-W,,,Q3780,node/27565056,
 
 [SG] Singapore
-Singapore,103.852,1.29,5.9M,city,country,,,Q334,node/531668011,
+Singapore,103.852,1.29,5.9M,city,country,,,,Q334,node/531668011,
 
 [SK] Slovakia
-Bratislava,17.108,48.144,480k,city,country,SK-BL,,Q1780,node/530544342,
-Košice,21.25,48.717,370k,city,state,SK-KI,,Q25409,node/530544488,
+Bratislava,17.108,48.144,480k,city,country,SK-BL,,Danube,Q1780,node/530544342,
+Košice,21.25,48.717,370k,city,state,SK-KI,,Hornád,Q25409,node/530544488,
 
 [SI] Slovenia
-Ljubljana,14.507,46.05,290k,city,country,,,Q437,node/6968827,
+Ljubljana,14.507,46.05,290k,city,country,,,Sava,Q437,node/6968827,
 
 [SO] Somalia
-Mogadishu,45.342,2.035,2.6M,city,country,SO-BN,Muqdisho,Q2449,node/34684808,
-Hargeisa,44.062,9.562,2M,city,state,SO-WO,Hargeysa,Q168652,node/4298140251,
+Mogadishu,45.342,2.035,2.6M,city,country,SO-BN,Muqdisho,,Q2449,node/34684808,
+Hargeisa,44.062,9.562,2M,city,state,SO-WO,Hargeysa,,Q168652,node/4298140251,
 
 [ZA] South Africa
-Johannesburg,28.05,-26.205,9.2M,city,state,ZA-GP,,Q34647,node/261833893,
-Cape Town,18.417,-33.929,3.8M,city,country,ZA-WC,,Q5465,node/32675806,
-Durban,31.01,-29.862,3.4M,city,,ZA-KZN,,Q5468,node/27564996,
-Pretoria,28.188,-25.746,1.8M,city,country,ZA-GP,,Q3926,node/25503669,
+Johannesburg,28.05,-26.205,9.2M,city,state,ZA-GP,,,Q34647,node/261833893,
+Cape Town,18.417,-33.929,3.8M,city,country,ZA-WC,,,Q5465,node/32675806,
+Durban,31.01,-29.862,3.4M,city,,ZA-KZN,,,Q5468,node/27564996,
+Pretoria,28.188,-25.746,1.8M,city,country,ZA-GP,,,Q3926,node/25503669,
 
 [KR] South Korea
-Seoul,126.978,37.567,13M,city,country,KR-11,,Q8684,node/1912365631,
-Busan,129.075,35.18,4M,city,state,KR-26,,Q16520,node/358015143,
-Daegu,128.602,35.871,3.5M,city,state,KR-27,,Q20927,node/257363453,
-Gwangju,126.852,35.159,1.5M,city,state,,,Q41283,node/358015168,
-Daejeon,127.385,36.35,1.4M,city,state,KR-30,,Q20921,node/257363455,
-Ulsan,129.312,35.539,1.2M,city,state,KR-31,,Q41278,node/6612437350,
+Seoul,126.978,37.567,13M,city,country,KR-11,,Han,Q8684,node/1912365631,
+Busan,129.075,35.18,4M,city,state,KR-26,,,Q16520,node/358015143,
+Daegu,128.602,35.871,3.5M,city,state,KR-27,,,Q20927,node/257363453,
+Gwangju,126.852,35.159,1.5M,city,state,,,Yeongsan,Q41283,node/358015168,
+Daejeon,127.385,36.35,1.4M,city,state,KR-30,,,Q20921,node/257363455,
+Ulsan,129.312,35.539,1.2M,city,state,KR-31,,,Q41278,node/6612437350,
 
 [SS] South Sudan
-Juba,31.596,4.846,520k,city,country,SS-EC,,Q1947,node/97922073,
+Juba,31.596,4.846,520k,city,country,SS-EC,,Nile,Q1947,node/97922073,
 
 [ES] Spain
-Madrid,-3.704,40.417,6.2M,city,country,ES-MD,,Q2807,node/21068295,
-Barcelona,2.177,41.383,4.2M,city,state,ES-CT,,Q1492,node/152364165,
-Valencia,-0.376,39.47,1.6M,city,state,ES-VC,,Q8818,node/34105607,
-Seville,-5.995,37.389,1.1M,city,state,ES-AN,Sevilla,Q8717,node/248820656,
-Bilbao,-2.935,43.263,780k,city,,ES-PV,,Q8692,node/27000762,
-Zaragoza,-0.881,41.652,670k,city,state,ES-AR,,Q31926034,node/266776249,
-Las Palmas,-15.435,28.129,640k,city,state,ES-CN,Las Palmas de Gran Canaria,Q11974,node/29333339,
-Málaga City,-4.422,36.721,550k,city,,ES-AN,Málaga,Q116450968,node/21750065,
-Palma de Mallorca,2.65,39.57,550k,city,state,ES-IB,Palma,Q8826,node/289643197,
-Santa Cruz de Tenerife,-16.251,28.467,540k,city,state,ES-CN,,Q14328,node/29015863,
-Granada,-3.6,37.173,500k,city,,ES-AN,,Q8810,node/240423025,
+Madrid,-3.704,40.417,6.2M,city,country,ES-MD,,,Q2807,node/21068295,
+Barcelona,2.177,41.383,4.2M,city,state,ES-CT,,,Q1492,node/152364165,
+Valencia,-0.376,39.47,1.6M,city,state,ES-VC,,,Q8818,node/34105607,
+Seville,-5.995,37.389,1.1M,city,state,ES-AN,Sevilla,Guadalquivir,Q8717,node/248820656,
+Bilbao,-2.935,43.263,780k,city,,ES-PV,,,Q8692,node/27000762,
+Zaragoza,-0.881,41.652,670k,city,state,ES-AR,,Ebro,Q31926034,node/266776249,
+Las Palmas,-15.435,28.129,640k,city,state,ES-CN,Las Palmas de Gran Canaria,,Q11974,node/29333339,
+Málaga City,-4.422,36.721,550k,city,,ES-AN,Málaga,,Q116450968,node/21750065,
+Palma de Mallorca,2.65,39.57,550k,city,state,ES-IB,Palma,,Q8826,node/289643197,
+Santa Cruz de Tenerife,-16.251,28.467,540k,city,state,ES-CN,,,Q14328,node/29015863,
+Granada,-3.6,37.173,500k,city,,ES-AN,,,Q8810,node/240423025,
 
 [LK] Sri Lanka
-Colombo,79.854,6.939,2.3M,city,country,LK-1,,Q35381,node/50794342,
+Colombo,79.854,6.939,2.3M,city,country,LK-1,,Kelani,Q35381,node/50794342,
 
 [SD] Sudan
-Khartoum,32.535,15.564,7.2M,city,country,SD-KH,,Q1963,node/27565117,
-Port Sudan,37.212,19.619,550k,city,state,SD-RS,,Q208718,node/288510602,
+Khartoum,32.535,15.564,7.2M,city,country,SD-KH,,Nile; White Nile; Blue Nile,Q1963,node/27565117,
+Port Sudan,37.212,19.619,550k,city,state,SD-RS,,,Q208718,node/288510602,
 
 [SE] Sweden
-Stockholm,18.071,59.325,1.6M,city,country,SE-AB,,Q1754,node/25929985,
-Gothenburg,11.967,57.707,670k,city,state,SE-O,Göteborg,Q25287,node/25930131,
-Malmö,13.0,55.605,320k,city,state,SE-M,,Q2211,node/26804505,
+Stockholm,18.071,59.325,1.6M,city,country,SE-AB,,,Q1754,node/25929985,
+Gothenburg,11.967,57.707,670k,city,state,SE-O,Göteborg,,Q25287,node/25930131,
+Malmö,13.0,55.605,320k,city,state,SE-M,,,Q2211,node/26804505,
 
 [CH] Switzerland
-Zurich,8.541,47.374,440k,city,state,CH-ZH,Zürich,Q72,node/240025182,
-Geneva,6.147,46.202,190k,city,state,CH-GE,Genève,Q71,node/33622904,
+Zurich,8.541,47.374,440k,city,state,CH-ZH,Zürich,,Q72,node/240025182,
+Geneva,6.147,46.202,190k,city,state,CH-GE,Genève,Rhône,Q71,node/33622904,
 
 [SY] Syria
-Damascus,36.31,33.513,2.8M,city,country,SY-DI,,Q3766,node/1091272140,
-Aleppo,37.164,36.199,2.1M,city,state,SY-HL,,Q41183,node/32520143,
+Damascus,36.31,33.513,2.8M,city,country,SY-DI,,,Q3766,node/1091272140,
+Aleppo,37.164,36.199,2.1M,city,state,SY-HL,,,Q41183,node/32520143,
 
 [TW] Taiwan
-Taipei,121.564,25.038,2.7M,city,country,,臺北市,Q1867,node/1147314253,
+Taipei,121.564,25.038,2.7M,city,country,,臺北市,Keelung,Q1867,node/1147314253,
 
 [TJ] Tajikistan
-Dushanbe,68.785,38.577,3.1M,city,country,TJ-DU,Душанбе,Q9365,node/27547977,
+Dushanbe,68.785,38.577,3.1M,city,country,TJ-DU,Душанбе,Varzob,Q9365,node/27547977,
 
 [TZ] Tanzania
-Dar es Salaam,39.28,-6.816,5.4M,city,state,TZ-02,,Q1960,node/27565027,
-Mwanza,32.901,-2.52,1.1M,city,state,TZ-18,,Q110218,node/255590322,
-Dodoma,35.747,-6.179,770k,city,country,TZ-03,,Q3866,node/87841198,
-Zanzibar City,39.207,-6.166,710k,city,state,TZ-15,,Q2222874,node/3320526612,
+Dar es Salaam,39.28,-6.816,5.4M,city,state,TZ-02,,,Q1960,node/27565027,
+Mwanza,32.901,-2.52,1.1M,city,state,TZ-18,,,Q110218,node/255590322,
+Dodoma,35.747,-6.179,770k,city,country,TZ-03,,,Q3866,node/87841198,
+Zanzibar City,39.207,-6.166,710k,city,state,TZ-15,,,Q2222874,node/3320526612,
 
 [TH] Thailand
-Bangkok,100.494,13.752,17M,city,country,TH-10,,Q1861,node/1628207792,
-Pattaya,100.887,12.937,350k,city,,TH-20,,Q170919,node/278056967,
+Bangkok,100.494,13.752,17M,city,country,TH-10,,Chao Phraya,Q1861,node/1628207792,
+Pattaya,100.887,12.937,350k,city,,TH-20,,,Q170919,node/278056967,
 
 [TG] Togo
-Lomé,1.216,6.13,2.2M,city,country,TG-M,,Q3792,node/2195276463,
+Lomé,1.216,6.13,2.2M,city,country,TG-M,,,Q3792,node/2195276463,
 
 [TN] Tunisia
-Tunis,10.186,36.8,1.1M,city,country,TN-11,,Q3572,node/27564968,
+Tunis,10.186,36.8,1.1M,city,country,TN-11,,,Q3572,node/27564968,
 
 [TR] Turkey
-Istanbul,28.976,41.006,14M,city,state,TR-34,İstanbul,Q406,node/1882099475,
-Ankara,32.854,39.921,5.4M,city,country,TR-06,,Q3640,node/25869410,
-İzmir,27.128,38.419,3.4M,city,state,TR-35,,Q35997,node/428039507,
-Bursa,29.068,40.183,2.2M,city,state,TR-16,,Q40738,node/289534897,
-Gaziantep,37.379,37.063,1.9M,city,state,TR-27,,Q93338,node/26487670,
-Adana,35.325,36.986,1.8M,city,state,TR-01,,Q38545,node/26480399,
-Antalya,30.703,36.887,1.5M,city,state,TR-07,,Q6487,node/428039517,
-Konya,32.492,37.873,1.4M,city,state,TR-42,,Q79857,node/25869814,
-Kayseri,35.487,38.722,1.2M,city,state,TR-38,,Q48338,node/26482287,
-Diyarbakır,40.236,37.916,1.2M,city,state,TR-21,,Q83387,node/26487666,
-Mersin,34.63,36.798,1.1M,city,state,TR-33,,Q134291,node/26481523,
-Şanlıurfa,38.792,37.16,1M,city,state,TR-63,,Q133118,node/26487743,
-Eskisehir,30.519,39.774,820k,city,state,TR-26,Eskişehir,Q168866,node/25869769,
-Samsun,36.332,41.295,730k,city,state,TR-55,,Q160450,node/26486105,
-Van,43.395,38.501,580k,city,state,TR-65,,Q83061,node/26480571,
-Trabzon,39.73,41.005,510k,city,state,TR-61,,Q45301,node/512552945,
+Istanbul,28.976,41.006,14M,city,state,TR-34,İstanbul,,Q406,node/1882099475,
+Ankara,32.854,39.921,5.4M,city,country,TR-06,,,Q3640,node/25869410,
+İzmir,27.128,38.419,3.4M,city,state,TR-35,,,Q35997,node/428039507,
+Bursa,29.068,40.183,2.2M,city,state,TR-16,,,Q40738,node/289534897,
+Gaziantep,37.379,37.063,1.9M,city,state,TR-27,,,Q93338,node/26487670,
+Adana,35.325,36.986,1.8M,city,state,TR-01,,Seyhan,Q38545,node/26480399,
+Antalya,30.703,36.887,1.5M,city,state,TR-07,,,Q6487,node/428039517,
+Konya,32.492,37.873,1.4M,city,state,TR-42,,,Q79857,node/25869814,
+Kayseri,35.487,38.722,1.2M,city,state,TR-38,,,Q48338,node/26482287,
+Diyarbakır,40.236,37.916,1.2M,city,state,TR-21,,Tigris,Q83387,node/26487666,
+Mersin,34.63,36.798,1.1M,city,state,TR-33,,,Q134291,node/26481523,
+Şanlıurfa,38.792,37.16,1M,city,state,TR-63,,,Q133118,node/26487743,
+Eskisehir,30.519,39.774,820k,city,state,TR-26,Eskişehir,,Q168866,node/25869769,
+Samsun,36.332,41.295,730k,city,state,TR-55,,,Q160450,node/26486105,
+Van,43.395,38.501,580k,city,state,TR-65,,,Q83061,node/26480571,
+Trabzon,39.73,41.005,510k,city,state,TR-61,,,Q45301,node/512552945,
 
 [TM] Turkmenistan
-Ashgabat,58.382,37.94,1M,city,country,TM-S,Aşgabat,Q23438,node/1811650017,
+Ashgabat,58.382,37.94,1M,city,country,TM-S,Aşgabat,,Q23438,node/1811650017,
 
 [UG] Uganda
-Kampala,32.581,0.318,6.7M,city,country,,,Q3894,node/773119937,
+Kampala,32.581,0.318,6.7M,city,country,,,,Q3894,node/773119937,
 
 [UA] Ukraine
-Kyiv,30.524,50.45,3.5M,city,country,UA-30,Київ,Q1899,node/26150422,
-Kharkiv,36.231,49.992,1.7M,city,state,UA-63,Харків,Q42308,node/1685829423,
-Donetsk,37.801,48.016,1.6M,city,state,UA-14,Донецьк,Q43070,node/39682896,
-Odesa,30.732,46.484,1.4M,city,state,UA-51,Одеса,Q1874,node/26150437,
-Kryvyi Rih,33.392,47.91,1.2M,city,,UA-12,Кривий Ріг,Q157137,node/1532708613,
-Dnipro,35.042,48.468,1.1M,city,state,UA-12,Дніпро,Q48256,node/337597818,
-Zaporizhzhia,35.118,47.851,840k,city,state,UA-23,Запоріжжя,Q157835,node/27122612,
-Lviv,24.032,49.842,720k,city,state,UA-46,Львів,Q36036,node/26150791,
-Vinnytsia,28.468,49.232,650k,city,state,UA-05,Вінниця,Q157144,node/249748477,
-Luhansk,39.297,48.572,530k,city,state,UA-09,Луганськ,Q134279,node/253874196,
-Mykolaiv,31.994,46.976,480k,city,state,UA-48,Миколаїв,Q41572,node/60410873,
-Sevastopol,33.522,44.605,480k,city,state,UA-40,Севастополь,Q7525,node/251073791,
-Mariupol,37.55,47.096,450k,city,,UA-14,Маріуполь,Q37133,node/29980666,
+Kyiv,30.524,50.45,3.5M,city,country,UA-30,Київ,Dnieper,Q1899,node/26150422,
+Kharkiv,36.231,49.992,1.7M,city,state,UA-63,Харків,Lopan,Q42308,node/1685829423,
+Donetsk,37.801,48.016,1.6M,city,state,UA-14,Донецьк,,Q43070,node/39682896,
+Odesa,30.732,46.484,1.4M,city,state,UA-51,Одеса,,Q1874,node/26150437,
+Kryvyi Rih,33.392,47.91,1.2M,city,,UA-12,Кривий Ріг,Ingulets; Saksahan,Q157137,node/1532708613,
+Dnipro,35.042,48.468,1.1M,city,state,UA-12,Дніпро,Dnieper,Q48256,node/337597818,
+Zaporizhzhia,35.118,47.851,840k,city,state,UA-23,Запоріжжя,Dnieper,Q157835,node/27122612,
+Lviv,24.032,49.842,720k,city,state,UA-46,Львів,,Q36036,node/26150791,
+Vinnytsia,28.468,49.232,650k,city,state,UA-05,Вінниця,Southern Bug,Q157144,node/249748477,
+Luhansk,39.297,48.572,530k,city,state,UA-09,Луганськ,,Q134279,node/253874196,
+Mykolaiv,31.994,46.976,480k,city,state,UA-48,Миколаїв,Southern Bug; Ingul,Q41572,node/60410873,
+Sevastopol,33.522,44.605,480k,city,state,UA-40,Севастополь,,Q7525,node/251073791,
+Mariupol,37.55,47.096,450k,city,,UA-14,Маріуполь,Kalchyk,Q37133,node/29980666,
 
 [AE] United Arab Emirates
-Dubai,55.292,25.265,4.9M,city,state,AE-DU,,Q612,node/31248510,
-Abu Dhabi,54.377,24.454,1.6M,city,country,AE-AZ,,Q1519,node/261611194,
+Dubai,55.292,25.265,4.9M,city,state,AE-DU,,,Q612,node/31248510,
+Abu Dhabi,54.377,24.454,1.6M,city,country,AE-AZ,,,Q1519,node/261611194,
 
 [GB] United Kingdom
-London,-0.128,51.507,11M,city,country,GB-ENG-LD,,Q84,node/107775,
-Birmingham,-1.903,52.48,1.6M,city,,GB-ENG-WM,,Q2256,node/17861291,
-Manchester,-2.245,53.479,1M,city,,GB-ENG-NW,,Q18125,node/294001443,
-Southampton,-1.404,50.903,920k,city,,GB-ENG-SE,,Q79848,node/2478628079,
-Leeds,-1.544,53.797,770k,city,,GB-ENG-YH,,Q39121,node/358309,
-Glasgow,-4.25,55.861,760k,city,,GB-SCT,,Q4093,node/11127374,
-Sheffield,-1.47,53.381,550k,city,,GB-ENG-YH,,Q42448,node/266155142,
-Liverpool,-2.992,53.407,540k,city,,GB-ENG-NW,,Q24826,node/21421501,
-Newcastle upon Tyne,-1.613,54.974,520k,city,,GB-ENG-NE,,Q1425428,node/20910685,
-Edinburgh,-3.188,55.953,490k,city,state,GB-SCT,,Q23436,node/17898859,
-Bristol,-2.597,51.454,460k,city,,GB-ENG-SW,,Q23154,node/959199214,
-Belfast,-5.93,54.596,400k,city,state,GB-NIR,,Q10686,node/1418701024,
-Cardiff,-3.179,51.482,350k,city,state,GB-WLS,,Q10690,node/738885245,
+London,-0.128,51.507,11M,city,country,GB-ENG-LD,,Thames,Q84,node/107775,
+Birmingham,-1.903,52.48,1.6M,city,,GB-ENG-WM,,,Q2256,node/17861291,
+Manchester,-2.245,53.479,1M,city,,GB-ENG-NW,,,Q18125,node/294001443,
+Southampton,-1.404,50.903,920k,city,,GB-ENG-SE,,Test,Q79848,node/2478628079,
+Leeds,-1.544,53.797,770k,city,,GB-ENG-YH,,Aire,Q39121,node/358309,
+Glasgow,-4.25,55.861,760k,city,,GB-SCT,,Clyde,Q4093,node/11127374,
+Sheffield,-1.47,53.381,550k,city,,GB-ENG-YH,,,Q42448,node/266155142,
+Liverpool,-2.992,53.407,540k,city,,GB-ENG-NW,,Mersey,Q24826,node/21421501,
+Newcastle upon Tyne,-1.613,54.974,520k,city,,GB-ENG-NE,,Tyne,Q1425428,node/20910685,
+Edinburgh,-3.188,55.953,490k,city,state,GB-SCT,,Forth,Q23436,node/17898859,
+Bristol,-2.597,51.454,460k,city,,GB-ENG-SW,,Severn; Avon,Q23154,node/959199214,
+Belfast,-5.93,54.596,400k,city,state,GB-NIR,,Lagan,Q10686,node/1418701024,
+Cardiff,-3.179,51.482,350k,city,state,GB-WLS,,,Q10690,node/738885245,
 
 [US] United States
-New York,-74.006,40.713,19M,city,,US-NY,,Q60,node/61785451,
-Los Angeles,-118.243,34.052,18M,city,,US-CA,,Q65,node/1738808199,
-Chicago,-87.624,41.876,8.7M,city,,US-IL,,Q1297,node/153388690,
-Houston,-95.368,29.759,5.9M,city,,US-TX,,Q16555,node/27526178,
-Philadelphia,-75.164,39.953,5.7M,city,,US-PA,,Q1345,node/5518033962,
-Dallas,-96.797,32.776,5M,city,,US-TX,,Q16557,node/26506087,
-San Francisco,-122.408,37.788,4.6M,city,,US-CA,,Q62,node/26819236,
-Phoenix,-112.074,33.448,4M,city,state,US-AZ,,Q16556,node/150964064,
-Detroit,-83.047,42.332,3.8M,city,,US-MI,,Q12439,node/18994998,
-Seattle,-122.33,47.604,3.2M,city,,US-WA,,Q5083,node/29546940,
-San Diego,-117.164,32.716,3.1M,city,,US-CA,,Q16552,node/1824135555,
-Denver,-104.985,39.739,2.7M,city,state,US-CO,,Q16554,node/151465650,
-Baltimore,-76.611,39.291,2.2M,city,,US-MD,,Q5092,node/671113,
-Las Vegas,-115.148,36.167,2.2M,city,,US-NV,,Q23768,node/31551114,
-San Jose,-121.891,37.336,2M,city,,US-CA,,Q16553,node/1690212988,
-San Antonio,-98.495,29.425,2M,city,,US-TX,,Q975,node/27090054,
-Sacramento,-121.494,38.581,1.9M,city,state,US-CA,,Q18013,node/150959789,
-Portland,-122.674,45.52,1.9M,city,,US-OR,,Q6106,node/1666626393,
-Orlando,-81.379,28.542,1.9M,city,,US-FL,,Q49233,node/99513584,
-Austin,-97.744,30.271,1.8M,city,state,US-TX,,Q16559,node/1801308037,
-Pittsburgh,-80.003,40.441,1.7M,city,,US-PA,,Q1342,node/34184938,
-Cleveland,-81.694,41.5,1.7M,city,,US-OH,,Q37320,node/18948478,
-Indianapolis,-86.158,39.768,1.7M,city,state,US-IN,,Q6346,node/153353016,
-Cincinnati,-84.513,39.101,1.7M,city,,US-OH,,Q43196,node/153938725,
-Kansas City,-94.578,39.1,1.7M,city,,US-MO,,Q41819,node/1856296860,
-Columbus,-83.001,39.962,1.6M,city,state,US-OH,,Q16567,node/153982815,
-Charlotte,-80.843,35.227,1.4M,city,,US-NC,,Q16565,node/154074402,
-Milwaukee,-87.909,43.039,1.3M,city,,US-WI,,Q37836,node/873099231,
-Jacksonville,-81.658,30.326,1.2M,city,,US-FL,,Q16568,node/154321322,
-Salt Lake City,-111.887,40.76,1.2M,city,state,US-UT,,Q23337,node/150935219,
-Nashville,-86.774,36.162,1.2M,city,state,US-TN,,Q23197,node/38451000,
-Raleigh,-78.639,35.78,1.1M,city,state,US-NC,,Q41087,node/158618991,
-Richmond,-77.434,37.539,1.1M,city,state,US-VA,,Q43421,node/2592301390,
-Memphis,-90.052,35.146,1.1M,city,,US-TN,,Q16563,node/151364154,
-Norfolk,-76.29,36.849,1M,city,,US-VA,,Q49231,node/2933637976,
-Louisville,-85.759,38.254,1M,city,,US-KY,,Q43668,node/153369793,
-Oklahoma City,-97.517,35.473,980k,city,state,US-OK,,Q34863,node/1917310844,
-New Orleans,-90.063,29.957,960k,city,,US-LA,,Q34404,node/28110976,
-Buffalo,-78.878,42.886,950k,city,,US-NY,,Q40435,node/158230039,
-Tucson,-110.975,32.223,880k,city,,US-AZ,,Q18575,node/150964034,
-Honolulu,-157.856,21.305,850k,city,state,US-HI,,Q18094,node/21442033,
-Omaha,-95.938,41.259,820k,city,,US-NE,,Q43199,node/151499384,
-Birmingham,-86.802,33.521,770k,city,,US-AL,,Q79867,node/153466590,
-Albuquerque,-106.651,35.084,770k,city,,US-NM,,Q34804,node/151364049,
-Tulsa,-95.993,36.156,720k,city,,US-OK,,Q44989,node/1917308451,
-Fresno,-119.785,36.739,720k,city,,US-CA,,Q43301,node/1956099531,
-Washington,-77.036,38.895,690k,city,country,US-DC,,Q61,node/158368533,
-Boston,-71.058,42.359,680k,city,state,US-MA,,Q100,node/158809705,
-Baton Rouge,-91.187,30.449,630k,city,state,US-LA,,Q28218,node/151904088,
-Atlanta,-84.39,33.754,510k,city,state,US-GA,,Q23556,node/153843609,
-Wichita,-97.338,37.692,500k,city,,US-KS,,Q49266,node/151817485,
-Reno,-119.813,39.526,450k,city,,US-NV,,Q49225,node/150959273,
-Miami,-80.194,25.774,440k,city,,US-FL,,Q8652,node/154158458,
-Minneapolis,-93.265,44.977,430k,city,,US-MN,,Q36091,node/151538698,
-Tampa,-82.458,27.95,410k,city,,US-FL,,Q49255,node/153970120,
-Anchorage,-149.895,61.216,290k,city,,US-AK,,Q39450,node/150921144,
+New York,-74.006,40.713,19M,city,,US-NY,,Hackensack,Q60,node/61785451,
+Los Angeles,-118.243,34.052,18M,city,,US-CA,,Los Angeles,Q65,node/1738808199,
+Chicago,-87.624,41.876,8.7M,city,,US-IL,,Chicago,Q1297,node/153388690,
+Houston,-95.368,29.759,5.9M,city,,US-TX,,Buffalo Bayou,Q16555,node/27526178,
+Philadelphia,-75.164,39.953,5.7M,city,,US-PA,,Delaware,Q1345,node/5518033962,
+Dallas,-96.797,32.776,5M,city,,US-TX,,Trinity,Q16557,node/26506087,
+San Francisco,-122.408,37.788,4.6M,city,,US-CA,,,Q62,node/26819236,
+Phoenix,-112.074,33.448,4M,city,state,US-AZ,,Salt River,Q16556,node/150964064,
+Detroit,-83.047,42.332,3.8M,city,,US-MI,,Detroit; River Rouge,Q12439,node/18994998,
+Seattle,-122.33,47.604,3.2M,city,,US-WA,,,Q5083,node/29546940,
+San Diego,-117.164,32.716,3.1M,city,,US-CA,,San Diego,Q16552,node/1824135555,
+Denver,-104.985,39.739,2.7M,city,state,US-CO,,North Platte,Q16554,node/151465650,
+Baltimore,-76.611,39.291,2.2M,city,,US-MD,,Patapsco,Q5092,node/671113,
+Las Vegas,-115.148,36.167,2.2M,city,,US-NV,,,Q23768,node/31551114,
+San Jose,-121.891,37.336,2M,city,,US-CA,,,Q16553,node/1690212988,
+San Antonio,-98.495,29.425,2M,city,,US-TX,,,Q975,node/27090054,
+Sacramento,-121.494,38.581,1.9M,city,state,US-CA,,Sacramento; South Fork American,Q18013,node/150959789,
+Portland,-122.674,45.52,1.9M,city,,US-OR,,Columbia; Willamette,Q6106,node/1666626393,
+Orlando,-81.379,28.542,1.9M,city,,US-FL,,,Q49233,node/99513584,
+Austin,-97.744,30.271,1.8M,city,state,US-TX,,Colorado,Q16559,node/1801308037,
+Pittsburgh,-80.003,40.441,1.7M,city,,US-PA,,Ohio; Monongahela; Allegheny,Q1342,node/34184938,
+Cleveland,-81.694,41.5,1.7M,city,,US-OH,,Cuyahoga,Q37320,node/18948478,
+Indianapolis,-86.158,39.768,1.7M,city,state,US-IN,,White River,Q6346,node/153353016,
+Cincinnati,-84.513,39.101,1.7M,city,,US-OH,,Ohio,Q43196,node/153938725,
+Kansas City,-94.578,39.1,1.7M,city,,US-MO,,Missouri,Q41819,node/1856296860,
+Columbus,-83.001,39.962,1.6M,city,state,US-OH,,Scioto,Q16567,node/153982815,
+Charlotte,-80.843,35.227,1.4M,city,,US-NC,,,Q16565,node/154074402,
+Milwaukee,-87.909,43.039,1.3M,city,,US-WI,,Milwaukee,Q37836,node/873099231,
+Jacksonville,-81.658,30.326,1.2M,city,,US-FL,,Saint Johns,Q16568,node/154321322,
+Salt Lake City,-111.887,40.76,1.2M,city,state,US-UT,,,Q23337,node/150935219,
+Nashville,-86.774,36.162,1.2M,city,state,US-TN,,Cumberland,Q23197,node/38451000,
+Raleigh,-78.639,35.78,1.1M,city,state,US-NC,,,Q41087,node/158618991,
+Richmond,-77.434,37.539,1.1M,city,state,US-VA,,James,Q43421,node/2592301390,
+Memphis,-90.052,35.146,1.1M,city,,US-TN,,Mississippi,Q16563,node/151364154,
+Norfolk,-76.29,36.849,1M,city,,US-VA,,Elizabeth,Q49231,node/2933637976,
+Louisville,-85.759,38.254,1M,city,,US-KY,,Ohio,Q43668,node/153369793,
+Oklahoma City,-97.517,35.473,980k,city,state,US-OK,,Oklahoma; Canadian,Q34863,node/1917310844,
+New Orleans,-90.063,29.957,960k,city,,US-LA,,Mississippi,Q34404,node/28110976,
+Buffalo,-78.878,42.886,950k,city,,US-NY,,Niagara,Q40435,node/158230039,
+Tucson,-110.975,32.223,880k,city,,US-AZ,,Santa Cruz,Q18575,node/150964034,
+Honolulu,-157.856,21.305,850k,city,state,US-HI,,,Q18094,node/21442033,
+Omaha,-95.938,41.259,820k,city,,US-NE,,Missouri,Q43199,node/151499384,
+Birmingham,-86.802,33.521,770k,city,,US-AL,,,Q79867,node/153466590,
+Albuquerque,-106.651,35.084,770k,city,,US-NM,,Rio Grande,Q34804,node/151364049,
+Tulsa,-95.993,36.156,720k,city,,US-OK,,Arkansas,Q44989,node/1917308451,
+Fresno,-119.785,36.739,720k,city,,US-CA,,,Q43301,node/1956099531,
+Washington,-77.036,38.895,690k,city,country,US-DC,,Potomac,Q61,node/158368533,
+Boston,-71.058,42.359,680k,city,state,US-MA,,Charles,Q100,node/158809705,
+Baton Rouge,-91.187,30.449,630k,city,state,US-LA,,Mississippi,Q28218,node/151904088,
+Atlanta,-84.39,33.754,510k,city,state,US-GA,,,Q23556,node/153843609,
+Wichita,-97.338,37.692,500k,city,,US-KS,,Arkansas,Q49266,node/151817485,
+Reno,-119.813,39.526,450k,city,,US-NV,,,Q49225,node/150959273,
+Miami,-80.194,25.774,440k,city,,US-FL,,,Q8652,node/154158458,
+Minneapolis,-93.265,44.977,430k,city,,US-MN,,Mississippi,Q36091,node/151538698,
+Tampa,-82.458,27.95,410k,city,,US-FL,,Hillsborough,Q49255,node/153970120,
+Anchorage,-149.895,61.216,290k,city,,US-AK,,,Q39450,node/150921144,
 
 [UY] Uruguay
-Montevideo,-56.191,-34.906,1.8M,city,country,UY-MO,,Q1335,node/296140043,
+Montevideo,-56.191,-34.906,1.8M,city,country,UY-MO,,Río de la Plata,Q1335,node/296140043,
 
 [UZ] Uzbekistan
-Tashkent,69.279,41.312,3M,city,country,UZ-TK,Toshkent,Q269,node/27524773,
-Samarkand,66.976,39.655,1.3M,city,state,UZ-SA,Samarqand,Q5753,node/245542318,
+Tashkent,69.279,41.312,3M,city,country,UZ-TK,Toshkent,Chirchiq,Q269,node/27524773,
+Samarkand,66.976,39.655,1.3M,city,state,UZ-SA,Samarqand,Zeravshan,Q5753,node/245542318,
 
 [VE] Venezuela
-Caracas,-66.915,10.506,5.3M,city,country,VE-A,,Q1533,node/914310439,
+Caracas,-66.915,10.506,5.3M,city,country,VE-A,,,Q1533,node/914310439,
 
 [VN] Vietnam
-Ho Chi Minh City,106.717,10.774,23M,city,state,VN-SG,Thành phố Hồ Chí Minh,Q1854,node/369486734,
-Hanoi,105.854,21.028,20M,city,country,VN-HN,Hà Nội,Q1858,node/74132064,
-Da Nang,108.224,16.069,3.1M,city,state,VN-DN,Đà Nẵng,Q25282,node/369487028,
+Ho Chi Minh City,106.717,10.774,23M,city,state,VN-SG,Thành phố Hồ Chí Minh,Sông Sài Gòn,Q1854,node/369486734,
+Hanoi,105.854,21.028,20M,city,country,VN-HN,Hà Nội,Red River,Q1858,node/74132064,
+Da Nang,108.224,16.069,3.1M,city,state,VN-DN,Đà Nẵng,,Q25282,node/369487028,
 
 [YE] Yemen
-Sana'a,44.206,15.354,3M,city,country,YE-SA,,Q2471,node/258013552,
+Sana'a,44.206,15.354,3M,city,country,YE-SA,,,Q2471,node/258013552,
 
 [ZM] Zambia
-Lusaka,28.282,-15.416,2.2M,city,country,ZM-09,,Q3881,node/27564994,
+Lusaka,28.282,-15.416,2.2M,city,country,ZM-09,,,Q3881,node/27564994,
 
 [ZW] Zimbabwe
-Harare,31.046,-17.832,2.2M,city,country,ZW-HA,,Q3921,node/282335934,
+Harare,31.046,-17.832,2.2M,city,country,ZW-HA,,,Q3921,node/282335934,

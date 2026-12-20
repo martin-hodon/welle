@@ -86,8 +86,8 @@ AT_DEG = 0.1    # (a row known only by its name and place: the same row when its
 
 def key(cols, values):
     r = dict(zip(cols, values))
-    if cols and cols[0] == "river" and r.get("river"):     # (the rivers' list: by its id -- its item, else name@mouth; the dams'
-        return f"river:{r['river']}"                        #  `river` is a name)
+    if cols and "river" in cols and "mouth_id" in cols and r.get("river"):   # (the rivers' list: by its id -- its item, else
+        return f"river:{r['river']}"                        #  name@mouth; the dams' `river` is a name)
     for k in KEYS:
         if r.get(k):
             return f"{k}:{r[k]}"
@@ -117,6 +117,29 @@ def _keys(t):
             hand.add(line[:line.index("}") + 1]); continue
         keys.add(key(cols, next(csv.reader([line]))))
     return keys, hand
+
+
+# (2026-12-17, the user's: "move the Wikidata ID in main/more to the end instead of having it as first column, the first
+# column should be the name") THE IDS LAST: a list's id columns -- `wikidata`, `osm`, the rivers' `river` -- are its last,
+# before only the hand's `keep`; the name first. save() writes every file so, whatever order the tool wrote.
+def id_last(cols):
+    ids = [c for c in ("river", "wikidata", "osm") if c in cols and (c != "river" or "mouth_id" in cols)]
+    rest = [c for c in cols if c not in ids and c != "keep"]
+    if "name" in rest:
+        rest.remove("name"); rest.insert(0, "name")
+    return rest + ids + (["keep"] if "keep" in cols else [])
+
+
+def _reorder(lines, cols, to):
+    """rows written in cols' order -> in to's (group, hand and empty lines as they are)"""
+    if cols == to:
+        return lines
+    out = []
+    for line in lines:
+        if not line or line[0] in "#[<{":
+            out.append(line); continue
+        out.append(_line(to, dict(zip(cols, next(csv.reader([line]))))))
+    return out
 
 
 def adding(name):
@@ -149,6 +172,19 @@ def _old_rows(t):
     return out, cols or []
 
 
+RIVER_AT = re.compile(r"^river:(.+)@(-?[\d.]+)_(-?[\d.]+)(~\d+)?$")
+
+
+def placed(k):
+    """a key that holds a place -- `at:Name|lon|lat`, a river's `river:Name@lon_lat` (no Wikidata item: its name at its
+    mouth, which a rebuild may move by a hundredth of a degree, 2026-12-18: 33 rivers so) -> (name, lon, lat), else None"""
+    if k.startswith("at:"):
+        nm, lo, la = k[3:].rsplit("|", 2)
+        return "at:" + nm, lo, la
+    m = RIVER_AT.match(k)
+    return ("river:" + m.group(1), m.group(2), m.group(3)) if m else None
+
+
 def save(name, t):
     """a whole list (as one file) -> data/map/<name>.main.csv and .more.csv, each row where it is now -- the list's rows
     only (THE LIST IS THE SCOPE, above): a new one to the candidates, a missing one kept, the `keep` columns kept"""
@@ -160,17 +196,44 @@ def save(name, t):
     after = {}                                            # (a row the tool did not find: kept after the list's row before it)
     by_name, claimed = collections.defaultdict(list), {}   # (a row known by its name and place: the list's of that name within
     for k_ in old:                                        #  AT_DEG of it -- a lake's label point moved by a rebuild is the same lake)
-        if k_.startswith("at:"):
-            nm, lo, la = k_[3:].rsplit("|", 2)
-            try: by_name[nm].append((float(lo), float(la), k_))
+        pl = placed(k_)
+        if pl:
+            try: by_name[pl[0]].append((float(pl[1]), float(pl[2]), k_))
             except ValueError: pass
+    # (2026-12-18: a river whose id changed KIND -- an item now where it was name@mouth, or the other way: Balak got
+    #  Q1125242, Uaupés lost Q14290 -- is the old row of its name whose mouth is within AT_DEG, if the tool gives that
+    #  old key to no row of its own)
+    tool_keys, by_mouth = set(), collections.defaultdict(list)
+    hc0 = None
+    for line in t.split("\n"):
+        if not line or line[0] in "#[<{":
+            continue
+        if hc0 is None:
+            hc0 = next(csv.reader([line])); continue
+        tool_keys.add(key(hc0, next(csv.reader([line]))))
+    for k_, (r_, _) in old.items():
+        if k_.startswith("river:") and k_ not in tool_keys:
+            try: by_mouth[r_.get("name", "")].append((float(r_["mouth_lon"]), float(r_["mouth_lat"]), k_))
+            except (KeyError, ValueError): pass
     def resolve(cols_, v_):
         k_ = key(cols_, v_)
-        if k_ in old or not k_.startswith("at:"):
+        pl = placed(k_)
+        if k_ not in old and k_.startswith("river:") and k_ not in claimed:
+            r_ = dict(zip(cols_, v_))
+            try:
+                lo, la = float(r_["mouth_lon"]), float(r_["mouth_lat"])
+                near = sorted((abs(x - lo) + abs(y - la), o) for x, y, o in by_mouth.get(r_.get("name", ""), ())
+                              if abs(x - lo) <= AT_DEG and abs(y - la) <= AT_DEG and o not in claimed.values())
+            except (KeyError, ValueError):
+                near = []
+            if near:
+                claimed[k_] = near[0][1]
+                return near[0][1]
+        if k_ in old or not pl:
             return k_
         if k_ in claimed:
             return claimed[k_]
-        nm, lo, la = k_[3:].rsplit("|", 2)
+        nm, lo, la = pl
         try: lo, la = float(lo), float(la)
         except ValueError: return k_
         near = sorted((abs(x - lo) + abs(y - la), o) for x, y, o in by_name.get(nm, ()) if abs(x - lo) <= AT_DEG and abs(y - la) <= AT_DEG
@@ -274,16 +337,20 @@ def save(name, t):
             if g != last:
                 body.extend(g); last = g
             body.append(line)
+        body = body[:2] + _reorder(body[2:], cols, id_last(cols))
         open(cpath, "w", encoding="utf-8", newline="").write("\n".join(body) + "\n")
         print(f"{name}: {len(cand)} rows found that the list has not -> generated/map/candidates/{name}.csv (not added)", file=sys.stderr)
     elif os.path.exists(cpath):
         os.remove(cpath)
-    comments = [h for h in head if h.startswith("#")]
-    header = [h for h in head if h and not h.startswith("#")]
+    comments = [h for h in head if h.startswith("#") and h != MAIN_NOTE.rstrip("\n")]   # (a text read from both files: main's head)
+    to = id_last(cols)
+    header = [_line(to, {c: c for c in to}) for h in head if h and not h.startswith("#")]
+    out = {part: _reorder(lines, cols, to) for part, lines in out.items()}
     for part in ("main", "more"):
         note = [MAIN_NOTE.rstrip("\n")] if part == "main" else []
         gap = [""] if out[part] and out[part][0] and out[part][0][0] in "[<" else []   # (and one under the header, before the first)
-        body = "\n".join([*(c.replace(f"data/map/{name}.csv", f"data/map/{name}.{part}.csv") for c in comments), *note, *header, *gap, *out[part]]) + "\n"
+        own = lambda c: c.replace(f"data/map/{name}.csv", f"data/map/{name}.{part}.csv").replace(f"data/map/{name}.main.csv", f"data/map/{name}.{part}.csv").replace(f"data/map/{name}.more.csv", f"data/map/{name}.{part}.csv")
+        body = "\n".join([*(own(c) for c in comments), *note, *header, *gap, *out[part]]) + "\n"
         tmp = path(name, part) + ".new"
         open(tmp, "w", encoding="utf-8", newline="").write(body)
         os.replace(tmp, path(name, part))

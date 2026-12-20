@@ -6,7 +6,7 @@ import { PROJ, mode, legend } from "./style.js";
 import { $, trees, points, on, MAX_ZOOM, R_KM, fmt } from "./state.js";
 import { setup, COPIES, Map0, thingsOf, B0 } from "./geom.js";
 import { dayNum, yearOf, showYear, histDay, setDay } from "./history.js";
-import { tree, pointTree, draw } from "./view.js";
+import { tree, pointTree, draw, pick } from "./view.js";
 import { loadWasm, attachRows, releaseRows, freeTree } from "./wasm.js";
 import { ROAD_TIERS } from "./labels.js";
 import { startOffline, showVersion } from "./offline.js";
@@ -34,7 +34,7 @@ export const fetched = {};
 // (*.txt and their small copies), the tables of numbers -- under generated/, in the same places
 const MADE = /\.txt$|^(stats|measures|campaigns|plates)\.json$|^(hubs|timezones)\.csv$/;
 export const pathOf = (f) => f.startsWith("flags/") ? (f === "flags/groups.json" ? "generated/" : "data/") + f : (MADE.test(f) ? "generated/map/" : "data/map/") + f;
-export const fetchText = (f) => fetched[f] ??= fetch(pathOf(f)).then((r) => r.ok ? r.text() : null).catch(() => null);
+export const fetchText = (f, priority = "auto") => fetched[f] ??= fetch(pathOf(f), { priority }).then((r) => r.ok ? r.text() : null).catch(() => null);
 export const getData = async (f, base) => { const t = await fetchText(f); delete fetched[f]; return t == null ? null : parseLite(t, base); };
 // THE LISTS IN TWO FILES (2026-12-10, code/tools/map/lists.py): data/map/<list>.main.csv -- the rows the user moved there by hand,
 // the most important -- and <list>.more.csv, of one format. main is read and drawn first; the two are then read as one:
@@ -48,7 +48,7 @@ export function mergeList(main, more) {
 }
 // a list's text as points, by its own reader
 export const LIST_READ = { cities: (t) => citiesOf(t), mines: (t) => minesOf(t), dams: (t) => pointsOf(minesRows(t)), nuclear: (t) => pointsOf(minesRows(t)), caves: (t) => pointsOf(minesRows(t)), ports: (t) => pointsOf(minesRows(t)), bridges: (t) => pointsOf(minesRows(t)), airports: (t) => pointsOf(airportsRows(t)) };
-export const csvRows = (t) => d3.csvParse(t.split("\n").filter((l) => l && l[0] !== "#" && l[0] !== "[" && l[0] !== "<").join("\n"));   // (a flat list: its comments, empty lines and group lines -- "[DK] Denmark", the islands'; "<Europe>", the rivers' and lakes' -- left out)
+export const csvRows = (t) => d3.csvParse(t.split("\n").filter((l) => l && l[0] !== "#" && l[0] !== "[" && l[0] !== "<" && l[0] !== "{").join("\n"));   // (a flat list: its comments, empty lines, group lines -- "[DK] Denmark"; "<Europe>", the rivers' and lakes'; "<Mediterranean Sea>", the islands' -- and hand lines, "{Patagonian Archipelago} ...", left out)
 export const readList = (name, t) => t == null ? null : (LIST_READ[name] ?? ((t) => pointsOf(csvRows(t))))(t);
 // both files of a list: (main) once it comes, if it has rows -- then (all) the two as one
 export async function getList(name, main) {
@@ -59,19 +59,21 @@ export async function getList(name, main) {
   delete fetched[`${name}.main.csv`]; delete fetched[`${name}.more.csv`];
   if (tb == null && ta == null) return null;
   const all = readList(name, mergeList(ta, tb));
-  // (FOCUS, 2026-12-12: each point its file -- `main` true for a row of <name>.main.csv; a list whose main has no rows:
-  //  `mainless`, all of it shown in focus too)
+  // (FOCUS, 2026-12-12: each point its file -- `main` true for a row of <name>.main.csv. 2026-12-18, the user's: "focus
+  //  not applied to all main/more, do it even if main is so far empty": a main file with no rows hides the whole list in
+  //  focus; only a list with no main file at all -- `mainless` -- is shown whole)
   const mains = ta && csvRows(ta).length ? readList(name, ta)?.features || [] : [];
   const k = (f) => f.properties.wikidata || `${f.properties.name}|${f.geometry.coordinates}`, inMain = new Set(mains.map(k));
-  if (all) { for (const f of all.features) f.properties.main = inMain.has(k(f)); all.mainless = !inMain.size; }
+  if (all) { for (const f of all.features) f.properties.main = inMain.has(k(f)); all.mainless = ta == null; }
   return all;
 }
 // FOCUS ON THE LISTS OF SHAPES (2026-12-15, the user's: "focus should work also on other lists" -- islands, lakes, rivers ...):
-// of a list whose main file has rows, (key) -> true for a row NOT among them -- `unfocused` on its row, hidden in focus
-// (a river's line and name, a lake, an island's or a sea's name: view.js, labels.js); null for a list with none (all shown)
+// of a list with a main file, (key) -> true for a row NOT among its rows -- `unfocused` on its row, not drawn in focus
+// (a river's line and name, a lake, an island, a range's or a desert's area, a sea's name: view.js, labels.js); a main file
+// with no rows yet: all of the list out (2026-12-18); null only for a list with no main file (all shown)
 export function outOfFocus(mainText, key = "shapes") {
-  const rows = mainText ? csvRows(mainText) : [];
-  if (!rows.length) return null;
+  if (mainText == null) return null;
+  const rows = csvRows(mainText);
   const inMain = new Set(rows.map((r) => r[key]));
   return (k) => !inMain.has(k);
 }
@@ -326,13 +328,18 @@ async function namesOn(O) {
    }
   }
   if (outs[NAMED.indexOf("islands")]) for (const r of rows.islands) if (!r.name) r.unfocused = true;   // (FOCUS: an island of no row is in no main file either)
+  if (outs.some(Boolean)) for (const r of rows.areas) if (!r.name && !r.kind) r.unfocused = true;   // (nor an area of no list's row: 2026-12-18)
   if (O.areas) O.areas.rows = rows.areas;
   if (O.islands) O.islands.rows = rows.islands;
-  const lakesMain = await listText("lakes", "main"), lakes = mergeList(lakesMain, await listText("lakes", "more")), lakeOut = outOfFocus(lakesMain);   // (the lakes: world.txt's rows their shapes only)
+  const lakesMain = await listText("lakes", "main"), lakes = mergeList(lakesMain, await listText("lakes", "more")), lakeOut0 = outOfFocus(lakesMain);   // (the lakes: world.txt's rows their shapes only)
+  // (2026-12-17, the user's: "the Missouri has a gap past the Cheyenne" -- Lake Oahe, not in lakes.main.csv, was hidden in
+  //  focus and the river with it: a lake a river of rivers.main.csv flows through -- its `lakes`, items or names -- is in focus too)
+  const riversMain = await listText("rivers", "main"), through = new Set(riversMain ? csvRows(riversMain).flatMap((r) => (r.lakes || "").split("|").filter(Boolean)) : []);
+  const lakeOut = lakeOut0 && ((shapes, r) => lakeOut0(shapes) && !through.has(r.wikidata) && !through.has(r.name));
   if (lakes != null && O.lakes) {
     for (const r of csvRows(lakes)) {
       const p = { name: r.name || undefined, type: r.kind || "lake", area_km2: num(r.area_km2), countries: list(r.countries) || [], label: [+r.lon, +r.lat],
-                  name_local: str(r.name_local), wikidata: str(r.wikidata), unfocused: lakeOut?.(r.shapes) };
+                  name_local: str(r.name_local), wikidata: str(r.wikidata), unfocused: lakeOut?.(r.shapes, r) };
       for (const sh of r.shapes.split("|")) {
         const [o, i] = sh.split(" ");
         if (!rows[o]?.[+i]) continue;
@@ -348,7 +355,17 @@ export async function load() {
   const kept = await startOffline();
   await loadWasm();
   showVersion(kept);
-  for (const f of ["rivers.txt", "transport.txt", ...[...Object.values(POINT_FILES), ...NAMED, "rivers", "lakes"].flatMap((n) => [`${n}.main.csv`, `${n}.more.csv`]), ...Flags.FILES.map((f) => `flags/${f}.txt`)]) fetchText(f);
+  // (2026-12-17, the user's: "the map is slow to load -- main first and more afterwards, small first, large after") THE
+  // ORDER OF THE FILES: all of them were asked for at once, the 15 MB world.txt queued behind the rivers, the transport
+  // and 40 lists (six at a time to a server); now the world first and alone at high priority, with the main lists (a few
+  // kB: their names are the first drawn), and the rest -- the more lists, the other line layers, the flags -- once the
+  // world is in, at low priority
+  const names = [...Object.values(POINT_FILES), ...NAMED, "rivers", "lakes"];
+  fetchText(`${COPIES[0].dir}world.txt`, "high");
+  for (const n of names) fetchText(`${n}.main.csv`, "high");
+  fetchText(`${COPIES[0].dir}world.txt`).then(() => {
+    for (const f of [...names.map((n) => `${n}.more.csv`), "rivers.txt", "transport.txt", ...Flags.FILES.map((f) => `flags/${f}.txt`)]) fetchText(f, "low");
+  });
   const world = await readCopy("world", 0);
   if (!world) { $("stats").textContent = "no data/world.txt yet (README.md)"; return; }
   S.src = { world };
@@ -375,18 +392,21 @@ export async function load() {
   if (h.get("date")) setDay(h.get("date"));
   if (h.get("mode") && $("mode").querySelector(`[value="${h.get("mode")}"]`)) { $("mode").value = h.get("mode"); modeChanged(false); }
   renderGroups();
-  setup(); draw();
+  // (2026-12-17: SMALL FIRST -- the first frame waited for nothing but the full world, and a whole-world view drew all of
+  //  its 15 MB of lines before the coarse copies were read: 17 s headless. The copy the view wants is read first --
+  //  and a link's own view (#view=, #at=) is set before that: at its zoom the full copy may be the one wanted)
+  const coarse = [null, readCopy("world", 1), readCopy("world", 2)], ready = async () => { const need = pick(); if (need) await coarse[need]; };
   let view = null; try { view = h.get("view") && JSON.parse(h.get("view")); } catch (e) { }   // (#view=: a view copied with Shift+D -- ui.js copyView)
   if (view) {
     if (view.proj && PROJ[view.proj]) $("proj").value = view.proj;
     if (view.mode && $("mode").querySelector(`[value="${view.mode}"]`) && view.mode !== $("mode").value) { $("mode").value = view.mode; modeChanged(false); }
-    S.rotate = view.rotate; S.zoom = view.zoom; setup(); draw();
+    S.rotate = view.rotate; S.zoom = view.zoom; setup(); await ready(); draw();
   } else if (h.get("at") && !h.get("find")) {                          // (#at=lat,lon[,zoom]: what is at that spot)
     const [lat, lon, z] = h.get("at").split(",").map(Number);
     S.rotate = [-lon, -lat, 0]; S.zoom = Math.min(MAX_ZOOM, z || 4); setup();
     if (z > MAX_ZOOM) { S.zoom = Math.min(zoomCap([lon, lat]), z); setup(); }   // (closer only in a city with a detail map: city.js)
-    draw(); identifyAt([lon, lat], S.proj([lon, lat]));
-  } else if (!h.get("find")) startHere();
+    await ready(); draw(); identifyAt([lon, lat], S.proj([lon, lat]));
+  } else { setup(); await ready(); draw(); if (!h.get("find")) startHere(); }
   readCopy("world", 1); readCopy("world", 2);                     // (not waited for: the full file draws till then)
   await Promise.all([
     layerLoad("rivers"), layerLoad("transport"),

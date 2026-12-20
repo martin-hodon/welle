@@ -153,7 +153,7 @@ Cape Lopatka,156.652,50.914,cape,,5,,Q1199044
 Cape Ozernoy,163.247,57.771,cape,,5,Ozernoy Peninsula,
 Cape Olyutorskiy,170.313,59.961,cape,,5,Cape Olyutorsky,Q3463471
 Cape Navarin,179.074,62.327,cape,,5,,Q3562501
-Cape Lopatka,150.066,71.908,cape,,5,,Q1199044
+Cape Lopatka,150.066,71.908,cape,,5,,
 Cape Ince,34.983,42.084,cape,,5,Cape İnce,
 Ra’s Fartak,52.239,15.658,cape,,5,,
 Ras Sharbatat,56.558,18.167,cape,,5,Ras ash Sharbatat,
@@ -274,7 +274,7 @@ Kuh-e Nay Band,57.375,32.45,peak,2960,6,Kūh-e Nāy Band,Q26975903
 Gora Mus-Khaya,140.88,62.591,peak,2959,6,Mus-Khaya Mountain,Q1953957
 Pulog,120.905,16.596,peak,2934,6,Mount Pulag,
 Musala,23.587,42.18,peak,2925,6,,Q209341
-Mount Olympus,22.35,40.083,peak,2917,6,,Q522586
+Mount Olympus,22.35,40.083,peak,2917,6,,Q80344
 Mount Paget,-36.551,-54.422,peak,2915,6,,Q1573762
 Tahat,5.526,23.288,peak,2908,6,Mount Tahat,Q822326
 Pico da Bandeira,-41.796,-20.435,peak,2890,6,,Q589546
@@ -426,16 +426,16 @@ Monte Pissis,-68.799,-27.755,peak,6795,7,,Q586212
 Ak Tag,84.602,36.734,peak,6748,7,Aktag,Q28794266
 Kangju Kangri,78.489,33.751,peak,6725,7,,Q19459387
 Parinacota,-69.142,-18.166,volcano,6348,7,,Q255010
-Cotopaxi volcano,-78.429,-0.689,volcano,5897,7,,Q181476
+Cotopaxi,-78.438,-0.681,volcano,5897,7,,Q181476
 Kangze'gyai,97.716,38.515,peak,5808,7,,
 Pico Cristóbal Colón,-73.692,10.842,peak,5775,7,,Q578862
 Mount Saint Elias,-140.931,60.292,peak,5489,7,,Q770496
 Nevado del Huila,-76.033,2.933,peak,5364,7,,Q648551
 Iztaccihuatl,-98.642,19.178,volcano,5230,7,,Q664059
-Sangay volcano,-78.341,-2.002,volcano,5230,7,,Q14052
+Sangay,-78.341,-2.002,volcano,5230,7,,Q14052
 Dykh-Tau,43.132,43.053,peak,5204,7,,Q476313
 Mount Kazbek,44.519,42.697,volcano,5033,7,,Q207680
-Tungurahua volcano,-78.442,-1.467,volcano,5016,7,,Q207421
+Tungurahua,-78.442,-1.467,volcano,5016,7,,Q207421
 Pik Talghar,77.331,43.105,peak,4979,7,Pik Talgar,Q608494
 Sabalon Kuh,47.822,38.255,peak,4814,7,Mount Sabalan,
 Mount Meru,36.76,-3.247,peak,4562,7,,Q309098
@@ -445,7 +445,7 @@ Laotzyunshan,99.617,26.873,peak,4500,7,,
 Munkh Khairkhan,91.465,46.89,peak,4231,7,Mönkh Khairkhan,Q6950349
 Volcán Tajumulco,-91.896,15.043,volcano,4220,7,Volcán Tajumulco y Tacana,Q818467
 Mauna Loa,-155.6,19.483,volcano,4169,7,,Q159762
-Jungfrau,7.963,46.537,peak,4158,7,,Q15312
+Jungfrau,7.963,46.537,peak,4167,7,,Q15312
 Gran Paradiso,7.267,45.533,peak,4061,7,,Q1372
 Piz Bernina,9.908,46.382,peak,4048,7,,Q15132
 Mount Victoria,147.543,-8.896,peak,4038,7,,Q2666968
@@ -475,7 +475,7 @@ Kizlar Sivrisi,30.15,36.615,peak,3070,7,,
 Picacho del Diablo,-115.382,30.988,peak,3069,7,,Q3817471
 Mount Ontake,137.481,35.893,volcano,3067,7,,Q1754806
 Nyamuragira,29.2,-1.408,volcano,3058,7,,Q695846
-Mount Victoria,93.917,21.243,peak,3053,7,,Q2666968
+Mount Victoria,93.917,21.243,peak,3053,7,,Q3495742
 Mount Agung,115.508,-8.342,volcano,3031,7,,Q158470
 Fuyul Sojol,120.201,0.615,peak,3030,7,,Q25018639
 Tate-yama,137.629,36.595,peak,3015,7,Mount Tate,Q2977103
@@ -508,11 +508,11 @@ Ngoc Linh,108.015,15.162,peak,2598,7,,Q7022474
 Devils Paw,-133.862,58.741,peak,2593,7,,Q5267436
 Doi Inthanon,98.491,18.598,peak,2580,7,,Q1140075
 Fenghuang Shan,108.678,27.895,peak,2570,7,Phoenix Mountain,Q28794387
-Mount Asama,138.517,36.4,volcano,2568,7,,Q242730
+Mount Asama,138.523,36.407,volcano,2568,7,,Q242730
 Uludağ Tepe,29.218,40.092,peak,2543,7,Uludağ,Q925688
 Zla Kolata,19.896,42.485,peak,2534,7,,Q2720697
 Gora Golets-Oblachnyy,134.017,57.621,peak,2482,7,,
-Mayon Volcano,123.685,13.257,volcano,2462,7,,Q1484
+Mayon,123.685,13.257,volcano,2462,7,,Q1484
 Mount Sinabung,98.392,3.17,volcano,2460,7,,Q207678
 Mount Parnassus,22.617,38.533,peak,2455,7,,Q105261
 Burkhan Khaldun,109.167,48.783,peak,2450,7,,Q1010335
@@ -521,6 +521,7 @@ Mount Frank Rae,-138.539,64.495,peak,2347,7,,Q6920797
 Mount Popomanaseu,160.065,-9.702,volcano,2335,7,,Q760819
 Ulawun,151.333,-5.05,volcano,2334,7,,
 Mount Bromo,112.954,-7.943,volcano,2329,7,,Q679590
+Aare,8.223,47.605,peak,2310,7,,Q1675
 Vitosha,23.283,42.567,peak,2292,7,,Q378943
 Mount San Lorenzo,-2.938,42.246,peak,2271,7,,Q3322098
 Takuan,155.605,-6.479,peak,2243,7,Takuan Group,Q3117703
@@ -562,17 +563,17 @@ Mount Richard-Molard,-8.414,7.62,peak,1752,7,,Q849129
 Mount Helicon,22.825,38.352,peak,1748,7,,Q215516
 Grímsvötn,-17.33,64.42,volcano,1725,7,,Q182913
 Guru Sikhar,72.778,24.657,peak,1722,7,Guru Shikhar,Q3533921
-Arenal Volcano,-84.703,10.463,peak,1670,7,,Q641588
 Hunsberge,17.167,-27.833,peak,1655,7,,Q15056776
 Mount Caubvick,-63.725,58.897,peak,1652,7,,Q3321804
 Mount Kumgang,128.105,38.657,peak,1638,7,,Q495501
+Arenal Volcano,-84.703,10.463,peak,1633,7,,Q641588
 Mont Humboldt,166.437,-21.888,peak,1618,7,Mount Humboldt,Q1547446
 Volna,154.957,63.536,peak,1585,7,Gora Volna,
 Salher,73.93,20.711,peak,1567,7,,Q7404420
 Devils Tower,-104.715,44.59,peak,1558,7,,Q306201
 Roman-Kosh,34.248,44.629,peak,1545,7,,Q2092607
 Mount Tai,117.1,36.267,peak,1545,7,,Q216059
-Black Mountain,-160.34,68.563,peak,1530,7,,Q21894249
+Black Mountain,-160.34,68.563,peak,1530,7,,Q49013594
 Mount Song,112.96,34.485,peak,1516,7,,Q1140980
 Askja,-16.75,65.03,volcano,1516,7,,Q211665
 Mahendra Giri,84.357,18.974,peak,1501,7,Mahendragiri,Q26783773
@@ -617,25 +618,23 @@ Mount Tabor,35.393,32.686,peak,530,7,,Q193785
 Monte Cassino,13.814,41.49,peak,520,7,,Q154372
 Cone Peak,143.497,-13.379,peak,506,7,,Q21916465
 Vulcano,14.966,38.404,volcano,500,7,,Q207323
-Aare,8.223,47.605,peak,478,7,,Q1675
 Mount Arafat,39.984,21.355,peak,454,7,,Q216894
 Sugarloaf Mountain,-43.157,-22.949,peak,395,7,,Q210722
 Cotswolds,-2.033,51.8,peak,330,7,,Q301833
 Gaiziņkalns,25.959,56.87,peak,312,7,,Q1122342
 Jebel Barkal,31.828,18.537,peak,287,7,,Q499019
 Île Saint-Paul,77.522,-38.73,volcano,270,7,,Q204821
-Loreley,7.729,50.139,peak,193,7,,Q4168
 Montmartre,2.341,48.887,peak,131,7,,Q186115
+Loreley,7.729,50.139,peak,109,7,,Q4168
 Mamayev Kurgan,44.535,48.741,peak,102,7,,Q820002
 Capitoline Hill,12.483,41.893,peak,45,7,,Q34925
 Inaccessible Island,-12.674,-37.303,volcano,0,7,,Q914225
-Vredefort crater,27.5,-27.0,peak,,7,,Q330095
+Vredefort crater,27.417,-26.817,peak,,7,,Q330095
 Valdai Hills,33.5,57.0,peak,,7,,Q194196
-Larsa,45.854,31.286,peak,,7,,Q244746
+Larsa,45.85,31.283,peak,,7,,Q244746
 Chocolate Hills,124.167,9.917,peak,,7,,Q977422
-Mount Mazama,-122.084,42.917,peak,8159,8,,Q1201788
 Annapurna I,83.82,28.596,peak,8091,8,,Q16466024
-Annapurna II,84.122,28.535,peak,7937,8,,Q449534
+Annapurna II,84.135,28.538,peak,7937,8,,Q449534
 Himalchuli,84.639,28.436,peak,7893,8,,Q1145646
 Distaghil Sar,75.188,36.326,peak,7885,8,,Q782496
 Ngadi Chuli,84.569,28.503,peak,7871,8,,Q1754634
@@ -652,7 +651,7 @@ Kula Kangri,90.616,28.227,peak,7538,8,,Q866771
 Jongsong Peak,88.136,27.881,peak,7462,8,,Q324765
 K12,76.985,35.321,peak,7428,8,,Q1148854
 Kabru,88.118,27.635,peak,7412,8,,Q3115880
-Istor-o-Nal,71.889,36.387,peak,7403,8,,Q1421873
+Istor-o-Nal,71.889,36.387,peak,7389,8,,Q1421873
 Saraghrar,72.117,36.547,peak,7338,8,,Q2458240
 Chomolhari,89.27,27.824,peak,7326,8,,Q1076018
 Chamlang,86.98,27.776,peak,7319,8,,Q1060898
@@ -662,10 +661,10 @@ Langtang Lirung,85.519,28.256,peak,7227,8,,Q1551402
 Gauri Sankar,86.336,27.953,peak,7134,8,,Q1496289
 Peak Ozodi,72.012,39.056,peak,7105,8,,Q545239
 Machhapuchhre,83.949,28.495,peak,6993,8,,Q1051394
+Mercedario,-70.113,-31.979,peak,6770,8,,Q906336
 Cerro Bonete,-68.756,-28.019,peak,6759,8,,Q859712
 Nevado Tres Cruces,-68.778,-27.098,peak,6749,8,,Q584570
 Pik Karla Marxa,72.482,37.163,peak,6723,8,,Q1670220
-Mercedario,-70.113,-31.979,peak,6668,8,,Q906336
 Yerupajá,-76.905,-10.269,peak,6635,8,,Q529797
 Incahuasi,-68.3,-27.033,volcano,6621,8,,Q1478849
 Illampu,-68.543,-15.812,peak,6485,8,,Q1139395
@@ -674,13 +673,14 @@ Antofalla,-67.881,-25.562,volcano,6409,8,,Q312866
 Ampato,-71.88,-15.821,volcano,6288,8,,Q474428
 Pomerape,-69.127,-18.126,volcano,6282,8,,Q422737
 Huayna Potosí,-68.149,-16.262,peak,6088,8,,Q852849
+Aracar,-67.783,-24.29,volcano,6082,8,,Q312862
 "Guallatiri, Chile",-69.09,-18.424,volcano,6071,8,,Q252081
 Acotango,-69.047,-18.383,volcano,6052,8,,Q117822
 Socompa,-68.256,-24.393,volcano,6051,8,,Q422765
 Acamarachi,-67.617,-23.296,volcano,6023,8,,Q337644
 Uturuncu,-67.187,-22.264,volcano,6008,8,,Q639727
 Alpamayo,-77.653,-8.879,peak,5947,8,,Q829688
-Licancabur,-67.883,-22.834,volcano,5916,8,,Q422713
+Licancabur,-67.883,-22.834,volcano,5920,8,,Q422713
 Ollagüe,-68.179,-21.302,volcano,5868,8,,Q1420297
 Misti,-71.411,-16.296,volcano,5825,8,,Q572865
 Cayambe,-77.989,0.024,volcano,5790,8,,Q754734
@@ -695,7 +695,7 @@ El Altar volcano,-78.411,-1.664,volcano,5319,8,,Q988603
 Volcán Maipo,-69.832,-34.164,volcano,5264,8,,Q906358
 Nevado del Tolima,-75.333,4.667,peak,5200,8,,Q144327
 Vinicunca,-71.303,-13.87,peak,5036,8,,Q28025526
-Kyrgyz Alatau,73.0,42.5,peak,4855,8,,Q1116019
+Kyrgyz Alatau,76.144,42.341,peak,4855,8,,Q1116019
 Mount Tyree,-85.862,-78.412,peak,4852,8,,Q1950776
 Huaynaputina,-70.85,-16.616,volcano,4850,8,,Q946750
 Pichincha Volcano,-78.599,-0.177,volcano,4776,8,,Q742216
@@ -732,8 +732,8 @@ Lanín,-71.503,-39.637,volcano,3776,8,,Q389121
 Santa María,-91.552,14.756,volcano,3772,8,,Q204657
 Wildspitze,10.867,46.885,peak,3768,8,,Q679277
 Volcán de Agua,-90.743,14.465,volcano,3760,8,,Q1327687
-Mount Columbia,-117.441,52.148,peak,3747,8,,Q1858093
 Mount Adams,-121.491,46.202,volcano,3743,8,,Q267646
+Mount Columbia,-117.441,52.148,peak,3741,8,,Q1858093
 Sahand,46.5,37.73,peak,3710,8,,Q1432738
 Balmhorn,7.694,46.425,peak,3690,8,,Q15294
 Tolbachik,160.33,55.83,volcano,3682,8,,Q48784
@@ -741,12 +741,12 @@ Großvenediger,12.346,47.109,peak,3657,8,,Q697907
 Mount Sabyinyo,29.6,-1.4,volcano,3645,8,,Q511779
 Dammastock,8.421,46.643,peak,3630,8,,Q15133
 Tödi,8.915,46.811,peak,3612,8,,Q15134
-Ichinsky,157.718,55.679,volcano,3603,8,,Q1675325
+Ichinsky,157.722,55.678,volcano,3603,8,,Q1675325
 Alvand,48.487,34.664,peak,3580,8,,Q2302910
 Reventador,-77.656,-0.077,volcano,3562,8,,Q248770
 Monte Leone,8.11,46.249,peak,3553,8,,Q15296
 Volcán Atitlán,-91.186,14.583,peak,3537,8,,Q377571
-Kronotsky,160.517,54.75,volcano,3482,8,,Q862760
+Kronotsky,160.532,54.753,volcano,3482,8,,Q862760
 Mount Berlin,-135.825,-76.055,peak,3478,8,,Q645451
 Irazú Volcano,-83.853,9.979,volcano,3432,8,,Q1672472
 Mountain Slamet,109.22,-7.239,volcano,3428,8,,Q580131
@@ -793,13 +793,14 @@ Osorno,-72.493,-41.1,volcano,2652,8,,Q858808
 Smolikas,20.926,40.09,peak,2637,8,,Q139362
 Cerro Paranal,-70.405,-24.627,peak,2635,8,,Q859718
 Lomnický štít,20.213,49.2,peak,2634,8,,Q1072105
-Piton de la Fournaise,55.707,-21.243,volcano,2621,8,,Q1049644
+Piton de la Fournaise,55.707,-21.243,volcano,2632,8,,Q1049644
 Pacaya,-90.601,14.381,volcano,2552,8,,Q753924
 Gramos,20.75,40.333,peak,2520,8,,Q1285400
 Säntis,9.343,47.249,peak,2501,8,,Q15224
 Auyán Tepuy,-62.55,5.901,peak,2500,8,,Q126063
 Tymfi,20.814,39.997,peak,2497,8,,Q2005416
 Kriváň,20.0,49.163,peak,2494,8,,Q845990
+Mount Mazama,-122.084,42.917,peak,2487,8,,Q1201788
 Mount Nantai,139.494,36.762,volcano,2484,8,,Q1964765
 Glittertind,8.554,61.652,peak,2464,8,,Q397876
 Kanlaon Volcano,123.132,10.412,volcano,2435,8,,Q1723814
@@ -848,10 +849,10 @@ Mount Cleveland,-169.945,52.822,volcano,1730,8,,Q783798
 Mount Adatara,140.283,37.633,volcano,1728,8,,Q352675
 Mount Othrys,22.71,39.017,peak,1726,8,,Q775676
 Babia Góra,19.531,49.573,peak,1725,8,,Q595780
-Mount Batur,115.375,-8.242,volcano,1717,8,,Q43876
+Mount Batur,115.377,-8.237,volcano,1717,8,,Q43876
 Gamalama,127.334,0.807,volcano,1715,8,,Q1467910
 Lewotobi,122.767,-8.533,volcano,1703,8,,Q2729991
-Concepción,-85.617,11.533,volcano,1700,8,,Q1067452
+Concepción,-85.623,11.539,volcano,1700,8,,Q1067452
 Herðubreið,-16.35,65.183,volcano,1682,8,,Q961546
 Thor Peak,-65.317,66.533,peak,1675,8,,Q1853477
 Keli Mutubuurai,121.82,-8.77,volcano,1639,8,,Q1738211
@@ -866,11 +867,11 @@ Karymsky,159.442,54.048,peak,1536,8,,Q864337
 Tianmen Mountain,110.483,29.053,peak,1519,8,,Q3861073
 Popa Hill,95.254,20.92,peak,1518,8,,Q1150764
 Aoba Island,167.833,-15.4,volcano,1496,8,,Q456599
+Sarychev Peak,153.201,48.091,volcano,1496,8,,Q288403
 Praděd,17.231,50.083,peak,1491,8,,Q674016
 Tindfjallajökull,-19.581,63.793,volcano,1462,8,,Q1432927
 Großer Arber,13.136,49.112,peak,1456,8,,Q260073
-Sarychev Peak,153.201,48.091,volcano,1446,8,,Q288403
-Maderas,-85.512,11.445,volcano,1394,8,,Q1156943
+Maderas,-85.515,11.446,volcano,1394,8,,Q1156943
 Volcán Mombacho,-85.96,11.827,peak,1345,8,,Q1537774
 Mount Jiuhua,117.804,30.482,peak,1342,8,,Q1154854
 Ambrym,168.117,-16.25,volcano,1334,8,,Q459948
@@ -879,7 +880,9 @@ Mount Heng,112.685,27.302,peak,1300,8,,Q644965
 Momotombo,-86.538,12.425,volcano,1297,8,,Q575891
 Augustine Volcano,-153.433,59.363,volcano,1260,8,,Q1193964
 Ai-Petri,34.053,44.451,peak,1234,8,,Q1517833
+Torfajökull,-19.01,63.894,volcano,1190,8,,Q1474799
 Akademia Nauk,159.45,53.967,volcano,1180,8,,Q414577
+Socorro Island,-110.975,18.784,volcano,1150,8,,Q1361324
 Mount Qasioun,36.286,33.546,peak,1150,8,,Q1261879
 Chaitén,-72.646,-42.833,volcano,1122,8,,Q152380
 Girnar,70.532,21.517,peak,1117,8,,Q1747217
@@ -890,13 +893,12 @@ Kata Tjuta,130.759,-25.3,peak,1069,8,,Q279980
 Vodno,21.394,41.965,peak,1066,8,,Q1048376
 El Chichón,-93.228,17.36,volcano,1060,8,,Q841189
 Hymettus,23.817,37.947,peak,1026,8,,Q1232266
+Mount Kōya,135.583,34.218,peak,1000,8,,Q535065
 Scafell Pike,-3.212,54.454,peak,978,8,,Q1146222
 Ben Lomond,-4.633,56.19,peak,974,8,,Q816556
 Lugnaquilla,-6.463,52.966,peak,925,8,,Q514648
-Socorro Island,-110.975,18.784,volcano,920,8,,Q1361324
 Santiago Island,-90.7,-0.25,volcano,920,8,,Q408217
 Esja,-21.652,64.26,peak,914,8,,Q116693
-Mount Kōya,135.583,34.218,peak,885,8,,Q535065
 Geschriebenstein,16.434,47.353,peak,884,8,,Q630494
 Cosigüina,-87.577,12.971,peak,872,8,,Q528654
 Slieve Donard,-5.921,54.18,peak,849,8,,Q550163
@@ -909,7 +911,7 @@ Pitons,-61.07,13.807,volcano,786,8,,Q639487
 Pinta Island,-90.754,0.583,volcano,780,8,,Q1064098
 Vogelsberg,9.233,50.533,volcano,773,8,,Q317074
 Croagh Patrick,-9.658,53.76,peak,764,8,,Q628687
-Antsiferov Island,154.981,50.201,volcano,761,8,,Q614531
+Antsiferov Island,154.983,50.2,volcano,761,8,,Q614531
 Ślęża,16.709,50.865,peak,718,8,,Q387148
 Lake Yojoa,-87.981,14.877,peak,700,8,,Q1305720
 Zuma Rock,7.234,9.13,peak,700,8,,Q229624
@@ -922,10 +924,11 @@ Ayu-Dag,34.327,44.561,peak,572,8,,Q2470386
 Le Morne Brabant,57.314,-20.461,peak,556,8,,Q1129992
 Victoria Peak,114.144,22.275,peak,552,8,,Q17541
 Zavodovski Island,-27.58,-56.3,volcano,551,8,,Q166972
-Hayli Gubbi,40.716,13.51,volcano,521,8,,Q1058401
 Stone Mountain,-84.145,33.806,peak,514,8,,Q609700
 Tibidabo,2.119,41.422,peak,512,8,,Q658271
-Avala,20.514,44.691,peak,511,8,,Q790075
+Avala,20.518,44.69,peak,511,8,,Q790075
+Terevaka,-109.379,-27.084,volcano,507,8,,Q538601
+Hayli Gubbi,40.716,13.51,volcano,493,8,,Q1058401
 Korvatunturi,29.315,68.074,peak,486,8,,Q1784850
 Savo Island,159.817,-9.133,volcano,485,8,,Q1059040
 Kahlenberg,16.333,48.276,peak,484,8,,Q697119
@@ -944,16 +947,16 @@ Petřín,14.394,50.082,peak,331,8,,Q427604
 Belogradchik Rocks,22.685,43.621,peak,321,8,,Q3042478
 Aukštojas Hill,25.634,54.529,peak,294,8,,Q771431
 Mount Lycabettus,23.747,37.983,peak,263,8,,Q1357713
+Eldfell,-20.249,63.433,volcano,279,8,,Q217274
 Rangitoto Island,174.86,-36.787,volcano,260,8,,Q1422715
 Arthur's Seat,-3.162,55.944,peak,251,8,,Q712311
 Aavasaksa,23.725,66.398,peak,242,8,,Q303806
 Gellért Hill,19.046,47.486,peak,235,8,,Q577122
 Diamond Head,-157.812,21.26,volcano,232,8,,Q944686
 Wawel,19.935,50.054,peak,228,8,,Q743704
-Española Island,-89.683,-1.367,volcano,206,8,,Q1062516
-Eldfell,-20.249,63.433,volcano,205,8,,Q217274
 Monte Hacho,-5.287,35.897,peak,204,8,,Q1130287
 Montjuïc,2.158,41.364,peak,178,8,,Q1122701
+Española Island,-89.683,-1.367,volcano,171,8,,Q1062516
 Mount Suribachi,141.288,24.749,volcano,169,8,,Q1373738
 Glastonbury Tor,-2.699,51.144,peak,158,8,,Q1412726
 Rano Raraku,-109.289,-27.122,volcano,107,8,,Q937167
@@ -965,20 +968,18 @@ Tamu Massif,158.0,33.0,volcano,,8,,Q14831565
 Mount Qingcheng,103.605,31.002,peak,,8,,Q905536
 Mount Uhud,39.627,24.521,peak,,8,,Q1436040
 Illinizas,-78.714,-0.659,volcano,,8,,Q734280
-Bogd Khan Mountain,106.986,47.804,peak,,8,,Q654413
 Gaztelugatxe,-2.785,43.447,peak,,8,,Q1496690
+Bogd Khan Mountain,106.986,47.804,peak,,8,,Q654413
 Tsarevets,25.653,43.083,peak,,8,,Q512147
 Central Island,36.05,3.5,volcano,,8,,Q1053880
 Cape Fold Belt,22.0,-33.4,peak,,8,,Q2334182
 Bolaven Plateau,106.44,15.11,peak,,8,,Q891266
-Matobo Hills,28.5,-20.5,peak,,8,,Q917429
+Matobo Hills,28.667,-20.583,peak,,8,,Q917429
 Govardhan Hill,77.444,27.473,peak,,8,,Q1027764
 Terqa,40.53,34.903,peak,,8,,Q644872
 Dallol,40.3,14.242,peak,-91,8,,Q590742
-Mount Isto,-143.802,69.202,peak,8976,9,,Q8529786
 Kanchenjunga,88.15,27.7,peak,8586,9,,Q82019
 Nanga Parbat,74.59,35.24,peak,8125,9,,Q130736
-Sunset Crater,-111.5,35.365,peak,8042,9,,Q8554430
 Tirich Mir,71.84,36.25,peak,7708,9,,Q207132
 Kongkoerh,75.31,38.59,peak,7649,9,Kongur Tagh,
 Shispare,74.681,6.441,peak,7611,9,,Q1550815
@@ -992,7 +993,7 @@ Pumari Chhish,75.253,36.211,peak,7492,9,,Q1857756
 Passu Sar,74.588,36.488,peak,7478,9,,Q280192
 Teram Kangri,77.078,35.58,peak,7462,9,,Q1397780
 Malubiting,74.901,36.039,peak,7458,9,,Q1803926
-Gangapurna,83.964,28.605,peak,7455,9,,Q1133863
+Gangapurna,83.963,28.605,peak,7455,9,,Q1133863
 Pik Pobeda,80.13,42.04,peak,7439,9,Jengish Chokusu,Q332762
 Yangra,85.127,28.392,peak,7422,9,,Q1660406
 Sia Kangri,76.761,35.664,peak,7422,9,,Q841373
@@ -1038,7 +1039,7 @@ Shivling,79.066,30.877,peak,6543,9,,Q846263
 Cerro El Muerto,-68.484,-27.058,volcano,6542,9,,Q1324394
 Mera Peak,86.867,27.7,peak,6476,9,,Q1441337
 Cerro del Nacimiento,-68.513,-27.281,volcano,6436,9,,Q5065021
-Hiunchuli,83.852,28.51,peak,6434,9,,Q3138689
+Hiunchuli,83.852,28.51,peak,6441,9,,Q3138689
 Huandoy,-77.666,-9.029,peak,6395,9,,Q1632785
 Nevado de Cachi,-66.416,-24.844,peak,6380,9,,Q4531383
 Cerro El Cóndor,-68.361,-26.631,volcano,6373,9,,Q312921
@@ -1050,7 +1051,7 @@ Mount Siguniang,102.902,31.106,peak,6250,9,,Q832362
 Los Patos,-68.809,-27.301,volcano,6239,9,,Q2622322
 Pular,-68.067,-24.201,volcano,6233,9,,Q3116451
 Cerro Solo,-68.717,-27.108,volcano,6190,9,,Q577482
-Imja Tse,86.933,27.917,peak,6189,9,,Q619781
+Imja Tse,86.938,27.925,peak,6189,9,,Q619781
 Ranrapalca,-77.418,-9.41,peak,6162,9,,Q2489456
 San Pedro,-68.391,-21.888,volcano,6145,9,,Q2742687
 Stok Kangri,77.442,33.986,peak,6137,9,,Q1507962
@@ -1059,7 +1060,6 @@ Chacraraju,-77.615,-8.993,peak,6108,9,,Q2325080
 Ch'iyar Juqhu,-68.416,-15.951,peak,6104,9,,Q617676
 Laila Peak,76.41,35.592,peak,6096,9,,Q516145
 Pik Mayakovskiy,71.715,37.021,peak,6095,9,,Q2468340
-Aracar,-67.783,-24.29,volcano,6082,9,,Q312862
 Chachakumani,-68.383,-15.987,peak,6074,9,,Q169531
 Chachani,-71.532,-16.194,volcano,6057,9,,Q1058424
 Copiapó volcano,-69.132,-27.306,volcano,6052,9,,Q2996801
@@ -1067,12 +1067,12 @@ Chaupi Orco,-69.228,-14.653,peak,6044,9,,Q1068427
 Artesonraju,-77.633,-8.95,peak,6025,9,,Q707934
 Hualca Hualca,-71.861,-15.72,volcano,6025,9,,Q2115281
 Nevado San Francisco,-68.263,-26.918,volcano,6016,9,,Q1769276
+Tacora,-69.767,-17.717,volcano,5988,9,,Q1552026
 Sabancaya,-71.858,-15.787,volcano,5976,9,,Q337974
 Sairecabur,-67.891,-22.719,volcano,5961,9,,Q995640
-Tacora,-69.767,-17.717,volcano,5960,9,,Q1552026
 Cerro Paniri,-68.228,-22.059,volcano,5946,9,,Q4180439
 Cerro Lípes,-66.885,-21.914,peak,5933,9,,Q1055888
-Galán,-66.923,-25.939,volcano,5912,9,,Q2342225
+Galán,-66.917,-25.933,volcano,5912,9,,Q2342225
 Miñiques Volcano,-67.767,-23.817,volcano,5910,9,,Q3131278
 Falso Azufre,-68.37,-26.8,volcano,5906,9,,Q995888
 Putana,-67.853,-22.557,volcano,5884,9,,Q3411049
@@ -1094,8 +1094,8 @@ Tupungatito,-69.798,-33.424,volcano,5650,9,,Q943045
 Kunturiri,-68.233,-16.167,peak,5648,9,,Q130145
 Zapaleri,-67.181,-22.814,peak,5607,9,,Q147206
 Arintica,-69.05,-18.75,volcano,5597,9,,Q373105
+Isluga,-68.833,-19.15,volcano,5577,9,,Q3155409
 Yucamane,-70.2,-17.18,volcano,5550,9,,Q2382014
-Isluga,-68.833,-19.15,volcano,5530,9,,Q3155409
 Sara Sara,-73.449,-15.324,volcano,5505,9,,Q2652409
 Cerro Tuzgle,-66.479,-24.056,volcano,5486,9,,Q312934
 Cordón del Azufre,-68.517,-25.333,peak,5481,9,,Q313635
@@ -1105,7 +1105,7 @@ Ritacuba Blanco,-72.3,6.49,peak,5410,9,,Q2648857
 Cerro Bayo Complex,-68.583,-25.417,volcano,5401,9,,Q1790653
 Patilla Pata,-69.033,-18.05,peak,5324,9,,Q780859
 Mount Foraker,-151.398,62.961,peak,5304,9,,Q1179471
-Mount Lucania,-140.466,61.023,peak,5240,9,,Q1153188
+Mount Lucania,-140.466,61.023,peak,5260,9,,Q1153188
 Pik Karakol,78.46,42.16,peak,5216,9,,Q21519918
 Gora Shkhara,43.1,43.0,peak,5200,9,Shkhara,Q217457
 King Peak,-140.654,60.583,peak,5173,9,,Q59320
@@ -1113,14 +1113,13 @@ Irruputuncu,-68.567,-20.733,volcano,5163,9,,Q375398
 Koshtan-Tau,43.213,43.05,peak,5144,9,,Q925592
 Mount Ararat,44.3,39.7,volcano,5137,9,,Q72303
 Mount Steele,-140.311,61.093,peak,5073,9,,Q2725470
-Mount Bona,-141.749,61.386,volcano,5040,9,,Q48691
-Korovin Volcano,-174.166,52.382,volcano,5030,9,,Q2603516
+Mount Bona,-141.749,61.386,volcano,5045,9,,Q48691
 Carihuairazo volcano,-78.75,-1.407,volcano,5018,9,,Q1036179
 Mount Sanford,-144.129,62.214,peak,4949,9,,Q1638692
 Santa Isabel,-75.367,4.817,volcano,4945,9,,Q2956713
 Humboldt peak,-70.996,8.55,peak,4940,9,,Q1188034
 Cotacachi,-78.349,0.361,volcano,4935,9,,Q1136571
-Palomo,-70.295,-34.608,peak,4860,9,,Q3131249
+Palomo,-70.297,-34.611,peak,4860,9,,Q3131249
 Tetnuldi,42.993,43.031,peak,4858,9,,Q2388278
 Mount Wood,-140.512,61.233,peak,4850,9,,Q2305483
 Alam-Kuh,50.962,36.376,peak,4848,9,,Q3696208
@@ -1142,7 +1141,7 @@ Köketau,80.94,45.17,peak,4622,9,,
 Semenov-Tyan-Shanskiy peak,80.257,45.042,peak,4622,9,,Q5584346
 Imbabura Volcano,-78.18,0.258,volcano,4610,9,,Q1659771
 Sierra Negra,-97.317,18.983,peak,4580,9,,Q2256382
-Mount Hubbard,-139.074,60.318,peak,4557,9,,Q612894
+Mount Hubbard,-139.071,60.319,peak,4557,9,,Q612894
 Zard Kuh,50.09,32.37,peak,4548,9,,Q147826
 Volcan Karisimbi,29.45,-1.5,volcano,4519,9,Mount Karisimbi,Q737859
 Gora Tebulosmta,45.3,42.59,peak,4494,9,Tebulosmta,Q768463
@@ -1162,11 +1161,11 @@ Mount Tullu Demtu,39.819,6.827,peak,4389,9,,Q3502707
 Tavan Bogd Uul,87.82,49.15,peak,4374,9,Tavan Bogd,Q143008
 Blanca Peak,-105.486,37.577,peak,4374,9,,Q670233
 Mount Giluwe,143.886,-6.039,peak,4367,9,,Q1813475
+Lalveri,43.016,43.071,peak,4355,9,,Q2490642
 Azad Kuh,51.5,36.167,peak,4355,9,,Q793442
 Mount Markham,161.35,-82.85,peak,4350,9,,Q1412427
-Lalveri,43.016,43.071,peak,4350,9,,Q2490642
+Mount Blue Sky,-105.644,39.588,peak,4348,9,,Q1950460
 White Mountain Peak,-118.26,37.63,peak,4342,9,,Q4468440
-Mount Blue Sky,-105.644,39.588,peak,4337,9,,Q1950460
 El Tatio,-68.01,-22.331,peak,4320,9,,Q519756
 Mount Wrangell,-144.016,62.007,volcano,4317,9,,Q185847
 Mount Adelung,70.967,42.117,peak,4301,9,,Q355590
@@ -1174,13 +1173,13 @@ Diklosmta,45.775,42.488,peak,4285,9,,Q2639417
 Tinguiririca Volcano,-70.35,-34.818,volcano,4280,9,,Q3116456
 Finsteraarhorn,8.13,46.54,peak,4274,9,,Q15127
 Amba Farit,39.1,10.95,peak,4270,9,,Q24026551
-Mojanda,-78.27,0.13,volcano,4263,9,,Q3046481
+Mojanda,-78.265,0.139,volcano,4263,9,,Q3046481
 Mount Abuna Yosef,39.182,12.141,peak,4260,9,,Q867835
-Mount Kennedy,-138.966,60.341,peak,4250,9,,Q3468499
 Mount Shahdagh,48.004,41.273,peak,4243,9,,Q260554
+Mount Kennedy,-138.966,60.341,peak,4238,9,,Q3468499
 Mount Kaplan,175.36,-84.56,peak,4230,9,,Q3321901
 Gannett Peak,-109.65,43.18,peak,4207,9,,Q1493617
-Mount Cook,-139.981,60.182,peak,4196,9,,Q1144570
+Mount Cook,-139.981,60.182,peak,4194,9,,Q1144570
 Tufandağ,48.483,41.083,peak,4191,9,,Q4466667
 Doña Juana,-76.925,1.471,volcano,4150,9,,Q26546
 Mount Cilo,44.004,37.486,peak,4116,9,,Q1091987
@@ -1197,9 +1196,11 @@ Wheeler Peak,-105.417,36.557,peak,4011,9,,Q1505965
 Boundary Peak,-118.351,37.846,peak,4007,9,,Q573205
 Antofagasta de la Sierra,-67.536,-25.968,volcano,4000,9,,Q312936
 Mount Lyell,-119.272,37.739,peak,3997,9,,Q2753855
+Sumaco,-77.627,-0.54,volcano,3990,9,,Q3125067
 Fletschhorn,8.003,46.168,peak,3985,9,,Q668348
 Cerro Bravo,-75.292,5.089,volcano,3985,9,,Q590920
 Meije,6.312,45.007,peak,3983,9,,Q1605356
+Mount Dana,-119.221,37.9,peak,3981,9,,Q1862168
 Mongun-Taiga,90.12,50.279,peak,3970,9,,Q2994323
 Grivola,7.264,45.597,peak,3969,9,,Q1373
 Ailefroide,6.356,44.885,peak,3954,9,,Q1813437
@@ -1211,6 +1212,7 @@ Ajusco,-99.258,19.207,volcano,3936,9,,Q3505665
 Little Ararat,44.414,39.648,peak,3925,9,,Q4278782
 Erciyes Dagi,35.45,38.53,peak,3917,9,,
 Gross Wannenhorn,8.097,46.494,peak,3906,9,,Q378519
+Mount Kaputjugh,46.0,39.15,peak,3904,9,,Q1728783
 Granite Peak,-109.807,45.163,peak,3904,9,,Q599777
 Aiguille d'Argentière,7.02,45.96,peak,3898,9,,Q404738
 Mittaghorn,7.933,46.498,peak,3893,9,,Q674459
@@ -1218,7 +1220,6 @@ Xueshan,121.23,24.383,peak,3886,9,,Q707720
 Mount Peale,-109.23,38.44,peak,3877,9,,Q6922678
 La Ruinette,7.4,45.979,peak,3875,9,,Q669713
 Romeral,-75.364,5.206,peak,3858,9,,Q2491597
-Mount Kaputjugh,46.0,39.15,peak,3856,9,,Q1728783
 Grande Casse,6.827,45.405,peak,3855,9,,Q1542960
 Sauyr Zhotasy,85.567,47.049,peak,3840,9,,Q3950946
 Naga Hills,95.0,26.0,peak,3827,9,,Q3109835
@@ -1230,7 +1231,6 @@ Cima di Jazzi,7.895,45.981,peak,3792,9,,Q782954
 Cerro Azul,-70.761,-35.653,volcano,3788,9,,Q1055787
 Breithorn,7.877,46.478,peak,3780,9,,Q16550
 Pigne d'Arolla,7.455,45.991,peak,3779,9,,Q631690
-Sumaco,-77.627,-0.54,volcano,3778,9,,Q3125067
 Monte Cevedale,10.621,46.448,peak,3769,9,,Q1287528
 Kizilkaya,32.07,37.97,peak,3767,9,,
 Jebel Ayachi,-4.927,32.478,peak,3747,9,,Q3088347
@@ -1265,7 +1265,7 @@ Similaun,10.881,46.764,peak,3597,9,,Q697937
 Großes Wiesbachhorn,12.755,47.157,peak,3564,9,,Q691776
 Presanella,10.664,46.22,peak,3556,9,,Q2094363
 Mount Artos,43.107,38.246,peak,3554,9,,Q6018069
-Mount Temple,-116.207,51.351,peak,3543,9,,Q493664
+Mount Temple,-116.207,51.351,peak,3547,9,,Q493664
 Mount Adamello,10.496,46.156,peak,3539,9,,Q351582
 Rocciamelone,7.077,45.204,peak,3538,9,,Q608238
 Schalfkogel,10.959,46.802,peak,3537,9,,Q671590
@@ -1284,9 +1284,9 @@ Daxue Shan,99.64,24.11,peak,3500,9,Daxue shan,Q1179020
 Dreiherrnspitze,12.24,47.069,peak,3499,9,,Q663943
 Weißseespitze,10.717,46.847,peak,3498,9,,Q871863
 Schrankogel,11.099,47.045,peak,3497,9,,Q684613
-Mount Athabasca,-117.202,52.181,peak,3491,9,,Q769327
 Kūh-e Zendeh,60.011,28.076,peak,3490,9,,Q812681
 Mont Mohi,28.78,-2.95,peak,3480,9,,Q3321953
+Mount Athabasca,-117.202,52.181,peak,3479,9,,Q769327
 Buntu Rantemario,120.024,-3.385,peak,3478,9,,Q1568730
 Mafadi,29.36,-29.2,peak,3451,9,,Q1883683
 Piz Corvatsch,9.816,46.408,peak,3451,9,,Q677288
@@ -1327,7 +1327,7 @@ Tarso Toussidé,16.474,21.041,volcano,3315,9,,Q788723
 Kuh-e Siah Khvani,59.05,36.28,peak,3314,9,,
 Garde de Bordon,7.597,46.121,peak,3310,9,,Q674758
 Maotou Shan,100.63,24.52,peak,3306,9,,Q28818890
-Jbel Siroua,-7.621,30.704,peak,3304,9,,Q3163385
+Jbel Siroua,-7.622,30.704,peak,3304,9,,Q3163385
 San Jacinto Peak,-116.679,33.815,peak,3302,9,,Q7414344
 Didi Abuli,43.646,41.438,peak,3301,9,,Q3026890
 Monte Argentera,7.305,44.178,peak,3297,9,,Q2060375
@@ -1349,6 +1349,7 @@ Ankogel,13.249,47.051,peak,3252,9,,Q557416
 Wildhorn,7.361,46.355,peak,3250,9,,Q15249
 Ringelspitz,9.343,46.898,peak,3247,9,,Q15137
 Piz Ot,9.81,46.543,peak,3246,9,,Q2736780
+Cuicocha,-78.363,0.301,volcano,3246,9,,Q1143300
 Wildstrubel,7.529,46.4,peak,3244,9,,Q15286
 Piz Bacun,9.682,46.342,peak,3244,9,,Q1757966
 Kuh-e Fareghan,56.35,27.89,peak,3240,9,Kūh-e Fāreghān,Q26875277
@@ -1361,7 +1362,6 @@ Glacier Peak,-121.114,48.112,peak,3213,9,,Q1529000
 Piz Medel,8.911,46.618,peak,3210,9,,Q674825
 Khustup,46.331,39.136,peak,3206,9,,Q2583875
 Piz Sesvenna,10.403,46.706,peak,3204,9,,Q177758
-Mount Edgecumbe,-135.75,57.05,volcano,3201,9,,Q288383
 Mount Entoto,38.772,9.116,peak,3200,9,,Q2671162
 Mount Jefferson,-121.8,44.674,peak,3199,9,,Q772492
 Gross Spannort,8.525,46.787,peak,3198,9,,Q674478
@@ -1401,7 +1401,7 @@ Bristen,8.681,46.737,peak,3073,9,,Q43299
 Pik BAM,117.58,56.86,peak,3072,9,,Q4362531
 Pizzo Campo Tencia,8.726,46.43,peak,3072,9,,Q15263
 Mount San Antonio,-117.647,34.289,peak,3069,9,,Q128657
-Cuicocha,-78.363,0.301,volcano,3059,9,,Q1143300
+Mount Kapaz,46.349,40.352,peak,3065,9,,Q6921599
 Piz Sardona,9.252,46.923,peak,3056,9,,Q668503
 Bruschghorn,9.307,46.631,peak,3056,9,,Q15268
 Mount Iliamna,-153.091,60.032,volcano,3053,9,,Q1950549
@@ -1414,7 +1414,7 @@ Piz Gannaretsch,8.786,46.612,peak,3040,9,,Q6979838
 Parseierspitze,10.478,47.174,peak,3036,9,,Q697931
 Alperschällihorn,9.307,46.587,peak,3036,9,,Q16548
 Mount Aspiring / Tititea,168.728,-44.384,peak,3033,9,,Q1210275
-Bürkelkopf,10.348,46.989,peak,3030,9,,Q3780287
+Bürkelkopf,10.348,46.989,peak,3033,9,,Q3780287
 Mount Norikura,137.554,36.106,volcano,3026,9,,Q3133588
 Bella Tola,7.646,46.231,peak,3025,9,,Q16636
 Ulysses Mountain,-124.09,57.35,peak,3024,9,Mount Ulysses,Q3548164
@@ -1431,7 +1431,6 @@ Pizzo Centrale,8.615,46.578,peak,2999,9,,Q691668
 Mount Zuqualla,38.867,8.55,peak,2998,9,,Q230269
 Piz Beverin,9.358,46.652,peak,2998,9,,Q16545
 Torrenthorn,7.678,46.377,peak,2998,9,,Q2396021
-Mount Kapaz,46.346,40.352,peak,2991,9,,Q6921599
 Tata Mailau,125.49,-8.91,peak,2986,9,Tatamailau,Q1539961
 Mtorwi,34.02,-9.08,peak,2980,9,,Q1951561
 Aroser Rothorn,9.614,46.738,peak,2980,9,,Q674723
@@ -1463,7 +1462,7 @@ Barva Volcano,-84.1,10.135,peak,2906,9,,Q809647
 Mount McLoughlin,-122.316,42.444,peak,2894,9,,Q1772545
 Collarada,-0.471,42.714,peak,2886,9,,Q960756
 Mount Tapuaenuku,173.66,-42.0,peak,2885,9,Tapuae-o-Uenuku,Q6924042
-Geureudong,96.817,4.811,volcano,2885,9,,Q40981
+Geureudong,96.817,4.813,volcano,2885,9,,Q40981
 Pic du Midi d'Ossau,-0.438,42.843,peak,2884,9,,Q73077
 Pic du Midi de Bigorre,0.141,42.937,peak,2877,9,,Q1139060
 Singgalang,100.331,-0.391,volcano,2877,9,,Q2188825
@@ -1471,7 +1470,7 @@ Maromokotro,48.97,-14.02,peak,2876,9,,Q1147144
 Lonquimay,-71.59,-38.379,volcano,2865,9,,Q202629
 Triglav,13.83,46.38,peak,2864,9,,Q1024
 Hochgolling,13.761,47.266,peak,2862,9,,Q700259
-Tarso Voon,17.283,20.917,peak,2859,9,,Q1281341
+Tarso Voon,17.176,20.949,peak,2859,9,,Q1281341
 Cerro Las Minas,-88.69,14.54,peak,2849,9,,Q1055875
 Pizol,9.387,46.959,peak,2844,9,,Q672737
 Piz da las Trais Linguas,10.453,46.531,peak,2843,9,,Q257696
@@ -1484,6 +1483,7 @@ Anderson Summit,-90.85,-85.04,peak,2810,9,,Q4754193
 Piz Lad,10.469,46.848,peak,2808,9,,Q338872
 Tolhuaca,-71.649,-38.315,volcano,2806,9,,Q3530589
 Pico da Pedra da Mina,-44.84,-22.43,peak,2798,9,Pedra da Mina,Q2328821
+Mount Lemmon,-110.788,32.443,peak,2795,9,,Q59805
 Pico das Agulhas Negras,-44.661,-22.38,peak,2791,9,,Q2387325
 Coglians,12.883,46.607,peak,2780,9,,Q700922
 Piz Lunghin,9.67,46.41,peak,2780,9,,Q675985
@@ -1500,6 +1500,7 @@ Titov Vrv,20.798,41.992,peak,2747,9,,Q1638613
 Big Ben,73.52,-53.1,peak,2745,9,,
 Paektu-san,128.09,42.0,volcano,2744,9,Baekdu Mountain,Q107635
 Škrlatica,13.82,46.43,peak,2740,9,,Q392142
+Mount Isto,-143.802,69.202,peak,2736,9,,Q8529786
 Monte Zucchero,8.714,46.354,peak,2735,9,,Q1764810
 Cerro El Pital,-89.12,14.38,peak,2730,9,,Q74214
 Pizzo di Claro,9.056,46.296,peak,2727,9,,Q691023
@@ -1516,8 +1517,8 @@ Kukenán Tepuy,-60.828,5.202,peak,2680,9,,Q2333134
 Mount Garibaldi,-123.005,49.851,volcano,2678,9,,Q183027
 Mont Heha,29.5,-3.6,peak,2670,9,Mount Heha,Q1649074
 Velika Rudoka,20.777,41.918,peak,2658,9,,Q20568528
+Krottenkopf,10.356,47.312,peak,2657,9,,Q661135
 Daravica,20.14,42.53,peak,2656,9,Đeravica,Q341983
-Krottenkopf,10.356,47.312,peak,2656,9,,Q661135
 Aroser Weisshorn,9.638,46.79,peak,2653,9,,Q670223
 Punta Marguareis,7.684,44.173,peak,2651,9,,Q1767616
 Mount Meager,-123.504,50.632,peak,2650,9,,Q667502
@@ -1527,7 +1528,7 @@ Mount Trus Madi,116.517,5.55,peak,2642,9,,Q1099076
 Doda Betta,76.73,11.4,peak,2636,9,Doddabetta,Q336749
 Gebel Katherna,33.95,28.51,peak,2629,9,Mount Catherine,Q1140642
 Mount Sannine,35.867,33.95,peak,2628,9,,Q6923461
-Lake Ngozi,33.533,-9.033,volcano,2622,9,,Q1984309
+Lake Ngozi,33.553,-9.008,volcano,2622,9,,Q1984309
 Shaharah,43.703,16.184,peak,2600,9,,Q3481209
 Grauspitze,9.58,47.05,peak,2599,9,Grauspitz,Q665000
 Mount Talang,100.692,-0.986,volcano,2597,9,,Q2155367
@@ -1546,7 +1547,7 @@ Grintovec,14.535,46.357,peak,2558,9,,Q588460
 Mount Kawi,112.45,-7.92,volcano,2551,9,,Q2746605
 Aguilera,-73.668,-50.285,volcano,2546,9,,Q398404
 Negoiu Peak,24.558,45.585,peak,2535,9,,Q1090036
-Kajmakčalan,21.788,40.93,peak,2528,9,,Q1288074
+Kajmakčalan,21.786,40.93,peak,2528,9,,Q1288074
 Mount Honaz,29.285,37.679,peak,2528,9,,Q611484
 Alney-Chashakondzha,159.65,56.7,peak,2526,9,,Q1518424
 Durmitor,19.03,43.13,peak,2522,9,,Q212836
@@ -1573,6 +1574,7 @@ Pierre Avoi,7.2,46.118,peak,2473,9,,Q75819
 Gummfluh,7.195,46.441,peak,2458,9,,Q672504
 Psiloritis,24.77,35.23,peak,2456,9,Mount Ida,Q83659
 Muottas Muragl,9.902,46.522,peak,2453,9,,Q363418
+Sunset Crater,-111.5,35.365,peak,2451,9,,Q8554430
 Mesa de los Tres Reyes,-0.727,42.919,peak,2446,9,,Q546180
 Eisenhut,13.928,46.952,peak,2441,9,,Q580229
 Mount Tandikat,100.317,-0.433,volcano,2438,9,,Q40692
@@ -1591,11 +1593,11 @@ Michinmahuida,-72.446,-42.799,volcano,2404,9,,Q2553917
 Store Skagastølstind,7.871,61.461,peak,2404,9,,Q1078075
 Hajla,20.138,42.785,peak,2403,9,,Q2194967
 Khorgo,99.855,48.186,peak,2400,9,,Q2462320
-Zirbitzkogel,14.567,47.063,peak,2396,9,,Q205579
+Zirbitzkogel,14.574,47.057,peak,2396,9,,Q205579
 Koritnik,20.557,42.08,peak,2393,9,,Q1164619
 Vanil Noir,7.148,46.528,peak,2389,9,,Q15225
 Maglic,18.74,43.28,peak,2387,9,Maglić,Q837723
-Mount Mulu,114.93,4.046,peak,2377,9,,Q1555064
+Mount Mulu,114.933,4.05,peak,2377,9,,Q1555064
 Botev,24.92,42.72,peak,2376,9,Botev Peak,Q894703
 Kizimen,160.319,55.133,peak,2376,9,,Q760738
 Valamara,20.465,40.794,peak,2373,9,,Q7909224
@@ -1620,8 +1622,10 @@ Tymfristos,21.817,38.95,peak,2315,9,,Q391510
 Moncayo,-1.84,41.78,peak,2313,9,Moncayo Massif,
 Corcovado Volcano,-72.793,-43.193,volcano,2300,9,,Q248276
 Cerro Macá,-73.169,-45.106,volcano,2300,9,,Q3116465
+Mount Irving,-54.139,-61.278,peak,2300,9,,Q1707799
 Mutnovsky,158.195,52.453,volcano,2293,9,,Q889637
 Snøhetta,9.268,62.32,peak,2286,9,,Q979569
+Dzenzursky,158.922,53.637,volcano,2285,9,,Q1112255
 Cerro Cantillana,-70.97,-33.97,peak,2281,9,,Q23651555
 Ceboruco,-104.509,21.125,peak,2280,9,,Q2975290
 Menengai,36.067,-0.2,volcano,2278,9,,Q1672337
@@ -1644,7 +1648,7 @@ Mount Chōkai,140.049,39.099,volcano,2236,9,,Q713826
 Djebel Issa,-0.468,32.912,peak,2236,9,,Q3025701
 Dent de Ruth,7.237,46.554,peak,2236,9,,Q136873
 Čvrsnica,17.617,43.617,peak,2228,9,,Q1267542
-Camoghè,9.064,46.135,peak,2226,9,,Q16534
+Camoghè,9.064,46.135,peak,2228,9,,Q16534
 Monte Terminillo,12.997,42.473,peak,2217,9,,Q953994
 Mount Sibayak,98.506,3.239,volcano,2212,9,,Q2302908
 Slavyanka,23.69,41.286,peak,2212,9,,Q2742554
@@ -1667,16 +1671,16 @@ Monte Bondone,11.031,45.988,peak,2180,9,,Q1478747
 Alburi Lam,46.533,42.939,peak,2177,9,,Q4060613
 Gantrisch,7.45,46.705,peak,2175,9,,Q155030
 San Vicente,-88.837,13.595,peak,2173,9,,Q1072131
-Vilyuchik,158.277,52.706,peak,2173,9,,Q644064
+Vilyuchik,158.278,52.706,peak,2173,9,,Q644064
 Midzor,22.68,43.39,peak,2168,9,Midžor,Q962856
 Shiprock,-108.836,36.688,volcano,2166,9,,Q2208162
 Dobratsch,13.67,46.604,peak,2166,9,,Q643007
 Monte Cimone,10.701,44.194,peak,2165,9,,Q1945818
 Mount Bistra,20.781,41.615,peak,2163,9,,Q2379390
+Kambalny,156.867,51.3,volcano,2161,9,,Q1112273
 Mount Kusatsu-Shirane,138.528,36.645,volcano,2160,9,,Q279915
 Lushai hills,92.833,23.167,peak,2157,9,,Q3317337
 Monte Viglio,13.37,41.88,peak,2156,9,,Q3862123
-Kambalny,156.867,51.3,volcano,2156,9,,Q1112273
 Mokra Gora,20.362,42.832,peak,2156,9,,Q1288045
 Mittagskogel,13.952,46.507,peak,2145,9,,Q386729
 Sarik Merapi,99.539,0.686,volcano,2145,9,,Q29559
@@ -1684,12 +1688,13 @@ Mount Ayalu,40.702,10.082,volcano,2145,9,,Q792922
 Göllü Dağ,34.545,38.255,peak,2143,9,,Q1559343
 Mount Tomuraushi,142.849,43.527,volcano,2141,9,,Q3139453
 Nanfengmian,114.04,26.31,peak,2140,9,,
-Glatthorn,9.879,47.265,peak,2133,9,,Q257718
+Glatthorn,9.879,47.265,peak,2134,9,,Q257718
 Verno,21.386,40.649,peak,2128,9,,Q2302492
 Keli Ebulobo,121.18,-8.82,volcano,2124,9,,Q2382787
 Phu Soai Dao,101.01,17.73,peak,2120,9,Phu Soi Dao,Q7188265
 Prenj,17.904,43.535,peak,2115,9,,Q1276211
 Mount Foster,-62.549,-62.997,peak,2105,9,,Q1950472
+Fourpeaked Mountain,-153.672,58.77,volcano,2104,9,,Q1058950
 Hijaz mountains,41.0,23.0,peak,2100,9,,Q3634836
 Gora Tardoki-Yani,138.05,48.9,peak,2090,9,Tordoki Yani,Q1092160
 Sarektjåkkå,17.721,67.431,peak,2089,9,,Q596485
@@ -1701,7 +1706,7 @@ Lodalskåpa,7.204,61.792,peak,2082,9,,Q1026479
 Vran,17.501,43.675,peak,2074,9,,Q3445913
 Sunzu,31.58,-9.18,peak,2067,9,Mount Sunzu,
 Fannaråki,7.908,61.516,peak,2067,9,,Q2525968
-Mount Kupe,9.707,4.801,volcano,2064,9,,Q3321906
+Mount Kupe,9.712,4.809,volcano,2064,9,,Q3321906
 Queen Mary's Peak,-12.267,-37.094,peak,2060,9,,Q2062890
 Gora Goverla,24.51,48.16,peak,2058,9,Hoverla,Q627508
 Monte Prado,10.408,44.25,peak,2054,9,,Q1386054
@@ -1732,14 +1737,13 @@ Cincar,17.063,43.902,peak,2006,9,,Q1092206
 Babors,5.467,36.55,peak,2004,9,,Q2877938
 Moléson,7.017,46.549,peak,2002,9,,Q16586
 Khangar,157.367,54.75,volcano,2000,9,,Q2621082
-Fourpeaked Mountain,-153.672,58.77,volcano,1999,9,,Q1058950
 Mount Klabat,125.031,1.453,volcano,1995,9,,Q1193306
 Mount Harper,-143.84,64.24,peak,1994,9,,
 Torre,-7.613,40.322,peak,1993,9,,Q2746237
 Mount Bogong,147.3,-36.73,peak,1986,9,,Q130217
 Paštrik,20.523,42.211,peak,1986,9,,Q263429
 Three Mountains of Dewa,139.988,38.639,peak,1984,9,,Q1155726
-Mount Gassan,140.027,38.546,volcano,1984,9,,Q3174863
+Mount Gassan,140.027,38.549,volcano,1984,9,,Q3174863
 Ishizuchi-san,133.11,33.77,peak,1982,9,Mount Ishizuchi,Q2744214
 Mainalo,22.252,37.658,peak,1981,9,,Q2703145
 Cecil Peak,168.628,-45.109,peak,1978,9,,Q5056265
@@ -1747,15 +1751,16 @@ Mount Isarog,123.373,13.659,volcano,1966,9,,Q1673747
 Monte Tamaro,8.866,46.104,peak,1962,9,,Q15285
 Karaca Dağ,39.829,37.711,volcano,1957,9,,Q187946
 Akhtang,158.65,55.43,volcano,1956,9,,Q340866
+Gunung Soputanpatepangan,124.736,1.112,volcano,1952,9,,Q781529
+Puy Mary,2.676,45.109,peak,1783,9,,Q2119428
 Halla-san,126.52,33.36,volcano,1950,9,Hallasan,Q494645
-Mount Irving,-54.133,-61.283,peak,1950,9,,Q1707799
 Pico de las Nieves,-15.572,27.962,peak,1948,9,,Q1865509
 Kráľova hoľa,20.139,48.883,peak,1946,9,,Q686513
 Monte Pisanino,10.214,44.134,peak,1946,9,,Q1945906
 Vlašić,17.636,44.292,peak,1943,9,,Q425929
 Pip Ivan,24.325,47.926,peak,1938,9,,Q4372154
 Jebel Uweinat,24.922,21.919,peak,1934,9,,Q1441442
-Zheltovsky,157.328,51.577,volcano,1930,9,,Q1112372
+Zheltovsky,157.333,51.583,volcano,1930,9,,Q1112372
 Mount Nasu,139.95,37.15,peak,1917,9,,Q3695587
 Volcán Tenorio,-85.015,10.673,volcano,1916,9,,Q2091698
 Jebel Jais,56.184,25.953,peak,1911,9,,Q3492099
@@ -1789,12 +1794,12 @@ Gorely,158.033,52.558,volcano,1829,9,,Q1322653
 Mount Akagi,139.194,36.561,volcano,1828,9,,Q415251
 Tyatya,146.251,44.354,volcano,1819,9,,Q547770
 Chikurachki,155.462,50.322,volcano,1816,9,,Q2282091
+Roque Nublo,-15.613,27.971,peak,1813,9,,Q1424835
 Alto de Buey,-77.24,6.08,peak,1810,9,Alto del Buey,Q23696492
 Cot Seulawah Agam,95.658,5.448,volcano,1810,9,,Q29595
-Manam,145.033,-4.083,volcano,1807,9,,Q1888667
+Manam,145.036,-4.078,volcano,1807,9,,Q1888667
 Tanaga,-178.141,51.884,volcano,1806,9,,Q2976672
 Monte Maggiorasca,9.483,44.55,peak,1804,9,,Q1515769
-Roque Nublo,-15.613,27.971,peak,1803,9,,Q1424835
 Makushin Volcano,-166.911,53.886,volcano,1800,9,,Q1058508
 Snežnik,14.447,45.589,peak,1795,9,,Q1786056
 Ambang,124.416,0.757,volcano,1795,9,,Q456619
@@ -1802,8 +1807,6 @@ Hoher Kasten,9.485,47.284,peak,1794,9,,Q16646
 Kuju-san,131.25,33.08,peak,1788,9,Mount Kuju,Q8540007
 Čabulja,17.65,43.483,peak,1786,9,,Q3499173
 Karangetang,125.407,2.778,volcano,1784,9,,Q1053413
-Gunung Soputanpatepangan,124.736,1.112,volcano,1784,9,,Q781529
-Puy Mary,2.676,45.109,peak,1783,9,,Q2119428
 Schafberg,13.434,47.776,peak,1782,9,,Q682684
 Popova Šapka,20.88,42.014,peak,1780,9,,Q3112563
 Mountain Karang,106.05,-6.269,volcano,1778,9,,Q2344869
@@ -1816,23 +1819,23 @@ Sveti Jure,17.053,43.342,peak,1762,9,,Q2119457
 Tianzhu Shan,116.19,31.06,peak,1760,9,Mount Tianzhu,Q837965
 Esjufjöll,-16.538,64.254,volcano,1760,9,,Q1367704
 Monte Burney,-73.371,-52.327,volcano,1758,9,,Q2269026
+Lars Christensen Peak,-90.617,-68.833,volcano,1755,9,,Q951735
 Jabal Ramm,35.4,29.57,peak,1754,9,Jabal Ram,Q541800
 Plačkovica,22.533,41.767,peak,1754,9,,Q3043915
 Mount Homa,34.5,-0.38,peak,1751,9,,Q958964
 Monte Zoncolan,12.917,46.5,peak,1750,9,,Q1468844
 Dirfi,23.841,38.627,peak,1743,9,,Q5280742
 Maijishan Grottoes,106.006,34.35,peak,1742,9,,Q1885375
+Hazzi,35.968,35.953,peak,1736,9,,Q383473
 Adwa,40.84,10.07,volcano,1733,9,,Q380084
 Daisen,133.546,35.371,volcano,1729,9,,Q715498
 Spitzkoppe,15.195,-21.826,peak,1728,9,,Q2124779
 Mount Rishiri,141.242,45.179,volcano,1721,9,,Q2154758
 Mount Ōmine,135.941,34.253,peak,1719,9,,Q3695989
 Crêt de la Neige,5.94,46.27,peak,1718,9,,Q1142554
-Hazzi,35.968,35.953,peak,1717,9,,Q383473
 Hahnenkamm,12.365,47.424,peak,1712,9,,Q697928
 Mount Marsabit,37.967,2.317,peak,1707,9,,Q1106320
 Mount Azuma-kofuji,140.25,37.73,volcano,1707,9,,Q718441
-Brown Peak,164.767,-67.433,peak,1705,9,,Q546670
 Mount Egon,122.45,-8.667,volcano,1703,9,,Q385596
 Semnoz,6.105,45.797,peak,1702,9,,Q1659920
 Gora Kamen,94.94,69.13,peak,1701,9,Mount Kamen,Q1259006
@@ -1842,7 +1845,7 @@ Mount Friesland,-60.186,-62.671,peak,1700,9,,Q8527810
 Mitre Peak,167.856,-44.633,peak,1693,9,,Q1049584
 Chapada dos Veadeiros,-47.49,-13.99,peak,1691,9,,
 Traunstein,13.841,47.874,peak,1691,9,,Q700658
-Hårteigen,7.068,60.195,peak,1690,9,,Q946568
+Hårteigen,7.071,60.194,peak,1690,9,,Q946568
 Mountain Tampomas,107.95,-6.77,volcano,1684,9,,Q2020545
 Mount Lamington,148.15,-8.95,peak,1680,9,,Q1367889
 Mont Tendre,6.31,46.595,peak,1679,9,,Q277809
@@ -1862,7 +1865,6 @@ Volcán Ipala,-89.63,14.55,peak,1650,9,,Q3116749
 Didgori,44.507,41.761,peak,1647,9,,Q602609
 Matajur,13.529,46.212,peak,1642,9,,Q1481385
 Cerro Azul,-91.408,-0.917,peak,1640,9,,Q1055779
-Lars Christensen Peak,-90.617,-68.833,volcano,1640,9,,Q951735
 Akita-Komagatake,140.804,39.761,volcano,1637,9,,Q419247
 Mount Gamkonora,127.53,1.38,volcano,1635,9,,Q1493157
 Mount Haddington,-57.633,-64.217,peak,1630,9,,Q3302073
@@ -1886,19 +1888,21 @@ Mont Aigoual,3.583,44.117,peak,1567,9,,Q1836325
 Maly Semyachik,159.667,54.133,peak,1560,9,,Q1370341
 Mont Gerbier de Jonc,4.22,44.845,peak,1551,9,,Q626222
 Gora Sedova,57.82,75.17,peak,1549,9,,
-Umboi Island,147.884,-5.612,volcano,1548,9,,Q1858048
+Umboi Island,147.867,-5.533,volcano,1548,9,,Q1858048
 Mount Shari,144.718,43.766,volcano,1547,9,,Q714564
 Jebel Chambi,8.68,35.2,peak,1544,9,Jebel ech Chambi,Q1232136
-Demir-Kapu,34.207,44.585,peak,1540,9,,Q3846231
+Demir-Kapu,34.217,44.583,peak,1540,9,,Q3846231
+Korovin Volcano,-174.166,52.382,volcano,1533,9,,Q2603516
 Mount Zeil,132.4,-23.4,peak,1531,9,,Q1950830
 Jabal Yibir,56.13,25.66,peak,1527,9,,Q1261909
+Brown Peak,164.767,-67.433,peak,1524,9,,Q546670
 Aizkorri,-2.325,42.951,peak,1523,9,,Q2828834
 Rogla,15.334,46.453,peak,1517,9,,Q128857
 Mount Sipylus,27.455,38.567,peak,1513,9,,Q532698
+Mount Alayta,40.572,12.888,volcano,1501,9,,Q1814846
 Viedma,-73.283,-49.358,volcano,1500,9,,Q312929
 Akan Volcanic Complex,144.009,43.386,volcano,1499,9,,Q2618895
 Senlin Shan,130.63,43.18,peak,1498,9,,
-Mount Alayta,40.572,12.888,volcano,1496,9,,Q1814846
 Monalanong Hill,25.67,-24.84,peak,1494,9,,Q6897936
 Mottarone,8.451,45.88,peak,1491,9,,Q926621
 Dent de Vaulion,6.351,46.684,peak,1483,9,,Q669744
@@ -1907,7 +1911,7 @@ Kerlingarfjöll,-19.25,64.65,volcano,1477,9,,Q1739281
 Dalsnibba,7.269,62.049,peak,1476,9,,Q1158087
 Las Cumbres,-91.543,-0.37,volcano,1476,9,,Q1190110
 Trölladyngja,-17.255,64.893,volcano,1468,9,,Q2035435
-La Soufrière,-61.66,16.04,volcano,1467,9,,Q26544
+La Soufrière,-61.66,16.04,volcano,1467,9,,Q1149310
 Erzberg mine,14.912,47.525,peak,1466,9,,Q700232
 Mount Haruna,138.878,36.477,volcano,1449,9,,Q1191690
 Usulután,-88.471,13.419,peak,1449,9,,Q2661950
@@ -1942,7 +1946,7 @@ Puig de Massanella,2.853,39.806,peak,1364,9,,Q638628
 Szrenica,15.514,50.791,peak,1362,9,,Q1424223
 Makian,127.367,0.333,volcano,1357,9,,Q587915
 Kozjak,21.942,42.262,peak,1355,9,,Q2729058
-Þórisjökull,-20.716,64.542,peak,1350,9,,Q335883
+Þórisjökull,-20.71,64.544,peak,1350,9,,Q335883
 Tarnica,22.738,49.069,peak,1346,9,,Q577655
 Mount Aniakchak,-158.149,56.907,volcano,1341,9,,Q531642
 Mount Mansfield,-72.814,44.544,peak,1340,9,,Q573840
@@ -1968,19 +1972,20 @@ La Yeguada,-80.82,8.47,peak,1297,9,,Q1799249
 Afdera,40.853,13.088,peak,1295,9,,Q382139
 Monte Subasio,12.662,43.064,peak,1290,9,,Q525113
 Maleshevo,23.0,41.667,peak,1288,9,,Q2377452
-Herbert Island,-170.119,52.75,volcano,1288,9,,Q1812891
+Herbert Island,-170.119,52.753,volcano,1288,9,,Q1812891
 Schauinsland,7.899,47.912,peak,1284,9,,Q650549
 Gunung Rajabasa,105.625,-5.783,volcano,1281,9,,Q42174
 Kunanyi / Mount Wellington,147.232,-42.899,peak,1271,9,,Q204552
 Table of Jugurtha,8.379,35.744,peak,1271,9,,Q2391544
 Mount Dalrymple,148.63,-21.03,peak,1259,9,,Q6920348
-Larut Hill,100.793,4.862,peak,1250,9,,Q4253539
+Larut Hill,100.883,5.0,peak,1250,9,,Q4253539
 Ballon d'Alsace,6.845,47.822,peak,1247,9,,Q1334057
 Baluran,114.362,-7.846,volcano,1247,9,,Q571805
 Cairn Gorm,-3.644,57.117,peak,1245,9,,Q1025927
 Tromsdalstinden,19.146,69.607,peak,1238,9,,Q2487508
 La Soufrière,-61.18,13.35,volcano,1234,9,,Q26544
 Creux du Van,6.728,46.937,peak,1232,9,,Q387016
+Marion Island,37.737,-46.906,volcano,1230,9,,Q2116298
 Pic de Bugarach,2.379,42.864,peak,1230,9,,Q73420
 Conchagua,-87.845,13.275,peak,1225,9,,Q2661919
 Morne Watt,-61.305,15.307,volcano,1224,9,,Q1535776
@@ -1990,15 +1995,14 @@ Atavyros,27.839,36.197,peak,1215,9,,Q757912
 Ben Lawers,-4.221,56.545,peak,1214,9,,Q603956
 Súlur,-18.194,65.61,peak,1213,9,,Q1225598
 Vlahina,22.929,41.857,peak,1212,9,,Q2593389
-Sermitsiaq,-51.5,64.3,peak,1210,9,,Q2038090
 Apagado,-72.583,-41.883,peak,1210,9,,Q617293
+Sermitsiaq,-51.5,64.3,peak,1210,9,,Q2038090
 Har Meron,35.41,33.0,peak,1208,9,Meron,Q540520
 Atsonupuri,147.127,44.807,volcano,1206,9,,Q524216
 Mount Chortiatis,23.116,40.582,peak,1201,9,,Q1076591
 Monte Mitra,9.97,1.39,peak,1200,9,Mount Mitra,
 Asavyo,41.599,13.098,peak,1200,9,,Q507979
 Ok,-20.88,64.602,volcano,1198,9,,Q2017022
-Torfajökull,-19.01,63.894,volcano,1190,9,,Q1474799
 Mont Ooumu,-140.12,-8.85,peak,1185,9,,
 Càrn Eige,-5.115,57.288,peak,1183,9,,Q1149754
 Goljak,21.689,42.692,peak,1181,9,,Q2133217
@@ -2006,7 +2010,7 @@ Sveta Gera,15.318,45.76,peak,1181,9,,Q3047978
 Doyle's Delight,-89.04,16.5,peak,1174,9,,Q47490
 Ben More,-4.54,56.386,peak,1174,9,,Q3395632
 Saint Mary Peak,138.55,-31.5,peak,1171,9,,Q21885237
-Mount Bental,35.783,33.129,volcano,1171,9,,Q1047509
+Mount Bental,35.786,33.128,volcano,1171,9,,Q1047509
 Mount Cholomon,23.52,40.459,peak,1165,9,,Q1075970
 Hornisgrinde,8.203,48.607,peak,1164,9,,Q650402
 Mount Diablo,-121.914,37.882,peak,1160,9,,Q13359059
@@ -2040,7 +2044,7 @@ Mont Bengoué,13.69,0.96,peak,1070,9,,Q3210770
 Mount Dama Ali,41.638,11.287,peak,1068,9,,Q375900
 Mount Greylock,-73.167,42.638,peak,1064,9,,Q1587225
 Serra da Malagueta,-23.683,15.179,peak,1064,9,,Q3073175
-Telica,-86.845,12.602,volcano,1061,9,,Q1345487
+Telica,-86.844,12.604,volcano,1061,9,,Q1345487
 Skjaldbreiður,-20.762,64.41,volcano,1060,9,,Q1480510
 Ivanšćica,16.106,46.176,peak,1059,9,,Q2447461
 Mowdok Mual,92.62,21.88,peak,1052,9,,Q2696459
@@ -2060,17 +2064,18 @@ Kékes,20.01,47.88,peak,1015,9,,Q747618
 Ještěd,14.985,50.732,peak,1012,9,,Q148998
 Beinn Eighe,-5.415,57.58,peak,1010,9,,Q3396296
 Mount Iraya,122.012,20.466,volcano,1009,9,,Q1672421
-Tara,19.459,43.848,peak,1008,9,,Q12759913
+Tara,19.641,43.903,peak,1008,9,,Q12759913
 Ben More Assynt,-4.858,58.138,peak,998,9,,Q2180977
 Musa Dagh,35.904,36.258,peak,997,9,,Q1953975
 Czantoria Wielka,18.805,49.679,peak,995,9,,Q1305490
+Sgùrr Alasdair,-6.224,57.207,peak,993,9,,Q1786941
 Mashuk,43.088,44.05,peak,993,9,,Q1963949
-Sgùrr Alasdair,-6.224,57.207,peak,992,9,,Q1786941
 Nevis Peak,-62.583,17.153,peak,985,9,,Q1982346
 Psunj,17.317,45.4,peak,984,9,,Q1269402
 Mount Anglem,167.92,-46.74,peak,980,9,Mount Anglem / Hananui,Q3070397
 Arunachala,79.057,12.241,peak,980,9,,Q2008024
 Mont Iboundji,12.021,-1.675,peak,980,9,,Q1895747
+Mount Edgecumbe,-135.75,57.05,volcano,976,9,,Q288383
 Tilla Jogian,73.417,32.833,peak,975,9,,Q1383096
 Lata Mountain,-169.486,-14.245,peak,966,9,,Q1226878
 Ben More,-6.014,56.425,peak,966,9,,Q3355693
@@ -2093,9 +2098,7 @@ Baula,-21.438,64.848,peak,934,9,,Q654933
 Mount Rokkō,135.264,34.778,peak,931,9,,Q462120
 Mount Mitake,139.15,35.783,peak,929,9,,Q1432565
 Ben Hope,-4.609,58.414,peak,927,9,,Q816520
-Marion Island,37.737,-46.906,volcano,925,9,,Q2116298
 Monte Brè,8.988,46.009,peak,925,9,,Q692385
-Twin Peaks,-122.448,37.752,peak,925,9,,Q1344297
 Mount Kaimon,130.528,31.18,volcano,924,9,,Q713847
 Mount Atago,135.634,35.06,peak,924,9,,Q2975204
 Kabbal Durga,77.3,12.5,peak,921,9,Kabbaldurga,Q11929547
@@ -2109,7 +2112,6 @@ Mount Pantokrator,19.865,39.748,peak,906,9,,Q333229
 Morne Seychellois,55.44,-4.632,peak,905,9,,Q1579060
 Larrun,-1.636,43.309,peak,905,9,,Q2737839
 Alid Volcano,39.926,14.89,peak,904,9,,Q1814890
-Dzenzursky,158.922,53.637,volcano,896,9,,Q1112255
 Cross Fell,-2.487,54.703,peak,893,9,,Q1141169
 Schöpfl,15.914,48.088,peak,893,9,,Q315479
 Pen y Fan,-3.437,51.884,peak,886,9,,Q1325530
@@ -2148,7 +2150,7 @@ Namarunu,36.43,1.98,volcano,817,9,,Q6961318
 Mweelrea,-9.831,53.636,peak,814,9,,Q1956300
 Borawli,40.986,13.304,volcano,812,9,,Q893330
 Ithome,21.925,37.186,peak,805,9,,Q602538
-Mount Gharat,167.517,-14.284,volcano,797,9,,Q1189723
+Mount Gharat,167.516,-14.283,volcano,797,9,,Q1189723
 Krndija,17.898,45.45,peak,792,9,,Q136911
 Ngihneni,158.231,6.875,peak,791,9,Mount Nanlaud,
 Mount Epomeo,13.895,40.73,volcano,787,9,,Q729764
@@ -2171,8 +2173,7 @@ Téna Kourou,-5.41,10.77,peak,747,9,Mount Tenakourou,Q116675
 Coatepeque Caldera,-89.55,13.87,peak,746,9,,Q3045228
 Bergisel,11.4,47.247,peak,746,9,,Q683996
 Monte Titano,12.45,43.91,peak,739,9,,Q158526
-Raisina Hill,77.205,28.614,peak,738,9,,Q3630462
-Cheaha Mountain,-85.809,33.486,peak,733,9,,Q927744
+Cheaha Mountain,-85.808,33.486,peak,735,9,,Q927744
 Suilven,-5.137,58.115,peak,731,9,,Q2731464
 Volcán Cerro Negro,-86.703,12.508,volcano,728,9,,Q607078
 Mount Ruang,125.365,2.305,volcano,725,9,,Q2094734
@@ -2234,19 +2235,19 @@ János Hill,18.959,47.518,peak,527,9,,Q897730
 Zuqar Island,42.742,14.013,volcano,524,9,,Q230265
 Bozdag,46.75,40.833,peak,524,9,,Q31296373
 Mount Sage,-64.653,18.417,peak,521,9,,Q6357023
-Burning Mountain,150.906,-31.864,peak,520,9,,Q2026998
-Givat HaMoreh,35.349,32.618,peak,515,9,,Q1092415
+Burning Mountain,150.91,-31.855,peak,520,9,,Q2026998
+Givat HaMoreh,35.364,32.616,peak,515,9,,Q1092415
 Cerro Catedral,-54.66,-34.34,peak,514,9,,Q1055837
-Terevaka,-109.379,-27.084,volcano,507,9,,Q538601
 Colo,121.608,-0.17,volcano,507,9,,Q1110232
 Lion Rock,114.187,22.353,peak,495,9,,Q835407
-Blagojev Kamen,21.843,44.433,peak,494,9,,Q2580686
+Blagojev Kamen,21.856,44.438,peak,494,9,,Q2580686
 Amak Volcano,-163.15,55.417,volcano,488,9,,Q1808306
 Phnom Kulen,104.112,13.613,peak,487,9,,Q956515
 Schlossberg,15.437,47.076,peak,474,9,,Q264176
 Crown Mountain,-64.97,18.36,peak,473,9,,Q3005470
 Beinisvørð,-6.767,61.426,peak,469,9,,Q792079
-Kirkjufell,-23.309,64.937,peak,463,9,,Q1547402
+Besh Barmag Mountain,49.233,40.958,peak,468,9,,Q2503596
+Kirkjufell,-23.311,64.948,peak,463,9,,Q1547402
 Říp Mountain,14.29,50.387,volcano,461,9,,Q102079702
 Pinzón Island,-90.65,-0.6,volcano,458,9,,Q1195352
 Drance,7.066,46.125,peak,458,9,,Q689304
@@ -2261,22 +2262,20 @@ Pic du Paradis,-63.05,18.08,peak,420,9,Pic Paradis,Q5919800
 Brown Willy,-4.604,50.59,peak,420,9,,Q335390
 Abu Kubais,39.83,21.422,peak,420,9,,Q4159640
 Mount Haguro,139.982,38.701,peak,414,9,,Q3090765
+Mont Saint-Hilaire,-73.164,45.552,peak,414,9,,Q1760736
 Jabal Al Fayah,55.839,25.111,peak,412,9,,Q6172505
 Srđ,18.11,42.65,peak,412,9,,Q130591
-Mont Saint-Hilaire,-73.164,45.552,peak,408,9,,Q1760736
 Mount Lamlam,144.683,13.351,peak,406,9,,Q4380977
 Mount Obama,-61.837,17.043,peak,402,9,,Q1718336
 Blup Blup,144.606,-3.509,volcano,402,9,,Q886384
-Fløyen,5.345,60.398,peak,399,9,,Q1420616
 Mount Precipice,35.301,32.683,peak,395,9,,Q2602652
-Besh Barmag Mountain,49.232,40.958,peak,382,9,,Q2503596
 Christoffelberg,-69.123,12.337,peak,375,9,,Q1430850
 Kushtau,56.083,53.7,peak,375,9,,Q4250294
 Mount Mao,119.311,31.784,peak,372,9,,Q843614
 Rábida Island,-90.709,-0.413,volcano,367,9,,Q605355
 Kadovar,144.588,-3.609,volcano,365,9,,Q1720980
 Murray Hill,105.617,-10.486,peak,356,9,,Q524471
-Mount Yoshino,135.877,34.35,peak,350,9,,Q1036938
+Mount Yoshino,135.871,34.356,peak,350,9,,Q1036938
 Signal Hill,18.403,-33.918,peak,350,9,,Q2094786
 Ukko Koli,29.81,63.09,peak,347,9,Koli,Q13360737
 Dzyarzhynskaya,27.08,53.86,peak,346,9,Dzyarzhynskaya Hara,
@@ -2289,12 +2288,15 @@ Horns of Hattin,35.46,32.8,volcano,326,9,,Q1411801
 Vaalserberg,6.02,50.76,peak,321,9,,Q159860
 Drachenfels,7.21,50.665,peak,321,9,,Q703922
 Monte Verità,8.725,46.158,peak,321,9,,Q870148
+Rano Kau,-109.435,-27.186,volcano,320,9,,Q1340624
+Fløyen,5.345,60.398,peak,320,9,,Q1420616
 Mount Bates,167.96,-29.035,peak,319,9,,Q1361458
 Suur Munamagi,27.05,57.72,peak,318,9,Suur Munamägi,Q504991
 Kasatochi Island,-175.508,52.178,volcano,314,9,,Q1734831
 Ardoukoba,42.496,11.572,volcano,298,9,,Q639993
 Gada Ale,40.408,13.975,peak,287,9,,Q1490805
 Mount Arbel,35.499,32.824,peak,282,9,,Q819281
+Twin Peaks,-122.448,37.752,peak,282,9,,Q1344297
 Morne du Vilet,-62.83,17.907,peak,281,9,Morne du Vitet,Q3055081
 Savur-Mohyla,38.74,47.922,peak,278,9,,Q4409143
 Glauberg,9.009,50.306,peak,276,9,,Q564771
@@ -2308,6 +2310,7 @@ Bray Head,-6.084,53.191,peak,241,9,,Q902905
 Morne de la Grande Montagne,-56.31,47.04,peak,240,9,,Q3051597
 Bridgeman Island,-56.733,-62.067,volcano,240,9,,Q913722
 Mount Royal,-73.589,45.506,peak,233,9,,Q1757764
+Raisina Hill,77.205,28.614,peak,225,9,,Q3630462
 Cerro Batoví,-56.011,-31.876,peak,224,9,,Q1055772
 Maungakiekie / One Tree Hill,174.783,-36.9,peak,213,9,,Q1723186
 San Félix Island,-80.083,-26.299,volcano,193,9,,Q1891390
@@ -2351,16 +2354,13 @@ Command Ridge,166.917,-0.531,peak,71,9,,Q2667931
 Crocus Hill,-63.06,18.223,peak,65,9,,Q3003173
 Mount Alvernia,-75.41,24.29,peak,63,9,,Q746274
 Montagne Sainte-Geneviève,2.346,48.846,peak,61,9,,Q1945520
-Rano Kau,-109.435,-27.186,volcano,54,9,,Q1340624
 Monte Sacro,12.533,41.941,peak,50,9,,Q1234576
 Blue Hills,-72.3,21.8,peak,49,9,,Q3492008
 Rambynas,22.021,55.087,peak,46,9,,Q1793504
 The Bluff,-79.73,19.75,peak,43,9,,Q3491681
 Tower Hill,-0.078,51.508,peak,14,9,,Q499565
-Mount Dana,-119.221,37.9,peak,,9,,Q1862168
-Mount Lemmon,-110.788,32.443,peak,,9,,Q59805
 Petra tou Romiou,32.627,34.664,peak,,9,,Q2061165
-Musi River,78.467,17.367,peak,,9,,Q185720
+Musi River,79.673,16.693,peak,,9,,Q185720
 Turgay Plateau,63.0,51.0,peak,,9,,Q2619449
 Wurm,6.106,51.098,peak,,9,,Q153310
 Ograzhden,22.878,41.521,peak,,9,,Q2381742
@@ -2377,19 +2377,20 @@ Zincirli Höyük,36.679,37.104,peak,,9,,Q1039186
 Ruy Mountain,22.576,42.863,peak,,9,,Q202098
 Dhauli,85.833,20.183,peak,,9,,Q3498218
 Trataw mountain,56.099,53.554,peak,,9,,Q4462219
-Siberian ridges,75.0,63.0,peak,,9,,Q761964
-Big Sioux River,-97.043,45.322,peak,,9,,Q859274
+Siberian ridges,72.0,63.0,peak,,9,,Q761964
+Big Sioux River,-96.446,42.491,peak,,9,,Q859274
 Serpent Mound,-83.43,39.026,peak,,9,,Q968802
 Lohit River,95.481,27.788,peak,,9,,Q1083286
 Pinnacle Point,22.09,-34.208,peak,,9,,Q1814354
 Cares,-4.606,43.322,peak,,9,,Q2342001
+Arasbaran,46.7,38.74,peak,,9,,Q278021
 Baluan Island,147.283,-2.55,volcano,,9,,Q805832
 Cumorah,-77.22,42.994,peak,,9,,Q1143842
 Mihintale,80.517,8.351,peak,,9,,Q1478212
 Shiant Islands,-6.364,57.899,volcano,,9,,Q1789795
 Hisarlik Hill,26.239,39.957,peak,,9,,Q2261221
-Arasbaran,46.7,38.74,peak,,9,,Q278021
 Ben Amera,-13.667,21.233,peak,,9,,Q430848
+Jabal Haraz,43.75,15.167,peak,,9,,Q6109849
 Pantelleria Island,12.0,36.783,volcano,,9,,Q1249309
 El-Khokha,32.613,25.733,peak,,9,,Q1323768
 Narcea,-6.107,43.474,peak,,9,,Q14520
@@ -2401,7 +2402,6 @@ Clisham,-6.814,57.964,peak,,9,,Q2319861
 Larsemann Hills,76.217,-69.4,peak,,9,,Q3307731
 Ancon Hill,-79.549,8.957,peak,,9,,Q3493016
 Patallaqta,-72.425,-13.231,peak,,9,,Q523609
-Jabal Haraz,43.75,15.167,peak,,9,,Q6109849
 Krýsuvík,-22.063,63.875,volcano,,9,,Q776480
 Bunger Hills,100.783,-66.283,peak,,9,,Q1009484
 Tunka valley,103.5,51.5,volcano,,9,,Q2669883

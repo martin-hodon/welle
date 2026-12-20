@@ -11,10 +11,10 @@ gen = des [dɛs] | der [deːɐ] | des [dɛs] | der [deːɐ]
 
 # der-words (dieser, jeder, welcher): a stem and these endings, by case x gender; the adjective after them: weak
 ENDING.DER:
-nom = er | e | es | e
-acc = en | e | es | e
-dat = em | er | em | en
-gen = es | er | es | er
+nom = -er | -e | -es | -e
+acc = -en | -e | -es | -e
+dat = -em | -er | -em | -en
+gen = -es | -er | -es | -er
 
 DERWORD:
 dies  = dies [diːz]
@@ -27,10 +27,10 @@ beid  = beid [baɪd]
 
 # ---- ein, kein and the possessives: a stem and these endings (- none); the adjective after them: mixed --------------
 ENDING.EIN:
-nom = - | e | - | e
-acc = en | e | - | e
-dat = em | er | em | en
-gen = es | er | es | er
+nom = -  | -e |  -  | -e
+acc = -en | -e |  -  | -e
+dat = -em | -er | -em | -en
+gen = -es | -er | -es | -er
 
 # a stem's sound before an ending that begins with a vowel, where it changes (ihr [iːɐ] -> ihre [ˈiːʁə])
 EINWORD:

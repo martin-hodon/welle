@@ -95,13 +95,16 @@ export function indexRivers(L) {                                           // a 
   }
 }
 export function indexAreas(L) {                                            // the areas: each by its name; the parts of one (North and South Pacific) also together, by their common name
-  const add = addToIndex, byWd = new Map();
-  L.areas.forEach((f, i) => {
-    const p = f.properties;
-    if (!f.has()) return;
-    add({ cat: "area", name: p.name, alt: p.name_en || p.name_local, kind: p.kind, feats: [f], ids: [i], layer: "areas", mask: p.mask, at: p.label, weight: 1e7 / (1 + (p.rank ?? 9)) });
-    if (p.wikidata) { if (!byWd.has(p.wikidata)) byWd.set(p.wikidata, []); byWd.get(p.wikidata).push(i); }
+  const add = addToIndex, byWd = new Map(), byRow = new Map();
+  L.areas.forEach((f, i) => {                                       // (a row of the list with several shapes -- the Atlantic's
+    if (!f.has()) return;                                           //  North and South, "areas 2|areas 6" -- is one entry: all of
+    if (!byRow.has(f.properties)) byRow.set(f.properties, []);      //  it chosen, not half; 2026-12-19, its south was never drawn)
+    byRow.get(f.properties).push(i);
   });
+  for (const [p, ids] of byRow) {
+    add({ cat: "area", name: p.name, alt: p.name_en || p.name_local, kind: p.kind, feats: ids.map((i) => L.areas[i]), ids, layer: "areas", mask: p.mask, at: p.label, weight: 1e7 / (1 + (p.rank ?? 9)) });
+    if (p.wikidata) for (const i of ids) { if (!byWd.has(p.wikidata)) byWd.set(p.wikidata, []); byWd.get(p.wikidata).push(i); }
+  }
   for (const ids of byWd.values()) {
     const fs = ids.map((i) => L.areas[i]), names = new Set(fs.map((f) => f.properties.name));
     if (fs.length < 2 || names.size < 2 || !fs[0].properties.name_en) continue;

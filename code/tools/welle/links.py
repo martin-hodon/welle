@@ -173,6 +173,20 @@ def place_key(tid, info):
     own = tid[2:]
     return own if PLACE_ID.fullmatch(own) else f"{info[5] if len(info) > 5 else info[0]}|{MAP_CAT[tid[0]]}"
 
+_SAME = {}
+def same_text(f, li):
+    """where a line's text (its first 40 characters, or all of it if shorter) is on several lines of its file: which of
+    them it is (0 the first), as code/js/welle/data.js fileHash counts; else None"""
+    if f["id"] not in _SAME:
+        by = defaultdict(list)
+        for i, l in enumerate(f["lines"]):
+            by[l[1].strip()[:40]].append(i)
+        _SAME[f["id"]] = by
+    t = f["lines"][li][1].strip()[:40]
+    hits = _SAME[f["id"]][t] if len(t) < 40 else [i for k, v in _SAME[f["id"]].items() if k.startswith(t) for i in v]
+    hits = sorted(hits)
+    return hits.index(li) if len(hits) > 1 and t else None
+
 def backlinks(lines, places, notes):
     """the links by thing: a map place by `name|cat`, a model by its path, an atlas part by its key -> [lines, how many]:
     the first BACK_MAX lines in the notes' order, and the count of them all"""
@@ -184,6 +198,8 @@ def backlinks(lines, places, notes):
         for k in order:
             fi, li = map(int, k.split(":")); v = lines[k]
             f = notes["files"][fi]; entry = [f["id"], li, f["lines"][li][1].strip()[:80]]
+            n = same_text(f, li)                                    # (which of the lines with this text: the link's &n=)
+            if n is not None: entry.append(n)
             if listed:
                 things = [("place", place_key(t, places[t])) for t in v.get("places", []) if t != v.get("place")]
             else:
@@ -252,7 +268,9 @@ def map_things():
         add(r["name"], "city", BASE["city"] + min(40, pop / 250000), "p:" + (r["wikidata"] or r["name"]), float(r["lon"]), float(r["lat"]),
             f"city, {r['country']}" + (f", {pop:,} people" if pop else ""))
     for r in read_csv("natural_points.csv"):
-        for n in {r["name"], r["name_en"]} - {""}:
+        # (a volcano also as "X volcano": the notes write `Cotopaxi volcano`, Wikidata's label became `Cotopaxi` -- 2026-12-18)
+        also = {f"{n} volcano" for n in (r["name"], r["name_en"]) if n and r["kind"] == "volcano" and "volcan" not in n.lower()}
+        for n in ({r["name"], r["name_en"]} | also) - {""}:
             add(n, r["kind"], BASE.get(r["kind"], 55) + 20 - min(20, int(r["rank"] or 20)), "n:" + (r["wikidata"] or r["name"]), float(r["lon"]), float(r["lat"]),
                 r["kind"] + (f", {int(float(r['elevation_m'])):,} m" if r["elevation_m"] else ""), shown=r["name_en"] or r["name"], on_map=r["name"])
     for r in read_csv("monuments.csv"):

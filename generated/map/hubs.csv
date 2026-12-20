@@ -1,5 +1,5 @@
-# data/hubs.csv -- the map's cities by their airports and container ports (build/hubs.py writes it): passengers a year
-# (data/airports.csv summed), TEU a year (busiest container ports, 2024)
+# generated/map/hubs.csv -- the map's cities by their airports and container ports (code/tools/map/hubs.py writes it): passengers a year
+# (data/map/airports.main.csv + .more.csv summed), TEU a year (busiest container ports, 2024)
 wikidata,city,country,passengers,airports,teu,ports
 Q8686,Shanghai,CN,135000000,PVG SHA,51506000,Shanghai
 Q84,London,GB,164820000,LHR LGW STN LCY SEN,,

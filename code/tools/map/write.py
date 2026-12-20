@@ -837,7 +837,8 @@ def islands_only():
     arcs = [np.cumsum(np.array(a, dtype=float), axis=0) * sc + tr for a in out["arcs"]]
     ring = lambda r: np.vstack([(arcs[a] if a >= 0 else arcs[~a][::-1])[(1 if k else 0):] for k, a in enumerate(r)])
     geoms = out["objects"]["islands"]["geometries"]
-    polys = [shapely.Polygon(ring(g["arcs"][0])) if g["type"] == "Polygon" else shapely.Polygon(ring(g["arcs"][0][0])) for g in geoms]
+    outer = lambda g: ring(g["arcs"][0]) if g["type"] == "Polygon" else ring(g["arcs"][0][0])
+    polys = [shapely.Polygon(r) if len(r) >= 4 else shapely.Polygon() for g in geoms for r in [outer(g)]]   # (a sliver of 3 points: none)
     tree = shapely.STRtree(polys)
     A = pickle.load(open(os.path.join(ROOT, "local/map/work/areas.pkl"), "rb"))
     named, had = [], 0

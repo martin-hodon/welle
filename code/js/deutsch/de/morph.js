@@ -52,16 +52,16 @@ export async function loadMorphology(dir) {
 // -cut > -ending | ... -- as flatMorphology gives them; the file writes `->` under a group `RULE.KIND:`). The exceptions of a kind in their order, then its standard (no pattern): the first that fits
 // the word -- its pattern (a regular expression with {group} and {pattern}), its /sound/, its cut -- and does not say
 // `.` for the person, wins.
-let RULES = {}, GROUPS = {}, PATTERN = () => null, supEst = null, UNITS = [], NAMED = {};   // (PATTERN(name): a named pattern's test of a word's end)
+let RULES = {}, GROUPS = {}, PATTERN = () => null, supEst = null, UNITS = [], NAMED = {}, JOINS = [];   // (PATTERN(name): a named pattern's test of a word's end)
 // A WORD IN UNITS: split from its start, each unit of several letters a group has (sch, ch, ie, ei, au, üh) taken
 // whole, the longest first, else a letter -- knien k·n·ie·n, schreien sch·r·ei·e·n, früh f·r·üh. A pattern is matched
 // against these: its letters are units too (ien: ie·n -- knien, not schreien), a {group} one unit of its members
 const unitsOf = (w) => { const out = []; for (let i = 0; i < w.length;) { const x = UNITS.find((u) => w.startsWith(u, i)) ?? w[i]; out.push(x); i += x.length; } return out; };
 const spelled = (w) => unitsOf(w).map((x) => "·" + x).join("");   // (·k·n·ie·n: what a pattern's expression reads)
-const soundOf = (x) => M["ipa." + x] ?? x.replace(/e/g, "ə").replace(/r/g, "ʁ");   // (an ending's IPA: its own, else its letters)
+const soundOf = (x) => M["ipa.-" + x] ?? M["ipa." + x] ?? x.replace(/e/g, "ə").replace(/r/g, "ʁ");   // (an ending's IPA: its own, else its letters)
 function readRules(lines) {
   const patterns = {};
-  RULES = {}; GROUPS = {};
+  RULES = {}; GROUPS = {}; JOINS = [];
   const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const unit = (alts) => `·(?:${alts})(?=·|$)`;
   // (a pattern as an expression over the units: {group} one of its members, [lru] one of those letters, ( | ) as
@@ -95,23 +95,90 @@ function readRules(lines) {
     let m = line.match(/^group\.([\w-]+) = (.+)$/);
     if (m) { GROUPS[m[1]] = letters(m[2].trim()); UNITS = [...new Set(Object.values(GROUPS).flatMap((g) => [...g]).filter((x) => x.length > 1))].sort((a, b) => b.length - a.length); continue; }
     if ((m = line.match(/^pattern\.([\w-]+) = (.+)$/))) { patterns[m[1]] = m[2].trim(); continue; }
+    if ((m = line.match(/^join\.(.+?) = (.+)$/))) { JOINS.push(readJoin(m[1].trim(), m[2].trim(), line, expand)); continue; }
     if (!(m = line.match(/^rule\.([\w-]+)(.*?) = (.*)$/))) continue;
     const head = m[2].trim(), sound = head.match(/\/([^/]*)\/$/), pattern = head.replace(/\/[^/]*\/$/, "").trim();
-    const body = m[3].match(/^(umlaut\s+)?(?:-(\S+(?: \[[^\]]*\])?)\s*)?>\s*(.*)$/);
+    const body = m[3].match(/^(umlaut\s+)?(stem\s+)?(?:-(\S+(?: \[[^\]]*\])?)\s*)?>\s*(.*)$/);
     if (!body) throw new Error(`morphology: cannot read "${line}"`);
     // (a pattern `*ien`: a word ending so; without its * the word itself; the standard `*` alone, every word)
     const whole = pattern && !pattern.startsWith("*");
     const bare = (c) => c.trim().replace(/ \[[^\]]*\]$/, "");   // (as written, without its IPA: for the rules' tables)
-    const text = { head: pattern || "*", sound: sound ? sound[1] : "", cut: (body[1] ? "umlaut " : "") + (body[2] ? "-" + bare(body[2]) : ""), ends: body[3].split("|").map(bare) };
+    const text = { head: pattern || "*", sound: sound ? sound[1] : "", cut: (body[1] ? "umlaut " : "") + (body[2] ? "stem " : "") + (body[3] ? "-" + bare(body[3]) : ""), ends: body[4].split("|").map(bare) };
     (RULES[m[1]] ??= []).push({ text, re: new RegExp((whole ? "^" : "") + expand(pattern.replace(/^\*/, "")) + "$"), sound: sound ? new RegExp(sound[1] + "$") : null, standard: !pattern && !sound,
-      umlaut: !!body[1], cut: body[2] ? piece(body[2]) : { w: "", ipa: "" }, ends: body[3].split("|").map((c) => ending(c, line)) });
+      umlaut: !!body[1], fromStem: !!body[2], cut: body[3] ? piece(body[3]) : { w: "", ipa: "" }, ends: body[4].split("|").map((c) => ending(c, line)) });
   }
   for (const k in RULES) RULES[k].sort((a, b) => a.standard - b.standard);   // (the standard last, wherever it is written)
   supEst = null; NAMED = { ...Object.fromEntries(Object.entries(GROUPS).map(([k, v]) => [k, [...v].join(" ")])), ...patterns };
   PATTERN = (name) => { if (!patterns[name]) return null; const re = new RegExp(`(?:${expand(patterns[name])})$`); return { test: (w) => re.test(spelled(w)) }; };
 }
+// A JOIN (verbs.txt JOIN:): `*stem|cut + -ending = *stem + -ending [ipa] in KIND ...` -- the stem's pattern as a
+// rule's (its literal end replaced when the right side writes another), the cut the infinitive lost (|n), the ending's
+// literal start, then one of [letters], then `*` the rest; on the right `*` all after that literal start
+function readJoin(left, right, line, expand) {
+  const l = left.match(/^\*(.*?)(?:\|(\w+))? \+ -([^[*\s]*)(\[[^\]]*\])?(\*)?$/);
+  const r = right.match(/^\*(\S*) \+ -([^[*\s]*)(\*)?(?: \[([^\]]*)\])?(?:\s+in\s+(.+))?$/);
+  if (!l || !r) throw new Error(`morphology: cannot read the join "${line}"`);
+  if (!r[1]) r[1] = l[1];   // (`*` alone: the stem as it is)
+  if (r[1] !== l[1] && !/^[a-zäöüß]*$/.test(l[1])) throw new Error(`morphology: a join changes a stem only where it writes its letters: "${line}"`);
+  return { text: { stem: "*" + l[1] + (l[2] ? "|" + l[2] : ""), end: "-" + l[3] + (l[4] ?? "") + (l[5] ?? ""), to: right.replace(/\s+in\s+.*$/, ""), kinds: r[5]?.trim() ?? "" },
+    re: new RegExp(expand(l[1]) + "$"), cut: l[2] ?? null, from: l[1], lit: l[3], cls: l[4] ? new RegExp("^" + l[4]) : null, rest: !!l[5],
+    toStem: r[1], toLit: r[2], toRest: !!r[3], toIPA: r[4] ?? null, kinds: r[5] ? new Set(r[5].trim().split(/\s+/)) : null };
+}
+// the join's test of a stem (the cut its infinitive lost) and an ending: what is after its literal start, or null
+function joinFits(j, kind, stem, cut, end) {
+  if (j.kinds && !j.kinds.has(kind)) return null;
+  if (j.cut !== null && j.cut !== cut) return null;
+  if (!j.re.test(spelled(stem.w)) || !end.w.startsWith(j.lit)) return null;
+  const after = end.w.slice(j.lit.length);
+  if (j.cls ? !j.cls.test(after) || (!j.rest && after.length !== 1) : !j.rest && after) return null;
+  return after;
+}
+// A VERB'S FORM by its rule: the stem (from the infinitive's when the rule says `stem`), the umlaut, the ending, the
+// joins in their order -> { stem, end, cut, changed, joins: [the joins' indexes] }
+function verbMake(kind, word, i) {
+  const r = (RULES[kind] ?? []).find((x) => x.re.test(spelled(word.w)) && (!x.sound || x.sound.test(word.ipa)) && word.w.endsWith(x.cut.w));
+  if (!r) return null;
+  let stem = word, cut = "", changed = false;
+  let cutPiece = null;
+  if (r.fromStem) { const s = byRule("stem", word); if (!s) return null; stem = s.plain; cut = s.cut.w; cutPiece = s.cut; changed = true; }
+  if (r.umlaut) { const w = umlautWord(stem.w); if (w && w !== stem.w) { stem = { w, ipa: umlautIPA(stem.ipa) ?? stem.ipa }; changed = true; } }
+  if (r.cut.w) { stem = { w: stem.w.slice(0, -r.cut.w.length), ipa: stem.ipa.endsWith(r.cut.ipa) ? stem.ipa.slice(0, -r.cut.ipa.length) : stem.ipa }; changed = true; }
+  let end = r.ends[Math.min(i, r.ends.length - 1)];
+  const joins = [];
+  JOINS.forEach((j, k) => {
+    const after = joinFits(j, kind, stem, cut, end);
+    if (after === null) return;
+    joins.push(k);
+    if (j.toStem !== j.from) {
+      const a = soundOf(j.from), b = soundOf(j.toStem);
+      stem = { w: stem.w.slice(0, stem.w.length - j.from.length) + j.toStem, ipa: stem.ipa.endsWith(a) ? stem.ipa.slice(0, stem.ipa.length - a.length) + b : stem.ipa };
+      changed = true;
+    }
+    const w = j.toLit + (j.toRest ? after : "");
+    end = { w, ipa: j.toIPA ?? (w ? soundOf(w) : "") };
+  });
+  // (what the cut and the ending share stays as the infinitive says it: lotsen -> lotse [ˈloːtsə], wir nerven
+  //  [ˈnɛʁfən] -- the stem's sound not made again before a vowel)
+  if (cutPiece && !joins.some((k) => JOINS[k].toStem !== JOINS[k].from)) {
+    let k = 0;
+    while (k < cut.length && k < end.w.length && cut[k] === end.w[k]) k++;
+    const restIPA = soundOf(cut.slice(k)), whole = sayable(word.ipa);
+    if (k && whole.endsWith(restIPA) && end.ipa.startsWith(soundOf(end.w.slice(0, k)))) {
+      stem = { w: stem.w + cut.slice(0, k), ipa: whole.slice(0, whole.length - restIPA.length) };
+      end = { w: end.w.slice(k), ipa: end.ipa.slice(soundOf(end.w.slice(0, k)).length) };
+    }
+  }
+  return { stem, end, cut, changed, joins };
+}
+// the stem of a verb (the infinitive without its -en or -n): halt, knie, sammel
+const stemOf = (word) => byRule("stem", word)?.plain ?? word;
+
+// (a syllabic n, l, m the dictionary writes -- bilden [ˈbɪldn̩] -- as ə and it, so that a cut -en [ən] takes it)
+const sayable = (ipa) => ipa.replace(/([lʁ])n\u0329$/, "ə$1n").replace(/([nlm])\u0329/g, "ə$1");   // (pökeln [ˈpøːkln̩]: -keln)
+
 // the rule of a kind for a word ({ w, ipa }): the stem its cut leaves and the ending for person i (or the only one)
 function byRule(kind, word, i = 0) {
+  if (kind === "stem") word = { w: word.w, ipa: sayable(word.ipa) };
   const units = spelled(word.w);
   const fits = (x) => x.re.test(units) && (!x.sound || x.sound.test(word.ipa)) && word.w.endsWith(x.cut.w);
   const r = (RULES[kind] ?? []).find((x) => fits(x) && !x.ends[Math.min(i, x.ends.length - 1)].next);   // (`.`: the next that fits)
@@ -141,8 +208,9 @@ function cell(c) {
   const [a, b] = c.split(" / ").map((x) => { const m = x.match(/^(\S+)(?: \[([^\]]*)\])?$/); return { w: m[1], ipa: m[2] ?? m[1] }; });
   return b ? { ...a, beforeVowel: b } : a;
 }
-const ending = (key, i) => { const e = cells(key)[i]; return e === "-" ? "" : e; };
-const endingIPA = (e) => M["ipa." + e] ?? e;
+const ending = (key, i) => { const e = cells(key)[i]; return e === "-" ? "" : e.replace(/^-/, ""); };   // (a table's cell -en: en; `-` none)
+const endingIPA = (e) => M["ipa.-" + e] ?? M["ipa." + e] ?? e;
+const suffixes = (key) => list(key).map((x) => x.replace(/^-/, ""));   // (a list of word ends, -ent | -ant: ent, ant)
 
 // ---- sounds joined ---------------------------------------------------------------------------------------------------
 const VOWEL = /^[əɐaeiouɛɔʊɪʏøœy]/;
@@ -175,7 +243,7 @@ const joinEnd = (stem, end) => ({ w: stem.w + end.w, ipa: joinIPA(stem.w, stem.i
 // a verb form by its rule: the stem and the ending -- no ending: the stem as a word (komm!, sprach, ich knie)
 // (nothing cut and nothing put -- the dictionary's sprach -- the form as it is; cut and ending the same -- dachte --
 //  the form as a word)
-const verbForm = (kind, word, i) => { const x = byRule(kind, word, i); return !x ? null : x.end.w ? joinEnd(x.stem, x.end) : x.cut.w || x.ended ? asWord(x.stem) : word; };
+const verbForm = (kind, word, i) => { const x = verbMake(kind, word, i); return !x ? null : x.end.w ? joinEnd(x.stem, x.end) : x.changed ? asWord(x.stem) : word; };
 
 // ---- nouns -----------------------------------------------------------------------------------------------------------
 // THE PLURAL'S IPA, from the singular's (the dictionary writes only the singular's): its ending (-e, -en, -er...), the
@@ -222,7 +290,7 @@ function isWeak(e) {
   if (e.article !== "der" || endsAs(e.word, "noun.mixed") || endsAs(e.word, "noun.not-weak")) return false;
   if (list("noun.weak-words").includes(e.word)) return true;
   const pl = e.plural.split("/")[0];
-  return (pl === e.word + "n" || pl === e.word + "en") && list("noun.weak-endings").some((x) => e.word.endsWith(x));
+  return (pl === e.word + "n" || pl === e.word + "en") && suffixes("noun.weak-endings").some((x) => e.word.endsWith(x));
 }
 
 // an ADJECTIVAL noun: declined as an adjective (der Beteiligte, ein Beteiligter, die Beteiligten) -- one the dictionary
@@ -244,7 +312,7 @@ export function noun(e, kase, num, decl = "strong", g = "m") {
   }
   if (e.article === "der" && endsAs(e.word, "noun.mixed")) return kase === "nom" ? base : join(base, kase === "gen" ? "ns" : "n");   // (der Name, den Namen, des Namens)
   if (kase === "gen" && /^(der|das)$/.test(e.article ?? "")) {
-    const es = !list("noun.gen-s-only").includes(e.word) && (list("noun.gen-es-after").some((x) => e.word.endsWith(x)) || syllables(e.ipa) < 2);
+    const es = !list("noun.gen-s-only").includes(e.word) && (suffixes("noun.gen-es-after").some((x) => e.word.endsWith(x)) || syllables(e.ipa) < 2);
     return join(base, es ? "es" : "s");
   }
   return base;
@@ -363,10 +431,9 @@ export function finite(e, tense, person) {
   const p = parts(e), pi = PERSON[person];
   const paradigm = M[`paradigm.${p.core.w}.${tense}`];
   if (paradigm) return { ...cell(cells(`paradigm.${p.core.w}.${tense}`)[pi]), prefix: p.prefix, refl: p.refl };
-  if (tense === "subj2") {   // (käme, fände, brächte: verb.subj2-own; null: würde + infinitive)
-    const past = given(e, 1);
-    if (!past || !list("verb.subj2-own").includes(p.core.w)) return null;
-    return { ...verbForm(past.w.endsWith("te") ? "subj2-mixed" : "subj2", past, pi), prefix: apart(p.prefix), refl: p.refl };
+  if (tense === "subj2") {   // (käme, fände, bräuchte, stünde: verb.subj2-own; null: würde + infinitive)
+    const er = subj2Of(e, p);
+    return er ? { ...persons(er, pi), prefix: apart(p.prefix), refl: p.refl } : null;
   }
   let form;
   if (tense === "present") form = present(e, p, pi);
@@ -400,7 +467,7 @@ export const passiveParticiple = () => cell(M["verb.passive-participle"]);
 
 // the present by rule.present -- but a STEM CHANGE the dictionary gives (er spricht): du and er from it
 function present(e, p, pi) {
-  const third = given(e, 0), regular3 = verbForm("present", p.core, 2), stem = byRule("present", p.core, 2).plain;
+  const third = given(e, 0), regular3 = verbForm("present", p.core, 2), stem = stemOf(p.core);
   if (third && third.w !== regular3.w && (pi === 1 || pi === 2)) {
     if (pi === 2) return third;
     const s = inGroup("s-sound", third.w.replace(/t$/, "").slice(-1));
@@ -411,10 +478,30 @@ function present(e, p, pi) {
   return verbForm("present", p.core, pi);
 }
 
-// the past: weak by rule.past; strong (sprach) and mixed (brachte) from the dictionary's past by their rules
+// the past: its er-form -- weak by rule.past (sagte), strong (sprach) and mixed (brachte) the dictionary's -- and every
+// person from it (rule.past-persons: du sprachst, wir brachten); the Konjunktiv II so from its own er-form (käme)
 function past(e, p, pi) {
-  const given1 = given(e, 1);
-  return given1 ? verbForm(given1.w.endsWith("te") ? "past-mixed" : "past-strong", given1, pi) : verbForm("past", p.core, pi);
+  return persons(given(e, 1) ?? verbForm("past", p.core, 0), pi);
+}
+const persons = (er, pi) => (er ? verbForm("past-persons", er, pi) : null);
+// THE VERBS WITH A KONJUNKTIV II OF THEIR OWN (verb.subj2-own: `stehen (stünde [ˈʃtʏndə])` -- its own er-form where
+// written) -> Map name -> { w, ipa } | null; a verb's er-form: its own, else its past (the dictionary's, or the weak:
+// brauchte) with the umlaut by rule.subj2 -- käme, bräuchte; null for a verb not in the list
+export const subj2Own = () => new Map(list("verb.subj2-own").map((x) => { const m = x.match(/^(\S+)(?:\s*\((.+)\))?$/); return [m[1], m[2] ? cell(m[2].trim()) : null]; }));
+function subj2Of(e, p) {
+  const own = subj2Own();
+  if (!own.has(p.core.w)) return null;
+  if (own.get(p.core.w)) return own.get(p.core.w);
+  const past = given(e, 1) ?? (e.forms ? null : verbForm("past", p.core, 0));
+  return past ? verbForm("subj2", past, 0) : null;
+}
+// what the rules would make of a verb of its own (paradigm.*) for a person -- the present and Konjunktiv I from its
+// infinitive, the past and Konjunktiv II from its er-form -- to see which of its forms are really its own
+export function regularForm(verb, tense, person) {
+  const pi = PERSON[person], v = { w: verb, ipa: "" };
+  if (tense === "present" || tense === "subj1") return verbForm(tense, v, pi)?.w ?? null;
+  const er = cell(cells(`paradigm.${verb}.${tense}`)[2]);
+  return er ? persons(er, pi)?.w ?? null : null;
 }
 
 export function participle(e) {
@@ -422,7 +509,7 @@ export function participle(e) {
   if (g) return { w: e.forms.split("/")[2].split(" ").pop(), ipa: (e.formsIpa ?? "").split("/")[2]?.split(" ").pop() || g.ipa };
   // ge- only where the stress is on the first syllable: not besuchen, wiederholen, studieren [bəˈzuːxən, viːdɐˈhoːlən]
   const p = parts(e), ge = !p.core.ipa.startsWith("ˈ") && p.core.ipa.includes("ˈ") ? "" : "ge";
-  const { stem, end } = byRule("participle", p.core);   // (its ending: rule.participle -- gearbeitet, gekniet)
+  const { stem, end } = verbMake("participle", p.core, 0);   // (its ending: rule.participle -- gearbeitet, gekniet)
   const core = { w: ge + stem.w, ipa: (ge ? "ɡə" : "") + stem.ipa.replace(/ˈ/g, "") };
   const done = { w: core.w + end.w, ipa: joinIPA(core.w, core.ipa, end.w, end.ipa) };
   const stressed = done.ipa.replace(/ˈ/g, ""), stemStart = ge ? 2 : 0;
@@ -449,7 +536,7 @@ export function imperative(e, person) {
   if (person === "formal") return { ...infinitiveCore(p), prefix: p.prefix, refl: p.refl };
   if (person === "2pl") return { ...present(e, p, 4), prefix: p.prefix, refl: p.refl };
   // (a stem changed to i -- er spricht: sprich!; else rule.imperative: arbeite! sammle! komm!)
-  const third = given(e, 0), stem = byRule("present", p.core, 2).plain;
+  const third = given(e, 0), stem = stemOf(p.core);
   if (third && /i/.test(third.w) && !/i/.test(stem.w) && third.w.endsWith("t")) return { w: third.w.slice(0, -1), ipa: third.ipa.replace(/t$/, ""), prefix: p.prefix, refl: p.refl };
   return { ...verbForm("imperative", p.core, 0), prefix: p.prefix, refl: p.refl };
 }
@@ -461,21 +548,24 @@ export const isReflexive = (e) => parts(e).refl;
 // a finite form with its separable prefix joined to it (in a subordinate clause: ..., dass er anruft)
 export const joined = (f) => (f.prefix ? { w: f.prefix.w.replace(" ", "") + f.w, ipa: "ˈ" + f.prefix.ipa.replace(/ˈ/g, "") + f.ipa.replace(/ˈ/g, "") } : f);
 
-// ---- THE RULES AS TABLES (the grammar's Rules view): each kind of rule as the file writes it -- the standard first,
-// then its exceptions -- each rule with an EXAMPLE: the commonest word of `entries` (in their order) that takes it,
-// and the forms the rule makes of it, person by person (`.` -- the next rule's -- with the form that one makes).
-// -> [{ kind, persons, rules: [{ head, sound, cut, ends, standard, example: { word, from, forms } | null }] }], and
-// `named`: what a {group} or {pattern} stands for
-const RULE_INPUTS = {   // (what each kind is made from: the infinitive without its prefix, a past -- and which verbs)
+// ---- THE RULES AS TABLES (the grammar's Rules view), each with an EXAMPLE: the commonest word of `entries` (in their
+// order) it is for.
+//   tables   a rule table as the file writes it -- the verbs' stem, the adjective's stem: [{ kind, persons, rules: [{
+//            head, sound, cut, ends, standard, example: { word, from, forms } | null }] }]
+//   endings  each form's standard endings, from the stem or a past: [{ kind, cut, ends, example: { word, forms } }]
+//   joins    each join of a stem and its ending: [{ stem, end, to, kinds, examples: [form (word, kind)], except: [...] }]
+//            -- except: the irregular verbs whose present says otherwise (er hält, not "hältet": the dictionary's)
+//   named    what a {group} or {pattern} stands for
+const VERB_KINDS = ["present", "past", "subj2", "past-persons", "participle", "subj1", "imperative"];
+const RULE_INPUTS = {   // (what each kind is made from -- the infinitive without its prefix, a past -- and which verbs)
+  stem: (e, p) => p.core,
   present: (e, p) => !M[`paradigm.${p.core.w}.present`] && (!given(e, 0) || given(e, 0).w === verbForm("present", p.core, 2).w) && p.core,
   past: (e, p) => !e.forms && !M[`paradigm.${p.core.w}.past`] && p.core,
   participle: (e, p) => !e.forms && p.core,
   subj1: (e, p) => !M[`paradigm.${p.core.w}.subj1`] && p.core,
   imperative: (e, p) => !(given(e, 0) && /i/.test(given(e, 0).w) && !/i/.test(p.core.w)) && p.core,   // (not sprich!: the dictionary's)
-  "past-strong": (e) => given(e, 1) && !given(e, 1).w.endsWith("te") && given(e, 1),
-  "past-mixed": (e) => given(e, 1)?.w.endsWith("te") && given(e, 1),
-  subj2: (e, p) => list("verb.subj2-own").includes(p.core.w) && !given(e, 1)?.w.endsWith("te") && given(e, 1),
-  "subj2-mixed": (e, p) => list("verb.subj2-own").includes(p.core.w) && given(e, 1)?.w.endsWith("te") && given(e, 1),
+  subj2: (e, p) => subj2Own().has(p.core.w) && !subj2Own().get(p.core.w) && given(e, 1),
+  "past-persons": (e, p) => !M[`paradigm.${p.core.w}.past`] && (given(e, 1) ?? (!e.forms && verbForm("past", p.core, 0))),   // (the er-form: kam, sagte)
 };
 export function ruleTables(entries) {
   // (the verbs of the examples: no prefix, not reflexive, none of their own tables -- sein, können, wissen)
@@ -483,26 +573,60 @@ export function ruleTables(entries) {
   const verbs = entries.filter((e) => e.pos === "V" && !e.word.includes(" ", e.word.startsWith("sich ") ? 5 : 0)).map((e) => ({ e, p: parts(e) }))
     .filter((x) => !x.p.prefix && !x.p.refl && !own.has(x.p.core.w) && !["haben", "werden"].includes(x.p.core.w));
   const adjs = entries.filter((e) => e.pos === "AN" && !e.word.includes(" "));
+  const inputs = (kind) => verbs.map(({ e, p }) => ({ e, w: RULE_INPUTS[kind]?.(e, p) })).filter((x) => x.w);
   const used = (kind, w, i) => {   // (the rule a word takes for person i: its index)
     const units = spelled(w.w);
     return RULES[kind].findIndex((x) => x.re.test(units) && (!x.sound || x.sound.test(w.ipa)) && w.w.endsWith(x.cut.w) && !x.ends[Math.min(i, x.ends.length - 1)].next);
   };
-  return { named: NAMED, tables: Object.entries(RULES).map(([kind, rules]) => {
-    const persons = Math.max(...rules.map((r) => r.ends.length));
-    const cands = kind === "adj-stem" ? adjs.map((e) => ({ e, w: { w: e.word, ipa: e.ipa } })) : verbs.map(({ e, p }) => ({ e, w: RULE_INPUTS[kind]?.(e, p) })).filter((x) => x.w);
-    const formOf = (e, w, i) => {
-      if (kind === "participle") return participle(e).w;   // (with its ge-: gesagt, gekniet)
-      if (kind !== "adj-stem") return verbForm(kind, w, i)?.w ?? "";
+  const formOf = (kind, e, w, i) => (kind === "participle" ? participle(e).w : verbForm(kind, w, i)?.w ?? "");
+  const persons = (kind) => Math.max(...RULES[kind].map((r) => r.ends.length));
+  const tables = ["stem", "adj-stem"].filter((k) => RULES[k]).map((kind) => {
+    const n = persons(kind), cands = kind === "adj-stem" ? adjs.map((e) => ({ e, w: { w: e.word, ipa: e.ipa } })) : inputs(kind);
+    const show = (e, w, i) => {
+      if (kind === "stem") return stemOf(w).w + "-";
       const x = byRule(kind, w); return x ? x.stem.w + x.end.w + "e" : w.w;   // (the stem before an ending: dunkl-e)
     };
-    const order = [...rules.keys()].sort((a, b) => rules[b].standard - rules[a].standard);   // (the standard first)
-    return { kind, persons, rules: order.map((k) => {
-      const r = rules[k], ns = [...Array(persons).keys()];
+    const order = [...RULES[kind].keys()].sort((a, b) => RULES[kind][b].standard - RULES[kind][a].standard);   // (the standard first)
+    return { kind, persons: n, rules: order.map((k) => {
+      const r = RULES[kind][k], ns = [...Array(n).keys()];
       const hit = cands.find(({ w }) => (r.standard ? ns.every((i) => used(kind, w, i) === k) : ns.some((i) => used(kind, w, i) === k)));
-      const example = hit ? { word: hit.e.word, from: hit.w.w, forms: ns.map((i) => formOf(hit.e, hit.w, i)) } : null;
-      return { ...r.text, standard: r.standard, example };
+      return { ...r.text, standard: r.standard, example: hit ? { word: hit.e.word, from: hit.w.w, forms: ns.map((i) => show(hit.e, hit.w, i)) } : null };
     }) };
-  }) };
+  });
+  // (the endings: a row a form, its example a verb no join changes -- machen, kam, brachte)
+  const endings = VERB_KINDS.filter((k) => RULES[k]).map((kind) => {
+    const r = RULES[kind].find((x) => x.standard) ?? RULES[kind][0], n = persons(kind), ns = [...Array(n).keys()];
+    const hit = inputs(kind).find(({ w }) => ns.every((i) => verbMake(kind, w, i)?.joins.length === 0));
+    return { kind, cut: r.text.cut, ends: r.text.ends, example: hit ? { word: hit.e.word, forms: ns.map((i) => formOf(kind, hit.e, hit.w, i)) } : null };
+  });
+  const PERSON_OF = ["ich", "du", "er", "wir", "ihr", "sie"];
+  const joins = JOINS.map((j, k) => {
+    const examples = [];
+    for (const kind of VERB_KINDS) {
+      if (!RULES[kind] || (j.kinds && !j.kinds.has(kind))) continue;
+      const n = persons(kind);
+      for (const { e, w } of inputs(kind)) {
+        const i = [...Array(n).keys()].find((x) => verbMake(kind, w, x)?.joins.includes(k));
+        if (i === undefined) continue;
+        const who = kind === "participle" || kind === "imperative" ? "" : (n > 1 ? PERSON_OF[i] : "er") + " ";
+        const form = who + formOf(kind, e, w, i) + (kind === "imperative" ? "!" : "");
+        if (!examples.some((x) => x.form === form)) examples.push({ form, word: e.word, kind });
+        break;
+      }
+    }
+    // (the irregular verbs whose er-form the join would make otherwise: halten -> er hält, not "hältet")
+    const except = [];
+    if (!j.kinds || j.kinds.has("present")) for (const { e, p } of verbs) {
+      const third = given(e, 0);
+      if (!third || M[`paradigm.${p.core.w}.present`]) continue;
+      const stem = stemOf(p.core), end = { w: "t", ipa: "t" }, after = joinFits(j, "present", stem, byRule("stem", p.core)?.cut.w ?? "", end);
+      if (after === null) continue;
+      const want = j.toLit + (j.toRest ? after : "");
+      if (!third.w.endsWith(want) && !except.some((x) => x.word === e.word || e.word.endsWith(x.word))) except.push({ form: "er " + third.w, word: e.word });
+    }
+    return { ...j.text, examples, except };
+  });
+  return { named: NAMED, tables, endings, joins };
 }
 
 // (a line of the files as written: a tense's chain, with its alternatives -- verb.subj2 / werden.subj2 + inf)

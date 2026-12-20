@@ -1309,6 +1309,10 @@ def cities(where):
             r["capital"] = "state"
         if r["capital"] == "state" and (r["country"] not in stated or r["country"] in NO_STATE_CAPITALS or r["wikidata"] in NOT_STATE_CAPITAL):
             r["capital"] = ""
+    import cityrivers                                       # (the rivers each sits on: 2026-12-19)
+    on = cityrivers.rivers_of(rows)
+    for r in rows:
+        r["rivers"] = on.get(r.get("wikidata") or r["name"]) or None
     citiescsv.write([wdnames.drop_unread({**r, "name": "/".join([r["name"]] + ([CITY_ALIAS[r["wikidata"]]] if r["wikidata"] in CITY_ALIAS else []))}) for r in rows], path, coord=lambda v: round(v, COORD_DECIMALS) + 0.0)   # (grouped by country, and state: citiescsv.py)
     # (where each figure came from -- osm, wikidata, wikipedia-urban, wikipedia-metro, city-proper, set -- and the
     #  municipal count it replaced: tests/map/popcheck.py --spill reads it)

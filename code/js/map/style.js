@@ -1,7 +1,7 @@
 // style.js -- colours and legends: the projections, the palettes, the states' shades, the geographical kinds, languages, density, the biogeographic colours, the legend, the panel's roll
 // (split out of map.html's one script, 2026-11-09: split.js in the session's scratchpad; the names are the script's own)
 import { S } from "./state.js";
-import { $, make, dark } from "./state.js";
+import { $, make, dark, css } from "./state.js";
 import { neighbors, Map0, B0 } from "./geom.js";
 
 export const PROJ = {   // (the first is the default)
@@ -65,13 +65,20 @@ export function shade(color, k) {                                      // (a col
   }
   return shadeCache.get(key);
 }
-export const geoColour = (kind) => tone(GEO[kind]);
+// (2026-12-18, the user's: "seas etc still have different color from default water" -- the salt water and the lakes are
+//  the map's own water colour, --sea, the globe's behind them: a named sea is not drawn over it at all, view.js geoFill;
+//  a hidden island in focus painted over in it vanishes. Lagoons and reefs keep theirs.)
+export const geoColour = (kind) => GEO[kind] === SEA_BLUE ? css("--sea") : tone(GEO[kind]);
+export const plainWater = (kind) => GEO[kind] === SEA_BLUE;
 // the two maps: POLITICAL -- countries coloured, their borders and their states' -- and GEOGRAPHICAL -- the seas,
 // gulfs, mountains, deserts, plateaus, plains... coloured by their kind (the bigger under the smaller). The natural
 // lines -- coast, islands, lakes -- and everything else are on both.
+const SEA_BLUE = "#86b8e2";
 export const GEO = {   // (the bases: as strong as the countries', the scheme makes them soft; water blues, the land by how it lies)
-  ocean: "#8fbfe6", sea: "#86b8e2", gulf: "#74aede", bay: "#74aede", sound: "#74aede", channel: "#74aede", strait: "#74aede", fjord: "#74aede",
-  inlet: "#74aede", lagoon: "#6cc4cf", estuary: "#74aede", reef: "#5fcfc0", lake: "#86b8e2",
+  // (2026-12-17, the user's: "draw oceans/seas/bays/straits with the same colour instead of different gradients" -- one
+  //  sea blue for all the salt water, no shade by its depth in the part_of chain: view.js geoFill; the lagoons, the reefs their own)
+  ocean: SEA_BLUE, sea: SEA_BLUE, gulf: SEA_BLUE, bay: SEA_BLUE, sound: SEA_BLUE, channel: SEA_BLUE, strait: SEA_BLUE, fjord: SEA_BLUE,
+  inlet: SEA_BLUE, lagoon: "#6cc4cf", estuary: SEA_BLUE, reef: "#5fcfc0", lake: SEA_BLUE,
   mountains: "#c08a5a", foothills: "#d6ae80", plateau: "#d9b46a", desert: "#f2cf6e", plain: "#a9d27a", lowland: "#a9d27a", basin: "#c7d47a",
   valley: "#8fcf8a", gorge: "#8fcf8a", delta: "#6fc9a0", wetlands: "#6fc9a0", tundra: "#b9cbc0", depression: "#e8a88a",
 };  // (not: a peninsula, an isthmus, an island, a continent, a coast, a region -- land of no one colour)

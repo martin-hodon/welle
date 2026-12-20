@@ -1,7 +1,7 @@
 # UNIONS OF COUNTRIES (2026-11-30, written by hand): political and economic unions, trade blocs, alliances and clubs --
 # each a set of the map's countries (ISO codes, space between), their full members as of November 2026 (a suspended
 # member kept: the African Union's Sahel states; none but full members: no observers, candidates, associates).
-# code: the union's code (its flag in data/flags.txt where there is one); short: its name in a country's list; kind: what it is; since: the year it
+# code: the union's code (its flag in data/flags/unions.txt where there is one); short: its name in a country's list; kind: what it is; since: the year it
 # began as such. Palestine is the map's Gaza Strip and West Bank (XG XW); the Sahrawi Republic, the African Union's 55th,
 # has no country of its own on the map (Western Sahara is drawn as Morocco's), so its line lists 54.
 code,short,name,kind,since,members

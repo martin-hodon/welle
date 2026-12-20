@@ -1,7 +1,7 @@
 // view.js -- the frame: which copy of a layer to draw from, the R-trees and what of the globe is in view, drawMap
 // (split out of map.html's one script, 2026-11-09: split.js in the session's scratchpad; the names are the script's own)
 import { S } from "./state.js";
-import { palette, tone, geoColour, regionShades, shade, GEO, mode, densityColour, bioLayer, rankLanguages, bioColour, OTHER_LANG } from "./style.js";
+import { palette, tone, geoColour, plainWater, regionShades, shade, GEO, mode, densityColour, bioLayer, rankLanguages, bioColour, OTHER_LANG } from "./style.js";
 import { $, canvas, ctx, css, trees, points, on, HOW, dark } from "./state.js";
 import { COPIES, RING, POLY, geoAt, trace, traceAll, traceArcs, Map0, coastAt, B0, syncProj, viewNow } from "./geom.js";
 import { W, painter, projParams, treeOfRows, treeOfPoints, queryTree } from "./wasm.js";
@@ -126,7 +126,7 @@ function islandWater(L, i, dep) {
   let best = -1, c = css("--sea");
   for (const j of query(trees.areas, [[ll[0], ll[1], ll[0], ll[1]]])) {
     const p = L.areas[j].properties;
-    if (p.mask === "water" && GEO[p.kind] && dep[j] > best && d3.geoContains(L.areas[j], ll)) { best = dep[j]; c = shade(geoColour(p.kind), DEPTH_SHADE[Math.min(dep[j], DEPTH_SHADE.length - 1)]); }
+    if (p.mask === "water" && GEO[p.kind] && dep[j] > best && d3.geoContains(L.areas[j], ll)) { best = dep[j]; c = geoColour(p.kind); }
   }
   return (f[key] = c);
 }
@@ -183,6 +183,11 @@ export function drawMap(fast) {
   if (!S.src) return compose(F);
   const L = Map0, boxes = viewBoxes(), dk = dark();
   const v = (k) => { const ids = query(trees[k], boxes); return S.focus && FOCUSED.has(k) ? ids.filter((i) => !(k === "land" ? landOut(L, i) : L[k][i].properties.unfocused)) : ids; };   // (FOCUS: a river, a lake, an island not in its list's main file not drawn -- data.js outOfFocus)
+  // FOCUS: an island not in islands.main.csv not drawn at all -- cut out of everything (its country's and state's fill, borders,
+  // roads, a range over it) up to the names: the canvas clipped to the world less those islands (2026-12-18, the user:
+  // "islands - skip them even as part of country's shape"); their coast's rim painted over as the water after
+  const hid = S.focus && on("land") ? query(trees.land, boxes).filter((i) => landOut(L, i) && L.land[i].has(lv)) : [];
+  if (hid.length) main(() => { ctx.save(); ctx.beginPath(); ctx.rect(-2, -2, S.W + 4, S.H + 4); traceAll(L.land, hid, lv); ctx.clip("evenodd"); });
   const m = mode(), geo = m === "geographical", political = m === "political", rk = rankMap(), tz = m === "timezones" && !rk;
   const themed = (m === "language" || m === "density") && !rk;     // (a ranking shown: its colours the only ones)
   const rankFill = (alpha) => {                                    // (ranks.js: what the list ranks, in its shades)
@@ -207,17 +212,17 @@ export function drawMap(fast) {
     // (a range's parts -- GMBA's sub-ranges, PARTS -- inside it: drawn after it, a shade off its colour by depth, outlined,
     //  so the Western Carpathians show within the Carpathians and the Tatras within them)
     const by = {}, dep = areaDepths(L.areas), lines = {};
-    for (const i of v("areas")) { const p = L.areas[i].properties; if (p.mask === mask && GEO[p.kind] && L.areas[i].has(lv)) (by[`${dep[i]}|${p.kind}`] ??= []).push(i); }
+    for (const i of v("areas")) { const p = L.areas[i].properties; if (p.mask === mask && GEO[p.kind] && !(mask === "water" && plainWater(p.kind)) && L.areas[i].has(lv)) (by[`${dep[i]}|${p.kind}`] ??= []).push(i); }
     const top = (k) => k === "mountains" ? 2 : k === "foothills" ? 1 : 0;   // (the ranges over the plateaus and plains they rise from)
     const rk = (ids) => Math.min(...ids.map((i) => L.areas[i].properties.rank ?? 9));
     const order = Object.keys(by).map((k) => [k, +k.split("|")[0], k.split("|")[1]])
       .sort((a, b) => a[1] - b[1] || top(a[2]) - top(b[2]) || rk(by[a[0]]) - rk(by[b[0]]));
     for (const [k, d, kind] of order) {
       const ids = by[k].sort((i, j) => (L.areas[i].properties.rank ?? 9) - (L.areas[j].properties.rank ?? 9));
-      const c = shade(geoColour(kind), DEPTH_SHADE[Math.min(d, DEPTH_SHADE.length - 1)]);
+      const c = mask === "water" ? geoColour(kind) : shade(geoColour(kind), DEPTH_SHADE[Math.min(d, DEPTH_SHADE.length - 1)]);   // (the water one blue: 2026-12-17)
       fillAll(L.areas, ids, mask === "land" && textured() && !(fast && !S.drag) ? `tex:${kind}:${c}` : c);   // (the land's kinds textured: textures.js)
       if (mask === "water") F.water.ink.push(c);                     // (a sea's own colour: water too)
-      if (d > 0) (lines[shade(geoColour(kind), 5)] ??= []).push(...ids);
+      if (d > 0 && mask === "land") (lines[shade(geoColour(kind), 5)] ??= []).push(...ids);   // (a sea's parts: no outline either -- one water)
     }
     for (const c in lines) stroke(L.areas, lines[c], c, 0.6);
   };
@@ -257,12 +262,6 @@ export function drawMap(fast) {
   const lc = geo && on("areas") ? geoColour("lake") : css("--sea");
   if (on("land")) { F.water.ink.push(lc); fillAll(L.lakes, v("lakes"), lc);   // (a lake as blue as the seas: on the geographical map theirs)
     const c = coastAt(lv); stroke(c.lines, query(c.tree, boxes), css("--line"), 0.6); }
-  if (S.focus && on("land")) {                                      // (FOCUS: an island not in islands.main.csv not drawn -- painted over as
-    const hid = query(trees.land, boxes).filter((i) => landOut(L, i) && L.land[i].has(lv));   // the water round it, its
-    const dep = geo && on("areas") ? areaDepths(L.areas) : null, by = {};                                     // country's colour and coast under)
-    for (const i of hid) (by[dep ? islandWater(L, i, dep) : css("--sea")] ??= []).push(i);
-    for (const c in by) { fillAll(L.land, by[c], c); stroke(L.land, by[c], c, 1.5); }
-  }
   // (a city's detail map, zoomed in close on it -- city.js: not in a game, nor on the historical or biogeographic map)
   const C = on("citymaps") && !game.open && m !== "history" && m !== "bio" && !rk ? cityShown(fast, redraw) : null;
   if (C) cityAreas(C, boxes, fillAll, stroke, fast);
@@ -306,7 +305,10 @@ export function drawMap(fast) {
   // (the CITIES' circles under the rivers, roads, railways and every point's icon, so those lie on them -- 2026-12-11, the
   //  user: "draw cities before other points of interest or bridges, roads etc. so those can get on top of them"; their names
   //  later, with the others')
-  if (on("cities") && S.src.cities && !game.open) main(() => { const { near, sets } = citiesShown(boxes, C); setAreas(); setDots(sets); cityDots(near, political, cityLand(lv, on("land") ? v("lakes") : [], lc)); });
+  if (on("cities") && S.src.cities && !game.open) main(() => { const { near, sets } = citiesShown(boxes, C); setAreas(); setDots(sets); cityDots(near, political, fast ? null : cityLand(lv, on("land") ? v("lakes") : [], lc)); });
+  // (2026-12-17: a big city's circle clipped to its state -- each state traced whole and every lake in view again, a
+  //  state at a time -- took ~90 of a moving frame's ~140 ms over Europe; moving, the circles are drawn whole, and clipped
+  //  in the frame at rest)
   if (on("rivers") && L.rivers.length) {                           // (rivers even in a moving frame over a city, unclipped: thin, cheap, and
                                                                   //  a river that vanished while the map moved looked broken -- 2026-11-22)
     const min = S.zoom < 1.5 ? 600 : S.zoom < 3 ? 250 : S.zoom < 6 ? 100 : 0;    // (the long rivers first, the rest closer in)
@@ -334,6 +336,12 @@ export function drawMap(fast) {
   if (S.sel && (S.sel.cat === "river" || S.sel.cat === "line")) main(() => {
     if (S.sel.lakeGeom) { ctx.beginPath(); pathOf(S.sel.lakeGeom, S.sel.lakeFeats, lv); ctx.globalAlpha = 0.35; ctx.fillStyle = css("--hi"); ctx.fill(); ctx.globalAlpha = 1; ctx.strokeStyle = css("--hi"); ctx.lineWidth = 1.5; ctx.stroke(); }   // (its lakes)
     ctx.beginPath(); pathOf(S.sel.geom, S.sel.feats, lv); ctx.strokeStyle = css("--hi"); ctx.lineWidth = 2.5; ctx.stroke(); });
+  if (hid.length) {                                                  // (the clip let go; the coast's half stroke outside it painted over
+    main(() => ctx.restore());                                       //  as the water round the island)
+    const dep = geo && on("areas") ? areaDepths(L.areas) : null, by = {};
+    for (const i of hid) (by[dep ? islandWater(L, i, dep) : css("--sea")] ??= []).push(i);
+    for (const c in by) { fillAll(L.land, by[c], c); stroke(L.land, by[c], c, 1.5); }
+  }
   if (only) main(() => ctx.restore());
   F.after = () => {
   if (G && !fast) keepGameBase();                                // (the map under the game: a guess repaints only what lies on it)
@@ -615,8 +623,11 @@ function runOp(o) {
 function compose(F) {
   S.curved = !!F.curved;                                            // (the main thread's traces as the painters': curves.js)
   const live = F.view && { proj: S.proj, path: S.path, rotate: S.rotate, zoom: S.zoom };   // (the frame's view while it is drawn: the map may have moved on)
-  if (F.view) Object.assign(S, F.view);
-  try { composeNow(F); } finally { if (live) Object.assign(S, live); }
+  // (2026-12-17, the user's: "the selected area doesn't keep up with the map when zooming" -- the frame's own view was
+  //  put back for its main steps, but not into the geometry module, which traces the selection's rows: it drew them at
+  //  the newest zoom over a frame painted at an older one. Now the module's projection goes with the frame's, and back)
+  if (F.view) { Object.assign(S, F.view); if (W && S.proj) syncProj(); }
+  try { composeNow(F); } finally { if (live) { Object.assign(S, live); if (W && S.proj) syncProj(); } }
 }
 function composeNow(F) {
   ctx.clearRect(0, 0, S.W, S.H); ctx.lineJoin = "miter";
@@ -643,7 +654,8 @@ function pathOf(geom, feats, lv) {
 export function highlight(s, lv = 0) {
   if (s.cat === "river" || s.cat === "line" || s.cat === "point" || s.cat === "war" || s.cat === "voyage" || s.cat === "current") return;
   ctx.beginPath(); pathOf(s.geom, s.feats, lv); ctx.fillStyle = css("--hi-fill"); ctx.fill();
-  if (s.edge) { ctx.beginPath(); S.path(s.edge); }                   // (a plate: its boundaries, not its shape's cut at the 180th meridian and down to the pole)
+  const edge = s.edgeAt ? s.edgeAt(lv) : s.edge;
+  if (edge) { ctx.beginPath(); S.path(edge); }                       // (a plate: its boundaries, not its shape's cut at the 180th meridian and down to the pole; a sea: its outer shore and its line to the seas not chosen -- select.js waterEdge)
   ctx.strokeStyle = css("--hi"); ctx.lineWidth = 1.4; ctx.stroke();
 }
 // the selection's name (and a ring round a point)

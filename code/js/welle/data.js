@@ -58,7 +58,32 @@ export function crumbs(fi, li) {
   for (let p = L[li][2], n = 0; p >= 0 && n < 50; p = L[p][2], n++) out.unshift(p);
   return out;
 }
-export const fileHash = (fi, li) => `#/notes/${D.files[fi].id}` + (li != null ? `?l=${li}` : "");
+// (a line's address carries the start of its text too, so a bookmark finds the line after lines are added above it,
+// and where that text is on several lines of the file, which of them it is: `&n=2`, the third -- lineFor below)
+export const fileHash = (fi, li) => {
+  const L = D.files[fi].lines, t = li != null && L[li]?.[1].trim().slice(0, 40);
+  if (!t) return `#/notes/${D.files[fi].id}` + (li != null ? `?l=${li}` : "");
+  const same = sameText(L, t), n = same.indexOf(li);
+  return `#/notes/${D.files[fi].id}?l=${li}&t=${encodeURIComponent(t)}` + (same.length > 1 && n >= 0 ? `&n=${n}` : "");
+};
+// (the lines of a file with a link's text: all of it where the link carries all of it, under 40 characters; else its start)
+const sameText = (L, t) => L.reduce((out, l, i) => {
+  const x = l[1].trim();
+  if (t.length < 40 ? x === t : x.startsWith(t)) out.push(i);
+  return out;
+}, []);
+// the line a link meant: line `li`, unless the link also carries its text (`&t=`; from the map, the atlas and multiverse
+// too) and the notes moved since -- then the n-th line with that text where the link says which (`&n=`, welle's own
+// links), else the nearest, below before above at the same distance: lines added above a line push it down
+// (docs/notes-structure.md 4a)
+export function lineFor(fi, li, t, n) {
+  const L = D.files[fi].lines;
+  if (!t || li == null) return li;
+  const same = sameText(L, t);
+  if (n != null && n !== "" && same.length > +n) return same[+n];
+  if (same.includes(li) || !same.length) return li;
+  return same.reduce((best, i) => (Math.abs(i - li) < Math.abs(best - li) || (Math.abs(i - li) === Math.abs(best - li) && i > best) ? i : best));
+}
 
 // ---- years as the notes write them: 650 BC, 8th century, 66 My ago ---------------------------------------------------
 export function yearText(y) {

@@ -12,6 +12,8 @@ page (code/js/map/data.js citiesRows, the same rules).
     (an empty line)             before each country (2026-12-12; code/tools/map/lists.py save)
     Prague,14.42,50.088,1.4M,…  a city: population 1.4M = 1,400,000, 65k = 65,000, 4.2k = 4,200, 950 = 950
     Al Ahsa/Hofuf,…             its other names after a slash (2026-11-28): the first one is its name
+    rivers: Rhine; Main         (2026-12-19, the user's) the rivers of the rivers lists it sits on -- at a confluence two or
+                                three, the thickest first (code/tools/map/cityrivers.py: Wikidata's P206, else the lines near)
     Omdurman [Khartoum],…       (2026-12-12, the user's) a city right by a bigger one of its country -- its capital, or
                                 one of twice its people or more, whose circle (5 km × √millions, as the map draws it) comes
                                 within NEAR_GAP_KM of its own (and on: that one's own, Ajman [Dubai]) -- that city's name
@@ -36,7 +38,7 @@ import lists
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..")
 PATH = "cities"                                  # (a list: data/map/cities.main.csv + cities.more.csv, code/tools/map/lists.py)
-COLUMNS = ["name", "lon", "lat", "population", "place", "capital", "country", "region", "name_local", "wikidata", "osm"]
+COLUMNS = ["name", "lon", "lat", "population", "place", "capital", "country", "region", "name_local", "rivers", "wikidata", "osm"]   # (rivers: 2026-12-19, code/tools/map/cityrivers.py)
 NEAR_GAP_KM = 10                                 # (a city's circle this near a bigger city's: "Omdurman [Khartoum]" -- near())
 BRACKET = re.compile(r"\s*\[[^\]]*\]\s*$")
 

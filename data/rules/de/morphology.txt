@@ -7,29 +7,29 @@
 #   cases          nom | acc | dat | gen
 #   genders        m | f | n | pl          (pl: the plural, whatever the gender)
 #   persons        1sg | 2sg | 3sg | 1pl | 2pl | 3pl
-# An ENDING is written as spelled; its IPA comes from `ipa.<ending>`.
+# An ENDING (a suffix) is written with its dash, -en (`-` alone: none); its IPA comes from `ipa.-<ending>`.
 
 # ---- endings: their sound ------------------------------------------------------------------------------------------
 IPA:
-e     = ə
-en    = ən
-n     = n
-em    = əm
-er    = ɐ
-es    = əs
-s     = s
-st    = st
-t     = t
-et    = ət
-est   = əst
-te    = tə
-ten   = tən
-test  = təst
-tet   = tət
-ete   = ətə
-eten  = ətən
-etest = ətəst
-etet  = ətət
+-e    = ə
+-en   = ən
+-n    = n
+-em   = əm
+-er   = ɐ
+-es   = əs
+-s    = s
+-st   = st
+-t    = t
+-et   = ət
+-est  = əst
+-te   = tə
+-ten  = tən
+-test = təst
+-tet  = tət
+-ete  = ətə
+-eten = ətən
+-etest = ətəst
+-etet = ətət
 ge    = ɡə
 zu    = tsu
 
@@ -74,3 +74,5 @@ e-insert = ([td]|{obstruent}[mn])
 # (Every verb ends in -en, -ln or -rn but tun -- and sein, all its own paradigms: *[lru]n.) The sounds: a cut's or an
 # ending's own [ipa] if written, else its ipa.* above, else its letters (e as ə, r as ʁ). What a cut and its ending
 # share stays (-eln -> -elst is -n -> -st).
+# `stem ->` instead of a cut: from the verb's stem (verbs.txt RULE.STEM); the verbs' JOIN: lines then join the stem
+# and its ending in every form (verbs.txt).

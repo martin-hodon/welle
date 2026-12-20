@@ -17,13 +17,14 @@ where a gulf opens into its sea, over the neck of a peninsula, round a range. Ev
     one set (a line two seas share is one line) and simplified to AREA_KM where that does not take them over the
     coast. Then the coast and those lines cut the world into faces; an area is the faces on its side of the coast
     that lie mostly inside Natural Earth's outline -- a sea is water only (code/tools/map/write.py leaves it no holes for its
-    islands: they are drawn over it), a range land only --
+    islands: they are drawn over it; an island on the line between two waters is cut between them, a line from where
+    the water along its shore changes to its middle -- island_spokes), a range land only --
     and the SLIVERS: where Natural Earth's coast runs a little off the map's, the thin faces between the two go to
     the area they border most. (Lines left inside an area are dropped from the file: code/tools/map/write.py.)
   * a sea that has no water of the map's own (the Caspian: OSM's coast leaves it to the lakes) is its lakes.
 `mask` in the properties says which side it is on: "water" or "land".
 """
-import os, sys, re, json, time, pickle, collections, heapq, urllib.request, urllib.parse
+import os, sys, re, csv, json, time, pickle, collections, heapq, urllib.request, urllib.parse
 import numpy as np, shapely, pyproj
 from shapely import STRtree
 import shapely.ops
@@ -92,7 +93,26 @@ def ne_areas():
                     "props": {"name": name, "name_en": p.get("name_en") if p.get("name_en") != name else None, "kind": kind,
                               "mask": "water" if layer == "marine" or kind == "lake" else "land", "rank": p.get("scalerank"),
                               "wikidata": p.get("wikidataid") or None, "label": [round(lab.x, 3), round(lab.y, 3)]}})
-    return hand_areas(out)
+    return hand_areas(wd_far(out))
+
+
+# (2026-12-19) A NATURAL EARTH ISLAND WITH ANOTHER'S ITEM: NE's polygon of the Azores' Flores carries Q148440, Indonesia's
+# Flores -- one row of the islands list held both, and the Azores' island was grouped with the Banda Sea. An island area
+# whose Wikidata item's place (wd_islands, cached) is WD_FAR_DEG or more from its outline has no item: the island of that
+# name there is named by Wikidata's own item as any other landmass (islands()), and the item stays with its own island
+WD_FAR_DEG = 3.0
+def wd_far(out):
+    W = wd_islands(); at = {q: (x, y) for q, _name, x, y, _a in W}
+    for A in out:
+        q, p = A["props"].get("wikidata"), A["props"]
+        if p.get("kind") != "island" or q not in at:
+            continue
+        d = A["G"].distance(shapely.Point(at[q]))
+        if d >= WD_FAR_DEG:
+            own = [w[0] for w in W if w[1] == p["name"] and A["G"].distance(shapely.Point(w[2], w[3])) < 0.05]
+            p["wikidata"] = own[0] if len(own) == 1 else None    # (its own: the item of its name on it, where there is one)
+            log(f"  {p['name']}: Natural Earth's item {q} is an island {d:.0f} deg away -- {'its own: ' + own[0] if p['wikidata'] else 'dropped'}")
+    return out
 
 
 # (2026-12-03) THE RANGES IN THEIR PARTS, AND PLAINS NATURAL EARTH LACKS. A part is its range's outline cut by a rough
@@ -870,6 +890,16 @@ PENINSULAS = [
      [[-22.2, 64.65], [-22.2, 65.15], [-24.2, 65.0], [-24.2, 64.6]]),
     ("Reykjanes", 6, "Q374269", None,
      [[-22.0, 64.05], [-21.9, 63.8], [-22.9, 63.75], [-22.9, 64.1]]),
+    # (2026-12-17, the user's: missing) Brittany -- its neck from the Bay of Mont-Saint-Michel to the Loire's mouth
+    # (Saint-Nazaire), round through the Bay of Biscay and the Channel; Belle-Île, Ouessant, Bréhat out (pen_land).
+    # Northland -- north of the Auckland isthmus (Manukau Harbour to the Tāmaki estuary), round through the Tasman Sea and
+    # the Hauraki Gulf; the gulf's islands out.
+    ("Brittany Peninsula", 4, "Q11832360", None,
+     [[-1.45, 48.66], [-1.55, 48.3], [-1.7, 47.9], [-1.95, 47.55], [-2.17, 47.29], [-2.35, 47.0], [-3.2, 47.1], [-4.4, 47.6], [-4.9, 47.75],
+      [-5.3, 48.1], [-5.25, 48.6], [-4.6, 48.85], [-3.6, 48.95], [-2.6, 48.8], [-1.95, 48.78], [-1.6, 48.75]]),
+    ("Northland Peninsula", 4, "Q1474429", None,
+     [[174.5, -37.08], [174.7, -36.97], [174.79, -36.92], [174.87, -36.9], [174.95, -36.8], [175.0, -36.55], [174.85, -36.0], [174.7, -35.4],
+      [174.6, -35.0], [173.9, -34.35], [172.55, -34.25], [172.45, -34.6], [173.0, -35.2], [173.6, -36.0], [174.15, -36.6], [174.4, -37.0]]),
     ("Karpaz Peninsula", 6, "Q1418724", None,
      [[33.95, 35.2], [33.95, 35.6], [34.8, 35.8], [34.8, 35.4]]),
     ("Mani Peninsula", 6, "Q745295", "Peloponnese",
@@ -1175,6 +1205,107 @@ def setup():
          "ctree": STRtree(shapely.linestrings(np.concatenate(segs)))}
     log(len(land), "landmasses,", len(S["seg_arc"]), "coast segments")
     return S
+
+
+# (2026-12-17, the user's: "Nova Scotia peninsula doesn't follow the shoreline fully and skips some small parts -- a
+# peninsula should follow the coast fully except one part where it cuts") A PENINSULA'S LINE ACROSS IS ITS NECK ONLY:
+# a rough outline (PENINSULAS, Natural Earth's) out through the sea also clips the coast here and there -- a point, a
+# cape cut off by a line of its own. A piece of the outline on land whose two ends are near each other along the coast
+# (under CLIP_KM, and under CLIP_TIMES its own length) only cuts such a bit off: dropped, and the bit is the peninsula's. The neck's
+# ends are far apart along the coast (all round the peninsula one way, round the continent the other) or on two
+# shores (the Peloponnese past its canal).
+CLIP_KM = 2000.0
+def coast_at_km(S, r, at_km):
+    """the coast's point at_km along ring r"""
+    return ring_point(r, np.array([at_km]), S)[0]
+def neck_only(cs, S, name="", G=None):
+    """-> the pieces that are not clips: a piece whose two ends are on one coast, the shorter way along it between them
+    (under CLIP_KM) lying OUTSIDE the area -- a bit of land the rough outline cut off -- is a clip; the neck cuts the
+    area's own land off from the rest (the shorter way round is the peninsula's own coast), or its ends lie on two
+    shores (the Peloponnese past its canal)"""
+    if len(cs) <= 1 or G is None:
+        return cs
+    shapely.prepare(G)
+    keep, dropped = [], 0
+    for c in cs:
+        d, ring, _, pos = coast_km(np.array([c[0], c[-1]]), S, 2.0, segs=True)
+        if ring[0] >= 0 and ring[0] == ring[1]:
+            L = S["ring_km"][ring[0]]
+            lo, hi = sorted(pos)
+            mid = (lo + hi) / 2 if hi - lo <= L - (hi - lo) else ((hi + (L - (hi - lo)) / 2) % L)
+            if min(hi - lo, L - (hi - lo)) < CLIP_KM:
+                q = coast_at_km(S, int(ring[0]), mid)
+                if q is not None and not shapely.contains_xy(G, q[0], q[1]):
+                    dropped += 1; continue
+        keep.append(c)
+    if not keep:                                             # (nothing looked like a neck: as it was)
+        return cs
+    if dropped:
+        log(f"  {name}: {dropped} of its outline's {len(cs)} pieces over land only clipped the coast -- dropped, the coast followed")
+    return keep
+
+
+# (2026-12-17, the user's: "a border should follow a river where they match instead of a new line -- the Balkan
+# peninsula with the Sava and the Danube") AN OUTLINE ALONG A RIVER IS THE RIVER: where an area's line across runs within
+# RIVER_EDGE_KM of a great river (level 1-2) for RIVER_EDGE_MIN_KM or more, that stretch is the river's own line
+# (local/map/full/rivers.topo.json, as the last build left it), from where the line comes near it to where it leaves.
+RIVER_EDGED = {"peninsula", "plain", "lowland", "basin", "plateau", "region"}
+RIVER_EDGE_KM, RIVER_EDGE_MIN_KM, RIVER_LVL = 15.0, 40.0, 2
+_RIVERS = []
+def great_rivers():
+    if not _RIVERS:
+        path = os.path.join(ROOT, "local/map/full/rivers.topo.json")
+        geoms = []
+        if os.path.exists(path):
+            from export_geojson import decode, ring
+            topo = json.load(open(path)); arcs = decode(topo)
+            by = collections.defaultdict(list)
+            for g in topo["objects"]["rivers"]["geometries"]:
+                p = g.get("properties") or {}
+                if (p.get("lvl") or 9) <= RIVER_LVL and g.get("arcs"):
+                    by[p.get("river")].append(ring(arcs, g["arcs"]))
+            for rid, cs in by.items():                       # (a river one geometry: its pieces merged where they meet)
+                m = shapely.line_merge(shapely.MultiLineString([c for c in cs if len(c) >= 2]))
+                if not m.is_empty:
+                    geoms.append(m)
+        _RIVERS.append((geoms, STRtree(geoms) if geoms else None))
+    return _RIVERS[0]
+def river_edges(cs, name=""):
+    geoms, tree = great_rivers()
+    if tree is None:
+        return cs
+    out, done = [], 0
+    for c in cs:
+        line = shapely.linestrings(c)
+        pts = shapely.points(c)
+        cand = tree.query(shapely.buffer(line, RIVER_EDGE_KM / 80.0)).tolist()
+        if not cand:
+            out.append(c); continue
+        D = np.array([shapely.distance(pts, geoms[j]) for j in cand]) * 111.0 * np.sqrt(np.cos(np.radians(c[:, 1])))
+        lab = np.where(D.min(0) < RIVER_EDGE_KM, np.array(cand)[D.argmin(0)], -1)   # (each point: the nearest great river, if near)
+        cut = np.flatnonzero(np.diff(lab)) + 1
+        taken = []                                           # (its runs by one river: the Sava, then the Danube from Belgrade)
+        for a_, b_ in zip(np.r_[0, cut], np.r_[cut, len(c)] - 1):
+            if lab[a_] >= 0 and geo.length_km(c[a_:b_ + 1]) >= RIVER_EDGE_MIN_KM:
+                taken.append((int(lab[a_]), int(a_), int(b_)))
+        if not taken:
+            out.append(c); continue
+        parts, at = [], 0
+        for j, a_, b_ in sorted(taken, key=lambda r: r[1]):
+            R = geoms[j]
+            if R.geom_type != "LineString":                  # (of a river in parts: the part by this run)
+                mid = shapely.points(c[(a_ + b_) // 2])
+                R = min(shapely.get_parts(R), key=lambda g: shapely.distance(g, mid))
+            s_, t_ = shapely.line_locate_point(R, shapely.points(c[a_])), shapely.line_locate_point(R, shapely.points(c[b_]))
+            q = shapely.get_coordinates(shapely.ops.substring(R, min(s_, t_), max(s_, t_)))
+            if len(q) < 2:
+                continue
+            parts += [c[at:a_], q if s_ <= t_ else q[::-1]]; at = b_ + 1; done += 1
+        parts.append(c[at:])
+        out.append(np.vstack([p_ for p_ in parts if len(p_)]))
+    if done:
+        log(f"  {name}: {done} stretches of its lines across along a great river -- the river's own line there")
+    return out
 
 
 SEA_TIE_DEG = 0.02   # (a sea's outline within this of another sea's: a line between two waters, kept as a line across)
@@ -1668,6 +1799,161 @@ def smaller_wins(out, areas_G):
     log(f"smaller_wins: {dropped} faces of water given to a smaller area over them")
 
 
+# (2026-12-18, the user's: "ocean/sea/gulf etc borders should have boundaries ignoring islands (if it is reference
+# point, use eg its center) so that 1) we need less points overall to define by not outlining islands 2) islands are
+# drawn on top of them") AN ISLAND ON THE LINE BETWEEN TWO WATERS IS CROSSED, NOT GONE ROUND: where the sea along its
+# coast changes (the Aegean on Crete's north shore, the Mediterranean on its south), a straight line from that point to
+# the island's middle (polylabel) -- or, where it changes at two points only, straight across from one to the other, if
+# that stays on the island (a line that would leave it -- across a bay -- goes round inside it: inner_path); the island cut so into sectors, each the water's along its shore -- its coast then
+# inside that water's area and gone from its outline (write.py merge), the island drawn over it. An island wholly in
+# one water needs none (a sea has no holes: write.py). Only islands up to ISLAND_SPOKES_KM2 (Sicily, Crete, Taiwan:
+# not Great Britain, Borneo -- whose seas would cover half the island)
+ISLAND_SPOKES_KM2 = 50000.0
+
+
+def inner_path(P, ext, p, q, n=24):
+    """a line from p to q (p on the coast, q on it too or inside) that stays on the island P: straight where it can, else
+    the shortest way over a grid of points inside it, then straightened wherever a shortcut stays on it -> coords | None"""
+    def ok(a, b):
+        g = shapely.linestrings(np.array([a, b]))
+        if not shapely.covers(P, g):
+            return False
+        x = shapely.get_coordinates(shapely.intersection(g, ext))
+        return all(min(np.abs(y - a).sum(), np.abs(y - b).sum()) < 1e-12 for y in x)   # (touching the coast at its ends only)
+    if ok(p, q):
+        return np.array([p, q])
+    x0, y0, x1, y1 = P.bounds
+    step = max(x1 - x0, y1 - y0) / n
+    gx, gy = np.meshgrid(np.arange(x0 + step / 2, x1, step), np.arange(y0 + step / 2, y1, step))
+    g = np.c_[gx.ravel(), gy.ravel()]
+    g = g[shapely.contains_properly(P, shapely.points(g))]
+    if not len(g):
+        return None
+    nodes = [p, q] + list(g)
+    tree = cKDTree(g)
+    def nbrs(i):
+        pt = nodes[i]
+        for j in tree.query_ball_point(pt, step * (1.5 if i > 1 else 3.0)):
+            yield j + 2
+        if i > 1 and np.abs(nodes[i] - q).sum() < 3 * step:
+            yield 1
+    dist, prev, heap, seen = {0: 0.0}, {}, [(0.0, 0)], set()
+    while heap:
+        d, i = heapq.heappop(heap)
+        if i in seen:
+            continue
+        seen.add(i)
+        if i == 1:
+            break
+        for j in nbrs(i):
+            if j in seen:
+                continue
+            nd = d + float(np.hypot(*(nodes[j] - nodes[i])))
+            if nd < dist.get(j, np.inf) and ok(nodes[i], nodes[j]):
+                dist[j], prev[j] = nd, i
+                heapq.heappush(heap, (nd, j))
+    if 1 not in seen:
+        return None
+    path, i = [1], 1
+    while i != 0:
+        i = prev[i]; path.append(i)
+    pts = [nodes[i] for i in reversed(path)]
+    out, a = [pts[0]], 0                                     # (straightened: from each point the farthest it sees)
+    while a < len(pts) - 1:
+        b = next(b for b in range(len(pts) - 1, a, -1) if b == a + 1 or ok(pts[a], pts[b]))
+        out.append(pts[b]); a = b
+    return np.array(out)
+
+
+def island_spokes(out, arcs, ring_arcs, T):
+    polys, pids = topology.land_polygons(arcs, ring_arcs, T["poly"], T["hole"])
+    rings_of = collections.defaultdict(list)
+    for r in range(len(ring_arcs)):
+        rings_of[int(T["poly"][r])].append(r)
+    wf, wk = [], []
+    for k, r in enumerate(out):
+        if r["props"].get("mask") == "water":
+            for w in r["faces"]:
+                wf.append(shapely.from_wkb(w)); wk.append(k)
+    if not wf:
+        return
+    wtree = STRtree(wf)
+    mid = lambda c: c[len(c) // 2] if len(c) > 2 else (c[0] + c[-1]) / 2
+    n_cut, n_skip, n_spokes = 0, 0, 0
+    for P, pid in zip(polys, pids):
+        lon, lat = P.centroid.x, P.centroid.y
+        if P.area * np.cos(np.radians(lat)) * 111.32 ** 2 > ISLAND_SPOKES_KM2:
+            continue
+        outer = [r for r in rings_of[pid] if not T["hole"][r]]
+        if len(outer) != 1:
+            continue
+        ring = list(ring_arcs[outer[0]])
+        if any(arcs[j].cut or arcs[j].kind != "coast" for j in ring):
+            continue
+        pts = shapely.points(np.array([mid(arcs[j].c) for j in ring]))
+        hit_p, hit_f = wtree.query(shapely.buffer(pts, 1e-7), predicate="intersects")
+        sea = [None] * len(ring)
+        best = [np.inf] * len(ring)
+        for a, f in zip(hit_p.tolist(), hit_f.tolist()):
+            d = shapely.distance(shapely.boundary(wf[f]), pts[a])
+            if d < 1e-7 and d < best[a]:
+                best[a], sea[a] = d, wk[f]
+        if all(s is None for s in sea):
+            continue
+        # (a bit of coast along no area's water -- a river's mouth, a sliver at a line's end -- the water's on either side
+        #  of it where that is one water, or it is short; a long one -- a lagoon behind the island -- stays no water's:
+        #  its sector not in any area, else its coast would join that area's outline)
+        km = [geo.length_km(arcs[j].c) for j in ring]
+        k0 = next(i for i in range(len(ring)) if sea[i] is not None)
+        i = k0 + 1
+        while i < k0 + len(ring):
+            if sea[i % len(ring)] is not None:
+                i += 1; continue
+            e = i
+            while sea[e % len(ring)] is None:
+                e += 1
+            a_, b_ = sea[(i - 1) % len(ring)], sea[e % len(ring)]
+            if a_ == b_ or sum(km[x % len(ring)] for x in range(i, e)) < 0.05 * sum(km):
+                for x in range(i, e):
+                    sea[x % len(ring)] = a_
+            i = e
+        if len({x for x in sea if x is not None}) < 2:
+            continue                                         # (one water all round, or one and none: as it is)
+        ends = []
+        for i, j in enumerate(ring):
+            if sea[i] != sea[i - 1]:
+                p = arcs[j].c[0]
+                if not any(np.array_equal(p, q) for q in ends):
+                    ends.append(p)
+        ext = shapely.boundary(P)
+        shapely.prepare(P); shapely.prepare(ext)
+        if len(ends) == 2:                                   # (two: across, from one to the other)
+            paths = [inner_path(P, ext, ends[0], ends[1])]
+        else:
+            C = polylabel(P, tolerance=max(1e-4, P.area ** 0.5 / 200))
+            paths = [inner_path(P, ext, p, np.array([C.x, C.y])) for p in ends]
+        if any(q is None for q in paths):
+            n_skip += 1; continue
+        net = shapely.line_merge(shapely.unary_union(shapely.multilinestrings([shapely.linestrings(q) for q in paths])))
+        lines = [shapely.get_coordinates(g) for g in shapely.get_parts(net)]
+        spokes = [shapely.linestrings(l) for l in lines]
+        holes = [shapely.linestrings(np.vstack([arcs[ring_arcs[r][0]].c[:1]] + [arcs[j].c[1:] for j in ring_arcs[r]])) for r in rings_of[pid] if T["hole"][r]]
+        rim = shapely.linestrings(np.vstack([arcs[ring[0]].c[:1]] + [arcs[j].c[1:] for j in ring]))
+        sectors = [f for f in shapely.get_parts(shapely.polygonize(shapely.get_parts(shapely.unary_union([rim] + holes + spokes)))) if shapely.within(shapely.point_on_surface(f), P)]
+        for f in sectors:                                    # (a sector the water's whose shore it nearly all is -- two
+            on = collections.Counter()                       #  paths that run together leave one with two waters' shores:
+            for i in range(len(ring)):                       #  no water's, or its shore would join the other's outline)
+                if shapely.distance(shapely.boundary(f), pts[i]) < 1e-7:
+                    on[sea[i]] += km[i]
+            k, v = max(on.items(), key=lambda kv: kv[1], default=(None, 0))
+            if k is not None and v >= 0.9 * sum(on.values()):
+                out[k]["faces"].append(shapely.to_wkb(f))
+        for l in lines:
+            arcs.append(Arc(l, "area", "island", 0, 0, None))
+        n_cut += 1; n_spokes += len(lines)
+    log(f"island_spokes: {n_cut} islands crossed by the lines between waters ({n_spokes} lines to their middles), {n_skip} left as they were (a line would leave them)")
+
+
 SEA_PARENT_SHARE = 0.12   # (a sea opening into a larger one along this much of its outline at least: part of it)
 
 
@@ -1805,7 +2091,12 @@ def main():
     for n, A in enumerate(areas):
         if A["props"]["kind"] in WHOLE or A["props"]["kind"] == "lake":
             continue
-        pieces += [shapely.linestrings(c) for c in across(A, S, waters)]
+        cs = across(A, S, waters)
+        if A["props"]["kind"] == "peninsula":
+            cs = neck_only(cs, S, A["props"]["name"], shapely.make_valid(A["G"]))
+        if A["mask"] == "land" and A["props"]["kind"] in RIVER_EDGED:
+            cs = river_edges(cs, A["props"]["name"])
+        pieces += [shapely.linestrings(c) for c in cs]
         if n % 200 == 0:
             log(f"  {n}/{len(areas)} areas, {len(pieces)} lines across")
     lines, added = into_coast(pieces, S, near_km=ALONG_KM, hug_arcs=True)
@@ -1839,6 +2130,7 @@ def main():
             log(f"  {n}/{len(areas)} areas cut into faces")
     log(len(out), "areas:", dict(collections.Counter(r["props"]["kind"] for r in out).most_common()), f"; {len(empty)} with nothing of the map's own:", empty[:40])
     smaller_wins(out, [r.pop("_G") for r in out])
+    island_spokes(out, arcs, ring_arcs, S["T"])
     sea_parents(out, None)
     small = [r["props"]["name"] for r in out if r["props"].get("mask") == "water" and not r["faces"] and not r["lakes"]]
     out[:] = [r for r in out if r["faces"] or r["lakes"]]
@@ -1861,12 +2153,15 @@ PEAK_RANK = [(80, 6), (40, 7), (25, 8), (0, 9)]
 
 
 def wd_peaks(have):
+    # (2026-12-18: the elevation as Wikidata normalizes it, in metres -- `wdt:P2044` is the number as entered, feet for many
+    #  American peaks: Mount Isto came as 8976 "m". The cache of before that is local/map/raw/wd_peaks.json.feet)
     path = os.path.join(ROOT, "local/map/raw/wd_peaks.json")
     if not os.path.exists(path):
         cls = " ".join("wd:" + q for q in PEAK_CLASSES.split())
-        rows = wdnames.sparql(f"""PREFIX wikibase: <http://wikiba.se/ontology#>
+        rows = wdnames.sparql(f"""PREFIX wikibase: <http://wikiba.se/ontology#> PREFIX p: <http://www.wikidata.org/prop/>
+PREFIX psn: <http://www.wikidata.org/prop/statement/value-normalized/>
 SELECT ?item ?l ?c ?e ?n WHERE {{ VALUES ?cls {{ {cls} }} ?item wdt:P31 ?cls . ?item wikibase:sitelinks ?n .
- FILTER(?n >= {PEAK_WIKIPEDIAS}) ?item wdt:P625 ?c . OPTIONAL {{ ?item wdt:P2044 ?e }}
+ FILTER(?n >= {PEAK_WIKIPEDIAS}) ?item wdt:P625 ?c . OPTIONAL {{ ?item p:P2044/psn:P2044/wikibase:quantityAmount ?e }}
  OPTIONAL {{ ?item rdfs:label ?l FILTER(LANG(?l) = "en") }} }}""")
         out = {}
         for b in rows:
@@ -1933,6 +2228,15 @@ def volcanoes(pts):
 NATURE_COLUMNS = ["name", "lon", "lat", "kind", "elevation_m", "rank", "name_en", "wikidata"]
 
 
+# (2026-12-18, the user's decision 6 of docs/data-structure.md) Natural Earth gives two places of one name one item -- its
+# namesake's: (name, lon, lat to 0.1 deg) -> the place's own item (Wikidata, by its label and place), or None when it has none
+NE_ITEM_FIX = {("Mount Olympus", 22.4, 40.1): "Q80344",          # (NE: Q522586, the Olympic Mountains' in Washington)
+               ("Mount Victoria", 93.9, 21.2): "Q3495742",        # (Chin Hills, Myanmar; NE: Q2666968, Papua New Guinea's)
+               ("Black Mountain", -160.3, 68.6): "Q49013594",     # (Alaska; NE: Q21894249, Queensland's)
+               ("La Soufrière", -61.7, 16.0): "Q1149310",         # (Guadeloupe; NE: Q26544, Saint Vincent's)
+               ("Cape Lopatka", 150.1, 71.9): None}               # (East Siberian Sea, no item; NE: Q1199044, Kamchatka's)
+
+
 def natural_points():
     from points import write_points                          # (a table of points, as the cities')
     pts, why = [], collections.Counter()
@@ -1949,6 +2253,10 @@ def natural_points():
             pts.append({"name": name, "lon": lon, "lat": lat, "name_en": p.get("name_en") if p.get("name_en") != name else None,
                         "kind": kind, "elevation_m": int(el) if el not in (None, "", -99, -9999) else None,
                         "rank": p.get("scalerank"), "wikidata": p.get("wikidataid") or None})
+    for r in pts:                                            # (Natural Earth's item of a namesake: NE_ITEM_FIX)
+        k = (r["name"], round(r["lon"], 1), round(r["lat"], 1))
+        if k in NE_ITEM_FIX:
+            r["wikidata"] = NE_ITEM_FIX[k]
     pts += wd_peaks(pts)
     volcanoes(pts)
     pts.sort(key=lambda r: (99 if r["rank"] is None else r["rank"], -(r["elevation_m"] or 0)))
@@ -1957,24 +2265,38 @@ def natural_points():
     log(f"{path}: {len(pts)} points ({dict(collections.Counter(r['kind'] for r in pts))}); left out {dict(why)}")
 
 
+ISLAND_NEAR_DEG = 0.03   # (an island's Wikidata point this near a landmass, not on any: that landmass's, when none on it names it)
 ISLAND_RANK = [(10000, 5), (2000, 6), (500, 7), (100, 8), (20, 9), (5, 10)]   # (km2, rank: shown from what zoom -- Natural Earth's islands have 1-7)
 ISLAND_OWN_SHARE = 2 / 3                         # (a Natural Earth island area's largest landmass is the island it names when it holds this much of its land)
 
 
 def wd_islands():
-    """Wikidata's islands (Q23442 and under) with a place: [(qid, English label, lon, lat, area km2 or None)] (cached
+    """Wikidata's islands (Q23442 and under) with a place: [(qid, English label, lon, lat, [its areas, km2])] (cached
     in local/map/raw/wd_islands.json)"""
+    # (2026-12-18: the areas as entered AND as Wikidata normalizes them, all its statements': the number as entered is in
+    #  hectares for 766 islands, acres for 186, m2 for 135, square miles for 46 -- Honshu's 88,968 -- and a normalized one
+    #  is off where a statement has the wrong unit (Socorro Island's 141,864 km2); one of them fitting the landmass does.
+    #  The cache of before, the numbers as entered only: local/map/raw/wd_islands.json.raw)
     path = os.path.join(ROOT, "local/map/raw/wd_islands.json")
     if not os.path.exists(path):
-        rows = wdnames.sparql("""SELECT ?item ?l ?c ?a WHERE { ?item wdt:P31/wdt:P279* wd:Q23442 . ?item wdt:P625 ?c .
-            OPTIONAL { ?item rdfs:label ?l FILTER(LANG(?l) = "en") } OPTIONAL { ?item wdt:P2046 ?a } }""")
+        rows = wdnames.sparql("""PREFIX p: <http://www.wikidata.org/prop/> PREFIX psn: <http://www.wikidata.org/prop/statement/value-normalized/>
+            PREFIX ps: <http://www.wikidata.org/prop/statement/> PREFIX wikibase: <http://wikiba.se/ontology#>
+            SELECT ?item ?l ?c ?a ?an WHERE { ?item wdt:P31/wdt:P279* wd:Q23442 . ?item wdt:P625 ?c .
+            OPTIONAL { ?item rdfs:label ?l FILTER(LANG(?l) = "en") }
+            OPTIONAL { ?item p:P2046 ?st . ?st ps:P2046 ?a . OPTIONAL { ?st psn:P2046/wikibase:quantityAmount ?an } } }""")
         out = {}
         for b in rows:
             m = re.match(r"Point\(([-\d.eE]+) ([-\d.eE]+)\)", b["c"]["value"], re.I)
             q = b["item"]["value"].rsplit("/", 1)[-1]
-            if m and b.get("l") and q not in out:
-                a = b.get("a", {}).get("value")
-                out[q] = [b["l"]["value"], float(m.group(1)), float(m.group(2)), float(a) if a else None]
+            if m and b.get("l"):
+                r = out.setdefault(q, [b["l"]["value"], float(m.group(1)), float(m.group(2)), []])
+                for k, f in (("a", 1), ("an", 1e-6)):          # (as entered, taken as km2; normalized: m2)
+                    try:
+                        v = float(b[k]["value"]) * f if k in b else None
+                    except ValueError:
+                        v = None
+                    if v and v not in r[3]:
+                        r[3].append(v)
         json.dump(out, open(path, "w"), ensure_ascii=False)
     return [(q, *v) for q, v in json.load(open(path)).items()]
 
@@ -2012,10 +2334,31 @@ def islands():
         q, name, x, y, a = isl[i]
         if g in named or abs(km2[g]) < config.MIN_ISLAND_KM2:
             continue
-        if (a and 0.2 <= abs(km2[g]) / a <= 5) or (not a and abs(km2[g]) < 200):
+        if (a and any(0.2 <= abs(km2[g]) / x <= 5 for x in a)) or (not a and abs(km2[g]) < 200):
             cands[g].append(i)
+    # (2026-12-19, the user's: "you can add additional islands to more list") an island's point just off its landmass --
+    #  Wikidata's place on the coast or in the sea by it, Ponza, Mount Desert Island, Gogland: 1,409 landmasses -- names
+    #  the nearest landmass ISLAND_NEAR_DEG or nearer, when no point on one names it (a point on it goes first)
+    inside, off, on_land = set(pi.tolist()), set(), set(cands)
+    rest = [i for i in range(len(isl)) if i not in inside]
+    if rest:
+        ni, nd = tree.query_nearest(pts[rest], max_distance=ISLAND_NEAR_DEG, return_distance=True)
+        for k, g in zip(ni[0].tolist(), ni[1].tolist()):
+            i = rest[k]
+            q, name, x, y, a = isl[i]
+            if g in named or g in on_land or abs(km2[g]) < config.MIN_ISLAND_KM2:
+                continue
+            if (a and any(0.2 <= abs(km2[g]) / x <= 5 for x in a)) or (not a and abs(km2[g]) < 200):
+                cands.setdefault(g, []).append(i); off.add(i)
     wp = wdnames.wikipedias(sorted({isl[i][0] for c in cands.values() for i in c}))
-    picks = {g: max(c, key=lambda i: (wp.get(isl[i][0], 0), isl[i][4] is not None)) for g, c in cands.items()}
+    # (2026-12-18: an island's own item before a country's -- Saint Vincent, not Saint Vincent and the Grenadines, whose
+    #  389 km2 fit the island's landmass as well, and more Wikipedias write about the country; Fiji's main landmass is
+    #  Viti Levu. A country of one island, with no item of its own for it -- Barbados -- keeps the country's.
+    #  Only an island whose area fits goes first: an islet without one on the same landmass -- Isla di Oro on Aruba,
+    #  Norris Reef on Bouvet Island, Little Redonda on Montserrat -- does not name it.)
+    cpath = os.path.join(ROOT, "generated/map/countries.csv")
+    country = {r["name"] for r in csv.DictReader(l for l in open(cpath, encoding="utf-8") if not l.startswith("#"))} if os.path.exists(cpath) else set()
+    picks = {g: max(c, key=lambda i: (isl[i][1] not in country and bool(isl[i][4]), wp.get(isl[i][0], 0), bool(isl[i][4]))) for g, c in cands.items()}
     where = Where()
     cc, _ = where(np.array([isl[i][2] for i in picks.values()]), np.array([isl[i][3] for i in picks.values()]))
     del where

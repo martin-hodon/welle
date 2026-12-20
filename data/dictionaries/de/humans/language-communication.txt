@@ -212,6 +212,7 @@
 2 V be|mängeln [bəˈmɛŋəln], hat (A) = vytýkať, kritizovať
 3 V be|schuldigen [bəˈʃʊldɪɡən], hat (A G) = obviniť, obviňovať
 - 3 N die Be|schuldigung [bəˈʃʊldɪɡʊŋ], Beschuldigungen = obvinenie
+3 V zeihen [ˈtsaɪən], zeiht/zieh/geziehen [tsaɪt/tsiː/ɡəˈtsiːən], hat (A G) = obviniť, viniť
 3 V prahlen [ˈpʁaːlən], hat (mit D) = chváliť sa, vystatovať sa
 3 N die An|schuldigung [ˈanʃʊldɪɡʊŋ], Anschuldigungen = obvinenie
 3 V an_prangern [ˈanpʁaŋɐn], hat (A) = verejne odsúdiť, pranierovať

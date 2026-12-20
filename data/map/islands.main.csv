@@ -1,267 +1,246 @@
 # data/map/islands.main.csv -- the islands: the landmasses Wikidata or Natural Earth names, and Natural Earth's island areas (code/tools/map/lite.py, from local/map/full/world.topo.json): a row an item, the largest first;
 # area_km2 as the map draws it; countries: its ISO codes, most of it first; lon/lat: where its name goes;
 # shapes: its rows in generated/map/world.txt ("areas 12": @areas, row 12)
+# <Mediterranean Sea>: the sea its islands are in or on the shore of, its largest (<South America>: a continent's coast's,
+#   <Pacific Ocean>: an ocean's; code/tools/map/islandgroups.py); "- Gozo [Maltese Islands]": an island under its archipelago
+# {Patagonian Archipelago} Wellington Archipelago; Chiloé Archipelago: written by hand -- an archipelago of archipelagos
+#   (rows of the list, or other such lines); a row of its name, with islands under it, may be there too
 # every row: kind island, mask land
 # main: the rows moved here by hand from the .more.csv beside it -- the most important; the page reads this file first
-name,area_km2,countries,lon,lat,name_en,name_local,wikidata,wikipedias,rank,src,shapes
+name,area_km2,countries,lon,lat,name_en,name_local,wikipedias,rank,src,shapes,wikidata
 
-[AR] Argentina
-Tierra del Fuego,48k,CL|AR,-68.408,-54.127,,,Q82601,,3,,areas 651
+<Arabian Sea>
+Sri Lanka,66k,LK,80.838,7.142,,,,2,,areas 773,Q4526612
+Socotra [Socotra Archipelago],3.6k,YE,53.675,12.494,,,,5,,islands 820,Q82859
 
-[AU] Australia
-Mainland Tasmania,64k,AU,146.509,-42.16,,,Q3593416,,2,,islands 14370
-Kangaroo I.,4.4k,AU,137.375,-35.802,Kangaroo Island,,Q210371,,5,,islands 12604
+<Atlantic Ocean>
+East Falkland,6.5k,FK,-58.76,-51.647,,,,5,,areas 325,Q642226
+West Falkland,4.4k,FK,-59.963,-51.676,,,,5,,areas 324,Q733338
+Tenerife [Canary Islands],2k,ES,-16.604,28.212,,,,5,,islands 9566,Q40846
+Fuerteventura [Canary Islands],1.7k,ES,-14.025,28.363,,,,7,,islands 9608,Q192534
+Gran Canaria [Canary Islands],1.6k,ES,-15.576,27.947,,,,5,,islands 8152,Q178925
+Lanzarote [Canary Islands],810,ES,-13.621,29.035,,,,7,,areas 292,Q182432
+Madeira [Madeira Archipelago],750,PT,-16.937,32.746,Madeira Island,,,5,,islands 18491,Q30188
+La Palma [Canary Islands],710,ES,-17.852,28.723,,,,7,,islands 16646,Q201689
+Saint Helena,120,SH,-5.697,-15.957,,,129,8,wikidata,islands 7275,Q34497
 
-[BB] Barbados
-Barbados [Windward Islands],430,BB,-59.558,13.146,,,Q244,237,8,wikidata,islands 7881
+<Baltic Sea>
+Zealand,7.1k,DK,11.494,55.501,,,,5,,islands 14026,Q25535
+Gotland,3k,SE,18.443,57.441,,,,5,,islands 516,Q1027830
+Saaremaa [West Estonian archipelago],2.9k,EE,22.549,58.434,,,,5,,islands 8648,Q951302
+Öland,1.4k,SE,16.499,56.502,,,69,7,wikidata,islands 511,Q239276
+Lolland [Sydhavsøerne],1.2k,DK,11.256,54.825,,,58,7,wikidata,islands 16087,Q605839
+Hiiumaa [West Estonian archipelago],1k,EE,22.6,58.884,,,70,7,wikidata,islands 8655,Q146530
+Rügen,970,DE,13.367,54.399,,,75,7,wikidata,islands 8186,Q3237
+Åland,690,AX,19.869,60.157,Fasta Åland,,,5,,areas 335,Q23038
+Bornholm,590,DK,14.813,55.149,,,80,7,wikidata,islands 242,Q769680
 
-[CA] Canada
-Baffin Island [Canadian Arctic Archipelago],510k,CA,-70.798,65.678,,,Q81178,,3,,areas 657
-Victoria Island [Canadian Arctic Archipelago],220k,CA,-109.738,70.572,,,Q158129,,3,,areas 654
-Ellesmere Island [Queen Elizabeth Islands],200k,CA,-74.586,81.398,,,Q146841,,3,,areas 656
-Newfoundland,110k,CA,-57.043,48.61,,,Q48335,,3,,areas 658
-Banks Island [Canadian Arctic Archipelago],71k,CA,-122.477,72.878,,,Q200226,,4,,islands 19628
-Devon Island [Canadian Arctic Archipelago],56k,CA,-91.369,75.416,,,Q186841,,5,,areas 346
-Vancouver Island,32k,CA,-125.678,49.808,,,Q170479,,3,,areas 653
+<Banda Sea>
+Timor [Sunda Islands],29k,TL|ID,124.234,-9.73,,,,4,,areas 527,Q83067
+Halmahera [Maluku Islands],18k,ID,128.456,1.239,Halmahera Island,,,4,,islands 15954,Q201398
+Ceram [Maluku Islands],17k,ID,130.26,-3.269,Seram Island,,,4,,islands 14200,Q185532
+Flores [Lesser Sunda Islands],14k,ID,120.413,-8.533,,,,5,,areas 332,Q148440
+Sumbawa [Lesser Sunda Islands],14k,ID,117.206,-8.719,,,,5,,islands 5885,Q186367
+Buru [Maluku Islands],8.5k,ID,126.701,-3.435,,,,5,,islands 6607,Q271030
+Komodo Island [Lesser Sunda Islands],320,ID,119.48,-8.531,,Pulau Komodo,62,8,wikidata,areas 2824,Q107640
 
-[CN] China
-Hainan Island,34k,CN,109.741,19.187,,,Q1081204,,4,,islands 15841
+<Barents Sea>
+Severny Island [Novaya Zemlya],46k,RU,57.664,74.741,,Северный остров,44,5,wikidata,islands 5364,Q217362
+Spitsbergen [Svalbard],37k,SJ,18.036,78.67,,,,5,,areas 341,Q21162
+Yuzhny Island [Novaya Zemlya],33k,RU,54.328,72.176,,Южный остров,41,5,wikidata,islands 5332,Q212806
 
-[CU] Cuba
-Cuba [Greater Antilles],110k,CU,-76.484,20.616,,,Q586657,,4,,areas 533
+<Bay of Bengal>
+Middle Andaman [Andaman Islands],1.5k,IN,92.859,12.58,,,,3,,areas 649,Q222853
+N. Andaman [Andaman Islands],1.3k,IN,92.957,13.208,North Andaman Island,,,3,,areas 650,Q2000510
+S. Andaman,1.3k,IN,92.673,11.847,South Andaman Island,,,3,,areas 648,Q1473243
+Phuket I.,520,TH,98.336,7.91,Phuket,,,6,,islands 16449,Q1777775
 
-[CY] Cyprus
-Cyprus,9.3k,CY,33.199,35.028,,,Q644636,,4,,islands 10176
+<Bering Sea>
+St. Lawrence I.,4.8k,US,-169.65,63.216,St. Lawrence Island,,,6,,islands 15917,Q638407
 
-[DK] Denmark
-Zealand,7.1k,DK,11.494,55.501,,,Q25535,,5,,islands 14885
-Funen,3k,DK,10.221,55.371,,Fyn,Q26503,72,6,wikidata,islands 75
-Lolland [Sydhavsøerne],1.2k,DK,11.256,54.825,,,Q605839,58,7,wikidata,islands 17082
-Bornholm,590,DK,14.813,55.149,,,Q769680,80,7,wikidata,islands 249
+<Caribbean Sea>
+Cuba [Greater Antilles],110k,CU,-76.484,20.616,,,,4,,areas 533,Q586657
+Hispaniola [Greater Antilles],74k,DO|HT,-71.563,18.901,,,,4,,areas 532,Q25277
+Jamaica,11k,JM,-77.59,18.166,,,,4,,islands 7129,Q27508031
+Puerto Rico [Greater Antilles],8.7k,PR,-66.896,18.236,,,,4,,islands 11422,Q2076337
+Windward Islands,7.1k,TT|DM|AG|BB|VC|MF,-61.158,11.684,,,52,,wikidata,,Q183416
+- Trinidad [Windward Islands],4.8k,TT,-61.236,10.329,,,,4,,areas 530,Q128323
+- Barbados [Windward Islands],430,BB,-59.558,13.146,,,237,8,wikidata,islands 7421,Q244
+- Saint Vincent [Windward Islands],350,VC,-61.2,13.227,,,48,8,wikidata,islands 11017,Q379656
+- Tobago [Windward Islands],300,TT,-60.662,11.242,,,65,8,wikidata,islands 1565,Q185111
+- Antigua [Windward Islands],280,AG,-61.817,17.07,,Isla Antigua,66,8,wikidata,islands 5015,Q316390
+- Barbuda [Windward Islands],180,AG,-61.803,17.637,,,72,8,wikidata,islands 6355,Q238752
+Isla de la Juventud [Canarreos Archipelago],2.2k,CU,-82.782,21.653,,,60,6,wikidata,islands 8233,Q115027
+Margarita Island [Leeward Antilles],960,VE,-63.9,11.026,,Isla de Margarita,49,7,wikidata,islands 16100,Q334738
+Southern Caribbean,920,LC|GD,-61.219,13.278,,,4,,wikidata,,Q7569750
+- Saint Lucia [Southern Caribbean],610,LC,-60.981,13.882,,,206,7,wikidata,islands 11419,Q760
+- Grenada [Southern Caribbean],310,GD,-61.688,12.089,,,216,8,wikidata,islands 14973,Q769
+Montserrat [Leeward Islands],100,MS,-62.191,16.73,,,136,8,wikidata,islands 12549,Q13353
 
-[DO] Dominican Republic
-Hispaniola [Greater Antilles],74k,DO|HT,-71.563,18.901,,,Q25277,,4,,areas 532
+<Coral Sea>
+New Guinea,780k,PG|ID,141.504,-5.619,,,,2,,areas 774,Q40285
+Grande Terre,16k,NC,165.106,-21.075,,,31,5,wikidata,islands 12244,Q256293
 
-[EC] Ecuador
-Isabela Island [Galapagos Islands],4.7k,EC,-91.221,-0.859,,Isla Isabela,Q83639,40,6,wikidata,islands 19601
+<Europe>
+Funen,3k,DK,10.221,55.371,,Fyn,72,6,wikidata,islands 75,Q26503
 
-[GQ] Equatorial Guinea
-Bioko,1.9k,GQ,8.769,3.615,,,Q205022,,5,,islands 4747
+<Golfo de California>
+Tiburón Island,1.2k,MX,-112.351,29.0,,Isla Tiburón,28,7,wikidata,islands 15762,Q1141154
 
-[EE] Estonia
-Saaremaa [West Estonian archipelago],2.9k,EE,22.549,58.434,,,Q951302,,5,,islands 9223
-Hiiumaa [West Estonian archipelago],1k,EE,22.6,58.884,,,Q146530,70,7,wikidata,islands 9230
+<Great Australian Bight>
+Kangaroo I.,4.4k,AU,137.375,-35.802,Kangaroo Island,,,5,,islands 11907,Q210371
 
-[FK] Falkland Islands
-East Falkland,6.5k,FK,-58.76,-51.647,,,Q642226,,5,,areas 325
-West Falkland,4.4k,FK,-59.963,-51.676,,,Q733338,,5,,areas 324
+<Greenland Sea>
+Greenland,2.1M,GL,-41.882,73.866,,,,1,,areas 829,Q223
 
-[FJ] Fiji
-Fiji,11k,FJ,177.941,-17.844,,,Q712,232,5,wikidata,islands 4450
+<Gulf of Alaska>
+Kodiak Island [Kodiak Archipelago],9.4k,US,-153.317,57.504,,,,5,,areas 347,Q204387
 
-[FR] France
-Corse,8.7k,FR,9.099,42.242,Corsica,,Q14112,,3,,islands 9964
+<Gulf of Guinea>
+Bioko,1.9k,GQ,8.769,3.615,,,,5,,islands 4470,Q205022
 
-[PF] French Polynesia
-Tahiti,1k,PF,-149.452,-17.643,,,Q42000,106,7,wikidata,islands 16048
+<Hudson Bay>
+Baffin Island [Canadian Arctic Archipelago],510k,CA,-70.798,65.678,,,,3,,areas 657,Q81178
 
-[TF] French Southern and Antarctic Lands
-Grande-Terre [Kerguelen Islands],6.7k,TF,69.116,-49.294,,Grande Terre,Q3098322,19,6,wikidata,islands 15867
+<Indian Ocean>
+Grande-Terre [Kerguelen Islands],6.7k,TF,69.116,-49.294,,Grande Terre,19,6,wikidata,islands 14948,Q3098322
+Reunion [Mascarene Islands],2.5k,RE,55.512,-21.093,Réunion,,,7,,islands 11228,Q17070
+Mauritius [Mascarene Islands],1.9k,MU,57.547,-20.325,Mauritius Island,,,6,,islands 12258,Q2656389
 
-[DE] Germany
-Rügen,970,DE,13.367,54.399,,,Q3237,75,7,wikidata,islands 8749
+<Irish Sea>
+Great Britain [British Isles],220k,GB,-1.216,52.414,,,,2,,areas 779,Q23666
+Ireland [British Isles],84k,IE|GB,-7.565,53.401,,,,2,,areas 778,Q22890
+Isle of Man [British Isles],570,IM,-4.488,54.264,,,,7,wikidata,islands 9212,Q27508141
+Isle of Arran [British Isles],430,GB,-5.254,55.606,,,52,8,wikidata,islands 13318,Q211873
 
-[GR] Greece
-Crete,8.3k,GR,24.94,35.171,,,Q34374,,5,,areas 338
-Euboea,3.7k,GR,23.782,38.546,,Εύβοια,Q173096,71,6,wikidata,islands 1039
-Lesbos [East Aegean Islands],1.6k,GR,26.344,39.09,,,Q128087,,5,,islands 509
-Rhodes [Dodecanese],1.4k,GR,27.945,36.191,,,Q43048,,5,,islands 12883
-Chios [East Aegean Islands],850,GR,26.035,38.485,,Χίος,Q160483,73,7,wikidata,areas 2831|islands 17895
-Cephalonia [Ionian Islands],790,GR,20.586,38.193,,Κεφαλονιά,Q178488,67,7,wikidata,islands 1257
-Corfu [Ionian Islands],600,GR,19.776,39.723,,Κέρκυρα,Q121378,85,7,wikidata,islands 13048
-Naxos Island [Cyclades],430,GR,25.478,37.048,,Νάξος,Q188527,68,8,wikidata,islands 9494
-Zakynthos [Ionian Islands],410,GR,20.804,37.767,,Ζάκυνθος,Q144880,64,8,wikidata,areas 2827|islands 1255
-Lefkada [Ionian Islands],310,GR,20.631,38.689,,Λευκάδα,Q190138,53,8,wikidata,islands 10888
-Kythira [Ionian Islands],280,GR,22.987,36.221,,Κύθηρα,Q207239,51,8,wikidata,islands 1116
-Ithaca [Ionian Islands],94,GR,20.67,38.428,,Ιθάκη,Q187471,66,9,wikidata,islands 9317
-Salamis Island,94,GR,23.512,37.939,,Σαλαμίνα,Q202422,60,9,wikidata,islands 10133
-Aegina,86,GR,23.493,37.736,,Αίγινα,Q191082,59,9,wikidata,islands 3487
+<Java Sea>
+Java [Greater Sunda Islands],130k,ID,111.474,-7.506,,,,3,,areas 660,Q3757
+Bali [Lesser Sunda Islands],5.4k,ID,115.221,-8.361,,,,5,,islands 8355,Q4648
+Lombok [Lesser Sunda Islands],4.5k,ID,116.357,-8.545,,,,5,,islands 8569,Q7564
 
-[GL] Greenland
-Greenland,2.1M,GL,-41.882,73.866,,,Q223,,1,,areas 829
+<Labrador Sea>
+Newfoundland,110k,CA,-57.043,48.61,,,,3,,areas 658,Q48335
 
-[GD] Grenada
-Grenada [Southern Caribbean],310,GD,-61.688,12.089,,,Q769,216,8,wikidata,islands 15892
+<Mediterranean Sea>
+Sicilia,25k,IT,14.554,37.511,Sicily,,,3,,islands 9534,Q4951156
+Sardegna,24k,IT,9.057,40.404,Sardinia,,,3,,areas 666,Q1462
+Cyprus,9.3k,CY,33.199,35.028,,,,4,,islands 9561,Q644636
+Corse,8.7k,FR,9.099,42.242,Corsica,,,3,,islands 9363,Q14112
+Crete,8.3k,GR,24.94,35.171,,,,5,,areas 338,Q34374
+Euboea,3.7k,GR,23.782,38.546,,Εύβοια,71,6,wikidata,islands 1012,Q173096
+Mallorca [Gymnesian Islands],3.6k,ES,2.971,39.614,,,,5,,islands 8912,Q8828
+Lesbos [East Aegean Islands],1.6k,GR,26.344,39.09,,,,5,,islands 497,Q128087
+Rhodes [Dodecanese],1.4k,GR,27.945,36.191,,,,5,,islands 12169,Q43048
+Chios [East Aegean Islands],850,GR,26.035,38.485,,Χίος,73,7,wikidata,areas 2831,Q160483
+Cephalonia [Ionian Islands],790,GR,20.586,38.193,,Κεφαλονιά,67,7,wikidata,islands 1227,Q178488
+Menorca [Gymnesian Islands],690,ES,4.176,39.955,,,,5,,islands 9624,Q52636
+Corfu [Ionian Islands],600,GR,19.776,39.723,,Κέρκυρα,85,7,wikidata,islands 12328,Q121378
+Ibiza,570,ES,1.411,39.002,,,,5,,islands 1293,Q52631
+Djerba,520,TN,10.898,33.79,,,60,7,wikidata,islands 11301,Q188938
+Naxos Island [Cyclades],430,GR,25.478,37.048,,Νάξος,68,8,wikidata,islands 8908,Q188527
+Zakynthos [Ionian Islands],410,GR,20.804,37.767,,Ζάκυνθος,64,8,wikidata,areas 2827,Q144880
+Lefkada [Ionian Islands],310,GR,20.631,38.689,,Λευκάδα,53,8,wikidata,islands 10257,Q190138
+Kythira [Ionian Islands],280,GR,22.987,36.221,,Κύθηρα,51,8,wikidata,islands 1086,Q207239
+Malta [Maltese Islands],250,MT,14.412,35.906,,,,5,,areas 339,Q193896
+Elba [Tuscan Archipelago],230,IT,10.165,42.772,,Isola d'Elba,89,8,wikidata,islands 9623,Q45328
+Ithaca [Ionian Islands],94,GR,20.67,38.428,,Ιθάκη,66,9,wikidata,islands 8733,Q187471
+Salamis Island,94,GR,23.512,37.939,,Σαλαμίνα,60,9,wikidata,islands 9521,Q202422
+Aegina,86,GR,23.493,37.736,,Αίγινα,59,9,wikidata,islands 3300,Q191082
 
-[GU] Guam
-Guam,540,GU,144.706,13.353,,,Q16635,167,7,wikidata,areas 2832|islands 8703
+<Mozambique Channel>
+Madagascar,590k,MG,46.682,-18.377,,,,1,,areas 830,Q7463928
+Mayotte,360,YT,45.148,-12.772,,,,7,,islands 13928,Q17063
 
-[IS] Iceland
-Iceland,100k,IS,-18.803,64.668,,,Q3740828,,1,,areas 780
+<North America>
+Vancouver Island,32k,CA,-125.678,49.808,,,,3,,areas 653,Q170479
 
-[IN] India
-Middle Andaman [Andaman Islands],1.5k,IN,92.859,12.58,,,Q222853,,3,,areas 649
-N. Andaman [Andaman Islands],1.3k,IN,92.957,13.208,North Andaman Island,,Q2000510,,3,,areas 650
-S. Andaman,1.3k,IN,92.673,11.847,South Andaman Island,,Q1473243,,3,,areas 648
+<North Sea>
+Isle of Skye [Inner Hebrides],1.6k,GB,-6.239,57.543,,,64,7,wikidata,islands 16615,Q107393
 
-[ID] Indonesia
-New Guinea,780k,PG|ID,141.504,-5.619,,,Q40285,,2,,areas 774
-Borneo [Malay Archipelago],730k,ID|MY,114.173,0.451,,,Q36117,,2,,areas 775
-Sumatra [Greater Sunda Islands],430k,ID,102.751,-2.167,,,Q3492,,2,,areas 776
-Sulawesi [Greater Sunda Islands],170k,ID,120.146,-2.011,,,Q3812,,3,,areas 659
-Java [Greater Sunda Islands],130k,ID,111.474,-7.506,,,Q3757,,3,,areas 660
-Timor [Sunda Islands],29k,TL|ID,124.234,-9.73,,,Q83067,,4,,areas 527
-Halmahera [Maluku Islands],18k,ID,128.456,1.239,Halmahera Island,,Q201398,,4,,islands 16939
-Ceram [Maluku Islands],17k,ID,130.26,-3.269,Seram Island,,Q185532,,4,,islands 15064
-Flores [Lesser Sunda Islands],14k,ID,120.413,-8.533,,,Q148440,,5,,areas 332|islands 13131
-Sumbawa [Lesser Sunda Islands],14k,ID,117.206,-8.719,,,Q186367,,5,,islands 6310
-Bangka [Sunda Islands],12k,ID,106.167,-2.611,Bangka Island,,Q188428,,5,,areas 333
-Sumba [Lesser Sunda Islands],11k,ID,120.368,-9.962,,,Q206368,,5,,islands 6764
-Buru [Maluku Islands],8.5k,ID,126.701,-3.435,,,Q271030,,5,,islands 7038
-Bali [Lesser Sunda Islands],5.4k,ID,115.221,-8.361,,,Q4648,,5,,islands 8926
-Belitung [Greater Sunda Islands],4.6k,ID,107.876,-2.816,Billiton,,Q334771,,5,,islands 14834
-Lombok [Lesser Sunda Islands],4.5k,ID,116.357,-8.545,,,Q7564,,5,,islands 9144
-Komodo Island [Lesser Sunda Islands],320,ID,119.48,-8.531,,Pulau Komodo,Q107640,62,8,wikidata,areas 2824|islands 11566
+<Norwegian Sea>
+Iceland,100k,IS,-18.803,64.668,,,,1,,areas 780,Q3740828
 
-[IR] Iran
-Qeshm Island,1.5k,IR,55.94,26.815,,,Q240719,55,7,wikidata,islands 11254
+<Pacific Ocean>
+Viti Levu [Fiji],11k,FJ,177.941,-17.844,,,56,5,wikidata,islands 4199,Q208198
+Hawaii [Hawaiian Islands],10k,US,-155.514,19.637,,,73,5,wikidata,islands 1303,Q68740
+Galapagos Islands,8k,EC,-90.927,-0.729,,,115,,wikidata,,Q38095
+- Isabela Island [Galapagos Islands],4.7k,EC,-91.221,-0.859,,Isla Isabela,40,6,wikidata,islands 18450,Q83639
+- Santa Cruz Island [Galapagos Islands],980,EC,-90.374,-0.638,,Isla Santa Cruz,39,7,wikidata,islands 14171,Q713127
+- Fernandina Island [Galapagos Islands],640,EC,-91.498,-0.393,,Isla Fernandina,37,7,wikidata,islands 795,Q83582
+- Santiago Island [Galapagos Islands],580,EC,-90.758,-0.249,,Isla Santiago,32,7,wikidata,islands 11892,Q408217
+- San Cristóbal Island [Galapagos Islands],560,EC,-89.453,-0.874,,Isla de San Cristóbal,37,7,wikidata,islands 801,Q855652
+Maui [Hawaiian Islands],1.9k,US,-156.296,20.761,,,64,7,wikidata,islands 1301,Q188705
+Tahiti,1k,PF,-149.452,-17.643,,,106,7,wikidata,islands 15120,Q42000
 
-[IM] Isle of Man
-Isle of Man [British Isles],570,IM,-4.488,54.264,,,Q27508141,,7,wikidata,islands 9807
+<Persian Gulf>
+Qeshm Island,1.5k,IR,55.94,26.815,,,55,7,wikidata,islands 10609,Q240719
 
-[IT] Italy
-Sicilia,25k,IT,14.554,37.511,Sicily,,Q4951156,,3,,islands 10146
-Sardegna,24k,IT,9.057,40.404,Sardinia,,Q1462,,3,,areas 666
-Elba [Tuscan Archipelago],230,IT,10.165,42.772,,Isola d'Elba,Q45328,89,8,wikidata,islands 10243
+<Philippine Sea>
+four main islands of Japan,360k,JP,139.087,37.65,,,,,wikidata,,Q53540235
+- Honshu [four main islands of Japan],230k,JP,139.521,36.759,,,,2,,areas 777,Q13989
+- Kyushu [four main islands of Japan],37k,JP,131.193,32.824,,,,3,,areas 663,Q13987
+- Shikoku [four main islands of Japan],18k,JP,134.046,33.908,,,,3,,areas 664,Q13991
+Sulawesi [Greater Sunda Islands],170k,ID,120.146,-2.011,,,,3,,areas 659,Q3812
+Luzon [Luzon],110k,PH,121.397,16.95,,,,3,,areas 661,Q125384
+Mindanao [Philippines],94k,PH,125.458,8.082,,,,3,,islands 9223,Q124873
+Taiwan,36k,TW,120.811,23.516,,,,3,,areas 662,Q22502
+Mindoro [Luzon],9.8k,PH,121.123,12.971,,,,4,,islands 614,Q211800
+Cheju I.,1.8k,KR,126.638,33.395,Chuk-to,,,5,,islands 4720,Q27296123
+Okinawa [Okinawa Islands],1.2k,JP,128.212,26.698,,沖縄本島,77,7,wikidata,islands 9857,Q600614
+Guam,540,GU,144.706,13.353,,,167,7,wikidata,areas 2832,Q16635
+Babeldaob [Palau Islands],360,PW,134.576,7.498,,,41,8,wikidata,islands 13689,Q746861
 
-[JM] Jamaica
-Jamaica,11k,JM,-77.59,18.166,,,Q27508031,,4,,islands 7582
+<Savu Sea>
+Sumba [Lesser Sunda Islands],11k,ID,120.368,-9.962,,,,5,,islands 6336,Q206368
 
-[JP] Japan
-four main islands of Japan,360k,JP,139.087,37.65,,,Q53540235,,,wikidata,
-- Honshu [four main islands of Japan],230k,JP,139.521,36.759,,,Q13989,,2,,areas 777
-- Hokkaidō [four main islands of Japan],78k,JP,142.713,43.431,,,Q35581,,3,,islands 10660
-- Kyushu [four main islands of Japan],37k,JP,131.193,32.824,,,Q13987,,3,,areas 663
-- Shikoku [four main islands of Japan],18k,JP,134.046,33.908,,,Q13991,,3,,areas 664
-Okinawa [Okinawa Islands],1.2k,JP,128.212,26.698,,沖縄本島,Q600614,77,7,wikidata,islands 10478
+<Scotia Sea>
+South Georgia [South Georgia group],3.5k,GS,-36.269,-54.513,,,,5,,areas 918,Q1137202
 
-[MG] Madagascar
-Madagascar,590k,MG,46.682,-18.377,,,Q7463928,,1,,areas 830
+<Sea of Okhotsk>
+Hokkaidō [four main islands of Japan],78k,JP,142.713,43.431,,,,3,,islands 10039,Q35581
+Sakhalin,75k,RU,142.972,50.216,,,,3,,areas 665,Q7792
 
-[MT] Malta
-Malta [Maltese Islands],250,MT,14.412,35.906,,,Q193896,,5,,areas 339
+<Solomon Sea>
+New Britain [Bismarck Archipelago],35k,PG,149.956,-5.881,,,77,5,wikidata,islands 9209,Q59771
+Bougainville Island [Solomon Islands],8.7k,PG,155.533,-6.507,,,63,6,wikidata,islands 16033,Q201766
+New Ireland [Bismarck Archipelago],7k,PG,152.887,-4.321,,,60,6,wikidata,islands 5952,Q215089
+Guadalcanal [Solomon Islands],5.4k,SB,160.045,-9.621,,,58,6,wikidata,islands 7945,Q192767
 
-[MU] Mauritius
-Mauritius [Mascarene Islands],1.9k,MU,57.547,-20.325,Mauritius Island,,Q2656389,,6,,islands 12976
+<South America>
+Tierra del Fuego,48k,CL|AR,-68.408,-54.127,,,,3,,areas 651,Q82601
+Wellington Archipelago,8.5k,CL,-74.789,-48.997,,,9,,wikidata,,Q5702828
+- Isla Wellington [Wellington Archipelago],6.3k,CL,-74.753,-49.152,Wellington Island,,,6,,areas 298,Q1048284
+- Serrano Island [Wellington Archipelago],1k,CL,-74.84,-48.489,,Isla Little Wellington,14,7,wikidata,islands 15089,Q2878502
+- Prat Island [Wellington Archipelago],730,CL,-74.929,-48.329,,Isla Prat,10,7,wikidata,islands 2040,Q1092454
+Isla de Chiloé [Chiloé Archipelago],8.3k,CL,-73.911,-42.906,Chiloé Island,,,4,,areas 526,Q504449
+Riesco Island,4.9k,CL,-72.099,-52.893,,Isla Riesco,23,6,wikidata,islands 1754,Q1510574
+Puná Island,810,EC,-80.038,-2.754,,Isla Puná,18,7,wikidata,islands 13842,Q2117213
+{Patagonian Archipelago} Chiloé Archipelago; Chonos Archipelago; Wellington Archipelago; Madre de Dios Archipelago; Hanover Archipelago; Queen Adelaide Archipelago; Tierra del Fuego
 
-[YT] Mayotte
-Mayotte,360,YT,45.148,-12.772,,,Q17063,,7,,islands 14783
+<South China Sea>
+Borneo [Malay Archipelago],730k,ID|MY,114.173,0.451,,,,2,,areas 775,Q36117
+Sumatra [Greater Sunda Islands],430k,ID,102.751,-2.167,,,,2,,areas 776,Q3492
+Hainan Island,34k,CN,109.741,19.187,,,,4,,islands 14923,Q1081204
+Bangka [Sunda Islands],12k,ID,106.167,-2.611,Bangka Island,,,5,,areas 333,Q188428
+Palawan,11k,PH,119.488,10.543,Palawan Island,,,4,,islands 9181,Q1061269
+Belitung [Greater Sunda Islands],4.6k,ID,107.876,-2.816,Billiton,,,5,,islands 13977,Q334771
 
-[MX] Mexico
-Tiburón Island,1.2k,MX,-112.351,29.0,,Isla Tiburón,Q1141154,28,7,wikidata,islands 16725
+<Strait of Malacca>
+Singapore Island [Malay Archipelago],650,SG,103.823,1.35,,,31,7,wikidata,islands 15793,Q1054746
 
-[MS] Montserrat
-Montserrat [Leeward Islands],100,MS,-62.191,16.73,,,Q13353,136,8,wikidata,islands 13304
+<Sulu Sea>
+Negros [Visayas],13k,PH,122.821,9.694,,,,4,,islands 9189,Q212777
+Panay [Visayas],12k,PH,122.445,11.16,,,,4,,areas 529,Q332359
+Samar [Visayas],12k,PH,124.992,12.198,,,,4,,areas 528,Q219737
+Leyte [Visayas],7k,PH,124.818,11.119,,,,4,,islands 12951,Q211377
 
-[NC] New Caledonia
-Grande Terre,16k,NC,165.106,-21.075,,,Q256293,31,5,wikidata,islands 12960
+<Tasman Sea>
+South Island,150k,NZ,169.129,-45.267,,,,2,,islands 9519,Q120755
+North Island,110k,NZ,175.789,-38.974,,,,2,,areas 946,Q118863
+Mainland Tasmania,64k,AU,146.509,-42.16,,,,2,,islands 13541,Q3593416
 
-[NZ] New Zealand
-South Island,150k,NZ,169.129,-45.267,,,Q120755,,2,,islands 10130
-North Island,110k,NZ,175.789,-38.974,,,Q118863,,2,,areas 946
-
-[PW] Palau
-Palau,360,PW,134.576,7.498,,,Q695,222,8,wikidata,islands 14527
-
-[PG] Papua New Guinea
-New Britain [Bismarck Archipelago],35k,PG,149.956,-5.881,,,Q59771,77,5,wikidata,islands 9804
-Bougainville Island [Solomon Islands],8.7k,PG,155.533,-6.507,,,Q201766,63,6,wikidata,islands 17023
-New Ireland [Bismarck Archipelago],7k,PG,152.887,-4.321,,,Q215089,60,6,wikidata,islands 6379
-
-[PH] Philippines
-Luzon [Luzon],110k,PH,121.397,16.95,,,Q125384,,3,,areas 661
-Mindanao [Philippines],94k,PH,125.458,8.082,,,Q124873,,3,,islands 9820
-Negros [Visayas],13k,PH,122.821,9.694,,,Q212777,,4,,islands 9783
-Panay [Visayas],12k,PH,122.445,11.16,,,Q332359,,4,,areas 529
-Samar [Visayas],12k,PH,124.992,12.198,,,Q219737,,4,,areas 528
-Palawan,11k,PH,119.488,10.543,Palawan Island,,Q1061269,,4,,islands 9775
-Mindoro [Luzon],9.8k,PH,121.123,12.971,,,Q211800,,4,,islands 634
-Leyte [Visayas],7k,PH,124.818,11.119,,,Q211377,,4,,islands 13752
-
-[PT] Portugal
-Madeira [Madeira Archipelago],750,PT,-16.937,32.746,Madeira Island,,Q30188,,5,,islands 19649
-
-[PR] Puerto Rico
-Puerto Rico [Greater Antilles],8.7k,PR,-66.896,18.236,,,Q2076337,,4,,islands 12102
-
-[RU] Russia
-Sakhalin,75k,RU,142.972,50.216,,,Q7792,,3,,areas 665
-Severny Island [Novaya Zemlya],46k,RU,57.664,74.741,,Северный остров,Q217362,44,5,wikidata,islands 5716
-Yuzhny Island [Novaya Zemlya],33k,RU,54.328,72.176,,Южный остров,Q212806,41,5,wikidata,islands 5684
-
-[RE] Réunion
-Reunion [Mascarene Islands],2.5k,RE,55.512,-21.093,Réunion,,Q17070,,7,,islands 11906
-
-[SH] Saint Helena, Ascension and Tristan da Cunha
-Saint Helena,120,SH,-5.697,-15.957,,,Q34497,129,8,wikidata,islands 7730
-
-[SG] Singapore
-Singapore,650,SG,103.823,1.35,,,Q334,270,7,wikidata,islands 16756
-
-[SB] Solomon Islands
-Guadalcanal [Solomon Islands],5.4k,SB,160.045,-9.621,,,Q192767,58,6,wikidata,islands 8472
-
-[KR] South Korea
-Cheju I.,1.8k,KR,126.638,33.395,Chuk-to,,Q27296123,,5,,islands 5044
-
-[ES] Spain
-Mallorca [Gymnesian Islands],3.6k,ES,2.971,39.614,,,Q8828,,5,,islands 9498
-Tenerife [Canary Islands],2k,ES,-16.604,28.212,,,Q40846,,5,,islands 10181
-Fuerteventura [Canary Islands],1.7k,ES,-14.025,28.363,,,Q192534,,7,,islands 10226
-Gran Canaria [Canary Islands],1.6k,ES,-15.576,27.947,,,Q178925,,5,,islands 8708
-Lanzarote [Canary Islands],810,ES,-13.621,29.035,,,Q182432,,7,,areas 292
-La Palma [Canary Islands],710,ES,-17.852,28.723,,,Q201689,,7,,islands 17682
-Menorca [Gymnesian Islands],690,ES,4.176,39.955,,,Q52636,,5,,islands 10244
-Ibiza [Pitiusic Islands],570,ES,1.411,39.002,,,Q52631,,5,,islands 1324
-
-[LK] Sri Lanka
-Sri Lanka,66k,LK,80.838,7.142,,,Q4526612,,2,,areas 773
-
-[SJ] Svalbard
-Spitsbergen [Svalbard],37k,SJ,18.036,78.67,,,Q21162,,5,,areas 341
-
-[SE] Sweden
-Gotland,3k,SE,18.443,57.441,,,Q1027830,,5,,islands 532
-Öland,1.4k,SE,16.499,56.502,,,Q239276,69,7,wikidata,islands 527
-
-[TW] Taiwan
-Taiwan,36k,TW,120.811,23.516,,,Q22502,,3,,areas 662
-
-[TH] Thailand
-Phuket I.,520,TH,98.336,7.91,Phuket,,Q1777775,,6,,islands 17458
-
-[TT] Trinidad and Tobago
-Windward Islands,6.8k,TT|DM|BB|VC|AG|MF,-61.131,11.462,,,Q183416,52,,wikidata,
-- Trinidad [Windward Islands],4.8k,TT,-61.236,10.329,,,Q128323,,4,,areas 530
-- Tobago [Windward Islands],300,TT,-60.662,11.242,,,Q185111,65,8,wikidata,islands 1620
-
-[TN] Tunisia
-Djerba,520,TN,10.898,33.79,,,Q188938,60,7,wikidata,islands 11981
-
-[GB] United Kingdom
-Great Britain [British Isles],220k,GB,-1.216,52.414,,,Q23666,,2,,areas 779
-Ireland [British Isles],84k,IE|GB,-7.565,53.401,,,Q22890,,2,,areas 778
-Isle of Skye [Inner Hebrides],1.6k,GB,-6.239,57.543,,,Q107393,64,7,wikidata,islands 17644
-Isle of Arran [British Isles],430,GB,-5.254,55.606,,,Q211873,52,8,wikidata,islands 14136
-
-[US] United States
-Hawaii [Hawaiian Islands],10k,US,-155.514,19.637,,,Q68740,73,5,wikidata,islands 1334
-Kodiak Island [Kodiak Archipelago],9.4k,US,-153.317,57.504,,,Q204387,,5,,areas 347
-St. Lawrence I.,4.8k,US,-169.65,63.216,St. Lawrence Island,,Q638407,,6,,islands 16901
-Maui [Hawaiian Islands],1.9k,US,-156.296,20.761,,,Q188705,64,7,wikidata,islands 1332
-
-[YE] Yemen
-Socotra [Socotra Archipelago],3.6k,YE,53.675,12.494,,,Q82859,,5,,islands 844
-
-[AX] Åland Islands
-Åland,690,AX,19.869,60.157,Fasta Åland,,Q23038,,5,,areas 335
+<The North Western Passages>
+Victoria Island [Canadian Arctic Archipelago],220k,CA,-109.738,70.572,,,,3,,areas 654,Q158129
+Ellesmere Island [Queen Elizabeth Islands],200k,CA,-74.586,81.398,,,,3,,areas 656,Q146841
+Banks Island [Canadian Arctic Archipelago],71k,CA,-122.477,72.878,,,,4,,islands 18472,Q200226
+Devon Island [Canadian Arctic Archipelago],56k,CA,-91.369,75.416,,,,5,,areas 346,Q186841

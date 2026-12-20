@@ -4,7 +4,7 @@ into what the viewer (code/html/notes.html, js/) shows and looks things up by:
 
     python3 build/index.py [WELLE]          # -> data/notes.json, data/index.json, data/pics/
 
-data/notes.json -- the notes as they are, each line classified:
+generated/welle/notes.json -- the notes as they are, each line classified:
     {"built", "source", "folders": [{"id", "name", "files": [file index]}],
      "files": [{"id": "history/history_4_antiquity", "folder", "name", "title", "lines": [line]}]}
   a line: [kind, text, parent, term, years]
@@ -12,9 +12,9 @@ data/notes.json -- the notes as they are, each line classified:
             "-", "--", "---" items by depth, "|" a separator (a bare `=`, `#`, `--`), "" a blank line
     parent  the line it belongs to (its header, the term above an item...), -1 none -- the breadcrumb, the folding
     term    the length of its term (`Satrap: governor of province` -> 6), 0 none
-    years   [from, to] (astronomical-ish: 650 BC is -650; deep time in years too: 66 My is -66000000), or 0
-data/index.json -- what is looked up:
-    {"entries": [[name, file, line, kind]], "mentions": {entry: [[file, line]]}, "dates": [[from, to, file, line]],
+    years   [from, to] (650 BC is -650; deep time as 1950 - years ago: 66 My is -65998050), or 0
+generated/welle/index.json -- what is looked up:
+    {"entries": [[name, file, line, kind]], "mentions": {entry: [[file, line]]}, "dates": [[from, to, file, line, precision]],
      "places": [[lat, lon, file, line]], "pics": {"file:line": "pics/stories/Frozen.webp"}, "chem": [[file, line, formula, name]]}
     entries   every header, every term, and the other names of one ([Platypus], Marakanda=Samarkand), by name
     mentions  where else an entry's name is written (a whole word, in another line; names written in 40 lines or more
@@ -76,8 +76,10 @@ def _one(s, bc_all, small=False):
         c = int(m.group(1))
         return [-c * 100, -(c - 1) * 100 - 1] if bc else [(c - 1) * 100 + 1, c * 100]
     m = re.fullmatch(r"(\d{3,4})s", s)
-    if m: y = int(m.group(1)); return [y, y + (9 if y % 100 else 99)]
-    m = re.fullmatch(r"(\d{1,4})", s)
+    if m:
+        y = int(m.group(1)); w = 9 if y % 100 or y == 2000 else 99                # (1800s a century, 2000s a decade)
+        return [-(y + w), -y] if bc else [y, y + w]                               # (300s BC: -399..-300)
+    m = re.fullmatch(r"(\d{1,4})", s) or (bc and re.fullmatch(r"(\d{5,6})", s))   # (25000 BC: a year of its own only BC)
     if m:
         y = int(m.group(1))
         if not bc and y < 100 and not small: return None          # (a count, not a year: (46), (3))
@@ -87,7 +89,7 @@ def _one(s, bc_all, small=False):
 
 
 # (deep time: millions -- `66 My`, `300-250 Ma` -- billions -- `4-2.5 Gy`, `4.5-4 By` -- and thousands -- `~10 ka`)
-DEEP_UNIT = r"(My|Ma|Mya|million years(?: ago)?|Gy|By|Ga|Gya|ky|ka|kya)\b"
+DEEP_UNIT = r"(My|Ma|Mya|million years(?: ago)?|Gy|By|Ga|Gya|ky|kY|ka|kya)\b"
 DEEP_ONE = re.compile(r"(?:^|\s)[~>≈]?\s*([\d.]+)\s*" + DEEP_UNIT)
 DEEP_RANGE = re.compile(r"(?:^|\s)~?\s*([\d.]+)\s*-\s*([\d.]+)\s*" + DEEP_UNIT)
 PRESENT = 1950                                                         # (`before present` as the dating sciences count it)
@@ -96,9 +98,20 @@ def ago(n, unit):
     """years before present as a year: `66 My` -> -65998050, `1 ka` -> 950, `0 Gy` -> 1950 -- one rule for every unit"""
     return PRESENT - round(float(n) * (1e9 if unit[0] in "GB" else 1e3 if unit[0] == "k" else 1e6))
 
+def precision(a, b, text=""):
+    """what a [from, to] stands for: year, decade (1990s), century (8th century, 1800s), deep (before 10,000 BC), else
+    range -- a decade or century only when the line writes it so (`2000-2009` is a range)"""
+    if a < -10000: return "deep"
+    if a == b: return "year"
+    if b - a == 9 and re.search(r"\d0s\b", text): return "decade"
+    if b - a == 99 and re.search(r"centur|\d00s\b|\bc\.", text, re.I): return "century"
+    return "range"
+
 def span(inner):
     """one bracket's dates: 664-525 BC, 8th-3rd century BC, 60 BC-150, 2334-2279 (falling: BC), 2013-, since 1996"""
-    inner = re.sub(r"^(since|from)\s+(\d{3,4})$", r"\2-", inner.strip(), flags=re.I)
+    # (2026-12-17, the notes survey: `since 1980s`, `1908—1913` with an em dash, `73-28 BC` and `30 BC-23` -- small
+    #  numbers that are years because an era says so -- were not read)
+    inner = re.sub(r"^(since|from)\s+(\d{3,4})s?$", r"\2-", inner.strip(), flags=re.I).replace("—", "-")
     inner = re.sub(r"(\d{1,3}) (\d{3})\b", r"\1\2", inner)                 # (30 000 BC)
     # (deep time, in a bracket of its own or among words -- `Carboniferous ~312 Ma`, `dog domesticated >15 ka`)
     d = DEEP_RANGE.search(inner)
@@ -110,27 +123,40 @@ def span(inner):
     parts = re.split(r"\s*[-–]\s*(?=[~\d]|now|present|today)|\s+to\s+", inner, maxsplit=1)
     if len(parts) == 1: return _one(inner, False)
     a_txt, b_txt = parts
-    if re.search(r"century", b_txt, re.I) and not re.search(r"century", a_txt, re.I) and re.fullmatch(r"\d{1,2}(st|nd|rd|th)", a_txt.strip()):
-        a_txt += " century"                                        # (8th-3rd century BC: the word once)
+    a_n, b_n = re.fullmatch(r"~?(\d{3,4})", a_txt.strip()), re.fullmatch(r"(\d{1,2})", b_txt.strip())
+    if a_n and b_n and len(b_n.group(1)) < len(a_n.group(1)):              # (1914-18, 1066-87: the second year cut short)
+        y = a_n.group(1); b_txt = y[:len(y) - len(b_n.group(1))] + b_n.group(1)
+    if re.search(r"century", b_txt, re.I) and not re.search(r"century", a_txt, re.I) and re.fullmatch(r"\d{1,2}(st|nd|rd|th)?", a_txt.strip()):
+        a_txt += " century"                                        # (8th-3rd century BC, 9-15th century: the word once)
     b_bc, a_era = bool(re.search(r"(BC|BCE)\s*$", b_txt)), re.search(r"(BC|AD)\s*$", a_txt)
     a, b = _one(a_txt, b_bc and not a_era, True), _one(b_txt, False, True)
     if not a or not b: return None
     if a[0] > b[1] and not b_bc and not a_era and a[0] >= 100:     # (2334-2279: falling, so BC)
         a, b = [-a[1], -a[0]], [-b[1], -b[0]]
-    return [a[0], b[1]] if a[0] <= b[1] and max(abs(a[0]), abs(b[1])) >= 100 else None
+    return [a[0], b[1]] if a[0] <= b[1] and (max(abs(a[0]), abs(b[1])) >= 100 or b_bc or a_era) else None
 
 
+LEAD = re.compile(r"^[-=#\s]*(~?\d[\d\s]*\s*(?:BC|BCE|AD|CE)|~?\d{4}s?|~?\d{1,2}(?:st|nd|rd|th)\s+century(?:\s+BC)?)"
+                  r"(\s*[-–]\s*~?\d[\d\s]*\s*(?:BC|BCE|AD|CE)?)?\s*:")
 def years(text):
-    """the first span of years a line gives, in ( ) or [ ] -- the bracket's first part that is one (APOC, 1909-1954)"""
+    """the first span of years a line gives, in ( ) or [ ] -- the bracket's first part that is one (APOC, 1909-1954) --
+    else a date as the line's term (`700 BC: Nineveh`, `1453: Constantinople`); a call's brackets are no date
+    (`rgb(255, 0, 0)`)"""
     for m in re.finditer(r"[(\[]([^()\[\]]{1,60})[)\]]", text):
+        if m.start() and text[m.start()] == "(" and text[m.start() - 1].isalpha() and "," in m.group(1): continue
         for part in m.group(1).split(","):
             y = span(part)
             if y: return y
+    m = LEAD.match(text)
+    if m:
+        y = span((m.group(1) + (m.group(2) or "")).strip())
+        if y and (y[0] >= -5000 or "BC" in m.group(0)): return y     # (`8859-1: english...`: a name, not 8859 BC)
     return 0
 
 
 def places(text):       # [48.14/11.58] -> (lat, lon)
-    m = re.search(r"\[(-?\d{1,2}(?:\.\d+)?)\s*/\s*(-?\d{1,3}(?:\.\d+)?)\]", text)
+    m = re.search(r"\[(-?\d{1,2}(?:\.\d+)?)\s*/\s*(-?\d{1,3}(?:\.\d+)?)\]", text) or \
+        re.search(r"\[(-?\d{2}(?:\.\d+)?)\s*,\s*(-?\d{2,3}(?:\.\d+)?)\]", text)          # (or a comma: [36,-112] -- not [1,2], a citation)
     if m and abs(float(m.group(1))) <= 90 and abs(float(m.group(2))) <= 180: return [float(m.group(1)), float(m.group(2))]
     return None
 
@@ -334,7 +360,7 @@ def main():
         for li, (k, t, p, tl, y) in enumerate(f["lines"]):
             for n in names_of(t, tl, k):
                 entries.append([n, fi, li, "h" if k in ("H", "##", "#", "=") else "t"])
-            if y and (fi, li) not in by_name: dates.append([y[0], y[1], fi, li])
+            if y and (fi, li) not in by_name: dates.append([y[0], y[1], fi, li, precision(*y, t)])
             pl = places(t)
             if pl: where.append([pl[0], pl[1], fi, li])
     entries.sort(key=lambda e: (fold(e[0]), e[1], e[2]))

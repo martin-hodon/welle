@@ -1,6 +1,6 @@
-# data/mines.csv -- the mines of the raw materials (metals, coal, diamonds and gems, uranium, salt, potash, phosphate...), not
+# data/map/mines.main.csv -- the mines of the raw materials (metals, coal, diamonds and gems, uranium, salt, potash, phosphate...), not
 # the quarries: Wikidata's with an article in a Wikipedia, and the USGS's, Geoscience Australia's, MinCan's and the open mine
-# production database's (build/mines.py, build/minesrc.py). <gold>: what they yield first (the most mines first), then
+# production database's (code/tools/map/mines.py, code/tools/map/minesrc.py). <gold>: what they yield first (the most mines first), then
 # [XX] Name: a country, its mines of that under it, the best known first
 # <districts> [XX] Name {Witwatersrand} Mine; Mine; ...: a country's mining districts, its mines (DISTRICTS)
 # type: what it yields, the main thing first; status: in use / idle / planned / closed / (unknown); opened, closed: the years;

@@ -3,4 +3,4 @@
 # shapes: its rows in generated/map/world.txt ("areas 12": @areas, row 12)
 # every row: kind desert, mask land
 # main: the rows moved here by hand from the .more.csv beside it -- the most important; the page reads this file first
-name,area_km2,countries,lon,lat,part_of,name_en,wikidata,rank,shapes
+name,area_km2,countries,lon,lat,part_of,name_en,rank,shapes,wikidata

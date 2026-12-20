@@ -43,6 +43,10 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", ".."
 WATER = os.path.join(ROOT, "local/map/raw/water.parquet")
 TILES = os.path.join(ROOT, "local/map/work/water_tiles")
 RIVER_MIN_M = 50.0
+OTHER_RIVER = {"little", "lesser"}   # (a word in a river's name that makes it another river than the name in it: the Little
+                                    #  Colorado. Not "fork", "branch" -- 2026-12-18: they are a river's own headwaters, the
+                                    #  North Branch Flint River the Flint's; with them refused, 10 rivers came out under 50 km
+                                    #  and were left out -- the Flint, the Cooper, the Pelican...)
 STEP_DEG = 0.0025          # the samples along a centerline (~250 m)
 GAP_KM = 2.0
 MIN_RUN_KM = 3.0
@@ -471,7 +475,11 @@ def track(by, ways):
         return float(u @ v) > cos * float(np.linalg.norm(u) * np.linalg.norm(v))
     def within(x, y):                                       # (one name in the other, as whole words: "Isar" in "Große Isar";
                                                             # "Po" in "Fiume Po" and in its delta's "Po di Venezia")
-        return len(x) >= 2 and _re.search(r"(?<!\w)" + _re.escape(x) + r"(?!\w)", y) is not None
+        if len(x) < 2 or _re.search(r"(?<!\w)" + _re.escape(x) + r"(?!\w)", y) is None:
+            return False
+        # (2026-12-17, the user's: "the Little Colorado is wrongly merged into the Colorado") -- but a name that says it
+        # is ANOTHER river of that name is not it: "Little Colorado", "Little Missouri"
+        return not (set(y.split()) - set(x.split())) & OTHER_RIVER
     # ...or by Wikidata: the same item, or one a part (P361) of the other's -- the Solimões is the Amazon's Brazilian
     # upper course, under its own name and item, part of the Amazon's
     part = wdnames.part_of(sorted({w["wikidata"] for w in ways if w["wikidata"]}))
@@ -881,7 +889,8 @@ def name_rivers():
 # NEAR_DEG of its course -- or, a long one's, within FAR_DEG, an item 50 Wikipedias or more write about -- and one of
 # whose labels or aliases, in any language, is one of its names (folded, without its word for river: "Rio Tejo",
 # "Tajo", "Tejo River" all "tejo"/"tajo"); of several, the one most Wikipedias write about. Its lines in
-# rivers.tracked.topo.json and rivers.topo.json take it (water.py items, after rivernet.py).
+# rivers.tracked.topo.json and rivers.topo.json take it (water.py items, after rivernet.py and riverlevels.py:
+# riverlevels writes the mouths -- mouth_id -- the last-stretch rule below reads).
 NEAR_DEG, FAR_DEG = 1.0, 15.0
 RIVER_WORDS = _re.compile(r"\s+(?:river|rivière|riviere|fluss|gol|nehri|çayı|darya|daryo|he|jiang)$|^(?:the\s+)?|-joki$", _re.I)
 
@@ -967,6 +976,22 @@ def river_items():
     # (one item, one river: two rivers that found the same one -- a side arm and its river -- neither, unless its names are the item's English label)
     by = collections.Counter(got.values())
     got = {r: q for r, q in got.items() if by[q] == 1}
+    # (2026-12-18: a river's last stretch under another spelling -- rivernet's "Lopori" 21 km below the Lupori Q3259336, "Garyn"
+    # below the Gorin Q1134536 -- takes the item of the river flowing into it whose labels have one of its names: lite.py's
+    # river_ids then makes the two one row, mouth and all; before, the stub stayed without one and went to the candidates)
+    items_of = collections.defaultdict(set)              # (river -> the items of the rivers flowing into it)
+    for g in geoms:
+        p = g.get("properties") or {}
+        if p.get("wikidata") and p.get("mouth_kind") == "river" and p.get("mouth_id"):
+            items_of[p["mouth_id"]].add(p["wikidata"])
+    ups = {rid: items_of[rid] for rid in pts if rid not in got and items_of.get(rid)}
+    up_labels = wd_all_names([q for qs in ups.values() for q in qs])
+    stubs = 0
+    for rid, qs in ups.items():
+        hit = [q for q in sorted(qs) if names[rid] & set(up_labels.get(q, ()))]
+        if len(hit) == 1:
+            got[rid] = hit[0]; stubs += 1
+    log(f"river items: {stubs} last stretches under another spelling took the item of the river flowing into them")
     for path in (full, tracked):
         t = topo if path == full else json.load(open(path))
         n = 0

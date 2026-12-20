@@ -4,74 +4,74 @@
 # mouth: where it ends (lon/lat) and what into: mouth_kind sea, ocean, gulf..., river (mouth_id its `river`), lake, reservoir, inland;
 # lakes: the lakes it flows through (Wikidata items, else names); lengths and widths in two digits, k / M
 # main: the rows moved here by hand from the .more.csv beside it -- the most important; the page reads this file first
-river,name,names_local,river_km,drawn_km,show_km,lvl,width_m,width_max_m,mouth_lon,mouth_lat,mouth,mouth_kind,mouth_id,lakes
+name,names_local,river_km,drawn_km,show_km,lvl,width_m,width_max_m,mouth_lon,mouth_lat,mouth,mouth_kind,mouth_id,lakes,river,keep
 
 <Africa>
-Q3392,Nile,,6.7k,3.3k,,1,81,900,30.3725,31.46,Mediterranean Sea,sea,Q4918,Lake Nasser|Q131436577|Q182796
-Q3503,Congo,Congo|Lwalaba,4.7k,3.7k,,1,770,7.6k,12.5675,-6.0375,South Atlantic Ocean,ocean,Q97,Q3214982|Q750025
-Q3542,Niger,Niger|Nijar,4.2k,4.6k,,1,54,950,6.07,4.285,Gulf of Guinea,gulf,Q41430,Q770141
-Q43106,Zambezi,Rio Zambeze,2.6k,2.7k,,1,430,2.3k,36.135,-18.8975,Indian Ocean,ocean,Q1239,Q1047206|Q755015
-Q173017,Limpopo,Rio Limpopo,1.8k,1.3k,,2,99,1.1k,33.515,-25.2025,Indian Ocean,ocean,Q1239,
+Nile,,6.7k,3.3k,,1,81,900,30.3725,31.46,Mediterranean Sea,sea,Q4918,Lake Nasser|Q131436577|Q182796,Q3392,
+Congo,Congo|Lwalaba,4.7k,3.7k,,1,770,7.6k,12.5675,-6.0375,South Atlantic Ocean,ocean,Q97,Q3214982|Q750025,Q3503,
+Niger,Niger|Nijar|Ramos River|Brass River,4.2k,4.6k,,1,54,950,6.07,4.285,Gulf of Guinea,gulf,Q41430,Q770141,Q3542,
+Zambezi,Rio Zambeze,2.6k,2.7k,,1,430,2.3k,36.135,-18.8975,Indian Ocean,ocean,Q1239,Q1047206|Q755015,Q43106,
+Limpopo,Rio Limpopo,1.8k,1.3k,,2,99,1.1k,33.515,-25.2025,Indian Ocean,ocean,Q1239,,Q173017,
 
 <Asia>
-Q5413,Yangtze,长江|通天河|沱沱河,6.3k,5.5k,,1,370,1.7k,121.0975,31.755,East China Sea,sea,Q45341,Q7797505|Q908346|溪洛渡大库|白鹤滩水库
-Q7355,Yellow River,黄河,5.5k,4.9k,,1,140,2.4k,119.255,37.8675,Bo Hai,sea,Q181969,乌海湖|刘家峡水库|小浪底水库|龙羊峡水库
-Q41179,Mekong,ແມ່ນ້ຳຂອງ|ទន្លេមេគង្គ|Mê Kông|扎曲,4.4k,4.9k,,1,99,460,106.2725,9.6025,South China Sea,sea,Q37660,Q102205568|Q125333923
-Q46841,Lena,Лена,4.3k,8.5k,,1,2.3k,3.7k,126.6925,72.4025,Laptev Sea,sea,Q7988,
-Q128102,Irtysh,Иртыш|Ертіс|额尔齐斯河,4.2k,3.9k,,2,260,1.4k,68.815,61.095,Ob,river,Q973,Q216621|Q3512649|Q999142|喀腊塑克水库
-Q973,Ob,Обь,3.7k,4.1k,4.2k,1,150,1.4k,68.77,66.7625,Kara Sea,sea,Q33629,Q1542594
-Q78707,Yenisei,Енисей,3.5k,4.1k,,1,78,270,83.34,71.72,Kara Sea,sea,Q33629,Q1786720|Саяно-Шушенское водохранилище
-Q7348,Indus,,3.2k,2.9k,,1,62,290,67.65,24.0825,Arabian Sea,sea,Q58705,Q7685642
-Q45403,Brahmaputra,雅鲁藏布江,2.9k,3.4k,,1,420,2.5k,90.125,23.485,Bay of Bengal,bay,Q38684,
-Q6862,Amur,Амур|黑龙江,2.8k,2.9k,,1,720,1.5k,141.225,52.9175,Sea of Okhotsk,sea,Q41602,
-Q34589,Euphrates,Fırat,2.8k,2.5k,,1,78,1.1k,47.4425,31.005,Persian Gulf,gulf,Q34675,Q101552090|Q32828956|Q34876740|Q34894335|Q4117238|Q4458878|Q979315
-Q26422,Salween,怒江,2.8k,2.8k,,1,880,7.9k,97.5375,16.145,Andaman Sea,sea,Q47632,
-Q8493,Amu Darya,Amyderýa|Amudaryo|Амударё,2.6k,940,,3,400,1.7k,61.59,41.255,Tuyamuyun Reservoir,reservoir,Q25522934,
-Q5089,Ganges,Hooghly,2.5k,3k,2.9k,1,370,3.2k,88.165,22.015,Bay of Bengal,bay,Q38684,
-Q80240,Ural,Жайық|Урал,2.4k,2.4k,,1,63,820,51.64,46.89,Caspian Sea,lake,Q5484,Q21636887|Q4203169
-Q483159,Syr Darya,Сырдария|Sirdaryo daryosi|Сирдарё,2.2k,1.8k,,3,130,850,60.84,46.125,North Aral Sea,lake,Q3358037,Q2474777
-Q26076,Irrawaddy,,2.2k,1.8k,,1,450,2.8k,95.13,16.1325,Andaman Sea,sea,Q47632,
-Q35591,Tigris,Dicle Nehri,1.9k,1.8k,,2,65,5.4k,47.4425,31.005,Euphrates,river,Q34589,Q100259882|Q101551504
+Yangtze,长江|通天河|沱沱河,6.3k,5.6k,,1,370,1.7k,121.0975,31.755,East China Sea,sea,Q45341,Q7797505|Q908346|溪洛渡大库|白鹤滩水库,Q5413,
+Yellow River,黄河,5.5k,4.9k,,1,140,2.4k,119.255,37.8675,Bo Hai,sea,Q181969,乌海湖|刘家峡水库|小浪底水库|龙羊峡水库,Q7355,
+Mekong,ແມ່ນ້ຳຂອງ|ទន្លេមេគង្គ|Mê Kông|扎曲,4.4k,4.9k,,1,99,460,106.2725,9.6025,South China Sea,sea,Q37660,Q102205568|Q125333923,Q41179,
+Lena,Лена,4.3k,8.7k,,1,2.3k,3.7k,126.6925,72.4025,Laptev Sea,sea,Q7988,,Q46841,
+Irtysh,Иртыш|Ертіс|额尔齐斯河,4.2k,3.9k,,2,260,1.4k,68.815,61.095,Ob,river,Q973,Q216621|Q3512649|Q999142|喀腊塑克水库,Q128102,
+Ob,Обь,3.7k,4.2k,4.2k,1,150,1.4k,68.77,66.7625,Kara Sea,sea,Q33629,Q1542594,Q973,
+Yenisei,Енисей,3.5k,4.1k,,1,78,270,83.34,71.72,Kara Sea,sea,Q33629,Q1786720|Саяно-Шушенское водохранилище,Q78707,
+Indus,,3.2k,2.9k,,1,62,290,67.65,24.0825,Arabian Sea,sea,Q58705,Q7685642,Q7348,
+Brahmaputra,雅鲁藏布江,2.9k,3.6k,,1,420,2.5k,90.1225,23.4825,Bay of Bengal,bay,Q38684,,Q45403,
+Amur,Амур|黑龙江,2.8k,2.9k,,1,720,1.5k,141.225,52.9175,Sea of Okhotsk,sea,Q41602,,Q6862,
+Salween,怒江,2.8k,2.8k,,1,880,7.9k,97.54,16.145,Andaman Sea,sea,Q47632,,Q26422,
+Euphrates,Fırat,2.8k,2.5k,,1,78,1.1k,47.4425,31.005,Persian Gulf,gulf,Q34675,Q101552090|Q32828956|Q34876740|Q34894335|Q4117238|Q4458878|Q979315,Q34589,
+Amu Darya,Amyderýa|Amudaryo|Амударё,2.6k,940,,3,400,1.7k,61.59,41.255,Tuyamuyun Reservoir,reservoir,Q25522934,,Q8493,
+Ganges,,2.5k,2.7k,2.9k,1,370,3.2k,90.1775,22.6275,Bay of Bengal,bay,Q38684,,Q5089,
+Ural,Жайық|Урал,2.4k,2.4k,,1,63,820,51.64,46.89,Caspian Sea,lake,Q5484,Q21636887|Q4203169,Q80240,
+Syr Darya,Сырдария|Sirdaryo daryosi|Сирдарё,2.2k,1.8k,,3,130,850,60.84,46.125,North Aral Sea,lake,Q3358037,Q2474777,Q483159,
+Irrawaddy,,2.2k,1.8k,,1,450,2.8k,95.13,16.1325,Andaman Sea,sea,Q47632,,Q26076,
+Tigris,Dicle Nehri,1.9k,1.8k,,2,65,5.4k,47.4425,31.005,Euphrates,river,Q34589,Q100259882|Q101551504,Q35591,
 
 <Europe>
-Q626,Volga,Волга|Волго-Каспийский канал|Белинский банк,3.5k,3.6k,,1,180,610,47.725,45.6175,Caspian Sea,lake,Q5484,Gorky Reservoir|Q1112632|Q1431535|Q1676050|Q375029|Q571123|Q745937|Q952975
-Q1653,Danube,Donau|Dunaj|Duna|Dunav|Дунав|Dunărea|Дунай,2.9k,3.1k,,1,52,62,29.6175,44.8775,Black Sea,sea,Q166,Q1313598
-Q40855,Dnieper,Дніпро|Дняпро|Днепр,2.3k,2k,,1,98,930,32.285,46.4975,Black Sea,sea,Q166,Q1232983|Q1425651|Q1431500|Q1551994|Q2381584
-Q1229,Don,Дон,1.9k,1.8k,,2,120,690,39.2425,47.085,Sea of Azov,sea,Q35000,Q203536
-Q131210,Dniester,Дністер|Nistru,1.4k,1.3k,,2,130,290,30.275,46.305,Black Sea,sea,Q166,Q12101431
-Q584,Rhine,Rhin|Rhein,1.2k,860,,2,190,480,6.045,51.8725,North Sea,sea,Q1693,Q4127
-Q1644,Elbe,Labe,1.1k,1.1k,,2,72,86,9.645,53.575,North Sea,sea,Q1693,
-Q1469,Loire,La Loire,1k,940,,2,92,260,-2.17,47.2825,Bay of Biscay,bay,Q41573,
-Q134350,Tisza,Тиса,970,870,,2,74,420,20.275,45.1325,Danube,river,Q1653,
-Q14294,Tejo,Río Tajo,950,950,,2,67,950,-8.9775,38.9575,North Atlantic Ocean,ocean,Q97,Q1567490|Q3379578
-Q14383,Sava,Сава,950,840,,2,57,230,20.455,44.835,Danube,river,Q1653,
-Q10965,Ebro,río Ebro,910,950,,2,64,720,0.8625,40.72,Mediterranean Sea,sea,Q4918,Q1334951|Q8775418
-Q14299,Douro,Rio Douro|Duero,900,860,,2,68,320,-8.675,41.1425,South Atlantic Ocean,ocean,Q97,
-Q602,Rhône,Rhone,810,830,,2,130,980,4.845,43.33,Mediterranean Sea,sea,Q4918,Q6403
-Q1471,Seine,La Seine,780,680,,2,110,890,0.3625,49.4425,English Channel,channel,Q34640,
-Q14309,Guadalquivir,,660,600,,2,63,870,-6.3425,36.795,North Atlantic Ocean,ocean,Q97,
-Q5077,Garonne,Garona,650,450,,2,140,1.1k,-0.6125,45.04,Bay of Biscay,bay,Q41573,
-Q643,Po,Po di Tolle,650,650,,2,140,680,12.4,44.7925,Adriatic Sea,sea,Q13924,
+Volga,Волга|Волго-Каспийский канал|Белинский банк,3.5k,3.6k,,1,180,610,47.725,45.6175,Caspian Sea,lake,Q5484,Gorky Reservoir|Q1112632|Q1431535|Q1676050|Q375029|Q571123|Q745937|Q952975,Q626,
+Danube,Donau|Dunaj|Duna|Dunav|Дунав|Dunărea|Дунай,2.9k,3.1k,,1,52,62,29.6175,44.8775,Black Sea,sea,Q166,Q1313598,Q1653,
+Dnieper,Дніпро|Дняпро|Днепр,2.3k,2k,,1,98,930,32.285,46.4975,Black Sea,sea,Q166,Q1232983|Q1425651|Q1431500|Q1551994|Q2381584,Q40855,
+Don,Дон,1.9k,1.8k,,2,120,690,39.2425,47.085,Sea of Azov,sea,Q35000,Q203536,Q1229,
+Dniester,Дністер|Nistru,1.4k,1.3k,,2,130,290,30.275,46.305,Black Sea,sea,Q166,Q12101431,Q131210,
+Rhine,Rhin|Rhein,1.2k,860,,2,190,480,6.045,51.8725,North Sea,sea,Q1693,Q4127,Q584,
+Elbe,Labe,1.1k,1.1k,,2,72,86,9.6475,53.5725,North Sea,sea,Q1693,,Q1644,
+Tejo,Río Tajo,1k,950,,2,67,950,-8.975,38.9575,South Atlantic Ocean,ocean,Q97,Q1567490|Q3379578,Q14294,
+Loire,La Loire,1k,930,,2,92,260,-2.17,47.2825,Bay of Biscay,bay,Q41573,,Q1469,
+Tisza,Тиса,970,870,,2,74,420,20.2775,45.1325,Danube,river,Q1653,,Q134350,
+Sava,Сава,950,840,,2,57,230,20.455,44.835,Danube,river,Q1653,,Q14383,
+Ebro,río Ebro,910,950,,2,64,720,0.8625,40.72,Mediterranean Sea,sea,Q4918,Q1334951|Q8775418,Q10965,
+Douro,Rio Douro|Duero,900,860,,2,68,320,-8.675,41.1425,South Atlantic Ocean,ocean,Q97,,Q14299,
+Rhône,Rhone,810,840,,2,130,980,4.845,43.33,Mediterranean Sea,sea,Q4918,Q6403,Q602,
+Seine,La Seine,780,680,,2,110,890,0.3625,49.4425,English Channel,channel,Q34640,,Q1471,
+Guadalquivir,,660,600,,2,63,870,-6.3425,36.795,North Atlantic Ocean,ocean,Q97,,Q14309,
+Po,Po di Tolle,650,650,,2,140,680,12.4,44.7925,Adriatic Sea,sea,Q13924,,Q643,
+Garonne,Garona,650,450,,2,140,1.1k,-0.6125,45.04,Bay of Biscay,bay,Q41573,,Q5077,
 
 <North America>
-Q1497,Mississippi,Southwest Pass|Mississippi River,3.8k,3.5k,,1,520,4.1k,-89.305,29.07,Gulf of Mexico,gulf,Q12630,Q1545321|Q5049166|Q6478519
-Q5419,Missouri,,3.7k,3.4k,,2,170,1.3k,-90.1175,38.8075,Mississippi River,river,Q1497,Lake Sharpe|Q1801077|Q4492006|Q474408|Q5034204|Q6475894|Q7334123
-Q104437,Yukon,,3.2k,2.8k,,1,670,1.6k,-164.77,62.6025,Bering Sea,sea,Q44725,
-Q160636,Rio Grande,Río Bravo,3.1k,2.8k,,1,65,250,-97.1475,25.9575,Gulf of Mexico,gulf,Q12630,Q1634424|Q4967120
-Q8319,Arkansas,,2.4k,2.2k,,2,170,1.4k,-91.105,33.77,Mississippi River,river,Q1497,Kaw Lake|Q6475574
-Q1265,Colorado,Río Colorado,2.3k,2.4k,,1,52,130,-114.8075,31.8175,Golfo de California,gulf,Q132811,Q1801012|Q451522|Q654515|Q667507
-Q156032,Red River,,2.2k,1.8k,,1,130,1.5k,-91.75,31.02,Gulf of Mexico,gulf,Q12630,Q3215230
-Q4915,Ohio,,1.6k,1.5k,,2,380,1.4k,-89.125,36.9825,Mississippi River,river,Q1497,
-Q483364,Green River,,990,990,,2,66,280,-109.905,38.19,Colorado River,river,Q1265,Q176598
+Mississippi,Southwest Pass,3.8k,3.5k,,1,520,4.1k,-89.305,29.07,Gulf of Mexico,gulf,Q12630,Q1545321|Q5049166|Q6478519,Q1497,
+Missouri,,3.7k,3.4k,,2,170,1.3k,-90.1175,38.8075,Mississippi River,river,Q1497,Lake Sharpe|Q1801077|Q4492006|Q474408|Q5034204|Q6475894|Q7334123,Q5419,
+Yukon,,3.2k,2.9k,,1,670,1.6k,-164.77,62.6025,Bering Sea,sea,Q44725,Q937444,Q104437,
+Rio Grande,Río Bravo,3.1k,2.8k,,1,65,250,-97.1475,25.9575,Gulf of Mexico,gulf,Q12630,Q1634424|Q4967120,Q160636,
+Arkansas,,2.4k,2.2k,,2,170,1.4k,-91.105,33.77,Mississippi River,river,Q1497,Kaw Lake|Q6475574,Q8319,
+Colorado,Río Colorado,2.3k,2k,,1,52,130,-114.8075,31.8175,Golfo de California,gulf,Q132811,Q1801012|Q451522|Q654515|Q667507,Q1265,
+Red River,,2.2k,1.8k,,1,130,1.5k,-91.75,31.02,Gulf of Mexico,gulf,Q12630,Q3215230,Q156032,
+Ohio,,1.6k,1.5k,,2,380,1.4k,-89.125,36.9825,Mississippi River,river,Q1497,,Q4915,
+Green River,,980,980,,2,66,280,-109.885,38.19,Colorado River,river,Q1265,Q176598,Q483364,
 
 <South America>
-Q3783,Amazon,Amazonas|rio Amazonas,6.4k,4.1k,,1,2.2k,5.2k,-49.275,-0.0225,South Atlantic Ocean,ocean,Q97,
-Q127892,Paraná,Paraná|Rio Paraná,4.9k,3.2k,,1,410,1.3k,-58.4625,-34.3225,Río de la Plata,gulf,Q35827,Q10315670|Q1432818|Q22072012|Represa Jupiá|Represa Porto Primavera
-Q26271,Purús,Rio Purus,3k,3k,,2,250,2.2k,-61.47,-3.665,Amazon River,river,Q3783,
-Q142148,São Francisco,Rio São Francisco,2.8k,2.8k,,1,140,640,-36.395,-10.5,South Atlantic Ocean,ocean,Q97,Barragem de Moxotó|Q1457581|Q45628|Represa Luiz Gonzaga|Represa de Xingó
-Q179396,Paraguay,Rio Paraguai|río Paraguay,2.6k,2.2k,,2,440,1k,-58.6125,-27.3075,Paraná River,river,Q127892,Q3216272
-Q156054,Tocantins,Rio Tocantins,2.5k,1.8k,,1,890,15k,-49.0875,-1.66,Baía de Marajó,bay,,Lago de Serra da Mesa|Q1475210|Reservaorio UHE Peixe Angical|Reservaorio UHE São Salvador|Reservatório UHE Luís Eduardo Magalhães (Lajeado)|Reservatório da Hidrelétrica de Estreito
-Q118771,Rio Negro,Río Negro,2.3k,2k,,2,1.3k,5.7k,-59.8925,-3.12,Amazon River,river,Q3783,
-Q131792,Orinoco,Río Orinoco,2.1k,2k,,1,1.2k,5.3k,-60.6975,8.625,South Atlantic Ocean,ocean,Q97,
-Q18278,Uruguay,Río Uruguay|Rio Uruguai,1.8k,1.7k,,2,500,11k,-58.4225,-33.9175,Río de la Plata,gulf,Q35827,Lago Salto Grande
-Q118251,Madeira,Rio Madeira,1.5k,1.4k,,3,830,3.2k,-58.7375,-3.3525,Amazon River,river,Q3783,Reservatório da Hidrelétrica de Jirau|Reservatório da Hidrelétrica de Santo Antônio
+Amazon,Amazonas|rio Amazonas,6.4k,4.1k,,1,2.2k,5.2k,-49.275,-0.0225,South Atlantic Ocean,ocean,Q97,,Q3783,
+Paraná,Paraná|Rio Paraná,4.9k,3.3k,,1,410,1.3k,-58.29,-34.17,Río de la Plata,gulf,Q35827,Q10315670|Q1432818|Q22072012|Represa Jupiá|Represa Porto Primavera,Q127892,
+Purús,Rio Purus,3k,3k,,2,250,2.2k,-61.47,-3.665,Amazon River,river,Q3783,,Q26271,
+São Francisco,Rio São Francisco,2.8k,2.8k,,1,140,640,-36.395,-10.5,South Atlantic Ocean,ocean,Q97,Barragem de Moxotó|Q1457581|Q45628|Represa Luiz Gonzaga|Represa de Xingó,Q142148,
+Paraguay,Rio Paraguai|río Paraguay,2.6k,2.2k,,2,440,1k,-58.6125,-27.3075,Paraná River,river,Q127892,Q3216272,Q179396,
+Tocantins,Rio Tocantins,2.5k,1.8k,,1,890,15k,-49.0875,-1.66,Baía de Marajó,bay,,Lago de Serra da Mesa|Q1475210|Reservaorio UHE Peixe Angical|Reservaorio UHE São Salvador|Reservatório UHE Luís Eduardo Magalhães (Lajeado)|Reservatório da Hidrelétrica de Estreito,Q156054,
+Rio Negro,Río Negro,2.3k,2.1k,,2,1.3k,5.7k,-59.8925,-3.12,Amazon River,river,Q3783,,Q118771,
+Orinoco,Río Orinoco,2.1k,2k,,1,1.2k,5.3k,-60.6975,8.625,South Atlantic Ocean,ocean,Q97,,Q131792,
+Uruguay,Río Uruguay|Rio Uruguai,1.8k,1.7k,,2,500,11k,-58.4225,-33.9175,Río de la Plata,gulf,Q35827,Lago Salto Grande,Q18278,
+Madeira,Rio Madeira,1.5k,1.4k,,3,830,3.2k,-58.7375,-3.3525,Amazon River,river,Q3783,Reservatório da Hidrelétrica de Jirau|Reservatório da Hidrelétrica de Santo Antônio,Q118251,

@@ -15,7 +15,9 @@ const across = (f) => Math.sqrt(f.properties.area_km2 || 0) / pxKm();
 export const parkInk = () => dark() ? { fill: "#4caf5050", line: "#8fd88f" } : { fill: "#2e7d3240", line: "#2e7d32" };
 // the parks in view big enough to draw, filled and outlined -> the items of the monuments drawn as areas (their wikidata)
 export function drawParks(v, fillAll, stroke, lv) {
-  const P = Map0.parks, ids = v("parks").filter((i) => P[i].has(lv) && across(P[i]) >= MIN_PX), ink = parkInk();
+  // (FOCUS, 2026-12-18: a park is a row of monuments -- only those of monuments.main.csv drawn, none while it has no rows)
+  const M = S.src.monuments, inMain = !S.focus || M?.mainless ? null : new Set(M ? M.features.filter((f) => f.properties.main).map((f) => f.properties.wikidata) : []);
+  const P = Map0.parks, ids = v("parks").filter((i) => P[i].has(lv) && across(P[i]) >= MIN_PX && (!inMain || inMain.has(P[i].properties.wikidata))), ink = parkInk();
   fillAll(P, ids, ink.fill); stroke(P, ids, ink.line, 0.9);
   return new Set(ids.filter((i) => across(P[i]) >= ICON_PX).map((i) => P[i].properties.wikidata));
 }

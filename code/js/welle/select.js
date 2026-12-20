@@ -39,7 +39,7 @@ const inNotes = () => document.body.dataset.view === "notes";
 export function chooseLine(fi, li, opts) { whenStepped(() => lineChosen(fi, li, opts)); }   // (not while × steps back: panes.js)
 function lineChosen(fi, li, opts) {
   const to = fileHash(fi, li), here = decodeURI(location.hash);
-  if (!inNotes() || here === to) { select({ kind: "line", fi, li }, opts); return; }
+  if (!inNotes() || here === decodeURI(to)) { select({ kind: "line", fi, li }, opts); return; }
   const step = !opts?.soon && here.includes("?l=");
   if (step) history.pushState(null, "", to);
   else history.replaceState(history.state, "", to);                    // (an open sheet's mark kept: code/js/welle/panes.js)

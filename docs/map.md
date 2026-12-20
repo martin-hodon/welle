@@ -182,6 +182,31 @@ UI component below it, the left menu overlaying lists and games on a phone". The
   (rotation, zoom, projection, map, layers, window, the copy drawn) as a link `code/html/map.html#view=...` -- for a frame drawn
   wrong, to draw it again.
 
+### 2026-12-17: zoom in steps, the sea one blue, the selection with the map, a faster start
+
+- **zoom in steps** (the user: "don't zoom to any level but only in bigger steps"): the zoom is a power of √2. The wheel
+  (a notch, or a touchpad's 60 px), + and - go one level, glided in 140 ms with the point under the cursor kept; a pinch
+  ends on the nearest level (`code/js/map/ui.js` zoomStep, zoomLevel).
+- **one blue for the water**: oceans, seas, gulfs, bays, sounds, channels, straits, fjords, inlets, estuaries and lakes
+  are all `SEA_BLUE` (`code/js/map/style.js`), with no depth shading; only lagoons and reefs keep their own colours. The
+  outlines of their parts are drawn only on land.
+- **the selection keeps up while zooming**: a frame painted at an earlier zoom is composed with its own view, and the
+  geometry module now gets that projection too (`view.js` compose, `syncProj`). Before, the module traced the selection
+  at the newest zoom over the older bitmap.
+- **focus keeps the lakes a main river flows through**: a lake in any `lakes` cell of `rivers.main.csv` stays in focus
+  (`data.js`), so Lake Oahe no longer breaks the Missouri.
+- **a faster start**: the world file and the main lists are fetched first, at high priority; the more lists, the other
+  line layers and the flags are fetched once the world has arrived. The first frame waits for the coarse copy the view
+  needs and does not draw 15 MB of lines at the global view. parseLite no longer searches back through the whole file
+  for each row that has no comma (`lite.js`: 3.1 s → 0.3 s for world.txt). Headless, the first frame now comes at about
+  5.5 s, down from about 36 s.
+- **faster while moving**: a big city's circle is clipped to its state (it may not spill into the sea or a neighbour).
+  That clip traced the state whole and then every lake in view again, state after state: ~90 ms of a ~140 ms moving
+  frame over Europe. Now a moving frame draws the circles whole (~55 ms a frame), and the frame at rest traces the lakes
+  once over all the clipped circles (`labels.js` cityDots).
+- **zoom levels from off a level**: a search's zoom (say 6.87 levels) steps to the next level up or down (7 or 6), not
+  two levels.
+
 ## Offline copy, updates, memory
 
 On a real site (http/https) the map keeps itself in the browser: `code/html/sw.js` (a service worker) keeps every file
@@ -277,7 +302,7 @@ same for the lakes (world.txt's @lakes only shapes) -- and the Caspian (2026-12-
 seas"): a water area whose Wikidata item is a lake's is that lake's row, with its whole outline (`lakes 2957|areas 19`), its
 area and the countries on its shore, and no row in `seas.csv`; a river ending in it ends in a lake (`mouth_kind`). A river
 without a Wikidata item takes one by its names in any language (2026-12-16: the Tejo, Q14294, the "Tagus", had none --
-`name_rivers` looked by the English name only): `water.py items`, after `rivernet.py` (code/tools/map/water.py RIVER ITEMS). The rebuild and its checks: `docs/map-rebuild.md`, `tests/map/mapcheck.py`.
+`name_rivers` looked by the English name only): `water.py items`, after `rivernet.py` and `riverlevels.py` (code/tools/map/water.py RIVER ITEMS). The rebuild and its checks: `docs/map-rebuild.md`, `tests/map/mapcheck.py`, and after `lite.py` `tests/map/listcheck.py --all` (a listed river the map no longer draws is `stale`: the 2026-12-18 check that found headwaters cut by a name rule).
 
 `code/tools/map/lite.py` writes smaller, readable copies of the line layers -- `generated/map/world.txt`, `rivers.txt`,
 `transport.txt` (motorways and railways), `roads.txt`, `pipelines.txt`, `bio.txt`, `history.txt` -- from the full-detail ones in
@@ -696,6 +721,18 @@ mountain range. Each line is stored once and shared (`code/tools/map/areas.py`):
   as a city's are under its big city: `- Gozo [Maltese Islands]` right under it when of its country group and file,
   else in their place as `Ireland [British Isles]`; an island of several archipelagos under the one of the fewest
   islands (`code/tools/map/lite.py archipelagos`; Wikidata cached in `local/map/raw/wd_archipelagos.json`);
+- the islands' GROUPS (2026-12-19, the user's: "instead of countries group islands by seas"): `<Mediterranean Sea>`,
+  the sea of `seas.*.csv` an island is in or on the shore of, at its largest (`part_of` up to the last that is no
+  ocean, else `GROUP_SEA`: the Aegean's islands the Mediterranean's), 50,000 km² or more; else the nearest such sea
+  within 0.5° (Lolland: the Baltic); else a continent's within 0.5° of its mainland (the fjords' and coast's chains:
+  Chile's islands `<South America>`); else the ocean's (`<Pacific Ocean>`: Hawaii), or that of the islands of a sea's
+  group within 1.5° (the Bahamas: the Caribbean's). An archipelago up to 8° across has its islands in one group, the
+  group of most of them (Svalbard: the Barents Sea's), so they stay under it; a wider one (the Canadian Arctic's)
+  goes by sea. `code/tools/map/islandgroups.py` (run alone: the lists grouped again from `generated/map/world.txt`,
+  no rebuild); an ARCHIPELAGO OF ARCHIPELAGOS by hand, as the cities' conurbations: `{Patagonian Archipelago}
+  Chiloé Archipelago; Chonos Archipelago; ...` -- rows of the list (or other such lines); a row of its name with its
+  own islands under it may be there too; kept in its group by every rebuild, checked by `tests/map/listcheck.py`
+  (`sets`), read by `code/js/map/rows.js` (`typedRows(...).sets`);
 - any other area takes the part of Natural Earth's outline (1:10m) that is on its side of the coast -- in the water
   for a sea, on the land for a range -- as lines across, ending exactly where they meet the coast (the coast arc gets
   that point and is split there). A piece of outline that runs along the coast a little off it (Natural Earth's
@@ -715,7 +752,11 @@ mountain range. Each line is stored once and shared (`code/tools/map/areas.py`):
   to 2 km where that does not take them over the coast. The coast and those lines cut the world into faces, and an
   area is the faces on its side of the coast that are mostly inside Natural Earth's outline, and the thin slivers
   between Natural Earth's coast and the map's that border it most. A sea is water only, but has no holes for the
-  islands in it: they are drawn over it, as the land is (`code/tools/map/write.py`);
+  islands in it: they are drawn over it, as the land is (`code/tools/map/write.py`). An island of up to 50,000 km² on
+  the line between two waters (Crete, Sicily, New Britain) is cut between them, by lines from where the water along its
+  shore changes to its middle, kept on the island (`island_spokes` in `code/tools/map/areas.py`, 2026-12-18): each
+  water takes the part along its shore, so its outline crosses the island, not round its coast (7 % fewer points in
+  the seas' outlines);
 - a sea with no water of the map's own (the Caspian, which OSM's coast leaves to the lakes) is its lakes.
 
 Areas overlap (the Alps are in Europe); they are listed biggest first. Each has `mask` ("water" or "land"), a

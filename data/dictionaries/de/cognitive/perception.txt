@@ -66,7 +66,8 @@
 2 V ver|sehen [fɛɐˈzeːən], versieht/versah/versehen [fɛɐˈziːt/fɛɐˈzaː/fɛɐˈzeːən], hat (A mit D) = opatriť, vybaviť
 2 V über|wachen [yːbɐˈvaxən], hat (A) = dohliadať na, sledovať, dohliadať
 2 V blenden [ˈblɛndən], hat (A) = oslepiť
-2 V ver|bergen [fɛɐˈbɛʁɡən], verbirgt/verbarg/verborgen [fɛɐˈbɪʁkt/fɛɐˈbaʁk/fɛɐˈbɔʁɡən], hat (A, sich A) = ukryť
+2 V bergen [ˈbɛʁɡən], birgt/barg/geborgen [bɪʁkt/baʁk/ɡəˈbɔʁɡən], hat (A) = zachrániť, vyprostiť, skrývať (v sebe)
+- 2 V ver|bergen [fɛɐˈbɛʁɡən], verbirgt/verbarg/verborgen [fɛɐˈbɪʁkt/fɛɐˈbaʁk/fɛɐˈbɔʁɡən], hat (A, sich A) = ukryť
 2 V blinken [ˈblɪŋkən], hat = blikať
 3 V starren [ˈʃtaʁən], hat (auf A, in A) = zízať, civieť, hľadieť
 - 3 V an_starren [ˈanʃtaʁən], hat (A) = zízať na, uprene sa pozerať
@@ -172,7 +173,7 @@
 - 3 N die Färbung [ˈfɛʁbʊŋ], Färbungen = zafarbenie
 - 3 V ent|färben [ɛntˈfɛʁbən], hat (A, sich A) = odfarbiť
 - 3 V um_färben [ˈʊmfɛʁbən], hat (A) = prefarbiť
-1 AN rot [ʁoːt] = červený
+1 AN rot [ʁoːt], röter/am rötesten = červený
 - 3 AN röt|lich [ˈʁøːtlɪç] = červenkastý
 - 3 AN purpur|rot [ˈpʊʁpuːɐʁoːt] = purpurový, karmínový
 - 3 AN scharlach|rot [ˈʃaʁlaxʁoːt] = šarlátový

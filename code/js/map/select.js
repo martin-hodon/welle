@@ -3,7 +3,7 @@
 import { S } from "./state.js";
 import { mode } from "./style.js";
 import { $, on, trees, index, GAME_ZOOM, MAX_ZOOM, fmt, make } from "./state.js";
-import { setup, eachPoint, Map0 } from "./geom.js";
+import { setup, eachPoint, Map0, arcsOf, arcPoints, geoAt } from "./geom.js";
 import { dayText, showDay, histDay, setDay, histOn, histFeature, pxKm } from "./history.js";
 import { query, draw } from "./view.js";
 import { visible } from "./labels.js";
@@ -41,6 +41,7 @@ export function select(e, { fly: flyTo = true } = {}) {
   const kids = e.cat === "area" && e.mask === "water" ? waterParts(e.feats) : [];   // (2026-12-12: a sea with its parts -- the Indian Ocean with the Arabian Sea -- data/map/seas.csv part_of)
   const all = kids.length ? [...e.feats, ...kids] : e.feats;
   S.sel = { ...e, feats: all, geom: collect(all), at: e.at || d3.geoCentroid(collect(e.feats)) };
+  if (e.cat === "area" && e.mask === "water") S.sel.edgeAt = waterEdge(all);
   if (e.cat === "river") {                                          // (2026-12-10: the lakes it flows through -- its children -- selected with it)
     const p = e.feats[0].properties, want = new Set(p.lakes || []);
     const lakes = want.size ? Map0.lakes.filter((f) => want.has(f.properties.wikidata) || want.has(f.properties.name)) : [];
@@ -56,6 +57,9 @@ export function select(e, { fly: flyTo = true } = {}) {
   else if (e.layer === "events" || (e.cat === "point" && e.span)) S.war = eventWars(S.src.events.features.indexOf(e.feats[0]), info, chooseWar);
   if (e.alt && norm(e.alt) !== norm(e.name)) info.append(make("div", { className: "kind", textContent: e.alt }));
   if (e.cat === "area" && e.mask === "water") seaFamily(e, kids, info);
+  const on = e.cat === "point" && e.src === "cities" ? e.feats?.[0]?.properties?.rivers : null;   // (the rivers it sits on: data/map/cities.*.csv `rivers`, 2026-12-19)
+  if (on) { const river = (n) => index.find((x) => x.cat === "river" && x.name === n);
+    info.append(links(on.split(";").map((n) => ({ name: n.trim() })), "on: ", (m) => chooseEntry(river(m.name)))); }
   if (e.union) unionInfo(e, info);
   else if (e.cat === "country") memberOf(e.feats[0].properties.iso, info);
   const fc = flagCode(e);
@@ -190,7 +194,7 @@ export function hitsAt(ll, px) {
     if (x) hits.unshift(x);
   }
   if (on("currents")) { const ci = currentAt(px), x = ci != null && index.find((y) => y.cat === "current" && y.current === ci); if (x) hits.unshift(x); }   // (an ocean current near)
-  const areas = byLayer("areas").filter((x) => x.feats.length === 1 && (x.mask === "water") !== onLand && inside(x));   // (a sea has no holes for its islands)
+  const areas = byLayer("areas").filter((x) => x.feats.every((f) => f.properties === x.feats[0].properties) && (x.mask === "water") !== onLand && inside(x));   // (a sea has no holes for its islands)
   areas.sort((a, b) => a.weight - b.weight);                        // (the smallest first: a gulf before its ocean)
   hits.push(...areas);
   // rivers passing within 8 pixels
@@ -260,6 +264,36 @@ function waterParts(feats) {
   for (const f of Map0.areas) if (f.properties.mask === "water" && f.properties.part_of) parent.set(f.properties.name, f.properties.part_of);
   const within = (n) => { for (let k = 0; n && k < 12; k++) { n = parent.get(n); if (names.has(n)) return true; } return false; };
   return Map0.areas.filter((f) => !feats.includes(f) && f.has() && f.properties.mask === "water" && within(f.properties.name));
+}
+// A WATER AREA'S OUTLINE (2026-12-19, the user's: "ocean/sea/similar water area should have only outer boundary" and "when
+// selecting water area do not draw inner boundaries between its children, only overall outer area"): of the rings of the
+// sea and its parts, the arcs that only one of them has (an arc two of them share is a line between the sea and its own
+// part), and of those only the outer rings' -- a hole is an island in it, drawn on top as land, not outlined as the sea's.
+// A hole as big as a continent (the Southern Ocean round Antarctica) is the sea's shore and is kept. Per copy (lv), once.
+const SHORE_HOLE = 5e6 / 6371 ** 2;                                  // (5 million km², in steradians: Antarctica, Australia; not Greenland)
+function waterEdge(feats) {
+  const at = new Map();
+  return (lv) => {
+    if (at.has(lv)) return at.get(lv);
+    const uses = new Map(), outer = [], shells = [];
+    feats.forEach((f, fi) => { if (!f.o || !f.has(lv)) return; const T = geoAt(f.o, lv).T;
+      for (const poly of arcsOf(f, lv)) poly.forEach((ring, k) => {
+        for (const a of ring) { const key = T; if (!uses.has(key)) uses.set(key, new Map()); const u = uses.get(key), r = a < 0 ? ~a : a; u.set(r, (u.get(r) ?? 0) + 1); }
+        if (k === 0) { outer.push([T, ring, fi]); const pts = ring.flatMap((a) => arcPoints(T, a));
+          if (pts.length >= 4) { let g = { type: "Polygon", coordinates: [pts] }; if (d3.geoArea(g) > 2 * Math.PI) g = { type: "Polygon", coordinates: [pts.slice().reverse()] }; shells.push([fi, g]); }
+          return; }
+        const pts = ring.flatMap((a) => arcPoints(T, a)), sr = pts.length >= 4 ? d3.geoArea({ type: "Polygon", coordinates: [pts] }) : 0;
+        if (Math.min(sr, 4 * Math.PI - sr) >= SHORE_HOLE) outer.push([T, ring, -1]);
+      }); });
+    const lines = [];
+    for (const [T, ring, fi] of outer) { let cur = null;
+      for (const a of ring) { if (uses.get(T).get(a < 0 ? ~a : a) > 1) { cur = null; continue; }
+        const p = arcPoints(T, a); if (cur) cur.push(...p.slice(1)); else lines.push(cur = Object.assign(p, { fi })); } }
+    // (a part drawn over its sea, sharing no line with it -- the Sargasso Sea in the Atlantic -- is inside the selection: its edge is not the outline)
+    const inside = (l) => { const m = l[l.length >> 1]; return shells.some(([gi, g]) => gi !== l.fi && d3.geoContains(g, m)); };
+    const g = { type: "MultiLineString", coordinates: lines.filter((l) => l.length >= 2 && !inside(l)) };
+    at.set(lv, g); return g;
+  };
 }
 function seaFamily(e, kids, info) {
   const p = e.feats[0].properties, area = (n) => index.find((x) => x.cat === "area" && x.name === n && x.mask === "water");

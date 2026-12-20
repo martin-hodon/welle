@@ -3,56 +3,56 @@
 # shapes: its rows in generated/map/world.txt ("areas 12": @areas, row 12)
 # every row: mask water
 # main: the rows moved here by hand from the .more.csv beside it -- the most important; the page reads this file first
-name,kind,area_km2,lon,lat,part_of,name_en,wikidata,rank,area_all_km2,keep,shapes
-Philippine Sea,sea,5.5M,133.31,17.603,Pacific Ocean,,Q159183,1,5.5M,,areas 8
-Arabian Sea,sea,4.1M,63.51,13.282,Indian Ocean,,Q58705,1,5.3M,,areas 13
-Coral Sea,sea,3.6M,157.048,-18.67,Pacific Ocean,,Q82931,1,3.6M,,areas 288
-Tasman Sea,sea,3.4M,160.582,-40.108,Indian Ocean,,Q33254,1,3.4M,,areas 10
-South China Sea,sea,3.1M,114.731,13.959,,,Q37660,1,3.1M,,areas 12
-Sargasso Sea,sea,3M,-57.46,27.61,Atlantic Ocean,,Q169274,2,3M,,areas 279
-Caribbean Sea,sea,2.8M,-78.503,13.713,,,Q1247,1,2.8M,,areas 15
-Bering Sea,sea,2.2M,-175.505,56.684,Pacific Ocean,,Q44725,2,2.3M,,areas 111
-Bay of Bengal,bay,2M,86.547,12.651,Indian Ocean,,Q38684,1,2.6M,,areas 11
-Mediterranean Sea,sea,1.6M,28.861,33.59,,,Q4918,1,2M,,areas 286
-Norwegian Sea,sea,1.6M,0.962,66.825,,,Q47545,2,1.6M,,areas 28
-Sea of Okhotsk,sea,1.5M,149.513,52.925,,,Q41602,1,1.5M,,areas 23
-Gulf of Mexico,gulf,1.4M,-92.876,25.256,,,Q12630,1,1.6M,,areas 16
-Mozambique Channel,channel,1.4M,39.426,-21.285,Indian Ocean,,Q165100,2,1.4M,,areas 33
-Sea of Japan,sea,960k,133.676,39.166,,,Q27092,1,970k,,areas 289
-Laccadive Sea,sea,810k,75.349,5.718,Arabian Sea,,Q544914,2,840k,,areas 51
-Hudson Bay,bay,770k,-86.243,59.569,,,Q3040,1,770k,,areas 18
-East China Sea,sea,730k,125.775,29.516,,,Q45341,2,740k,,areas 45
-Gulf of Guinea,gulf,640k,4.284,2.927,Atlantic Ocean,,Q41430,2,720k,,areas 34
-Andaman Sea,sea,620k,95.453,9.929,Bay of Bengal,,Q47632,2,650k,,areas 43
-Weddell Sea,sea,590k,-56.045,-76.016,Southern Ocean,,Q173343,1,590k,,areas 24
-Java Sea,sea,550k,109.657,-4.857,,,Q49364,2,590k,,areas 42
-Ross Sea,sea,530k,-169.81,-77.501,Southern Ocean,,Q164466,1,620k,,areas 287
-North Sea,sea,500k,2.226,56.942,,,Q1693,2,500k,,areas 38
-Red Sea,sea,440k,40.434,17.297,,,Q23406,1,440k,,areas 22
-Black Sea,sea,420k,31.249,43.595,,,Q166,1,420k,,areas 7
-Yellow Sea,sea,370k,123.858,35.01,,,Q37960,2,370k,,areas 44
-Gulf of Thailand,gulf,300k,102.215,8.966,,,Q131217,2,300k,,areas 50
-Gulf of Carpentaria,gulf,290k,139.05,-14.328,,,Q180844,3,290k,,areas 65
-Gulf of Aden,gulf,260k,49.559,12.888,Arabian Sea,,Q41837,3,260k,,areas 59
-Gulf of Saint Lawrence,gulf,240k,-60.488,48.62,,,Q169523,4,240k,,areas 79
-Persian Gulf,gulf,240k,52.982,25.537,,,Q34675,1,240k,,areas 25
-Bay of Biscay,bay,220k,-4.536,45.635,Atlantic Ocean,,Q41573,2,220k,,areas 32
-Tyrrhenian Sea,sea,220k,11.557,39.969,,,Q38882,3,220k,,areas 61
-Baltic Sea,sea,210k,20.424,58.279,,,Q545,2,210k,,areas 36
-Strait of Malacca,strait,200k,98.487,6.198,,,Q48359,4,200k,,areas 86
-Golfo de California,gulf,170k,-108.988,24.429,,Gulf of California,Q132811,3,170k,,areas 66
-Ionian Sea,sea,170k,18.573,38.172,Mediterranean Sea,,Q37495,4,170k,,areas 78
-Adriatic Sea,sea,140k,15.125,43.015,,,Q13924,3,140k,,areas 73
-Aegean Sea,sea,120k,24.985,38.952,,,Q34575,4,120k,,areas 100
-Gulf of Bothnia,gulf,120k,19.739,61.898,,,Q122574,3,120k,,areas 72
-Gulf of Oman,gulf,110k,59.61,24.25,Arabian Sea,,Q79948,3,110k,,areas 60
-English Channel,channel,96k,-2.834,49.711,,,Q34640,3,96k,,areas 69
-Korea Strait,strait,90k,128.077,33.681,,,Q52052,4,90k,,areas 290
-Balearic Sea,sea,79k,1.562,40.077,Mediterranean Sea,,Q200712,4,79k,,areas 99
-Sea of Crete,sea,75k,23.983,36.442,,,Q193149,5,75k,,areas 171
-Irish Sea,sea,50k,-5.352,53.503,,,Q41735,2,50k,,areas 41
-Taiwan Strait,strait,48k,119.416,24.177,,,Q127031,4,48k,,areas 91
-Sea of Azov,sea,39k,37.112,46.09,,,Q35000,5,39k,,areas 63
-Gulf of Finland,gulf,30k,27.192,60.001,,,Q14686,4,30k,,areas 68
-Bristol Channel,channel,21k,-5.387,51.063,,,Q188203,4,21k,,areas 39
-Sea of Marmara,sea,11k,28.227,40.738,,,Q35367,6,11k,,areas 211
+name,kind,area_km2,lon,lat,part_of,name_en,rank,area_all_km2,shapes,wikidata,keep
+Philippine Sea,sea,5.5M,133.31,17.603,Pacific Ocean,,1,6.5M,areas 8,Q159183,
+Arabian Sea,sea,4.1M,63.51,13.282,Indian Ocean,,1,5.3M,areas 13,Q58705,
+Coral Sea,sea,3.6M,157.048,-18.67,Pacific Ocean,,1,3.6M,areas 288,Q82931,
+Tasman Sea,sea,3.4M,160.582,-40.108,Indian Ocean,,1,3.4M,areas 10,Q33254,
+South China Sea,sea,3.1M,114.731,13.959,,,1,3.1M,areas 12,Q37660,
+Sargasso Sea,sea,3M,-57.46,27.61,Atlantic Ocean,,2,3M,areas 279,Q169274,
+Caribbean Sea,sea,2.8M,-78.503,13.713,,,1,2.8M,areas 15,Q1247,
+Bering Sea,sea,2.2M,-175.505,56.684,Pacific Ocean,,2,2.3M,areas 111,Q44725,
+Bay of Bengal,bay,2M,86.547,12.651,Indian Ocean,,1,2.6M,areas 11,Q38684,
+Mediterranean Sea,sea,1.6M,28.861,33.59,,,1,2.4M,areas 286,Q4918,
+Norwegian Sea,sea,1.6M,0.962,66.825,,,2,1.6M,areas 28,Q47545,
+Sea of Okhotsk,sea,1.5M,149.513,52.925,,,1,1.5M,areas 23,Q41602,
+Gulf of Mexico,gulf,1.4M,-92.876,25.256,,,1,1.6M,areas 16,Q12630,
+Mozambique Channel,channel,1.4M,39.426,-21.285,Indian Ocean,,2,1.4M,areas 33,Q165100,
+Sea of Japan,sea,960k,133.676,39.166,,,1,970k,areas 289,Q27092,
+Laccadive Sea,sea,810k,75.349,5.718,Arabian Sea,,2,840k,areas 51,Q544914,
+Hudson Bay,bay,770k,-86.243,59.569,,,1,770k,areas 18,Q3040,
+East China Sea,sea,730k,125.775,29.516,Philippine Sea,,2,740k,areas 45,Q45341,
+Gulf of Guinea,gulf,640k,4.284,2.927,Atlantic Ocean,,2,720k,areas 34,Q41430,
+Andaman Sea,sea,620k,95.453,9.929,Bay of Bengal,,2,650k,areas 43,Q47632,
+Weddell Sea,sea,590k,-56.045,-76.016,Southern Ocean,,1,590k,areas 24,Q173343,
+Java Sea,sea,550k,109.657,-4.857,,,2,600k,areas 42,Q49364,
+Ross Sea,sea,530k,-169.81,-77.501,Southern Ocean,,1,620k,areas 287,Q164466,
+North Sea,sea,500k,2.226,56.942,,,2,500k,areas 38,Q1693,
+Red Sea,sea,440k,40.434,17.297,,,1,440k,areas 22,Q23406,
+Black Sea,sea,420k,31.249,43.595,,,1,420k,areas 7,Q166,
+Yellow Sea,sea,370k,123.858,35.01,,,2,370k,areas 44,Q37960,
+Gulf of Thailand,gulf,300k,102.215,8.966,,,2,300k,areas 50,Q131217,
+Gulf of Carpentaria,gulf,290k,139.05,-14.328,,,3,290k,areas 65,Q180844,
+Gulf of Aden,gulf,260k,49.559,12.888,Arabian Sea,,3,260k,areas 59,Q41837,
+Gulf of Saint Lawrence,gulf,250k,-60.488,48.62,,,4,250k,areas 79,Q169523,
+Persian Gulf,gulf,240k,52.982,25.537,,,1,240k,areas 25,Q34675,
+Tyrrhenian Sea,sea,240k,11.557,39.969,Mediterranean Sea,,3,240k,areas 61,Q38882,
+Bay of Biscay,bay,220k,-4.536,45.635,Atlantic Ocean,,2,220k,areas 32,Q41573,
+Baltic Sea,sea,210k,20.424,58.279,,,2,230k,areas 36,Q545,
+Strait of Malacca,strait,200k,98.487,6.198,,,4,200k,areas 86,Q48359,
+Ionian Sea,sea,190k,18.573,38.172,Mediterranean Sea,,4,190k,areas 78,Q37495,
+Golfo de California,gulf,170k,-108.988,24.429,,Gulf of California,3,170k,areas 66,Q132811,
+Adriatic Sea,sea,140k,15.125,43.015,,,3,140k,areas 73,Q13924,
+Aegean Sea,sea,120k,24.985,38.952,,,4,120k,areas 100,Q34575,
+Gulf of Bothnia,gulf,120k,19.739,61.898,,,3,120k,areas 72,Q122574,
+Gulf of Oman,gulf,110k,59.61,24.25,Arabian Sea,,3,110k,areas 60,Q79948,
+English Channel,channel,96k,-2.834,49.711,,,3,96k,areas 69,Q34640,
+Korea Strait,strait,91k,128.077,33.681,,,4,91k,areas 290,Q52052,
+Sea of Crete,sea,85k,23.983,36.442,Mediterranean Sea,,5,85k,areas 171,Q193149,
+Balearic Sea,sea,83k,1.562,40.077,Mediterranean Sea,,4,83k,areas 99,Q200712,
+Taiwan Strait,strait,58k,119.416,24.177,,,4,58k,areas 91,Q127031,
+Irish Sea,sea,50k,-5.352,53.503,,,2,50k,areas 41,Q41735,
+Sea of Azov,sea,39k,37.112,46.09,,,5,39k,areas 63,Q35000,
+Gulf of Finland,gulf,30k,27.192,60.001,,,4,30k,areas 68,Q14686,
+Bristol Channel,channel,21k,-5.387,51.063,,,4,21k,areas 39,Q188203,
+Sea of Marmara,sea,11k,28.227,40.738,,,6,11k,areas 211,Q35367,

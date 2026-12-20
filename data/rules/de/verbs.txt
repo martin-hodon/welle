@@ -25,7 +25,7 @@ wollen.present = will [vɪl] | willst [vɪlst] | will [vɪl] | wollen [ˈvɔlən
 dürfen.present = darf [daʁf] | darfst [daʁfst] | darf [daʁf] | dürfen [ˈdʏʁfən] | dürft [dʏʁft] | dürfen [ˈdʏʁfən]
 mögen.present  = mag [maːk] | magst [maːkst] | mag [maːk] | mögen [ˈmøːɡən] | mögt [møːkt] | mögen [ˈmøːɡən]
 # KONJUNKTIV II (hätte, wäre, könnte, würde): these verbs' own forms; those of verb.subj2-own by rule.subj2 (käme,
-# ginge, fände); every other verb takes würde + infinitive
+# ginge, fände, bräuchte); every other verb takes würde + infinitive
 sein.subj2     = wäre [ˈvɛːʁə] | wärst [vɛːɐst] | wäre [ˈvɛːʁə] | wären [ˈvɛːʁən] | wärt [vɛːɐt] | wären [ˈvɛːʁən]
 haben.subj2    = hätte [ˈhɛtə] | hättest [ˈhɛtəst] | hätte [ˈhɛtə] | hätten [ˈhɛtən] | hättet [ˈhɛtət] | hätten [ˈhɛtən]
 werden.subj2   = würde [ˈvʏʁdə] | würdest [ˈvʏʁdəst] | würde [ˈvʏʁdə] | würden [ˈvʏʁdən] | würdet [ˈvʏʁdət] | würden [ˈvʏʁdən]
@@ -54,70 +54,66 @@ separable       = zusammen [tsuˈzamən] | zurück [tsuˈʁʏk] | vorbei [foːɐ
 # (a separable prefix of two prefixes, written apart when it stands alone: stellt es wieder her)
 separable-apart = wiederher
 
-# the PRESENT, from the infinitive
+# ---- THE REGULAR FORMS: a STEM, an ending a person -- one standard row a form -- and the JOINS of a stem and its
+# ending that hold in every form (the e of arbeitest, the -n of knien). The irregular verbs' stems are the dictionary's
+# (sprach, brachte; listed in irregular-verbs.txt).
+
+# the STEM, from the infinitive: its -en cut; -n after ie, after el/er and in tun (knie, sammel, wander, tu)
+RULE.STEM:
+*       = -en -> -
+*ien    = -n [ən] -> -
+*[lru]n = -n -> -
+
+# the ENDINGS of each form: `stem ->` from the stem above
 RULE.PRESENT:
-*             = -en -> -e | -st | -t | -en | -t | -en
-*ien          = -n [ən] -> - | -st | -t | -n [ən] | -t | -n [ən]
-*{e-insert}en = -en -> . | -est | -et | . | -et | .
-*{s-sound}en  = -en -> . | -t | . | . | . | .
-*[lru]n       = -n -> -e | -st | -t | -n | -t | -n
-*eln          = -eln -> -le | . | . | . | . | .
-#   (kommen; knien: ich knie; arbeiten: du arbeitest, er atmet; lesen: du liest; sammeln: ich sammle; wandern: wir wandern)
+* = stem -> -e | -st | -t | -en | -t | -en
 
-# the weak PAST, from the infinitive; the strong past from the dictionary's past (sprach, fand, las, schrie); a mixed
-# verb's (brachte, dachte) from its own past
+# the PAST and the KONJUNKTIV II: the er-form -- the weak past from the stem (er sagte), a strong or mixed verb's the
+# dictionary's (er kam, er brachte), the Konjunktiv II from that past with the umlaut (er käme, er brächte; ging ->
+# ginge) -- then every person from it (PAST-PERSONS)
 RULE.PAST:
-*             = -en -> -te | -test | -te | -ten | -tet | -ten
-*ien          = -n [ən] -> -te | -test | -te | -ten | -tet | -ten
-*{e-insert}en = -en -> -ete | -etest | -ete | -eten | -etet | -eten
-*[lru]n       = -n -> -te | -test | -te | -ten | -tet | -ten
-
-RULE.PAST-STRONG:
-*           = -> - | -st | - | -en | -t | -en
-*{e-insert} = -> . | -est | . | . | -et | .
-*{sibilant} = -> . | -est | . | . | . | .
-*ie         = -> . | . | . | -n [ən] | . | -n [ən]
-
-RULE.PAST-MIXED:
-* = -te -> -te | -test | -te | -ten | -tet | -ten
-#   (du fandest, ihr fandet; du lasest, du wuschest; wir schrien; du brachtest)
-
-# the PARTICIPLE's ending (its ge- by the stress: the code), from the infinitive
-RULE.PARTICIPLE:
-*             = -en -> -t
-*ien          = -n [ən] -> -t
-*{e-insert}en = -en -> -et
-*[lru]n       = -n -> -t
-
-# KONJUNKTIV I, from the infinitive (er sei: paradigm.sein.subj1)
-RULE.SUBJ1:
-*      = -en -> -e | -est | -e | -en | -et | -en
-*ien   = -n [ən] -> - | -st | - | -n [ən] | -t | -n [ən]
-*eln   = -eln -> -le | . | -le | . | . | .
-*[lr]n = -n -> -e | -st | -e | -n | -t | -n
-*un    = -n -> -e | -est | -e | -en | -et | -en
-#   (er komme; er knie; er sammle, du sammelst; er wandere, ihr wandert; er tue)
-
-# KONJUNKTIV II, from the dictionary's past with the umlaut (kam -> käme, fand -> fände, ging -> ginge, sah -> sähe; a
-# mixed verb's: brachte -> brächte) -- for the verbs that keep their own in everyday German; the rest: würde + infinitive
-VERB:
-subj2-own = kommen | gehen | geben | bleiben | lassen | finden | liegen | sitzen | stehen | tun | halten | heißen | sehen | ziehen | bringen | denken
+* = stem -> -te
 
 RULE.SUBJ2:
-* = umlaut -> -e | -est | -e | -en | -et | -en
+* = umlaut -> -e
 
-RULE.SUBJ2-MIXED:
-* = umlaut -te -> -te | -test | -te | -ten | -tet | -ten
+RULE.PAST-PERSONS:
+* = -> - | -st | - | -en | -t | -en
 
-# the IMPERATIVE for du, from the infinitive (a changed stem -- sprich! -- from the dictionary: the code)
+# the PARTICIPLE's ending (its ge- by the stress: the code)
+RULE.PARTICIPLE:
+* = stem -> -t
+
+# KONJUNKTIV I (er sei: paradigm.sein.subj1)
+RULE.SUBJ1:
+* = stem -> -e | -est | -e | -en | -et | -en
+
+# the Konjunktiv II of its own for the verbs that keep it in everyday German; the rest: würde + infinitive
+VERB:
+# (a verb's own er-form in brackets where it is not its past with the umlaut: stünde, more common than stände; a weak
+#  verb's from its weak past: brauchte -> bräuchte)
+subj2-own = kommen | gehen | geben | bleiben | lassen | finden | liegen | stehen (stünde [ˈʃtʏndə]) | tun | heißen | sehen | brauchen
+
+# the IMPERATIVE for du (a changed stem -- sprich! -- from the dictionary: the code)
 RULE.IMPERATIVE:
-*             = -en -> -
-*ien          = -n [ən] -> -
-*{e-insert}en = -en -> -e
-*eln          = -eln -> -le
-*ern          = -n -> -e
-*un           = -n -> -
-#   (komm! knie! arbeite! atme! sammle! wandere! tu!)
+* = stem -> -
+
+# the JOINS: `stem + ending = stem + ending` -- `*` the rest as it is; a stem's `*pattern` as a rule's (|n: its
+# infinitive's cut was -n); an ending's -[st]* one beginning with s or t, -e* one beginning with e, - none; `in KIND`
+# only in those forms. Tried in their order on every form, each on what the ones before left.
+JOIN:
+*{e-insert} + -[st]* = * + -e*
+*{sibilant} + -st    = * + -est in past-persons
+*{s-sound} + -st     = * + -t
+*{e-insert} + -      = * + -e in imperative
+*[lr]|n + -          = * + -e in imperative
+*ie + -en            = * + -n [ən]
+*(e|ie) + -e*        = * + -*
+*u|n + -en           = * + -n in present
+*[lr]|n + -e[nst]*   = * + -*
+*el|n + -e           = *l + -e
+#   (du arbeitest, er atmet, er arbeitete, gearbeitet, du fandest; du lasest, du wuschest; du liest, du heißt, du
+#    tanzt; arbeite! atme!; wandere! sammle!; wir knien, wir schrien; ich knie, er brächte, wir brachten; wir tun; wir wandern, ihr sammelt; ich sammle)
 
 # ---- THE TENSES, MOODS AND VOICES: each a chain of verbs -- the finite one first (in its person), then what it asks of
 # the verb below it. A part:
@@ -140,12 +136,15 @@ future2    = werden.present + part + aux
 
 # KONJUNKTIV I for what someone said (er sagt, er sei krank) -- where it is the same as the present (ich habe, wir
 # kommen) the sentences take the Konjunktiv II; KONJUNKTIV II for what is not real (wenn ich Zeit hätte ...)
+# (KONJUNKTIV II FUTURE: würde + the infinitive -- what a verb without its own Konjunktiv II says for its present too)
 TENSE.SUBJUNCTIVE:
 example    = machen | kommen (ist)
 subj1      = verb.subj1
 subj1-past = aux.subj1 + part
+subj1-future = werden.subj1 + inf
 subj2      = verb.subj2 / werden.subj2 + inf
 subj2-past = aux.subj2 + part
+subj2-future = werden.subj2 + inf
 
 # the PASSIVE: werden + the participle, its perfect with sein + worden (das Haus wird gebaut, ist gebaut worden); the
 # state passive: sein + the participle (das Haus ist gebaut)
@@ -156,5 +155,27 @@ past       = werden.past + part
 perfect    = sein.present + part + worden
 pluperfect = sein.past + part + worden
 future     = werden.present + part + werden
-subj2      = werden.subj2 + part
+future2    = werden.present + part + worden + sein
 state      = sein.present + part
+
+# the PASSIVE's subjunctive: in reported speech (es werde gebaut), not real (es würde gebaut, es wäre gebaut worden)
+TENSE.PASSIVE-SUBJUNCTIVE:
+example    = machen
+subj1      = werden.subj1 + part
+subj2      = werden.subj2 + part
+subj2-past = sein.subj2 + part + worden
+
+# how much each tense is USED: spoken or written where one way predominates, rare where it is rare in both (the
+# Rules view shows it after the tense's name); a tense not here is common in both
+TENSE.USE:
+indicative.past        = written
+indicative.perfect     = spoken
+indicative.future2     = rare
+subjunctive.subj1        = written
+subjunctive.subj1-past   = written
+subjunctive.subj1-future = written
+passive.past        = written
+passive.pluperfect  = written
+passive.future      = written
+passive.future2     = rare
+passive-subjunctive.subj1 = written

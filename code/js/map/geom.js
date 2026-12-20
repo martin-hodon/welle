@@ -132,7 +132,7 @@ export const joined = (T, arcs) => { const q = []; for (const a of arcs) { const
 export function shape(f, lv = 0) {                                         // (GeoJSON, made anew)
   if (!f.has(lv)) return null;
   const T = geoAt(f.o, lv).T, A = arcsOf(f, lv);
-  if (f.o.kind === "polygon") return { type: "MultiPolygon", coordinates: A.map((p) => p.map((r) => joined(T, r))) };
+  if (f.o.kind === "polygon") return { type: "MultiPolygon", coordinates: A.map((p) => p.map((r) => joined(T, r)).filter((r) => r.length >= 4)).filter((p) => p.length) };   // (a ring of no points -- a bay simplified to nothing at the copy shown, St. Helena Bay: d3's clip throws on it, and a sea with it among its parts, the Atlantic, stopped every frame before the land was drawn, 2026-12-19)
   return A.length === 1 ? { type: "LineString", coordinates: joined(T, A[0]) } : { type: "MultiLineString", coordinates: A.map((l) => joined(T, l)) };
 }
 // what the canvas gets from the projection (d3.geoPath's own, for a canvas)

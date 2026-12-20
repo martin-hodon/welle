@@ -67,6 +67,13 @@ DEM_SEA_KM = 30.0     # (dem_fill: a river with an end this near the coast drain
 DEM_KM_MIN, DEM_KM_MAX, DEM_UP, DEM_RIDGE, DEM_WIND, DEM_RELIEF = 3.0, 120.0, 30.0, 150.0, 1.8, 40.0   # (dem_fill: the gaps it takes, the leeway up, the ridge, the winding)     # ...when it passes this near both ends
 BRIDGE_BIG_KM = 40.0  # (a great river's gap -- under a dam OSM maps no way below: the Ping's at Bhumibol)     # a river's free downstream end this near a free start of its own further on (ahead of it): bridged straight       # ...and along ways of any name this far, to the river's own line further down or the river it flows into
 STEP_KM = 0.5        # the samples along a line, for the distances
+TRUNK_PART_KM = 30.0 # a part of a river this long (cut from its trunk by a reservoir) is laid in the river's turn, as its trunk
+# (2026-12-17, the user's: "the Red River should end up in a branch of the Mississippi, but there is no connection --
+# near the Lower Old River") HEAD LINKS: a river that leaves another (a distributary: the Atchafalaya leaves the
+# Mississippi through the Lower Old River, ~10 km) is drawn from it -- its head carried along OSM's ways of the link's
+# name (local/map/work/water_tiles/) to the line of the river it leaves. (its item, the link's OSM names, the item it leaves)
+HEAD_LINKS = [("Q753931", ("Lower Old River",), "Q1497")]
+LINK_KM = 30.0
 CELL = SEP_KM / R    # the index's cells (on the unit sphere)
 T0 = time.time()
 
@@ -253,8 +260,14 @@ def network(lines):
     for rid, c, ks, _ in tr:
         if c is not None and km(c) > main.get(rid, (0,))[0]:
             main[rid] = (km(c), id(c))
+    # (2026-12-17, the user's: "the Missouri has a gap near the Grand River", "a gap in the Colorado near the Gunnison") A
+    # RIVER'S OTHER LONG PARTS IN ITS OWN TURN: its ways broken by a reservoir (the lower Missouri below the Gavins Point
+    # dam, the Colorado above Lake Powell) are parts of their own; only its longest was a trunk, the rest waited with
+    # the pieces, and a tributary's trunk laid before them took their stretch (the Grand River 15 km down the Missouri to
+    # the Chariton, the Gunnison 4 km down the Colorado). A part of TRUNK_PART_KM or more goes with its river's trunk.
+    big_part = lambda rid, c: main[rid][1] == id(c) or km(c) >= TRUNK_PART_KM
     todo = [(c, rid, True, ks) for rid, c, ks, _ in sorted(tr, key=lambda x: (-river_km.get(x[0], 0), -km(x[1]) if x[1] is not None else 0))
-            if c is not None and main[rid][1] == id(c)]
+            if c is not None and big_part(rid, c)]
     # (a part that goes on from its trunk's end -- a gap of a few hundred metres in the river's ways: the Sarthe's last
     #  39 km to Angers -- is the trunk going on)
     ends = collections.defaultdict(list)
@@ -262,7 +275,7 @@ def network(lines):
         ends[rid] += [c[0], c[-1]]
     def goes_on(c, rid):
         return any(km(np.array([e, q])) < 1.0 for e in ends[rid] for q in (c[0], c[-1]))
-    todo += sorted([(c, rid, goes_on(c, rid), ks) for rid, c, ks, _ in tr if c is not None and main[rid][1] != id(c)] +
+    todo += sorted([(c, rid, goes_on(c, rid), ks) for rid, c, ks, _ in tr if c is not None and not big_part(rid, c)] +
                    [(lines[k][0], rid, False, {k}) for rid, _, _, rest in tr for k in rest], key=lambda x: -km(x[0]))
     log(f"{len(lines):,} pieces of {len(props):,} rivers: {len(main):,} trunks, {len(todo) - len(main):,} other pieces (and trunks of the smaller parts)")
     idx, kept, inserts, attached, used = Index(), [], collections.defaultdict(list), set(), set()
@@ -1667,6 +1680,62 @@ def unshadow(kept, props):
         f"{cut} lines ended where they meet the larger river they ran along")
     return out
 
+def head_links(kept, props):
+    """HEAD_LINKS: each such river's line nearest the link prepended with the link's ways, from the line of the river it
+    leaves to the river's head (joins then puts that end onto the other's line)"""
+    from water import read_tile, TILE, TILES
+    if not os.path.exists(os.path.join(TILES, "done")):
+        log(f"head links: {TILES} missing -- skipped"); return kept
+    made = 0
+    for wd, names, from_wd in HEAD_LINKS:
+        mine = [L for L, (c, rid, _) in enumerate(kept) if props.get(rid, {}).get("wikidata") == wd]
+        other = [L for L, (c, rid, _) in enumerate(kept) if props.get(rid, {}).get("wikidata") == from_wd]
+        if not mine or not other:
+            log(f"head links: {wd} or {from_wd} not drawn -- skipped"); continue
+        L = min(mine, key=lambda L: min(km(np.array([kept[L][0][0, :2], kept[M][0][j, :2]])) for M in other for j in range(0, len(kept[M][0]), max(1, len(kept[M][0]) // 400))))
+        head = kept[L][0][0, :2]
+        i, j = int(np.floor(head[0] / TILE)), int(np.floor(head[1] / TILE))
+        ways = []
+        for di in (-1, 0, 1):
+            for dj in (-1, 0, 1):
+                for _s, g, _, name, _wd, w in read_tile(i + di, j + dj) if os.path.exists(os.path.join(TILES, f"{i + di}_{j + dj}.pkl")) else []:
+                    if g == "line" and name in names:
+                        c = shapely.get_coordinates(shapely.from_wkb(w))
+                        if km(np.array([c[0], head])) < LINK_KM or km(np.array([c[-1], head])) < LINK_KM:
+                            ways.append(c)
+        if not ways:
+            log(f"head links: no way named {names} near {wd}'s head"); continue
+        # (the ways as a graph: from the head's node to the node nearest the other river's line)
+        gk = lambda q: (round(float(q[0]), 6), round(float(q[1]), 6))
+        adj = collections.defaultdict(list)
+        for c in ways:
+            adj[gk(c[0])].append((gk(c[-1]), c)); adj[gk(c[-1])].append((gk(c[0]), c[::-1]))
+        tline = shapely.MultiLineString([kept[M][0][:, :2] for M in other])
+        start = min(adj, key=lambda n: km(np.array([n, head])))
+        dist, back, h = {start: 0.0}, {}, [(0.0, start)]
+        while h:
+            d, u = heapq.heappop(h)
+            if d > dist[u]:
+                continue
+            for v, c in adj[u]:
+                if d + km(c) < dist.get(v, np.inf):
+                    dist[v] = d + km(c); back[v] = (u, c); heapq.heappush(h, (d + km(c), v))
+        goal = min(dist, key=lambda n: shapely.distance(shapely.Point(n), tline))
+        if goal == start:
+            log(f"head links: {names} reach nothing from {wd}'s head"); continue
+        parts, v = [], goal
+        while v != start:
+            u, c = back[v]; parts.append(c); v = u
+        path = np.vstack([parts[0][::-1]] + [q[::-1][1:] for q in parts[1:]])   # (goal -> start: with the flow)
+        near = shapely.ops.nearest_points(tline, shapely.Point(path[0]))[0]
+        link = np.vstack([[near.x, near.y], path, head[None]])
+        c, rid, trunk = kept[L]
+        extra = np.zeros((len(link), c.shape[1])); extra[:, :2] = link
+        kept[L] = (np.vstack([extra[:-1], c]), rid, trunk); made += 1
+        log(f"head links: {props[kept[L][1]].get('name')} drawn from the {props[kept[other[0]][1]].get('name')} along {names} ({km(link):.1f} km)")
+    return kept
+
+
 def unloop(kept):
     """(2026-12-09, the user's: "a river crosses itself, which shouldn't happen") A LINE CROSSING ITS OWN COURSE: joins,
     fills and the ways onward can lead a line round and back over itself (a channel joined at both its ends, a fill
@@ -1709,6 +1778,7 @@ def main():
         kept = dem_fill(kept, attached, water, props)
     if os.environ.get("RIVERNET_DUMP"):                     # (the network after the gap fills, for re-running the stages after them)
         import pickle; pickle.dump((kept, inserts, idx, props, attached), open(os.environ["RIVERNET_DUMP"], "wb"))
+    kept = head_links(kept, props)
     kept = arms(kept, water, props)
     kept = mouth_fill(kept, attached, water, props)
     kept = outlets(kept, attached, water, props)

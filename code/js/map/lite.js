@@ -66,7 +66,9 @@ export function parseLite(text, base, known) {
       e = lineEnd();
       if (e === pos) continue;
       if (!hasArcs) { if (wantProps) lines.push(text.slice(pos, e)); rows++; continue; }
-      let cut = text.lastIndexOf(",", e - 1); if (cut < pos) cut = pos - 1;
+      // (the arcs are the row's last cell: back from its end to its comma -- not lastIndexOf, which for a row with no
+      //  comma (an island's: its arcs only) searched back through the whole file, row after row: 1 s for the islands)
+      let cut = e - 1; while (cut >= pos && text.charCodeAt(cut) !== 44) cut--;
       if (byRow) { const r = +text.slice(pos, cut); while (idx <= r) start[idx++] = nr; }
       else { if (idx + 2 > start.length) { const b = new Int32Array(start.length * 2); b.set(start); start = b; } start[idx++] = nr; if (wantProps) lines.push(text.slice(pos, Math.max(cut, pos))); }
       rows++;

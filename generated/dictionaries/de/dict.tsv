@@ -4464,7 +4464,7 @@ cognitive/emotion	beunruhigt	0	3	AN		beunruhigt		bəˈʊnʁuːɪçt	be|unruhigt	
 cognitive/emotion	schockiert	0	3	AN		schockiert		ʃɔˈkiːɐt	schockiert						šokovaný				cognitive/emotion/surprise-and-fear	
 cognitive/emotion	verdutzen	0	3	V		verdutzen		fɛɐˈdʊtsən	ver|dutzen		hat			A	zaraziť				cognitive/emotion/surprise-and-fear	
 cognitive/emotion	verdutzt	0	3	AN		verdutzt		fɛɐˈdʊtst	ver|dutzt						zarazený				cognitive/emotion/surprise-and-fear	
-cognitive/emotion	bang	0	3	AN		bang		baŋ	bang			bänger/am bängsten			úzkostlivý				cognitive/emotion/surprise-and-fear	
+cognitive/emotion	bang	0	3	AN		bang		baŋ	bang						úzkostlivý				cognitive/emotion/surprise-and-fear	
 cognitive/emotion	bang	1	2	V		bangen		ˈbaŋən	bangen		hat			um A	strachovať sa | obávať sa | báť sa (o)				cognitive/emotion/joy-and-delight	
 cognitive/emotion	erschauern	0	3	V		erschauern		ɛɐˈʃaʊɐn	er|schauern		ist				zhroziť sa				cognitive/emotion/surprise-and-fear	
 cognitive/emotion	Beunruhigung	0	3	N	die	Beunruhigung	-	bəˈʊnʁuːɪɡʊŋ	Be|unruhigung						znepokojenie				cognitive/emotion/surprise-and-fear	
@@ -4692,9 +4692,10 @@ cognitive/mind-thought	Motiv	0	2	N	das	Motiv	Motive	moˈtiːf	Motiv						motív	
 cognitive/mind-thought	Motiv	1	2	N	die	Motivation	Motivationen	motivaˈtsjoːn	Motivation						motivácia				cognitive/mind-thought/thinking-and-ideas	
 cognitive/mind-thought	Motiv	1	3	AN		motiviert		motiˈviːɐt	motiviert						motivovaný				cognitive/mind-thought/thinking-and-ideas	
 cognitive/mind-thought	sich einbilden	0	2	V		sich einbilden		zɪç ˈaɪnbɪldən	sich ein·bilden		hat			D	predstaviť si				cognitive/mind-thought/thinking-and-ideas	
-cognitive/mind-thought	erwägen	0	3	V		erwägen		ɛɐˈvɛːɡən	er|wägen	erwägt/erwog/erwogen	hat				zvažovať | uvažovať o	ɛɐˈvɛːkt/ɛɐˈvoːk/ɛɐˈvoːɡən			cognitive/mind-thought/thinking-and-ideas	
-cognitive/mind-thought	erwägen	1	3	N	die	Erwägung	Erwägungen	ɛɐˈvɛːɡʊŋ	Er|wägung						zváženie | úvaha				cognitive/mind-thought/thinking-and-ideas	
-cognitive/mind-thought	erwägen	1	3	V		abwägen		ˈapvɛːɡən	ab·wägen		hat				zvážiť | posúdiť				cognitive/mind-thought/thinking-and-ideas	
+cognitive/mind-thought	wägen	0	3	V		wägen		ˈvɛːɡən	wägen	wägt/wog/gewogen	hat			A	vážiť | zvažovať	vɛːkt/voːk/ɡəˈvoːɡən			abstract/quantity-number/counting-measuring	
+cognitive/mind-thought	wägen	1	3	V		erwägen		ɛɐˈvɛːɡən	er|wägen	erwägt/erwog/erwogen	hat				zvažovať | uvažovať o	ɛɐˈvɛːkt/ɛɐˈvoːk/ɛɐˈvoːɡən			cognitive/mind-thought/thinking-and-ideas	
+cognitive/mind-thought	wägen	1	3	N	die	Erwägung	Erwägungen	ɛɐˈvɛːɡʊŋ	Er|wägung						zváženie | úvaha				cognitive/mind-thought/thinking-and-ideas	
+cognitive/mind-thought	wägen	1	3	V		abwägen		ˈapvɛːɡən	ab·wägen		hat				zvážiť | posúdiť				cognitive/mind-thought/thinking-and-ideas	
 cognitive/mind-thought	Intuition	0	3	N	die	Intuition	Intuitionen	ɪntuiˈtsjoːn	Intuition						intuícia		N logika		cognitive/mind-thought/thinking-and-ideas	
 cognitive/mind-thought	Intuition	1	3	AN		intuitiv		ɪntuiˈtiːf	intuitiv						intuitívny		AN analytický | AN logický		cognitive/mind-thought/thinking-and-ideas	
 cognitive/mind-thought	Intuition	1	3	AV		intuitiv		ɪntuiˈtiːf	intuitiv						intuitívne		AV analyticky | AV logicky		cognitive/mind-thought/thinking-and-ideas	
@@ -5081,7 +5082,8 @@ cognitive/perception	glänzen	1	3	N	der	Glanz	-	ɡlants	Glanz						lesk | žiara
 cognitive/perception	versehen	0	2	V		versehen		fɛɐˈzeːən	ver|sehen	versieht/versah/versehen	hat			A mit D	opatriť | vybaviť	fɛɐˈziːt/fɛɐˈzaː/fɛɐˈzeːən			cognitive/perception/seeing	
 cognitive/perception	überwachen	0	2	V		überwachen		yːbɐˈvaxən	über|wachen		hat			A	dohliadať na | sledovať | dohliadať				cognitive/perception/seeing	
 cognitive/perception	blenden	0	2	V		blenden		ˈblɛndən	blenden		hat			A	oslepiť				cognitive/perception/seeing	
-cognitive/perception	verbergen	0	2	V		verbergen		fɛɐˈbɛʁɡən	ver|bergen	verbirgt/verbarg/verborgen	hat			A | sich A	ukryť	fɛɐˈbɪʁkt/fɛɐˈbaʁk/fɛɐˈbɔʁɡən	V odhaliť | V nájsť | V objaviť | V ukázať		cognitive/perception/seeing	
+cognitive/perception	bergen	0	2	V		bergen		ˈbɛʁɡən	bergen	birgt/barg/geborgen	hat			A	zachrániť | vyprostiť | skrývať (v sebe)	bɪʁkt/baʁk/ɡəˈbɔʁɡən			abstract/relation-change/doing-and-using	
+cognitive/perception	bergen	1	2	V		verbergen		fɛɐˈbɛʁɡən	ver|bergen	verbirgt/verbarg/verborgen	hat			A | sich A	ukryť	fɛɐˈbɪʁkt/fɛɐˈbaʁk/fɛɐˈbɔʁɡən	V odhaliť | V nájsť | V objaviť | V ukázať		cognitive/perception/seeing	
 cognitive/perception	blinken	0	2	V		blinken		ˈblɪŋkən	blinken		hat				blikať				cognitive/perception/seeing	
 cognitive/perception	starren	0	3	V		starren		ˈʃtaʁən	starren		hat			auf A | in A	zízať | civieť | hľadieť				cognitive/perception/seeing	
 cognitive/perception	starren	1	3	V		anstarren		ˈanʃtaʁən	an·starren		hat			A	zízať na | uprene sa pozerať				cognitive/perception/seeing	
@@ -5190,7 +5192,7 @@ cognitive/perception	Farbe	1	3	AN		farblich		ˈfaʁplɪç	farb|lich						farebn�
 cognitive/perception	Farbe	1	3	N	die	Färbung	Färbungen	ˈfɛʁbʊŋ	Färbung						zafarbenie				cognitive/perception/colors	
 cognitive/perception	Farbe	1	3	V		entfärben		ɛntˈfɛʁbən	ent|färben		hat			A | sich A	odfarbiť				cognitive/perception/colors	
 cognitive/perception	Farbe	1	3	V		umfärben		ˈʊmfɛʁbən	um·färben		hat			A	prefarbiť				cognitive/perception/colors	
-cognitive/perception	rot	0	1	AN		rot		ʁoːt	rot						červený				cognitive/perception/colors	
+cognitive/perception	rot	0	1	AN		rot		ʁoːt	rot			röter/am rötesten			červený				cognitive/perception/colors	
 cognitive/perception	rot	1	3	AN		rötlich		ˈʁøːtlɪç	röt|lich						červenkastý				cognitive/perception/colors	
 cognitive/perception	rot	1	3	AN		purpurrot		ˈpʊʁpuːɐʁoːt	purpur|rot						purpurový | karmínový				cognitive/perception/colors	
 cognitive/perception	rot	1	3	AN		scharlachrot		ˈʃaʁlaxʁoːt	scharlach|rot						šarlátový				cognitive/perception/colors	
@@ -5314,7 +5316,7 @@ cognitive/will-character	Plan	1	3	AN		planbar		ˈplaːnbaːɐ	plan|bar						plá
 cognitive/will-character	versuchen	0	1	V		versuchen		fɛɐˈzuːxən	ver|suchen		hat				skúsiť | pokúsiť sa				cognitive/will-character/plans-and-decisions	
 cognitive/will-character	versuchen	1	1	N	der	Versuch	Versuche	fɛɐˈzuːx	Ver|such						pokus				cognitive/will-character/plans-and-decisions	
 cognitive/will-character	versuchen	1	3	N	die	Versuchung	Versuchungen	fɛɐˈzuːxʊŋ	Ver|suchung						pokušenie				cognitive/will-character/plans-and-decisions	
-cognitive/will-character	gelingen	0	1	V		gelingen		ɡəˈlɪŋən	gelingen	gelingt/gelang/gelungen	ist			D	podariť sa	ɡəˈlɪŋt/ɡəˈlaŋ/ɡəˈlʊŋən	V nepodariť sa | V stroskotať | V zlyhať		cognitive/will-character/plans-and-decisions	
+cognitive/will-character	gelingen	0	1	V		gelingen		ɡəˈlɪŋən	ge|lingen	gelingt/gelang/gelungen	ist			D	podariť sa	ɡəˈlɪŋt/ɡəˈlaŋ/ɡəˈlʊŋən	V nepodariť sa | V stroskotať | V zlyhať		cognitive/will-character/plans-and-decisions	
 cognitive/will-character	gelingen	1	2	AN		gelungen		ɡəˈlʊŋən	ge|lungen						vydarený		AN neúspešný		cognitive/will-character/plans-and-decisions	
 cognitive/will-character	gelingen	1	3	V		misslingen		mɪsˈlɪŋən	miss|lingen	misslingt/misslang/misslungen	ist			D	nepodariť sa	mɪsˈlɪŋt/mɪsˈlaŋ/mɪsˈlʊŋən	V podariť sa		abstract/relation-change/damage-and-spoil	
 cognitive/will-character	Erfolg	0	1	N	der	Erfolg	Erfolge	ɛɐˈfɔlk	Er|folg						úspech		N neúspech | N zlyhanie		cognitive/will-character/plans-and-decisions	
@@ -5933,7 +5935,7 @@ grammar/particles-adverbs	kaum	0	2	AV		kaum		kaʊm	kaum						sotva | takmer nie	
 grammar/particles-adverbs	niemals	0	2	AV		niemals		ˈniːmaːls	niemals						nikdy | nikdy viac		AV vždy		abstract/time/timing-adverbs	
 grammar/particles-adverbs	auch	0	1	AV		auch		aʊx	auch						aj | tiež		AV tiež nie (záporné aj) | CON ani		grammar/particles-adverbs/degree-and-focus	
 grammar/particles-adverbs	auch	1	2	AV		ebenfalls		ˈeːbənfals	eben|falls						takisto | tiež		AV tiež nie (záporné aj)		grammar/particles-adverbs/degree-and-focus	
-grammar/particles-adverbs	sehr	0	1	AV		sehr		zeːɐ	sehr						veľmi				grammar/particles-adverbs/degree-and-focus	
+grammar/particles-adverbs	sehr	0	1	AV		sehr		zeːɐ	sehr			mehr/am meisten			veľmi				grammar/particles-adverbs/degree-and-focus	
 grammar/particles-adverbs	so	0	1	AV		so		zoː	so						tak | takto				grammar/particles-adverbs/degree-and-focus	
 grammar/particles-adverbs	so	1	2	AV		ebenso		ˈeːbənzoː	eben|so						rovnako | práve tak		AV inak (iným spôsobom) | AV nerovnako | AV rôzne | AV rozlične		grammar/particles-adverbs/degree-and-focus	
 grammar/particles-adverbs	so	1	2	AV		genauso		ɡəˈnaʊzoː	genau|so						presne tak | rovnako				grammar/particles-adverbs/degree-and-focus	
@@ -6296,6 +6298,7 @@ humans/agriculture	Silo	0	3	N	der/das	Silo	Silos	ˈziːlo	Silo						silo				huma
 humans/agriculture	Spaten	0	3	N	der	Spaten	Spaten	ˈʃpaːtən	Spaten						rýľ				humans/agriculture/farm-tools	
 humans/agriculture	Getreide	0	2	N	das	Getreide	-	ɡəˈtʁaɪdə	Getreide						obilie				humans/agriculture/crops	
 humans/agriculture	Korn	0	2	N	das	Korn	Körner	kɔʁn	Korn						zrno | obilie				humans/agriculture/crops	
+humans/agriculture	dreschen	0	3	V		dreschen		ˈdʁɛʃən	dreschen	drischt/drosch/gedroschen	hat			A	mlátiť	dʁɪʃt/dʁɔʃ/ɡəˈdʁɔʃən				
 humans/agriculture	Weizen	0	2	N	der	Weizen	-	ˈvaɪtsən	Weizen						pšenica				humans/agriculture/crops	
 humans/agriculture	Heu	0	2	N	das	Heu	-	hɔʏ	Heu						seno				humans/agriculture/crops	
 humans/agriculture	Heu	1	3	N	die	Heugabel	Heugabeln	ˈhɔʏɡaːbəl	Heu|gabel						vidly				humans/agriculture/crops	
@@ -6663,6 +6666,7 @@ humans/art-entertainment	Baseball	0	3	N	das	Baseball	-	ˈbeːsbɔl	Baseball					
 humans/art-entertainment	Ringen	0	3	N	das	Ringen	-	ˈʁɪŋən	Ringen						zápasenie				humans/art-entertainment/sports-and-fitness	
 humans/art-entertainment	Ringen	1	3	V		ringen		ˈʁɪŋən	ringen	ringt/rang/gerungen	hat			um A | mit D	zápasiť | usilovať sa	ʁɪŋt/ʁaŋ/ɡəˈʁʊŋən			humans/art-entertainment/sports-and-fitness	
 humans/art-entertainment	Ringen	1	3	N	der	Ringer	Ringer	ˈʁɪŋɐ	Ringer						zápasník				humans/art-entertainment/sports-and-fitness	
+humans/art-entertainment	fechten	0	3	V		fechten		ˈfɛçtn̩	fechten	ficht/focht/gefochten	hat			mit D | gegen A	šermovať | bojovať	fɪçt/fɔxt/ɡəˈfɔxtn̩				
 humans/art-entertainment	Staffel	0	3	N	die	Staffel	Staffeln	ˈʃtafəl	Staffel						štafeta | séria				humans/art-entertainment/sports-and-fitness	
 humans/art-entertainment	Yoga	0	3	N	das	Yoga	-	ˈjoːɡa	Yoga						joga				humans/art-entertainment/sports-and-fitness	
 humans/art-entertainment	Kondition	0	3	N	die	Kondition	-	kɔndiˈtsjoːn	Kondition						kondícia				humans/art-entertainment/sports-and-fitness	
@@ -7448,8 +7452,9 @@ humans/family-social	Ehe	1	2	N	die	Ehefrau	Ehefrauen	ˈeːəfʁaʊ	Ehe|frau					
 humans/family-social	Ehe	1	2	N	das	Ehepaar	Ehepaare	ˈeːəpaːɐ	Ehe|paar						manželský pár | manželia				humans/family-social/marriage-social-bonds	
 humans/family-social	Ehe	1	3	N	der	Ehepartner	Ehepartner	ˈeːəpaʁtnɐ	Ehe|partner						manželský partner | manžel | manželka | partner v manželstve				humans/family-social/marriage-social-bonds	
 humans/family-social	Ehe	1	3	N	der	Ehebruch	Ehebrüche	ˈeːəbʁʊx	Ehe|bruch						cudzoložstvo				humans/family-social/marriage-social-bonds	
-humans/family-social	Scheidung	0	2	N	die	Scheidung	Scheidungen	ˈʃaɪdʊŋ	Scheidung						rozvod		N sobáš | N manželstvo | N svadba		humans/family-social/marriage-social-bonds	
-humans/family-social	Scheidung	1	2	AN		geschieden		ɡəˈʃiːdən	geschieden						rozvedený		AN ženatý		humans/family-social/marriage-social-bonds	
+humans/family-social	scheiden	0	2	V		scheiden		ˈʃaɪdən	scheiden	scheidet/schied/geschieden	hat			A | von D	oddeliť | rozlúčiť | rozviesť (sa)	ˈʃaɪdət/ʃiːt/ɡəˈʃiːdən	V spojiť		abstract/relation-change/joining-and-splitting	
+humans/family-social	scheiden	1	2	N	die	Scheidung	Scheidungen	ˈʃaɪdʊŋ	Scheidung						rozvod		N sobáš | N manželstvo | N svadba		humans/family-social/marriage-social-bonds	
+humans/family-social	scheiden	1	2	AN		geschieden		ɡəˈʃiːdən	geschieden						rozvedený		AN ženatý		humans/family-social/marriage-social-bonds	
 humans/family-social	sich verabreden	0	2	V		sich verabreden		zɪç fɛɐˈapʁeːdən	sich ver|ab|reden		hat			mit D	dohodnúť si stretnutie				humans/family-social/marriage-social-bonds	
 humans/family-social	sich verabreden	1	3	N	die	Verabredung	Verabredungen	fɛɐˈapʁeːdʊŋ	Ver|ab|redung						dohodnuté stretnutie | rande				humans/family-social/marriage-social-bonds	
 humans/family-social	Kumpel	0	2	N	der	Kumpel	Kumpel	ˈkʊmpəl	Kumpel						kamarát | kámoš | kolega		N nepriateľ	N priateľ @ hovorovo	humans/family-social/meeting-and-greeting	
@@ -9458,6 +9463,7 @@ humans/language-communication	Kompliment	0	2	N	das	Kompliment	Komplimente	kɔmpl
 humans/language-communication	bemängeln	0	2	V		bemängeln		bəˈmɛŋəln	be|mängeln		hat			A	vytýkať | kritizovať				humans/language-communication/praise-and-blame	
 humans/language-communication	beschuldigen	0	3	V		beschuldigen		bəˈʃʊldɪɡən	be|schuldigen		hat			A G	obviniť | obviňovať		V obhajovať		humans/language-communication/praise-and-blame	
 humans/language-communication	beschuldigen	1	3	N	die	Beschuldigung	Beschuldigungen	bəˈʃʊldɪɡʊŋ	Be|schuldigung						obvinenie				humans/language-communication/praise-and-blame	
+humans/language-communication	zeihen	0	3	V		zeihen		ˈtsaɪən	zeihen	zeiht/zieh/geziehen	hat			A G	obviniť | viniť	tsaɪt/tsiː/ɡəˈtsiːən	V obhajovať		humans/language-communication/praise-and-blame	
 humans/language-communication	prahlen	0	3	V		prahlen		ˈpʁaːlən	prahlen		hat			mit D	chváliť sa | vystatovať sa				humans/language-communication/praise-and-blame	
 humans/language-communication	Anschuldigung	0	3	N	die	Anschuldigung	Anschuldigungen	ˈanʃʊldɪɡʊŋ	An|schuldigung						obvinenie				humans/language-communication/praise-and-blame	
 humans/language-communication	anprangern	0	3	V		anprangern		ˈanpʁaŋɐn	an·prangern		hat			A	verejne odsúdiť | pranierovať				humans/language-communication/praise-and-blame	
@@ -9846,7 +9852,7 @@ humans/religion-custom	Wunder	1	3	AN		wundervoll		ˈvʊndɐfɔl	wunder|voll					
 humans/religion-custom	Wunder	1	3	AV		wundervoll		ˈvʊndɐfɔl	wundervoll						nádherne				abstract/quality-property/looks-and-style	
 humans/religion-custom	Wunder	1	3	AN		wundersam		ˈvʊndɐzaːm	wunder|sam						podivuhodný | zázračný				humans/religion-custom/god-and-spirit	
 humans/religion-custom	Wunder	1	3	AV		wundersam		ˈvʊndɐzaːm	wundersam						podivuhodne				humans/religion-custom/god-and-spirit	
-humans/religion-custom	fromm	0	2	AN		fromm		fʁɔm	fromm			frömmer/am frömmsten			nábožný		AN neveriaci		humans/religion-custom/people-of-faith	
+humans/religion-custom	fromm	0	2	AN		fromm		fʁɔm	fromm						nábožný		AN neveriaci		humans/religion-custom/people-of-faith	
 humans/religion-custom	fromm	1	2	AV		fromm		fʁɔm	fromm						nábožne				humans/religion-custom/people-of-faith	
 humans/religion-custom	fromm	1	3	N	die	Frömmigkeit	-	ˈfʁœmɪçkaɪt	Frömmigkeit						nábožnosť				humans/religion-custom/god-and-spirit	
 humans/religion-custom	Gespenst	0	3	N	das	Gespenst	Gespenster	ɡəˈʃpɛnst	Gespenst						strašidlo | duch				humans/religion-custom/god-and-spirit	
@@ -13534,7 +13540,8 @@ life/body-actions	wälzen	0	3	V		wälzen		ˈvɛltsən	wälzen		hat			A | sich A	
 life/body-actions	wälzen	1	3	V		sich wälzen		zɪç ˈvɛltsən	sich wälzen		hat				valiť sa				life/body-actions/swim-climb-slide	
 life/body-actions	quellen	0	3	V		quellen		ˈkvɛlən	quellen	quillt/quoll/gequollen	ist				valiť sa	kvɪlt/kvɔl/ɡəˈkvɔlən			life/body-actions/swim-climb-slide	
 life/body-actions	kullern	0	3	V		kullern		ˈkʊlɐn	kullern		ist				gúľať sa				life/body-actions/swim-climb-slide	
-life/body-actions	erklimmen	0	3	V		erklimmen		ɛɐˈklɪmən	er|klimmen	erklimmt/erklomm/erklommen	hat			A	liezť	ɛɐˈklɪmt/ɛɐˈklɔm/ɛɐˈklɔmən			life/body-actions/swim-climb-slide	
+life/body-actions	klimmen	0	3	V		klimmen		ˈklɪmən	klimmen	klimmt/klomm/geklommen	ist				šplhať | liezť	klɪmt/klɔm/ɡəˈklɔmən				
+life/body-actions	klimmen	1	3	V		erklimmen		ɛɐˈklɪmən	er|klimmen	erklimmt/erklomm/erklommen	hat			A	liezť	ɛɐˈklɪmt/ɛɐˈklɔm/ɛɐˈklɔmən			life/body-actions/swim-climb-slide	
 life/body-actions	schlüpfrig	0	3	AN		schlüpfrig		ˈʃlʏpfʁɪç	schlüpfrig						šmykľavý				life/body-actions/swim-climb-slide	
 life/body-actions	glitschig	0	3	AN		glitschig		ˈɡlɪtʃɪç	glitschig						šmykľavý				life/body-actions/swim-climb-slide	
 life/body-actions	halten	0	1	V		halten		ˈhaltən	halten	hält/hielt/gehalten	hat			für A | von D	držať | zastaviť	hɛlt/hiːlt/ɡəˈhaltən	PHR pustiť		life/body-actions/grab-lift-carry	
@@ -13721,7 +13728,8 @@ life/body-actions	stechen	1	3	V		aufstechen		ˈaʊfʃtɛçən	auf·stechen	stich
 life/body-actions	piksen	0	3	V		piksen		ˈpiːksən	piksen		hat			A	pichnúť | pichať				life/body-actions/rub-scratch-dig	
 life/body-actions	zupfen	0	3	V		zupfen		ˈtsʊpfən	zupfen		hat			an D	šklbať | ťahať | brnkať				life/body-actions/rub-scratch-dig	
 life/body-actions	zupfen	1	3	V		auszupfen		ˈaʊstsʊpfən	aus·zupfen		hat				vytrhať				life/body-actions/tie-tear-break	
-life/body-actions	auswringen	0	3	V		auswringen		ˈaʊsvʁɪŋən	aus·wringen	wringt aus/wrang aus/ausgewrungen	hat				vyžmýkať	vʁɪŋt aʊs/vʁaŋ aʊs/ˈaʊsɡəvʁʊŋən			life/body-actions/rub-scratch-dig	
+life/body-actions	wringen	0	3	V		wringen		ˈvʁɪŋən	wringen	wringt/wrang/gewrungen	hat			A	žmýkať	vʁɪŋt/vʁaŋ/ɡəˈvʁʊŋən				
+life/body-actions	wringen	1	3	V		auswringen		ˈaʊsvʁɪŋən	aus·wringen	wringt aus/wrang aus/ausgewrungen	hat				vyžmýkať	vʁɪŋt aʊs/vʁaŋ aʊs/ˈaʊsɡəvʁʊŋən			life/body-actions/rub-scratch-dig	
 life/body-actions	tupfen	0	3	V		tupfen		ˈtʊpfən	tupfen		hat				poklepať | ťukať | potierať | bodkovať				life/body-actions/rub-scratch-dig	
 life/body-actions	tupfen	1	3	V		betupfen		bəˈtʊpfən	be|tupfen		hat			mit D	potrieť | poťukať				life/body-actions/rub-scratch-dig	
 life/body-actions	tupfen	1	3	V		abtupfen		ˈaptʊpfən	ab·tupfen		hat				poutierať | osušiť				life/body-actions/rub-scratch-dig	

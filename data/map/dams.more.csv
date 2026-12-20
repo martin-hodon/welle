@@ -1,4 +1,4 @@
-# data/dams.csv -- the world's dams: Wikidata's written about in 4 Wikipedias or more, or 100 m tall or more (build/dams.py)
+# data/map/dams.more.csv -- the world's dams: Wikidata's written about in 4 Wikipedias or more, or 100 m tall or more (code/tools/map/dams.py)
 # [XX] Name: a country, its dams under it, the best known first; height: metres; river: what it dams; reservoir: the lake it makes; opened: the year
 name,lon,lat,height,river,reservoir,opened,wikidata
 

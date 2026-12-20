@@ -415,7 +415,7 @@
 3 AN schockiert [ʃɔˈkiːɐt] = šokovaný
 3 V ver|dutzen [fɛɐˈdʊtsən], hat (A) = zaraziť
 3 AN ver|dutzt [fɛɐˈdʊtst] = zarazený
-3 AN bang [baŋ], bänger/am bängsten = úzkostlivý
+3 AN bang [baŋ] = úzkostlivý
 - 2 V bangen [ˈbaŋən], hat (um A) = strachovať sa, obávať sa, báť sa (o)
 3 V er|schauern [ɛɐˈʃaʊɐn], ist = zhroziť sa
 3 N die Be|unruhigung [bəˈʊnʁuːɪɡʊŋ], - = znepokojenie

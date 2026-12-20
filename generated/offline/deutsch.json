@@ -1,6 +1,6 @@
 {
- "version": "0b8af2fc68",
- "made": "2026-12-16 23:41",
+ "version": "42f415bd2a",
+ "made": "2026-12-19 07:26",
  "files": [
   "code/css/deutsch/style.css",
   "code/html/deutsch.html",
@@ -81,6 +81,7 @@
   "code/js/deutsch/engine/text.js",
   "code/js/deutsch/engine/tree.js",
   "code/js/deutsch/engine/ui.js",
+  "code/js/deutsch/engine/verbrules.js",
   "code/js/deutsch/engine/wordforms.js",
   "code/js/deutsch/es/morph.js",
   "code/js/deutsch/es/realize.js",

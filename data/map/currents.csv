@@ -1,4 +1,4 @@
-# data/currents.csv -- the ocean's main surface currents (code/js/map/currents.js; checked by build/voyages.py --currents), written by hand
+# data/map/currents.csv -- the ocean's main surface currents (code/js/map/currents.js; checked by code/tools/map/voyages.py --currents), written by hand
 # [id] Name; warm or cold; what it does -- a current, then its course: lon,lat the way it flows
 lon,lat
 [gulf-stream] Gulf Stream; warm; out of the Gulf of Mexico through the Florida Straits and up the American coast, then across the Atlantic

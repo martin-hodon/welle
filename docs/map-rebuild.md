@@ -163,7 +163,7 @@ The early stages (coast, topology, water, areas) read the raw downloads and do n
 From `write.py` on everything is run again, in order:
 
 ```
-write.py -> rivernet.py -> borders.py (lake mouths; borders onto rivers) -> riverlevels.py (mouths, lakes) -> lite.py -> small.py -> mapcheck.py -> offline.py
+write.py -> rivernet.py -> borders.py (lake mouths; borders onto rivers) -> riverlevels.py (mouths, lakes) -> water.py items (2026-12-18) -> lite.py -> small.py -> mapcheck.py -> offline.py
 ```
 
 then the other light files (bio, history, transport, roads, parks) through `lite.py` and `small.py` (they take the world's
@@ -295,7 +295,7 @@ mask is flipped too, so it is the land polygon inside out (the globe's clip), no
 ### Order
 
 ```
-areas.py -> areas.py islands -> write.py -> rivernet.py (full) -> borders.py -> riverlevels.py -> lite.py -> small.py -> mapcheck.py -> offline.py
+areas.py -> areas.py islands -> write.py -> rivernet.py (full) -> borders.py -> riverlevels.py -> water.py items -> lite.py -> small.py -> mapcheck.py -> offline.py
 ```
 
 ## The rebuild of 2026-12-12 -- what was done, what came out
@@ -367,3 +367,40 @@ two parts, a seam can be drawn along the equator, and the label sits at the pair
   the Pacific's would fall on land-free water anyway, the Atlantic's not certainly);
 - mapcheck SEAS: a Wikidata item on more than one sea shape reported (0 expected, other than real archipelago-split
   waters).
+
+## The rebuild of 2026-12-17/18 (local/map/work/chain1217.sh, 22:44–00:40)
+
+What the user asked for, what the tools now do, and what came out (checked on screenshots):
+- **Chukotka and the Peloponnese cut off in focus** (they were unnamed island pieces, and focus hides islands not in
+  the main list). `lite.py continent_parts`: an unnamed piece within 0.5 km of a continent's ring becomes part of
+  that continent, unless it lies inside a named island's area (Cape Breton stays an island). 1,347 pieces moved.
+  *Checked:* both are drawn in focus.
+- **Flooding at full detail**: a 4-point triangle in Glacier Bay was inside out, and d3 filled the globe with it.
+  `lite.py drop_inside_out` removes a polygon part with an area over 2π. 10 parts were dropped. *Checked:* mapcheck
+  finds 0 such polygons in all three copies.
+- **The Missouri broken by the Grand River, and the Colorado by the Gunnison**: a tributary's trunk took a stretch of
+  the main river. `rivernet.py`: a part of 30 km or more (`TRUNK_PART_KM`) keeps its place in the trunks' order.
+  *Checked:* both are continuous.
+- **The Missouri past the Cheyenne**: Lake Oahe was hidden in focus, and the river breaks there because the river is
+  drawn as the lake. The page now keeps in focus a lake that a main river flows through (its `lakes` column). The
+  Missouri lists Lake Sharpe by name. *Checked:* the lake and the river show.
+- **The Red River not reaching the Mississippi**: `rivernet.py HEAD_LINKS` draws the Atchafalaya from the Mississippi
+  along the OSM ways named "Lower Old River" (11.8 km).
+- **The Little Colorado merged into the Colorado**: `water.py` no longer matches a name with extra words such as
+  "little" or "lesser" (`OTHER_RIVER`). *Checked:* the Little Colorado is a river of its own. (Its first form also
+  refused "fork" and "branch": that cut 10 rivers off their headwaters -- the North Branch Flint River is the Flint's --
+  so they came out under 50 km and were left out. Found on 2026-12-18 by listcheck's stale rule, fixed, rebuilt.)
+- **Peninsulas following the coast** (Nova Scotia skipped small parts). `areas.py neck_only`: of the lines that cut
+  across the land, a cut whose two ends lie on the same coast, with the coast between them outside the peninsula, is
+  dropped. Only the neck remains. Nova Scotia went from 12 cuts to 4, and the Peloponnese from 5 to 1.
+- **Borders along rivers** (the Balkans along the Sava and the Danube). `areas.py river_edges`: a stretch of 40 km or
+  more of a land area's edge within 15 km of one great river (level 1–2) is replaced by that river's own line.
+- **Missing peninsulas**: Brittany (Q11832360) and Northland (Q1474429) were added to `PENINSULAS`, and the lists got
+  their rows.
+- **Ids last in main/more**: lists.py writes the name first, then the other columns, then river/wikidata/osm, then
+  `keep`.
+
+Checked afterwards (2026-12-18): the reservoirs on the main rivers are drawn with the river through them, in focus
+too: Lake Sharpe (the 82 km stretch of the Missouri with no river line of its own), Lake Powell, Lake Mead, Lake Havasu.
+The Little Colorado meets the Colorado as a thinner river of its own. With the painters on, the selected country's
+fill and outline stay on the map during each zoom step and after it (Czechia, checked frame by frame).

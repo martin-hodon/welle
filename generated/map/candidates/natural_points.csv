@@ -1,0 +1,8 @@
+# generated/map/candidates/natural_points.csv -- rows the tool found that data/map/natural_points.*.csv has not: NOT in the map.
+# Look them over; to take them all, run the tool again with LISTS_ADD=natural_points; to take some, copy their lines into the list.
+name,lon,lat,kind,elevation_m,rank,name_en,wikidata
+Areopagus,23.724,37.972,peak,115,7,,Q202487
+Mount Kitanglad,124.912,8.143,peak,2899,9,,Q1586619
+Mount Thielsen,-122.067,43.153,peak,2799,9,,Q1481220
+Mount Takamagahara,138.689,35.992,peak,1979,9,,Q3892307
+Cantal mountains,2.676,45.109,volcano,1855,9,,Q1276372

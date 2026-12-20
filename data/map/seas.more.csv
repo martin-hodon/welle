@@ -2,235 +2,235 @@
 # area_km2 as the map draws it; countries: its ISO codes, most of it first; lon/lat: where its name goes;
 # shapes: its rows in generated/map/world.txt ("areas 12": @areas, row 12)
 # every row: mask water
-name,kind,area_km2,lon,lat,part_of,name_en,wikidata,rank,area_all_km2,keep,shapes
-Pacific Ocean,ocean,140M,-112.672,-29.975,,,Q98,0,150M,,areas 3|areas 4
-Atlantic Ocean,ocean,70M,-13.291,-31.983,,,Q97,0,76M,,areas 2|areas 6
-Indian Ocean,ocean,70M,84.546,-25.909,,,Q1239,0,84M,,areas 5
-Southern Ocean,ocean,2M,-122.844,-66.398,,,Q7354,0,4.1M,,areas 1
-Scotia Sea,sea,1.8M,-58.628,-58.253,Atlantic Ocean,,Q204703,2,1.8M,,areas 35
-Barents Sea,sea,1.4M,39.639,74.432,,,Q45823,2,1.4M,,areas 37
-Great Australian Bight,gulf,1.4M,130.755,-35.199,Indian Ocean,,Q186733,3,1.4M,,areas 58
-Greenland Sea,sea,1.2M,-11.917,75.64,,,Q132868,2,1.2M,,areas 29
-Labrador Sea,sea,870k,-52.282,55.883,,,Q184189,1,870k,,areas 17
-Kara Sea,sea,820k,73.021,77.093,,,Q33629,2,820k,,areas 55
-Solomon Sea,sea,750k,155.097,-9.418,,,Q199479,4,750k,,areas 82
-Banda Sea,sea,730k,128.342,-5.967,,,Q171510,2,730k,,areas 30
-Arafura Sea,sea,720k,135.003,-9.386,,,Q128880,2,720k,,areas 48
-East Siberian Sea,sea,670k,153.941,74.117,Arctic Ocean,,Q163434,5,680k,,areas 112
-Davis Strait,strait,650k,-57.571,64.54,,,Q189262,2,650k,,areas 54
-The North Western Passages,channel,540k,-107.407,77.563,,Northwest Passage,Q81136,4,540k,,areas 76
-Laptev Sea,sea,520k,131.429,74.422,Arctic Ocean,,Q7988,2,590k,,areas 56
-Beaufort Sea,sea,510k,-132.418,72.327,Arctic Ocean,,Q131274,1,520k,,areas 14
-Celebes Sea,sea,460k,122.787,3.631,,,Q19270,2,460k,,areas 26
-Baffin Bay,bay,450k,-66.478,72.926,,,Q37040,1,480k,,areas 20
-Timor Sea,sea,400k,127.616,-11.179,,,Q131418,2,430k,,areas 49
-Chukchi Sea,sea,360k,-169.522,68.719,Arctic Ocean,,Q159252,2,360k,,areas 46
-Bismarck Sea,sea,330k,148.027,-3.789,Pacific Ocean,,Q199436,4,330k,,areas 81
-Davis Sea,sea,320k,98.751,-64.854,Southern Ocean,,Q509321,5,330k,,areas 186
-Gulf of Alaska,gulf,320k,-145.959,58.562,Pacific Ocean,,Q180531,1,320k,,areas 21
-Sulu Sea,sea,320k,119.96,7.853,,,Q160194,2,320k,,areas 27
-Drake Passage,channel,310k,-66.0,-59.7,Southern Ocean,,Q143650,2,310k,,areas 57
-Molucca Sea,sea,220k,125.663,-0.336,,,Q185291,4,220k,,areas 80
-Foxe Basin,bay,200k,-79.625,66.248,,,Q845217,5,200k,,areas 154
-Makassar Strait,strait,190k,117.56,-3.178,,,Q194477,4,190k,,areas 88
-Bahía de Campeche,bay,160k,-94.068,19.614,Gulf of Mexico,Bay of Campeche,Q61304,2,160k,,areas 47
-Bellingshausen Sea,sea,160k,-78.198,-71.653,Southern Ocean,,Q183455,2,160k,,areas 52
-Ceram Sea,sea,160k,131.146,-2.459,,,Q210855,4,200k,,areas 89
-Hudson Strait,strait,160k,-75.551,63.353,,,Q207702,3,160k,,areas 67
-Shelikhova Gulf,gulf,130k,157.891,59.928,,Shelikhov Gulf,Q639399,4,130k,,areas 102
-Bass Strait,strait,110k,145.187,-39.68,,,Q171846,5,110k,,areas 114
-Flores Sea,sea,110k,119.536,-7.365,,,Q150370,7,110k,,areas 259
-Gulf of Tonkin,gulf,110k,107.439,19.484,,,Q212428,4,110k,,areas 83
-Savu Sea,sea,100k,122.461,-9.785,Indian Ocean,,Q193465,7,100k,,areas 271
-Gulf of Anadyr',gulf,93k,-178.473,63.978,Bering Sea,Gulf of Anadyr,Q483824,6,93k,,areas 285
-White Sea,sea,92k,42.742,67.498,,,Q44133,3,92k,,areas 62
-Luzon Strait,strait,88k,121.05,20.3,,,Q908741,2,88k,,areas 31
-Straits of Florida,strait,86k,-79.283,25.577,,Florida Strait,Q232912,4,86k,,areas 74
-Amundsen Gulf,gulf,76k,-119.488,70.502,,,Q1974744,4,78k,,areas 106
-Bo Hai,sea,76k,120.044,38.736,,Bohai Sea,Q181969,4,76k,,areas 103
-Bransfield Strait,strait,74k,-55.556,-62.237,,,Q898839,5,74k,,areas 125
-McMurdo Sound,sound,71k,167.657,-75.381,,,Q1056751,5,71k,,areas 126
-Gulf of Maine,gulf,70k,-69.337,42.972,,,Q876470,4,74k,,areas 95
-James Bay,bay,70k,-80.245,53.756,,,Q223810,3,70k,,areas 64
-Amundsen Sea,sea,69k,-106.497,-73.998,Ross Sea,,Q72154,2,69k,,areas 53
-Gulf of Yana,gulf,65k,137.709,73.218,Laptev Sea,Yana Bay,Q2363133,5,65k,,areas 158
-Bristol Bay,bay,62k,-160.156,57.673,,,Q917872,4,62k,,areas 93
-Gulf of Sidra,gulf,59k,19.14,31.17,Mediterranean Sea,,Q187274,5,59k,,areas 170
-Gulf of Tomini,gulf,58k,120.925,-0.344,,,Q1507546,7,58k,,areas 258
-Gulf of Boothia,gulf,55k,-87.135,69.091,,,Q919520,5,55k,,areas 152
-Viscount Melville Sound,sound,55k,-109.055,73.872,,,Q5605258,4,56k,,areas 107
-Alboran Sea,sea,54k,-2.487,36.001,Mediterranean Sea,,Q199408,7,54k,,areas 173
-Bight of Benin,bay,53k,4.162,5.707,Gulf of Guinea,,Q47530,5,53k,,areas 174
-Gulf of Ob,gulf,53k,73.329,70.557,,,Q745945,6,53k,,areas 208
-Ungava Bay,bay,48k,-67.465,59.382,,,Q1165951,4,48k,,areas 108
-Denmark Strait,strait,46k,-25.044,66.108,,,Q152058,6,46k,,areas 214
-Bali Sea,sea,43k,115.967,-7.671,Java Sea,,Q277014,7,43k,,areas 254
-Halmahera Sea,sea,42k,128.981,-0.542,Ceram Sea,,Q212083,7,42k,,areas 256
-Inner Seas,sea,42k,-7.053,56.216,,Sea of the Hebrides,Q1971856,4,42k,,areas 40
-M'Clure Strait,strait,41k,-120.022,75.056,,,Q1135336,5,41k,,areas 117
-Gulf St. Vincent,gulf,40k,136.922,-34.374,,Gulf St Vincent,Q1323629,5,40k,,areas 194
-Bohol Sea,sea,39k,124.047,9.039,,,Q242326,7,39k,,areas 264
-Gulf of Papua,gulf,39k,144.563,-8.296,Coral Sea,,Q1254743,5,39k,,areas 166
-Prydz Bay,bay,39k,71.115,-69.135,Southern Ocean,,Q156116,5,39k,,areas 183
-Lincoln Sea,sea,37k,-51.561,82.725,Arctic Ocean,,Q243125,5,39k,,areas 113
-Saint Lawrence River,channel,35k,-65.107,49.762,,,Q134750,6,35k,,areas 203
-Gulf of Mannar,gulf,34k,78.963,8.426,Laccadive Sea,,Q622811,4,34k,,areas 101
-Queen Charlotte Sound,sound,32k,-129.861,52.246,Pacific Ocean,,Q2565098,7,32k,,areas 77
-Skagerrak,strait,32k,9.232,57.912,,,Q1695,5,32k,,areas 134
-Karaginskiy Gulf,gulf,31k,162.947,58.404,Bering Sea,Karaginsky Gulf,Q2391874,5,31k,,areas 190
-Bight of Biafra,bay,30k,8.273,4.051,Gulf of Guinea,,Q999031,5,30k,,areas 175
-Golfo de Panamá,gulf,30k,-79.166,8.207,Pacific Ocean,Gulf of Panama,Q645012,4,30k,,areas 105
-Río de la Plata,gulf,30k,-56.556,-35.435,Atlantic Ocean,,Q35827,4,30k,,areas 85
-Sibuyan Sea,sea,29k,122.444,12.859,,,Q594834,7,29k,,areas 260
-Gulf of Martaban,gulf,28k,96.927,15.981,Andaman Sea,,Q138708,5,28k,,areas 200
-Hecate Strait,strait,28k,-131.014,53.163,,,Q1592911,7,28k,,areas 272
-Kane Basin,bay,28k,-68.103,79.917,,,Q1510928,5,28k,,areas 153
-Joseph Bonaparte Gulf,gulf,27k,128.838,-14.25,Timor Sea,,Q1706655,5,27k,,areas 199
-Melville Bay,bay,27k,-59.49,75.222,Baffin Bay,,Q2336534,4,27k,,areas 94
-Norton Sound,sound,27k,-163.623,63.873,,,Q1973692,5,27k,,areas 150
-Golfo San Jorge,gulf,26k,-66.592,-46.1,Atlantic Ocean,San Jorge Gulf,Q1536292,4,26k,,areas 98
-Torres Strait,strait,26k,142.305,-9.898,,,Q179188,5,26k,,areas 164
-Uchiura Bay,bay,26k,142.044,41.739,Pacific Ocean,,Q1036267,5,26k,,areas 144
-Cumberland Sound,sound,24k,-66.47,65.617,,,Q938327,5,24k,,areas 128
-Jones Sound,sound,24k,-86.334,75.958,,,Q1703405,6,24k,,areas 239
-Kattegat,sea,24k,11.276,57.133,,,Q131716,5,24k,,areas 139
-Marguerite Bay,bay,24k,-68.99,-68.603,,,Q141727,5,24k,,areas 182
-Golfo Corcovado,gulf,23k,-73.464,-43.593,,Gulf of Corcovado,Q2328243,5,23k,,areas 121
-Inner Sea,sea,23k,132.479,33.993,,Seto Inland Sea,Q231312,4,23k,,areas 90
-Uda Bay,bay,23k,137.706,55.635,Sea of Okhotsk,Uda Gulf,Q1141758,5,23k,,areas 143
-Gulf of Khambhät,gulf,21k,72.3,20.647,Arabian Sea,Gulf of Khambhat,Q654010,5,21k,,areas 140
-Yucatan Channel,channel,21k,-86.754,21.843,Gulf of Mexico,Yucatán Channel,Q193260,5,21k,,areas 110
-Cook Inlet,bay,19k,-152.313,59.665,,Tikahtnu Inlet,Q1129590,4,19k,,areas 92
-Geographe Bay,bay,18k,115.377,-31.976,Indian Ocean,,Q1503116,5,18k,,areas 165
-Golfo San Matías,gulf,18k,-64.375,-41.596,Atlantic Ocean,San Matías Gulf,Q1459954,5,18k,,areas 120
-Gulf of Riga,gulf,18k,23.661,57.702,,,Q174731,5,18k,,areas 168
-Salish Sea,sea,18k,-122.987,48.628,,,Q2097617,6,18k,,areas 284
-Visayan Sea,sea,18k,123.618,11.495,,,Q474708,8,18k,,areas 270
-Golfe du Lion,gulf,17k,3.624,42.787,Mediterranean Sea,Gulf of Lion,Q210118,4,17k,,areas 71
-Golfo de Tehuantepec,gulf,17k,-94.575,15.846,Pacific Ocean,Gulf of Tehuantepec,Q2272405,5,17k,,areas 155
-Gulf of Buli,gulf,17k,128.997,0.779,Pacific Ocean,Buli Bay,,7,17k,,areas 262
-Lützow-Holm Bay,bay,16k,38.65,-69.383,Southern Ocean,,Q156123,5,16k,,areas 187
-Bay of Fundy,bay,15k,-66.433,44.711,,,Q181857,4,15k,,areas 84
-Gulf of Honduras,gulf,15k,-87.995,16.311,Caribbean Sea,,Q795608,3,15k,,areas 70
-Bay of Plenty,bay,14k,176.881,-37.516,Pacific Ocean,,Q140290,4,14k,,areas 75
-Gulf of Sakhalin,gulf,14k,141.444,53.798,Sea of Okhotsk,Sakhalin Gulf,Q715484,5,14k,,areas 201
-Khatanga Gulf,gulf,14k,113.173,74.77,,,Q939905,6,14k,,areas 205
-Palk Strait,strait,14k,79.526,9.653,,,Q186299,7,14k,,areas 141
-Bahía Grande,bay,13k,-68.618,-50.818,Atlantic Ocean,,,5,13k,,areas 181
-Disko Bay,bay,13k,-51.683,69.104,,,Q1135227,5,13k,,areas 130
-Kangertittivaq,fjord,13k,-24.869,70.796,,Scoresby Sound,Q426453,5,13k,,areas 202
-Ligurian Sea,sea,13k,9.074,43.79,Mediterranean Sea,,Q42820,5,13k,,areas 172
-Samar Sea,sea,13k,124.307,11.924,,,Q392623,8,13k,,areas 267
-Vestfjorden,fjord,13k,13.6,67.496,,,Q1753121,5,13k,,areas 133
-Vincennes Bay,bay,13k,109.331,-66.477,Davis Sea,,Q281808,5,13k,,areas 184
-Estrecho de Magellanes,strait,12k,-70.709,-53.328,,Strait of Magellan,Q48365,6,12k,,areas 178
-Kotzebue Sound,sound,12k,-163.132,66.561,,,Q943234,5,12k,,areas 151
-Lago de Maracaibo,lagoon,12k,-71.569,9.764,,Lake Maracaibo,Q182137,6,12k,,areas 213
-Golfo de Guayaquil,gulf,11k,-80.547,-3.156,Pacific Ocean,Gulf of Guayaquil,Q1138929,5,11k,,areas 156
-Gulf of Suez,gulf,11k,33.809,27.684,,,Q168277,6,11k,,areas 207
-Selat Dampier,strait,11k,131.128,-0.625,,Dampier Strait,Q3233971,8,11k,,areas 261
-Storfjorden,fjord,11k,19.799,77.891,Barents Sea,,Q2097444,5,11k,,areas 132
-Vil'kitskogo Strait,strait,11k,101.085,77.595,,Vilkitsky Strait,,5,11k,,areas 136
-Yenisey Gulf,gulf,11k,80.079,72.744,,Yenisei Gulf,Q1338198,6,11k,,areas 209
-Lagoa dos Patos,lagoon,10k,-51.018,-30.643,,Patos Lagoon,,7,10k,,areas 248
-Mackenzie Bay,bay,9.7k,-136.281,69.261,Beaufort Sea,,Q4275770,5,9.7k,,areas 149
-Uummannaq Fjord,fjord,9.7k,-54.275,71.098,,Uummannaq fjord,Q384323,7,9.7k,,areas 242
-Chesapeake Bay,bay,9.4k,-76.028,37.822,,,Q216868,4,9.4k,,areas 96
-Gulf of Kau,gulf,9.3k,128.28,1.752,Pacific Ocean,Kao Bay,,8,9.3k,,areas 263
-Gulf of Olen‘k,gulf,9.2k,122.26,73.207,Laptev Sea,Olenyok Gulf,,5,9.2k,,areas 167
-Wrigley Gulf,gulf,9.2k,-128.792,-74.196,Ross Sea,,Q281638,5,9.2k,,areas 122
-Gulf of Gabès,gulf,8.8k,10.442,34.079,Mediterranean Sea,,Q323760,5,8.8k,,areas 148
-Sulzberger Bay,bay,8.7k,-151.869,-76.946,Ross Sea,,Q281737,5,8.7k,,areas 123
-Golfo de Penas,gulf,8.6k,-74.922,-47.252,,Gulf of Penas,Q1536356,5,8.6k,,areas 180
-Prince William Sound,sound,8.6k,-146.949,60.651,,,Q631282,7,8.6k,,areas 177
-Frobisher Bay,bay,8.4k,-66.119,62.642,,,Q1004067,5,8.4k,,areas 129
-Gulf of Masira,gulf,8.3k,58.163,20.075,Arabian Sea,Gulf of Masirah,,5,8.3k,,areas 157
-Prince ALbert Sound,sound,8.3k,-117.1,70.355,,Prince Albert Sound,Q7243787,7,8.3k,,areas 230
-George VI Sound,sound,7.8k,-67.701,-72.126,,,Q2831049,7,7.8k,,areas 244
-Shark Bay,bay,7.8k,113.642,-25.403,Indian Ocean,,Q217487,5,7.8k,,areas 147
-East Korea Bay,bay,7.7k,127.932,39.452,Sea of Japan,,Q52060,5,7.7k,,areas 161
-Kronotskiy Gulf,gulf,7.7k,160.292,53.871,Pacific Ocean,Kronotsky Gulf,Q2326240,5,7.7k,,areas 142
-Chaun Bay,bay,7.6k,169.757,69.262,East Siberian Sea,Chaunskaya Bay,Q915250,6,7.6k,,areas 204
-Prince of Wales Strait,strait,7.3k,-119.294,72.048,,,Q156271,7,7.3k,,areas 227
-Porpoise Bay,bay,7.1k,128.988,-66.696,Southern Ocean,,Q7230362,5,7.1k,,areas 185
-Davao Gulf,gulf,6.8k,125.739,6.759,Philippine Sea,,Q1536317,7,6.8k,,areas 255
-Gulf of Kamchatka,gulf,6.8k,162.361,55.773,Pacific Ocean,Kamchatka Gulf,Q2450069,5,6.8k,,areas 191
-Gulf of Kutch,gulf,6.6k,69.316,22.574,,,Q844917,4,6.6k,,areas 104
-Dmitriy Laptev Strait,strait,6.4k,142.113,73.0,,Dmitry Laptev Strait,Q1149827,7,6.4k,,areas 159
-Tayabas Bay,bay,6.3k,121.549,13.462,,,Q999060,8,6.3k,,areas 268
-Baía de São Marcos,bay,6k,-43.949,-2.382,,,Q2060432,7,6k,,areas 127
-Eclipse Sound,sound,6k,-78.913,72.53,,,Q5333028,7,6k,,areas 240
-Hangzhou Bay,bay,6k,121.599,30.51,East China Sea,Hangzhouwan,Q700024,5,6k,,areas 189
-Murchison Sound,sound,5.9k,-71.007,77.472,,,,7,5.9k,,areas 274
-Cook Strait,strait,5.7k,174.443,-41.467,,,Q5023,7,5.7k,,areas 163
-Tsugaru Strait,strait,5.6k,140.624,41.442,,,Q271521,7,5.6k,,areas 145
-Dixon Entrance,channel,5.3k,-132.191,54.399,,,Q1231779,5,5.3k,,areas 116
-La Pérouse Strait,strait,5.3k,141.856,45.699,,,Q208054,5,5.3k,,areas 160
-Pamlico Sound,sound,5.3k,-76.307,35.154,Atlantic Ocean,,Q2033236,7,5.3k,,areas 219
-Mecklenburger Bucht,bay,5.1k,11.979,54.466,,Bay of Mecklenburg,Q317006,7,5.1k,,areas 278
-Tatar Strait,strait,5.1k,141.557,52.89,,Strait of Tartary,Q110802,7,5.1k,,areas 146
-Hall Basin,gulf,4.8k,-62.321,81.609,,,Q1457158,7,4.8k,,areas 241
-Ronne Entrance,channel,4.8k,-75.113,-72.412,Bellingshausen Sea,,Q281730,5,4.8k,,areas 124
-Bay Inútil,bay,4.6k,-70.302,-53.608,,Inútil Bay,Q750763,8,4.6k,,areas 247
-Queen Charlotte Strait,strait,4.6k,-126.711,50.719,,,Q1796011,8,4.6k,,areas 221
-Leyte Gulf,gulf,4.4k,125.356,10.842,Philippine Sea,,Q240753,9,4.4k,,areas 269
-Hamilton Inlet,bay,4.2k,-59.775,53.676,,,,7,4.2k,,areas 131
-Ragay Gulf,gulf,4.1k,122.889,13.357,,,,9,4.1k,,areas 266
-Strait of Belle Isle,strait,4k,-55.703,51.828,,,Q815831,7,4k,,areas 176
-Strait of Singapore,strait,3.7k,103.588,1.201,,Singapore Strait,Q205655,4,3.7k,,areas 87
-Massachusetts Bay,bay,3.6k,-70.348,41.927,Gulf of Maine,,Q959127,7,3.6k,,areas 215
-Gulf of Aqaba,gulf,3.3k,34.574,28.334,,,Q81611,7,3.3k,,areas 212
-Hadley Bay,bay,3.3k,-108.258,72.446,,,,7,3.3k,,areas 233
-Fury and Hecla Strait,strait,3.2k,-83.118,69.851,,,Q691945,7,3.2k,,areas 238
-Karskiye Strait,strait,3.2k,57.823,70.548,,Kara Strait,,7,3.2k,,areas 135
-Selat Bali,strait,3.1k,114.757,-8.593,,Bali Strait,Q604492,9,3.1k,,areas 257
-Kennedy Channel,channel,3k,-67.144,80.672,,,Q908591,7,3k,,areas 276
-Surigao Strait,strait,2.9k,125.364,10.174,,,Q1632248,9,2.9k,,areas 265
-Antongila Bay,bay,2.8k,49.903,-15.952,Indian Ocean,Antongil Bay,Q803725,7,2.8k,,areas 188
-Liddon Gulf,gulf,2.8k,-114.079,75.017,,,Q6543624,7,2.8k,,areas 231
-Long Island Sound,sound,2.8k,-72.902,41.118,,,Q867460,7,2.8k,,areas 217
-Bahía Blanca,bay,2.7k,-61.997,-39.148,,,,5,2.7k,,areas 179
-Wager Bay,bay,2.7k,-88.93,65.523,,,Q2539134,8,2.7k,,areas 237
-Qiongzhou Strait,strait,2.5k,110.475,20.186,,,Q1075679,7,2.5k,,areas 162
-Bab el Mandeb,strait,2.4k,43.38,12.615,,Bab-el-Mandeb,Q83318,7,2.4k,,areas 193
-Trondheimsfjorden,fjord,2.4k,9.237,63.667,,Trondheimsfjord,Q279579,7,2.4k,,areas 138
-Seno Otway,sound,2.3k,-71.492,-52.981,,,Q4169149,8,2.3k,,areas 246
-Robeson Channel,channel,2.2k,-61.133,82.051,Lincoln Sea,,Q1152327,8,2.2k,,areas 275
-Boca Grande,bay,2.1k,-60.824,8.874,Atlantic Ocean,,,5,2.1k,,areas 118
-Bathurst Inlet,bay,2k,-107.727,67.18,,,Q810805,8,2k,,areas 234
-Delaware Bay,bay,2k,-75.125,39.027,,,Q738808,7,2k,,areas 216
-Øresund,sound,2k,12.774,55.675,,,Q104662,7,2k,,areas 277
-Golfo de Urabá,gulf,1.9k,-76.935,8.384,,Gulf of Urabá,Q761784,7,1.9k,,areas 195
-Minto Inlet,sound,1.9k,-118.094,71.25,,,,8,1.9k,,areas 228
-Waddenzee,lagoon,1.9k,5.222,53.203,North Sea,Wadden Sea,Q26080,7,1.9k,,areas 169
-Strait of Gibraltar,strait,1.8k,-5.785,35.955,,,Q36124,4,1.8k,,areas 97
-Albemarle Sound,sound,1.7k,-75.962,36.061,,,Q1441345,7,1.7k,,areas 218
-Baía de Marajó,bay,1.7k,-48.312,-0.683,Atlantic Ocean,Marajó Bay,,7,1.7k,,areas 119
-Cordova Bay,bay,1.7k,-132.51,54.822,,,Q5170043,8,1.7k,,areas 273
-Darnley Bay,bay,1.7k,-123.616,69.547,Amundsen Gulf,,Q1166530,7,1.7k,,areas 226
-Kaliningrad,lagoon,1.6k,21.026,55.093,,,,8,1.6k,,areas 250
-Seno de Skyring,sound,1.6k,-72.581,-52.668,,Seno Skyring,Q7450889,8,1.6k,,areas 245
-Yangtze River,estuary,1.6k,121.804,31.343,,Yangtze,Q5413,4,1.6k,,areas 282
-Guba Gusinaya,bay,1.5k,145.896,72.043,,,,8,1.5k,,areas 253
-Smith Sound,sound,1.5k,-127.964,51.816,,,Q7545320,8,1.5k,,areas 220
-Husky Lakes,lagoon,1.3k,-132.909,68.965,,,Q22423345,8,1.3k,,areas 223
-Wynniatt Bay,bay,1.3k,-111.066,72.598,,,Q8040226,8,1.3k,,areas 232
-Boknafjorden,fjord,1.2k,5.724,59.157,,Boknafjord,Q225004,5,1.2k,,areas 198
-Richard Collinson Inlet,bay,1.2k,-113.82,72.904,Viscount Melville Sound,,Q7324843,8,1.2k,,areas 229
-Sherman Basin,bay,1.2k,-97.588,67.796,,,,8,1.2k,,areas 236
-Baird Inlet,inlet,1.1k,-163.708,60.72,,,Q4848613,8,1.1k,,areas 222
-San Francisco Bay,bay,1.1k,-122.402,38.049,,,Q232264,7,1.1k,,areas 280
-Sognefjorden,fjord,1k,5.046,61.137,,Sognefjord,Q208495,7,1k,,areas 137
-Bras d'Or Lake,lagoon,830,-60.808,45.853,,,Q898989,9,830,,areas 249
-Goldsmith Channel,channel,820,-106.551,73.313,,,Q1550455,8,820,,areas 235
-Monterey Bay,bay,760,-121.919,36.801,Pacific Ocean,,Q584588,7,760,,areas 281
-Stettiner Haff,lagoon,650,14.468,53.758,,Szczecin Lagoon,,8,650,,areas 225
-Columbia River,estuary,460,-123.706,46.242,,,Q2251,4,460,,areas 283
-Franklin Bay,bay,350,-125.388,69.482,Amundsen Gulf,,Q5491299,7,350,,areas 115
-Dardanelles,channel,310,26.25,40.049,,,Q6514,7,310,,areas 210
-Matochkin Shar Strait,strait,210,54.233,73.337,,Matochkin Strait,Q908356,8,210,,areas 251
-Bosporus,strait,45,29.026,41.051,,,Q35958,5,45,,areas 192
-Peacock Sound,sound,30,-101.724,-72.608,Amundsen Sea,,Q1618810,7,30,,areas 243
-Baia de Maputo,bay,2.1,32.804,-25.621,Mozambique Channel,Maputo Bay,Q1134899,5,2.1,,areas 196
-Arctic Ocean,ocean,,-162.773,80.956,,,Q788,0,2.2M,,areas 0
-St. Helena Bay,bay,,18.293,-32.579,Atlantic Ocean,,,5,,,areas 197
+name,kind,area_km2,lon,lat,part_of,name_en,rank,area_all_km2,shapes,wikidata,keep
+Pacific Ocean,ocean,140M,-112.672,-29.975,,,0,150M,areas 3|areas 4,Q98,
+Atlantic Ocean,ocean,70M,-13.291,-31.983,,,0,76M,areas 2|areas 6,Q97,
+Indian Ocean,ocean,70M,84.546,-25.909,,,0,84M,areas 5,Q1239,
+Southern Ocean,ocean,2M,-122.844,-66.398,,,0,4.1M,areas 1,Q7354,
+Scotia Sea,sea,1.8M,-58.628,-58.253,Atlantic Ocean,,2,1.8M,areas 35,Q204703,
+Barents Sea,sea,1.4M,39.639,74.432,,,2,1.4M,areas 37,Q45823,
+Great Australian Bight,gulf,1.4M,130.755,-35.199,Indian Ocean,,3,1.4M,areas 58,Q186733,
+Greenland Sea,sea,1.2M,-11.917,75.64,,,2,1.2M,areas 29,Q132868,
+Labrador Sea,sea,870k,-52.282,55.883,,,1,870k,areas 17,Q184189,
+Kara Sea,sea,840k,73.021,77.093,,,2,850k,areas 55,Q33629,
+Solomon Sea,sea,780k,155.097,-9.418,,,4,780k,areas 82,Q199479,
+Banda Sea,sea,760k,128.342,-5.967,,,2,1.5M,areas 30,Q171510,
+Arafura Sea,sea,730k,135.003,-9.386,,,2,730k,areas 48,Q128880,
+East Siberian Sea,sea,690k,153.941,74.117,Arctic Ocean,,5,700k,areas 112,Q163434,
+Davis Strait,strait,650k,-57.571,64.54,,,2,650k,areas 54,Q189262,
+The North Western Passages,channel,560k,-107.407,77.563,,Northwest Passage,4,560k,areas 76,Q81136,
+Laptev Sea,sea,530k,131.429,74.422,Arctic Ocean,,2,610k,areas 56,Q7988,
+Beaufort Sea,sea,510k,-132.418,72.327,Arctic Ocean,,1,520k,areas 14,Q131274,
+Celebes Sea,sea,460k,122.787,3.631,,,2,460k,areas 26,Q19270,
+Baffin Bay,bay,450k,-66.478,72.926,,,1,480k,areas 20,Q37040,
+Timor Sea,sea,410k,127.616,-11.179,Banda Sea,,2,440k,areas 49,Q131418,
+Chukchi Sea,sea,360k,-169.522,68.719,Arctic Ocean,,2,360k,areas 46,Q159252,
+Bismarck Sea,sea,340k,148.027,-3.789,Pacific Ocean,,4,340k,areas 81,Q199436,
+Sulu Sea,sea,340k,119.96,7.853,,,2,410k,areas 27,Q160194,
+Davis Sea,sea,320k,98.751,-64.854,Southern Ocean,,5,330k,areas 186,Q509321,
+Gulf of Alaska,gulf,320k,-145.959,58.562,Pacific Ocean,,1,320k,areas 21,Q180531,
+Drake Passage,channel,310k,-66.0,-59.7,Southern Ocean,,2,310k,areas 57,Q143650,
+Molucca Sea,sea,220k,125.663,-0.336,Philippine Sea,,4,220k,areas 80,Q185291,
+Foxe Basin,bay,200k,-79.625,66.248,,,5,200k,areas 154,Q845217,
+Makassar Strait,strait,190k,117.56,-3.178,,,4,190k,areas 88,Q194477,
+Ceram Sea,sea,170k,131.146,-2.459,Banda Sea,,4,210k,areas 89,Q210855,
+Bahía de Campeche,bay,160k,-94.068,19.614,Gulf of Mexico,Bay of Campeche,2,160k,areas 47,Q61304,
+Bellingshausen Sea,sea,160k,-78.198,-71.653,Southern Ocean,,2,160k,areas 52,Q183455,
+Hudson Strait,strait,160k,-75.551,63.353,,,3,160k,areas 67,Q207702,
+Shelikhova Gulf,gulf,130k,157.891,59.928,,Shelikhov Gulf,4,130k,areas 102,Q639399,
+Flores Sea,sea,120k,119.536,-7.365,Banda Sea,,7,120k,areas 259,Q150370,
+Savu Sea,sea,120k,122.461,-9.785,Indian Ocean,,7,120k,areas 271,Q193465,
+Bass Strait,strait,110k,145.187,-39.68,,,5,110k,areas 114,Q171846,
+Gulf of Tonkin,gulf,110k,107.439,19.484,,,4,110k,areas 83,Q212428,
+Gulf of Anadyr',gulf,93k,-178.473,63.978,Bering Sea,Gulf of Anadyr,6,93k,areas 285,Q483824,
+White Sea,sea,92k,42.742,67.498,,,3,92k,areas 62,Q44133,
+Luzon Strait,strait,89k,121.05,20.3,,,2,89k,areas 31,Q908741,
+Straits of Florida,strait,86k,-79.283,25.577,,Florida Strait,4,86k,areas 74,Q232912,
+Bransfield Strait,strait,77k,-55.556,-62.237,,,5,77k,areas 125,Q898839,
+Amundsen Gulf,gulf,76k,-119.488,70.502,,,4,78k,areas 106,Q1974744,
+Bo Hai,sea,76k,120.044,38.736,,Bohai Sea,4,76k,areas 103,Q181969,
+McMurdo Sound,sound,71k,167.657,-75.381,,,5,71k,areas 126,Q1056751,
+Gulf of Maine,gulf,70k,-69.337,42.972,,,4,74k,areas 95,Q876470,
+James Bay,bay,70k,-80.245,53.756,,,3,70k,areas 64,Q223810,
+Amundsen Sea,sea,69k,-106.497,-73.998,Ross Sea,,2,69k,areas 53,Q72154,
+Gulf of Yana,gulf,68k,137.709,73.218,Laptev Sea,Yana Bay,5,68k,areas 158,Q2363133,
+Bristol Bay,bay,62k,-160.156,57.673,,,4,62k,areas 93,Q917872,
+Gulf of Sidra,gulf,59k,19.14,31.17,Mediterranean Sea,,5,59k,areas 170,Q187274,
+Gulf of Tomini,gulf,58k,120.925,-0.344,,,7,58k,areas 258,Q1507546,
+Gulf of Boothia,gulf,55k,-87.135,69.091,,,5,55k,areas 152,Q919520,
+Viscount Melville Sound,sound,55k,-109.055,73.872,,,4,56k,areas 107,Q5605258,
+Alboran Sea,sea,54k,-2.487,36.001,Mediterranean Sea,,7,54k,areas 173,Q199408,
+Bight of Benin,bay,53k,4.162,5.707,Gulf of Guinea,,5,53k,areas 174,Q47530,
+Gulf of Ob,gulf,53k,73.329,70.557,,,6,53k,areas 208,Q745945,
+Ungava Bay,bay,48k,-67.465,59.382,,,4,48k,areas 108,Q1165951,
+Denmark Strait,strait,46k,-25.044,66.108,,,6,46k,areas 214,Q152058,
+Bali Sea,sea,45k,115.967,-7.671,Java Sea,,7,45k,areas 254,Q277014,
+Halmahera Sea,sea,44k,128.981,-0.542,Ceram Sea,,7,44k,areas 256,Q212083,
+M'Clure Strait,strait,44k,-120.022,75.056,,,5,44k,areas 117,Q1135336,
+Bohol Sea,sea,43k,124.047,9.039,,,7,43k,areas 264,Q242326,
+Inner Seas,sea,43k,-7.053,56.216,,Sea of the Hebrides,4,43k,areas 40,Q1971856,
+Gulf St. Vincent,gulf,40k,136.922,-34.374,,Gulf St Vincent,5,40k,areas 194,Q1323629,
+Gulf of Papua,gulf,39k,144.563,-8.296,Coral Sea,,5,39k,areas 166,Q1254743,
+Prydz Bay,bay,39k,71.115,-69.135,Southern Ocean,,5,39k,areas 183,Q156116,
+Lincoln Sea,sea,37k,-51.561,82.725,Arctic Ocean,,5,39k,areas 113,Q243125,
+Sibuyan Sea,sea,36k,122.444,12.859,Sulu Sea,,7,45k,areas 260,Q594834,
+Saint Lawrence River,channel,35k,-65.107,49.762,,,6,35k,areas 203,Q134750,
+Gulf of Mannar,gulf,34k,78.963,8.426,Laccadive Sea,,4,34k,areas 101,Q622811,
+Skagerrak,strait,34k,9.232,57.912,,,5,34k,areas 134,Q1695,
+Queen Charlotte Sound,sound,32k,-129.861,52.246,Pacific Ocean,,7,32k,areas 77,Q2565098,
+Bight of Biafra,bay,31k,8.273,4.051,Gulf of Guinea,,5,31k,areas 175,Q999031,
+Karaginskiy Gulf,gulf,31k,162.947,58.404,Bering Sea,Karaginsky Gulf,5,31k,areas 190,Q2391874,
+Golfo de Panamá,gulf,30k,-79.166,8.207,Pacific Ocean,Gulf of Panama,4,30k,areas 105,Q645012,
+Río de la Plata,gulf,30k,-56.556,-35.435,Atlantic Ocean,,4,30k,areas 85,Q35827,
+Hecate Strait,strait,29k,-131.014,53.163,,,7,29k,areas 272,Q1592911,
+Gulf of Martaban,gulf,28k,96.927,15.981,Andaman Sea,,5,28k,areas 200,Q138708,
+Kane Basin,bay,28k,-68.103,79.917,,,5,28k,areas 153,Q1510928,
+Visayan Sea,sea,28k,123.618,11.495,Sulu Sea,,8,28k,areas 270,Q474708,
+Golfo Corcovado,gulf,27k,-73.464,-43.593,,Gulf of Corcovado,5,27k,areas 121,Q2328243,
+Joseph Bonaparte Gulf,gulf,27k,128.838,-14.25,Timor Sea,,5,27k,areas 199,Q1706655,
+Melville Bay,bay,27k,-59.49,75.222,Baffin Bay,,4,27k,areas 94,Q2336534,
+Norton Sound,sound,27k,-163.623,63.873,,,5,27k,areas 150,Q1973692,
+Golfo San Jorge,gulf,26k,-66.592,-46.1,Atlantic Ocean,San Jorge Gulf,4,26k,areas 98,Q1536292,
+Torres Strait,strait,26k,142.305,-9.898,,,5,26k,areas 164,Q179188,
+Uchiura Bay,bay,26k,142.044,41.739,Pacific Ocean,,5,26k,areas 144,Q1036267,
+Kattegat,sea,25k,11.276,57.133,,,5,25k,areas 139,Q131716,
+Marguerite Bay,bay,25k,-68.99,-68.603,Southern Ocean,,5,25k,areas 182,Q141727,
+Uda Bay,bay,25k,137.706,55.635,Sea of Okhotsk,Uda Gulf,5,25k,areas 143,Q1141758,
+Cumberland Sound,sound,24k,-66.47,65.617,,,5,24k,areas 128,Q938327,
+Jones Sound,sound,24k,-86.334,75.958,,,6,24k,areas 239,Q1703405,
+Inner Sea,sea,23k,132.479,33.993,,Seto Inland Sea,4,23k,areas 90,Q231312,
+Gulf of Khambhät,gulf,21k,72.3,20.647,Arabian Sea,Gulf of Khambhat,5,21k,areas 140,Q654010,
+Yucatan Channel,channel,21k,-86.754,21.843,Gulf of Mexico,Yucatán Channel,5,21k,areas 110,Q193260,
+Gulf of Riga,gulf,20k,23.661,57.702,Baltic Sea,,5,20k,areas 168,Q174731,
+Cook Inlet,bay,19k,-152.313,59.665,,Tikahtnu Inlet,4,19k,areas 92,Q1129590,
+Geographe Bay,bay,18k,115.377,-31.976,Indian Ocean,,5,18k,areas 165,Q1503116,
+Golfo San Matías,gulf,18k,-64.375,-41.596,Atlantic Ocean,San Matías Gulf,5,18k,areas 120,Q1459954,
+Salish Sea,sea,18k,-122.987,48.628,,,6,18k,areas 284,Q2097617,
+Disko Bay,bay,17k,-51.683,69.104,,,5,17k,areas 130,Q1135227,
+Golfe du Lion,gulf,17k,3.624,42.787,Mediterranean Sea,Gulf of Lion,4,17k,areas 71,Q210118,
+Golfo de Tehuantepec,gulf,17k,-94.575,15.846,Pacific Ocean,Gulf of Tehuantepec,5,17k,areas 155,Q2272405,
+Gulf of Buli,gulf,17k,128.997,0.779,Pacific Ocean,Buli Bay,7,17k,areas 262,,
+Khatanga Gulf,gulf,16k,113.173,74.77,,,6,16k,areas 205,Q939905,
+Lützow-Holm Bay,bay,16k,38.65,-69.383,Southern Ocean,,5,16k,areas 187,Q156123,
+Samar Sea,sea,16k,124.307,11.924,,,8,21k,areas 267,Q392623,
+Storfjorden,fjord,16k,19.799,77.891,Barents Sea,,5,16k,areas 132,Q2097444,
+Bay of Fundy,bay,15k,-66.433,44.711,,,4,15k,areas 84,Q181857,
+Gulf of Honduras,gulf,15k,-87.995,16.311,Caribbean Sea,,3,15k,areas 70,Q795608,
+Vil'kitskogo Strait,strait,15k,101.085,77.595,,Vilkitsky Strait,5,15k,areas 136,,
+Bay of Plenty,bay,14k,176.881,-37.516,Pacific Ocean,,4,14k,areas 75,Q140290,
+Estrecho de Magellanes,strait,14k,-70.709,-53.328,,Strait of Magellan,6,14k,areas 178,Q48365,
+Gulf of Sakhalin,gulf,14k,141.444,53.798,Sea of Okhotsk,Sakhalin Gulf,5,14k,areas 201,Q715484,
+Palk Strait,strait,14k,79.526,9.653,,,7,14k,areas 141,Q186299,
+Bahía Grande,bay,13k,-68.618,-50.818,Atlantic Ocean,,5,13k,areas 181,,
+Kangertittivaq,fjord,13k,-24.869,70.796,,Scoresby Sound,5,13k,areas 202,Q426453,
+Ligurian Sea,sea,13k,9.074,43.79,Mediterranean Sea,,5,13k,areas 172,Q42820,
+Vestfjorden,fjord,13k,13.6,67.496,,,5,13k,areas 133,Q1753121,
+Vincennes Bay,bay,13k,109.331,-66.477,Davis Sea,,5,13k,areas 184,Q281808,
+Kotzebue Sound,sound,12k,-163.132,66.561,,,5,12k,areas 151,Q943234,
+Lago de Maracaibo,lagoon,12k,-71.569,9.764,,Lake Maracaibo,6,12k,areas 213,Q182137,
+Selat Dampier,strait,12k,131.128,-0.625,,Dampier Strait,8,12k,areas 261,Q3233971,
+Yenisey Gulf,gulf,12k,80.079,72.744,Kara Sea,Yenisei Gulf,6,12k,areas 209,Q1338198,
+Golfo de Guayaquil,gulf,11k,-80.547,-3.156,Pacific Ocean,Gulf of Guayaquil,5,11k,areas 156,Q1138929,
+Gulf of Suez,gulf,11k,33.809,27.684,,,6,11k,areas 207,Q168277,
+Gulf of Kau,gulf,10k,128.28,1.752,Pacific Ocean,Kao Bay,8,10k,areas 263,,
+Lagoa dos Patos,lagoon,10k,-51.018,-30.643,,Patos Lagoon,7,10k,areas 248,,
+Mackenzie Bay,bay,9.8k,-136.281,69.261,Beaufort Sea,,5,9.8k,areas 149,Q4275770,
+Uummannaq Fjord,fjord,9.7k,-54.275,71.098,,Uummannaq fjord,7,9.7k,areas 242,Q384323,
+Chesapeake Bay,bay,9.5k,-76.028,37.822,,,4,9.5k,areas 96,Q216868,
+Prince William Sound,sound,9.3k,-146.949,60.651,,,7,9.3k,areas 177,Q631282,
+Gulf of Olen‘k,gulf,9.2k,122.26,73.207,Laptev Sea,Olenyok Gulf,5,9.2k,areas 167,,
+Wrigley Gulf,gulf,9.2k,-128.792,-74.196,Ross Sea,,5,9.2k,areas 122,Q281638,
+Gulf of Gabès,gulf,9k,10.442,34.079,Mediterranean Sea,,5,9k,areas 148,Q323760,
+Eclipse Sound,sound,8.7k,-78.913,72.53,,,7,8.7k,areas 240,Q5333028,
+Golfo de Penas,gulf,8.7k,-74.922,-47.252,,Gulf of Penas,5,8.7k,areas 180,Q1536356,
+Sulzberger Bay,bay,8.7k,-151.869,-76.946,Ross Sea,,5,8.7k,areas 123,Q281737,
+Tayabas Bay,bay,8.5k,121.549,13.462,Sibuyan Sea,,8,8.5k,areas 268,Q999060,
+Frobisher Bay,bay,8.4k,-66.119,62.642,,,5,8.4k,areas 129,Q1004067,
+Chaun Bay,bay,8.3k,169.757,69.262,East Siberian Sea,Chaunskaya Bay,6,8.3k,areas 204,Q915250,
+Gulf of Masira,gulf,8.3k,58.163,20.075,Arabian Sea,Gulf of Masirah,5,8.3k,areas 157,,
+Prince ALbert Sound,sound,8.3k,-117.1,70.355,,Prince Albert Sound,7,8.3k,areas 230,Q7243787,
+George VI Sound,sound,7.8k,-67.701,-72.126,,,7,7.8k,areas 244,Q2831049,
+Shark Bay,bay,7.8k,113.642,-25.403,Indian Ocean,,5,7.8k,areas 147,Q217487,
+East Korea Bay,bay,7.7k,127.932,39.452,Sea of Japan,,5,7.7k,areas 161,Q52060,
+Kronotskiy Gulf,gulf,7.7k,160.292,53.871,Pacific Ocean,Kronotsky Gulf,5,7.7k,areas 142,Q2326240,
+Prince of Wales Strait,strait,7.3k,-119.294,72.048,,,7,7.3k,areas 227,Q156271,
+Porpoise Bay,bay,7.1k,128.988,-66.696,Southern Ocean,,5,7.1k,areas 185,Q7230362,
+Davao Gulf,gulf,6.8k,125.739,6.759,Philippine Sea,,7,6.8k,areas 255,Q1536317,
+Gulf of Kamchatka,gulf,6.8k,162.361,55.773,Pacific Ocean,Kamchatka Gulf,5,6.8k,areas 191,Q2450069,
+Gulf of Kutch,gulf,6.6k,69.316,22.574,,,4,6.6k,areas 104,Q844917,
+Dmitriy Laptev Strait,strait,6.4k,142.113,73.0,,Dmitry Laptev Strait,7,6.4k,areas 159,Q1149827,
+Hangzhou Bay,bay,6.1k,121.599,30.51,East China Sea,Hangzhouwan,5,6.1k,areas 189,Q700024,
+Baía de São Marcos,bay,6k,-43.949,-2.382,,,7,6k,areas 127,Q2060432,
+Murchison Sound,sound,6k,-71.007,77.472,,,7,6k,areas 274,,
+Cook Strait,strait,5.7k,174.443,-41.467,,,7,5.7k,areas 163,Q5023,
+Tsugaru Strait,strait,5.6k,140.624,41.442,,,7,5.6k,areas 145,Q271521,
+Leyte Gulf,gulf,5.4k,125.356,10.842,Samar Sea,,9,5.4k,areas 269,Q240753,
+Dixon Entrance,channel,5.3k,-132.191,54.399,,,5,5.3k,areas 116,Q1231779,
+La Pérouse Strait,strait,5.3k,141.856,45.699,,,5,5.3k,areas 160,Q208054,
+Mecklenburger Bucht,bay,5.3k,11.979,54.466,,Bay of Mecklenburg,7,5.3k,areas 278,Q317006,
+Pamlico Sound,sound,5.3k,-76.307,35.154,Atlantic Ocean,,7,5.3k,areas 219,Q2033236,
+Bay Inútil,bay,5.1k,-70.302,-53.608,,Inútil Bay,8,5.1k,areas 247,Q750763,
+Tatar Strait,strait,5.1k,141.557,52.89,,Strait of Tartary,7,5.1k,areas 146,Q110802,
+Hall Basin,gulf,4.8k,-62.321,81.609,,,7,4.8k,areas 241,Q1457158,
+Queen Charlotte Strait,strait,4.8k,-126.711,50.719,,,8,4.8k,areas 221,Q1796011,
+Ronne Entrance,channel,4.8k,-75.113,-72.412,Bellingshausen Sea,,5,4.8k,areas 124,Q281730,
+Hamilton Inlet,bay,4.2k,-59.775,53.676,,,7,4.2k,areas 131,,
+Surigao Strait,strait,4.2k,125.364,10.174,,,9,4.2k,areas 265,Q1632248,
+Ragay Gulf,gulf,4.1k,122.889,13.357,,,9,4.1k,areas 266,,
+Strait of Singapore,strait,4.1k,103.588,1.201,,Singapore Strait,4,4.1k,areas 87,Q205655,
+Strait of Belle Isle,strait,4k,-55.703,51.828,,,7,4k,areas 176,Q815831,
+Massachusetts Bay,bay,3.6k,-70.348,41.927,Gulf of Maine,,7,3.6k,areas 215,Q959127,
+Gulf of Aqaba,gulf,3.3k,34.574,28.334,,,7,3.3k,areas 212,Q81611,
+Hadley Bay,bay,3.3k,-108.258,72.446,,,7,3.3k,areas 233,,
+Fury and Hecla Strait,strait,3.2k,-83.118,69.851,,,7,3.2k,areas 238,Q691945,
+Karskiye Strait,strait,3.2k,57.823,70.548,,Kara Strait,7,3.2k,areas 135,,
+Yangtze River,estuary,3.2k,121.804,31.343,East China Sea,Yangtze,4,3.2k,areas 282,Q5413,
+Selat Bali,strait,3.1k,114.757,-8.593,,Bali Strait,9,3.1k,areas 257,Q604492,
+Kennedy Channel,channel,3k,-67.144,80.672,,,7,3k,areas 276,Q908591,
+Antongila Bay,bay,2.8k,49.903,-15.952,Indian Ocean,Antongil Bay,7,2.8k,areas 188,Q803725,
+Liddon Gulf,gulf,2.8k,-114.079,75.017,,,7,2.8k,areas 231,Q6543624,
+Long Island Sound,sound,2.8k,-72.902,41.118,,,7,2.8k,areas 217,Q867460,
+Bahía Blanca,bay,2.7k,-61.997,-39.148,,,5,2.7k,areas 179,,
+Wager Bay,bay,2.7k,-88.93,65.523,,,8,2.7k,areas 237,Q2539134,
+Trondheimsfjorden,fjord,2.6k,9.237,63.667,,Trondheimsfjord,7,2.6k,areas 138,Q279579,
+Qiongzhou Strait,strait,2.5k,110.475,20.186,,,7,2.5k,areas 162,Q1075679,
+Bab el Mandeb,strait,2.4k,43.38,12.615,,Bab-el-Mandeb,7,2.4k,areas 193,Q83318,
+Seno Otway,sound,2.3k,-71.492,-52.981,,,8,2.3k,areas 246,Q4169149,
+Robeson Channel,channel,2.2k,-61.133,82.051,Lincoln Sea,,8,2.2k,areas 275,Q1152327,
+Bathurst Inlet,bay,2.1k,-107.727,67.18,,,8,2.1k,areas 234,Q810805,
+Boca Grande,bay,2.1k,-60.824,8.874,Atlantic Ocean,,5,2.1k,areas 118,,
+Cordova Bay,bay,2.1k,-132.51,54.822,,,8,2.1k,areas 273,Q5170043,
+Delaware Bay,bay,2k,-75.125,39.027,,,7,2k,areas 216,Q738808,
+Waddenzee,lagoon,2k,5.222,53.203,North Sea,Wadden Sea,7,2k,areas 169,Q26080,
+Øresund,sound,2k,12.774,55.675,,,7,2k,areas 277,Q104662,
+Golfo de Urabá,gulf,1.9k,-76.935,8.384,,Gulf of Urabá,7,1.9k,areas 195,Q761784,
+Minto Inlet,sound,1.9k,-118.094,71.25,,,8,1.9k,areas 228,,
+Baird Inlet,inlet,1.8k,-163.708,60.72,,,8,1.8k,areas 222,Q4848613,
+Strait of Gibraltar,strait,1.8k,-5.785,35.955,,,4,1.8k,areas 97,Q36124,
+Albemarle Sound,sound,1.7k,-75.962,36.061,,,7,1.7k,areas 218,Q1441345,
+Baía de Marajó,bay,1.7k,-48.312,-0.683,Atlantic Ocean,Marajó Bay,7,1.7k,areas 119,,
+Darnley Bay,bay,1.7k,-123.616,69.547,Amundsen Gulf,,7,1.7k,areas 226,Q1166530,
+Kaliningrad,lagoon,1.6k,21.026,55.093,,,8,1.6k,areas 250,,
+Seno de Skyring,sound,1.6k,-72.581,-52.668,,Seno Skyring,8,1.6k,areas 245,Q7450889,
+Smith Sound,sound,1.6k,-127.964,51.816,,,8,1.6k,areas 220,Q7545320,
+Guba Gusinaya,bay,1.5k,145.896,72.043,,,8,1.5k,areas 253,,
+Husky Lakes,lagoon,1.3k,-132.909,68.965,,,8,1.3k,areas 223,Q22423345,
+Wynniatt Bay,bay,1.3k,-111.066,72.598,,,8,1.3k,areas 232,Q8040226,
+Boknafjorden,fjord,1.2k,5.724,59.157,,Boknafjord,5,1.2k,areas 198,Q225004,
+Richard Collinson Inlet,bay,1.2k,-113.82,72.904,Viscount Melville Sound,,8,1.2k,areas 229,Q7324843,
+Sherman Basin,bay,1.2k,-97.588,67.796,,,8,1.2k,areas 236,,
+San Francisco Bay,bay,1.1k,-122.402,38.049,,,7,1.1k,areas 280,Q232264,
+Sognefjorden,fjord,1k,5.046,61.137,,Sognefjord,7,1k,areas 137,Q208495,
+Bras d'Or Lake,lagoon,900,-60.808,45.853,,,9,900,areas 249,Q898989,
+Goldsmith Channel,channel,820,-106.551,73.313,,,8,820,areas 235,Q1550455,
+Monterey Bay,bay,760,-121.919,36.801,Pacific Ocean,,7,760,areas 281,Q584588,
+Stettiner Haff,lagoon,650,14.468,53.758,,Szczecin Lagoon,8,650,areas 225,,
+Columbia River,estuary,460,-123.706,46.242,,,4,460,areas 283,Q2251,
+Franklin Bay,bay,350,-125.388,69.482,Amundsen Gulf,,7,350,areas 115,Q5491299,
+Dardanelles,channel,310,26.25,40.049,,,7,310,areas 210,Q6514,
+Matochkin Shar Strait,strait,210,54.233,73.337,,Matochkin Strait,8,210,areas 251,Q908356,
+Bosporus,strait,45,29.026,41.051,,,5,45,areas 192,Q35958,
+Peacock Sound,sound,30,-101.724,-72.608,Amundsen Sea,,7,30,areas 243,Q1618810,
+Baia de Maputo,bay,2.1,32.804,-25.621,Mozambique Channel,Maputo Bay,5,2.1,areas 196,Q1134899,
+Arctic Ocean,ocean,,-162.773,80.956,,,0,2.2M,areas 0,Q788,
+St. Helena Bay,bay,,18.293,-32.579,Atlantic Ocean,,5,,areas 197,,

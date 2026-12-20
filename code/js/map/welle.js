@@ -13,9 +13,9 @@ export function welleLines(kind, key) {
   return back.then((b) => {
     const found = [key].flat().map((k) => b[kind]?.[k]).find(Boolean);
     const [lines, total] = found ?? [[], 0];
-    return { total, lines: lines.map(([file, li, text]) => ({
+    return { total, lines: lines.map(([file, li, text, n]) => ({
       text, file: file.split("/").pop().replace(/_/g, " "),
-      href: `notes.html#/notes/${file.split("/").map(encodeURIComponent).join("/")}?l=${li}`,
+      href: `notes.html#/notes/${file.split("/").map(encodeURIComponent).join("/")}?l=${li}&t=${encodeURIComponent(text.slice(0, 40))}${n != null ? `&n=${n}` : ""}`,
     })) };
   });
 }

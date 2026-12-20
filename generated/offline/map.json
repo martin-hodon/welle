@@ -1,6 +1,6 @@
 {
- "version": "664c494418",
- "made": "2026-12-16 22:16",
+ "version": "e801bd07a2",
+ "made": "2026-12-19 23:57",
  "files": [
   "code/html/flags.html",
   "code/html/map.html",
@@ -29,6 +29,7 @@
   "code/js/map/plates.js",
   "code/js/map/rankgame.js",
   "code/js/map/ranks.js",
+  "code/js/map/rows.js",
   "code/js/map/scale.js",
   "code/js/map/search.js",
   "code/js/map/select.js",
@@ -99,6 +100,8 @@
   "generated/flags/groups.json",
   "generated/map/bio.txt",
   "generated/map/campaigns.json",
+  "generated/map/countries.csv",
+  "generated/map/facts.csv",
   "generated/map/history.txt",
   "generated/map/hubs.csv",
   "generated/map/measures.json",

@@ -19,22 +19,22 @@ noun         -- Tisch
 # ---- THE FORMS (code/js/deutsch/de/morph.js, with morphology.txt -- its notation) ------------------------------------------
 # ---- adjectives: the endings after a der-word (weak), an ein-word (mixed) or nothing (strong), case x gender ---------
 ENDING.ADJ.WEAK:
-nom = e | e | e | en
-acc = en | e | e | en
-dat = en | en | en | en
-gen = en | en | en | en
+nom = -e | -e | -e | -en
+acc = -en | -e | -e | -en
+dat = -en | -en | -en | -en
+gen = -en | -en | -en | -en
 
 ENDING.ADJ.MIXED:
-nom = er | e | es | en
-acc = en | e | es | en
-dat = en | en | en | en
-gen = en | en | en | en
+nom = -er | -e | -es | -en
+acc = -en | -e | -es | -en
+dat = -en | -en | -en | -en
+gen = -en | -en | -en | -en
 
 ENDING.ADJ.STRONG:
-nom = er | e | es | e
-acc = en | e | es | e
-dat = em | er | em | en
-gen = en | er | en | er
+nom = -er | -e | -es | -e
+acc = -en | -e | -es | -e
+dat = -em | -er | -em | -en
+gen = -en | -er | -en | -er
 
 # a stem that loses its e before an ending: rule.adj-stem; the few irregular ones:
 # adjectives with no endings at all (ein lila Kleid)

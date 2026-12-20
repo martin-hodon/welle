@@ -10,7 +10,7 @@
                         they were drawn on: a, b (constellations: Ser1/Ser2 are Serpens' head and tail), from, to
                         (vertex numbers: a constellation's edges chain into its outline), kind (M along a meridian,
                         P along a parallel), ra1, dec1, ra2, dec2 (degrees, equinox B1875)
-    places.csv          the map app's cities (../map/data/cities.csv: 100,000+ people, and capitals), largest first, to look
+    places.csv          the map app's cities (data/map/cities.main.csv + .more.csv: 100,000+ people, and capitals), largest first, to look
                         a place up by: name, country (ISO code), lat, lon
     planets.csv         Standish & Williams' Keplerian elements of the planets and the Earth-Moon barycentre, 3000 BC
                         to 3000 AD (JPL, Table 2a, 2b): name, a, e, I, L, peri, node (au, -, degrees; mean ecliptic
