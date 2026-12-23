@@ -13,7 +13,7 @@ TOP = os.path.normpath(os.path.join(HERE, "..", "..", ".."))   # welle/: the pag
 DICTS = os.path.join(TOP, "data", "dictionaries")      # a folder per language: its topic files (dict.tsv, order.tsv: gen_dict_dir)
 ROOT = os.path.join(DICTS, "de")           # the German dictionary (its topic folders)
 WORLD = os.path.join(TOP, "data", "world")   # the language-free world: categories, meanings, scenes, stories
-CONCEPTS = os.path.join(TOP, "data", "concepts")   # the concept index, the pictures' list, their flags and animals
+CONCEPTS = os.path.join(TOP, "data", "dictionaries", "concepts")   # the concept index, the pictures' list, their flags and animals
 ENGINE = os.path.join(TOP, "code", "js", "deutsch", "engine")
 LOCAL = os.path.join(TOP, "local", "language")   # the corpora, recordings and books as downloaded (not committed)
 def dict_dir(lang): return os.path.join(DICTS, lang)

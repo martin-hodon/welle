@@ -1,7 +1,7 @@
-// checkpictures.mjs -- CHECKS data/concepts/pictures.txt: every spec names a scene that draws (at the start, the middle and the
+// checkpictures.mjs -- CHECKS data/dictionaries/concepts/pictures.txt: every spec names a scene that draws (at the start, the middle and the
 // end of its motion), every concept is one some language has (`POS|first Slovak word`, from */dict.tsv), none twice.
 // Prints what is wrong and how many concepts have a picture; exits 1 on a fault.   node tests/deutsch/checkpictures.mjs [file]
-// (another file: checked the same way, and its concepts also against data/concepts/pictures.txt -- a draft to be merged)
+// (another file: checked the same way, and its concepts also against data/dictionaries/concepts/pictures.txt -- a draft to be merged)
 import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { sceneOf } from "../../code/js/deutsch/engine/pictscenes.js";
 import { useFlags } from "../../code/js/deutsch/engine/pictflags.js";
@@ -16,7 +16,7 @@ for (const d of readdirSync(`${root}data/dictionaries`)) {
   for (const r of rows) { const c = r.split("\t"); if (c[K]) concepts.add(`${c[P]}|${c[K].split(" | ")[0]}`); }
 }
 let bad = 0, n = 0;
-const seen = new Map(), specs = new Set(), file = process.argv[2], main = `${root}data/concepts/pictures.txt`, have = new Set();
+const seen = new Map(), specs = new Set(), file = process.argv[2], main = `${root}data/dictionaries/concepts/pictures.txt`, have = new Set();
 if (file) for (const raw of readFileSync(main, "utf8").split("\n")) { const s = raw.replace(/\s+#.*$/, "").trim(), at = s.lastIndexOf(" = "), sp = s.indexOf(" "); if (s && s[0] !== "#" && at > sp && sp > 0) have.add(`${s.slice(0, sp)}|${s.slice(sp + 1, at).trim()}`); }
 readFileSync(file ?? main, "utf8").split("\n").forEach((raw, i) => {
   const s = raw.replace(/\s+#.*$/, "").trim(); if (!s || s[0] === "#") return;
@@ -24,7 +24,7 @@ readFileSync(file ?? main, "utf8").split("\n").forEach((raw, i) => {
   if (at < 0 || sp < 0 || sp > at) { console.log(`${i + 1}: not "POS concept = spec": ${raw}`); bad++; return; }
   const key = `${s.slice(0, sp)}|${s.slice(sp + 1, at).trim()}`, spec = s.slice(at + 3).trim();
   if (!concepts.has(key)) { console.log(`${i + 1}: no such concept: ${key}`); bad++; }
-  if (have.has(key)) { console.log(`${i + 1}: ${key} is in data/concepts/pictures.txt already`); bad++; }
+  if (have.has(key)) { console.log(`${i + 1}: ${key} is in data/dictionaries/concepts/pictures.txt already`); bad++; }
   if (seen.has(key)) { console.log(`${i + 1}: ${key} again (line ${seen.get(key)})`); bad++; }
   seen.set(key, i + 1); specs.add(spec); n++;
   const sc = sceneOf(spec);

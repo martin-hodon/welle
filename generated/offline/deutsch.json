@@ -1,6 +1,6 @@
 {
- "version": "42f415bd2a",
- "made": "2026-12-19 07:26",
+ "version": "1db323d36a",
+ "made": "2026-12-20 12:25",
  "files": [
   "code/css/deutsch/style.css",
   "code/html/deutsch.html",
@@ -103,8 +103,8 @@
   "data/books/fr/list.txt",
   "data/books/it/list.txt",
   "data/books/ru/list.txt",
-  "data/concepts/labels.txt",
-  "data/concepts/pictures.txt",
+  "data/dictionaries/concepts/labels.txt",
+  "data/dictionaries/concepts/pictures.txt",
   "data/dictionaries/zh/chars.txt",
   "data/dictionaries/zh/composition.txt",
   "data/flags/arms.txt",

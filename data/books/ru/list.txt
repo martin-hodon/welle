@@ -1,7 +1,13 @@
-# data/books/ru/list.txt -- the books picked by hand, in order: stem<TAB>title<TAB>author<TAB>sentences<TAB>start.
-# stem: local/language/books/LANG/STEM.txt (or STEM-1.txt, STEM-2.txt ... its volumes); start: the story's first words (what
-# comes before them is left out); sentences: written by code/tools/deutsch/books.py -- the only column it changes. A row is a book:
-# add or remove one here, then run the tool (it makes generated/books/LANG/STEM.txt).
-prestuplenie-i-nakazanie	Преступление и наказание	Ф. М. Достоевский	14517	
-bratya-karamazovy	Братья Карамазовы	Ф. М. Достоевский	20991	
-evgeniy-onegin	Евгений Онегин	А. С. Пушкин	1524	
+# data/books/ru/list.txt -- the books picked by hand, in order: a record a book, stem<TAB>title<TAB>author<TAB>sentences,
+# and under it `- start<TAB>end`, a line for the book or one a volume (STEM-1.txt, STEM-2.txt ... in order).
+# stem: local/language/books/LANG/STEM.txt (or STEM-1.txt, STEM-2.txt ... its volumes); start: the story's first sentence
+# (the front matter before it is left out); end: the story's last sentence (what comes after its paragraph -- notes,
+# advertisements, a bibliography, a table of contents -- is left out); both always given, even for a clean text.
+# sentences: written by code/tools/deutsch/books.py -- the only column it changes. A record is a book: add or remove one
+# here, then run the tool (it makes generated/books/LANG/STEM.txt).
+prestuplenie-i-nakazanie	Преступление и наказание	Ф. М. Достоевский	14517
+- В начале июля, в чрезвычайно жаркое время, под вечер, один молодой человек вышел из своей каморки, которую нанимал от жильцов в С — м переулке, на улицу и медленно, как бы в нерешимости, отправился к К — ну мосту.	Это могло бы составить тему нового рассказа, - но теперешний рассказ наш окончен.
+bratya-karamazovy	Братья Карамазовы	Ф. М. Достоевский	20991
+- Начиная жизнеописание героя моего, Алексея Федоровича Карамазова, нахожусь в некотором недоумении.	— еще раз восторженно прокричал Коля, и еще раз все мальчики подхватили его восклицание.
+evgeniy-onegin	Евгений Онегин	А. С. Пушкин	1524
+- «Мой дядя самых честных правил, Когда не в шутку занемог, Он уважать себя заставил И лучше выдумать не мог; Его пример другим наука; Но, Боже мой, какая скука С больным сидеть и день и ночь, Не отходя ни шагу прочь!	Блажен, кто праздник Жизни рано Оставил, не допив до дна Бокала полного вина, Кто не дочел Ее романа И вдруг умел расстаться с ним, Как я с Онегиным моим.

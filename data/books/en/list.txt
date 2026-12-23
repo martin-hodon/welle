@@ -1,12 +1,23 @@
-# data/books/en/list.txt -- the books picked by hand, in order: stem<TAB>title<TAB>author<TAB>sentences<TAB>start.
-# stem: local/language/books/LANG/STEM.txt (or STEM-1.txt, STEM-2.txt ... its volumes); start: the story's first words (what
-# comes before them is left out); sentences: written by code/tools/deutsch/books.py -- the only column it changes. A row is a book:
-# add or remove one here, then run the tool (it makes generated/books/LANG/STEM.txt).
-treasure-island	Treasure Island	R. L. Stevenson	3575	Squire Trelawney, Dr. Livesey
-jungle-book	The Jungle Book	Rudyard Kipling	3054	It was seven o
-wizard-of-oz	The Wonderful Wizard of Oz	L. Frank Baum	2106	Dorothy lived in the midst
-peter-pan	Peter Pan	J. M. Barrie	3092	All children, except one
-time-machine	The Time Machine	H. G. Wells	1899	The Time Traveller (for so
-lost-world	The Lost World	Arthur Conan Doyle	4277	Mr. Hungerton, her father
-king-solomons-mines	King Solomon's Mines	H. Rider Haggard	3885	Now that this book is printed
-dracula	Dracula	Bram Stoker	8594	3 May.
+# data/books/en/list.txt -- the books picked by hand, in order: a record a book, stem<TAB>title<TAB>author<TAB>sentences,
+# and under it `- start<TAB>end`, a line for the book or one a volume (STEM-1.txt, STEM-2.txt ... in order).
+# stem: local/language/books/LANG/STEM.txt (or STEM-1.txt, STEM-2.txt ... its volumes); start: the story's first sentence
+# (the front matter before it is left out); end: the story's last sentence (what comes after its paragraph -- notes,
+# advertisements, a bibliography, a table of contents -- is left out); both always given, even for a clean text.
+# sentences: written by code/tools/deutsch/books.py -- the only column it changes. A record is a book: add or remove one
+# here, then run the tool (it makes generated/books/LANG/STEM.txt).
+treasure-island	Treasure Island	R. L. Stevenson	3575
+- Squire Trelawney, Dr. Livesey, and the rest of these gentlemen having asked me to write down the whole particulars about Treasure Island, from the beginning to the end, keeping nothing back but the bearings of the island, and that only because there is still treasure not yet lifted, I take up my pen in the year of grace 17—, and go back to the time when my father kept the Admiral Benbow inn and the brown old seaman with the sabre cut first took up his lodging under our roof.	Pieces of eight!”
+jungle-book	The Jungle Book	Rudyard Kipling	3054
+- It was seven o’clock of a very warm evening in the Seeonee hills when Father Wolf woke up from his day’s rest, scratched himself, yawned, and spread out his paws one after the other to get rid of the sleepy feeling in their tips.	Children of the Camp are we, Serving each in his degree; Children of the yoke and goad, Pack and harness, pad and load!
+wizard-of-oz	The Wonderful Wizard of Oz	L. Frank Baum	2106
+- Dorothy lived in the midst of the great Kansas prairies, with Uncle Henry, who was a farmer, and Aunt Em, who was the farmer’s wife.	I’m so glad to be at home again!”
+peter-pan	Peter Pan	J. M. Barrie	3092
+- All children, except one, grow up.	When Margaret grows up she will have a daughter, who is to be Peter’s mother in turn; and thus it will go on, so long as children are gay and innocent and heartless.
+time-machine	The Time Machine	H. G. Wells	1899
+- The Time Traveller (for so it will be convenient to speak of him) was expounding a recondite matter to us.	And I have by me, for my comfort, two strange white flowers—shrivelled now, and brown and flat and brittle—to witness that even when mind and strength had gone, gratitude and a mutual tenderness still lived on in the heart of man.
+lost-world	The Lost World	Arthur Conan Doyle	4277
+- Mr. Hungerton, her father, really was the most tactless person upon earth,--a fluffy, feathery, untidy cockatoo of a man, perfectly good-natured, but absolutely centered upon his own silly self.	Lord Roxton said nothing, but a brown hand was stretched out to me across the table.
+king-solomons-mines	King Solomon's Mines	H. Rider Haggard	3899
+- Now that this book is printed, and about to be given to the world, a sense of its shortcomings both in style and contents, weighs very heavily upon me.	There is a steamer going on Friday, and I really think that I must take Curtis at his word, and sail by her for England, if it is only to see you, Harry, my boy, and to look after the printing of this history, which is a task that I do not like to trust to anybody else.
+dracula	Dracula	Bram Stoker	8588
+- 3 May.	Already he knows her sweetness and loving care; later on he will understand how some men so loved her, that they did dare much for her sake.”

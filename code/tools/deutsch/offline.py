@@ -13,7 +13,7 @@ import check
 LANGS = ["de", "en", "es", "fr", "it", "pl", "ru", "zh"]   # (the languages the trainer drills: engine/langs.js)
 PATTERNS = ["code/html/deutsch.html", "code/js/nav.js", "code/html/trainer.html", "code/html/dictionary.html", "code/html/reading.html", "code/html/speak.html", "code/html/sentences.html", "code/js/deutsch/engine/*.js", "code/css/deutsch/*.css",
             "generated/listen/profiles.json", "generated/listen/net.json", "data/world/*.txt", "generated/world/*.tsv", "data/ui/sk.txt",
-            "data/concepts/labels.txt", "data/concepts/pictures.txt", "code/js/flags/flags.js", "data/flags/*.txt", "generated/concepts/beasts.json"] + \
+            "data/dictionaries/concepts/labels.txt", "data/dictionaries/concepts/pictures.txt", "code/js/flags/flags.js", "data/flags/*.txt", "generated/concepts/beasts.json"] + \
     [p.format(l=l) for l in LANGS for p in ("code/js/deutsch/{l}/*.js", "generated/dictionaries/{l}/dict.tsv", "generated/dictionaries/{l}/order.tsv", "data/ui/{l}.txt",
                                             "data/dictionaries/{l}/composition.txt", "data/dictionaries/{l}/chars.txt", "generated/books/{l}/*.txt", "data/books/{l}/list.txt", "data/rules/{l}/*.txt",
                                             "generated/voices/{l}/stimme.json", "generated/voices/{l}/stimme.ogg", "generated/voices/{l}/stimme.bin")]

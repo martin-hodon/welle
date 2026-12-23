@@ -2,7 +2,7 @@
 // vocabulary data holds of it -- its sound (spoken on 🔊), meanings, grammar details, its MORPHOLOGY TABLE (the forms of
 // engine/paradigm.js laid out by language and part of speech: LAYOUTS below), its RELATED WORDS (the synonyms of its
 // concept, its word family -- the dictionary's `root` / `derived` lines --, the words sharing a component of its
-// `parts`: laufen <> ver|laufen, Haus <> Haus|tür, its OPPOSITES: the `opposite` concepts of data/concepts/opposites.txt), its
+// `parts`: laufen <> ver|laufen, Haus <> Haus|tür, its OPPOSITES: the `opposite` concepts of data/dictionaries/concepts/opposites.txt), its
 // translations in the other languages (loaded when asked) and example sentences (engine/practice.js). Every related
 // word is a link that opens its entry; the address hash keeps the language and entry, so the browser's back button works.
 // A noun's CATEGORIES (data/world/categories.txt, engine/meaning.js): each one with its parents up to the root (Affe: mammal ‹
@@ -249,9 +249,9 @@ function showResults() {
   paged(list, found, (e) => resultRow(e, formOf.has(e) ? el("span", "result-form", `${q} · ${(formOf.get(e) || "form").replace(/^[A-Z]+\./, "")}`) : null));
 }
 
-// ---- THE CATEGORY FILTER: the concepts as they are organized -- a group (data/concepts/life/), a topic in it (animals.txt),
+// ---- THE CATEGORY FILTER: the concepts as they are organized -- a group (data/dictionaries/concepts/life/), a topic in it (animals.txt),
 //      a section in that (# mammals-wild): an entry's `section` (dict.tsv: its concept's group/topic/section). Named in Slovak,
-//      the concepts' language (data/concepts/labels.txt), for a Slovak speaker; else the path made readable. The filter
+//      the concepts' language (data/dictionaries/concepts/labels.txt), for a Slovak speaker; else the path made readable. The filter
 //      narrows every view; with nothing typed it lists the category's words, the commonest first.
 let topic = "", labels = new Map(), native = "sk";
 const TOPIC_KEY = "dictionary:topic";
@@ -295,7 +295,7 @@ function chooseFreq(box) {
 const readable = (s) => s.replace(/[-_]/g, " ");
 const nameOf = (path) => { const last = path.split("/").slice(path.split("/").length > 2 ? 2 : -1).join("/"); return (native === "sk" && (labels.get(path) ?? labels.get("*/" + last))) || readable(last); };
 async function loadLabels() {
-  const r = await fetch("data/concepts/labels.txt").catch(() => null);
+  const r = await fetch("data/dictionaries/concepts/labels.txt").catch(() => null);
   for (const s of r?.ok ? (await r.text()).split("\n") : []) { const m = s.match(/^([^#].*?) = (.+)$/); if (m) labels.set(m[1], m[2]); }
 }
 // the selects: the groups with their topics (each with its number of words in this language), the topic's sections
@@ -919,7 +919,7 @@ async function openEntry(e, { push = true } = {}) {
   for (const c of comps) for (const x of spelled(c)) if (x !== e) mates.add(x);
   const st = stem(e, lang); if (st) for (const x of dict.byStem.get(st) ?? []) if (x !== e) mates.add(x);
   const sameRoot = [...mates].filter((x) => !syn.includes(x) && !family.includes(x) && !heads.includes(x) && x !== comp?.head && x !== comp?.front).sort((a, b) => a.rank - b.rank);
-  const opp = (e.opposite ? e.opposite.split(" | ") : []).flatMap((k) => dict.byConcept.get(k.replace(" ", "|")) ?? []).sort((a, b) => a.freq - b.freq || a.rank - b.rank);   // (the opposite concepts' words, `POS id`: data/concepts/opposites.txt)
+  const opp = (e.opposite ? e.opposite.split(" | ") : []).flatMap((k) => dict.byConcept.get(k.replace(" ", "|")) ?? []).sort((a, b) => a.freq - b.freq || a.rank - b.rank);   // (the opposite concepts' words, `POS id`: data/dictionaries/concepts/opposites.txt)
   // the generic concept this one is declared `of` in a context (the `generic` column: `POS id @ context`), and the other way
   const gen = e.generic ? e.generic.split(" @ ") : null, genWords = gen ? (dict.byConcept.get(gen[0].replace(" ", "|")) ?? []).filter((x) => x !== e) : [];
   const spec = (dict.bySpecific.get(`${e.pos}|${e.concept}`) ?? []).filter((x) => x !== e).sort((a, b) => a.freq - b.freq || a.rank - b.rank);

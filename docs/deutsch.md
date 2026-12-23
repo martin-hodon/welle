@@ -7,7 +7,7 @@ through any other, Slovak the index everything is keyed by. (`../deutsch/` is th
 ## Layers
 
     lang/
-      concepts/          THE INDEX: every concept once, by its Slovak name -- the IDs everything else uses
+      dictionaries/concepts/  THE INDEX (data/, beside the languages): every concept once, by its Slovak name -- the IDs everything else uses
       world/             language-free: categories (what a thing is), meanings (what a verb asks for), settings,
                          conditions, valence, situations, places, procedures, the cast, the stories' plots and moves,
                          the shared syllabus, the simple-sentence patterns
@@ -33,7 +33,7 @@ A concept is a meaning, named by its Slovak word -- with a short Slovak gloss on
 meanings (then every sense is glossed: never `jazyk` beside `jazyk (reč)`). The ID is `POS name`: `N jazyk (orgán)`,
 `V položiť`, `AN hrdý`, `CON pretože`.
 
-    concepts/<folder>/<file>.txt        the same topics as the dictionaries (abstract/time.txt, life/animals.txt ...)
+    dictionaries/concepts/<folder>/<file>.txt   (beside the languages' folders) the same topics as the dictionaries (abstract/time.txt, life/animals.txt ...)
     # feelings
     N cit
     V cítiť
@@ -61,12 +61,12 @@ description of the function, in the `# language-specific closed words` block at 
 function shared by every language that has such a word (`PAR opytovacia častica` for ли and 吗, `PAR hľa` for ecco and
 вот, `P oni`, `P ich`, `PAR by`, `PHR treba`, `PAR častica prívlastku (的)`, `PAR počítacie slovo (个)` -- one per
 measure word). Content concepts a single language's word lists needed (angličtina, zelený čaj, letenka ...) are in
-`data/concepts/abstract/added.txt`.
+`data/dictionaries/concepts/abstract/added.txt`.
 
 Coverage is not 100 % by design: a language without a usual word for a sense says nothing (an adverb no one uses, a
 closed word of another language). `python3 code/tools/deutsch/words.py LANG` reports what a language leaves unsaid.
 
-**Opposites.** `data/concepts/opposites.txt` pairs concepts that are opposites, one unordered pair per line, as a rule both of
+**Opposites.** `data/dictionaries/concepts/opposites.txt` pairs concepts that are opposites, one unordered pair per line, as a rule both of
 one part of speech: `AN chudobný <> bohatý`, `V kupovať <> predávať`, `N deň <> noc`, `PRE pred <> za` (the second side
 names its POS only when it differs: `PAR áno <> AV nie`). A concept may have several
 (`AN studený <> horúci`, `AN studený <> teplý`); the adjectives' pairs carry over to their declared adverbs (dobre <> zle).
@@ -218,7 +218,7 @@ The line formats are in each `<lang>/README.md`; the shared parser is `code/tool
   -- what each use joins, the comma at the joint (`comma`, `no comma`, `comma optional`, `comma if first`).
 - **Phrases** (`PHR`: ab und zu, Schritt für Schritt): every language's in one file of their own, `data/phrases/<lang>.txt`,
   not among the dictionary's words -- under `# folder/file` headings, the topic the dictionary filters them by; their
-  concepts stay in `data/concepts/`. check.py and words.py refuse a phrase in a topic file and a word in the phrases'
+  concepts stay in `data/dictionaries/concepts/`. check.py and words.py refuse a phrase in a topic file and a word in the phrases'
   file (Chinese chengyu keep `humans/chengyu.txt`: they say no concept).
 - **English** (`en/`): forms `past/participle` for irregular verbs, `comparative/superlative`; letter rules for -s -ed
   -ing and `word` lines for the forms no rule makes (be / have / do, the pronouns, irregular plurals).
@@ -332,9 +332,9 @@ sentences (spoken on click), and a 🎤 that recognises a word said (Listening).
 entry. German has a der · die · das mode (the toggle beside the search): the pattern's nouns counted and shared by
 article, then listed by article (*ung. -> die 99 %).
 
-**Pictures (code/js/deutsch/engine/pictures.js, pictscenes.js, pictkit.js; data/concepts/pictures.txt).** A word that can be shown shows a
+**Pictures (code/js/deutsch/engine/pictures.js, pictscenes.js, pictkit.js; data/dictionaries/concepts/pictures.txt).** A word that can be shown shows a
 small 3-D scene under its meanings -- keyed by CONCEPT (`POS|ID`), so every language's word for it has the same one;
-which concept has which scene is a line of data/concepts/pictures.txt (`AV nikdy = tl never`, `NUM sedem = count 7`). A few
+which concept has which scene is a line of data/dictionaries/concepts/pictures.txt (`AV nikdy = tl never`, `NUM sedem = count 7`). A few
 reusable things (pictkit.js), flat-shaded on a canvas from one fixed camera (no library, no turning): a BOX and a red
 BALL for where (auf: on it, unter: under a table, neben, hinter, in / außerhalb a glass box; um, durch, aus, zu, von
 moving), a HAND (palm, four fingers, thumb, on a sleeve; since 2026-12-04 the palm a shaded ellipsoid with a wrist and
@@ -462,7 +462,7 @@ flat): Regnum Animalia down to Species Panthera leo, a ladder narrowing downward
 scene, like the solids (`solids cone`: all ten bodies on one floor, the meant one coloured and rising) and the boards. The rule in every scene: what is meant
 is red (a ball) or teal, the rest grey. A scene that moves plays its recorded motion in a loop while on the screen
 (still for reduced motion; a click starts it again). OPPOSITES side by side: a word whose opposite (the `opposite`
-column, data/concepts/opposites.txt) has a picture of its own shows both, left and right -- always in the same order, whichever
+column, data/dictionaries/concepts/opposites.txt) has a picture of its own shows both, left and right -- always in the same order, whichever
 word is looked up (the specs sorted: `fill 0` left of `fill 1`) -- its own side framed in the accent colour, the other
 grey and faded (pictures.js oppositeOf: one of the same scene family first; not for `dim` and `scale`, whose scene
 already holds both sides with the meant one lit). The TRAINER shows the word's picture too (app.js askWord, ui.js

@@ -7,7 +7,7 @@
 // flat 2-D boards, engine/pictflat.js + pictboards.js: a whole field drawn once -- the laid table, the room, the
 // street, the country, the body -- and the word's part glowing (still, unless its move is the word), the rest grey; engine/pictflags.js: a country's flag, the map's, and its people; engine/pictbeasts.js: the
 // animals, the game's own species from ../multiverse, with their coats). Keyed by CONCEPT (`POS|ID`, data.js: the first
-// Slovak word), so a picture is every language's. Which concept has which scene: data/concepts/pictures.txt, a line each
+// Slovak word), so a picture is every language's. Which concept has which scene: data/dictionaries/concepts/pictures.txt, a line each
 // (`POS ID = spec`: the scene's name, its arguments -- `AV nikdy = tl never`, `NUM sedem = count 7`); the scenes:
 // engine/pictscenes.js (+ pictworld.js, pictdaily.js, pictflags.js, pictbeasts.js, pictboards.js), built of
 // engine/pictkit.js's things (a board paints itself flat: its scene has flat(g, W, H, t, P)). No library:
@@ -15,7 +15,7 @@
 // scene that moves plays its recorded motion in a loop -- only while it is on the screen; still for whoever asked for
 // less motion; a click starts it again.
 //
-//   await loadPictures()               data/concepts/pictures.txt, flags.txt and beasts.json read (once; the dictionary's start)
+//   await loadPictures()               data/dictionaries/concepts/pictures.txt, flags.txt and beasts.json read (once; the dictionary's start)
 //   const fig = pictureFor(entry)      a <figure> with the canvas, or null (no picture for that concept)
 //   pictureFor(entry, { at: 0.5 })     still, at that point of its motion (code/tools/deutsch/pictures.html: every scene on a sheet)
 //   (an entry with a pictured opposite: the two side by side, its own framed -- oppositeOf(entry))
@@ -37,18 +37,18 @@ export function parsePictures(txt, into = MAP) {
 }
 // (and beside it the flags, the map's data/flags/*.txt -- the countries' pictures wave them, pictflags.js -- and the animals,
 // generated/concepts/beasts.json: the game's species baked to parts, pictbeasts.js)
-export function loadPictures(url = "data/concepts/pictures.txt") {
+export function loadPictures(url = "data/dictionaries/concepts/pictures.txt") {
   const text = (u) => fetch(u).then((r) => r.ok ? r.text() : "").catch(() => "");
-  return loading ??= Promise.all([text(url), text(url.replace(/data\/concepts\/pictures\.txt$/, "generated/concepts/beasts.json")),   // (made by the tools: generated/)
+  return loading ??= Promise.all([text(url), text(url.replace(/data\/dictionaries\/concepts\/pictures\.txt$/, "generated/concepts/beasts.json")),   // (made by the tools: generated/)
     import("./pictkit.js"), import("./pictscenes.js"), import("./pictflags.js"), import("./pictbeasts.js"), import("./pictboards.js")])
     .then(async ([t, b, kit, sc, fl, be, bo]) => {
       ({ camera, palette, paint, underwater } = kit); ({ sceneOf } = sc); ({ useBeasts } = be); ({ BOARDS } = bo);
-      await fl.loadFlags(url.replace(/data\/concepts\/pictures\.txt$/, "")); useBeasts(b); return parsePictures(t);
+      await fl.loadFlags(url.replace(/data\/dictionaries\/concepts\/pictures\.txt$/, "")); useBeasts(b); return parsePictures(t);
     });
 }
 
 // ---- the picture in the page ----------------------------------------------------------------------------------------
-// A word with an OPPOSITE that has a picture of its own (the dictionaries' `opposite` column, data/concepts/opposites.txt:
+// A word with an OPPOSITE that has a picture of its own (the dictionaries' `opposite` column, data/dictionaries/concepts/opposites.txt:
 // leer <> voll, groß <> klein) shows BOTH, side by side -- the pair always in one order, whichever word is looked up
 // (the specs' order: `fill 0` left of `fill 1`) -- its own side framed in the accent colour, the other grey and faded.
 const W = 340, H = 200;

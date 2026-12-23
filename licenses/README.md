@@ -66,7 +66,7 @@ committed); what the pages load, derived from them, is in `data/`.
 
 | data | source | licence |
 |---|---|---|
-| the dictionaries (`data/dictionaries/LANG/`), the rules (`data/rules/LANG/`), the world model (`data/world/`), the concepts (`data/concepts/`) | written here (seeded from the notes' own lists, `data/notes/languages/`, and the HSK 1-9 word list) | ours |
+| the dictionaries (`data/dictionaries/LANG/`), the rules (`data/rules/LANG/`), the world model (`data/world/`), the concepts (`data/dictionaries/concepts/`) | written here (seeded from the notes' own lists, `data/notes/languages/`, and the HSK 1-9 word list) | ours |
 | word order (`generated/dictionaries/LANG/order.tsv`) | ranked by the [Leipzig Corpora Collection](https://wortschatz.uni-leipzig.de/en/download)'s news corpora (`local/language/LANG/`) -- only the counts are kept | CC BY 4.0 (the corpora) |
 | example sentences (`generated/books/LANG/`) | public-domain novels: Project Gutenberg (de: Grimm 77905; en: 345, 120, 139, 35, 236, 2166, 16, 55; es: 2000; fr: 800, 13951, 17989-17992; it: 52484), Karl May Gesellschaft (Winnetou I), ru.wikisource.org (Dostoevsky, Pushkin) -- `local/language/books/README.md` lists each file | public domain; Wikisource's transcriptions CC BY-SA 4.0 |
 | the German voice (`generated/voices/de/`) | [Thorsten-Voice](https://www.thorsten-voice.de) (Thorsten Müller), openslr.org/95 | CC0 |

@@ -163,7 +163,7 @@ const PASSAGE = 30;   // (sentences a passage, then on to its paragraph's end)
 const lists = {}, bookText = {};
 let mode = "own", book = null, opening = null;   // (book: { lang, stem, title, author, sents, paraEnd: Set, at })
 const listOf = (l) => lists[l] ??= fetch(`data/books/${l}/list.txt`).then((r) => r.ok ? r.text() : "").then((t) =>
-  t.split("\n").filter((s) => s && s[0] !== "#").map((s) => { const [stem, title, author, n] = s.split("\t"); return { lang: l, stem, title: title ?? stem, author: author ?? "", n: +n || 0 }; }));
+  t.split("\n").filter((s) => s && s[0] !== "#" && !s.startsWith("- ")).map((s) => { const [stem, title, author, n] = s.split("\t"); return { lang: l, stem, title: title ?? stem, author: author ?? "", n: +n || 0 }; }));
 const keptAt = (l, stem) => { try { return +(localStorage.getItem(`trainer:book:${l}/${stem}`) ?? 0) || 0; } catch { return 0; } };
 async function loadBook(l, stem) {
   const t = await (bookText[`${l}/${stem}`] ??= fetch(`generated/books/${l}/${stem}.txt`).then((r) => r.ok ? r.text() : Promise.reject(new Error(`${l}/${stem}`))));

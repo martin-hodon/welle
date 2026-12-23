@@ -1,5 +1,9 @@
-# data/books/es/list.txt -- the books picked by hand, in order: stem<TAB>title<TAB>author<TAB>sentences<TAB>start.
-# stem: local/language/books/LANG/STEM.txt (or STEM-1.txt, STEM-2.txt ... its volumes); start: the story's first words (what
-# comes before them is left out); sentences: written by code/tools/deutsch/books.py -- the only column it changes. A row is a book:
-# add or remove one here, then run the tool (it makes generated/books/LANG/STEM.txt).
-don-quijote	Don Quijote de la Mancha	Miguel de Cervantes	10209	En un lugar de la Mancha
+# data/books/es/list.txt -- the books picked by hand, in order: a record a book, stem<TAB>title<TAB>author<TAB>sentences,
+# and under it `- start<TAB>end`, a line for the book or one a volume (STEM-1.txt, STEM-2.txt ... in order).
+# stem: local/language/books/LANG/STEM.txt (or STEM-1.txt, STEM-2.txt ... its volumes); start: the story's first sentence
+# (the front matter before it is left out); end: the story's last sentence (what comes after its paragraph -- notes,
+# advertisements, a bibliography, a table of contents -- is left out); both always given, even for a clean text.
+# sentences: written by code/tools/deutsch/books.py -- the only column it changes. A record is a book: add or remove one
+# here, then run the tool (it makes generated/books/LANG/STEM.txt).
+don-quijote	Don Quijote de la Mancha	Miguel de Cervantes	10209
+- En un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo de los de lanza en astillero, adarga antigua, rocín flaco y galgo corredor.	Vale.

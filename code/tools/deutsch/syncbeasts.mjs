@@ -4,7 +4,7 @@
 // left), painted (`op: "paint"`: a belly, a blaze) and patterned (a tiger's stripes, a giraffe's patches: coatpat.js,
 // laid in each shape's pattern frame at the body's pattern scale). Here each species is written as the few kinds of
 // item the pictures' painter draws (engine/pictbeasts.js), into generated/concepts/beasts.json -- only the species
-// data/concepts/pictures.txt shows (`beast NAME`), and any named on the command line. An item:
+// data/dictionaries/concepts/pictures.txt shows (`beast NAME`), and any named on the command line. An item:
 //
 //   { k: "e", g: [cx, cy, cz, ux, uy, uz, vx, vy, vz, wx, wy, wz], c: "#colour" }   an ellipsoid: centre, 3 semi-axes
 //   { k: "p", g: [ax, ay, az, bx, by, bz, ra, rb], c }                              a tapered pill (a cone, a tube's span)
@@ -400,7 +400,7 @@ function variantOf(n) {
   return NAMES.has(base) && bank.get(NAMES.get(base)).variants?.[v] ? [base, v] : null;
 }
 const used = new Set(process.argv.slice(2).map((n) => n.split("/").pop()));
-for (const m of readFileSync(`${TOP}data/concepts/pictures.txt`, "utf8").matchAll(/=\s*(?:beast|cry|herd|young)\s+([\w+-]+)/g)) m[1].split("+").forEach((n) => used.add(n));
+for (const m of readFileSync(`${TOP}data/dictionaries/concepts/pictures.txt`, "utf8").matchAll(/=\s*(?:beast|cry|herd|young)\s+([\w+-]+)/g)) m[1].split("+").forEach((n) => used.add(n));
 const all = {};
 for (const n of [...used].sort()) {
   const v = variantOf(n);

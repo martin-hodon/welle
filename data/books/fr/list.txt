@@ -1,7 +1,16 @@
-# data/books/fr/list.txt -- the books picked by hand, in order: stem<TAB>title<TAB>author<TAB>sentences<TAB>start.
-# stem: local/language/books/LANG/STEM.txt (or STEM-1.txt, STEM-2.txt ... its volumes); start: the story's first words (what
-# comes before them is left out); sentences: written by code/tools/deutsch/books.py -- the only column it changes. A row is a book:
-# add or remove one here, then run the tool (it makes generated/books/LANG/STEM.txt).
-tour-du-monde	Le tour du monde en quatre-vingts jours	Jules Verne	4277	En l'année 1872
-trois-mousquetaires	Les trois mousquetaires	Alexandre Dumas	11686	Le premier lundi du mois
-monte-cristo	Le comte de Monte-Cristo	Alexandre Dumas	25581	Le 24 février 1815
+# data/books/fr/list.txt -- the books picked by hand, in order: a record a book, stem<TAB>title<TAB>author<TAB>sentences,
+# and under it `- start<TAB>end`, a line for the book or one a volume (STEM-1.txt, STEM-2.txt ... in order).
+# stem: local/language/books/LANG/STEM.txt (or STEM-1.txt, STEM-2.txt ... its volumes); start: the story's first sentence
+# (the front matter before it is left out); end: the story's last sentence (what comes after its paragraph -- notes,
+# advertisements, a bibliography, a table of contents -- is left out); both always given, even for a clean text.
+# sentences: written by code/tools/deutsch/books.py -- the only column it changes. A record is a book: add or remove one
+# here, then run the tool (it makes generated/books/LANG/STEM.txt).
+tour-du-monde	Le tour du monde en quatre-vingts jours	Jules Verne	4277
+- En l'année 1872, la maison portant le numéro 7 de Saville-row, Burlington Gardens--maison dans laquelle Sheridan mourut en 1814--, était habitée par Phileas Fogg, esq., l'un des membres les plus singuliers et les plus remarqués du Reform-Club de Londres, bien qu'il semblât prendre à tâche de ne rien faire qui pût attirer l'attention.	En vérité, ne ferait-on pas, pour moins que cela, le Tour du Monde?
+trois-mousquetaires	Les trois mousquetaires	Alexandre Dumas	11686
+- Le premier lundi du mois d’avril 1625, le bourg de Meung, où naquit l’auteur du Roman de la Rose, semblait être dans une révolution aussi entière que si les huguenots en fussent venus faire une seconde Rochelle.	En effet, le lendemain, M. Bonacieux, étant sorti à sept heures du soir de chez lui pour se rendre au Louvre, ne reparut plus rue des Fossoyeurs; l’avis de ceux qui parurent les mieux informés fut qu’il était nourri et logé dans quelque château royal aux frais de sa généreuse Éminence.
+monte-cristo	Le comte de Monte-Cristo	Alexandre Dumas	24562
+- Le 24 février 1815, la vigie de Notre-Dame de la Garde signala le trois-mâts le Pharaon, venant de Smyrne, Trieste et Naples.	Alors toutes ces bouches de pierre se firent vivantes, toutes ces poitrines se firent chaudes, au point que pour Franz, subissant pour la première fois l'empire du hachisch, cet amour était presque une douleur, cette volupté presque une torture, lorsqu'il sentait passer sur sa bouche altérée les lèvres de ces statues, souples et froides comme les anneaux d'une couleuvre; mais plus ses bras tentaient de repousser cet amour inconnu, plus ses sens subissaient le charme de ce songe mystérieux, si bien qu'après une lutte pour laquelle on eût donné son âme, il s'abandonna sans réserve et finit par retomber haletant, brûlé de fatigue, épuisé de volupté, sous les baisers de ces maîtresses de marbre et sous les enchantements de ce rêve inouï.
+- Lorsque Franz revint à lui, les objets extérieurs semblaient une seconde partie de son rêve; il se crut dans un sépulcre où pénétrait à peine, comme un regard de pitié, un rayon de soleil; il étendit la main et sentit de la pierre; il se mit sur son séant: il était couché dans son burnous, sur un lit de bruyères sèches fort doux et fort odoriférant.	Et faisant un charmant salut au Lucquois, ravi, en extase, Monte-Cristo disparut derrière la tapisserie.
+- Le comte de Monte-Cristo entra dans le salon voisin que Baptistin avait désigné sous le nom de salon bleu, et où venait de le précéder un jeune homme de tournure dégagée, assez élégamment vêtu, et qu'un cabriolet de place avait, une demi-heure auparavant, jeté à la porte de l'hôtel.	--Soit, dit Albert, allons chez lui, je l'aime.»
+- Monte-Cristo poussa un cri de joie en voyant les deux jeunes gens ensemble.	«Attendre et espérer!»

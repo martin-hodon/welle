@@ -1,7 +1,7 @@
 // pictscenes.js -- THE SCENES of the dictionary's pictures (engine/pictures.js), built from engine/pictkit.js's things:
 // a few made by hand (where a ball is, what a hand and a body do, the time words), the rest by FAMILY -- one builder,
 // many concepts by its arguments (count 7, nth 3, share 3 10, dim tall big, move swap, tl often, monthof 5 ...). A
-// concept's scene is named in data/concepts/pictures.txt by a SPEC: the scene's name, its arguments after it.
+// concept's scene is named in data/dictionaries/concepts/pictures.txt by a SPEC: the scene's name, its arguments after it.
 //
 //   sceneOf("dim tall big")     the scene (cached), or null: an unknown name or arguments it cannot draw
 //   SPECS                       every family's name -> its arguments' words (code/tools/deutsch/pictures.html, the checks)

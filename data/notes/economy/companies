@@ -1,15 +1,82 @@
-#sectors
-Energy: oil, gas, coal
-Materials: paper, metals, steel, glass, fertilizers, chemicals
-Industrials: construction, defense, machinery, transportation
-Consumer Discretionary: automobiles, electronics, footwear, textiles, hotels, restaurants, retail
-Consumer Staples: food, beverages
-Health Care: pharmaceuticals, biotechnology
-Financials: banks, insurance
-Information Technology: software, hardware, semiconductors
-Communication Services: telecoms, media, entertainment
-Utilities: electricity, gas, water
-Real Estate: industrial, office, residential, retail
+#GICS sectors
+Energy
+- oil & gas
+- equipment & services
+Materials
+- chemicals
+- metals & mining
+- construction
+- containers & packaging
+- paper
+Industrials
+- aerospace & defense
+- machinery
+- electrical equipment
+- ground transportation
+- building products
+- conglomerates
+- commercial services
+- professional services
+- construction & engineering
+- trading & distribution
+- passenger airlines
+- air freight
+- marine transportation
+- transportation infrastructure
+Consumer Discretionary: non-essential
+- distribution & retail
+- automobiles
+- hotels & restaurants
+- textiles & luxury goods
+- household durables
+- automobile components
+- leisure products
+Consumer Staples: everyday essentials
+- distribution & retail: stores
+- beverages: drinking
+- food: eating
+- household products: cleaning
+- personal care products: hygiene
+- tobacco: smoking
+Health Care: 
+- equipment & supplies:
+- providers & services: hospitals
+- technology: medical devices
+- biotechnology: proteins
+- pharmaceuticals: drugs
+- tools & services: 
+Financials: 
+- banks
+- insurance
+- financial services: payments
+- consumer finance: consumer loans
+- capital markets: investments
+- mortgage REITs
+Information Technology: 
+- IT services:
+- software
+- telecoms equipment
+- hardware
+- electronics
+- semiconductors
+Communication Services:
+- telecoms
+- media
+- interactive media
+- entertainment
+Utilities:
+- electricity
+- gas
+- water
+- renewable
+Real Estate:
+- industrial
+- office
+- health care
+- residential
+- retail
+- specialized
+- management & development
 
 #market size
 fertilizers: 200 B$
@@ -51,25 +118,129 @@ agriculture: 10 T$
 healthcare: 10 T$
 construction: 10 T$
 
-#supermarket
-austria: Billa
-france: Carrefour, Auchan
-germany: Aldi, Edeka (Netto), Metro, Penny, Rewe (Penny), Schwarz (Kaufland, Lidl), Norma
-spain: Mercadona
-netherlands: Ahold (Albert), SPAR
-swiss: Migros (Tegut)
-uk: Tesco
-usa: 7-Eleven, Costco, Kroger, Target, Walmart
-japan: Aeon
+#Consumer Staples - Retail
+usa: 
+- Walmart
+- Costco
+- Kroger
+- Target
+- Dollar General
+germany:
+- Schwarz: Kaufland, Lidl
+- Aldi: Hofer
+- Edeka: Netto
+- Rewe: Penny, Billa
+- Metro
+- Norma
+uk: 
+- Tesco
+- Sainsbury
+- Asda
+- Morrisons
+france:
+- Carrefour
+- E.Leclerc
+- Mousquetaires: Intermarché
+- Auchan
+netherlands: 
+- Ahold Delhaize: Albert
+- SPAR
+japan:
+- Aeon
+- Seven & I: 7-Eleven (usa)
+spain
+- Mercadona
+portugal
+- Jerónimo Martins: Biedronka (poland)
+swiss
+- Migros: Tegut
 
-#retail
-germany: Hornbach, Tengelmann (KiK, Obi)
-usa: Home Depot, Lowe's
+#Consumer Staples - Retail non-food
+usa:
+- CVS
+- Walgreens
+germany:
+- dm
+- Rossmann
 
-#department store
-spain: El Corte Inglés
-uk: Marks and Spencer
-usa: Macy's, Kohl's, Nordstrom
+#Consumer Staples - Food
+swiss:
+- Nestlé: snacks (KitKat, Nesquik, Orion), soup (Maggi), coffee (Nescafé)
+- Lindt: chocolate
+usa:
+- Mars: snacks (M&M's, Snickers), pet (Pedigree, Whiskas)
+- Mondelez: snacks (Cadbury, Figaro, Milka, Oreo, Toblerone)
+- Tyson: meat
+- General Mills: cereals (Cheerios)
+- Kellogg: cereals, chips (Pringles)
+- Kraft Heinz: sauces
+- Hershey: snacks
+uk: 
+- Unilever: sauces (Hellmann's), soup (Knorr), ice cream (Magnum, Ben & Jerry's)
+france:
+- Lactalis: dairy (Leerdammer)
+- Danone: yogurt (Activia)
+italy:
+- Ferrero: snacks (Kinder, Nutella)
+germany: 
+- Müller: yogurt
+- Haribo: snacks
+- Storck: snacks (Merci, nimm2, Toffifee)
+- Dr. Oetker
+denmark:
+- Arla: dairy
+japan:
+- Ajinomoto
+
+#Consumer Staples - Beverage
+usa:
+- Coca-Cola: soft drinks (Fanta, Sprite)
+- PepsiCo: soft drinks (Pepsi), chips (Lay's, Doritos)
+- Monster: energy drinks
+belgium:
+- AB InBev: beer (Budweiser)
+netherlands:
+- Heineken: beer
+uk: 
+- Diageo: beer (Guinness), spirits (Baileys, Smirnoff, Captain Morgan)
+japan:
+- Asahi: beer (Pilsner Urquell, Kozel)
+france: 
+- Pernod Ricard: spirits (Absolut, Becherovka, Jameson, Malibu)
+denmark:
+- Carlsberg: beer
+austria:
+- Red Bull: energy drinks
+
+#Consumer Staples - Household products
+usa
+- Procter & Gamble: laundry (Ariel, Tide, Lenor), baby (Pampers)
+- Colgate-Palmolive: oral (Colgate), soap (Palmolive)
+- Kimberly-Clark: tissue (Kleenex)
+germany
+- Henkel: laundry (Persil, Perwoll, Silan)
+uk
+- Unilever: cleaning (Domestos, Cif), soap (Dove)
+
+#Consumer Staples - Personal care
+france
+- L'Oreal: cosmetics
+- Chanel: perfume
+uk
+- Unilever: deodorant (Rexona, Axe)
+usa:
+- Procter & Gamble: shave (Gilette), hair (Head & Shoulders, Pantene)
+- Estée Lauder: cosmetics
+germany:
+- Beiersdorf: Nivea
+- Henkel: hair (Schwarzkopf)
+
+#Consumer Staples - Tobacco
+usa
+- Altria / Philip Morris: Marlboro, L&M
+
+usa: Starbucks
+
 
 #automobile
 china: BYD, Geely, Chery, central-state (Dongfeng, FAW, Changan), local-state (SAIC, BAIC), GWM
@@ -86,46 +257,8 @@ germany: Continental
 italy: Pirelli
 japan: Bridgestone
 
-#food
-france: Danone
-germany: Haribo, Müller, Storck (Merci, nimm2, Toffifee)
-italy: Ferrero (Kinder, Nutella)
-swiss: Nestlé (Maggi, Nesquik, Orion), Lindt
-uk: Unilever (Magnum)
-usa: Hershey's, Kraft Heinz, Mars (M&M's), Mondelez (Cadbury, Figaro, Milka, Toblerone, Oreo)
-
 #fast food
 usa: Burger King, Chipotle, Domino's Pizza, McDonald's, Subway, Wendy's, Yum! (KFC, Pizza Hut, Taco Bell)
-
-#beverage
-belgium: AB InBev (Budweiser)
-netherlands: Heineken
-denmark: Carlsberg
-uk: Diageo (Guinness, Baileys, Smirnoff, Captain Morgan)
-usa: Coca-Cola, PepsiCo, Starbucks
-france: Pernod Ricard (Absolut, Becherovka, Jameson, Malibu)
-japan: Asahi (Pilsner Urquell, Kozel)
-
-#footwear
-germany: Adidas, Puma
-usa: Crocs, Nike
-
-#clothing
-france: Decathlon
-germany: Zalando
-italy: Calzedonia, Geox
-spain: Inditex (Zara)
-sweden: H&M
-us: Ralph Lauren, Levi Strauss, Guess
-
-#luxury
-france: LVMH (Louis Vuitton), Kering (Gucci), Chanel, Dior
-italy: Armani, Prada
-
-#chemical
-germany: BASF, Henkel (Persil, Perwoll, Silan)
-uk: Ineos, Linde, Unilever (Dove)
-usa: Colgate-Palmolive, Dow, DuPont, Procter & Gamble (Ariel, Tide)
 
 #petrochemical
 Saudi Arabia
@@ -133,49 +266,189 @@ Saudi Arabia
 Iran
 - BIPC:
 
-#cosmetics
-france: L'Oreal
-germany: Nivea
-us: Estée Lauder
+=====
 
-#steel
-germany: ThyssenKrupp
-luxembourg: ArcelorMittal
-usa: Cleveland-Cliffs, Nucor
+#Communication Services - Telecoms
+china:
+- China Mobile
+- China Telecom
+germany:
+- Deutsche Telekom: T-Mobile
+- 1&1
+usa:
+- AT&T
+- Verizon
+japan:
+- NTT
+- KDDI
+canada:
+- BCE (Bell Canada)
+- Rogers
+- Telus
+france:
+- Orange
+uk:
+- Vodafone
+- BT (British Telecom)
+spain:
+- Telefónica (O2)
+swiss:
+- Swisscom
+mexico:
+- América Móvil
+australia:
+- Telstra
+singapore:
+- Singtel
 
-#telecom
-china: China Mobile
-france: Orange
-germany: Deutsche Telekom (T-Mobile), 1&1
-spain: Telefónica (O2)
-uk: Vodafone
-usa: AT&T, Comcast (NBC/Peacock, Sky), Verizon
+- Comcast: NBC/Peacock, Sky
 
-#bank
-china: Industrial & Commercial Bank, Construction Bank, Agricultural Bank, Bank of China, Merchants Bank, Postal Savings Bank, Bank of Communications
-usa: Bank of America, JPMorgan Chase, Wells Fargo, Citigroup
-france: BNP Paribas (Cetelem), Crédit Agricole, Société Générale, BPCE, Crédit Mutuel
-uk: Barclays, HSBC, Lloyds
-spain: Santander, BBVA, Caixa, Sabadell
-canada: Royal Bank of Canada, Toronto-Dominion Bank, Bank of Nova Scotia, Bank of Montreal
-swiss: UBS (Credit Suisse)
-germany: Deutsche Bank, Commerzbank, DZ Bank
-netherlands: ING, Rabobank
-italy: Intesa Sanpaolo, UniCredit
-russia: Sberbank
-austria: Erste
-finland: Nordea
-denmark: Danske Bank
-sweden: SEB, Handelsbanken, Swedbank
+=====
 
-#insurance
-france: Axa
-germany: Allianz, Hannover Re, Munich Re
-italy: Generali
-netherlands: Aegon
-swiss: Chubb, Swiss Re
-uk: Aviva
-usa: AIG, Cigna, MetLife, UnitedHealth, Prudential
+#Financials - Mortgage REITs
+usa
+- Annaly Capital Management
+- AGNC Investment
+- Rithm Capital
+
+#Financials - Financial services
+usa:
+- Mastercard: cards
+- Visa: cards
+- PayPal: payments (Venmo)
+- Block (Square): payments
+- Fiserv (First Data): payments
+- Stripe: payments
+- Fannie Mae: mortgage
+- Freddie Mac: mortgage
+uk:
+- Wise (TransferWise): payments
+netherlands:
+- Adyen: payments
+- PayU: payments
+sweden:
+- Trustly: payments
+
+#Financials - Consumer finance
+usa:
+- Affirm: loans
+- American Express (Amex): cards
+- Capital One: cards
+- SoFi: loans
+- Synchrony: cards
+india:
+- Bajaj: loans
+- Shriram: loans
+- Cholamandalam: loans
+- Muthoot: loans
+sweden:
+- Klarna: loans
+
+#Financials - Banks
+usa:
+- JPMorgan Chase
+- Bank of America
+- Wells Fargo
+- Citigroup
+china:
+- Industrial & Commercial Bank
+- Agricultural Bank
+- Construction Bank
+- Bank of China
+- Merchants Bank
+- Postal Savings Bank
+- Bank of Communications
+uk:
+- HSBC
+- Barclays
+- Lloyds
+- NatWest Group
+- Revolut: fintech
+canada:
+- Royal Bank of Canada
+- Toronto-Dominion Bank
+- Bank of Nova Scotia
+- Bank of Montreal
+australia:
+- Commonwealth Bank of Australia
+- National Australia Bank
+- ANZ
+- Westpac
+spain:
+- Santander
+- BBVA
+- Caixa
+- Sabadell
+france:
+- BNP Paribas: Cetelem
+- Groupe BPCE
+- Crédit Agricole
+- Société Générale
+- Crédit Mutuel
+germany:
+- Deutsche Bank
+- Commerzbank
+- DZ Bank
+italy:
+- Intesa Sanpaolo
+- UniCredit
+swiss:
+- UBS: Credit Suisse
+netherlands:
+- ING
+- Rabobank
+austria:
+- Erste
+- Raiffeisen
+russia:
+- Sberbank
+finland:
+- Nordea
+denmark:
+- Danske Bank
+sweden:
+- Handelsbanken
+- SEB
+- Swedbank
+turkey:
+- Ziraat Bank
+brazil:
+- Nubank: fintech
+
+#Financials - Insurance
+germany: 
+- Allianz
+- Munich Re: reinsurance
+- Hannover Re: reinsurance
+usa:
+- Berkshire Hathaway: auto (GEICO), reinsurance (Gen Re)
+- Progressive: auto
+- MetLife: life
+- Prudential Financial: life
+- AIG: property
+- Allstate: property
+- Travelers: property
+china
+- Ping An
+- China Life Insurance: life
+swiss:
+- Chubb
+- Swiss Re: reinsurance
+- Zurich Insurance Group
+france:
+- Axa
+italy:
+- Generali
+netherlands:
+- Aegon
+uk:
+- Aviva
+canada:
+- Manulife: life
+- Intact Financial: property
+
+usa
+- Cigna, UnitedHealth
 
 #hotel
 canada: Four Seasons
@@ -232,12 +505,98 @@ usa: Adobe (Photoshop), IBM, Microsoft (Azure, Windows, Office, Xbox, LinkedIn),
 japan: Nintendo
 poland: Asseco
 
+#Consumer Discretionary - Online
+usa:
+- Amazon
+- eBay
+china:
+- JD
+- Alibaba (Taobao, AliExpress, Lazada)
+- Pinduoduo (Temu)
+korea:
+- Coupang
+argentina
+- MercadoLibre
+germany: 
+- Otto (Hermes)
+- Zalando: fashion
+
+#Consumer Discretionary - Department store
+usa: 
+- Macy's
+- Kohl's
+- Nordstrom
+- Dillard's
+- TJX
+spain: 
+- El Corte Inglés
+uk:
+- Marks & Spencer
+
+#Consumer Discretionary - Retail
+usa
+- Best Buy: electronics
+- Gap: clothing
+- Home Depot: home improvement
+- Lowe's: home improvement
+- Ross: discount
+- Ultra Beauty: cosmetics
+- Barnes & Noble: books
+germany
+- Ceconomy: electronics (MediaMarkt, Saturn)
+- Tengelmann: discount (KiK), home improvement (Obi)
+- Bauhaus: home improvement
+- Hornbach: home improvement
+- Thalia: books
+france
+- LVMH: Sephora (cosmetics)
+- Decathlon: sports
+- Adeo: home improvement
+netherlands
+- Action: discount
+sweden: 
+- IKEA: furniture
+- H&M: clothing
+austria:
+- XXXLutz: furniture
+denmark:
+- Jysk: furniture
+poland:
+- Pepco: discount
+spain
+- Inditex: clothing (Zara)
+uk
+- Associated British Foods: clothing (Primark)
+
+#Consumer Discretionary - textiles
+france
+- LVMH: Louis Vuitton, Dior
+- Hermès
+- Chanel
+- Kering: Gucci, Balenciaga
+us: 
+- Nike: footwear
+- Ralph Lauren
+- Levi Strauss
+- Skechers: footwear
+- Crocs: footwear
+- Lululemon: sports
+- Guess
+- PVH: Tommy Hilfiger, underwear (Calvin Klein)
+germany
+- Adidas: footwear
+- Puma: footwear
+- Hugo Boss
+italy: 
+- 1913 Group: Prada, Versace
+- Armani
+- Oniverse: underwear (Calzedonia, Intimissimi)
+
 #internet
-china: Alibaba (Taobao, Alipay, AliExpress, Youku, Lazada), Baidu (iQIYI), ByteDance (TikTok), JD, Pinduoduo, Meituan, Tencent, Bilibili
+china: Alibaba (Alipay, Youku), Baidu (iQIYI), ByteDance (TikTok), Meituan, Tencent, Bilibili
 usa: Alphabet (Google, YouTube, Android, Chrome, Gmail, Waymo), Amazon (AWS, Audible), Meta (Facebook, Instagram, WhatsApp, Threads, Oculus)
 sweden: Spotify
 =online retail
-germany: Otto (Hermes)
 poland: Allegro
 
 #ai
@@ -250,9 +609,6 @@ swiss: Novartis, Roche
 uk: AstraZeneca, GlaxoSmithKline
 usa: Abbvie, Bristol Myers Squibb, Johnson & Johnson, Merck, Pfizer
 israel: Teva
-
-#pharmacy
-usa: CVS, Walgreens
 
 #healthcare
 ireland: Medtronic
@@ -267,34 +623,187 @@ canada: Thomson Reuters
 usa: Disney (Pixar, Marvel, Lucasfilm, 20th Century, ABC), Netflix, Paramount (Nickelodeon, CBS), Warner Bros (HBO, DC, Hanna-Barbera)
 japan: Nippon Television
 
-#defense
-brazil: Embraer
-china: Comac
-eu: Airbus
-france: Thales, Dassault (Rafale), Safran (engines)
-germany: Rheinmetall, MTU Aero Engines
-italy: Leonardo (helicopters)
-sweden: SAAB (Gripen)
-uk: BAE Systems, Rolls-Royce (engines)
-usa: Boeing, Lockheed Martin (Sikorsky), Northrop Grumman, RTX Raytheon (Pratt & Whitney), L3Harris, GE Aerospace (engines)
-israel: Rafael
+#Industrials - Aerospace & defense
+usa: 
+- Boeing: aircraft
+- Lockheed Martin: aircraft (Sikorsky), missiles
+- Northrop Grumman: bombers
+- RTX Raytheon: engines (Pratt & Whitney), missiles
+- L3Harris
+- GE Aerospace: engines
+- General Dynamics: tanks, submarines
+eu: 
+- Airbus: aircraft
+- MBDA: missiles
+- KNDS: tanks
+france: 
+- Thales: electronics
+- Dassault: aircraft (Rafale)
+- Safran: engines
+uk:
+- BAE Systems
+- Rolls-Royce: engines
+germany: 
+- Rheinmetall
+- MTU Aero Engines: engines
+italy: 
+- Leonardo: helicopters
+sweden: 
+- SAAB: aircraft (Gripen)
+brazil: 
+- Embraer: aircraft
+china: 
+- AVIC: aircraft
+- Comac: aircraft
+israel: 
+- Elbit Systems
+- Rafael: missiles
 
-#oil
-brasil: Petrobras
-china: PetroChina, Sinopec
-france: TotalEnergies
-italy: Eni
-norway: Equinor
-russia: Gazprom, Lukoil, Rosneft
-poland: Orlen
-saudi arabia: Saudi Aramco
-uk: BP, Shell
-usa: ExxonMobil, Chevron, Valero
+#Industrials - Electrical equipment
+usa
+- GE Vernova: turbines
+- Emerson
+- Rockwell
+ireland
+- Eaton
+france
+- Schneider Electric
+swiss
+- ABB
+germany
+- Omterra (Siemens Energy): turbines
+china
+- CATL: batteries
 
-#materials
-australia: BHP Group, Rio Tinto
-brazil: Vale
-swiss: Glencore
+=====
+
+#Energy - oil & gas
+saudi arabia
+- Saudi Aramco
+usa:
+- ExxonMobil
+- Chevron
+uk:
+- BP
+- Shell
+france: 
+- TotalEnergies
+china: 
+- PetroChina
+- Sinopec
+brasil: 
+- Petrobras
+russia: 
+- Rosneft
+- Gazprom
+- Lukoil
+norway: 
+- Equinor
+italy: 
+- Eni
+poland: 
+- Orlen
+austria:
+- OMV
+hungary:
+- MOL
+spain:
+- Repsol
+malaysia:
+- Petronas
+canada:
+- Suncor
+
+#Energy - oil & gas - exploration
+usa
+- ConocoPhillips
+- EOG Resources
+- Occidental Petroleum
+
+#Energy - oil & gas - refining
+usa: 
+- Marathon Petroleum
+- Phillips 66
+- Valero
+
+#Energy - equipment & services
+usa
+- SLB (Schlumberger)
+- Baker Hughes
+- Halliburton: fracking
+
+=====
+
+#Materials - Chemicals
+germany: 
+- BASF
+- Henkel: adhesives
+usa:
+- Dow
+- DuPont
+uk: 
+- Ineos
+- Linde: gases
+saudi arabia
+- Saudi Aramco: SABIC
+china
+- Sinochem
+netherlands
+- LyondellBasell
+
+#Materials - Metals & mining
+australia:
+- BHP Group
+- Rio Tinto
+brazil:
+- Vale
+swiss:
+- Glencore
+
+#Materials - Steel
+luxembourg:
+- ArcelorMittal
+china:
+- Baowu
+- Ansteel
+- Hesteel
+- Shagang
+india:
+- Tata Group: Tata Steel
+korea:
+- POSCO
+- Hyundai: Hyundai Steel
+japan:
+- Nippon Steel: U.S. Steel
+usa: 
+- Nucor
+- Cleveland-Cliffs
+germany:
+- ThyssenKrupp
+brazil:
+- Gerdau
+
+#Materials - Construction
+china
+- CNBM: cement
+- Anhui Conch: cement
+germany
+- Heidelberg Materials: cement
+ireland
+- CRH
+
+#Materials - containers & packaging
+ireland
+- Smurfit Westrock: paper
+usa
+- International Paper: paper
+- Ball: cans
+- Crown: cans
+swiss
+- Amcor
+- Tetra Pak
+
+=====
 
 #publishers
 denmark: Egmont
@@ -303,13 +812,24 @@ germany: Bertelsmann (Penguin Random), Holtzbrinck (Droemer Knaur, Macmillan, To
 uk: Pearson
 usa: HarperCollins
 
-#shipping
-china: COSCO
-denmark: Maersk
-france: CMA CGM
-germany: Hapag-Lloyd
-swiss: MSC (Mediterranean Shipping Company)
-taiwan: Evergreen, Yang Ming
+#Industrials - Marine transportation
+swiss: 
+- MSC (Mediterranean Shipping Company)
+denmark: 
+- Maersk
+france:
+- CMA CGM
+germany:
+- Hapag-Lloyd
+china:
+- COSCO
+taiwan:
+- Evergreen
+- Yang Ming
+korea
+- HMM
+israel
+- ZIM
 
 #transport
 france: La Poste (DPD)
@@ -317,23 +837,80 @@ germany: Deutsche Post (DHL)
 uk: Royal Mail (GLS)
 usa: FedEx, UPS
 
-#train/bus
-germany: Deutsche Bahn (Arriva), Flix
+#Industrials - ground transportation
+usa
+- Union Pacific: rail
+- Berkshire Hathaway: rail (BNSF)
+- CSX
+- Norfolk Southern
+- Uber: ride-hailing
+- Lyft: ride-hailing
+- Hertz: car rental
+- Avis Budget: car rental 
+canada:
+- Canadian National: rail
+- CPKC: rail
+germany:
+- Deutsche Bahn: rail
+- Flix: bus
+- Sixt: car rental
+italy:
+- Ferrovie dello Stato: rail
+austria:
+- ÖBB: rail
+swiss:
+- SBB: rail
+spain:
+- Renfe: rail
+uk:
+- Arriva: bus
+- FirstGroup: bus
+estonia
+- Bolt: ride-hailing
 
-#airline
-australia: Qantas
-france: Air France - KLM
-germany: Lufthansa (Austrian Airlines), Condor, TUI
-hungary: Wizz Air
-ireland: Ryanair
-poland: LOT
-turkey: Turkish Airlines, Pegasus
-uk: EasyJet, International Airlines Group (British Airways, Iberia, Vueling)
-usa: American Airlines, Delta Air Lines, Southwest Airlines, United Airlines
-
-#furniture
-denmark: Jysk
-sweden: IKEA
+#Industrials - Passenger airline
+usa: 
+- Delta Air Lines
+- United Airlines
+- American Airlines
+- Southwest Airlines
+germany:
+- Lufthansa: Austrian Airlines, Eurowings
+- Condor
+- TUI
+france:
+- Air France-KLM
+uk: 
+- International Airlines Group: British Airways, Iberia, Vueling
+- EasyJet: low-cost
+ireland:
+- Ryanair: low-cost
+hungary:
+- Wizz Air: low-cost
+poland:
+- LOT
+finland:
+- Finnair
+turkey:
+- Turkish Airlines
+- Pegasus
+uae:
+- Emirates
+- Etihad Airways
+qatar:
+- Qatar Airways
+india:
+- IndiGo
+china:
+- Air China
+- China Southern
+- China Eastern
+malaysia:
+- AirAsia
+singapore:
+- Singapore Airlines
+australia:
+- Qantas
 
 #toys
 denmark: Lego
@@ -343,21 +920,82 @@ usa: Hasbro (D&D, MtG), Mattel (Barbie)
 netherlands: KPMG
 uk: Deloitte, Ernst & Young, PricewaterhouseCoopers
 
-#payment
-usa: American Express, PayPal (Venmo), Mastercard, Visa, Square, Fiserv (First Data)
-uk: Wise (TransferWise)
-netherlands: PayU, Adyen
-sweden: Klarna, Trustly
-ireland: Stripe
+#Financials - Capital markets
+usa:
+- Morgan Stanley
+- Goldman Sachs
+- Fidelity Investments
+- Charles Schwab: broker
+- Interactive Brokers: broker
+- BlackRock: asset management, funds (iShares)
+- Blackstone: alternative asset management
+- KKR: alternative asset management
+- Apollo Global Management: alternative asset management
+- Robinhood: retail
+- Webull: retail
+- Moody's: ratings
+- MSCI: indices
+- S&P Global: data
+- CME Group: derivatives
+- Coinbase: crypto
+- Intercontinental Exchange: bourse (NYSE)
+- Nasdaq: bourse
+- Vanguard: funds
+- Bridgewater: hedge fund
+- Citadel: hedge fund
+- Elliott: hedge fund
+- Millennium: hedge fund
+swiss:
+- UBS
+uk:
+- London Stock Exchange Group: bourse
+germany:
+- Deutsche Börse: bourse
+- Scalable Capital: broker
+- Trade Republic: broker
+poland:
+- XTB: broker
+sweden:
+- Avanza: broker
+israel:
+- eToro: broker
+china:
+- Hong Kong Exchanges and Clearing: bourse
+none:
+- Binance: crypto
 
-#finance
-usa: Berkshire Hathaway, BlackRock, Morgan Stanley, Goldman Sachs
+usa: Berkshire Hathaway
 japan: Nomura Group
 
-#industrial
-japan: Komatsu
-sweden: Sandvik
-us: 3M, Caterpillar, Danaher, Deere, Emerson, Rockwell
+#Industrials - Machinery
+usa:
+- Caterpillar: construction
+- Deere: farm
+- Paccar: trucks
+- Cummins: engines
+- Otis: elevators
+japan: 
+- Komatsu: construction
+- Kubota: farm
+- Fanuc: robotics
+- Yaskawa: robotics
+sweden: 
+- Atlas Copco: compressors
+- Sandvik: tools
+- Scania: trucks
+- Volvo: trucks
+finland:
+- Kone: elevators
+germany:
+- Daimler Truck: trucks
+- MAN: trucks
+- Kion: forklifts
+italy:
+- Iveco: trucks
+
+usa:
+- 3M
+- Danaher
 
 #construction
 austria: Strabag

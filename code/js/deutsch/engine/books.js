@@ -13,7 +13,7 @@ export function loadBooks(lang) {
   return (loaded[lang] ??= (async () => {
     const r = await fetch(`data/books/${lang}/list.txt`);
     if (!r.ok) return null;
-    const stems = (await r.text()).split("\n").filter((l) => l && l[0] !== "#").map((l) => l.split("\t")[0]);   // (stem<TAB>title<TAB>author<TAB>sentences)
+    const stems = (await r.text()).split("\n").filter((l) => l && l[0] !== "#" && !l.startsWith("- ")).map((l) => l.split("\t")[0]);   // (stem<TAB>title<TAB>author<TAB>sentences; under it `- start<TAB>end`, the tool's)
     const parts = await Promise.all(stems.map(async (stem) => {
       const b = await fetch(`generated/books/${lang}/${stem}.txt`);
       return b.ok ? b.text() : "";   // (a book missing: the others still)

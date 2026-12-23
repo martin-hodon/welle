@@ -1,7 +1,7 @@
 # PHRASES: the fixed expressions of several words (ab und zu, Schritt für Schritt), in a file of their own, apart from the
 # dictionary's words. A line is a dictionary line with POS PHR (data/dictionaries/it/README.md); a `- ` line is a variant
 # of the phrase above it (a region's). A `# folder/file` heading names the topic of the phrases under it; their concepts
-# stand in that topic's file of data/concepts.
+# stand in that topic's file of data/dictionaries/concepts.
 
 # abstract/quality-property
 3 PHR senza giri di parole [ˈsɛntsa ˈdʒiːri di paˈrɔːle] = stručne a jasne

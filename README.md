@@ -50,11 +50,11 @@ of each page, points what loads them there; links between the pages, and their `
       map/            the map's lists, each as <list>.main.csv + .more.csv (cities, rivers, lakes, seas ...); currents, voyages, unions
       flags/          the flag definitions (countries.txt, states.txt, arms.txt, crowns.txt ...; colors.txt)
       signs/          the road-sign definitions
-      dictionaries/   a folder per language: the topic files the dictionary is compiled from
+      dictionaries/   a folder per language: the topic files the dictionary is compiled from; beside them concepts/,
+                      the concept index in the same topic files (and the pictures' list, the opposites, the labels)
       rules/          a folder per language: its grammar and sound rules (speech.txt, sounds.txt, irregular.txt ...)
       ui/             the trainer's words in each language (de.txt, en.txt ...)
       world/          the language-free world model the sentences are generated from (categories, scenes, stories)
-      concepts/       the concept index, the pictures' list
       books/          a folder per language: list.txt, the books picked for it (their texts: generated/books/)
     generated/      WHAT THE TOOLS MAKE from data/ and the sources: committed (the pages load it), but never edited by hand --
                     made again by its tool; the same places as in data/

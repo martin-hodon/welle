@@ -1,6 +1,11 @@
-# data/books/de/list.txt -- the books picked by hand, in order: stem<TAB>title<TAB>author<TAB>sentences<TAB>start.
-# stem: local/language/books/LANG/STEM.txt (or STEM-1.txt, STEM-2.txt ... its volumes); start: the story's first words (what
-# comes before them is left out); sentences: written by code/tools/deutsch/books.py -- the only column it changes. A row is a book:
-# add or remove one here, then run the tool (it makes generated/books/LANG/STEM.txt).
-grimm-maerchen	Kinder- und Hausmärchen	Brüder Grimm	2195	Vor einem großen Walde lebte ein Holzhacker
-winnetou-1	Winnetou I	Karl May	7917	Immer fällt mir
+# data/books/de/list.txt -- the books picked by hand, in order: a record a book, stem<TAB>title<TAB>author<TAB>sentences,
+# and under it `- start<TAB>end`, a line for the book or one a volume (STEM-1.txt, STEM-2.txt ... in order).
+# stem: local/language/books/LANG/STEM.txt (or STEM-1.txt, STEM-2.txt ... its volumes); start: the story's first sentence
+# (the front matter before it is left out); end: the story's last sentence (what comes after its paragraph -- notes,
+# advertisements, a bibliography, a table of contents -- is left out); both always given, even for a clean text.
+# sentences: written by code/tools/deutsch/books.py -- the only column it changes. A record is a book: add or remove one
+# here, then run the tool (it makes generated/books/LANG/STEM.txt).
+grimm-maerchen	Kinder- und Hausmärchen	Brüder Grimm	2195
+- Vor einem großen Walde lebte ein Holzhacker mit seiner Frau, der hatte nur ein einziges Kind, das war ein Mädchen von drei Jahren.	Darum haben alle Geißen Teufelsaugen und abgebissene Schwänze, und er nimmt gern ihre Gestalt an.
+winnetou-1	Winnetou I	Karl May	7917
+- Immer fällt mir, wenn ich an den Indianer denke, der Türke ein; dies hat, so sonderbar es erscheinen mag, doch seine Berechtigung.	Mich fängt kein Kiowa wieder, wenn ich mich nicht irre!«
