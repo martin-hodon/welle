@@ -11,6 +11,17 @@ valence); a word with two meanings has a line for each.
     1 V wracać [ˈvratsatɕ], wrócić = vrátiť sa
     2 AN dumny [ˈdumnɨ] (z + D) = hrdý
 
+THE TOPIC FILES IN TWO HALVES (2026-12-23, `code/tools/deutsch/pairs.py`, as the map's lists are): each topic is two
+files of this format, `pl/<folder>/<file>.main.txt` and `<file>.more.txt`, READ AS ONE -- every tool reads the topic as
+one text (main's families, then more's, section by section) and names it `<folder>/<file>.txt` as before (life/animals.txt).
+MAIN holds the most important entries, MORE the rest; the user moves families between them by hand -- a family (a root
+line and its `- ` lines) whole, under the same `# section` heading (a half has only the headings it has entries under,
+in the topic's order). A NEW entry goes to more (merge.py, dedupe.py and any tool that writes a topic leave every entry in
+the half it is in: `pairs.write`). At the split every family went by its root's FREQ: 1 or 2 to main, 3 to more -- and a
+1 or 2 that stood after a 3 in its section to more too, so that the two read as one gave the old file back exactly.
+On 2026-12-26 every family was put in more, main left empty: the user fills main by hand.
+`tests/deutsch/pairscheck.py` checks the halves.
+
 ## A line
 
     [- ]FREQ POS POLISH = CONCEPT

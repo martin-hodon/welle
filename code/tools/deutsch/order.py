@@ -23,7 +23,7 @@ order.tsv: a header, then one line per word and part of speech, commonest first 
 """
 import collections, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import check
+import check, pairs
 from hints import CORPUS
 
 SENTENCES = CORPUS.replace("-words.txt", "-sentences.txt")
@@ -267,14 +267,14 @@ def entries():
     if LANG != "de":
         import words
         for path in words.files(LANG):
-            for s in open(path, encoding="utf-8"):
+            for s in pairs.lines(path):
                 s = s.rstrip("\n")
                 if s.strip() and not s.startswith("#"):
                     n += 1
                     yield n, words.parse_line(s, LANG)
         return
     for path in check.files([]):
-        for s in open(path, encoding="utf-8"):
+        for s in pairs.lines(path):
             s = s.rstrip("\n")
             if s.strip() and not s.startswith("#"):
                 n += 1

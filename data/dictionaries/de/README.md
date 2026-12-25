@@ -25,17 +25,31 @@ the same written forms, the same PARTS notation (`Ge|fühl`, `../lang/SEGMENTATI
 
 ## Files
 
-    deutsch/<folder>/<file>.txt     the topics of ../lang/ (abstract/time.txt, life/animals.txt, ...)
-    deutsch/grammar/<file>.txt      the closed classes ../lang/ keeps elsewhere: articles, pronouns, prepositions,
+    deutsch/<folder>/<file>.main.txt + <file>.more.txt
+                                    the topics of ../lang/ (abstract/time, life/animals, ...), each in two halves read
+                                    as one, named <folder>/<file>.txt (below)
+    deutsch/grammar/<file>.*.txt    the closed classes ../lang/ keeps elsewhere: articles, pronouns, prepositions,
                                     conjunctions, particles, the modal verbs
     deutsch/humans/countries.txt    countries and continents, with their adjectives and inhabitants (not in ../lang)
     deutsch/tools/                  check.py (this format), hints.py (what the entries were started from),
-                                    dedupe.py, merge.py (adding words from outside ../lang), compile.py, order.py
+                                    dedupe.py, merge.py (adding words from outside ../lang), compile.py, order.py,
+                                    pairs.py (a topic's two halves read as one, and written back)
     deutsch/sentences/              the sentence generator's data: categories, meanings, grammar, morphology
                                     (sentences/README.md)
     deutsch/deutsch.tsv             every entry in one machine file (made by compile.py)
     deutsch/meaning.tsv             the meanings in one machine file (made by compile.py)
     deutsch/order.tsv               the words by how common they are, commonest first (made by order.py)
+
+THE TOPIC FILES IN TWO HALVES (2026-12-23, `code/tools/deutsch/pairs.py`, as the map's lists are): each topic is two
+files of this format, `deutsch/<folder>/<file>.main.txt` and `<file>.more.txt`, READ AS ONE -- every tool reads the topic as
+one text (main's families, then more's, section by section) and names it `<folder>/<file>.txt` as before (life/animals.txt).
+MAIN holds the most important entries, MORE the rest; the user moves families between them by hand -- a family (a root
+line and its `- ` lines) whole, under the same `# section` heading (a half has only the headings it has entries under,
+in the topic's order). A NEW entry goes to more (merge.py, dedupe.py and any tool that writes a topic leave every entry in
+the half it is in: `pairs.write`). At the split every family went by its root's FREQ: 1 or 2 to main, 3 to more -- and a
+1 or 2 that stood after a 3 in its section to more too, so that the two read as one gave the old file back exactly.
+On 2026-12-26 every family was put in more, main left empty: the user fills main by hand.
+`tests/deutsch/pairscheck.py` checks the halves.
 
 UTF-8. Inside a file: a `# section-name` line starts a section; blank lines are ignored; every other line is an ENTRY.
 A word appears in ONE place in the whole database, with one sense — the same spelling twice is two senses, told apart

@@ -14,7 +14,9 @@ through any other, Slovak the index everything is keyed by. (`../deutsch/` is th
       engine/            language-free code: the planner, the story teller, the trainer, the dictionary, the reading
                          page, speech, listening, the grammar engine (paradigms, forms index)
       tools/             checks and builds (Python; two ES-module tools run under gjs)
-      de/ en/ es/ fr/    one folder per language: its dictionary (topic files, one line a word), its rules
+      de/ en/ es/ fr/    one folder per language: its dictionary (topic files, one line a word -- each topic two halves,
+                         <folder>/<file>.main.txt the important entries + <file>.more.txt the rest, read as one:
+                         code/tools/deutsch/pairs.py), its rules
       it/ pl/ ru/ zh/    (rules/neutral.txt the closed words, roles.txt + frames.txt how its verbs mark their roles,
                          prefer.txt its word choices, forms.txt the morphology drills, speech.txt its prosody,
                          sounds.txt its letter rules, adverbs.txt, irregular.txt, tests.txt), its realizer
@@ -687,12 +689,19 @@ stimme.js asks for tʲ and takes t where the corpus has none; espeak's ч tʃʲ 
 - `python3 code/tools/deutsch/words.py LANG [--compile]` reads a language's topic files against the index, reports what it leaves
   unsaid, writes dict.tsv (derived adverbs included); `python3 code/tools/deutsch/compile.py` the same for German (code/tools/deutsch/check.py
   the reader); `python3 code/tools/deutsch/concepts.py` checks the index (every sense glossed, the German coverage).
+- THE TOPICS IN TWO HALVES (2026-12-23): every topic file is `<folder>/<file>.main.txt` (the most important entries:
+  the user moves families there and back by hand) + `<file>.more.txt` (the rest; a new entry goes there), of one format.
+  `code/tools/deutsch/pairs.py` is the one way to read them: `pairs.topics(root)` the topics by their old names
+  (life/animals.txt -- in messages and dict.tsv's category, as before), `pairs.lines(path)` a topic as one text (main's
+  families, then more's, section by section), `pairs.write(path, text)` back into the halves (every family stays in its
+  half; new ones to more). `python3 tests/deutsch/pairscheck.py` checks the halves (every family whole, no old file left)
+  and, against git HEAD or `--old DIR`, that a split lost nothing.
 - `python3 code/tools/deutsch/offline.py` writes generated/offline/deutsch.json (the file list of the offline copy); `code/tools/deutsch/order.py` ranks a
   language's words by its Leipzig corpus (`local/language/<lang>/`, not in the repository) into order.tsv.
 - `gjs -m code/tools/deutsch/listen_fit.js CORPUS [SPEAKERS-LEFT-OUT OUT.json]`, `gjs -m code/tools/deutsch/listen_eval.js CORPUS SPEAKERS
   PROFILES.json [mic]` -- the listening profiles and their evaluation (gjs runs the engine's ES modules without node).
 - Data is written in batches by Sonnet helpers from briefs: a batch's lines are checked with the shared parser and
-  merged into the concept's topic file at the end of its section; concept proposals (`@ POS ID -- note`) are unified to
+  merged into the concept's topic file at the end of its section (its .more.txt half); concept proposals (`@ POS ID -- note`) are unified to
   one ID per function before they enter the index. The scratchpad holds the briefs and the mergers (mk_in / valw /
   merge_pos / apply_review / apply_grammar).
 - Headless checks run pages in Chromium through the DevTools protocol (scratchpad h/tdrive.py URL JSFILE): the test

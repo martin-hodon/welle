@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Check the German-Slovak database (deutsch/README.md): every line read as the app will read it.
 
-    python3 code/tools/deutsch/check.py [file ...]        # default: every .txt under deutsch/ (not tools/)
+    python3 code/tools/deutsch/check.py [file ...]        # default: every topic (its .main.txt + .more.txt read as one: pairs.py) and the phrases
 
 Prints each line that does not read, with why, then counts (by POS, by FREQ, families). Exit 1 if any line failed.
 The parser here IS the reference reader: `parse_line` turns a line into a dict.
 """
 import os, re, sys, collections
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import pairs   # (a topic is two files read as one: <file>.main.txt + <file>.more.txt)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOP = os.path.normpath(os.path.join(HERE, "..", "..", ".."))   # welle/: the pages; code/js/deutsch (the engine), data/ (a folder per kind, then per language)
@@ -199,12 +201,9 @@ def lang_owners():
 def files(args):
     if args:
         return args
-    out = []
-    for dp, dn, fn in os.walk(ROOT):
-        if os.path.relpath(dp, ROOT).split(os.sep)[0] in ("_staging", "rules") or dp == ROOT:   # (not dictionary lines: the staging, the rules, de/ui.txt)
-            continue
-        out += [os.path.join(dp, f) for f in fn if f.endswith(".txt")]
-    return sorted(out) + [p for p in [phrases_file("de")] if os.path.exists(p)]   # (and the phrases, a file of their own)
+    # (the topics: each <folder>/<file>.txt by its name, its two halves read as one by pairs.lines -- not the staging, the
+    #  rules, de's own files)
+    return pairs.topics(ROOT) + [p for p in [phrases_file("de")] if os.path.exists(p)]   # (and the phrases, a file of their own)
 
 
 def check_irregular(known, name="irregular-verbs.txt", what="a verb with forms of its own"):
@@ -302,7 +301,7 @@ def main():
     owned_pos = {}
     for path in files(sys.argv[1:] if False else []):
         r = os.path.relpath(path, ROOT)
-        for line in open(path, encoding="utf-8"):
+        for line in pairs.lines(path):
             t = line.rstrip("\n")
             if t.strip() and not t.startswith(("#", "@ ")):
                 try:
@@ -314,7 +313,7 @@ def main():
     for path in files(sys.argv[1:]):
         rel = os.path.relpath(path, ROOT)
         root = None
-        for i, line in enumerate(open(path, encoding="utf-8"), 1):
+        for i, line in enumerate(pairs.lines(path), 1):
             s = line.rstrip("\n")
             if not s.strip():
                 continue

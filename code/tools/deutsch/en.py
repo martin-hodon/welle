@@ -2,7 +2,7 @@
 """THE ENGLISH DICTIONARY (en/README.md): code/tools/deutsch/words.py for en -- read every line, check it against the concept index,
 compile en/dict.tsv.
 
-    python3 code/tools/deutsch/en.py            # check every en/<folder>/<file>.txt
+    python3 code/tools/deutsch/en.py            # check every en/<folder>/<file>.txt (its .main.txt + .more.txt as one)
     python3 code/tools/deutsch/en.py --compile  # ... and write en/dict.tsv
 """
 import os, sys

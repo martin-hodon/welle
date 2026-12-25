@@ -14,7 +14,7 @@ one (husten, einschlafen) -- never against its need (not "hustet, obwohl er gesu
 """
 import os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import check, concepts, world
+import check, concepts, pairs, world
 
 SENT = check.WORLD
 CONTENT = {"N", "V"}
@@ -25,7 +25,7 @@ def dictionary():
     """(pos, word) -> [first Slovak meaning of each sense], and each entry's file and FREQ"""
     senses, where = {}, {}
     for f in check.files([]):
-        for s in open(f, encoding="utf-8"):
+        for s in pairs.lines(f):
             s = s.rstrip("\n")
             if not s.strip() or s.startswith("#"): continue
             try: d = check.parse_line(s)

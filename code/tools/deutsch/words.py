@@ -4,12 +4,12 @@ compile <lang>/dict.tsv. English, Spanish, French, Russian and Chinese lines sha
 [ipa][, MORE] [(combinations)] = CONCEPT-ID` -- and differ in what a noun's word carries (an article), in MORE
 (TAILS below), and in the brackets: Chinese writes its pinyin there, compiled to IPA with tone digits (code/tools/deutsch/pinyin.py).
 
-    python3 code/tools/deutsch/words.py es            # check every es/<folder>/<file>.txt
+    python3 code/tools/deutsch/words.py es            # check every es/<folder>/<file>.txt (its .main.txt + .more.txt as one)
     python3 code/tools/deutsch/words.py es --compile  # ... and write es/dict.tsv          (code/tools/deutsch/en.py: the same, for en)
 """
 import os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import check, concepts, adverbs, pinyin
+import check, concepts, adverbs, pairs, pinyin
 
 POSES = {"N", "V", "AN", "AV", "PRE", "P", "CON", "ART", "NUM", "PAR", "INT", "PHR"}
 OWN_TOPICS = {"humans/chengyu"}   # (a language's own phrases, whole sayings: they say no concept, and stand under their file's sections)
@@ -142,8 +142,8 @@ def parse_line(s, lang="en"):
 
 def files(lang):
     root = check.dict_dir(lang)
-    return sorted(os.path.join(dp, f) for dp, _, fs in os.walk(root) for f in fs if f.endswith(".txt") and "/_" not in dp and "/rules" not in dp and dp != root) + \
-        [p for p in [check.phrases_file(lang)] if os.path.exists(p)]   # (the topic folders only: not ui.txt, not the rules -- and the phrases, a file of their own)
+    return pairs.topics(root) + \
+        [p for p in [check.phrases_file(lang)] if os.path.exists(p)]   # (the topics only, each by its name -- its two halves read as one by pairs.lines; not the language's own files, not the rules -- and the phrases, a file of their own)
 
 
 def derive_adverbs(lang, root, idx, rows, said, seen, cols):
@@ -197,7 +197,7 @@ def main(lang):
     for f in files(lang):
         rel = os.path.relpath(f, root); cat = os.path.splitext(rel)[0]; family = None; own = cat in OWN_TOPICS; heading = ""
         phrases = f == check.phrases_file(lang)
-        for i, s in enumerate(open(f, encoding="utf-8"), 1):
+        for i, s in enumerate(pairs.lines(f), 1):
             s = s.rstrip("\n")
             if s.startswith("#"): heading = s[1:].strip()
             if not s.strip() or s.startswith("#"): continue

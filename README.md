@@ -42,7 +42,7 @@ of each page, points what loads them there; links between the pages, and their `
       map/            mapcheck.py (the layers: crossings, mouths, cities by borders), popcheck.py (cities against each
                       country's people), flagcheck.py (the flags against their references)
       deutsch/        grammarcheck.mjs (every grammar file's cells against the engines), checkpictures.mjs (every
-                      concept's picture draws) -- the dictionaries' own reader, code/tools/deutsch/check.py, is a tool the
+                      concept's picture draws), pairscheck.py (the topic files' two halves) -- the dictionaries' own reader, code/tools/deutsch/check.py, is a tool the
                       others import: it stays with them
     data/           WHAT A PERSON CHECKS: written or pruned by hand, and what decides what is in the apps -- a tool reads it,
                     and changes a list's facts, never its rows (lists: code/tools/map/lists.py)
@@ -50,7 +50,8 @@ of each page, points what loads them there; links between the pages, and their `
       map/            the map's lists, each as <list>.main.csv + .more.csv (cities, rivers, lakes, seas ...); currents, voyages, unions
       flags/          the flag definitions (countries.txt, states.txt, arms.txt, crowns.txt ...; colors.txt)
       signs/          the road-sign definitions
-      dictionaries/   a folder per language: the topic files the dictionary is compiled from; beside them concepts/,
+      dictionaries/   a folder per language: the topic files the dictionary is compiled from, each as
+                      <folder>/<file>.main.txt + .more.txt (code/tools/deutsch/pairs.py); beside them concepts/,
                       the concept index in the same topic files (and the pictures' list, the opposites, the labels)
       rules/          a folder per language: its grammar and sound rules (speech.txt, sounds.txt, irregular.txt ...)
       ui/             the trainer's words in each language (de.txt, en.txt ...)
@@ -105,5 +106,6 @@ And checked:
     local/venv/bin/python tests/map/mapcheck.py              # the map's layers; tests/map/popcheck.py the cities' people
     node tests/deutsch/grammarcheck.mjs                      # the grammar files; tests/deutsch/checkpictures.mjs the pictures
     python3 code/tools/deutsch/check.py                      # every dictionary line read as the trainer reads it
+    python3 tests/deutsch/pairscheck.py                      # the dictionaries' topics: each its .main.txt + .more.txt, whole
 
 The other apps beside this folder (`../multiverse`, `../atlas`, `../mathphys`) are linked to, not merged.

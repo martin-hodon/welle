@@ -18,7 +18,7 @@ so a line check.py rejects stops the compile.
 """
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import check, concepts, offline, meaning, scenes, words
+import check, concepts, offline, meaning, pairs, scenes, words
 
 COLS = ["category", "root", "derived", "freq", "pos", "article", "word", "plural", "ipa", "parts",
         "forms", "aux", "comparison", "case", "comb", "sk", "formsIpa", "opposite", "generic", "section", "region"]
@@ -28,7 +28,7 @@ def main():
     rows, root, said, seen = [], None, set(), {}
     for path in check.files([]):
         heading = ""
-        for n, s in enumerate(open(path, encoding="utf-8"), 1):
+        for n, s in enumerate(pairs.lines(path), 1):   # (a topic: its two halves as one)
             s = s.rstrip("\n")
             if s.startswith("#"): heading = s[1:].strip()
             if not s.strip() or s.startswith("#"):

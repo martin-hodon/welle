@@ -35,7 +35,7 @@ column (code/tools/deutsch/words.py, code/tools/deutsch/compile.py) lists them f
 """
 import os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import check
+import check, pairs
 
 INDEX = check.CONCEPTS
 OPPOSITES = os.path.join(INDEX, "opposites.txt")
@@ -141,7 +141,7 @@ def main():
     # each language's dictionary: its lines' first Slovak word is a concept of the index (the German one: check.py's reader)
     used = set()
     for f in check.files([]):
-        for n, s in enumerate(open(f, encoding="utf-8"), 1):
+        for n, s in enumerate(pairs.lines(f), 1):
             s = s.rstrip("\n")
             if not s.strip() or s.startswith("#"): continue
             try: d = check.parse_line(s)

@@ -7,11 +7,12 @@ frequent words a corpus shows missing -- written as blocks, each a target line a
 
     python3 code/tools/deutsch/merge.py _staging/a.txt [...]      # merges, prints what went where; nothing is written if a line fails
 
-Every entry line is read by check.parse_line first. Then run code/tools/deutsch/dedupe.py and code/tools/deutsch/check.py.
+FILE is the topic's name (life/animals.txt): its two halves are read as one and written back by pairs.write -- every family
+stays in the half it is in, a new one goes to the .more.txt. Every entry line is read by check.parse_line first. Then run code/tools/deutsch/dedupe.py and code/tools/deutsch/check.py.
 """
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import check
+import check, pairs   # (a topic is two files read as one, and written back each family to its half: pairs.write)
 
 
 def blocks(path):
@@ -51,7 +52,7 @@ def main():
     def lines_of(rel):
         if rel not in files:
             full = os.path.join(check.ROOT, rel)
-            files[rel] = open(full, encoding="utf-8").read().split("\n") if os.path.exists(full) else []
+            files[rel] = pairs.text(full).split("\n") if os.path.exists(full) or pairs.is_pair(full) else []
         return files[rel]
     placed, failed = 0, []
     for b in bs:
@@ -81,8 +82,7 @@ def main():
         placed += len(b["lines"])
     for rel, L in files.items():
         full = os.path.join(check.ROOT, rel)
-        os.makedirs(os.path.dirname(full), exist_ok=True)
-        open(full, "w", encoding="utf-8").write("\n".join(L).rstrip("\n") + "\n")
+        pairs.write(full, "\n".join(L).rstrip("\n") + "\n")   # (each family stays in the half it is in; a new one goes to the .more.txt)
     print(f"{placed} lines merged into {len(files)} files")
     for f in failed:
         print("NOT PLACED:", f)

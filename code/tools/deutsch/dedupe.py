@@ -4,11 +4,11 @@ same derived word -- is kept once, its translations joined. Two senses of one sp
 banka, its translations disjoint) are not touched. Which copy stays: the one with derived words under it, else the
 earlier file (the topics in ../lang's order, grammar/ last).
 
-    python3 code/tools/deutsch/dedupe.py          # rewrites the files in place, prints what it joined
+    python3 code/tools/deutsch/dedupe.py          # rewrites the files in place (each line in its half: pairs.write), prints what it joined
 """
 import os, sys, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import check
+import check, pairs   # (a topic is two files read as one, and written back each family to its half: pairs.write)
 
 ORDER = check.TOPICS + ["grammar"]
 def rank(rel): return (ORDER.index(rel.split(os.sep)[0]) if rel.split(os.sep)[0] in ORDER else 99, rel)
@@ -16,7 +16,7 @@ def rank(rel): return (ORDER.index(rel.split(os.sep)[0]) if rel.split(os.sep)[0]
 lines, entries = {}, collections.defaultdict(list)
 for path in check.files([]):
     rel = os.path.relpath(path, check.ROOT)
-    L = open(path, encoding="utf-8").read().split("\n")
+    L = pairs.text(path).split("\n")
     lines[rel] = L
     for i, s in enumerate(L):
         if not s.strip() or s.startswith("#"):
@@ -50,4 +50,4 @@ for (w, pos), es in entries.items():
 for rel, L in lines.items():
     if drop[rel]:
         out = [s for i, s in enumerate(L) if i not in drop[rel]]
-        open(os.path.join(check.ROOT, rel), "w", encoding="utf-8").write("\n".join(out))
+        pairs.write(os.path.join(check.ROOT, rel), "\n".join(out))   # (each line stays in the half it is in)

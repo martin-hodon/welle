@@ -8,6 +8,8 @@ plural (written out), verb forms.
     CORPUS=.../deu_news_2022_1M-words.txt python3 code/tools/deutsch/hints.py OUTDIR
 """
 import os, re, sys, collections
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import pairs   # (a topic is two files read as one: <file>.main.txt + <file>.more.txt)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOP = os.path.normpath(os.path.join(HERE, "..", "..", ".."))
@@ -92,9 +94,9 @@ def main():
     skde, corpus = read_skde(), read_corpus()
     entries = []   # (topic file, section, english, german field)
     for t in TOPICS:
-        for f in sorted(os.listdir(os.path.join(LANG, t))):
-            sec = None
-            for line in open(os.path.join(LANG, t, f), encoding="utf-8"):
+        for p in [p for p in pairs.topics(LANG) if os.path.relpath(p, LANG).split(os.sep)[0] == t]:   # (each topic by its name: life/animals.txt)
+            f, sec = os.path.basename(p), None
+            for line in pairs.lines(p):
                 s = line.strip()
                 if not s:
                     continue
